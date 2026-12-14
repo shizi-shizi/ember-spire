@@ -1,0 +1,31 @@
+(function(E){
+ 'use strict';
+ const randomTypes=['fight','fight','event','rest','shop','chest'];
+ E.generateMap=r=>{
+  const rows=[];for(let y=0;y<E.ACT_ROWS;y++){const row=[],last=y===E.ACT_ROWS-1?1:3;for(let x=0;x<last;x++){let type=E.pick(r,randomTypes);
+   if(y===0)type='fight';
+   if(y===1)type=['fight','event','chest'][x];
+   if(y===2)type=['fight','rest','event'][x];
+   if(y===3)type=['fight','elite','fight'][x];
+   if(y===4||y===6)type='fight';
+   if(y===5)type=['event','rest','fight'][x];
+   if(y===7)type=['fight','fight','elite'][x];
+   if(y===8)type=['event','shop','fight'][x];
+   if(y===9)type=['fight','event','fight'][x];
+   if(y===10)type='rest';
+   if(y===E.ACT_ROWS-1)type='boss';
+   row.push({id:r.act+'-'+y+'-'+x,row:y,lane:x,type,done:false});
+  }rows.push(row);}return rows;
+ };
+ E.canVisit=(r,n)=>n.row===r.floor+1&&(r.floor<0||n.type==='boss'||Math.abs(n.lane-r.lane)<=1);
+ E.newRun=(char,seed,unlocks,difficulty)=>{const c=E.characters[char];if(!c)throw new Error('Unknown character: '+char);const r={version:E.SAVE_VERSION,char,seed:seed>>>0,rng:seed>>>0,serial:0,hp:c.hp,maxHp:c.hp,gold:90,deck:[],relics:[char==='herbalist'?'jadejar':'emberpin'],act:1,floor:-1,lane:1,phase:'map',battle:null,map:[],unlocks:(unlocks||[]).slice(),difficulty:difficulty||0,stats:{damage:0,burns:0,turns:0,battles:0,kills:0},reward:null,eventsSeen:[],removals:0,deathCause:'',started:Date.now()};
+  r.deck=c.deck.map(id=>E.card(r,id));if(r.unlocks.includes('heirloom')&&!E.has(r,'bloodwax'))r.relics.push('bloodwax');if(r.unlocks.includes('provisions'))r.gold+=25;r.map=E.generateMap(r);return r;
+ };
+ E.cardPool=r=>Object.keys(E.cards).filter(id=>!['初始','废牌'].includes(E.cards[id].rarity)&&(!E.cards[id].unlock||r.unlocks.includes(E.cards[id].unlock)));
+ E.visit=(r,id)=>{const n=r.map.flat().find(v=>v.id===id);if(!n||!E.canVisit(r,n)||r.phase!=='map')return false;r.floor=n.row;r.lane=n.lane;n.done=true;r.current=n;r.phase=n.type;r.shop=null;r.event=null;r.chest=null;
+  if(['fight','elite','boss'].includes(n.type)){const pool=Object.values(E.enemies).filter(e=>e.act===r.act&&!e.boss&&(n.type==='elite'?e.elite:!e.elite)&&e.id!=='wisp').map(e=>e.id);const ids=[n.type==='boss'?(r.act===1?'kiln':'empress'):E.pick(r,pool)];if(n.type==='fight'&&r.floor>=4&&E.rand(r)<.25)ids.push(E.pick(r,pool));E.startBattle(r,ids);if(ids.length>1)r.battle.enemies.forEach(e=>{e.hp=e.maxHp=Math.ceil(e.maxHp*.7);});}
+  else if(n.type==='shop')E.createShop(r);else if(n.type==='event')E.chooseEvent(r);else if(n.type==='chest')r.chest=E.randomRelic(r);else if(n.type==='rest'&&E.has(r,'nightseed'))r.hp=Math.min(r.maxHp,r.hp+3);return true;
+ };
+ E.rewards=r=>{r.phase='reward';const gold=r.current.type==='boss'?75:r.current.type==='elite'?40:22;r.gold+=gold;const pool=E.cardPool(r);r.reward={cards:E.shuffle(r,pool).slice(0,3),relic:['elite','boss'].includes(r.current.type)?E.randomRelic(r):null,gold};if(r.reward.relic)E.addRelic(r,r.reward.relic);E.trigger(r,'victory');};
+ E.takeReward=(r,id)=>{if(r.phase!=='reward')return false;if(id&&r.reward.cards.includes(id))r.deck.push(E.card(r,id));r.reward=null;if(r.current.type==='boss'){if(r.act===2)r.phase='won';else{r.act=2;r.floor=-1;r.lane=1;r.hp=Math.min(r.maxHp,r.hp+12);r.map=E.generateMap(r);r.phase='interlude';}}else r.phase='map';return true;};
+})(window.ES);

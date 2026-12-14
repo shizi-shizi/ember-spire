@@ -1,0 +1,630 @@
+[
+  {
+    "file": "candidate.html",
+    "viewport": "desktop",
+    "autotest": {
+      "version": "2.0.0",
+      "pass": true,
+      "checks": [
+        {
+          "name": "确定性地图",
+          "pass": true
+        },
+        {
+          "name": "双幕路线各12层",
+          "pass": true
+        },
+        {
+          "name": "首层可达",
+          "pass": true
+        },
+        {
+          "name": "内容下限",
+          "pass": true
+        },
+        {
+          "name": "角色初始牌组",
+          "pass": true
+        },
+        {
+          "name": "每张牌效果文案存在",
+          "pass": true,
+          "detail": []
+        },
+        {
+          "name": "卡牌效果均由规则原语覆盖",
+          "pass": true,
+          "detail": []
+        },
+        {
+          "name": "战斗抽5张牌",
+          "pass": true
+        },
+        {
+          "name": "燃牌生成余烬并移出循环",
+          "pass": true
+        },
+        {
+          "name": "多段伤害结算",
+          "pass": true
+        },
+        {
+          "name": "敌方中毒结算",
+          "pass": true
+        },
+        {
+          "name": "地图战斗/奖励闭环",
+          "pass": true
+        },
+        {
+          "name": "事件数据可选",
+          "pass": true
+        },
+        {
+          "name": "事件效果返回地图",
+          "pass": true
+        },
+        {
+          "name": "商店库存与删牌",
+          "pass": true
+        },
+        {
+          "name": "第一幕Boss转入幕间",
+          "pass": true
+        },
+        {
+          "name": "第二幕Boss可结算胜利",
+          "pass": true
+        },
+        {
+          "name": "存档读写",
+          "pass": true
+        },
+        {
+          "name": "v2局内存档可恢复",
+          "pass": true
+        },
+        {
+          "name": "v1局内存档迁移",
+          "pass": true
+        },
+        {
+          "name": "损坏存档安全回退",
+          "pass": true
+        }
+      ]
+    },
+    "geometry": {
+      "width": 1440,
+      "docWidth": 1440,
+      "docHeight": 900,
+      "images": [
+        {
+          "src": "assets/scenes/battle1-far.svg",
+          "ok": true
+        },
+        {
+          "src": "assets/scenes/battle1-middle.svg",
+          "ok": true
+        },
+        {
+          "src": "assets/scenes/battle1-near.svg",
+          "ok": true
+        },
+        {
+          "src": "assets/portraits/warden.svg",
+          "ok": true
+        },
+        {
+          "src": "assets/portraits/moth.svg",
+          "ok": true
+        },
+        {
+          "src": "assets/cards/guard.svg",
+          "ok": true
+        },
+        {
+          "src": "assets/cards/guard.svg",
+          "ok": true
+        },
+        {
+          "src": "assets/cards/guard.svg",
+          "ok": true
+        },
+        {
+          "src": "assets/cards/ember.svg",
+          "ok": true
+        },
+        {
+          "src": "assets/cards/ember.svg",
+          "ok": true
+        }
+      ],
+      "buttons": [
+        {
+          "label": "出牌 →",
+          "x": 1278,
+          "y": 700,
+          "right": 1414,
+          "bottom": 730,
+          "visible": true
+        },
+        {
+          "label": "燃掉选中牌 +1♨",
+          "x": 1278,
+          "y": 736,
+          "right": 1414,
+          "bottom": 766,
+          "visible": true
+        },
+        {
+          "label": "烬化 · 2♨",
+          "x": 1278,
+          "y": 772,
+          "right": 1414,
+          "bottom": 802,
+          "visible": true
+        },
+        {
+          "label": "绝式 · 6♨",
+          "x": 1278,
+          "y": 808,
+          "right": 1414,
+          "bottom": 838,
+          "visible": true
+        },
+        {
+          "label": "结束回合 ↵",
+          "x": 1278,
+          "y": 848,
+          "right": 1414,
+          "bottom": 878,
+          "visible": true
+        }
+      ],
+      "cards": [
+        {
+          "left": 317,
+          "right": 461,
+          "width": 144,
+          "bottom": 884,
+          "fullyVisible": true
+        },
+        {
+          "left": 471,
+          "right": 615,
+          "width": 144,
+          "bottom": 884,
+          "fullyVisible": true
+        },
+        {
+          "left": 625,
+          "right": 769,
+          "width": 144,
+          "bottom": 884,
+          "fullyVisible": true
+        },
+        {
+          "left": 779,
+          "right": 923,
+          "width": 145,
+          "bottom": 887,
+          "fullyVisible": true
+        },
+        {
+          "left": 927,
+          "right": 1083,
+          "width": 156,
+          "bottom": 910,
+          "fullyVisible": true
+        }
+      ],
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      }
+    },
+    "errors": [],
+    "external": [],
+    "vendor": {
+      "animation": "GSAP",
+      "particles": "tsParticles",
+      "audio": "tone",
+      "cards": 71,
+      "enemies": 19,
+      "relics": 28,
+      "events": 12
+    }
+  },
+  {
+    "file": "candidate.html",
+    "viewport": "phone",
+    "autotest": {
+      "version": "2.0.0",
+      "pass": true,
+      "checks": [
+        {
+          "name": "确定性地图",
+          "pass": true
+        },
+        {
+          "name": "双幕路线各12层",
+          "pass": true
+        },
+        {
+          "name": "首层可达",
+          "pass": true
+        },
+        {
+          "name": "内容下限",
+          "pass": true
+        },
+        {
+          "name": "角色初始牌组",
+          "pass": true
+        },
+        {
+          "name": "每张牌效果文案存在",
+          "pass": true,
+          "detail": []
+        },
+        {
+          "name": "卡牌效果均由规则原语覆盖",
+          "pass": true,
+          "detail": []
+        },
+        {
+          "name": "战斗抽5张牌",
+          "pass": true
+        },
+        {
+          "name": "燃牌生成余烬并移出循环",
+          "pass": true
+        },
+        {
+          "name": "多段伤害结算",
+          "pass": true
+        },
+        {
+          "name": "敌方中毒结算",
+          "pass": true
+        },
+        {
+          "name": "地图战斗/奖励闭环",
+          "pass": true
+        },
+        {
+          "name": "事件数据可选",
+          "pass": true
+        },
+        {
+          "name": "事件效果返回地图",
+          "pass": true
+        },
+        {
+          "name": "商店库存与删牌",
+          "pass": true
+        },
+        {
+          "name": "第一幕Boss转入幕间",
+          "pass": true
+        },
+        {
+          "name": "第二幕Boss可结算胜利",
+          "pass": true
+        },
+        {
+          "name": "存档读写",
+          "pass": true
+        },
+        {
+          "name": "v2局内存档可恢复",
+          "pass": true
+        },
+        {
+          "name": "v1局内存档迁移",
+          "pass": true
+        },
+        {
+          "name": "损坏存档安全回退",
+          "pass": true
+        }
+      ]
+    },
+    "geometry": {
+      "width": 844,
+      "docWidth": 844,
+      "docHeight": 390,
+      "images": [
+        {
+          "src": "assets/scenes/battle1-far.svg",
+          "ok": true
+        },
+        {
+          "src": "assets/scenes/battle1-middle.svg",
+          "ok": true
+        },
+        {
+          "src": "assets/scenes/battle1-near.svg",
+          "ok": true
+        },
+        {
+          "src": "assets/portraits/warden.svg",
+          "ok": true
+        },
+        {
+          "src": "assets/portraits/bandit.svg",
+          "ok": true
+        },
+        {
+          "src": "assets/cards/ember.svg",
+          "ok": true
+        },
+        {
+          "src": "assets/cards/guard.svg",
+          "ok": true
+        },
+        {
+          "src": "assets/cards/ember.svg",
+          "ok": true
+        },
+        {
+          "src": "assets/cards/guard.svg",
+          "ok": true
+        },
+        {
+          "src": "assets/cards/guard.svg",
+          "ok": true
+        }
+      ],
+      "buttons": [
+        {
+          "label": "出牌 →",
+          "x": 714,
+          "y": 235,
+          "right": 830,
+          "bottom": 261,
+          "visible": true
+        },
+        {
+          "label": "燃掉选中牌 +1♨",
+          "x": 714,
+          "y": 264,
+          "right": 830,
+          "bottom": 290,
+          "visible": true
+        },
+        {
+          "label": "烬化 · 2♨",
+          "x": 714,
+          "y": 293,
+          "right": 830,
+          "bottom": 319,
+          "visible": true
+        },
+        {
+          "label": "绝式 · 6♨",
+          "x": 714,
+          "y": 322,
+          "right": 830,
+          "bottom": 348,
+          "visible": true
+        },
+        {
+          "label": "结束回合 ↵",
+          "x": 714,
+          "y": 351,
+          "right": 830,
+          "bottom": 377,
+          "visible": true
+        }
+      ],
+      "cards": [
+        {
+          "left": 102,
+          "right": 212,
+          "width": 110,
+          "bottom": 378,
+          "fullyVisible": true
+        },
+        {
+          "left": 219,
+          "right": 329,
+          "width": 110,
+          "bottom": 378,
+          "fullyVisible": true
+        },
+        {
+          "left": 336,
+          "right": 446,
+          "width": 110,
+          "bottom": 378,
+          "fullyVisible": true
+        },
+        {
+          "left": 451,
+          "right": 565,
+          "width": 114,
+          "bottom": 399,
+          "fullyVisible": true
+        },
+        {
+          "left": 566,
+          "right": 684,
+          "width": 118,
+          "bottom": 401,
+          "fullyVisible": true
+        }
+      ],
+      "viewport": {
+        "width": 844,
+        "height": 390
+      }
+    },
+    "errors": [],
+    "external": [],
+    "vendor": {
+      "animation": "GSAP",
+      "particles": "tsParticles",
+      "audio": "tone",
+      "cards": 71,
+      "enemies": 19,
+      "relics": 28,
+      "events": 12
+    }
+  },
+  {
+    "file": "candidate.html",
+    "viewport": "compact-phone",
+    "geometry": {
+      "width": 667,
+      "docWidth": 667,
+      "docHeight": 375,
+      "images": [
+        {
+          "src": "assets/scenes/battle1-far.svg",
+          "ok": true
+        },
+        {
+          "src": "assets/scenes/battle1-middle.svg",
+          "ok": true
+        },
+        {
+          "src": "assets/scenes/battle1-near.svg",
+          "ok": true
+        },
+        {
+          "src": "assets/portraits/warden.svg",
+          "ok": true
+        },
+        {
+          "src": "assets/portraits/bandit.svg",
+          "ok": true
+        },
+        {
+          "src": "assets/cards/ember.svg",
+          "ok": true
+        },
+        {
+          "src": "assets/cards/guard.svg",
+          "ok": true
+        },
+        {
+          "src": "assets/cards/ember.svg",
+          "ok": true
+        },
+        {
+          "src": "assets/cards/guard.svg",
+          "ok": true
+        },
+        {
+          "src": "assets/cards/guard.svg",
+          "ok": true
+        }
+      ],
+      "buttons": [
+        {
+          "label": "出牌 →",
+          "x": 565,
+          "y": 231,
+          "right": 659,
+          "bottom": 254,
+          "visible": true
+        },
+        {
+          "label": "燃掉选中牌 +1♨",
+          "x": 565,
+          "y": 257,
+          "right": 659,
+          "bottom": 280,
+          "visible": true
+        },
+        {
+          "label": "烬化 · 2♨",
+          "x": 565,
+          "y": 283,
+          "right": 659,
+          "bottom": 306,
+          "visible": true
+        },
+        {
+          "label": "绝式 · 6♨",
+          "x": 565,
+          "y": 309,
+          "right": 659,
+          "bottom": 332,
+          "visible": true
+        },
+        {
+          "label": "结束回合 ↵",
+          "x": 565,
+          "y": 335,
+          "right": 659,
+          "bottom": 358,
+          "visible": true
+        }
+      ],
+      "cards": [
+        {
+          "left": 57,
+          "right": 141,
+          "width": 84,
+          "bottom": 363,
+          "fullyVisible": true
+        },
+        {
+          "left": 147,
+          "right": 231,
+          "width": 84,
+          "bottom": 363,
+          "fullyVisible": true
+        },
+        {
+          "left": 237,
+          "right": 321,
+          "width": 84,
+          "bottom": 363,
+          "fullyVisible": true
+        },
+        {
+          "left": 325,
+          "right": 413,
+          "width": 88,
+          "bottom": 384,
+          "fullyVisible": true
+        },
+        {
+          "left": 413,
+          "right": 505,
+          "width": 92,
+          "bottom": 385,
+          "fullyVisible": true
+        }
+      ],
+      "viewport": {
+        "width": 667,
+        "height": 375
+      }
+    }
+  },
+  {
+    "flow": "menu→map→battle→reward→event→shop→rest→death→restart",
+    "passed": true
+  },
+  {
+    "flow": "two-act boss clear",
+    "phase": "won",
+    "act": 2,
+    "floor": 11,
+    "steps": 345
+  },
+  {
+    "flow": "native vendor fallbacks",
+    "passed": true,
+    "backends": {
+      "animation": "native",
+      "particles": "canvas",
+      "audio": "native"
+    }
+  }
+]

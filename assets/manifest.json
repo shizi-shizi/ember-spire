@@ -1,0 +1,386 @@
+{
+  "version": "2.2.0",
+  "styleContract": "docs/style-contract.md",
+  "externalAssets": false,
+  "assets": [
+    {
+      "id": "cards.ember-lantern",
+      "path": "assets/cards/ember-lantern.svg",
+      "purpose": "archetype card illustration",
+      "version": "2.2.0",
+      "author": "Ember Spire project",
+      "license": "original-project-art",
+      "sha256": "2859e9c4dc8ecee5844104b3f8e8fe1cc4b45b2bde61b555eac761d88fd39e3b"
+    },
+    {
+      "id": "cards.ember-seal",
+      "path": "assets/cards/ember-seal.svg",
+      "purpose": "archetype card illustration",
+      "version": "2.2.0",
+      "author": "Ember Spire project",
+      "license": "original-project-art",
+      "sha256": "1f9ff74a2f9f225ec4759c79ca0aae44848edd2883a313843ff60603584a1298"
+    },
+    {
+      "id": "cards.ember",
+      "path": "assets/cards/ember.svg",
+      "purpose": "archetype card illustration",
+      "version": "2.2.0",
+      "author": "Ember Spire project",
+      "license": "original-project-art",
+      "sha256": "f093a0b1149618408ab1acbd42d3be0dc7befffd8fb5a31c627d9c64a1a4f0e0"
+    },
+    {
+      "id": "cards.guard-knot",
+      "path": "assets/cards/guard-knot.svg",
+      "purpose": "archetype card illustration",
+      "version": "2.2.0",
+      "author": "Ember Spire project",
+      "license": "original-project-art",
+      "sha256": "0084303a6fa510a90896f8a95915a1b53826150a78ca6e7e396c084946235be7"
+    },
+    {
+      "id": "cards.guard-mirror",
+      "path": "assets/cards/guard-mirror.svg",
+      "purpose": "archetype card illustration",
+      "version": "2.2.0",
+      "author": "Ember Spire project",
+      "license": "original-project-art",
+      "sha256": "27a8f79bd4cb52eaf5a4e90677714aa3f3424beade300b93067cfdd6aa6732b6"
+    },
+    {
+      "id": "cards.guard",
+      "path": "assets/cards/guard.svg",
+      "purpose": "archetype card illustration",
+      "version": "2.2.0",
+      "author": "Ember Spire project",
+      "license": "original-project-art",
+      "sha256": "e5c96e0f4443752d02c7375fe2d52b1459dac8f0bd85d44ebaf5129e7895d542"
+    },
+    {
+      "id": "cards.poison-lotus",
+      "path": "assets/cards/poison-lotus.svg",
+      "purpose": "archetype card illustration",
+      "version": "2.2.0",
+      "author": "Ember Spire project",
+      "license": "original-project-art",
+      "sha256": "0bce286c7e8a7accce485c7b5e47ee25e72f22e780e218643ab9f6a57ee0ef3d"
+    },
+    {
+      "id": "cards.poison-moth",
+      "path": "assets/cards/poison-moth.svg",
+      "purpose": "archetype card illustration",
+      "version": "2.2.0",
+      "author": "Ember Spire project",
+      "license": "original-project-art",
+      "sha256": "9e0f2c9c70dbe8e48c38c9b02e5dc77fa0eea39e0d44bdab2b32200fccec9f12"
+    },
+    {
+      "id": "cards.poison",
+      "path": "assets/cards/poison.svg",
+      "purpose": "archetype card illustration",
+      "version": "2.2.0",
+      "author": "Ember Spire project",
+      "license": "original-project-art",
+      "sha256": "3d7fd305690a4de28e2a15ba54f2937d725394afd2217535dba57c9c5d9fe18f"
+    },
+    {
+      "id": "icon",
+      "path": "assets/icon.svg",
+      "purpose": "application icon",
+      "version": "2.2.0",
+      "author": "Ember Spire project",
+      "license": "original-project-art",
+      "sha256": "2910afe5380557b185276a3ce6292b3640793ebfd092b0650c2582c43160b194"
+    },
+    {
+      "id": "portraits.archivist",
+      "path": "assets/portraits/archivist.svg",
+      "purpose": "character or enemy layered illustration",
+      "version": "2.2.0",
+      "author": "Ember Spire project",
+      "license": "original-project-art",
+      "sha256": "0e2e1ea63d45ca8174b627765ccfe29d748f9cf5f53b9698f222547aa9d523f2"
+    },
+    {
+      "id": "portraits.assassin",
+      "path": "assets/portraits/assassin.svg",
+      "purpose": "character or enemy layered illustration",
+      "version": "2.2.0",
+      "author": "Ember Spire project",
+      "license": "original-project-art",
+      "sha256": "d12b8d92bce123edb3a86d49748a2b99c972b8f044eea04b9dd9e7d3064f388c"
+    },
+    {
+      "id": "portraits.bandit",
+      "path": "assets/portraits/bandit.svg",
+      "purpose": "character or enemy layered illustration",
+      "version": "2.2.0",
+      "author": "Ember Spire project",
+      "license": "original-project-art",
+      "sha256": "a63a5311295396f158ff35f8e6e507d5327dcc690fb4fcfcb6414cd3e4981a71"
+    },
+    {
+      "id": "portraits.bellkeeper",
+      "path": "assets/portraits/bellkeeper.svg",
+      "purpose": "character or enemy layered illustration",
+      "version": "2.2.0",
+      "author": "Ember Spire project",
+      "license": "original-project-art",
+      "sha256": "9550b16aede49b796e83b5355c52ddacf073692d135d026d9d8573973df38927"
+    },
+    {
+      "id": "portraits.candle",
+      "path": "assets/portraits/candle.svg",
+      "purpose": "character or enemy layered illustration",
+      "version": "2.2.0",
+      "author": "Ember Spire project",
+      "license": "original-project-art",
+      "sha256": "0a4df62231ce78caa78a96fbe2c28dd1ea91fd260956a06ab4b6bc2f7662fc02"
+    },
+    {
+      "id": "portraits.censer",
+      "path": "assets/portraits/censer.svg",
+      "purpose": "character or enemy layered illustration",
+      "version": "2.2.0",
+      "author": "Ember Spire project",
+      "license": "original-project-art",
+      "sha256": "9ba22a4d46a4096a7807140b564f5bd06249c3b8e0ba7739840cebb877cbc90f"
+    },
+    {
+      "id": "portraits.empress",
+      "path": "assets/portraits/empress.svg",
+      "purpose": "character or enemy layered illustration",
+      "version": "2.2.0",
+      "author": "Ember Spire project",
+      "license": "original-project-art",
+      "sha256": "98844108038e391c5bc98f85d17bf25950cadda8f645c2f6227eda723fa3ce6a"
+    },
+    {
+      "id": "portraits.executioner",
+      "path": "assets/portraits/executioner.svg",
+      "purpose": "character or enemy layered illustration",
+      "version": "2.2.0",
+      "author": "Ember Spire project",
+      "license": "original-project-art",
+      "sha256": "133656d264694c618000e091f223026ac6bb038afcfb2d8de001c5755886cae7"
+    },
+    {
+      "id": "portraits.ferryman",
+      "path": "assets/portraits/ferryman.svg",
+      "purpose": "character or enemy layered illustration",
+      "version": "2.2.0",
+      "author": "Ember Spire project",
+      "license": "original-project-art",
+      "sha256": "e1dafbc50387f2076c7a0d442933814afbfe0bfca7eca2c829ed5620eaa83313"
+    },
+    {
+      "id": "portraits.herbalist",
+      "path": "assets/portraits/herbalist.svg",
+      "purpose": "character or enemy layered illustration",
+      "version": "2.2.0",
+      "author": "Ember Spire project",
+      "license": "original-project-art",
+      "sha256": "17b8be216314c4174d04556c9ff145349bfc8ec599b08dffca1f3a4142fd8aec"
+    },
+    {
+      "id": "portraits.kiln",
+      "path": "assets/portraits/kiln.svg",
+      "purpose": "character or enemy layered illustration",
+      "version": "2.2.0",
+      "author": "Ember Spire project",
+      "license": "original-project-art",
+      "sha256": "dd900d4ebb81900892e35050f0b4f4900db80f46d75c104ec23461f272050b55"
+    },
+    {
+      "id": "portraits.moth",
+      "path": "assets/portraits/moth.svg",
+      "purpose": "character or enemy layered illustration",
+      "version": "2.2.0",
+      "author": "Ember Spire project",
+      "license": "original-project-art",
+      "sha256": "03a9257ee9b70ac550668bb933a4687cc6e6a20e3c59651f9d96e6da6288870c"
+    },
+    {
+      "id": "portraits.porcelain",
+      "path": "assets/portraits/porcelain.svg",
+      "purpose": "character or enemy layered illustration",
+      "version": "2.2.0",
+      "author": "Ember Spire project",
+      "license": "original-project-art",
+      "sha256": "31ec3ec3f297b3cb8c7a095d1eb3c3f0146e8165065d07470c7b8f9cadd82111"
+    },
+    {
+      "id": "portraits.puppet",
+      "path": "assets/portraits/puppet.svg",
+      "purpose": "character or enemy layered illustration",
+      "version": "2.2.0",
+      "author": "Ember Spire project",
+      "license": "original-project-art",
+      "sha256": "808074432903ed0755743a24cef85a514f6addf487471ed4a78f942ecf61073c"
+    },
+    {
+      "id": "portraits.scribe",
+      "path": "assets/portraits/scribe.svg",
+      "purpose": "character or enemy layered illustration",
+      "version": "2.2.0",
+      "author": "Ember Spire project",
+      "license": "original-project-art",
+      "sha256": "a2e184f7d5dad1086d7a4e0cabeaa3c846bba0abf79c91130536239def4d73aa"
+    },
+    {
+      "id": "portraits.sentry",
+      "path": "assets/portraits/sentry.svg",
+      "purpose": "character or enemy layered illustration",
+      "version": "2.2.0",
+      "author": "Ember Spire project",
+      "license": "original-project-art",
+      "sha256": "e7609e081fd0e040f018c585d5b98a685acaa4d692d2bb639e9371eb4c759dec"
+    },
+    {
+      "id": "portraits.thornqueen",
+      "path": "assets/portraits/thornqueen.svg",
+      "purpose": "character or enemy layered illustration",
+      "version": "2.2.0",
+      "author": "Ember Spire project",
+      "license": "original-project-art",
+      "sha256": "58dfacacf9f7bdcef748ca97055c7d6dd0e6eb6561327d5d10b2a7cc766f1a9e"
+    },
+    {
+      "id": "portraits.warden",
+      "path": "assets/portraits/warden.svg",
+      "purpose": "character or enemy layered illustration",
+      "version": "2.2.0",
+      "author": "Ember Spire project",
+      "license": "original-project-art",
+      "sha256": "07f48e139bf6b0dbe9d0f292948658730ea6d01eaefd72e72b2d930aab355785"
+    },
+    {
+      "id": "portraits.widow",
+      "path": "assets/portraits/widow.svg",
+      "purpose": "character or enemy layered illustration",
+      "version": "2.2.0",
+      "author": "Ember Spire project",
+      "license": "original-project-art",
+      "sha256": "1d1d406f83fd91ba807efe4a54924a7bb48672426bc7244215e396b9b900f2d7"
+    },
+    {
+      "id": "portraits.wisp",
+      "path": "assets/portraits/wisp.svg",
+      "purpose": "character or enemy layered illustration",
+      "version": "2.2.0",
+      "author": "Ember Spire project",
+      "license": "original-project-art",
+      "sha256": "ac8569192e65b98ff8eb56258de90eb51778cd223ad9404a8e0b1b3b6ce1bda7"
+    },
+    {
+      "id": "portraits.wolf",
+      "path": "assets/portraits/wolf.svg",
+      "purpose": "character or enemy layered illustration",
+      "version": "2.2.0",
+      "author": "Ember Spire project",
+      "license": "original-project-art",
+      "sha256": "54d053e41717ea136c03694d7260793257102b7eef4e2f244e2b868b8790300b"
+    },
+    {
+      "id": "scenes.battle1-far",
+      "path": "assets/scenes/battle1-far.svg",
+      "purpose": "scene background or parallax layer",
+      "version": "2.2.0",
+      "author": "Ember Spire project",
+      "license": "original-project-art",
+      "sha256": "0b83bcb37ab6c9f4566167d18da5efc6f20d379bfbe18b36f45569f35ae42799"
+    },
+    {
+      "id": "scenes.battle1-middle",
+      "path": "assets/scenes/battle1-middle.svg",
+      "purpose": "scene background or parallax layer",
+      "version": "2.2.0",
+      "author": "Ember Spire project",
+      "license": "original-project-art",
+      "sha256": "15f24383a3ed75b6204d1637e605c8367e33c2db89d52e7555c04b46693f1aca"
+    },
+    {
+      "id": "scenes.battle1-near",
+      "path": "assets/scenes/battle1-near.svg",
+      "purpose": "scene background or parallax layer",
+      "version": "2.2.0",
+      "author": "Ember Spire project",
+      "license": "original-project-art",
+      "sha256": "5a788493120f4a09d8767299e8f04b9a7f83e7a9b6f89959fa0d96edfb323714"
+    },
+    {
+      "id": "scenes.battle1",
+      "path": "assets/scenes/battle1.svg",
+      "purpose": "scene background or parallax layer",
+      "version": "2.2.0",
+      "author": "Ember Spire project",
+      "license": "original-project-art",
+      "sha256": "e77decf3b8df56c2324107a57e46abb44218a91ce83833f7e3d15a7e947f8270"
+    },
+    {
+      "id": "scenes.battle2-far",
+      "path": "assets/scenes/battle2-far.svg",
+      "purpose": "scene background or parallax layer",
+      "version": "2.2.0",
+      "author": "Ember Spire project",
+      "license": "original-project-art",
+      "sha256": "aa70c64706b9b24da1012cd0d40a3a15de034b3ab58dd51c3df1389bed723e8f"
+    },
+    {
+      "id": "scenes.battle2-middle",
+      "path": "assets/scenes/battle2-middle.svg",
+      "purpose": "scene background or parallax layer",
+      "version": "2.2.0",
+      "author": "Ember Spire project",
+      "license": "original-project-art",
+      "sha256": "cc8a9513b2e328b53309121132d62cc3e6a3cb2c8de13865319bbfe3b681485f"
+    },
+    {
+      "id": "scenes.battle2-near",
+      "path": "assets/scenes/battle2-near.svg",
+      "purpose": "scene background or parallax layer",
+      "version": "2.2.0",
+      "author": "Ember Spire project",
+      "license": "original-project-art",
+      "sha256": "5a788493120f4a09d8767299e8f04b9a7f83e7a9b6f89959fa0d96edfb323714"
+    },
+    {
+      "id": "scenes.event",
+      "path": "assets/scenes/event.svg",
+      "purpose": "scene background or parallax layer",
+      "version": "2.2.0",
+      "author": "Ember Spire project",
+      "license": "original-project-art",
+      "sha256": "b227af7132d70bdcad7a7e1d45720d63dadaade54af5a37bbefd7e2bca0ec98b"
+    },
+    {
+      "id": "scenes.rest",
+      "path": "assets/scenes/rest.svg",
+      "purpose": "scene background or parallax layer",
+      "version": "2.2.0",
+      "author": "Ember Spire project",
+      "license": "original-project-art",
+      "sha256": "1728b278cd7fe829cf878a77416071beda464954f4c8b0a35efceca9afe711c4"
+    },
+    {
+      "id": "scenes.shop",
+      "path": "assets/scenes/shop.svg",
+      "purpose": "scene background or parallax layer",
+      "version": "2.2.0",
+      "author": "Ember Spire project",
+      "license": "original-project-art",
+      "sha256": "f9e25647c5fd03675153e0f7b0a8578ce7e3ad8b3cc5858f8a2e0976d2193745"
+    },
+    {
+      "id": "scenes.title",
+      "path": "assets/scenes/title.svg",
+      "purpose": "scene background or parallax layer",
+      "version": "2.2.0",
+      "author": "Ember Spire project",
+      "license": "original-project-art",
+      "sha256": "dabc0e095c5db6139d777220a886d13ba6943a6a64515c129a0e85b0eb9fda00"
+    }
+  ],
+  "assetCount": 42
+}

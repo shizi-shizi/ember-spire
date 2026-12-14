@@ -1,0 +1,4574 @@
+[
+  {
+    "size": "desktop",
+    "screen": "menu",
+    "file": "round3-before-desktop-menu.png",
+    "geometry": {
+      "width": 1440,
+      "height": 900,
+      "docWidth": 1440,
+      "docHeight": 900,
+      "screen": "menu scene",
+      "title": "烬塔\nEMBER SPIRE",
+      "buttons": [
+        {
+          "text": "玩法手札",
+          "width": 82,
+          "height": 40,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "♫ 声音开",
+          "width": 82,
+          "height": 40,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "点燃长夜 开始旅程 →",
+          "width": 220,
+          "height": 56,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "新的旅程",
+          "width": 86,
+          "height": 56,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "藏火阁 · 25 灰晶",
+          "width": 82,
+          "height": 35,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "制作与致谢",
+          "width": 50,
+          "height": 15,
+          "visible": true,
+          "clipped": false
+        }
+      ],
+      "cards": []
+    }
+  },
+  {
+    "size": "desktop",
+    "screen": "select",
+    "file": "round3-before-desktop-select.png",
+    "geometry": {
+      "width": 1440,
+      "height": 900,
+      "docWidth": 1440,
+      "docHeight": 900,
+      "screen": "selection scene",
+      "title": "沈烬",
+      "buttons": [
+        {
+          "text": "← 返回",
+          "width": 82,
+          "height": 44,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "沈烬",
+          "width": 64,
+          "height": 44,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "苏蘅 · 待解锁",
+          "width": 117,
+          "height": 44,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "执灯入塔 →",
+          "width": 220,
+          "height": 56,
+          "visible": true,
+          "clipped": false
+        }
+      ],
+      "cards": []
+    }
+  },
+  {
+    "size": "desktop",
+    "screen": "map",
+    "file": "round3-before-desktop-map.png",
+    "geometry": {
+      "width": 1440,
+      "height": 900,
+      "docWidth": 1440,
+      "docHeight": 900,
+      "screen": "map-screen scene act1",
+      "title": "灰烬渡口",
+      "buttons": [
+        {
+          "text": "烬塔",
+          "width": 52,
+          "height": 35,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "牌组 10",
+          "width": 59,
+          "height": 32,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "遗物 1",
+          "width": 53,
+          "height": 32,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "路线",
+          "width": 44,
+          "height": 32,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "♫ 开",
+          "width": 44,
+          "height": 32,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "暂停",
+          "width": 44,
+          "height": 32,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "☷ 塔主",
+          "width": 58,
+          "height": 58,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "♨ 歇脚",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "♨ 歇脚",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "♨ 歇脚",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "⚔ 战斗",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "? 奇遇",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "⚔ 战斗",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "? 奇遇",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "◈ 烬市",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "⚔ 战斗",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "⚔ 战斗",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "⚔ 战斗",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "✥ 精英",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "⚔ 战斗",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "⚔ 战斗",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "⚔ 战斗",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "? 奇遇",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "♨ 歇脚",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "⚔ 战斗",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "⚔ 战斗",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "⚔ 战斗",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "⚔ 战斗",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "⚔ 战斗",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "✥ 精英",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "⚔ 战斗",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "⚔ 战斗",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": true
+        },
+        {
+          "text": "♨ 歇脚",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": true
+        },
+        {
+          "text": "? 奇遇",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": true
+        },
+        {
+          "text": "⚔ 战斗",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": true
+        },
+        {
+          "text": "? 奇遇",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": true
+        },
+        {
+          "text": "▣ 遗珍",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": true
+        },
+        {
+          "text": "⚔ 战斗",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": true
+        },
+        {
+          "text": "⚔ 战斗",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": true
+        },
+        {
+          "text": "⚔ 战斗",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": true
+        }
+      ],
+      "cards": []
+    }
+  },
+  {
+    "size": "desktop",
+    "screen": "combat",
+    "file": "round3-before-desktop-combat.png",
+    "geometry": {
+      "width": 1440,
+      "height": 900,
+      "docWidth": 1440,
+      "docHeight": 900,
+      "screen": "combat scene act1",
+      "title": "",
+      "buttons": [
+        {
+          "text": "烬塔",
+          "width": 52,
+          "height": 35,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "牌组 10",
+          "width": 59,
+          "height": 32,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "遗物 1",
+          "width": 53,
+          "height": 32,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "路线",
+          "width": 44,
+          "height": 32,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "♫ 开",
+          "width": 44,
+          "height": 32,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "暂停",
+          "width": 44,
+          "height": 32,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "战报",
+          "width": 30,
+          "height": 25,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "抽 5 / 弃 0",
+          "width": 53,
+          "height": 25,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "出牌 →",
+          "width": 136,
+          "height": 30,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "燃掉选中牌 +1♨",
+          "width": 136,
+          "height": 30,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "烬化 · 2♨",
+          "width": 136,
+          "height": 30,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "绝式 · 6♨",
+          "width": 136,
+          "height": 30,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "结束回合 ↵",
+          "width": 136,
+          "height": 30,
+          "visible": true,
+          "clipped": false
+        }
+      ],
+      "cards": [
+        {
+          "width": 144,
+          "height": 189,
+          "clipped": false
+        },
+        {
+          "width": 144,
+          "height": 189,
+          "clipped": false
+        },
+        {
+          "width": 144,
+          "height": 189,
+          "clipped": false
+        },
+        {
+          "width": 151,
+          "height": 194,
+          "clipped": true
+        },
+        {
+          "width": 157,
+          "height": 199,
+          "clipped": true
+        }
+      ]
+    }
+  },
+  {
+    "size": "desktop",
+    "screen": "reward",
+    "file": "round3-before-desktop-reward.png",
+    "geometry": {
+      "width": 1440,
+      "height": 900,
+      "docWidth": 1440,
+      "docHeight": 900,
+      "screen": "reward-screen scene",
+      "title": "拾得一缕余温",
+      "buttons": [
+        {
+          "text": "烬塔",
+          "width": 52,
+          "height": 35,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "牌组 10",
+          "width": 59,
+          "height": 32,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "遗物 1",
+          "width": 53,
+          "height": 32,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "路线",
+          "width": 44,
+          "height": 32,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "♫ 开",
+          "width": 44,
+          "height": 32,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "暂停",
+          "width": 44,
+          "height": 32,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "收下这段记忆",
+          "width": 108,
+          "height": 36,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "收下这段记忆",
+          "width": 108,
+          "height": 36,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "收下这段记忆",
+          "width": 108,
+          "height": 36,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "跳过，继续前行 →",
+          "width": 136,
+          "height": 40,
+          "visible": true,
+          "clipped": false
+        }
+      ],
+      "cards": [
+        {
+          "width": 163,
+          "height": 144,
+          "clipped": false
+        },
+        {
+          "width": 163,
+          "height": 144,
+          "clipped": false
+        },
+        {
+          "width": 163,
+          "height": 144,
+          "clipped": false
+        }
+      ]
+    }
+  },
+  {
+    "size": "desktop",
+    "screen": "rest",
+    "file": "round3-before-desktop-rest.png",
+    "geometry": {
+      "width": 1440,
+      "height": 900,
+      "docWidth": 1440,
+      "docHeight": 900,
+      "screen": "node-screen scene ",
+      "title": "火旁小憩",
+      "buttons": [
+        {
+          "text": "烬塔",
+          "width": 52,
+          "height": 35,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "牌组 10",
+          "width": 59,
+          "height": 32,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "遗物 1",
+          "width": 53,
+          "height": 32,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "路线",
+          "width": 44,
+          "height": 32,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "♫ 开",
+          "width": 44,
+          "height": 32,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "暂停",
+          "width": 44,
+          "height": 32,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "歇息 · 回复 0 生命",
+          "width": 430,
+          "height": 57,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "淬炼 · 升级一张牌",
+          "width": 430,
+          "height": 57,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "继续旅程 →",
+          "width": 430,
+          "height": 44,
+          "visible": true,
+          "clipped": false
+        }
+      ],
+      "cards": []
+    }
+  },
+  {
+    "size": "desktop",
+    "screen": "event",
+    "file": "round3-before-desktop-event.png",
+    "geometry": {
+      "width": 1440,
+      "height": 900,
+      "docWidth": 1440,
+      "docHeight": 900,
+      "screen": "node-screen scene ",
+      "title": "借火的摆渡人",
+      "buttons": [
+        {
+          "text": "烬塔",
+          "width": 52,
+          "height": 35,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "牌组 10",
+          "width": 59,
+          "height": 32,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "遗物 1",
+          "width": 53,
+          "height": 32,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "路线",
+          "width": 44,
+          "height": 32,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "♫ 开",
+          "width": 44,
+          "height": 32,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "暂停",
+          "width": 44,
+          "height": 32,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "借这盏灯 失去7生命，获得随机遗物",
+          "width": 430,
+          "height": 83,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "替他续火 支付35金铢，回复16生命",
+          "width": 430,
+          "height": 83,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "谢过，继续前行 无事发生",
+          "width": 430,
+          "height": 83,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "继续旅程 →",
+          "width": 430,
+          "height": 44,
+          "visible": true,
+          "clipped": false
+        }
+      ],
+      "cards": []
+    }
+  },
+  {
+    "size": "desktop",
+    "screen": "shop",
+    "file": "round3-before-desktop-shop.png",
+    "geometry": {
+      "width": 1440,
+      "height": 900,
+      "docWidth": 1440,
+      "docHeight": 900,
+      "screen": "node-screen scene shop-screen",
+      "title": "长夜烬市",
+      "buttons": [
+        {
+          "text": "烬塔",
+          "width": 52,
+          "height": 35,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "牌组 10",
+          "width": 59,
+          "height": 32,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "遗物 1",
+          "width": 53,
+          "height": 32,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "路线",
+          "width": 44,
+          "height": 32,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "♫ 开",
+          "width": 44,
+          "height": 32,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "暂停",
+          "width": 44,
+          "height": 32,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "收下 · 45 金铢",
+          "width": 123,
+          "height": 44,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "收下 · 45 金铢",
+          "width": 123,
+          "height": 44,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "收下 · 45 金铢",
+          "width": 123,
+          "height": 44,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "◒ 琉璃面 攻击满生命敌人时，该次攻击伤害+5（",
+          "width": 209,
+          "height": 134,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "◆ 乌曜石 每回合第一次施加灼烧时，同时对该目标",
+          "width": 209,
+          "height": 134,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "忘却 · 移除一张牌 / 65金铢",
+          "width": 202,
+          "height": 44,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "继续旅程 →",
+          "width": 110,
+          "height": 44,
+          "visible": true,
+          "clipped": false
+        }
+      ],
+      "cards": []
+    }
+  },
+  {
+    "size": "desktop",
+    "screen": "chest",
+    "file": "round3-before-desktop-chest.png",
+    "geometry": {
+      "width": 1440,
+      "height": 900,
+      "docWidth": 1440,
+      "docHeight": 900,
+      "screen": "node-screen scene ",
+      "title": "无人认领的灯匣",
+      "buttons": [
+        {
+          "text": "烬塔",
+          "width": 52,
+          "height": 35,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "牌组 10",
+          "width": 59,
+          "height": 32,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "遗物 1",
+          "width": 53,
+          "height": 32,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "路线",
+          "width": 44,
+          "height": 32,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "♫ 开",
+          "width": 44,
+          "height": 32,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "暂停",
+          "width": 44,
+          "height": 32,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "开启灯匣 · 双响铃 / +25金铢",
+          "width": 430,
+          "height": 57,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "继续旅程 →",
+          "width": 430,
+          "height": 44,
+          "visible": true,
+          "clipped": false
+        }
+      ],
+      "cards": []
+    }
+  },
+  {
+    "size": "desktop",
+    "screen": "interlude",
+    "file": "round3-before-desktop-interlude.png",
+    "geometry": {
+      "width": 1440,
+      "height": 900,
+      "docWidth": 1440,
+      "docHeight": 900,
+      "screen": "result scene interlude",
+      "title": "灯火越过渡口，名字却留在岸边。",
+      "buttons": [
+        {
+          "text": "向第二幕 · 忘川天阙 →",
+          "width": 220,
+          "height": 56,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "查看牌组",
+          "width": 76,
+          "height": 40,
+          "visible": true,
+          "clipped": false
+        }
+      ],
+      "cards": []
+    }
+  },
+  {
+    "size": "desktop",
+    "screen": "lost",
+    "file": "round3-before-desktop-lost.png",
+    "geometry": {
+      "width": 1440,
+      "height": 900,
+      "docWidth": 1440,
+      "docHeight": 900,
+      "screen": "result scene",
+      "title": "你留下的火，会被记住。",
+      "buttons": [
+        {
+          "text": "再点一盏灯 →",
+          "width": 220,
+          "height": 56,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "藏火阁 · 解锁传承",
+          "width": 220,
+          "height": 44,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "回到主菜单",
+          "width": 90,
+          "height": 40,
+          "visible": true,
+          "clipped": false
+        }
+      ],
+      "cards": []
+    }
+  },
+  {
+    "size": "desktop",
+    "screen": "won",
+    "file": "round3-before-desktop-won.png",
+    "geometry": {
+      "width": 1440,
+      "height": 900,
+      "docWidth": 1440,
+      "docHeight": 900,
+      "screen": "result scene",
+      "title": "长夜，终于有了尽头。",
+      "buttons": [
+        {
+          "text": "再点一盏灯 →",
+          "width": 220,
+          "height": 56,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "藏火阁 · 解锁传承",
+          "width": 220,
+          "height": 44,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "回到主菜单",
+          "width": 90,
+          "height": 40,
+          "visible": true,
+          "clipped": false
+        }
+      ],
+      "cards": []
+    }
+  },
+  {
+    "size": "desktop",
+    "screen": "deck-modal",
+    "file": "round3-before-desktop-deck-modal.png",
+    "geometry": {
+      "width": 1440,
+      "height": 900,
+      "docWidth": 1440,
+      "docHeight": 900,
+      "screen": "combat scene act1",
+      "title": "",
+      "buttons": [
+        {
+          "text": "烬塔",
+          "width": 52,
+          "height": 35,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "牌组 10",
+          "width": 59,
+          "height": 32,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "遗物 1",
+          "width": 53,
+          "height": 32,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "路线",
+          "width": 44,
+          "height": 32,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "♫ 开",
+          "width": 44,
+          "height": 32,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "暂停",
+          "width": 44,
+          "height": 32,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "战报",
+          "width": 30,
+          "height": 25,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "抽 5 / 弃 0",
+          "width": 53,
+          "height": 25,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "出牌 →",
+          "width": 136,
+          "height": 30,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "燃掉选中牌 +1♨",
+          "width": 136,
+          "height": 30,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "烬化 · 2♨",
+          "width": 136,
+          "height": 30,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "绝式 · 6♨",
+          "width": 136,
+          "height": 30,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "结束回合 ↵",
+          "width": 136,
+          "height": 30,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "关闭 ×",
+          "width": 60,
+          "height": 40,
+          "visible": true,
+          "clipped": false
+        }
+      ],
+      "cards": [
+        {
+          "width": 144,
+          "height": 189,
+          "clipped": false
+        },
+        {
+          "width": 144,
+          "height": 189,
+          "clipped": false
+        },
+        {
+          "width": 144,
+          "height": 189,
+          "clipped": false
+        },
+        {
+          "width": 144,
+          "height": 189,
+          "clipped": false
+        },
+        {
+          "width": 144,
+          "height": 189,
+          "clipped": false
+        }
+      ]
+    }
+  },
+  {
+    "size": "desktop",
+    "screen": "help-modal",
+    "file": "round3-before-desktop-help-modal.png",
+    "geometry": {
+      "width": 1440,
+      "height": 900,
+      "docWidth": 1440,
+      "docHeight": 900,
+      "screen": "map-screen scene act1",
+      "title": "灰烬渡口",
+      "buttons": [
+        {
+          "text": "烬塔",
+          "width": 52,
+          "height": 35,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "牌组 10",
+          "width": 59,
+          "height": 32,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "遗物 1",
+          "width": 53,
+          "height": 32,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "路线",
+          "width": 44,
+          "height": 32,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "♫ 开",
+          "width": 44,
+          "height": 32,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "暂停",
+          "width": 44,
+          "height": 32,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "☷ 塔主",
+          "width": 58,
+          "height": 58,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "♨ 歇脚",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "♨ 歇脚",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "♨ 歇脚",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "⚔ 战斗",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "? 奇遇",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "⚔ 战斗",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "? 奇遇",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "◈ 烬市",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "⚔ 战斗",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "⚔ 战斗",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "⚔ 战斗",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "✥ 精英",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "⚔ 战斗",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "⚔ 战斗",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "⚔ 战斗",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "? 奇遇",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "♨ 歇脚",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "⚔ 战斗",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "⚔ 战斗",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "⚔ 战斗",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "⚔ 战斗",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "⚔ 战斗",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "✥ 精英",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "⚔ 战斗",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "⚔ 战斗",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": true
+        },
+        {
+          "text": "♨ 歇脚",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": true
+        },
+        {
+          "text": "? 奇遇",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": true
+        },
+        {
+          "text": "⚔ 战斗",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": true
+        },
+        {
+          "text": "? 奇遇",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": true
+        },
+        {
+          "text": "▣ 遗珍",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": true
+        },
+        {
+          "text": "⚔ 战斗",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": true
+        },
+        {
+          "text": "⚔ 战斗",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": true
+        },
+        {
+          "text": "⚔ 战斗",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": true
+        },
+        {
+          "text": "关闭 ×",
+          "width": 60,
+          "height": 40,
+          "visible": true,
+          "clipped": false
+        }
+      ],
+      "cards": []
+    }
+  },
+  {
+    "size": "phone-844x390",
+    "screen": "menu",
+    "file": "round3-before-phone-844x390-menu.png",
+    "geometry": {
+      "width": 844,
+      "height": 390,
+      "docWidth": 844,
+      "docHeight": 390,
+      "screen": "menu scene",
+      "title": "烬塔\nEMBER SPIRE",
+      "buttons": [
+        {
+          "text": "玩法手札",
+          "width": 82,
+          "height": 40,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "♫ 声音开",
+          "width": 82,
+          "height": 40,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "点燃长夜 开始旅程 →",
+          "width": 180,
+          "height": 44,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "新的旅程",
+          "width": 66,
+          "height": 41,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "藏火阁 · 25 灰晶",
+          "width": 82,
+          "height": 25,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "制作与致谢",
+          "width": 50,
+          "height": 15,
+          "visible": true,
+          "clipped": false
+        }
+      ],
+      "cards": []
+    }
+  },
+  {
+    "size": "phone-844x390",
+    "screen": "select",
+    "file": "round3-before-phone-844x390-select.png",
+    "geometry": {
+      "width": 844,
+      "height": 390,
+      "docWidth": 844,
+      "docHeight": 390,
+      "screen": "selection scene",
+      "title": "沈烬",
+      "buttons": [
+        {
+          "text": "← 返回",
+          "width": 61,
+          "height": 33,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "沈烬",
+          "width": 42,
+          "height": 30,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "苏蘅 · 待解锁",
+          "width": 80,
+          "height": 30,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "执灯入塔 →",
+          "width": 180,
+          "height": 44,
+          "visible": true,
+          "clipped": false
+        }
+      ],
+      "cards": []
+    }
+  },
+  {
+    "size": "phone-844x390",
+    "screen": "map",
+    "file": "round3-before-phone-844x390-map.png",
+    "geometry": {
+      "width": 844,
+      "height": 390,
+      "docWidth": 844,
+      "docHeight": 390,
+      "screen": "map-screen scene act1",
+      "title": "灰烬渡口",
+      "buttons": [
+        {
+          "text": "烬塔",
+          "width": 46,
+          "height": 30,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "牌组 10",
+          "width": 50,
+          "height": 29,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "遗物 1",
+          "width": 44,
+          "height": 29,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "路线",
+          "width": 36,
+          "height": 29,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "♫ 开",
+          "width": 36,
+          "height": 29,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "暂停",
+          "width": 36,
+          "height": 29,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "☷ 塔主",
+          "width": 58,
+          "height": 58,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "♨ 歇脚",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "♨ 歇脚",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "♨ 歇脚",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "⚔ 战斗",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "? 奇遇",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "⚔ 战斗",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "? 奇遇",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "◈ 烬市",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "⚔ 战斗",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "⚔ 战斗",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": true
+        },
+        {
+          "text": "⚔ 战斗",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": true
+        },
+        {
+          "text": "✥ 精英",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": true
+        },
+        {
+          "text": "⚔ 战斗",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": true
+        },
+        {
+          "text": "⚔ 战斗",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": true
+        },
+        {
+          "text": "⚔ 战斗",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": true
+        },
+        {
+          "text": "? 奇遇",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": true
+        },
+        {
+          "text": "♨ 歇脚",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": true
+        },
+        {
+          "text": "⚔ 战斗",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": true
+        },
+        {
+          "text": "⚔ 战斗",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": true
+        },
+        {
+          "text": "⚔ 战斗",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": true
+        },
+        {
+          "text": "⚔ 战斗",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": true
+        },
+        {
+          "text": "⚔ 战斗",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": true
+        },
+        {
+          "text": "✥ 精英",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": true
+        },
+        {
+          "text": "⚔ 战斗",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": true
+        },
+        {
+          "text": "⚔ 战斗",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": true
+        },
+        {
+          "text": "♨ 歇脚",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": true
+        },
+        {
+          "text": "? 奇遇",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": true
+        },
+        {
+          "text": "⚔ 战斗",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": true
+        },
+        {
+          "text": "? 奇遇",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": true
+        },
+        {
+          "text": "▣ 遗珍",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": true
+        },
+        {
+          "text": "⚔ 战斗",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": true
+        },
+        {
+          "text": "⚔ 战斗",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": true
+        },
+        {
+          "text": "⚔ 战斗",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": true
+        }
+      ],
+      "cards": []
+    }
+  },
+  {
+    "size": "phone-844x390",
+    "screen": "combat",
+    "file": "round3-before-phone-844x390-combat.png",
+    "geometry": {
+      "width": 844,
+      "height": 390,
+      "docWidth": 844,
+      "docHeight": 390,
+      "screen": "combat scene act1",
+      "title": "",
+      "buttons": [
+        {
+          "text": "烬塔",
+          "width": 46,
+          "height": 30,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "牌组 10",
+          "width": 50,
+          "height": 29,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "遗物 1",
+          "width": 44,
+          "height": 29,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "路线",
+          "width": 36,
+          "height": 29,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "♫ 开",
+          "width": 36,
+          "height": 29,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "暂停",
+          "width": 36,
+          "height": 29,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "战报",
+          "width": 30,
+          "height": 25,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "抽 5 / 弃 0",
+          "width": 40,
+          "height": 18,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "出牌 →",
+          "width": 116,
+          "height": 26,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "燃掉选中牌 +1♨",
+          "width": 116,
+          "height": 26,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "烬化 · 2♨",
+          "width": 116,
+          "height": 26,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "绝式 · 6♨",
+          "width": 116,
+          "height": 26,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "结束回合 ↵",
+          "width": 116,
+          "height": 26,
+          "visible": true,
+          "clipped": false
+        }
+      ],
+      "cards": [
+        {
+          "width": 110,
+          "height": 143,
+          "clipped": false
+        },
+        {
+          "width": 110,
+          "height": 143,
+          "clipped": false
+        },
+        {
+          "width": 110,
+          "height": 143,
+          "clipped": false
+        },
+        {
+          "width": 114,
+          "height": 146,
+          "clipped": true
+        },
+        {
+          "width": 119,
+          "height": 150,
+          "clipped": true
+        }
+      ]
+    }
+  },
+  {
+    "size": "phone-844x390",
+    "screen": "reward",
+    "file": "round3-before-phone-844x390-reward.png",
+    "geometry": {
+      "width": 844,
+      "height": 390,
+      "docWidth": 844,
+      "docHeight": 390,
+      "screen": "reward-screen scene",
+      "title": "拾得一缕余温",
+      "buttons": [
+        {
+          "text": "烬塔",
+          "width": 46,
+          "height": 30,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "牌组 10",
+          "width": 50,
+          "height": 29,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "遗物 1",
+          "width": 44,
+          "height": 29,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "路线",
+          "width": 36,
+          "height": 29,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "♫ 开",
+          "width": 36,
+          "height": 29,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "暂停",
+          "width": 36,
+          "height": 29,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "收下这段记忆",
+          "width": 80,
+          "height": 29,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "收下这段记忆",
+          "width": 80,
+          "height": 29,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "收下这段记忆",
+          "width": 80,
+          "height": 29,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "跳过，继续前行 →",
+          "width": 95,
+          "height": 27,
+          "visible": true,
+          "clipped": false
+        }
+      ],
+      "cards": [
+        {
+          "width": 133,
+          "height": 110,
+          "clipped": false
+        },
+        {
+          "width": 133,
+          "height": 110,
+          "clipped": false
+        },
+        {
+          "width": 133,
+          "height": 110,
+          "clipped": false
+        }
+      ]
+    }
+  },
+  {
+    "size": "phone-844x390",
+    "screen": "rest",
+    "file": "round3-before-phone-844x390-rest.png",
+    "geometry": {
+      "width": 844,
+      "height": 390,
+      "docWidth": 844,
+      "docHeight": 390,
+      "screen": "node-screen scene ",
+      "title": "火旁小憩",
+      "buttons": [
+        {
+          "text": "烬塔",
+          "width": 46,
+          "height": 30,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "牌组 10",
+          "width": 50,
+          "height": 29,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "遗物 1",
+          "width": 44,
+          "height": 29,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "路线",
+          "width": 36,
+          "height": 29,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "♫ 开",
+          "width": 36,
+          "height": 29,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "暂停",
+          "width": 36,
+          "height": 29,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "歇息 · 回复 0 生命",
+          "width": 380,
+          "height": 38,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "淬炼 · 升级一张牌",
+          "width": 380,
+          "height": 38,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "继续旅程 →",
+          "width": 380,
+          "height": 33,
+          "visible": true,
+          "clipped": false
+        }
+      ],
+      "cards": []
+    }
+  },
+  {
+    "size": "phone-844x390",
+    "screen": "event",
+    "file": "round3-before-phone-844x390-event.png",
+    "geometry": {
+      "width": 844,
+      "height": 390,
+      "docWidth": 844,
+      "docHeight": 390,
+      "screen": "node-screen scene ",
+      "title": "借火的摆渡人",
+      "buttons": [
+        {
+          "text": "烬塔",
+          "width": 46,
+          "height": 30,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "牌组 10",
+          "width": 50,
+          "height": 29,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "遗物 1",
+          "width": 44,
+          "height": 29,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "路线",
+          "width": 36,
+          "height": 29,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "♫ 开",
+          "width": 36,
+          "height": 29,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "暂停",
+          "width": 36,
+          "height": 29,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "借这盏灯 失去7生命，获得随机遗物",
+          "width": 380,
+          "height": 60,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "替他续火 支付35金铢，回复16生命",
+          "width": 380,
+          "height": 60,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "谢过，继续前行 无事发生",
+          "width": 380,
+          "height": 60,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "继续旅程 →",
+          "width": 380,
+          "height": 33,
+          "visible": true,
+          "clipped": true
+        }
+      ],
+      "cards": []
+    }
+  },
+  {
+    "size": "phone-844x390",
+    "screen": "shop",
+    "file": "round3-before-phone-844x390-shop.png",
+    "geometry": {
+      "width": 844,
+      "height": 390,
+      "docWidth": 844,
+      "docHeight": 390,
+      "screen": "node-screen scene shop-screen",
+      "title": "长夜烬市",
+      "buttons": [
+        {
+          "text": "烬塔",
+          "width": 46,
+          "height": 30,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "牌组 10",
+          "width": 50,
+          "height": 29,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "遗物 1",
+          "width": 44,
+          "height": 29,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "路线",
+          "width": 36,
+          "height": 29,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "♫ 开",
+          "width": 36,
+          "height": 29,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "暂停",
+          "width": 36,
+          "height": 29,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "收下 · 45 金铢",
+          "width": 123,
+          "height": 44,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "收下 · 45 金铢",
+          "width": 123,
+          "height": 44,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "收下 · 45 金铢",
+          "width": 123,
+          "height": 44,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "◒ 琉璃面 攻击满生命敌人时，该次攻击伤害+5（",
+          "width": 211,
+          "height": 102,
+          "visible": true,
+          "clipped": true
+        },
+        {
+          "text": "◆ 乌曜石 每回合第一次施加灼烧时，同时对该目标",
+          "width": 211,
+          "height": 102,
+          "visible": true,
+          "clipped": true
+        },
+        {
+          "text": "忘却 · 移除一张牌 / 65金铢",
+          "width": 136,
+          "height": 33,
+          "visible": true,
+          "clipped": true
+        },
+        {
+          "text": "继续旅程 →",
+          "width": 71,
+          "height": 33,
+          "visible": true,
+          "clipped": true
+        }
+      ],
+      "cards": []
+    }
+  },
+  {
+    "size": "phone-844x390",
+    "screen": "chest",
+    "file": "round3-before-phone-844x390-chest.png",
+    "geometry": {
+      "width": 844,
+      "height": 390,
+      "docWidth": 844,
+      "docHeight": 390,
+      "screen": "node-screen scene ",
+      "title": "无人认领的灯匣",
+      "buttons": [
+        {
+          "text": "烬塔",
+          "width": 46,
+          "height": 30,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "牌组 10",
+          "width": 50,
+          "height": 29,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "遗物 1",
+          "width": 44,
+          "height": 29,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "路线",
+          "width": 36,
+          "height": 29,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "♫ 开",
+          "width": 36,
+          "height": 29,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "暂停",
+          "width": 36,
+          "height": 29,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "开启灯匣 · 双响铃 / +25金铢",
+          "width": 380,
+          "height": 38,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "继续旅程 →",
+          "width": 380,
+          "height": 33,
+          "visible": true,
+          "clipped": false
+        }
+      ],
+      "cards": []
+    }
+  },
+  {
+    "size": "phone-844x390",
+    "screen": "interlude",
+    "file": "round3-before-phone-844x390-interlude.png",
+    "geometry": {
+      "width": 844,
+      "height": 390,
+      "docWidth": 844,
+      "docHeight": 390,
+      "screen": "result scene interlude",
+      "title": "灯火越过渡口，名字却留在岸边。",
+      "buttons": [
+        {
+          "text": "向第二幕 · 忘川天阙 →",
+          "width": 180,
+          "height": 44,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "查看牌组",
+          "width": 48,
+          "height": 23,
+          "visible": true,
+          "clipped": false
+        }
+      ],
+      "cards": []
+    }
+  },
+  {
+    "size": "phone-844x390",
+    "screen": "lost",
+    "file": "round3-before-phone-844x390-lost.png",
+    "geometry": {
+      "width": 844,
+      "height": 390,
+      "docWidth": 844,
+      "docHeight": 390,
+      "screen": "result scene",
+      "title": "你留下的火，会被记住。",
+      "buttons": [
+        {
+          "text": "再点一盏灯 →",
+          "width": 180,
+          "height": 44,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "藏火阁 · 解锁传承",
+          "width": 220,
+          "height": 34,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "回到主菜单",
+          "width": 58,
+          "height": 23,
+          "visible": true,
+          "clipped": false
+        }
+      ],
+      "cards": []
+    }
+  },
+  {
+    "size": "phone-844x390",
+    "screen": "won",
+    "file": "round3-before-phone-844x390-won.png",
+    "geometry": {
+      "width": 844,
+      "height": 390,
+      "docWidth": 844,
+      "docHeight": 390,
+      "screen": "result scene",
+      "title": "长夜，终于有了尽头。",
+      "buttons": [
+        {
+          "text": "再点一盏灯 →",
+          "width": 180,
+          "height": 44,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "藏火阁 · 解锁传承",
+          "width": 220,
+          "height": 34,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "回到主菜单",
+          "width": 58,
+          "height": 23,
+          "visible": true,
+          "clipped": false
+        }
+      ],
+      "cards": []
+    }
+  },
+  {
+    "size": "phone-844x390",
+    "screen": "deck-modal",
+    "file": "round3-before-phone-844x390-deck-modal.png",
+    "geometry": {
+      "width": 844,
+      "height": 390,
+      "docWidth": 844,
+      "docHeight": 390,
+      "screen": "combat scene act1",
+      "title": "",
+      "buttons": [
+        {
+          "text": "烬塔",
+          "width": 46,
+          "height": 30,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "牌组 10",
+          "width": 50,
+          "height": 29,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "遗物 1",
+          "width": 44,
+          "height": 29,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "路线",
+          "width": 36,
+          "height": 29,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "♫ 开",
+          "width": 36,
+          "height": 29,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "暂停",
+          "width": 36,
+          "height": 29,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "战报",
+          "width": 30,
+          "height": 25,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "抽 5 / 弃 0",
+          "width": 40,
+          "height": 18,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "出牌 →",
+          "width": 116,
+          "height": 26,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "燃掉选中牌 +1♨",
+          "width": 116,
+          "height": 26,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "烬化 · 2♨",
+          "width": 116,
+          "height": 26,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "绝式 · 6♨",
+          "width": 116,
+          "height": 26,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "结束回合 ↵",
+          "width": 116,
+          "height": 26,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "关闭 ×",
+          "width": 60,
+          "height": 40,
+          "visible": true,
+          "clipped": false
+        }
+      ],
+      "cards": [
+        {
+          "width": 110,
+          "height": 143,
+          "clipped": false
+        },
+        {
+          "width": 110,
+          "height": 143,
+          "clipped": false
+        },
+        {
+          "width": 110,
+          "height": 143,
+          "clipped": false
+        },
+        {
+          "width": 110,
+          "height": 143,
+          "clipped": false
+        },
+        {
+          "width": 110,
+          "height": 143,
+          "clipped": false
+        }
+      ]
+    }
+  },
+  {
+    "size": "phone-844x390",
+    "screen": "help-modal",
+    "file": "round3-before-phone-844x390-help-modal.png",
+    "geometry": {
+      "width": 844,
+      "height": 390,
+      "docWidth": 844,
+      "docHeight": 390,
+      "screen": "map-screen scene act1",
+      "title": "灰烬渡口",
+      "buttons": [
+        {
+          "text": "烬塔",
+          "width": 46,
+          "height": 30,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "牌组 10",
+          "width": 50,
+          "height": 29,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "遗物 1",
+          "width": 44,
+          "height": 29,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "路线",
+          "width": 36,
+          "height": 29,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "♫ 开",
+          "width": 36,
+          "height": 29,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "暂停",
+          "width": 36,
+          "height": 29,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "☷ 塔主",
+          "width": 58,
+          "height": 58,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "♨ 歇脚",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "♨ 歇脚",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "♨ 歇脚",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "⚔ 战斗",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "? 奇遇",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "⚔ 战斗",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "? 奇遇",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "◈ 烬市",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "⚔ 战斗",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "⚔ 战斗",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": true
+        },
+        {
+          "text": "⚔ 战斗",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": true
+        },
+        {
+          "text": "✥ 精英",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": true
+        },
+        {
+          "text": "⚔ 战斗",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": true
+        },
+        {
+          "text": "⚔ 战斗",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": true
+        },
+        {
+          "text": "⚔ 战斗",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": true
+        },
+        {
+          "text": "? 奇遇",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": true
+        },
+        {
+          "text": "♨ 歇脚",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": true
+        },
+        {
+          "text": "⚔ 战斗",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": true
+        },
+        {
+          "text": "⚔ 战斗",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": true
+        },
+        {
+          "text": "⚔ 战斗",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": true
+        },
+        {
+          "text": "⚔ 战斗",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": true
+        },
+        {
+          "text": "⚔ 战斗",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": true
+        },
+        {
+          "text": "✥ 精英",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": true
+        },
+        {
+          "text": "⚔ 战斗",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": true
+        },
+        {
+          "text": "⚔ 战斗",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": true
+        },
+        {
+          "text": "♨ 歇脚",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": true
+        },
+        {
+          "text": "? 奇遇",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": true
+        },
+        {
+          "text": "⚔ 战斗",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": true
+        },
+        {
+          "text": "? 奇遇",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": true
+        },
+        {
+          "text": "▣ 遗珍",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": true
+        },
+        {
+          "text": "⚔ 战斗",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": true
+        },
+        {
+          "text": "⚔ 战斗",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": true
+        },
+        {
+          "text": "⚔ 战斗",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": true
+        },
+        {
+          "text": "关闭 ×",
+          "width": 60,
+          "height": 40,
+          "visible": true,
+          "clipped": false
+        }
+      ],
+      "cards": []
+    }
+  },
+  {
+    "size": "phone-667x375",
+    "screen": "menu",
+    "file": "round3-before-phone-667x375-menu.png",
+    "geometry": {
+      "width": 667,
+      "height": 375,
+      "docWidth": 667,
+      "docHeight": 375,
+      "screen": "menu scene",
+      "title": "烬塔\nEMBER SPIRE",
+      "buttons": [
+        {
+          "text": "玩法手札",
+          "width": 82,
+          "height": 40,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "♫ 声音开",
+          "width": 82,
+          "height": 40,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "点燃长夜 开始旅程 →",
+          "width": 180,
+          "height": 44,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "新的旅程",
+          "width": 66,
+          "height": 41,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "藏火阁 · 25 灰晶",
+          "width": 82,
+          "height": 25,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "制作与致谢",
+          "width": 50,
+          "height": 15,
+          "visible": true,
+          "clipped": false
+        }
+      ],
+      "cards": []
+    }
+  },
+  {
+    "size": "phone-667x375",
+    "screen": "select",
+    "file": "round3-before-phone-667x375-select.png",
+    "geometry": {
+      "width": 667,
+      "height": 375,
+      "docWidth": 667,
+      "docHeight": 375,
+      "screen": "selection scene",
+      "title": "沈烬",
+      "buttons": [
+        {
+          "text": "← 返回",
+          "width": 61,
+          "height": 33,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "沈烬",
+          "width": 42,
+          "height": 30,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "苏蘅 · 待解锁",
+          "width": 80,
+          "height": 30,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "执灯入塔 →",
+          "width": 180,
+          "height": 44,
+          "visible": true,
+          "clipped": false
+        }
+      ],
+      "cards": []
+    }
+  },
+  {
+    "size": "phone-667x375",
+    "screen": "map",
+    "file": "round3-before-phone-667x375-map.png",
+    "geometry": {
+      "width": 667,
+      "height": 375,
+      "docWidth": 667,
+      "docHeight": 375,
+      "screen": "map-screen scene act1",
+      "title": "灰烬渡口",
+      "buttons": [
+        {
+          "text": "烬塔",
+          "width": 46,
+          "height": 30,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "牌组 10",
+          "width": 45,
+          "height": 25,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "遗物 1",
+          "width": 40,
+          "height": 25,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "路线",
+          "width": 32,
+          "height": 25,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "♫ 开",
+          "width": 32,
+          "height": 25,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "暂停",
+          "width": 32,
+          "height": 25,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "☷ 塔主",
+          "width": 58,
+          "height": 58,
+          "visible": true,
+          "clipped": true
+        },
+        {
+          "text": "♨ 歇脚",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": true
+        },
+        {
+          "text": "♨ 歇脚",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": true
+        },
+        {
+          "text": "♨ 歇脚",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": true
+        },
+        {
+          "text": "⚔ 战斗",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": true
+        },
+        {
+          "text": "? 奇遇",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": true
+        },
+        {
+          "text": "⚔ 战斗",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": true
+        },
+        {
+          "text": "? 奇遇",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": true
+        },
+        {
+          "text": "◈ 烬市",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": true
+        },
+        {
+          "text": "⚔ 战斗",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": true
+        },
+        {
+          "text": "⚔ 战斗",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": true
+        },
+        {
+          "text": "⚔ 战斗",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": true
+        },
+        {
+          "text": "✥ 精英",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": true
+        },
+        {
+          "text": "⚔ 战斗",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": true
+        },
+        {
+          "text": "⚔ 战斗",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": true
+        },
+        {
+          "text": "⚔ 战斗",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": true
+        },
+        {
+          "text": "? 奇遇",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": true
+        },
+        {
+          "text": "♨ 歇脚",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": true
+        },
+        {
+          "text": "⚔ 战斗",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": true
+        },
+        {
+          "text": "⚔ 战斗",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": true
+        },
+        {
+          "text": "⚔ 战斗",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": true
+        },
+        {
+          "text": "⚔ 战斗",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": true
+        },
+        {
+          "text": "⚔ 战斗",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "✥ 精英",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "⚔ 战斗",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "⚔ 战斗",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "♨ 歇脚",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "? 奇遇",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "⚔ 战斗",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "? 奇遇",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "▣ 遗珍",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "⚔ 战斗",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "⚔ 战斗",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "⚔ 战斗",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": false
+        }
+      ],
+      "cards": []
+    }
+  },
+  {
+    "size": "phone-667x375",
+    "screen": "combat",
+    "file": "round3-before-phone-667x375-combat.png",
+    "geometry": {
+      "width": 667,
+      "height": 375,
+      "docWidth": 667,
+      "docHeight": 375,
+      "screen": "combat scene act1",
+      "title": "",
+      "buttons": [
+        {
+          "text": "烬塔",
+          "width": 46,
+          "height": 30,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "牌组 10",
+          "width": 45,
+          "height": 25,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "遗物 1",
+          "width": 40,
+          "height": 25,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "路线",
+          "width": 32,
+          "height": 25,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "♫ 开",
+          "width": 32,
+          "height": 25,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "暂停",
+          "width": 32,
+          "height": 25,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "战报",
+          "width": 26,
+          "height": 21,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "抽 5 / 弃 0",
+          "width": 31,
+          "height": 17,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "出牌 →",
+          "width": 94,
+          "height": 23,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "燃掉选中牌 +1♨",
+          "width": 94,
+          "height": 23,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "烬化 · 2♨",
+          "width": 94,
+          "height": 23,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "绝式 · 6♨",
+          "width": 94,
+          "height": 23,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "结束回合 ↵",
+          "width": 94,
+          "height": 23,
+          "visible": true,
+          "clipped": false
+        }
+      ],
+      "cards": [
+        {
+          "width": 84,
+          "height": 138,
+          "clipped": false
+        },
+        {
+          "width": 84,
+          "height": 138,
+          "clipped": false
+        },
+        {
+          "width": 84,
+          "height": 138,
+          "clipped": false
+        },
+        {
+          "width": 87,
+          "height": 140,
+          "clipped": true
+        },
+        {
+          "width": 92,
+          "height": 143,
+          "clipped": true
+        }
+      ]
+    }
+  },
+  {
+    "size": "phone-667x375",
+    "screen": "reward",
+    "file": "round3-before-phone-667x375-reward.png",
+    "geometry": {
+      "width": 667,
+      "height": 375,
+      "docWidth": 667,
+      "docHeight": 375,
+      "screen": "reward-screen scene",
+      "title": "拾得一缕余温",
+      "buttons": [
+        {
+          "text": "烬塔",
+          "width": 46,
+          "height": 30,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "牌组 10",
+          "width": 45,
+          "height": 25,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "遗物 1",
+          "width": 40,
+          "height": 25,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "路线",
+          "width": 32,
+          "height": 25,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "♫ 开",
+          "width": 32,
+          "height": 25,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "暂停",
+          "width": 32,
+          "height": 25,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "收下这段记忆",
+          "width": 80,
+          "height": 29,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "收下这段记忆",
+          "width": 80,
+          "height": 29,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "收下这段记忆",
+          "width": 80,
+          "height": 29,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "跳过，继续前行 →",
+          "width": 95,
+          "height": 27,
+          "visible": true,
+          "clipped": false
+        }
+      ],
+      "cards": [
+        {
+          "width": 133,
+          "height": 110,
+          "clipped": false
+        },
+        {
+          "width": 133,
+          "height": 110,
+          "clipped": false
+        },
+        {
+          "width": 133,
+          "height": 110,
+          "clipped": false
+        }
+      ]
+    }
+  },
+  {
+    "size": "phone-667x375",
+    "screen": "rest",
+    "file": "round3-before-phone-667x375-rest.png",
+    "geometry": {
+      "width": 667,
+      "height": 375,
+      "docWidth": 667,
+      "docHeight": 375,
+      "screen": "node-screen scene ",
+      "title": "火旁小憩",
+      "buttons": [
+        {
+          "text": "烬塔",
+          "width": 46,
+          "height": 30,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "牌组 10",
+          "width": 45,
+          "height": 25,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "遗物 1",
+          "width": 40,
+          "height": 25,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "路线",
+          "width": 32,
+          "height": 25,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "♫ 开",
+          "width": 32,
+          "height": 25,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "暂停",
+          "width": 32,
+          "height": 25,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "歇息 · 回复 0 生命",
+          "width": 300,
+          "height": 38,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "淬炼 · 升级一张牌",
+          "width": 300,
+          "height": 38,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "继续旅程 →",
+          "width": 300,
+          "height": 33,
+          "visible": true,
+          "clipped": false
+        }
+      ],
+      "cards": []
+    }
+  },
+  {
+    "size": "phone-667x375",
+    "screen": "event",
+    "file": "round3-before-phone-667x375-event.png",
+    "geometry": {
+      "width": 667,
+      "height": 375,
+      "docWidth": 667,
+      "docHeight": 375,
+      "screen": "node-screen scene ",
+      "title": "借火的摆渡人",
+      "buttons": [
+        {
+          "text": "烬塔",
+          "width": 46,
+          "height": 30,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "牌组 10",
+          "width": 45,
+          "height": 25,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "遗物 1",
+          "width": 40,
+          "height": 25,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "路线",
+          "width": 32,
+          "height": 25,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "♫ 开",
+          "width": 32,
+          "height": 25,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "暂停",
+          "width": 32,
+          "height": 25,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "借这盏灯 失去7生命，获得随机遗物",
+          "width": 300,
+          "height": 60,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "替他续火 支付35金铢，回复16生命",
+          "width": 300,
+          "height": 60,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "谢过，继续前行 无事发生",
+          "width": 300,
+          "height": 60,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "继续旅程 →",
+          "width": 300,
+          "height": 33,
+          "visible": true,
+          "clipped": true
+        }
+      ],
+      "cards": []
+    }
+  },
+  {
+    "size": "phone-667x375",
+    "screen": "shop",
+    "file": "round3-before-phone-667x375-shop.png",
+    "geometry": {
+      "width": 667,
+      "height": 375,
+      "docWidth": 667,
+      "docHeight": 375,
+      "screen": "node-screen scene shop-screen",
+      "title": "长夜烬市",
+      "buttons": [
+        {
+          "text": "烬塔",
+          "width": 46,
+          "height": 30,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "牌组 10",
+          "width": 45,
+          "height": 25,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "遗物 1",
+          "width": 40,
+          "height": 25,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "路线",
+          "width": 32,
+          "height": 25,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "♫ 开",
+          "width": 32,
+          "height": 25,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "暂停",
+          "width": 32,
+          "height": 25,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "收下 · 45 金铢",
+          "width": 123,
+          "height": 44,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "收下 · 45 金铢",
+          "width": 123,
+          "height": 44,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "收下 · 45 金铢",
+          "width": 123,
+          "height": 44,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "◒ 琉璃面 攻击满生命敌人时，该次攻击伤害+5（",
+          "width": 211,
+          "height": 98,
+          "visible": true,
+          "clipped": true
+        },
+        {
+          "text": "◆ 乌曜石 每回合第一次施加灼烧时，同时对该目标",
+          "width": 211,
+          "height": 98,
+          "visible": true,
+          "clipped": true
+        },
+        {
+          "text": "忘却 · 移除一张牌 / 65金铢",
+          "width": 136,
+          "height": 33,
+          "visible": true,
+          "clipped": true
+        },
+        {
+          "text": "继续旅程 →",
+          "width": 71,
+          "height": 33,
+          "visible": true,
+          "clipped": true
+        }
+      ],
+      "cards": []
+    }
+  },
+  {
+    "size": "phone-667x375",
+    "screen": "chest",
+    "file": "round3-before-phone-667x375-chest.png",
+    "geometry": {
+      "width": 667,
+      "height": 375,
+      "docWidth": 667,
+      "docHeight": 375,
+      "screen": "node-screen scene ",
+      "title": "无人认领的灯匣",
+      "buttons": [
+        {
+          "text": "烬塔",
+          "width": 46,
+          "height": 30,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "牌组 10",
+          "width": 45,
+          "height": 25,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "遗物 1",
+          "width": 40,
+          "height": 25,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "路线",
+          "width": 32,
+          "height": 25,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "♫ 开",
+          "width": 32,
+          "height": 25,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "暂停",
+          "width": 32,
+          "height": 25,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "开启灯匣 · 双响铃 / +25金铢",
+          "width": 300,
+          "height": 38,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "继续旅程 →",
+          "width": 300,
+          "height": 33,
+          "visible": true,
+          "clipped": false
+        }
+      ],
+      "cards": []
+    }
+  },
+  {
+    "size": "phone-667x375",
+    "screen": "interlude",
+    "file": "round3-before-phone-667x375-interlude.png",
+    "geometry": {
+      "width": 667,
+      "height": 375,
+      "docWidth": 667,
+      "docHeight": 375,
+      "screen": "result scene interlude",
+      "title": "灯火越过渡口，名字却留在岸边。",
+      "buttons": [
+        {
+          "text": "向第二幕 · 忘川天阙 →",
+          "width": 180,
+          "height": 44,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "查看牌组",
+          "width": 48,
+          "height": 23,
+          "visible": true,
+          "clipped": false
+        }
+      ],
+      "cards": []
+    }
+  },
+  {
+    "size": "phone-667x375",
+    "screen": "lost",
+    "file": "round3-before-phone-667x375-lost.png",
+    "geometry": {
+      "width": 667,
+      "height": 375,
+      "docWidth": 667,
+      "docHeight": 375,
+      "screen": "result scene",
+      "title": "你留下的火，会被记住。",
+      "buttons": [
+        {
+          "text": "再点一盏灯 →",
+          "width": 180,
+          "height": 44,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "藏火阁 · 解锁传承",
+          "width": 220,
+          "height": 34,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "回到主菜单",
+          "width": 58,
+          "height": 23,
+          "visible": true,
+          "clipped": false
+        }
+      ],
+      "cards": []
+    }
+  },
+  {
+    "size": "phone-667x375",
+    "screen": "won",
+    "file": "round3-before-phone-667x375-won.png",
+    "geometry": {
+      "width": 667,
+      "height": 375,
+      "docWidth": 667,
+      "docHeight": 375,
+      "screen": "result scene",
+      "title": "长夜，终于有了尽头。",
+      "buttons": [
+        {
+          "text": "再点一盏灯 →",
+          "width": 180,
+          "height": 44,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "藏火阁 · 解锁传承",
+          "width": 220,
+          "height": 34,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "回到主菜单",
+          "width": 58,
+          "height": 23,
+          "visible": true,
+          "clipped": false
+        }
+      ],
+      "cards": []
+    }
+  },
+  {
+    "size": "phone-667x375",
+    "screen": "deck-modal",
+    "file": "round3-before-phone-667x375-deck-modal.png",
+    "geometry": {
+      "width": 667,
+      "height": 375,
+      "docWidth": 667,
+      "docHeight": 375,
+      "screen": "combat scene act1",
+      "title": "",
+      "buttons": [
+        {
+          "text": "烬塔",
+          "width": 46,
+          "height": 30,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "牌组 10",
+          "width": 45,
+          "height": 25,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "遗物 1",
+          "width": 40,
+          "height": 25,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "路线",
+          "width": 32,
+          "height": 25,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "♫ 开",
+          "width": 32,
+          "height": 25,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "暂停",
+          "width": 32,
+          "height": 25,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "战报",
+          "width": 26,
+          "height": 21,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "抽 5 / 弃 0",
+          "width": 31,
+          "height": 17,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "出牌 →",
+          "width": 94,
+          "height": 23,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "燃掉选中牌 +1♨",
+          "width": 94,
+          "height": 23,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "烬化 · 2♨",
+          "width": 94,
+          "height": 23,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "绝式 · 6♨",
+          "width": 94,
+          "height": 23,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "结束回合 ↵",
+          "width": 94,
+          "height": 23,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "关闭 ×",
+          "width": 60,
+          "height": 40,
+          "visible": true,
+          "clipped": false
+        }
+      ],
+      "cards": [
+        {
+          "width": 84,
+          "height": 138,
+          "clipped": false
+        },
+        {
+          "width": 84,
+          "height": 138,
+          "clipped": false
+        },
+        {
+          "width": 84,
+          "height": 138,
+          "clipped": false
+        },
+        {
+          "width": 84,
+          "height": 138,
+          "clipped": false
+        },
+        {
+          "width": 84,
+          "height": 138,
+          "clipped": false
+        }
+      ]
+    }
+  },
+  {
+    "size": "phone-667x375",
+    "screen": "help-modal",
+    "file": "round3-before-phone-667x375-help-modal.png",
+    "geometry": {
+      "width": 667,
+      "height": 375,
+      "docWidth": 667,
+      "docHeight": 375,
+      "screen": "map-screen scene act1",
+      "title": "灰烬渡口",
+      "buttons": [
+        {
+          "text": "烬塔",
+          "width": 46,
+          "height": 30,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "牌组 10",
+          "width": 45,
+          "height": 25,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "遗物 1",
+          "width": 40,
+          "height": 25,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "路线",
+          "width": 32,
+          "height": 25,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "♫ 开",
+          "width": 32,
+          "height": 25,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "暂停",
+          "width": 32,
+          "height": 25,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "☷ 塔主",
+          "width": 58,
+          "height": 58,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "♨ 歇脚",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "♨ 歇脚",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "♨ 歇脚",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "⚔ 战斗",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "? 奇遇",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "⚔ 战斗",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "? 奇遇",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "◈ 烬市",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "⚔ 战斗",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "text": "⚔ 战斗",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": true
+        },
+        {
+          "text": "⚔ 战斗",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": true
+        },
+        {
+          "text": "✥ 精英",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": true
+        },
+        {
+          "text": "⚔ 战斗",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": true
+        },
+        {
+          "text": "⚔ 战斗",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": true
+        },
+        {
+          "text": "⚔ 战斗",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": true
+        },
+        {
+          "text": "? 奇遇",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": true
+        },
+        {
+          "text": "♨ 歇脚",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": true
+        },
+        {
+          "text": "⚔ 战斗",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": true
+        },
+        {
+          "text": "⚔ 战斗",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": true
+        },
+        {
+          "text": "⚔ 战斗",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": true
+        },
+        {
+          "text": "⚔ 战斗",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": true
+        },
+        {
+          "text": "⚔ 战斗",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": true
+        },
+        {
+          "text": "✥ 精英",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": true
+        },
+        {
+          "text": "⚔ 战斗",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": true
+        },
+        {
+          "text": "⚔ 战斗",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": true
+        },
+        {
+          "text": "♨ 歇脚",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": true
+        },
+        {
+          "text": "? 奇遇",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": true
+        },
+        {
+          "text": "⚔ 战斗",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": true
+        },
+        {
+          "text": "? 奇遇",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": true
+        },
+        {
+          "text": "▣ 遗珍",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": true
+        },
+        {
+          "text": "⚔ 战斗",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": true
+        },
+        {
+          "text": "⚔ 战斗",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": true
+        },
+        {
+          "text": "⚔ 战斗",
+          "width": 45,
+          "height": 45,
+          "visible": true,
+          "clipped": true
+        },
+        {
+          "text": "关闭 ×",
+          "width": 60,
+          "height": 40,
+          "visible": true,
+          "clipped": false
+        }
+      ],
+      "cards": []
+    }
+  }
+]

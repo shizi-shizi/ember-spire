@@ -1,0 +1,91 @@
+(function(E){
+ 'use strict';
+ E.draw=(r,n)=>{const b=r.battle;for(let i=0;i<n;i++){if(b.hand.length>=10)break;if(!b.draw.length){b.draw=E.shuffle(r,b.discard);b.discard=[];}if(!b.draw.length)break;b.hand.push(b.draw.pop());}};
+ E.block=(r,n)=>{r.battle.block+=Math.max(0,Math.floor(n+(r.battle.status.dex||0)));};
+ E.checkBattle=r=>{if(r.hp<=0){r.phase='lost';return true;}if(r.battle.enemies.every(e=>e.hp<=0)){r.stats.battles++;E.rewards(r);return true;}return false;};
+ const live=b=>b.enemies.filter(e=>e.hp>0);
+ const pickTarget=(r)=>{const a=live(r.battle);return a.length?E.pick(r,a):null;};
+ const countKill=(r,e)=>{if(!e._countedDead&&e.hp<=0){e._countedDead=true;r.stats.kills++;E.trigger(r,'kill',{enemy:e});}};
+ E.loseHp=(r,n,cause)=>{let taken=Math.min(r.hp,Math.max(0,n));if(taken>=r.hp&&E.has(r,'lastpage')&&!r.lastpageUsed){r.lastpageUsed=true;taken=Math.max(0,r.hp-1);if(r.battle)r.battle.block+=12;}r.hp=Math.max(0,r.hp-taken);if(r.hp<=0)r.deathCause=cause||'余火耗尽';return taken;};
+ E.applyStatus=(r,entity,key,n)=>{
+  const b=r.battle;if(!entity||n<=0)return 0;let amount=n;
+  if(entity===b.enemies.find(e=>e.uid===entity.uid)){
+   if(key==='poison'&&E.has(r,'jadejar')&&!b.jadejarUsed){amount++;b.jadejarUsed=true;}
+   if(key==='poison'&&!b.poisonAppliedThisTurn){b.poisonAppliedThisTurn=true;if(r.char==='herbalist'){E.draw(r,1);E.block(r,2);}}
+   if(key==='burn'&&E.has(r,'obsidian')&&!b.burnAppliedThisTurn){b.burnAppliedThisTurn=true;entity.status.weak=(entity.status.weak||0)+1;}
+  }
+  entity.status[key]=(entity.status[key]||0)+amount;return amount;
+ };
+ E.hitEnemy=(r,e,n,attack)=>{
+  if(!e||e.hp<=0)return 0;const b=r.battle;let dmg=attack?Math.max(0,n+(b.status.strength||0)):Math.max(0,n);
+  if(attack&&E.has(r,'glassmask')&&e.hp>=e.maxHp)dmg+=5;
+  if(attack){if(b.status.weak>0)dmg=Math.floor(dmg*.75);if(e.status.vulnerable>0)dmg=Math.floor(dmg*1.5);}
+  const taken=Math.min(e.hp,Math.max(0,dmg-e.block));e.block=Math.max(0,e.block-dmg);e.hp-=taken;r.stats.damage+=taken;b.fx.push({target:e.uid,n:taken,type:'damage'});
+  if(attack&&e.status.thorns>0)E.hurt(r,e.status.thorns,false,{name:e.name+' · 反伤'});countKill(r,e);return taken;
+ };
+ E.hurt=(r,n,attack,source)=>{
+  const b=r.battle;if(!b)return 0;let dmg=attack?E.damageNumber(n,source||{},b.status):Math.max(0,n);
+  if(attack&&E.has(r,'mirrorplate')&&!b.mirrorplateUsed){dmg=Math.max(0,dmg-2);b.mirrorplateUsed=true;}
+  let taken=Math.max(0,dmg-b.block);b.block=Math.max(0,b.block-dmg);
+  taken=E.loseHp(r,taken,source&&source.name||'敌人攻击');
+  b.fx.push({target:'hero',n:taken,type:'damage'});return taken;
+ };
+ E.startBattle=(r,ids)=>{
+  r.phase='battle';r.battle={enemies:ids.map((id,i)=>E.makeEnemy(r,id,i)),hand:[],draw:E.shuffle(r,r.deck.map(E.clone)),discard:[],exhaust:[],energy:3,ember:0,block:0,status:{},turn:0,powers:{},burnsThisTurn:0,burnsTotal:0,played:0,empower:false,log:[],fx:[],poisonAppliedThisTurn:false,jadejarUsed:false,burnAppliedThisTurn:false,mirrorplateUsed:false,firstSkill:false,previousBurns:0};
+  E.trigger(r,'start');E.playerTurn(r);
+ };
+ E.playerTurn=r=>{
+  const b=r.battle;b.turn++;r.stats.turns++;const keep=(b.status.retain||0)+(E.has(r,'wardknot')?4:0);b.block=Math.min(b.block,keep);b.energy=3;b.burnsThisTurn=0;b.played=0;b.attacksThisTurn=0;b.empower=false;b.firstSkill=false;b.poisonAppliedThisTurn=false;b.burnAppliedThisTurn=false;b.mirrorplateUsed=false;
+  for(const s of ['poison','burn'])if(b.status[s]>0){E.loseHp(r,b.status[s],E.statusNames[s]);b.status[s]--;}
+  if(b.status.regen>0){r.hp=Math.min(r.maxHp,r.hp+b.status.regen);b.status.regen--;}
+  if(b.status.ritual)b.status.strength=(b.status.strength||0)+b.status.ritual;
+  b.ember=Math.min(12,b.ember+(b.powers.emberturn||0));
+  if(b.powers.venom)live(b).forEach(e=>E.applyStatus(r,e,'poison',b.powers.venom));
+  if(r.hp<=0){r.phase='lost';return;}
+  E.trigger(r,'turn');
+  
+  E.draw(r,5+(b.powers.drawturn||0));b.previousBurns=0;if(!b.hand.length&&!b.draw.length&&!b.discard.length){b.ember=Math.min(12,b.ember+1);E.log(r,'牌尽续燃：获得1余烬。');}
+  live(b).forEach(e=>e.intent=E.intent(e));E.checkBattle(r);
+ };
+ E.burnCard=(r,uid)=>{if(r.phase!=='battle')return false;const b=r.battle,i=b.hand.findIndex(c=>c.uid===uid);if(i<0)return false;const c=b.hand.splice(i,1)[0];b.exhaust.push(c);b.ember=Math.min(12,b.ember+1);r.stats.burns++;b.burnsTotal++;b.burnsThisTurn++;
+  if(r.char==='warden'&&b.burnsThisTurn===1)E.block(r,3);if(b.powers.burnstrike){const e=pickTarget(r);if(e)E.hitEnemy(r,e,b.powers.burnstrike,false);}if(b.powers.afterglow&&b.burnsThisTurn===1)E.draw(r,b.powers.afterglow);
+  b.fx.push({target:'hero',n:'+1 余烬',type:'ember'});E.trigger(r,'burn',{card:c});E.log(r,'燃掉 '+E.cards[c.id].name+'，获得1余烬');E.checkBattle(r);return true;};
+ E.playCard=(r,uid,target)=>{
+  if(r.phase!=='battle')return false;const b=r.battle,i=b.hand.findIndex(c=>c.uid===uid);if(i<0)return false;const card=b.hand[i],c=E.getCard(card),enemy=b.enemies.find(e=>e.uid===target&&e.hp>0);if(c.cost>b.energy||E.needsTarget(card)&&!enemy)return false;
+  const amp=b.empower&&b.ember>=2?2:1;if(amp===2)b.ember-=2;b.empower=false;b.energy-=c.cost;b.hand.splice(i,1);b.fx=[];b.played++;
+  const targets=eff=>eff.all?live(b):(enemy?[enemy]:[]);
+  for(const eff of c.effects){const n=eff.n,ts=targets(eff);switch(eff.kind){
+   case'damage':for(const e of ts){for(let hit=0;hit<(eff.hits||1);hit++){E.hitEnemy(r,e,n*amp,true);if(b.powers.toxicstrike)E.applyStatus(r,e,'poison',b.powers.toxicstrike);if(e.hp<=0)break;}}break;
+   case'damageEmber':ts.forEach(e=>E.hitEnemy(r,e,(n+b.ember*(eff.factor||1))*amp,true));break;
+   case'damagePoison':ts.forEach(e=>E.hitEnemy(r,e,(n+(e.status.poison||0))*amp,true));break;
+   case'damageBlock':ts.forEach(e=>E.hitEnemy(r,e,b.block*n*amp,true));break;
+   case'block':E.block(r,n*amp);break;
+   case'blockPerBurn':E.block(r,b.burnsTotal*n*amp);break;
+   case'blockPerPoison':E.block(r,live(b).reduce((sum,e)=>sum+(e.status.poison||0),0)*n*amp);break;
+   case'poisonDouble':ts.forEach(e=>{e.status.poison=(e.status.poison||0)*n;});break;
+   case'poison':case'burn':case'weak':case'vulnerable':ts.forEach(e=>E.applyStatus(r,e,eff.kind,n*((eff.kind==='poison'||eff.kind==='burn')?amp:1)));break;
+   case'draw':E.draw(r,n);break;case'energy':b.energy+=n;break;case'ember':b.ember=Math.min(12,b.ember+n);break;case'heal':r.hp=Math.min(r.maxHp,r.hp+n);break;case'selfhurt':E.loseHp(r,n,'记忆代价');break;
+   case'venom':b.powers.venom=(b.powers.venom||0)+n;break;case'emberturn':b.powers.emberturn=(b.powers.emberturn||0)+n;break;case'drawturn':b.powers.drawturn=(b.powers.drawturn||0)+n;break;case'burnstrike':b.powers.burnstrike=(b.powers.burnstrike||0)+n;break;case'afterglow':b.powers.afterglow=(b.powers.afterglow||0)+n;break;case'ritual':b.status.ritual=(b.status.ritual||0)+n;break;case'toxicstrike':b.powers.toxicstrike=(b.powers.toxicstrike||0)+n;break;case'comboshield':b.powers.comboshield=(b.powers.comboshield||0)+n;break;case'retaliate':b.powers.retaliate=(b.powers.retaliate||0)+n;break;case'retain':b.status.retain=Math.max(b.status.retain||0,n);break;case'cleanse':{let left=n;for(const s of ['weak','vulnerable','poison','burn'])if(left>0&&(b.status[s]||0)>0){b.status[s]=0;left--;}break;}
+   default:b.status[eff.kind]=(b.status[eff.kind]||0)+n;
+  }}
+  (c.type==='能力'?b.exhaust:b.discard).push(card);if(c.type==='攻击')b.attacksThisTurn++;if(c.type==='攻击'&&b.powers.comboshield&&b.attacksThisTurn%3===0)E.block(r,b.powers.comboshield);E.trigger(r,'play',{card:c});E.log(r,'打出 '+c.name+(amp===2?' · 烬化':''));E.checkBattle(r);return true;
+ };
+ E.ultimate=r=>{const b=r.battle;if(r.phase!=='battle'||b.ember<6)return false;b.ember-=6;b.fx=[];if(r.char==='herbalist'){live(b).forEach(e=>{E.applyStatus(r,e,'poison',8);E.applyStatus(r,e,'weak',2);});E.block(r,16);E.log(r,'百草归墟');}else{live(b).forEach(e=>E.hitEnemy(r,e,24,true));E.block(r,12);E.log(r,'万灯归烬');}E.trigger(r,'ultimate');E.checkBattle(r);return true;};
+ E.endTurn=r=>{
+  if(r.phase!=='battle')return;const b=r.battle,handWasEmpty=b.hand.length===0;if(!handWasEmpty)b.discard.push(...b.hand);b.hand=[];if(handWasEmpty&&E.has(r,'hollowflute'))E.block(r,6);
+  const oldWeak=b.status.weak||0,oldVuln=b.status.vulnerable||0;b.status.weak=Math.max(0,oldWeak-1);
+  for(const e of b.enemies.slice()){if(e.hp<=0)continue;e.block=0;for(const s of ['poison','burn'])if(e.status[s]>0){const before=e.hp;e.hp=Math.max(0,e.hp-e.status[s]);r.stats.damage+=before-e.hp;e.status[s]--;if(e.hp<=0)countKill(r,e);}
+   if(e.hp<=0)continue;const x=e.intent||{kind:'guard',n:0};E.log(r,e.name+'：'+E.intentText(e,r));
+   if(x.kind==='attack'){const charged=e.status.chargedDamage||0;for(let i=0;i<(x.hits||1);i++){E.hurt(r,E.enemyAttack(r,e,x.n+charged),true,Object.assign({name:e.name},e.status));if(b.status.thorns)E.hitEnemy(r,e,b.status.thorns,false);if(e.hp<=0||r.hp<=0)break;}e.status.chargedDamage=0;}
+   else if(x.kind==='guard')e.block+=x.n;
+   else if(x.kind==='charge')e.status.chargedDamage=(e.status.chargedDamage||0)+x.n;
+   else if(x.kind==='buff')e.status.strength=(e.status.strength||0)+x.n;
+   else if(x.kind==='debuff')b.status[x.status]=(b.status[x.status]||0)+x.n;
+   else if(x.kind==='junk'){for(let i=0;i<x.n;i++)b.discard.push(E.card(r,'debris'));}
+   else if(x.kind==='summon'){for(let i=0;i<x.n&&b.enemies.length<5;i++){const child=E.makeEnemy(r,x.id||'wisp',b.enemies.length);child.intent=E.intent(child);b.enemies.push(child);}}
+   for(const s of ['weak','vulnerable'])e.status[s]=Math.max(0,(e.status[s]||0)-1);e.step++;if(r.hp<=0)break;
+  }
+  b.status.vulnerable=Math.max(0,(b.status.vulnerable||0)-(oldVuln>0?1:0));if(b.powers.retaliate&&b.block>0)live(b).forEach(e=>E.hitEnemy(r,e,b.powers.retaliate,false));
+  E.checkBattle(r);if(r.phase==='battle'){b.previousBurns=b.burnsThisTurn;E.playerTurn(r);}
+ };
+})(window.ES);

@@ -1,0 +1,302 @@
+[
+  {
+    "file": "index.html",
+    "size": "desktop",
+    "test": {
+      "version": "1.0",
+      "pass": true,
+      "checks": [
+        {
+          "name": "确定性地图",
+          "pass": true
+        },
+        {
+          "name": "可达第一层",
+          "pass": true
+        },
+        {
+          "name": "战斗抽5张牌",
+          "pass": true
+        },
+        {
+          "name": "燃牌移除且余烬增加",
+          "pass": true
+        },
+        {
+          "name": "燃牌从循环移除",
+          "pass": true
+        },
+        {
+          "name": "中毒结算",
+          "pass": true
+        },
+        {
+          "name": "攻击可结算",
+          "pass": true
+        },
+        {
+          "name": "所有卡牌有升级",
+          "pass": true
+        },
+        {
+          "name": "存档读写",
+          "pass": true
+        }
+      ]
+    },
+    "geometry": {
+      "width": 1440,
+      "scroll": 1440,
+      "buttons": [
+        {
+          "text": "出牌 →",
+          "y": 729.5
+        },
+        {
+          "text": "燃掉选中牌 +1♨",
+          "y": 765.5
+        },
+        {
+          "text": "烬化 · 2♨",
+          "y": 801.5
+        },
+        {
+          "text": "绝式 · 6♨",
+          "y": 837.5
+        },
+        {
+          "text": "结束回合 ↵",
+          "y": 877.5
+        }
+      ],
+      "broken": [],
+      "cards": 5
+    },
+    "errors": []
+  },
+  {
+    "file": "index.html",
+    "size": "phone",
+    "test": {
+      "version": "1.0",
+      "pass": true,
+      "checks": [
+        {
+          "name": "确定性地图",
+          "pass": true
+        },
+        {
+          "name": "可达第一层",
+          "pass": true
+        },
+        {
+          "name": "战斗抽5张牌",
+          "pass": true
+        },
+        {
+          "name": "燃牌移除且余烬增加",
+          "pass": true
+        },
+        {
+          "name": "燃牌从循环移除",
+          "pass": true
+        },
+        {
+          "name": "中毒结算",
+          "pass": true
+        },
+        {
+          "name": "攻击可结算",
+          "pass": true
+        },
+        {
+          "name": "所有卡牌有升级",
+          "pass": true
+        },
+        {
+          "name": "存档读写",
+          "pass": true
+        }
+      ]
+    },
+    "geometry": {
+      "width": 844,
+      "scroll": 844,
+      "buttons": [
+        {
+          "text": "出牌 →",
+          "y": 269
+        },
+        {
+          "text": "燃掉选中牌 +1♨",
+          "y": 296
+        },
+        {
+          "text": "烬化 · 2♨",
+          "y": 323
+        },
+        {
+          "text": "绝式 · 6♨",
+          "y": 350
+        },
+        {
+          "text": "结束回合 ↵",
+          "y": 377
+        }
+      ],
+      "broken": [],
+      "cards": 5
+    },
+    "errors": []
+  },
+  {
+    "file": "dist/ember-spire-single.html",
+    "size": "desktop",
+    "test": {
+      "version": "1.0",
+      "pass": true,
+      "checks": [
+        {
+          "name": "确定性地图",
+          "pass": true
+        },
+        {
+          "name": "可达第一层",
+          "pass": true
+        },
+        {
+          "name": "战斗抽5张牌",
+          "pass": true
+        },
+        {
+          "name": "燃牌移除且余烬增加",
+          "pass": true
+        },
+        {
+          "name": "燃牌从循环移除",
+          "pass": true
+        },
+        {
+          "name": "中毒结算",
+          "pass": true
+        },
+        {
+          "name": "攻击可结算",
+          "pass": true
+        },
+        {
+          "name": "所有卡牌有升级",
+          "pass": true
+        },
+        {
+          "name": "存档读写",
+          "pass": true
+        }
+      ]
+    },
+    "geometry": {
+      "width": 1440,
+      "scroll": 1440,
+      "buttons": [
+        {
+          "text": "出牌 →",
+          "y": 729.5
+        },
+        {
+          "text": "燃掉选中牌 +1♨",
+          "y": 765.5
+        },
+        {
+          "text": "烬化 · 2♨",
+          "y": 801.5
+        },
+        {
+          "text": "绝式 · 6♨",
+          "y": 837.5
+        },
+        {
+          "text": "结束回合 ↵",
+          "y": 877.5
+        }
+      ],
+      "broken": [],
+      "cards": 5
+    },
+    "errors": []
+  },
+  {
+    "file": "dist/ember-spire-single.html",
+    "size": "phone",
+    "test": {
+      "version": "1.0",
+      "pass": true,
+      "checks": [
+        {
+          "name": "确定性地图",
+          "pass": true
+        },
+        {
+          "name": "可达第一层",
+          "pass": true
+        },
+        {
+          "name": "战斗抽5张牌",
+          "pass": true
+        },
+        {
+          "name": "燃牌移除且余烬增加",
+          "pass": true
+        },
+        {
+          "name": "燃牌从循环移除",
+          "pass": true
+        },
+        {
+          "name": "中毒结算",
+          "pass": true
+        },
+        {
+          "name": "攻击可结算",
+          "pass": true
+        },
+        {
+          "name": "所有卡牌有升级",
+          "pass": true
+        },
+        {
+          "name": "存档读写",
+          "pass": true
+        }
+      ]
+    },
+    "geometry": {
+      "width": 844,
+      "scroll": 844,
+      "buttons": [
+        {
+          "text": "出牌 →",
+          "y": 269
+        },
+        {
+          "text": "燃掉选中牌 +1♨",
+          "y": 296
+        },
+        {
+          "text": "烬化 · 2♨",
+          "y": 323
+        },
+        {
+          "text": "绝式 · 6♨",
+          "y": 350
+        },
+        {
+          "text": "结束回合 ↵",
+          "y": 377
+        }
+      ],
+      "broken": [],
+      "cards": 5
+    },
+    "errors": []
+  }
+]

@@ -1,0 +1,19 @@
+(function () {
+  'use strict';
+  const E = window.ES = { VERSION: '2.2.0', SAVE_VERSION: 2, ACT_ROWS: 12 };
+  E.balance={hp:[1,1.5],attack:[1,1.3],bossHp:1.5,bossAttack:1.28};
+  E.clamp = (v, a, b) => Math.max(a, Math.min(b, v));
+  E.rand = r => { r.rng = (Math.imul(r.rng, 1664525) + 1013904223) >>> 0; return r.rng / 4294967296; };
+  E.pick = (r, a) => a[Math.floor(E.rand(r) * a.length)];
+  E.shuffle = (r, a) => { const b = a.slice(); for (let i = b.length - 1; i > 0; i--) { const j = Math.floor(E.rand(r) * (i + 1)); [b[i], b[j]] = [b[j], b[i]]; } return b; };
+  E.uid = r => 'c' + (++r.serial);
+  E.card = (r, id, up) => ({uid: E.uid(r), id: id, up: !!up});
+  E.escape = v => String(v).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  E.clone = o => JSON.parse(JSON.stringify(o));
+  E.has = (r, id) => r.relics.includes(id);
+  E.statusIcons = {strength:'✦',weak:'◒',vulnerable:'◇',poison:'❧',burn:'♨',thorns:'✹',regen:'✧',dex:'⬡',ritual:'☷'};
+  E.statusNames = {strength:'力量',weak:'虚弱',vulnerable:'易伤',poison:'中毒',burn:'灼烧',thorns:'反伤',regen:'再生',dex:'坚韧',ritual:'仪式'};
+  E.statusHelp = {strength:'攻击伤害增加对应数值。',weak:'造成的攻击伤害降低25%；每次行动后减少1层。',vulnerable:'受到的攻击伤害增加50%；每次行动后减少1层。',poison:'行动开始时失去对应生命，无视格挡，随后减少1层。',burn:'行动开始时失去对应生命，无视格挡，随后减少1层。',thorns:'受到攻击时，对攻击者造成对应伤害。',regen:'回合开始时回复对应生命，随后减少1层。',dex:'每次获得格挡时增加对应数值。',ritual:'每回合开始时获得对应力量。'};
+  E.log = (r, s) => { if (!r.battle) return; r.battle.log.push(s); r.battle.log = r.battle.log.slice(-12); };
+  E.damageNumber = (n, source, target) => Math.max(0, Math.floor((n + (source.strength || 0)) * (source.weak > 0 ? .75 : 1) * (target.vulnerable > 0 ? 1.5 : 1)));
+})();

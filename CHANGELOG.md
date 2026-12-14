@@ -1,0 +1,31 @@
+# Changelog
+
+## 2.2.0 — 2026-12-15
+
+- Reworked compact landscape combat so actions and five-card hands remain visible at 844×390 and 667×375; added boss phase cues and improved selected-card guidance.
+- Added a two-step first-battle burn/empower lesson and a full card inspection panel with current and upgraded rules. Event and shop screens keep their continue action on screen.
+- Added six original card illustrations across the three archetypes and two choice-driven events; the game now contains 14 events.
+- Added rapid action suppression and verified corrupted, partial, and v1 saves, resize/rotation, and repeated screen changes.
+- Deterministic greedy AI balance batch: 1,200 runs, 485 wins (40.42%), 100% first-three-floor survival, 0 timeouts; details in reports/v3-balance.json.
+- Verified the folder and single-file builds, full loss/restart and two-act win flows, save/reload, local-library fallbacks, and zero external requests.
+
+## 2.1.0 — 2026-12-15
+
+- 收窄构筑与角色的贪心 AI 胜率差：同策略 1,200 局基线 44.58% → 37.0%，前三层存活率 100%，0 超时；完整分布见 STATUS.md 与 reports/v2.1-balance.json。
+- 微调过强的幽毒常见牌、持续毒伤与青玉蛊；给苏蘅补足开局生命/防守节奏，并提高双幕 Boss 压力，避免沈烬与苏蘅的胜率断层。
+- 修正测试 AI 会燃尽最后一张伤害牌、并低估持续毒伤的问题；模拟策略保留最后一个伤害来源。
+- 22 项引擎自检、JS 语法、文件夹版和单文件版完整流程通过；单文件 823,899 bytes，保存 versions/v2.1.html。
+
+## 2.0.0 — 2026-12-15
+
+- 将 v1 骨架扩成完整的两幕原创牌组冒险：71 张牌、3 种构筑、2 位角色、19 种敌人、2 位分阶段 Boss、12 个事件、28 件机制遗物与 7 项局外解锁。
+- 接通数据驱动的卡牌效果、地图节点、事件、商店、休息、幕间、存档迁移、双角色天赋/绝式和结算。
+- 引入 GSAP 3.15.1、tsParticles 4.6.0、Tone.js 15.1.22 的本地构建，并提供原生动画、粒子、音频回退。
+- 新增分层 SVG 立绘和双幕视差场景、移动横屏布局、动画/音乐、风格契约、素材清单及完整许可证记录。
+- 修复紧凑横屏手牌裁切、解锁后选人画面不刷新、旧立绘图层不足等最终验收发现的问题。
+- 验证：确定性引擎自检 21 项通过；文件夹版与单文件版都通过完整浏览器流程与双幕胜利；1,200 局贪心 AI 普通难度通关率 44.5%，前三层存活率 100%，0 超时。
+- 交付 index.html 文件夹版与 dist/ember-spire-single.html 单文件版；保存 versions/v1.html、versions/v2.html。
+
+## 1.0.0 — 2026-12-15
+
+- 保存并验证首个可玩骨架，包含基础战斗、燃牌、路线、奖励、死亡/重开。
