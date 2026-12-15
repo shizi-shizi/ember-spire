@@ -1,4 +1,11 @@
-# 《烬塔》v5 整合接口契约
+# 《烬塔》v6 整合接口契约
+
+## v6 整合补充（2026-12-15）
+
+- Product `E.VERSION=6.0.0`; `SAVE_VERSION=2` and all gameplay interfaces remain compatible. Gameplay code is unchanged apart from the product version in `js/core.js`; the merge adds the 28 portrait WebPs, `css/style.css`, `js/fx.js`, the asset manifest, and local art proof tools.
+- Art selectors and FX inline/WAAPI layers share the existing DOM hooks: death moves the portrait into a fixed dissolve layer, FX nodes stay above the scene grade, and the portrait contact shadow remains beneath the image. No new DOM hooks or external requests are introduced.
+- Temporary FX nodes remain capped at 96; mobile ember and spark budgets remain bounded; reduced-motion keeps rule settlement and status text while disabling continuous decoration.
+- The v6 checkpoint is `versions/v6.html`; v1–v5 checkpoints are immutable. Merge and acceptance evidence are recorded in `STATUS.md` and `reports/v6-*.json`.
 
 ## v5 合并补充（2026-12-15）
 

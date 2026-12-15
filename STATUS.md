@@ -1,3 +1,53 @@
+# 《烬塔 EMBER SPIRE》v6 整合与验收
+
+当前产品：**6.0.0 / v6**。文件夹入口 index.html；离线单文件 dist/ember-spire-single.html；检查点 versions/v6.html。2026-12-15 完成美术与特效精修线整合及验收。v1–v5 检查点保持字节不变。
+
+**FINAL: ready**
+
+## 本轮合并
+
+| 来源 | 合并内容 | 范围核验 |
+| --- | --- | --- |
+| 美术精修线 | 28 张透明 WebP 立绘重新抠像（U2-Net/ISNet、1.5px 羽化、去黑边）、场景冷暖统一、背景后退、人物放大、接触阴影与脚下雾、静态颗粒/暗角、卡牌/面板/按钮/能量球材质 | assets/**、css/style.css、美术证明工具；manifest 75 项哈希全过 |
+| 特效精修线 | 手机端加宽斩击弧、前摇/爆发/收势节奏、640ms 死亡溶解剪影、灰烬上升、临时节点上限 96、手机粒子预算、reduced-motion | js/fx.js；五类中段特效均实际触发并截图 |
+| 跨线整合 | 6.0.0 版本号、移动端低成本滤镜保护、portraitScale 与 CSS 放大保持一致、死亡层 z-index、颗粒层与 FX 节点叠放核验、文档/测试/报告/单文件构建 | 未带入 lane 的 shots、STATUS 或临时环境；versions/v1.html–v5.html 未改 |
+
+逐文件来源、主线/ lane SHA、v5 基线和取舍见 reports/v6-merge-audit.json。
+
+## 美术基准逐项 verdict
+
+1. **深青灰 + 暖金 + 朱砂统一色板：PASS。** 菜单、地图、事件、商店、战斗、卡牌、按钮和 FX 使用同一套冷暖关系。
+2. **背景后退：PASS。** 战斗背景压暗、降饱和、轻微模糊；角色和意图保持清晰。
+3. **边缘绘景化与接地：PASS。** 28 张立绘透明边缘无明显黑边；人物脚下有椭圆接触影与薄雾，未见贴纸式悬浮。
+4. **全屏调色/颗粒/暗角：PASS。** 场景层与 UI 共享冷暖叠色和静态颗粒，移动端保留低成本滤镜保护。
+5. **UI 材质统一：PASS。** 卡框、面板、按钮、能量球、稀有度宝石采用统一的旧纸/暗金属边缘和高光。
+6. **juice timing：PASS。** 斩击、命中停顿、数字、燃牌、绝式、死亡溶解均有前摇—爆发—收势；shots/v6-fx-*.png 为中段证据。
+7. **手机缩略图可读性：PASS。** 已亲自查看 844×390 战斗前后对比、菜单、选人、地图、商店和五类中段效果；缩小后人物、敌人、意图、手牌仍可区分。总览见 shots/v6-review-contact.png。
+
+## 平衡与规则
+
+固定种子、三角色、三构筑、进阶 0 的确定性贪心模拟 **1,200 局**：**441 胜 / 1,200（36.75%）**，零超时，符合 25–45% 目标；平均 49.90 回合、11.32 场战斗、估算 16.5 分钟。构筑胜率：焚忆 29.10%、幽毒 39.60%、铁誓 41.60%；角色：沈烬 25.50%、苏蘅 43.50%、阿烛 41.25%。v6 仅改美术与特效，结果与 v5 一致；记录见 reports/v6-balance.json。
+
+## 验证证据
+
+- node --check 覆盖 **39** 个项目 JS/CJS；node tests/engine.test.cjs **39/39**（reports/v6-engine.json）；node tests/v5-integration.cjs **14/14**（reports/v6-integration.json）；node tests/assets.test.cjs **75/75**；git diff --check 通过。
+- python3 build.py 成功，嵌入 **54** 项唯一资源与 **21** 个立绘别名；dist/ember-spire-single.html 与 versions/v6.html 完全一致：**6,302,637 bytes**，SHA-256 **c32e833619ac40cd5aa9ae7f97cadaedd4fb1f9d999564e8b3013bcbac4a97e6**。
+- 文件夹版 index.html 与单文件版各完成 **73 张**验收截图，覆盖 1440×900、844×390、667×375，菜单/选人/教程/地图/战斗/事件/商店/歇脚/奖励/双幕 Boss/二相/胜负/图鉴/设置、390×844 竖屏旋转引导、v5/v2/v1 旧档迁移、坏档回退、native fallback；两版均 **0 page errors / 0 external requests / 0 failed resources**。报告见 reports/v6-folder-acceptance.json、reports/v6-single-acceptance.json。
+- node tools/v6-fx-evidence.cjs 通过：斩击、灼烧、绝式、死亡溶解、燃牌五类效果在 844×390 中段实际触发并截图，**0 page errors / 0 external requests**。
+- 资产 manifest **75/75** 哈希一致（42 SVG + 33 WebP）；28 张角色/敌人立绘均在文件夹版和单文件版 decode。
+- 性能脚本 node tests/v6-performance.cjs 已实际运行 **16** 个场景（两版本、两横屏尺寸、idle/hit/burn/boss，各 3 次 RAF 样本），但未达到其 48 FPS 中位数阈值，进程返回失败。最新共享 VM 样本为 **13.8–42.0 FPS**；采样同时观察到另一项目 node tools/sim.js 占用 74–96% CPU。另一次结果为 25.3–53.1 FPS。保留报告 reports/v6-performance.json、reports/v6-performance-contended.json、reports/v6-performance-before-mobile-fix.json。它们不能代表实体手机帧率；当前没有真实设备数据，不能承诺手机端稳定 60 FPS。
+- v1–v5 检查点与 v5 基线逐字节一致：v1 86,208、v2 823,442、v3 841,930、v4 3,782,584、v5 4,604,799 bytes；SHA 见 merge audit。
+
+## 视觉证据与已知限制
+
+- 已查看 v5→v6 844×390 战斗前后对比、v6 菜单、选人、地图、商店、斩击、灼烧、绝式、死亡溶解、燃牌及 shots/v6-review-contact.png。人物轮廓、地面接触、冷暖关系和卡牌层级在手机缩略图上保持清楚。
+- FPS 是共享 VM 的 headless Chromium 代理；并行计算任务会使 RAF 样本波动，性能门槛在本轮机器上未通过。平衡结果来自贪心模拟器，也不等同于真人胜率。
+- file:// 单文件离线路径已在两版验收中跑通，运行时无外网请求。
+
+以下保留 v5 及更早迭代记录。
+
+---
+
 # 《烬塔 EMBER SPIRE》v5 整合与验收
 
 当前产品：**5.0.0 / v5**。文件夹入口 index.html；离线单文件 dist/ember-spire-single.html；检查点 versions/v5.html。2026-12-15 完成整合，已 commit / push。v4 及更早检查点字节未变。

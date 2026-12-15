@@ -440,191 +440,338 @@
     {
       "id": "portraits-ai.archivist",
       "path": "assets/portraits-ai/archivist.webp",
-      "purpose": "approved art5 AI portrait",
-      "version": "4.0.0",
+      "purpose": "v6 rematted approved portrait",
+      "version": "6.0.0",
       "author": "Ember Spire project, AI-assisted original generation",
       "license": "original-project-art",
-      "sha256": "02163b0db704eef44d61fcc5da5c6020f86425ebe02e05fd0d587130dadb8f03"
+      "sha256": "63810939bdcc30df3bec27fb6b73edf4ca49cec1e05a31c92d8529975ea5bc86",
+      "source": "media-generation-enemy-archivist-0-ccccc8d0-c81e-4fd5-a041-39b87940e9e2.webp",
+      "technique": "U2-Net foreground matte; softened alpha edge and edge color decontamination; alpha WebP",
+      "bytes": 139594,
+      "dimensions": [
+        416,
+        832
+      ]
     },
     {
       "id": "portraits-ai.assassin",
       "path": "assets/portraits-ai/assassin.webp",
-      "purpose": "approved art5 AI portrait",
-      "version": "4.0.0",
+      "purpose": "v6 rematted approved portrait",
+      "version": "6.0.0",
       "author": "Ember Spire project, AI-assisted original generation",
       "license": "original-project-art",
-      "sha256": "bda894679ce79ef9632f60a15aaa5d9bf824183e82b1fe5a14e584eca67d61fe"
+      "sha256": "f568418d24cbbc594e70eeed31ef3a797615c4159d89a099264f5dcfbd19397d",
+      "source": "media-generation-enemy-assassin-0-ef393a89-fba5-4e30-9476-b20a1256cc5c.webp",
+      "technique": "U2-Net foreground matte; softened alpha edge and edge color decontamination; alpha WebP",
+      "bytes": 101442,
+      "dimensions": [
+        416,
+        832
+      ]
     },
     {
       "id": "portraits-ai.bandit",
       "path": "assets/portraits-ai/bandit.webp",
-      "purpose": "approved art5 AI portrait",
-      "version": "4.0.0",
+      "purpose": "v6 rematted approved portrait",
+      "version": "6.0.0",
       "author": "Ember Spire project, AI-assisted original generation",
       "license": "original-project-art",
-      "sha256": "2e64c4c3c1ea3754599d0d2e9222d324ade3b5bc56170855e1db61a711c49dee"
+      "sha256": "43e04a55a7cb561d453f2b41c7bf803f6ae3f73aab7012f097a95f5fb076f824",
+      "source": "media-generation-enemy-bandit-0-4dccf856-1bfd-477d-a1e0-b9e54b05e877.webp",
+      "technique": "U2-Net foreground matte; softened alpha edge and edge color decontamination; alpha WebP",
+      "bytes": 115682,
+      "dimensions": [
+        416,
+        832
+      ]
     },
     {
       "id": "portraits-ai.bellkeeper",
       "path": "assets/portraits-ai/bellkeeper.webp",
-      "purpose": "approved art5 AI portrait",
-      "version": "4.0.0",
+      "purpose": "v6 rematted approved portrait",
+      "version": "6.0.0",
       "author": "Ember Spire project, AI-assisted original generation",
       "license": "original-project-art",
-      "sha256": "ee3932f48ebd1ccb83e045eeddc5f9b6ea3c3cd31c50b2e9a6cba42c3270158e"
+      "sha256": "359f52ffb46a400cf74bed230552f39da556e20cd38812e89189833ce21ab9af",
+      "source": "media-generation-enemy-bellkeeper-0-5626d7ab-3c77-45db-a423-dea77526db63.webp",
+      "technique": "U2-Net foreground matte; softened alpha edge and edge color decontamination; alpha WebP",
+      "bytes": 119460,
+      "dimensions": [
+        416,
+        832
+      ]
     },
     {
       "id": "portraits-ai.candle",
       "path": "assets/portraits-ai/candle.webp",
-      "purpose": "approved art5 AI portrait",
-      "version": "4.0.0",
+      "purpose": "v6 rematted approved portrait",
+      "version": "6.0.0",
       "author": "Ember Spire project, AI-assisted original generation",
       "license": "original-project-art",
-      "sha256": "76b2c1d8f604ed6500f777600d7023029ee0387aefffc5c5631f53519b4e6557"
+      "sha256": "930f135f23c396d7eb2aefe298d1651c200a79d45b0d4afcce8b2bba6060c02e",
+      "source": "media-generation-enemy-candle-0-9e759ed9-7ced-4939-81ea-a956c79dd59e.webp",
+      "technique": "U2-Net foreground matte; softened alpha edge and edge color decontamination; alpha WebP",
+      "bytes": 76078,
+      "dimensions": [
+        416,
+        832
+      ]
     },
     {
       "id": "portraits-ai.censer",
       "path": "assets/portraits-ai/censer.webp",
-      "purpose": "approved art5 AI portrait",
-      "version": "4.0.0",
+      "purpose": "v6 rematted approved portrait",
+      "version": "6.0.0",
       "author": "Ember Spire project, AI-assisted original generation",
       "license": "original-project-art",
-      "sha256": "a05dc46485937fbcdbbe7d1904409ac10a29b3450855cd2aaeeda5d961c9e0f3"
+      "sha256": "0b2b96f717d973e971107bf8cdaf2ae8396146ddb192087a80553776e660ef9a",
+      "source": "media-generation-enemy-censer-0-bc130edd-f7f6-4364-a2d6-c473199685be.webp",
+      "technique": "U2-Net foreground matte; softened alpha edge and edge color decontamination; alpha WebP",
+      "bytes": 166628,
+      "dimensions": [
+        416,
+        832
+      ]
     },
     {
       "id": "portraits-ai.empress",
       "path": "assets/portraits-ai/empress.webp",
-      "purpose": "approved art5 AI portrait",
-      "version": "4.0.0",
+      "purpose": "v6 rematted approved portrait",
+      "version": "6.0.0",
       "author": "Ember Spire project, AI-assisted original generation",
       "license": "original-project-art",
-      "sha256": "6d069f06f38f7272addbce614ccb77ccb37cc65307f38aac2f93316c6f53b727"
+      "sha256": "9eba887fe78237ee80b2f50d5856d1e413a4968e9f6bd2c8be3ba1a9ef7e6de5",
+      "source": "media-generation-boss-empress-0-b563f5ff-5f5d-4b99-9a0f-5290d5ac03cb.webp",
+      "technique": "supervisor guide silhouette; softened alpha edge and edge color decontamination; alpha WebP",
+      "bytes": 123142,
+      "dimensions": [
+        416,
+        624
+      ]
     },
     {
       "id": "portraits-ai.executioner",
       "path": "assets/portraits-ai/executioner.webp",
-      "purpose": "approved art5 AI portrait",
-      "version": "4.0.0",
+      "purpose": "v6 rematted approved portrait",
+      "version": "6.0.0",
       "author": "Ember Spire project, AI-assisted original generation",
       "license": "original-project-art",
-      "sha256": "5354f4584b8bd724a332cecab3b93ea4b7a8033ed1bf6e753192c3e26de17828"
+      "sha256": "a7a45f197bc7392fbb60a3cc07d7d32454d26f6cbd0c7ea2e96a6ddf6da679fd",
+      "source": "media-generation-enemy-executioner-0-0499f39b-fb5a-4dd9-bfbe-4584a60f3ab4.webp",
+      "technique": "U2-Net foreground matte; softened alpha edge and edge color decontamination; alpha WebP",
+      "bytes": 98110,
+      "dimensions": [
+        416,
+        832
+      ]
     },
     {
       "id": "portraits-ai.ferryman",
       "path": "assets/portraits-ai/ferryman.webp",
-      "purpose": "approved art5 AI portrait",
-      "version": "4.0.0",
+      "purpose": "v6 rematted approved portrait",
+      "version": "6.0.0",
       "author": "Ember Spire project, AI-assisted original generation",
       "license": "original-project-art",
-      "sha256": "b23ab5c13633d699087aee14e288f06b11461ca37db7ee8c511d5fe9f13f5a36"
+      "sha256": "556147322d043d6d7c3b88365aca2eceeefbc35566eb853e0f8b75326273bac5",
+      "source": "media-generation-enemy-ferryman-0-fe93d6da-3590-4595-a3f7-8714c4212aa1.webp",
+      "technique": "U2-Net foreground matte; softened alpha edge and edge color decontamination; alpha WebP",
+      "bytes": 116062,
+      "dimensions": [
+        416,
+        832
+      ]
     },
     {
       "id": "portraits-ai.herbalist",
       "path": "assets/portraits-ai/herbalist.webp",
-      "purpose": "approved art5 AI portrait",
-      "version": "4.0.0",
+      "purpose": "v6 rematted approved portrait",
+      "version": "6.0.0",
       "author": "Ember Spire project, AI-assisted original generation",
       "license": "original-project-art",
-      "sha256": "9d2edfaa573972ebc2dd33efd90b047e3afe6b770cedf600c41157ceb64fe4b6"
+      "sha256": "9a775cefefbbc0ad7de9b5fca3ffd4ec317edbb2e64ed2b22670994d79f151e2",
+      "source": "media-generation-hero-suheng-v2-0-9e63d3ea-8574-44e4-908b-fd89aa067070.webp",
+      "technique": "U2-Net foreground matte; softened alpha edge and edge color decontamination; alpha WebP",
+      "bytes": 103354,
+      "dimensions": [
+        416,
+        832
+      ]
     },
     {
       "id": "portraits-ai.kiln",
       "path": "assets/portraits-ai/kiln.webp",
-      "purpose": "approved art5 AI portrait",
-      "version": "4.0.0",
+      "purpose": "v6 rematted approved portrait",
+      "version": "6.0.0",
       "author": "Ember Spire project, AI-assisted original generation",
       "license": "original-project-art",
-      "sha256": "d7eda0548b2366805a6e14931b6c789781af06974b81b64ffbd131b8a6098e77"
+      "sha256": "fce1c060f6632584f97f139678a2bbc2728c1e091994dd6514ac2b8484f26687",
+      "source": "media-generation-boss-kiln-0-018c30ad-c609-4803-9393-841927dd413d.webp",
+      "technique": "U2-Net foreground matte; softened alpha edge and edge color decontamination; alpha WebP",
+      "bytes": 168838,
+      "dimensions": [
+        416,
+        832
+      ]
     },
     {
       "id": "portraits-ai.moth",
       "path": "assets/portraits-ai/moth.webp",
-      "purpose": "approved art5 AI portrait",
-      "version": "4.0.0",
+      "purpose": "v6 rematted approved portrait",
+      "version": "6.0.0",
       "author": "Ember Spire project, AI-assisted original generation",
       "license": "original-project-art",
-      "sha256": "19df8784d14a98deb548cb6852ed8874ec16504b4d9088cddfcbe58f42bd1bb1"
+      "sha256": "1b4add7f410144a1af99cb2d0dc63c72832e0305f2899c27e279cb36c1b6933b",
+      "source": "media-generation-enemy-moth-0-3144013e-07ca-463a-a235-279fc56d394f.webp",
+      "technique": "ISNet general foreground matte; softened alpha edge and edge color decontamination; alpha WebP",
+      "bytes": 163128,
+      "dimensions": [
+        416,
+        624
+      ]
     },
     {
       "id": "portraits-ai.porcelain",
       "path": "assets/portraits-ai/porcelain.webp",
-      "purpose": "approved art5 AI portrait",
-      "version": "4.0.0",
+      "purpose": "v6 rematted approved portrait",
+      "version": "6.0.0",
       "author": "Ember Spire project, AI-assisted original generation",
       "license": "original-project-art",
-      "sha256": "92d3e64d3d2ab77e957d333be265b60a3912f97d16d1e6ebfa33f21a531e82bd"
+      "sha256": "5f8733c1668daf29553b8473c4a7d382fc32a7add98e2c4a5d92a94125a779ab",
+      "source": "media-generation-enemy-porcelain-0-101f7abe-b65d-4f88-82bf-7f4b7dc01979.webp",
+      "technique": "U2-Net foreground matte; softened alpha edge and edge color decontamination; alpha WebP",
+      "bytes": 168706,
+      "dimensions": [
+        416,
+        832
+      ]
     },
     {
       "id": "portraits-ai.puppet",
       "path": "assets/portraits-ai/puppet.webp",
-      "purpose": "approved art5 AI portrait",
-      "version": "4.0.0",
+      "purpose": "v6 rematted approved portrait",
+      "version": "6.0.0",
       "author": "Ember Spire project, AI-assisted original generation",
       "license": "original-project-art",
-      "sha256": "ce639048a0d5f7ca23bc8adb838528ae443b7b69d16d6909958d2cb8a1a95cde"
+      "sha256": "641c8faf1edd1f1fcbfab67a7bf48b7f7c8d654033d3b2513376cda9147513b7",
+      "source": "media-generation-enemy-puppet-0-06a93b57-907f-44f9-bcea-b4496478da25.webp",
+      "technique": "U2-Net foreground matte; softened alpha edge and edge color decontamination; alpha WebP",
+      "bytes": 116632,
+      "dimensions": [
+        416,
+        832
+      ]
     },
     {
       "id": "portraits-ai.scribe",
       "path": "assets/portraits-ai/scribe.webp",
-      "purpose": "approved art5 AI portrait",
-      "version": "4.0.0",
+      "purpose": "v6 rematted approved portrait",
+      "version": "6.0.0",
       "author": "Ember Spire project, AI-assisted original generation",
       "license": "original-project-art",
-      "sha256": "f67e7ffb0c846a6c973dc98d0dd14ea35b48d9397a70a08cec7dd3f66afbfc4d"
+      "sha256": "b1f175b0d82bc25fd1adfcd6b7519b85427c9249744606e085e2b7ba20e5a5da",
+      "source": "media-generation-enemy-scribe-0-b0d34ab7-ceb0-443d-95e6-c119432bc7ea.webp",
+      "technique": "U2-Net foreground matte; softened alpha edge and edge color decontamination; alpha WebP",
+      "bytes": 195486,
+      "dimensions": [
+        416,
+        832
+      ]
     },
     {
       "id": "portraits-ai.sentry",
       "path": "assets/portraits-ai/sentry.webp",
-      "purpose": "approved art5 AI portrait",
-      "version": "4.0.0",
+      "purpose": "v6 rematted approved portrait",
+      "version": "6.0.0",
       "author": "Ember Spire project, AI-assisted original generation",
       "license": "original-project-art",
-      "sha256": "0106be6cc21d3c5911f93dfca1977103fd24dd66ad476f5293b17e6e65e2484b"
+      "sha256": "19344ddab14a7396220aad9d5c97c05bf869d9463faa27f8097b0391d5d91a62",
+      "source": "media-generation-enemy-sentry-0-b478d12a-74c2-48c0-8303-94b707d48017.webp",
+      "technique": "U2-Net foreground matte; softened alpha edge and edge color decontamination; alpha WebP",
+      "bytes": 99514,
+      "dimensions": [
+        416,
+        832
+      ]
     },
     {
       "id": "portraits-ai.thornqueen",
       "path": "assets/portraits-ai/thornqueen.webp",
-      "purpose": "approved art5 AI portrait",
-      "version": "4.0.0",
+      "purpose": "v6 rematted approved portrait",
+      "version": "6.0.0",
       "author": "Ember Spire project, AI-assisted original generation",
       "license": "original-project-art",
-      "sha256": "b367d53a6bc8fedb3d85070dc05ee43fac5cbdb9dea69bf173db6d400276949c"
+      "sha256": "2971385c34b722013cf1eba86abe804be322741a8a2a5d5e38e667ebc89c9c10",
+      "source": "media-generation-enemy-thornqueen-0-817065e8-3496-46d4-b17f-ae9a4a0c63f8.webp",
+      "technique": "U2-Net foreground matte; softened alpha edge and edge color decontamination; alpha WebP",
+      "bytes": 120832,
+      "dimensions": [
+        416,
+        832
+      ]
     },
     {
       "id": "portraits-ai.warden",
       "path": "assets/portraits-ai/warden.webp",
-      "purpose": "approved art5 AI portrait",
-      "version": "4.0.0",
+      "purpose": "v6 rematted approved portrait",
+      "version": "6.0.0",
       "author": "Ember Spire project, AI-assisted original generation",
       "license": "original-project-art",
-      "sha256": "7b1bf95b5a5dcb7468fd178cf1a2df4f1b8767b24698b25ddb7174020b0afd9d"
+      "sha256": "0e8d453d7a7493198110a0e7ca38aef7888b3126a289448911d38a2ff512f8a4",
+      "source": "media-generation-hero-shenjin-v2-0-81e34e33-8242-403e-9504-da63bdc15d9f.webp",
+      "technique": "U2-Net foreground matte; softened alpha edge and edge color decontamination; alpha WebP",
+      "bytes": 113358,
+      "dimensions": [
+        416,
+        832
+      ]
     },
     {
       "id": "portraits-ai.widow",
       "path": "assets/portraits-ai/widow.webp",
-      "purpose": "approved art5 AI portrait",
-      "version": "4.0.0",
+      "purpose": "v6 rematted approved portrait",
+      "version": "6.0.0",
       "author": "Ember Spire project, AI-assisted original generation",
       "license": "original-project-art",
-      "sha256": "6ca6121ea9d95a5955dd5993a25db519f5d263763aec7201e64f2107fc49920d"
+      "sha256": "4f1463e638f15035880cf13496033dd62d582e98f2340280b0a412c9e9280e5d",
+      "source": "media-generation-enemy-widow-0-1e61170b-1f52-4fd7-a03d-d81574affbd0.webp",
+      "technique": "U2-Net foreground matte; softened alpha edge and edge color decontamination; alpha WebP",
+      "bytes": 199588,
+      "dimensions": [
+        416,
+        832
+      ]
     },
     {
       "id": "portraits-ai.wisp",
       "path": "assets/portraits-ai/wisp.webp",
-      "purpose": "approved art5 AI portrait",
-      "version": "4.0.0",
+      "purpose": "v6 rematted approved portrait",
+      "version": "6.0.0",
       "author": "Ember Spire project, AI-assisted original generation",
       "license": "original-project-art",
-      "sha256": "6484c4ec225eb88c65a72086e1de72b647f6a9aa468523f1ac617e0f0807913d"
+      "sha256": "a9451b31a55cc0c98134dadc29419a4a495a5d7ec972c477a1bfe04b22867028",
+      "source": "media-generation-enemy-wisp-0-0a86e38c-74af-4573-a6b6-c19b2c755323.webp",
+      "technique": "U2-Net foreground matte; softened alpha edge and edge color decontamination; alpha WebP",
+      "bytes": 107678,
+      "dimensions": [
+        416,
+        832
+      ]
     },
     {
       "id": "portraits-ai.wolf",
       "path": "assets/portraits-ai/wolf.webp",
-      "purpose": "approved art5 AI portrait",
-      "version": "4.0.0",
+      "purpose": "v6 rematted approved portrait",
+      "version": "6.0.0",
       "author": "Ember Spire project, AI-assisted original generation",
       "license": "original-project-art",
-      "sha256": "edb8a3f682def748e6c9d2178d990db164c91c49b19bc04ce0c38ad64839e67b"
+      "sha256": "39d0cfe2fe0d5bd38cdf8eddb33f317e2be25bf6db0a182dd2ad1ebe0ed15479",
+      "source": "media-generation-enemy-draw1-porcelain-dog-0-d7adb5e6-d19e-402e-9238-f26e08294567.webp",
+      "technique": "U2-Net foreground matte; softened alpha edge and edge color decontamination; alpha WebP",
+      "bytes": 133188,
+      "dimensions": [
+        416,
+        832
+      ]
     },
     {
       "id": "scenes.act1-art5",
@@ -638,65 +785,114 @@
     {
       "id": "portraits-ai.lamplighter",
       "path": "assets/portraits-ai/lamplighter.webp",
-      "purpose": "v5 character or enemy AI portrait",
-      "version": "5.0.0",
+      "purpose": "v6 rematted approved portrait",
+      "version": "6.0.0",
       "author": "Ember Spire project, AI-assisted original generation",
       "license": "supervisor-approved-ai-generated",
-      "sha256": "bfaff40bee03f4a4cdfb6cf5cdaba6c3367e37e063e7773485c36e152ebeb616"
+      "sha256": "0209e8578d21fbc1fc40120a7ade88e96b052c7d5517eb6cb710d8c3a84714ca",
+      "source": "media-generation-hero-azhu-v2-0-7cdea049-5cbb-4dce-a53f-cacd2001495c.webp",
+      "technique": "U2-Net foreground matte; softened alpha edge and edge color decontamination; alpha WebP",
+      "bytes": 140172,
+      "dimensions": [
+        416,
+        832
+      ]
     },
     {
       "id": "portraits-ai.bat",
       "path": "assets/portraits-ai/bat.webp",
-      "purpose": "v5 character or enemy AI portrait",
-      "version": "5.0.0",
+      "purpose": "v6 rematted approved portrait",
+      "version": "6.0.0",
       "author": "Ember Spire project, AI-assisted original generation",
       "license": "supervisor-approved-ai-generated",
-      "sha256": "9b40f701185dc80650c74caf54d5958f24eddae5aa1d494186fa87e73e1aa696"
+      "sha256": "b0b8f52f73e02d7443da0c676e59a79b3b23be1a01964c7a2bbdb729d23cf17b",
+      "source": "media-generation-enemy-bat-0-cc81ca3e-60d1-437c-843f-dca0dbe739fa.webp",
+      "technique": "U2-Net foreground matte; softened alpha edge and edge color decontamination; alpha WebP",
+      "bytes": 98690,
+      "dimensions": [
+        416,
+        832
+      ]
     },
     {
       "id": "portraits-ai.rust",
       "path": "assets/portraits-ai/rust.webp",
-      "purpose": "v5 character or enemy AI portrait",
-      "version": "5.0.0",
+      "purpose": "v6 rematted approved portrait",
+      "version": "6.0.0",
       "author": "Ember Spire project, AI-assisted original generation",
       "license": "supervisor-approved-ai-generated",
-      "sha256": "8310f43844cf639ae80241a68a1153ac89cb79baa613f7831bc6db988b4764f0"
+      "sha256": "f7fa315c845419030cfddacd98dd14ea4dd832cc82afc076d5f92d6fe2458473",
+      "source": "media-generation-enemy-rust-0-d597ce30-d0a6-4a18-ae76-1ce87623189a.webp",
+      "technique": "U2-Net foreground matte; softened alpha edge and edge color decontamination; alpha WebP",
+      "bytes": 145560,
+      "dimensions": [
+        416,
+        832
+      ]
     },
     {
       "id": "portraits-ai.bride",
       "path": "assets/portraits-ai/bride.webp",
-      "purpose": "v5 character or enemy AI portrait",
-      "version": "5.0.0",
+      "purpose": "v6 rematted approved portrait",
+      "version": "6.0.0",
       "author": "Ember Spire project, AI-assisted original generation",
       "license": "supervisor-approved-ai-generated",
-      "sha256": "dc44ffba4bcfe06bc00750795ce436f1546c5cb6ad8d4aac7b2eec50fece768c"
+      "sha256": "1b74a608826b90c200e0972be96cbb223f7fecb8e82743d197498bd8b013ce8e",
+      "source": "media-generation-enemy-bride-0-c78deb12-d62d-4495-bc39-d71a9ead5f6b.webp",
+      "technique": "U2-Net foreground matte; softened alpha edge and edge color decontamination; alpha WebP",
+      "bytes": 131996,
+      "dimensions": [
+        416,
+        832
+      ]
     },
     {
       "id": "portraits-ai.captain",
       "path": "assets/portraits-ai/captain.webp",
-      "purpose": "v5 character or enemy AI portrait",
-      "version": "5.0.0",
+      "purpose": "v6 rematted approved portrait",
+      "version": "6.0.0",
       "author": "Ember Spire project, AI-assisted original generation",
       "license": "supervisor-approved-ai-generated",
-      "sha256": "3f1c4adc24c6d650cc9df27435f44697d2a71abc24a64b4d0855d1aefe1d1aee"
+      "sha256": "d37fc27d651ba11a62a97aa2b5565d562796760abfe1021d75d539dc67ec820e",
+      "source": "media-generation-enemy-captain-0-ff7c84ba-0296-440d-a06b-0d1f8f36d8ba.webp",
+      "technique": "U2-Net foreground matte; softened alpha edge and edge color decontamination; alpha WebP",
+      "bytes": 162986,
+      "dimensions": [
+        416,
+        832
+      ]
     },
     {
       "id": "portraits-ai.paper",
       "path": "assets/portraits-ai/paper.webp",
-      "purpose": "v5 character or enemy AI portrait",
-      "version": "5.0.0",
+      "purpose": "v6 rematted approved portrait",
+      "version": "6.0.0",
       "author": "Ember Spire project, AI-assisted original generation",
       "license": "supervisor-approved-ai-generated",
-      "sha256": "b902c11af8aeb1631e5a41373b267fe3859bd1bd133d8a7ad5dcb31eac83d07c"
+      "sha256": "f3c5aa38b2088d5e281c73d1ee0c02ec6192fe28dcd739bb69331ad03d3d087b",
+      "source": "media-generation-enemy-paper-0-74a12abf-4b39-42cd-a087-ea0efccbe6f8.webp",
+      "technique": "ISNet general foreground matte; softened alpha edge and edge color decontamination; alpha WebP",
+      "bytes": 51054,
+      "dimensions": [
+        416,
+        277
+      ]
     },
     {
       "id": "portraits-ai.serpent",
       "path": "assets/portraits-ai/serpent.webp",
-      "purpose": "v5 character or enemy AI portrait",
-      "version": "5.0.0",
+      "purpose": "v6 rematted approved portrait",
+      "version": "6.0.0",
       "author": "Ember Spire project, AI-assisted original generation",
       "license": "supervisor-approved-ai-generated",
-      "sha256": "16dec10c7b538d3d38f186880119629d827f2e8343ad4305961ac1c1a7657dee"
+      "sha256": "a2888b91ce2d93a5c326160aa2ae3330d8bd9c03c79895017c693c2bd0178c1c",
+      "source": "media-generation-enemy-serpent-0-ce08b933-44c2-4f94-b143-50fc1191a787.webp",
+      "technique": "U2-Net foreground matte; softened alpha edge and edge color decontamination; alpha WebP",
+      "bytes": 113190,
+      "dimensions": [
+        416,
+        624
+      ]
     }
   ],
   "assetCount": 75,

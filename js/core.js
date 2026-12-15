@@ -1,6 +1,6 @@
 (function () {
   'use strict';
-  const E = window.ES = { VERSION: '5.0.0', SAVE_VERSION: 2, ACT_ROWS: 12 };
+  const E = window.ES = { VERSION: '6.0.0', SAVE_VERSION: 2, ACT_ROWS: 12 };
   E.ASCENSION_MODIFIERS = [
     '普通难度，无额外修正。',
     '敌人生命提高10%。',

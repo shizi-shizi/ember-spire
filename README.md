@@ -2,7 +2,7 @@
 
 An original, offline Chinese deckbuilding roguelike about a tower powered by burned memories. Choose a route through two acts, build around one of three card traditions, and decide which cards to keep and which to burn.
 
-**v5 · 5.0.0** expands the game to 108 cards, 25 enemies, 24 events, 40 relics, and three characters. Lamplighter Azhu joins with two new starter cards and a burn-powered passive. Ascensions I–V, 25 achievements, the latest 20 run records, shareable seeds, seven new portraits, and richer combat effects are included.
+**v6 · 6.0.0** keeps the v5 rules and content while merging the art and FX polish lanes: all 28 portraits are re-matted, scenes and UI share a deep teal, warm gold, and cinnabar grade, and combat timing, slash readability, and the 640ms death dissolve are refined.
 
 ![v5 desktop title screen](docs/screenshots/v5-menu-desktop.webp)
 
@@ -36,7 +36,7 @@ A run crosses two acts of 12 floors each. The game includes 108 cards, three pla
 
 ## Screenshots
 
-The images above show v5 at desktop 1440×900, landscape 844×390, and compact landscape 667×375. Both editions produce 73 acceptance captures each in shots/v5-folder-* and shots/v5-single-*, including Azhu selection, new enemies, large hit/burn/boss-entry moments, achievements, results, and the portrait guide. Optimized images are in docs/screenshots/.
+The baseline images above show v5 at desktop 1440×900, landscape 844×390, and compact landscape 667×375. v6 acceptance captures cover the same three sizes plus the 390×844 portrait guide, rest/shop/event/boss flows, old saves, and mid-effect screenshots. The v6 review contact sheet and verdict are recorded in STATUS.md.
 
 ## Build and technology
 
@@ -46,18 +46,17 @@ The project uses plain JavaScript, CSS/Web Animations, SVG and alpha WebP art, C
 python3 build.py
 ```
 
-The build writes `dist/ember-spire-single.html` with all art, code, styles, and library notices embedded. The verified checkpoint is `versions/v5.html`. There are no external fonts, images, audio files, or runtime requests.
+The build writes `dist/ember-spire-single.html` with all art, code, styles, and library notices embedded. The verified checkpoint is `versions/v6.html`; v1–v5 checkpoints remain byte-identical. There are no external fonts, images, audio files, or runtime requests.
 
 Verification uses `node tests/engine.test.cjs`, `node tests/assets.test.cjs`, and `node tests/simulate-v5.cjs 1200`. Browser checks use the local Playwright installation in `.tools/node_modules/playwright`:
 
 ```sh
-node tests/v5-acceptance.cjs index.html v5-folder
-node tests/v5-acceptance.cjs dist/ember-spire-single.html v5-single
-node tests/audio-measure.cjs index.html v5-folder
-node tests/audio-measure.cjs dist/ember-spire-single.html v5-single
+node tests/v6-acceptance.cjs index.html v6-folder
+node tests/v6-acceptance.cjs dist/ember-spire-single.html v6-single
+node tests/v6-performance.cjs
 ```
 
-The deterministic 1,200-run batch includes all three characters at ascension 0: **441 wins (36.75%)**, zero timeouts, inside the 25–45% target. Archetypes: ember 29.10%, poison 39.60%, guard 41.60%; characters: Shen Jin 25.50%, Su Heng 43.50%, Azhu 41.25%. This is a greedy simulator, and performance samples use shared-VM Chromium. Hardware and human balance still need player feedback. Evidence and limits are in [STATUS.md](STATUS.md) and reports/v5-*.json. Run node tests/v5-integration.cjs for the cross-lane rules check and node tests/v5-performance.cjs for isolated repeated frame samples.
+The deterministic 1,200-run batch remains unchanged at **441 wins (36.75%)**, zero timeouts, inside the 25–45% target. This is a greedy simulator. The performance harness uses headless Chromium in a shared VM; competing CPU work can put samples below its 48 FPS median threshold, so those results are not a physical-device measure. Hardware and human balance still need player feedback. Evidence and limits are in [STATUS.md](STATUS.md) and the v6 reports. Run `node tests/v5-integration.cjs` for the rules check and `node tests/v6-performance.cjs` for repeated frame samples.
 
 ## Credits and licenses
 
@@ -69,6 +68,6 @@ Game rules, writing, original SVG art, approved AI-assisted WebP art, and proced
 | --- | --- | --- | --- |
 | GSAP | 3.15.1 | Webflow Standard “No Charge” GSAP License | Interface and combat animation |
 | tsParticles | 4.6.0 | MIT | Ember and impact particles |
-| Tone.js | 15.1.22 | MIT | Legacy compatibility bundle; v5 audio uses native Web Audio |
+| Tone.js | 15.1.22 | MIT | Legacy compatibility bundle; v6 audio uses native Web Audio |
 
-All 42 SVG and 33 WebP files, hashes, and generated-art provenance are listed in [`assets/manifest.json`](assets/manifest.json). No runtime library was added for v5.
+All 42 SVG and 33 WebP files, hashes, and generated-art provenance are listed in [`assets/manifest.json`](assets/manifest.json). No runtime library was added for v6.

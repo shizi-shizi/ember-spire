@@ -1,0 +1,662 @@
+{
+  "version": "6.0.0",
+  "baseline": "338a42d",
+  "date": "2026-12-15",
+  "scopeCount": 60,
+  "files": [
+    {
+      "path": "CHANGELOG.md",
+      "owner": "integration documentation",
+      "bytes": 7445,
+      "mainSha256": "1369ba93dcdba7013840618a64c2d1bec8baf708f8dc008c0af0fe60d7d8ae06",
+      "v5BaselineSha256": "db7e01d2d93f07cb6460c7804c29031b9082587c872a779f909045a6a6e37832",
+      "v5BaselineStatus": "modified",
+      "laneSourceSha256": null,
+      "byteIdenticalToLane": null
+    },
+    {
+      "path": "INTERFACES.md",
+      "owner": "integration documentation",
+      "bytes": 10246,
+      "mainSha256": "508a18bfe18079a6c0de8229171ee8007000ac67a0429777a0eda93ebd129caf",
+      "v5BaselineSha256": "4e659a8b9dcabdda3f9a0b94ac4c800f669187d83ccee0faf98bc9c4284a3809",
+      "v5BaselineStatus": "modified",
+      "laneSourceSha256": null,
+      "byteIdenticalToLane": null
+    },
+    {
+      "path": "README.md",
+      "owner": "integration documentation",
+      "bytes": 6316,
+      "mainSha256": "5492bfce7df8e9f1c7b419da00d8dcc3a739c84d0c72bd99a859388a88d65cae",
+      "v5BaselineSha256": "82a6e035da154836af433b0f6ad757aa79423a278ba69f9d9bfdb7bae915e6c7",
+      "v5BaselineStatus": "modified",
+      "laneSourceSha256": null,
+      "byteIdenticalToLane": null
+    },
+    {
+      "path": "STATUS.md",
+      "owner": "integration documentation",
+      "bytes": 34052,
+      "mainSha256": "13a3ec00dedb129ccea9f396840b926f736ee7197c324e510ff768f1c7893bec",
+      "v5BaselineSha256": "b7e783d6f06507d3e34671aac6ccad77f3ca725fdbef278831b0df9a2117679c",
+      "v5BaselineStatus": "modified",
+      "laneSourceSha256": null,
+      "byteIdenticalToLane": null
+    },
+    {
+      "path": "assets/manifest.json",
+      "owner": "art lane; CSS has final integration safeguards",
+      "bytes": 48854,
+      "mainSha256": "8e57b7e93244e909210bc6954dfcf2b2d1a23e8bce171b79ba861caff4dbd7a3",
+      "v5BaselineSha256": "ceffad15d5dd8a49092fbcd6385cb8961d89a6b63d37102e0ab415573dd436ec",
+      "v5BaselineStatus": "modified",
+      "laneSourceSha256": "8e57b7e93244e909210bc6954dfcf2b2d1a23e8bce171b79ba861caff4dbd7a3",
+      "byteIdenticalToLane": true
+    },
+    {
+      "path": "assets/portraits-ai/archivist.webp",
+      "owner": "art lane; CSS has final integration safeguards",
+      "bytes": 139594,
+      "mainSha256": "63810939bdcc30df3bec27fb6b73edf4ca49cec1e05a31c92d8529975ea5bc86",
+      "v5BaselineSha256": "02163b0db704eef44d61fcc5da5c6020f86425ebe02e05fd0d587130dadb8f03",
+      "v5BaselineStatus": "modified",
+      "laneSourceSha256": "63810939bdcc30df3bec27fb6b73edf4ca49cec1e05a31c92d8529975ea5bc86",
+      "byteIdenticalToLane": true
+    },
+    {
+      "path": "assets/portraits-ai/assassin.webp",
+      "owner": "art lane; CSS has final integration safeguards",
+      "bytes": 101442,
+      "mainSha256": "f568418d24cbbc594e70eeed31ef3a797615c4159d89a099264f5dcfbd19397d",
+      "v5BaselineSha256": "bda894679ce79ef9632f60a15aaa5d9bf824183e82b1fe5a14e584eca67d61fe",
+      "v5BaselineStatus": "modified",
+      "laneSourceSha256": "f568418d24cbbc594e70eeed31ef3a797615c4159d89a099264f5dcfbd19397d",
+      "byteIdenticalToLane": true
+    },
+    {
+      "path": "assets/portraits-ai/bandit.webp",
+      "owner": "art lane; CSS has final integration safeguards",
+      "bytes": 115682,
+      "mainSha256": "43e04a55a7cb561d453f2b41c7bf803f6ae3f73aab7012f097a95f5fb076f824",
+      "v5BaselineSha256": "2e64c4c3c1ea3754599d0d2e9222d324ade3b5bc56170855e1db61a711c49dee",
+      "v5BaselineStatus": "modified",
+      "laneSourceSha256": "43e04a55a7cb561d453f2b41c7bf803f6ae3f73aab7012f097a95f5fb076f824",
+      "byteIdenticalToLane": true
+    },
+    {
+      "path": "assets/portraits-ai/bat.webp",
+      "owner": "art lane; CSS has final integration safeguards",
+      "bytes": 98690,
+      "mainSha256": "b0b8f52f73e02d7443da0c676e59a79b3b23be1a01964c7a2bbdb729d23cf17b",
+      "v5BaselineSha256": "9b40f701185dc80650c74caf54d5958f24eddae5aa1d494186fa87e73e1aa696",
+      "v5BaselineStatus": "modified",
+      "laneSourceSha256": "b0b8f52f73e02d7443da0c676e59a79b3b23be1a01964c7a2bbdb729d23cf17b",
+      "byteIdenticalToLane": true
+    },
+    {
+      "path": "assets/portraits-ai/bellkeeper.webp",
+      "owner": "art lane; CSS has final integration safeguards",
+      "bytes": 119460,
+      "mainSha256": "359f52ffb46a400cf74bed230552f39da556e20cd38812e89189833ce21ab9af",
+      "v5BaselineSha256": "ee3932f48ebd1ccb83e045eeddc5f9b6ea3c3cd31c50b2e9a6cba42c3270158e",
+      "v5BaselineStatus": "modified",
+      "laneSourceSha256": "359f52ffb46a400cf74bed230552f39da556e20cd38812e89189833ce21ab9af",
+      "byteIdenticalToLane": true
+    },
+    {
+      "path": "assets/portraits-ai/bride.webp",
+      "owner": "art lane; CSS has final integration safeguards",
+      "bytes": 131996,
+      "mainSha256": "1b74a608826b90c200e0972be96cbb223f7fecb8e82743d197498bd8b013ce8e",
+      "v5BaselineSha256": "dc44ffba4bcfe06bc00750795ce436f1546c5cb6ad8d4aac7b2eec50fece768c",
+      "v5BaselineStatus": "modified",
+      "laneSourceSha256": "1b74a608826b90c200e0972be96cbb223f7fecb8e82743d197498bd8b013ce8e",
+      "byteIdenticalToLane": true
+    },
+    {
+      "path": "assets/portraits-ai/candle.webp",
+      "owner": "art lane; CSS has final integration safeguards",
+      "bytes": 76078,
+      "mainSha256": "930f135f23c396d7eb2aefe298d1651c200a79d45b0d4afcce8b2bba6060c02e",
+      "v5BaselineSha256": "76b2c1d8f604ed6500f777600d7023029ee0387aefffc5c5631f53519b4e6557",
+      "v5BaselineStatus": "modified",
+      "laneSourceSha256": "930f135f23c396d7eb2aefe298d1651c200a79d45b0d4afcce8b2bba6060c02e",
+      "byteIdenticalToLane": true
+    },
+    {
+      "path": "assets/portraits-ai/captain.webp",
+      "owner": "art lane; CSS has final integration safeguards",
+      "bytes": 162986,
+      "mainSha256": "d37fc27d651ba11a62a97aa2b5565d562796760abfe1021d75d539dc67ec820e",
+      "v5BaselineSha256": "3f1c4adc24c6d650cc9df27435f44697d2a71abc24a64b4d0855d1aefe1d1aee",
+      "v5BaselineStatus": "modified",
+      "laneSourceSha256": "d37fc27d651ba11a62a97aa2b5565d562796760abfe1021d75d539dc67ec820e",
+      "byteIdenticalToLane": true
+    },
+    {
+      "path": "assets/portraits-ai/censer.webp",
+      "owner": "art lane; CSS has final integration safeguards",
+      "bytes": 166628,
+      "mainSha256": "0b2b96f717d973e971107bf8cdaf2ae8396146ddb192087a80553776e660ef9a",
+      "v5BaselineSha256": "a05dc46485937fbcdbbe7d1904409ac10a29b3450855cd2aaeeda5d961c9e0f3",
+      "v5BaselineStatus": "modified",
+      "laneSourceSha256": "0b2b96f717d973e971107bf8cdaf2ae8396146ddb192087a80553776e660ef9a",
+      "byteIdenticalToLane": true
+    },
+    {
+      "path": "assets/portraits-ai/empress.webp",
+      "owner": "art lane; CSS has final integration safeguards",
+      "bytes": 123142,
+      "mainSha256": "9eba887fe78237ee80b2f50d5856d1e413a4968e9f6bd2c8be3ba1a9ef7e6de5",
+      "v5BaselineSha256": "6d069f06f38f7272addbce614ccb77ccb37cc65307f38aac2f93316c6f53b727",
+      "v5BaselineStatus": "modified",
+      "laneSourceSha256": "9eba887fe78237ee80b2f50d5856d1e413a4968e9f6bd2c8be3ba1a9ef7e6de5",
+      "byteIdenticalToLane": true
+    },
+    {
+      "path": "assets/portraits-ai/executioner.webp",
+      "owner": "art lane; CSS has final integration safeguards",
+      "bytes": 98110,
+      "mainSha256": "a7a45f197bc7392fbb60a3cc07d7d32454d26f6cbd0c7ea2e96a6ddf6da679fd",
+      "v5BaselineSha256": "5354f4584b8bd724a332cecab3b93ea4b7a8033ed1bf6e753192c3e26de17828",
+      "v5BaselineStatus": "modified",
+      "laneSourceSha256": "a7a45f197bc7392fbb60a3cc07d7d32454d26f6cbd0c7ea2e96a6ddf6da679fd",
+      "byteIdenticalToLane": true
+    },
+    {
+      "path": "assets/portraits-ai/ferryman.webp",
+      "owner": "art lane; CSS has final integration safeguards",
+      "bytes": 116062,
+      "mainSha256": "556147322d043d6d7c3b88365aca2eceeefbc35566eb853e0f8b75326273bac5",
+      "v5BaselineSha256": "b23ab5c13633d699087aee14e288f06b11461ca37db7ee8c511d5fe9f13f5a36",
+      "v5BaselineStatus": "modified",
+      "laneSourceSha256": "556147322d043d6d7c3b88365aca2eceeefbc35566eb853e0f8b75326273bac5",
+      "byteIdenticalToLane": true
+    },
+    {
+      "path": "assets/portraits-ai/herbalist.webp",
+      "owner": "art lane; CSS has final integration safeguards",
+      "bytes": 103354,
+      "mainSha256": "9a775cefefbbc0ad7de9b5fca3ffd4ec317edbb2e64ed2b22670994d79f151e2",
+      "v5BaselineSha256": "9d2edfaa573972ebc2dd33efd90b047e3afe6b770cedf600c41157ceb64fe4b6",
+      "v5BaselineStatus": "modified",
+      "laneSourceSha256": "9a775cefefbbc0ad7de9b5fca3ffd4ec317edbb2e64ed2b22670994d79f151e2",
+      "byteIdenticalToLane": true
+    },
+    {
+      "path": "assets/portraits-ai/kiln.webp",
+      "owner": "art lane; CSS has final integration safeguards",
+      "bytes": 168838,
+      "mainSha256": "fce1c060f6632584f97f139678a2bbc2728c1e091994dd6514ac2b8484f26687",
+      "v5BaselineSha256": "d7eda0548b2366805a6e14931b6c789781af06974b81b64ffbd131b8a6098e77",
+      "v5BaselineStatus": "modified",
+      "laneSourceSha256": "fce1c060f6632584f97f139678a2bbc2728c1e091994dd6514ac2b8484f26687",
+      "byteIdenticalToLane": true
+    },
+    {
+      "path": "assets/portraits-ai/lamplighter.webp",
+      "owner": "art lane; CSS has final integration safeguards",
+      "bytes": 140172,
+      "mainSha256": "0209e8578d21fbc1fc40120a7ade88e96b052c7d5517eb6cb710d8c3a84714ca",
+      "v5BaselineSha256": "bfaff40bee03f4a4cdfb6cf5cdaba6c3367e37e063e7773485c36e152ebeb616",
+      "v5BaselineStatus": "modified",
+      "laneSourceSha256": "0209e8578d21fbc1fc40120a7ade88e96b052c7d5517eb6cb710d8c3a84714ca",
+      "byteIdenticalToLane": true
+    },
+    {
+      "path": "assets/portraits-ai/moth.webp",
+      "owner": "art lane; CSS has final integration safeguards",
+      "bytes": 163128,
+      "mainSha256": "1b4add7f410144a1af99cb2d0dc63c72832e0305f2899c27e279cb36c1b6933b",
+      "v5BaselineSha256": "19df8784d14a98deb548cb6852ed8874ec16504b4d9088cddfcbe58f42bd1bb1",
+      "v5BaselineStatus": "modified",
+      "laneSourceSha256": "1b4add7f410144a1af99cb2d0dc63c72832e0305f2899c27e279cb36c1b6933b",
+      "byteIdenticalToLane": true
+    },
+    {
+      "path": "assets/portraits-ai/paper.webp",
+      "owner": "art lane; CSS has final integration safeguards",
+      "bytes": 51054,
+      "mainSha256": "f3c5aa38b2088d5e281c73d1ee0c02ec6192fe28dcd739bb69331ad03d3d087b",
+      "v5BaselineSha256": "b902c11af8aeb1631e5a41373b267fe3859bd1bd133d8a7ad5dcb31eac83d07c",
+      "v5BaselineStatus": "modified",
+      "laneSourceSha256": "f3c5aa38b2088d5e281c73d1ee0c02ec6192fe28dcd739bb69331ad03d3d087b",
+      "byteIdenticalToLane": true
+    },
+    {
+      "path": "assets/portraits-ai/porcelain.webp",
+      "owner": "art lane; CSS has final integration safeguards",
+      "bytes": 168706,
+      "mainSha256": "5f8733c1668daf29553b8473c4a7d382fc32a7add98e2c4a5d92a94125a779ab",
+      "v5BaselineSha256": "92d3e64d3d2ab77e957d333be265b60a3912f97d16d1e6ebfa33f21a531e82bd",
+      "v5BaselineStatus": "modified",
+      "laneSourceSha256": "5f8733c1668daf29553b8473c4a7d382fc32a7add98e2c4a5d92a94125a779ab",
+      "byteIdenticalToLane": true
+    },
+    {
+      "path": "assets/portraits-ai/puppet.webp",
+      "owner": "art lane; CSS has final integration safeguards",
+      "bytes": 116632,
+      "mainSha256": "641c8faf1edd1f1fcbfab67a7bf48b7f7c8d654033d3b2513376cda9147513b7",
+      "v5BaselineSha256": "ce639048a0d5f7ca23bc8adb838528ae443b7b69d16d6909958d2cb8a1a95cde",
+      "v5BaselineStatus": "modified",
+      "laneSourceSha256": "641c8faf1edd1f1fcbfab67a7bf48b7f7c8d654033d3b2513376cda9147513b7",
+      "byteIdenticalToLane": true
+    },
+    {
+      "path": "assets/portraits-ai/rust.webp",
+      "owner": "art lane; CSS has final integration safeguards",
+      "bytes": 145560,
+      "mainSha256": "f7fa315c845419030cfddacd98dd14ea4dd832cc82afc076d5f92d6fe2458473",
+      "v5BaselineSha256": "8310f43844cf639ae80241a68a1153ac89cb79baa613f7831bc6db988b4764f0",
+      "v5BaselineStatus": "modified",
+      "laneSourceSha256": "f7fa315c845419030cfddacd98dd14ea4dd832cc82afc076d5f92d6fe2458473",
+      "byteIdenticalToLane": true
+    },
+    {
+      "path": "assets/portraits-ai/scribe.webp",
+      "owner": "art lane; CSS has final integration safeguards",
+      "bytes": 195486,
+      "mainSha256": "b1f175b0d82bc25fd1adfcd6b7519b85427c9249744606e085e2b7ba20e5a5da",
+      "v5BaselineSha256": "f67e7ffb0c846a6c973dc98d0dd14ea35b48d9397a70a08cec7dd3f66afbfc4d",
+      "v5BaselineStatus": "modified",
+      "laneSourceSha256": "b1f175b0d82bc25fd1adfcd6b7519b85427c9249744606e085e2b7ba20e5a5da",
+      "byteIdenticalToLane": true
+    },
+    {
+      "path": "assets/portraits-ai/sentry.webp",
+      "owner": "art lane; CSS has final integration safeguards",
+      "bytes": 99514,
+      "mainSha256": "19344ddab14a7396220aad9d5c97c05bf869d9463faa27f8097b0391d5d91a62",
+      "v5BaselineSha256": "0106be6cc21d3c5911f93dfca1977103fd24dd66ad476f5293b17e6e65e2484b",
+      "v5BaselineStatus": "modified",
+      "laneSourceSha256": "19344ddab14a7396220aad9d5c97c05bf869d9463faa27f8097b0391d5d91a62",
+      "byteIdenticalToLane": true
+    },
+    {
+      "path": "assets/portraits-ai/serpent.webp",
+      "owner": "art lane; CSS has final integration safeguards",
+      "bytes": 113190,
+      "mainSha256": "a2888b91ce2d93a5c326160aa2ae3330d8bd9c03c79895017c693c2bd0178c1c",
+      "v5BaselineSha256": "16dec10c7b538d3d38f186880119629d827f2e8343ad4305961ac1c1a7657dee",
+      "v5BaselineStatus": "modified",
+      "laneSourceSha256": "a2888b91ce2d93a5c326160aa2ae3330d8bd9c03c79895017c693c2bd0178c1c",
+      "byteIdenticalToLane": true
+    },
+    {
+      "path": "assets/portraits-ai/thornqueen.webp",
+      "owner": "art lane; CSS has final integration safeguards",
+      "bytes": 120832,
+      "mainSha256": "2971385c34b722013cf1eba86abe804be322741a8a2a5d5e38e667ebc89c9c10",
+      "v5BaselineSha256": "b367d53a6bc8fedb3d85070dc05ee43fac5cbdb9dea69bf173db6d400276949c",
+      "v5BaselineStatus": "modified",
+      "laneSourceSha256": "2971385c34b722013cf1eba86abe804be322741a8a2a5d5e38e667ebc89c9c10",
+      "byteIdenticalToLane": true
+    },
+    {
+      "path": "assets/portraits-ai/warden.webp",
+      "owner": "art lane; CSS has final integration safeguards",
+      "bytes": 113358,
+      "mainSha256": "0e8d453d7a7493198110a0e7ca38aef7888b3126a289448911d38a2ff512f8a4",
+      "v5BaselineSha256": "7b1bf95b5a5dcb7468fd178cf1a2df4f1b8767b24698b25ddb7174020b0afd9d",
+      "v5BaselineStatus": "modified",
+      "laneSourceSha256": "0e8d453d7a7493198110a0e7ca38aef7888b3126a289448911d38a2ff512f8a4",
+      "byteIdenticalToLane": true
+    },
+    {
+      "path": "assets/portraits-ai/widow.webp",
+      "owner": "art lane; CSS has final integration safeguards",
+      "bytes": 199588,
+      "mainSha256": "4f1463e638f15035880cf13496033dd62d582e98f2340280b0a412c9e9280e5d",
+      "v5BaselineSha256": "6ca6121ea9d95a5955dd5993a25db519f5d263763aec7201e64f2107fc49920d",
+      "v5BaselineStatus": "modified",
+      "laneSourceSha256": "4f1463e638f15035880cf13496033dd62d582e98f2340280b0a412c9e9280e5d",
+      "byteIdenticalToLane": true
+    },
+    {
+      "path": "assets/portraits-ai/wisp.webp",
+      "owner": "art lane; CSS has final integration safeguards",
+      "bytes": 107678,
+      "mainSha256": "a9451b31a55cc0c98134dadc29419a4a495a5d7ec972c477a1bfe04b22867028",
+      "v5BaselineSha256": "6484c4ec225eb88c65a72086e1de72b647f6a9aa468523f1ac617e0f0807913d",
+      "v5BaselineStatus": "modified",
+      "laneSourceSha256": "a9451b31a55cc0c98134dadc29419a4a495a5d7ec972c477a1bfe04b22867028",
+      "byteIdenticalToLane": true
+    },
+    {
+      "path": "assets/portraits-ai/wolf.webp",
+      "owner": "art lane; CSS has final integration safeguards",
+      "bytes": 133188,
+      "mainSha256": "39d0cfe2fe0d5bd38cdf8eddb33f317e2be25bf6db0a182dd2ad1ebe0ed15479",
+      "v5BaselineSha256": "edb8a3f682def748e6c9d2178d990db164c91c49b19bc04ce0c38ad64839e67b",
+      "v5BaselineStatus": "modified",
+      "laneSourceSha256": "39d0cfe2fe0d5bd38cdf8eddb33f317e2be25bf6db0a182dd2ad1ebe0ed15479",
+      "byteIdenticalToLane": true
+    },
+    {
+      "path": "css/style.css",
+      "owner": "art lane; CSS has final integration safeguards",
+      "bytes": 83932,
+      "mainSha256": "d0376ccb225433b33066ffb96a77a12384b98dc7eee456b6a869e022f7064885",
+      "v5BaselineSha256": "b559ecca465b3f70e4b32c84d049a86e309db1de087eca4b4addc83f8447045a",
+      "v5BaselineStatus": "modified",
+      "laneSourceSha256": "47868d344ccbf85420370e6d0adb00c6101d312a82869ea1739e794d3e8e4d8c",
+      "byteIdenticalToLane": false
+    },
+    {
+      "path": "dist/ember-spire-single.html",
+      "owner": "integration build/checkpoint",
+      "bytes": 6302637,
+      "mainSha256": "c32e833619ac40cd5aa9ae7f97cadaedd4fb1f9d999564e8b3013bcbac4a97e6",
+      "v5BaselineSha256": "19abaf06e68b52b36faffa30c1ab96798b51c1f73019583769ec2dfdb3b0bfb6",
+      "v5BaselineStatus": "modified",
+      "laneSourceSha256": null,
+      "byteIdenticalToLane": null
+    },
+    {
+      "path": "js/combat.js",
+      "owner": "integration hygiene: remove inherited trailing whitespace",
+      "bytes": 11944,
+      "mainSha256": "e5a1fa3ad29a87d3f04e1ca233d4112d594fa8af59ab230170e41741377cc99f",
+      "v5BaselineSha256": "d4cb60381a61876e8ad2e9eb2d9d3de92746573ae8b4063c69691b154ad93f25",
+      "v5BaselineStatus": "modified",
+      "laneSourceSha256": null,
+      "byteIdenticalToLane": null
+    },
+    {
+      "path": "js/core.js",
+      "owner": "integration: product version only",
+      "bytes": 2560,
+      "mainSha256": "f5ec3050f46ca51b257e3831574f0f5e2fd193f90747e939ac5c55c8e2fc76bd",
+      "v5BaselineSha256": "79423810db25adede52ce717afcd787346ff4c0253252467eee8fc21c7944cb5",
+      "v5BaselineStatus": "modified",
+      "laneSourceSha256": null,
+      "byteIdenticalToLane": null
+    },
+    {
+      "path": "js/fx.js",
+      "owner": "FX lane; portrait scale integration",
+      "bytes": 50471,
+      "mainSha256": "44a385f3bc1160b8d97ef25b33860e1d2c8193a7b09e03a71c21ca9d21543805",
+      "v5BaselineSha256": "43c1942557465e53e0d16b2147ce8d2b4ec75cc74e37f5a7a668c1425dc4f6da",
+      "v5BaselineStatus": "modified",
+      "laneSourceSha256": "ece5aeaa94ea45d52dc943f3480d48dad47fa17fb2ab4c4784b9e252b0cbfb18",
+      "byteIdenticalToLane": false
+    },
+    {
+      "path": "reports/v6-balance.json",
+      "owner": "integration verification/evidence",
+      "bytes": 568649,
+      "mainSha256": "132151c443bf1c93b0d2e66d5ecba40a4c1156a49e5d5f6136303d139d4bc879",
+      "v5BaselineSha256": null,
+      "v5BaselineStatus": "new",
+      "laneSourceSha256": null,
+      "byteIdenticalToLane": null
+    },
+    {
+      "path": "reports/v6-engine.json",
+      "owner": "integration verification/evidence",
+      "bytes": 3685,
+      "mainSha256": "8ce3fbe9085a44a4055bc814bab84fe1d2be6fb556c012de5e3c251c99d91150",
+      "v5BaselineSha256": null,
+      "v5BaselineStatus": "new",
+      "laneSourceSha256": null,
+      "byteIdenticalToLane": null
+    },
+    {
+      "path": "reports/v6-folder-acceptance.json",
+      "owner": "integration verification/evidence",
+      "bytes": 31042,
+      "mainSha256": "0efb88823dbc014b82a641ea49b75362c5be8441e3c7441dcfb128a02cce08aa",
+      "v5BaselineSha256": null,
+      "v5BaselineStatus": "new",
+      "laneSourceSha256": null,
+      "byteIdenticalToLane": null
+    },
+    {
+      "path": "reports/v6-integration.json",
+      "owner": "integration verification/evidence",
+      "bytes": 1416,
+      "mainSha256": "3a4505c98ca5276d37023143e275f794015fea393a3920a7d4967eb5640a9178",
+      "v5BaselineSha256": null,
+      "v5BaselineStatus": "new",
+      "laneSourceSha256": null,
+      "byteIdenticalToLane": null
+    },
+    {
+      "path": "reports/v6-performance-before-mobile-fix.json",
+      "owner": "integration verification/evidence",
+      "bytes": 15044,
+      "mainSha256": "60ef579faf3159d63a2b4eb4a008d2ab29a26f84def008ae02b8690c89776464",
+      "v5BaselineSha256": null,
+      "v5BaselineStatus": "new",
+      "laneSourceSha256": null,
+      "byteIdenticalToLane": null
+    },
+    {
+      "path": "reports/v6-performance-contended.json",
+      "owner": "integration verification/evidence",
+      "bytes": 15233,
+      "mainSha256": "8fc86fb10759d3b086c876e76f667a2dfee19c680a6193f80d7c61e5f0483d6c",
+      "v5BaselineSha256": null,
+      "v5BaselineStatus": "new",
+      "laneSourceSha256": null,
+      "byteIdenticalToLane": null
+    },
+    {
+      "path": "reports/v6-performance-control.json",
+      "owner": "integration verification/evidence",
+      "bytes": 4350,
+      "mainSha256": "06a984df81406d1d3325c8a3106360c62c87a7f7c9aad399a7b1ab1901eb5ffb",
+      "v5BaselineSha256": null,
+      "v5BaselineStatus": "new",
+      "laneSourceSha256": null,
+      "byteIdenticalToLane": null
+    },
+    {
+      "path": "reports/v6-performance-investigation.json",
+      "owner": "integration verification/evidence",
+      "bytes": 2198,
+      "mainSha256": "b058bcc1f9ef37699ab57ce4270fd3685c017f9d7f35c802dc632a594d5cf3e8",
+      "v5BaselineSha256": null,
+      "v5BaselineStatus": "new",
+      "laneSourceSha256": null,
+      "byteIdenticalToLane": null
+    },
+    {
+      "path": "reports/v6-performance.json",
+      "owner": "integration verification/evidence",
+      "bytes": 15236,
+      "mainSha256": "e28a126122c298de29b3144eb8df27c1ad1102be21844aceec4c9ca176732dfb",
+      "v5BaselineSha256": null,
+      "v5BaselineStatus": "new",
+      "laneSourceSha256": null,
+      "byteIdenticalToLane": null
+    },
+    {
+      "path": "reports/v6-single-acceptance.json",
+      "owner": "integration verification/evidence",
+      "bytes": 31195,
+      "mainSha256": "5a4ee34e25abe9e0d1d034d18aa13ae3bc83f0034069843c84cf715187780a3a",
+      "v5BaselineSha256": null,
+      "v5BaselineStatus": "new",
+      "laneSourceSha256": null,
+      "byteIdenticalToLane": null
+    },
+    {
+      "path": "shots/v6-review-contact.png",
+      "owner": "integration verification/evidence",
+      "bytes": 1164000,
+      "mainSha256": "81991c08a5c03f388303c0688e034b6c8f1bb6a3abc414807e9211f9124231f6",
+      "v5BaselineSha256": null,
+      "v5BaselineStatus": "new",
+      "laneSourceSha256": null,
+      "byteIdenticalToLane": null
+    },
+    {
+      "path": "tests/v6-acceptance.cjs",
+      "owner": "integration verification/evidence",
+      "bytes": 25603,
+      "mainSha256": "bf98a2e03930d225c175e49aed8eeee715691c104bd422dac5fcbb7742e22e54",
+      "v5BaselineSha256": null,
+      "v5BaselineStatus": "new",
+      "laneSourceSha256": null,
+      "byteIdenticalToLane": null
+    },
+    {
+      "path": "tests/v6-performance.cjs",
+      "owner": "integration verification/evidence",
+      "bytes": 3446,
+      "mainSha256": "c9bf20e96613fc23e4ef58a3ba95c3766af09c49b644e6a21530cf7f3115c166",
+      "v5BaselineSha256": null,
+      "v5BaselineStatus": "new",
+      "laneSourceSha256": null,
+      "byteIdenticalToLane": null
+    },
+    {
+      "path": "tools/empress-guide.png",
+      "owner": "art lane; CSS has final integration safeguards",
+      "bytes": 21702,
+      "mainSha256": "0a2e086121db3d0eae54047c41841092659de025441c0c31ac8a3612c971ed1a",
+      "v5BaselineSha256": null,
+      "v5BaselineStatus": "new",
+      "laneSourceSha256": "0a2e086121db3d0eae54047c41841092659de025441c0c31ac8a3612c971ed1a",
+      "byteIdenticalToLane": true
+    },
+    {
+      "path": "tools/matte_portraits.py",
+      "owner": "art lane; CSS has final integration safeguards",
+      "bytes": 6198,
+      "mainSha256": "9dd3bd3609973388dd521584d733d1b6d64ee2c5394a24f3f1afec2abfd74d44",
+      "v5BaselineSha256": null,
+      "v5BaselineStatus": "new",
+      "laneSourceSha256": "9dd3bd3609973388dd521584d733d1b6d64ee2c5394a24f3f1afec2abfd74d44",
+      "byteIdenticalToLane": true
+    },
+    {
+      "path": "tools/requirements-matte.txt",
+      "owner": "art lane; CSS has final integration safeguards",
+      "bytes": 45,
+      "mainSha256": "593c837fa3d389f14c9bb9c8cc9107ab7fdf65fafe6990e02bd18bb55d3e5677",
+      "v5BaselineSha256": null,
+      "v5BaselineStatus": "new",
+      "laneSourceSha256": "593c837fa3d389f14c9bb9c8cc9107ab7fdf65fafe6990e02bd18bb55d3e5677",
+      "byteIdenticalToLane": true
+    },
+    {
+      "path": "tools/update_v6_manifest.py",
+      "owner": "art lane; CSS has final integration safeguards",
+      "bytes": 2671,
+      "mainSha256": "813198e5b462671833f45c451651df14ccf8968f7cb5ee7486f7ed21d1c922ba",
+      "v5BaselineSha256": null,
+      "v5BaselineStatus": "new",
+      "laneSourceSha256": "813198e5b462671833f45c451651df14ccf8968f7cb5ee7486f7ed21d1c922ba",
+      "byteIdenticalToLane": true
+    },
+    {
+      "path": "tools/v6-evidence.cjs",
+      "owner": "art lane; CSS has final integration safeguards",
+      "bytes": 4419,
+      "mainSha256": "e2fe43a1c685e1e2a0d3b1af4156b7570f6c1da349a792a0a8bb430e4df7c505",
+      "v5BaselineSha256": null,
+      "v5BaselineStatus": "new",
+      "laneSourceSha256": "e2fe43a1c685e1e2a0d3b1af4156b7570f6c1da349a792a0a8bb430e4df7c505",
+      "byteIdenticalToLane": true
+    },
+    {
+      "path": "tools/v6-fx-evidence.cjs",
+      "owner": "integration verification/evidence",
+      "bytes": 3703,
+      "mainSha256": "46fdea71dfdb0893686db81007e82f55843155b6fd29647b0903062dbf80de9c",
+      "v5BaselineSha256": null,
+      "v5BaselineStatus": "new",
+      "laneSourceSha256": null,
+      "byteIdenticalToLane": null
+    },
+    {
+      "path": "tools/v6-matte-proof.py",
+      "owner": "art lane; CSS has final integration safeguards",
+      "bytes": 2384,
+      "mainSha256": "fdfe6ce2d65dc42613744e7e48e1d8d390070d94c22da15871cf1b09ccf6652c",
+      "v5BaselineSha256": null,
+      "v5BaselineStatus": "new",
+      "laneSourceSha256": "fdfe6ce2d65dc42613744e7e48e1d8d390070d94c22da15871cf1b09ccf6652c",
+      "byteIdenticalToLane": true
+    },
+    {
+      "path": "vendor/gsap.min.js",
+      "owner": "integration hygiene: remove inherited trailing whitespace",
+      "bytes": 73356,
+      "mainSha256": "986059bbe1f7ee827095feb2b66a53268b0a7c11af727b53f48d003f009ddcd0",
+      "v5BaselineSha256": "3d1bea374ab1b703cc5c4105358eec63c4465efdc573931dc116e34a0a190c1b",
+      "v5BaselineStatus": "modified",
+      "laneSourceSha256": null,
+      "byteIdenticalToLane": null
+    },
+    {
+      "path": "versions/v6.html",
+      "owner": "integration build/checkpoint",
+      "bytes": 6302637,
+      "mainSha256": "c32e833619ac40cd5aa9ae7f97cadaedd4fb1f9d999564e8b3013bcbac4a97e6",
+      "v5BaselineSha256": null,
+      "v5BaselineStatus": "new",
+      "laneSourceSha256": null,
+      "byteIdenticalToLane": null
+    }
+  ],
+  "reportSelfIndex": "This audit report is excluded from files.",
+  "integrations": {
+    "js/core.js": "VERSION 6.0.0; SAVE_VERSION remains 2",
+    "js/fx.js": "portraitScale keeps art scale through idle/recoil motion",
+    "css/style.css": "compact tutorial positioning and mobile filter safeguards follow art styles",
+    "other": "docs, v6 tests/reports, curated contact sheet, dist and versions/v6"
+  },
+  "preservedCheckpoints": [
+    {
+      "path": "versions/v1.html",
+      "bytes": 86208,
+      "sha256": "d1283182de0ce1ad8d46e1e2825b8daa1e54b5228d62146355488978d896dbda",
+      "byteIdenticalToV5Baseline": true
+    },
+    {
+      "path": "versions/v2.html",
+      "bytes": 823442,
+      "sha256": "c3af6cfef971d8564b5c29be259f48e17b18fc3acb4f6db44ba6369e9e338ef1",
+      "byteIdenticalToV5Baseline": true
+    },
+    {
+      "path": "versions/v3.html",
+      "bytes": 841930,
+      "sha256": "744a03c786b176621f125ffa79af22dbcd182b03e030597534c89024b23dc851",
+      "byteIdenticalToV5Baseline": true
+    },
+    {
+      "path": "versions/v4.html",
+      "bytes": 3782584,
+      "sha256": "cacc0f8e02dc74e2672892eca1f99378c12e14eb65e37d90412a28f94e917277",
+      "byteIdenticalToV5Baseline": true
+    },
+    {
+      "path": "versions/v5.html",
+      "bytes": 4604799,
+      "sha256": "19abaf06e68b52b36faffa30c1ab96798b51c1f73019583769ec2dfdb3b0bfb6",
+      "byteIdenticalToV5Baseline": true
+    }
+  ],
+  "build": {
+    "assets/manifest.json": {
+      "bytes": 48854,
+      "sha256": "8e57b7e93244e909210bc6954dfcf2b2d1a23e8bce171b79ba861caff4dbd7a3"
+    },
+    "dist/ember-spire-single.html": {
+      "bytes": 6302637,
+      "sha256": "c32e833619ac40cd5aa9ae7f97cadaedd4fb1f9d999564e8b3013bcbac4a97e6"
+    },
+    "versions/v6.html": {
+      "bytes": 6302637,
+      "sha256": "c32e833619ac40cd5aa9ae7f97cadaedd4fb1f9d999564e8b3013bcbac4a97e6"
+    },
+    "distMatchesV6": true
+  }
+}

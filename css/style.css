@@ -182,3 +182,52 @@ button:active{transform:translateY(1px) scale(.95)}
 /* Keep mobile glows local so impacts do not rasterize stacked blur surfaces. */
 @media(max-width:900px) and (orientation:landscape){.portrait>img{filter:drop-shadow(0 7px 6px #030604a0)}.enemy.targeted .portrait,.scene-layer img,.fx-slash,.fx-impact,.fx-fire-column,.fx-ember-flare,.fx-shield,.fx-nova{filter:none}.ember-spark.v5-spark{box-shadow:0 0 6px currentColor}}
 @media(prefers-reduced-motion:reduce){#ember-particles,#native-embers{display:none!important}.combat:before,.combat .combat-ambient:after{animation:none!important}.combat.low-health:after,.combatant.has-burn .portrait:after,.combatant.has-poison .portrait:after{animation:none!important}.v5-fx,.v5-projectile,.v5-white-flash,.v5-rain,.v5-spark,.damage-float,.turn-banner,.reward-flip-in,.path-glimmer,.path-lit,.empower-flare,.card-art:after{animation:none!important}.card{transition:none!important}.card.selected{transform:none}.card:hover{transform:none}}
+
+/* v6 art polish: shared grade, portrait integration, and restrained materials. */
+:root{--grade-shadow:rgba(21,39,47,.22);--grade-light:rgba(224,143,78,.12);--material-edge:#9a8463}
+.scene:not(.menu):not(.combat):before{content:"";position:absolute;inset:0;z-index:14;pointer-events:none;opacity:.7;background:linear-gradient(155deg,var(--grade-shadow),transparent 36%,rgba(225,151,89,.055) 72%,transparent),radial-gradient(ellipse at 50% 46%,transparent 45%,rgba(4,9,11,.36) 100%);mix-blend-mode:soft-light}
+.scene:after{opacity:.12;mix-blend-mode:soft-light;background-image:radial-gradient(ellipse at 50% 50%,transparent 52%,rgba(3,8,10,.58) 100%),linear-gradient(118deg,rgba(104,151,176,.05),transparent 48%,rgba(238,160,91,.07)),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.7' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Cpath fill='%23aaa' opacity='.4' filter='url(%23n)' d='M0 0h180v180H0z'/%3E%3C/svg%3E")}
+.topbar{background:linear-gradient(180deg,#19201deF,#111815f5);box-shadow:inset 0 1px #bdac7a18,0 5px 18px #03060538;border-bottom-color:#796a4b88}
+button{background:linear-gradient(180deg,#29302bd9,#151c19ed);box-shadow:inset 0 1px #eee0bc13,0 3px 8px #0003}
+button:hover{background:linear-gradient(180deg,#383c31,#20251f)}
+.primary{background:linear-gradient(145deg,#edb36e,#c67b45 72%,#9e603a);border-color:#f0c889;color:#211b14;box-shadow:inset 0 1px #fff5d678,inset 0 -2px #7542244a,0 7px 24px #bd703c35}
+.primary:hover{background:linear-gradient(145deg,#f5c786,#d18a50 72%,#ac6840)}
+.menu-landscape>img{filter:saturate(.78) brightness(.76) contrast(1.04)}
+.selection{background:radial-gradient(ellipse at 39% 51%,#4a4030 0,#29352f 30%,#111916 72%)}
+.character-select{width:86%;grid-template-columns:1.1fr .9fr;gap:4%}
+.character-art{position:relative;isolation:isolate;align-items:flex-end}
+.character-art:before{content:"";position:absolute;z-index:-1;left:12%;right:12%;bottom:2%;height:75%;border-radius:50%;background:radial-gradient(ellipse,#d993543d 0,rgba(133,164,145,.14) 38%,transparent 72%);filter:blur(18px)}
+.character-art img{width:min(100%,390px);height:100%;object-fit:contain;transform:scale(1.08);filter:saturate(.9) sepia(.05) drop-shadow(0 13px 11px #030605b8) drop-shadow(0 0 15px #d9985527)}
+.combat-ambient:before{filter:saturate(.62) brightness(.62) contrast(1.08) blur(1px);transform:scale(1.04)}
+.combat.act2 .combat-ambient:before{filter:saturate(.68) brightness(.72) contrast(1.04) blur(1px);transform:scale(1.04)}
+.scene-layer img{filter:saturate(.7) brightness(.72) blur(.55px) drop-shadow(0 12px 20px #08100bcc)}
+.battlefield:before{left:12%;right:10%;bottom:2%;height:23%;background:radial-gradient(ellipse at 50% 80%,#e39c5738 0,rgba(171,102,59,.2) 30%,rgba(58,86,76,.12) 53%,transparent 77%);filter:blur(9px)}
+.battlefield:after{content:"";position:absolute;z-index:0;pointer-events:none;left:6%;right:5%;bottom:1%;height:17%;background:linear-gradient(0deg,rgba(132,151,137,.22),transparent 78%),radial-gradient(ellipse,rgba(203,165,113,.17),transparent 70%);filter:blur(8px);opacity:.62}
+.combatant{z-index:1;isolation:isolate}
+.portrait{isolation:isolate}
+.portrait:before{content:"";position:absolute;z-index:0;pointer-events:none;left:17%;right:17%;bottom:1%;height:9%;border-radius:50%;background:radial-gradient(ellipse,#070b09a8 0 28%,rgba(206,139,77,.42) 42%,rgba(207,145,86,.16) 63%,transparent 78%);filter:blur(7px);transform:scaleX(1.08)}
+.portrait>img{z-index:1;transform:scale(1.13);transform-origin:50% 96%;filter:saturate(.91) sepia(.045) brightness(.95) drop-shadow(0 8px 6px #030604c4) drop-shadow(0 0 11px #daa06432)}
+.hero .portrait>img{transform:scale(1.17);filter:saturate(.94) sepia(.06) brightness(.98) drop-shadow(0 9px 7px #030604c7) drop-shadow(0 0 15px #e9a66043)}
+.enemy .portrait>img{filter:saturate(.82) sepia(.04) brightness(.91) drop-shadow(0 8px 7px #030604c9) drop-shadow(0 0 11px #9ab6b238)}
+.card{background:linear-gradient(145deg,#343a30 0,#222b26 44%,#1b2522 100%);border-color:#ad916c;box-shadow:inset 0 1px #f3d6a224,inset 1px 0 #dfc18b12,inset 0 -16px 28px #050a0833,0 9px 18px #0009}
+.card:before{inset:4px;border-color:#d5b37849;box-shadow:inset 0 0 16px #0a0e0b58,0 0 0 1px #090d0b49}
+.card:after{content:"";position:absolute;z-index:4;top:8px;right:8px;width:8px;height:8px;transform:rotate(45deg);border:1px solid #f3d7a1;background:linear-gradient(135deg,#fff0bc,#c28743 55%,#604126);box-shadow:0 1px 4px #000a;pointer-events:none}
+.card.rare:after{background:linear-gradient(135deg,#e3f3ed,#79b0aa 55%,#385d64);border-color:#c2ddd1}
+.card.legendary:after{width:10px;height:10px;background:linear-gradient(135deg,#fff0c3,#df9a4d 48%,#824759);border-color:#ffe0a5;box-shadow:0 0 8px #e7ae5c99}
+.card.poison{background:linear-gradient(145deg,#314238,#1e302b 58%,#17241f)}
+.card.guard{background:linear-gradient(145deg,#394248,#263237 58%,#1d272a)}
+.card-art{background:linear-gradient(145deg,#1d2521,#0c1412);box-shadow:inset 0 1px #e2bf7740,inset 0 -1px #060b09}
+.card-art img{filter:saturate(.84) sepia(.05) contrast(1.04)}
+.map-screen,.node-screen,.reward-screen,.selection{isolation:isolate}
+.map-copy,.node-screen>section,.map-note{position:relative}
+.route-map,.node-illustration{filter:saturate(.78) contrast(1.04)}
+.node-illustration>img{filter:saturate(.78) brightness(.76) contrast(1.05) drop-shadow(0 12px 20px #0009)}
+.map-copy,.node-screen>section{ text-shadow:0 2px 13px #05090766 }
+.choice,.shop-items article,.shop-relics button,.reward-choice{background-color:#202923;border-color:#8b7857;box-shadow:inset 0 1px #e9d4a31b,inset 0 -10px 24px #05080738,0 8px 18px #0005}
+.hand-zone{background:linear-gradient(0deg,#0c1312f5 68%,#101815ed);border-top-color:#776746a3;box-shadow:0 -8px 22px #03070642,inset 0 1px #e6d2a11a}
+.energy-orb{background:radial-gradient(circle at 38% 28%,#52503b,#25291f 56%,#131916);box-shadow:inset 0 0 18px #e3ae5a30,0 0 0 3px #ac96651a,0 4px 12px #0008}
+@media(max-height:450px) and (orientation:landscape){.character-art img{transform:scale(1.04)}.portrait>img{transform:scale(1.08)}.hero .portrait>img{transform:scale(1.12)}.portrait:before{filter:blur(5px)}.battlefield:after{height:14%;filter:blur(6px)}}
+@media(min-width:701px) and (max-width:900px) and (max-height:450px) and (orientation:landscape){.tutorial-card{left:8px;transform:none}}
+@media(prefers-reduced-motion:reduce){.scene-layer img,.combat-ambient:before{transform:none}}
+/* Preserve the existing low-cost mobile FX filters after the v6 art layer. */
+@media(max-width:900px) and (orientation:landscape){.portrait>img{filter:drop-shadow(0 7px 6px #030604a0)}.hero .portrait>img,.enemy .portrait>img{filter:drop-shadow(0 7px 6px #030604a0)}.enemy.targeted .portrait,.scene-layer img,.fx-slash,.fx-impact,.fx-fire-column,.fx-ember-flare,.fx-shield,.fx-nova{filter:none}.ember-spark.v5-spark{box-shadow:0 0 6px currentColor}}

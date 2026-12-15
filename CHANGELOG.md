@@ -1,5 +1,12 @@
 # Changelog
 
+## 6.0.0 · v6 — 2026-12-15
+
+- Merged the art polish lane: 28 rematted alpha WebP portraits, shared deep teal / warm gold / cinnabar grading, background retreat, grounded contact shadows and fog, unified card and panel materials, and static grain/vignette treatment across menu, map, event, shop, rest, and combat.
+- Merged the FX polish lane in `js/fx.js`: wider mobile slash arcs, refined timing and layering, 640ms portrait death dissolve with ash/ember lift, capped temporary nodes at 96, reduced-motion handling, and tuned ember budgets.
+- Kept gameplay rules, save schema 2, and v1–v5 checkpoints unchanged; built the offline versions/v6.html checkpoint after browser acceptance. Shared-VM performance limits are recorded in STATUS.md.
+- Recorded v6 acceptance, balance, performance, offline request, portrait orientation, old-save, and visual review evidence in STATUS.md and reports/v6-*.json.
+
 ## 5.0.0 · v5 — 2026-12-15
 
 - Expanded 71→108 cards, 19→25 enemies, 14→24 events, and 28→40 relics. Added innate, retained, burn-hand and colorless cards, weighted rewards, enemy summons/enrage, a conditional event chain, reserved ember, and new map/rest/shop/relic interactions.

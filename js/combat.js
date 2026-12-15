@@ -52,7 +52,7 @@
   if(b.powers.venom)live(b).forEach(e=>E.applyStatus(r,e,'poison',b.powers.venom));
   if(r.hp<=0){r.phase='lost';return;}
   E.trigger(r,'turn');
-  
+
   E.draw(r,5+(b.powers.drawturn||0));b.previousBurns=0;if(!b.hand.length&&!b.draw.length&&!b.discard.length){b.ember=Math.min(12,b.ember+1);E.log(r,'牌尽续燃：获得1余烬。');}
   live(b).forEach(e=>e.intent=E.intent(e));E.checkBattle(r);
  };

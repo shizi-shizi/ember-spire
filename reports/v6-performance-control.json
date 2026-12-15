@@ -1,0 +1,201 @@
+{
+  "version": "6.0.0",
+  "baseline": "versions/v5.html",
+  "method": "Idle battle control: Chromium headless, isolated browser per edition and viewport, 2s warm-up, three 2s requestAnimationFrame windows, no screenshots; shared VM; no physical phone data",
+  "cases": [
+    {
+      "edition": "v5",
+      "viewport": "844x390",
+      "frames": 93,
+      "fps": 45.7,
+      "meanFrameMs": 21.86,
+      "maxFrameMs": 66.7,
+      "over33ms": 22,
+      "samples": [
+        {
+          "frames": 93,
+          "fps": 46.1,
+          "meanFrameMs": 21.68,
+          "maxFrameMs": 66.6,
+          "over33ms": 20
+        },
+        {
+          "frames": 78,
+          "fps": 39,
+          "meanFrameMs": 25.64,
+          "maxFrameMs": 100,
+          "over33ms": 21
+        },
+        {
+          "frames": 93,
+          "fps": 45.7,
+          "meanFrameMs": 21.86,
+          "maxFrameMs": 66.7,
+          "over33ms": 22
+        }
+      ]
+    },
+    {
+      "edition": "v5",
+      "viewport": "667x375",
+      "frames": 110,
+      "fps": 54.1,
+      "meanFrameMs": 18.48,
+      "maxFrameMs": 50,
+      "over33ms": 10,
+      "samples": [
+        {
+          "frames": 115,
+          "fps": 57.5,
+          "meanFrameMs": 17.39,
+          "maxFrameMs": 50,
+          "over33ms": 4
+        },
+        {
+          "frames": 110,
+          "fps": 54.1,
+          "meanFrameMs": 18.48,
+          "maxFrameMs": 50,
+          "over33ms": 10
+        },
+        {
+          "frames": 99,
+          "fps": 49.1,
+          "meanFrameMs": 20.37,
+          "maxFrameMs": 66.7,
+          "over33ms": 13
+        }
+      ]
+    },
+    {
+      "edition": "v6-folder",
+      "viewport": "844x390",
+      "frames": 55,
+      "fps": 27.3,
+      "meanFrameMs": 36.67,
+      "maxFrameMs": 100,
+      "over33ms": 22,
+      "samples": [
+        {
+          "frames": 54,
+          "fps": 27,
+          "meanFrameMs": 37.04,
+          "maxFrameMs": 83.4,
+          "over33ms": 24
+        },
+        {
+          "frames": 58,
+          "fps": 27.8,
+          "meanFrameMs": 35.92,
+          "maxFrameMs": 83.4,
+          "over33ms": 21
+        },
+        {
+          "frames": 55,
+          "fps": 27.3,
+          "meanFrameMs": 36.67,
+          "maxFrameMs": 100,
+          "over33ms": 22
+        }
+      ]
+    },
+    {
+      "edition": "v6-folder",
+      "viewport": "667x375",
+      "frames": 69,
+      "fps": 34.2,
+      "meanFrameMs": 29.22,
+      "maxFrameMs": 66.7,
+      "over33ms": 22,
+      "samples": [
+        {
+          "frames": 69,
+          "fps": 34.2,
+          "meanFrameMs": 29.22,
+          "maxFrameMs": 66.7,
+          "over33ms": 22
+        },
+        {
+          "frames": 73,
+          "fps": 35.6,
+          "meanFrameMs": 28.08,
+          "maxFrameMs": 66.7,
+          "over33ms": 21
+        },
+        {
+          "frames": 49,
+          "fps": 23.5,
+          "meanFrameMs": 42.51,
+          "maxFrameMs": 166.7,
+          "over33ms": 23
+        }
+      ]
+    },
+    {
+      "edition": "v6-single",
+      "viewport": "844x390",
+      "frames": 36,
+      "fps": 17.4,
+      "meanFrameMs": 57.41,
+      "maxFrameMs": 100.1,
+      "over33ms": 24,
+      "samples": [
+        {
+          "frames": 36,
+          "fps": 17.4,
+          "meanFrameMs": 57.41,
+          "maxFrameMs": 100.1,
+          "over33ms": 24
+        },
+        {
+          "frames": 34,
+          "fps": 16.9,
+          "meanFrameMs": 59.31,
+          "maxFrameMs": 116.7,
+          "over33ms": 26
+        },
+        {
+          "frames": 58,
+          "fps": 28.8,
+          "meanFrameMs": 34.77,
+          "maxFrameMs": 83.4,
+          "over33ms": 21
+        }
+      ]
+    },
+    {
+      "edition": "v6-single",
+      "viewport": "667x375",
+      "frames": 66,
+      "fps": 33,
+      "meanFrameMs": 30.3,
+      "maxFrameMs": 66.7,
+      "over33ms": 20,
+      "samples": [
+        {
+          "frames": 66,
+          "fps": 33,
+          "meanFrameMs": 30.3,
+          "maxFrameMs": 66.7,
+          "over33ms": 20
+        },
+        {
+          "frames": 63,
+          "fps": 31.5,
+          "meanFrameMs": 31.75,
+          "maxFrameMs": 83.3,
+          "over33ms": 22
+        },
+        {
+          "frames": 67,
+          "fps": 33.5,
+          "meanFrameMs": 29.85,
+          "maxFrameMs": 66.8,
+          "over33ms": 20
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "external": []
+}

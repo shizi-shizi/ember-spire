@@ -1,0 +1,682 @@
+{
+  "version": "6.0.0",
+  "method": "Chromium headless; isolated browser per edition/viewport; no screenshots during frame samples; 2s measured windows after 2s scene warm-up; 3 samples per case, all retained; median FPS as representative; shared VM, no physical phone data",
+  "cases": [
+    {
+      "edition": "folder",
+      "viewport": "844x390",
+      "kind": "idle",
+      "frames": 93,
+      "fps": 46.5,
+      "activeFps": 44.7,
+      "meanFrameMs": 21.51,
+      "maxFrameMs": 50.1,
+      "over33ms": 20,
+      "fxNodes": 0,
+      "samples": [
+        {
+          "frames": 119,
+          "fps": 59,
+          "activeFps": 57.5,
+          "meanFrameMs": 16.95,
+          "maxFrameMs": 49.9,
+          "over33ms": 1,
+          "fxNodes": 0
+        },
+        {
+          "frames": 93,
+          "fps": 46.5,
+          "activeFps": 44.7,
+          "meanFrameMs": 21.51,
+          "maxFrameMs": 50.1,
+          "over33ms": 20,
+          "fxNodes": 0
+        },
+        {
+          "frames": 90,
+          "fps": 44.3,
+          "activeFps": 40,
+          "meanFrameMs": 22.59,
+          "maxFrameMs": 66.8,
+          "over33ms": 21,
+          "fxNodes": 0
+        }
+      ],
+      "pass": false
+    },
+    {
+      "edition": "folder",
+      "viewport": "844x390",
+      "kind": "hit",
+      "frames": 85,
+      "fps": 42.5,
+      "activeFps": 36.3,
+      "meanFrameMs": 23.53,
+      "maxFrameMs": 66.7,
+      "over33ms": 27,
+      "fxNodes": 0,
+      "samples": [
+        {
+          "frames": 85,
+          "fps": 42.5,
+          "activeFps": 36.3,
+          "meanFrameMs": 23.53,
+          "maxFrameMs": 66.7,
+          "over33ms": 27,
+          "fxNodes": 0
+        },
+        {
+          "frames": 86,
+          "fps": 42.6,
+          "activeFps": 35,
+          "meanFrameMs": 23.45,
+          "maxFrameMs": 83.3,
+          "over33ms": 27,
+          "fxNodes": 0
+        },
+        {
+          "frames": 81,
+          "fps": 40.2,
+          "activeFps": 36.3,
+          "meanFrameMs": 24.9,
+          "maxFrameMs": 83.4,
+          "over33ms": 31,
+          "fxNodes": 0
+        }
+      ],
+      "pass": false
+    },
+    {
+      "edition": "folder",
+      "viewport": "844x390",
+      "kind": "burn",
+      "frames": 76,
+      "fps": 37.7,
+      "activeFps": 29.4,
+      "meanFrameMs": 26.53,
+      "maxFrameMs": 116.7,
+      "over33ms": 28,
+      "fxNodes": 0,
+      "samples": [
+        {
+          "frames": 76,
+          "fps": 37.7,
+          "activeFps": 29.4,
+          "meanFrameMs": 26.53,
+          "maxFrameMs": 116.7,
+          "over33ms": 28,
+          "fxNodes": 0
+        },
+        {
+          "frames": 78,
+          "fps": 38.7,
+          "activeFps": 31.3,
+          "meanFrameMs": 25.85,
+          "maxFrameMs": 83.4,
+          "over33ms": 30,
+          "fxNodes": 0
+        },
+        {
+          "frames": 66,
+          "fps": 32.7,
+          "activeFps": 30,
+          "meanFrameMs": 30.55,
+          "maxFrameMs": 116.7,
+          "over33ms": 36,
+          "fxNodes": 0
+        }
+      ],
+      "pass": false
+    },
+    {
+      "edition": "folder",
+      "viewport": "844x390",
+      "kind": "boss",
+      "frames": 58,
+      "fps": 28.8,
+      "activeFps": 21.3,
+      "meanFrameMs": 34.77,
+      "maxFrameMs": 116.6,
+      "over33ms": 26,
+      "fxNodes": 0,
+      "samples": [
+        {
+          "frames": 38,
+          "fps": 18.8,
+          "activeFps": 3.8,
+          "meanFrameMs": 53.07,
+          "maxFrameMs": 500,
+          "over33ms": 21,
+          "fxNodes": 0
+        },
+        {
+          "frames": 61,
+          "fps": 30.2,
+          "activeFps": 17.9,
+          "meanFrameMs": 33.06,
+          "maxFrameMs": 166.6,
+          "over33ms": 28,
+          "fxNodes": 0
+        },
+        {
+          "frames": 58,
+          "fps": 28.8,
+          "activeFps": 21.3,
+          "meanFrameMs": 34.77,
+          "maxFrameMs": 116.6,
+          "over33ms": 26,
+          "fxNodes": 0
+        }
+      ],
+      "pass": false
+    },
+    {
+      "edition": "folder",
+      "viewport": "667x375",
+      "kind": "idle",
+      "frames": 97,
+      "fps": 48.1,
+      "activeFps": 47.5,
+      "meanFrameMs": 20.79,
+      "maxFrameMs": 50,
+      "over33ms": 20,
+      "fxNodes": 0,
+      "samples": [
+        {
+          "frames": 102,
+          "fps": 50.6,
+          "activeFps": 51.3,
+          "meanFrameMs": 19.77,
+          "maxFrameMs": 66.6,
+          "over33ms": 15,
+          "fxNodes": 0
+        },
+        {
+          "frames": 84,
+          "fps": 41.7,
+          "activeFps": 42.5,
+          "meanFrameMs": 24.01,
+          "maxFrameMs": 66.6,
+          "over33ms": 21,
+          "fxNodes": 0
+        },
+        {
+          "frames": 97,
+          "fps": 48.1,
+          "activeFps": 47.5,
+          "meanFrameMs": 20.79,
+          "maxFrameMs": 50,
+          "over33ms": 20,
+          "fxNodes": 0
+        }
+      ],
+      "pass": true
+    },
+    {
+      "edition": "folder",
+      "viewport": "667x375",
+      "kind": "hit",
+      "frames": 72,
+      "fps": 35.7,
+      "activeFps": 26.3,
+      "meanFrameMs": 28.01,
+      "maxFrameMs": 100,
+      "over33ms": 23,
+      "fxNodes": 0,
+      "samples": [
+        {
+          "frames": 78,
+          "fps": 38.7,
+          "activeFps": 27.5,
+          "meanFrameMs": 25.85,
+          "maxFrameMs": 100,
+          "over33ms": 22,
+          "fxNodes": 0
+        },
+        {
+          "frames": 71,
+          "fps": 35.5,
+          "activeFps": 22.5,
+          "meanFrameMs": 28.17,
+          "maxFrameMs": 183.4,
+          "over33ms": 24,
+          "fxNodes": 0
+        },
+        {
+          "frames": 72,
+          "fps": 35.7,
+          "activeFps": 26.3,
+          "meanFrameMs": 28.01,
+          "maxFrameMs": 100,
+          "over33ms": 23,
+          "fxNodes": 0
+        }
+      ],
+      "pass": false
+    },
+    {
+      "edition": "folder",
+      "viewport": "667x375",
+      "kind": "burn",
+      "frames": 70,
+      "fps": 34.7,
+      "activeFps": 26.3,
+      "meanFrameMs": 28.81,
+      "maxFrameMs": 150,
+      "over33ms": 23,
+      "fxNodes": 0,
+      "samples": [
+        {
+          "frames": 70,
+          "fps": 34.7,
+          "activeFps": 26.3,
+          "meanFrameMs": 28.81,
+          "maxFrameMs": 150,
+          "over33ms": 23,
+          "fxNodes": 0
+        },
+        {
+          "frames": 68,
+          "fps": 33.7,
+          "activeFps": 27.4,
+          "meanFrameMs": 29.65,
+          "maxFrameMs": 166.7,
+          "over33ms": 26,
+          "fxNodes": 0
+        },
+        {
+          "frames": 76,
+          "fps": 38,
+          "activeFps": 30,
+          "meanFrameMs": 26.32,
+          "maxFrameMs": 100,
+          "over33ms": 22,
+          "fxNodes": 0
+        }
+      ],
+      "pass": false
+    },
+    {
+      "edition": "folder",
+      "viewport": "667x375",
+      "kind": "boss",
+      "frames": 71,
+      "fps": 35.2,
+      "activeFps": 20,
+      "meanFrameMs": 28.4,
+      "maxFrameMs": 116.6,
+      "over33ms": 23,
+      "fxNodes": 0,
+      "samples": [
+        {
+          "frames": 71,
+          "fps": 35.2,
+          "activeFps": 20,
+          "meanFrameMs": 28.4,
+          "maxFrameMs": 116.6,
+          "over33ms": 23,
+          "fxNodes": 0
+        },
+        {
+          "frames": 72,
+          "fps": 35.7,
+          "activeFps": 18.8,
+          "meanFrameMs": 28.01,
+          "maxFrameMs": 166.7,
+          "over33ms": 20,
+          "fxNodes": 0
+        },
+        {
+          "frames": 51,
+          "fps": 24.5,
+          "activeFps": 25,
+          "meanFrameMs": 40.85,
+          "maxFrameMs": 116.7,
+          "over33ms": 26,
+          "fxNodes": 0
+        }
+      ],
+      "pass": false
+    },
+    {
+      "edition": "single",
+      "viewport": "844x390",
+      "kind": "idle",
+      "frames": 68,
+      "fps": 33.7,
+      "activeFps": 35.2,
+      "meanFrameMs": 29.66,
+      "maxFrameMs": 83.3,
+      "over33ms": 28,
+      "fxNodes": 0,
+      "samples": [
+        {
+          "frames": 90,
+          "fps": 44.6,
+          "activeFps": 43.8,
+          "meanFrameMs": 22.41,
+          "maxFrameMs": 66.6,
+          "over33ms": 20,
+          "fxNodes": 0
+        },
+        {
+          "frames": 68,
+          "fps": 33.7,
+          "activeFps": 35.2,
+          "meanFrameMs": 29.66,
+          "maxFrameMs": 83.3,
+          "over33ms": 28,
+          "fxNodes": 0
+        },
+        {
+          "frames": 66,
+          "fps": 31.9,
+          "activeFps": 33.8,
+          "meanFrameMs": 31.31,
+          "maxFrameMs": 83.4,
+          "over33ms": 26,
+          "fxNodes": 0
+        }
+      ],
+      "pass": false
+    },
+    {
+      "edition": "single",
+      "viewport": "844x390",
+      "kind": "hit",
+      "frames": 74,
+      "fps": 36.7,
+      "activeFps": 26.1,
+      "meanFrameMs": 27.25,
+      "maxFrameMs": 116.6,
+      "over33ms": 28,
+      "fxNodes": 0,
+      "samples": [
+        {
+          "frames": 55,
+          "fps": 26.8,
+          "activeFps": 17,
+          "meanFrameMs": 37.27,
+          "maxFrameMs": 200,
+          "over33ms": 27,
+          "fxNodes": 0
+        },
+        {
+          "frames": 84,
+          "fps": 41.7,
+          "activeFps": 35,
+          "meanFrameMs": 24.01,
+          "maxFrameMs": 66.7,
+          "over33ms": 30,
+          "fxNodes": 0
+        },
+        {
+          "frames": 74,
+          "fps": 36.7,
+          "activeFps": 26.1,
+          "meanFrameMs": 27.25,
+          "maxFrameMs": 116.6,
+          "over33ms": 28,
+          "fxNodes": 0
+        }
+      ],
+      "pass": false
+    },
+    {
+      "edition": "single",
+      "viewport": "844x390",
+      "kind": "burn",
+      "frames": 51,
+      "fps": 25.3,
+      "activeFps": 21.3,
+      "meanFrameMs": 39.54,
+      "maxFrameMs": 166.6,
+      "over33ms": 36,
+      "fxNodes": 0,
+      "samples": [
+        {
+          "frames": 84,
+          "fps": 41,
+          "activeFps": 36.3,
+          "meanFrameMs": 24.4,
+          "maxFrameMs": 66.7,
+          "over33ms": 29,
+          "fxNodes": 0
+        },
+        {
+          "frames": 51,
+          "fps": 25.3,
+          "activeFps": 21.3,
+          "meanFrameMs": 39.54,
+          "maxFrameMs": 166.6,
+          "over33ms": 36,
+          "fxNodes": 0
+        },
+        {
+          "frames": 50,
+          "fps": 25,
+          "activeFps": 17.5,
+          "meanFrameMs": 40,
+          "maxFrameMs": 166.7,
+          "over33ms": 30,
+          "fxNodes": 0
+        }
+      ],
+      "pass": false
+    },
+    {
+      "edition": "single",
+      "viewport": "844x390",
+      "kind": "boss",
+      "frames": 58,
+      "fps": 28.5,
+      "activeFps": 16.3,
+      "meanFrameMs": 35.06,
+      "maxFrameMs": 183.3,
+      "over33ms": 28,
+      "fxNodes": 0,
+      "samples": [
+        {
+          "frames": 42,
+          "fps": 20.8,
+          "activeFps": 11.5,
+          "meanFrameMs": 48.01,
+          "maxFrameMs": 200,
+          "over33ms": 24,
+          "fxNodes": 0
+        },
+        {
+          "frames": 60,
+          "fps": 30,
+          "activeFps": 17.9,
+          "meanFrameMs": 33.33,
+          "maxFrameMs": 200,
+          "over33ms": 25,
+          "fxNodes": 0
+        },
+        {
+          "frames": 58,
+          "fps": 28.5,
+          "activeFps": 16.3,
+          "meanFrameMs": 35.06,
+          "maxFrameMs": 183.3,
+          "over33ms": 28,
+          "fxNodes": 0
+        }
+      ],
+      "pass": false
+    },
+    {
+      "edition": "single",
+      "viewport": "667x375",
+      "kind": "idle",
+      "frames": 87,
+      "fps": 43.5,
+      "activeFps": 41.3,
+      "meanFrameMs": 22.99,
+      "maxFrameMs": 66.6,
+      "over33ms": 21,
+      "fxNodes": 0,
+      "samples": [
+        {
+          "frames": 98,
+          "fps": 48.6,
+          "activeFps": 48.8,
+          "meanFrameMs": 20.58,
+          "maxFrameMs": 66.7,
+          "over33ms": 14,
+          "fxNodes": 0
+        },
+        {
+          "frames": 87,
+          "fps": 43.5,
+          "activeFps": 41.3,
+          "meanFrameMs": 22.99,
+          "maxFrameMs": 66.6,
+          "over33ms": 21,
+          "fxNodes": 0
+        },
+        {
+          "frames": 87,
+          "fps": 43.1,
+          "activeFps": 43.8,
+          "meanFrameMs": 23.18,
+          "maxFrameMs": 83.4,
+          "over33ms": 20,
+          "fxNodes": 0
+        }
+      ],
+      "pass": false
+    },
+    {
+      "edition": "single",
+      "viewport": "667x375",
+      "kind": "hit",
+      "frames": 76,
+      "fps": 37.7,
+      "activeFps": 22.5,
+      "meanFrameMs": 26.53,
+      "maxFrameMs": 166.6,
+      "over33ms": 21,
+      "fxNodes": 0,
+      "samples": [
+        {
+          "frames": 76,
+          "fps": 37.7,
+          "activeFps": 22.5,
+          "meanFrameMs": 26.53,
+          "maxFrameMs": 166.6,
+          "over33ms": 21,
+          "fxNodes": 0
+        },
+        {
+          "frames": 80,
+          "fps": 39.7,
+          "activeFps": 30,
+          "meanFrameMs": 25.21,
+          "maxFrameMs": 83.4,
+          "over33ms": 21,
+          "fxNodes": 0
+        },
+        {
+          "frames": 71,
+          "fps": 35.5,
+          "activeFps": 29.4,
+          "meanFrameMs": 28.17,
+          "maxFrameMs": 100,
+          "over33ms": 22,
+          "fxNodes": 0
+        }
+      ],
+      "pass": false
+    },
+    {
+      "edition": "single",
+      "viewport": "667x375",
+      "kind": "burn",
+      "frames": 70,
+      "fps": 35,
+      "activeFps": 26.3,
+      "meanFrameMs": 28.57,
+      "maxFrameMs": 100.1,
+      "over33ms": 25,
+      "fxNodes": 0,
+      "samples": [
+        {
+          "frames": 70,
+          "fps": 34.7,
+          "activeFps": 23.8,
+          "meanFrameMs": 28.81,
+          "maxFrameMs": 116.8,
+          "over33ms": 26,
+          "fxNodes": 0
+        },
+        {
+          "frames": 70,
+          "fps": 35,
+          "activeFps": 26.3,
+          "meanFrameMs": 28.57,
+          "maxFrameMs": 100.1,
+          "over33ms": 25,
+          "fxNodes": 0
+        },
+        {
+          "frames": 108,
+          "fps": 53.6,
+          "activeFps": 46.3,
+          "meanFrameMs": 18.67,
+          "maxFrameMs": 66.7,
+          "over33ms": 10,
+          "fxNodes": 0
+        }
+      ],
+      "pass": false
+    },
+    {
+      "edition": "single",
+      "viewport": "667x375",
+      "kind": "boss",
+      "frames": 107,
+      "fps": 53.1,
+      "activeFps": 43.8,
+      "meanFrameMs": 18.85,
+      "maxFrameMs": 66.7,
+      "over33ms": 11,
+      "fxNodes": 0,
+      "samples": [
+        {
+          "frames": 107,
+          "fps": 53.1,
+          "activeFps": 43.8,
+          "meanFrameMs": 18.85,
+          "maxFrameMs": 66.7,
+          "over33ms": 11,
+          "fxNodes": 0
+        },
+        {
+          "frames": 108,
+          "fps": 53.6,
+          "activeFps": 43.8,
+          "meanFrameMs": 18.67,
+          "maxFrameMs": 50,
+          "over33ms": 11,
+          "fxNodes": 0
+        },
+        {
+          "frames": 80,
+          "fps": 39.7,
+          "activeFps": 25.5,
+          "meanFrameMs": 25.21,
+          "maxFrameMs": 66.7,
+          "over33ms": 27,
+          "fxNodes": 0
+        }
+      ],
+      "pass": true
+    }
+  ],
+  "errors": [],
+  "external": [],
+  "pass": false,
+  "executionNote": "Normal-affinity run on the shared VM while a separate project Python validation process was observed using about 85% CPU; results are host-contended."
+}

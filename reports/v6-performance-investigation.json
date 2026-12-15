@@ -1,0 +1,114 @@
+{
+  "target": "dist/ember-spire-single.html",
+  "viewport": "844x390",
+  "method": "Same-page headless Chromium idle battle sample; three 2s RAF windows per condition; one style override at a time; shared VM",
+  "cases": [
+    {
+      "name": "baseline",
+      "medianFps": 57.5,
+      "samples": [
+        {
+          "fps": 52.6,
+          "maxFrameMs": 66.6,
+          "over33ms": 12
+        },
+        {
+          "fps": 58.5,
+          "maxFrameMs": 33.4,
+          "over33ms": 3
+        },
+        {
+          "fps": 57.5,
+          "maxFrameMs": 33.4,
+          "over33ms": 5
+        }
+      ]
+    },
+    {
+      "name": "blend-normal",
+      "medianFps": 55.5,
+      "samples": [
+        {
+          "fps": 59.5,
+          "maxFrameMs": 33.3,
+          "over33ms": 1
+        },
+        {
+          "fps": 55.5,
+          "maxFrameMs": 66.7,
+          "over33ms": 5
+        },
+        {
+          "fps": 39.7,
+          "maxFrameMs": 66.7,
+          "over33ms": 21
+        }
+      ]
+    },
+    {
+      "name": "grain-vignette-off",
+      "medianFps": 60,
+      "samples": [
+        {
+          "fps": 60,
+          "maxFrameMs": 16.8,
+          "over33ms": 0
+        },
+        {
+          "fps": 60,
+          "maxFrameMs": 16.8,
+          "over33ms": 0
+        },
+        {
+          "fps": 60,
+          "maxFrameMs": 16.8,
+          "over33ms": 0
+        }
+      ]
+    },
+    {
+      "name": "grade-layer-off",
+      "medianFps": 59.5,
+      "samples": [
+        {
+          "fps": 59.5,
+          "maxFrameMs": 33.4,
+          "over33ms": 1
+        },
+        {
+          "fps": 60,
+          "maxFrameMs": 16.8,
+          "over33ms": 0
+        },
+        {
+          "fps": 55.6,
+          "maxFrameMs": 50,
+          "over33ms": 6
+        }
+      ]
+    },
+    {
+      "name": "mobile-filters-light",
+      "medianFps": 60,
+      "samples": [
+        {
+          "fps": 60,
+          "maxFrameMs": 16.8,
+          "over33ms": 0
+        },
+        {
+          "fps": 60,
+          "maxFrameMs": 16.8,
+          "over33ms": 0
+        },
+        {
+          "fps": 56.5,
+          "maxFrameMs": 33.4,
+          "over33ms": 7
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "external": []
+}
