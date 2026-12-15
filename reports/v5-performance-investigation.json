@@ -1,0 +1,324 @@
+{
+  "attempt": "final folder run after single passed; idle drop",
+  "failure": "Error: FX repeated frame sample degraded {\"kind\":\"idle\",\"samples\":[{\"kind\":\"idle\",\"frames\":75,\"fps\":36.6,\"activeFps\":38.3,\"meanFrameMs\":27.33,\"maxFrameMs\":66.7,\"over33ms\":21},{\"kind\":\"idle\",\"frames\":66,\"fps\":32.7,\"activeFps\":32.5,\"meanFrameMs\":30.55,\"maxFrameMs\":150,\"over33ms\":20},{\"kind\":\"idle\",\"frames\":59,\"fps\":29.3,\"activeFps\":31.3,\"meanFrameMs\":34.18,\"maxFrameMs\":83.3,\"over33ms\":23}]}\n    at assert (/home/hatch/workspace/goals/goal/files/roguelike/tests/v5-acceptance.cjs:5:34)\n    at main (/home/hatch/workspace/goals/goal/files/roguelike/tests/v5-acceptance.cjs:73:359)\n    at async /home/hatch/workspace/goals/goal/files/roguelike/tests/v5-acceptance.cjs:106:16",
+  "errors": [],
+  "external": [],
+  "failed": [],
+  "singlePerformance": [
+    {
+      "desktop": null
+    },
+    {
+      "844x390": [
+        {
+          "kind": "idle",
+          "frames": 121,
+          "fps": 60,
+          "activeFps": 60,
+          "meanFrameMs": 16.67,
+          "maxFrameMs": 16.8,
+          "over33ms": 0,
+          "samples": [
+            {
+              "kind": "idle",
+              "frames": 121,
+              "fps": 60,
+              "activeFps": 60,
+              "meanFrameMs": 16.67,
+              "maxFrameMs": 16.8,
+              "over33ms": 0
+            },
+            {
+              "kind": "idle",
+              "frames": 121,
+              "fps": 60,
+              "activeFps": 60,
+              "meanFrameMs": 16.67,
+              "maxFrameMs": 16.8,
+              "over33ms": 0
+            },
+            {
+              "kind": "idle",
+              "frames": 121,
+              "fps": 60,
+              "activeFps": 60,
+              "meanFrameMs": 16.67,
+              "maxFrameMs": 16.8,
+              "over33ms": 0
+            }
+          ]
+        },
+        {
+          "kind": "hit",
+          "frames": 110,
+          "fps": 54.5,
+          "activeFps": 46.3,
+          "meanFrameMs": 18.33,
+          "maxFrameMs": 66.7,
+          "over33ms": 6,
+          "samples": [
+            {
+              "kind": "hit",
+              "frames": 109,
+              "fps": 54.1,
+              "activeFps": 45,
+              "meanFrameMs": 18.5,
+              "maxFrameMs": 66.7,
+              "over33ms": 7
+            },
+            {
+              "kind": "hit",
+              "frames": 110,
+              "fps": 54.5,
+              "activeFps": 46.3,
+              "meanFrameMs": 18.33,
+              "maxFrameMs": 66.7,
+              "over33ms": 6
+            },
+            {
+              "kind": "hit",
+              "frames": 111,
+              "fps": 55,
+              "activeFps": 47.5,
+              "meanFrameMs": 18.17,
+              "maxFrameMs": 50,
+              "over33ms": 7
+            }
+          ]
+        },
+        {
+          "kind": "burn",
+          "frames": 113,
+          "fps": 56.5,
+          "activeFps": 51.3,
+          "meanFrameMs": 17.7,
+          "maxFrameMs": 50,
+          "over33ms": 4,
+          "samples": [
+            {
+              "kind": "burn",
+              "frames": 111,
+              "fps": 55,
+              "activeFps": 50,
+              "meanFrameMs": 18.17,
+              "maxFrameMs": 66.6,
+              "over33ms": 5
+            },
+            {
+              "kind": "burn",
+              "frames": 116,
+              "fps": 57.5,
+              "activeFps": 53.8,
+              "meanFrameMs": 17.38,
+              "maxFrameMs": 50,
+              "over33ms": 3
+            },
+            {
+              "kind": "burn",
+              "frames": 113,
+              "fps": 56.5,
+              "activeFps": 51.3,
+              "meanFrameMs": 17.7,
+              "maxFrameMs": 50,
+              "over33ms": 4
+            }
+          ]
+        },
+        {
+          "kind": "boss",
+          "frames": 107,
+          "fps": 53.1,
+          "activeFps": 43.8,
+          "meanFrameMs": 18.85,
+          "maxFrameMs": 100,
+          "over33ms": 7,
+          "samples": [
+            {
+              "kind": "boss",
+              "frames": 102,
+              "fps": 50.6,
+              "activeFps": 46.3,
+              "meanFrameMs": 19.77,
+              "maxFrameMs": 116.7,
+              "over33ms": 9
+            },
+            {
+              "kind": "boss",
+              "frames": 115,
+              "fps": 57,
+              "activeFps": 52.5,
+              "meanFrameMs": 17.54,
+              "maxFrameMs": 66.7,
+              "over33ms": 2
+            },
+            {
+              "kind": "boss",
+              "frames": 107,
+              "fps": 53.1,
+              "activeFps": 43.8,
+              "meanFrameMs": 18.85,
+              "maxFrameMs": 100,
+              "over33ms": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "667x375": [
+        {
+          "kind": "idle",
+          "frames": 121,
+          "fps": 60,
+          "activeFps": 60,
+          "meanFrameMs": 16.67,
+          "maxFrameMs": 16.8,
+          "over33ms": 0,
+          "samples": [
+            {
+              "kind": "idle",
+              "frames": 120,
+              "fps": 60,
+              "activeFps": 60,
+              "meanFrameMs": 16.67,
+              "maxFrameMs": 16.8,
+              "over33ms": 0
+            },
+            {
+              "kind": "idle",
+              "frames": 121,
+              "fps": 60,
+              "activeFps": 60,
+              "meanFrameMs": 16.67,
+              "maxFrameMs": 16.8,
+              "over33ms": 0
+            },
+            {
+              "kind": "idle",
+              "frames": 121,
+              "fps": 60,
+              "activeFps": 60,
+              "meanFrameMs": 16.67,
+              "maxFrameMs": 16.8,
+              "over33ms": 0
+            }
+          ]
+        },
+        {
+          "kind": "hit",
+          "frames": 118,
+          "fps": 59,
+          "activeFps": 57.5,
+          "meanFrameMs": 16.95,
+          "maxFrameMs": 33.4,
+          "over33ms": 2,
+          "samples": [
+            {
+              "kind": "hit",
+              "frames": 118,
+              "fps": 59,
+              "activeFps": 57.5,
+              "meanFrameMs": 16.95,
+              "maxFrameMs": 33.4,
+              "over33ms": 2
+            },
+            {
+              "kind": "hit",
+              "frames": 120,
+              "fps": 59.5,
+              "activeFps": 58.8,
+              "meanFrameMs": 16.8,
+              "maxFrameMs": 33.4,
+              "over33ms": 1
+            },
+            {
+              "kind": "hit",
+              "frames": 117,
+              "fps": 58.5,
+              "activeFps": 56.3,
+              "meanFrameMs": 17.09,
+              "maxFrameMs": 33.4,
+              "over33ms": 3
+            }
+          ]
+        },
+        {
+          "kind": "burn",
+          "frames": 115,
+          "fps": 57.5,
+          "activeFps": 53.8,
+          "meanFrameMs": 17.39,
+          "maxFrameMs": 50,
+          "over33ms": 4,
+          "samples": [
+            {
+              "kind": "burn",
+              "frames": 116,
+              "fps": 58,
+              "activeFps": 56.3,
+              "meanFrameMs": 17.24,
+              "maxFrameMs": 50.1,
+              "over33ms": 3
+            },
+            {
+              "kind": "burn",
+              "frames": 115,
+              "fps": 57.5,
+              "activeFps": 53.8,
+              "meanFrameMs": 17.39,
+              "maxFrameMs": 50,
+              "over33ms": 4
+            },
+            {
+              "kind": "burn",
+              "frames": 112,
+              "fps": 56,
+              "activeFps": 50,
+              "meanFrameMs": 17.86,
+              "maxFrameMs": 99.9,
+              "over33ms": 2
+            }
+          ]
+        },
+        {
+          "kind": "boss",
+          "frames": 115,
+          "fps": 57,
+          "activeFps": 52.5,
+          "meanFrameMs": 17.53,
+          "maxFrameMs": 83.4,
+          "over33ms": 2,
+          "samples": [
+            {
+              "kind": "boss",
+              "frames": 116,
+              "fps": 58,
+              "activeFps": 55,
+              "meanFrameMs": 17.24,
+              "maxFrameMs": 66.6,
+              "over33ms": 2
+            },
+            {
+              "kind": "boss",
+              "frames": 115,
+              "fps": 57,
+              "activeFps": 52.5,
+              "meanFrameMs": 17.54,
+              "maxFrameMs": 66.7,
+              "over33ms": 2
+            },
+            {
+              "kind": "boss",
+              "frames": 115,
+              "fps": 57,
+              "activeFps": 52.5,
+              "meanFrameMs": 17.53,
+              "maxFrameMs": 83.4,
+              "over33ms": 2
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

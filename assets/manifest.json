@@ -1,5 +1,5 @@
 {
-  "version": "4.0.0",
+  "version": "5.0.0",
   "styleContract": "docs/style-contract.md",
   "externalAssets": false,
   "assets": [
@@ -634,9 +634,72 @@
       "author": "Ember Spire project, AI-assisted original generation",
       "license": "original-project-art",
       "sha256": "42a6a5e0e1dd221174698b6fd8b78c66bb5d74b10c377f7a8a60a2a80ba21d54"
+    },
+    {
+      "id": "portraits-ai.lamplighter",
+      "path": "assets/portraits-ai/lamplighter.webp",
+      "purpose": "v5 character or enemy AI portrait",
+      "version": "5.0.0",
+      "author": "Ember Spire project, AI-assisted original generation",
+      "license": "supervisor-approved-ai-generated",
+      "sha256": "bfaff40bee03f4a4cdfb6cf5cdaba6c3367e37e063e7773485c36e152ebeb616"
+    },
+    {
+      "id": "portraits-ai.bat",
+      "path": "assets/portraits-ai/bat.webp",
+      "purpose": "v5 character or enemy AI portrait",
+      "version": "5.0.0",
+      "author": "Ember Spire project, AI-assisted original generation",
+      "license": "supervisor-approved-ai-generated",
+      "sha256": "9b40f701185dc80650c74caf54d5958f24eddae5aa1d494186fa87e73e1aa696"
+    },
+    {
+      "id": "portraits-ai.rust",
+      "path": "assets/portraits-ai/rust.webp",
+      "purpose": "v5 character or enemy AI portrait",
+      "version": "5.0.0",
+      "author": "Ember Spire project, AI-assisted original generation",
+      "license": "supervisor-approved-ai-generated",
+      "sha256": "8310f43844cf639ae80241a68a1153ac89cb79baa613f7831bc6db988b4764f0"
+    },
+    {
+      "id": "portraits-ai.bride",
+      "path": "assets/portraits-ai/bride.webp",
+      "purpose": "v5 character or enemy AI portrait",
+      "version": "5.0.0",
+      "author": "Ember Spire project, AI-assisted original generation",
+      "license": "supervisor-approved-ai-generated",
+      "sha256": "dc44ffba4bcfe06bc00750795ce436f1546c5cb6ad8d4aac7b2eec50fece768c"
+    },
+    {
+      "id": "portraits-ai.captain",
+      "path": "assets/portraits-ai/captain.webp",
+      "purpose": "v5 character or enemy AI portrait",
+      "version": "5.0.0",
+      "author": "Ember Spire project, AI-assisted original generation",
+      "license": "supervisor-approved-ai-generated",
+      "sha256": "3f1c4adc24c6d650cc9df27435f44697d2a71abc24a64b4d0855d1aefe1d1aee"
+    },
+    {
+      "id": "portraits-ai.paper",
+      "path": "assets/portraits-ai/paper.webp",
+      "purpose": "v5 character or enemy AI portrait",
+      "version": "5.0.0",
+      "author": "Ember Spire project, AI-assisted original generation",
+      "license": "supervisor-approved-ai-generated",
+      "sha256": "b902c11af8aeb1631e5a41373b267fe3859bd1bd133d8a7ad5dcb31eac83d07c"
+    },
+    {
+      "id": "portraits-ai.serpent",
+      "path": "assets/portraits-ai/serpent.webp",
+      "purpose": "v5 character or enemy AI portrait",
+      "version": "5.0.0",
+      "author": "Ember Spire project, AI-assisted original generation",
+      "license": "supervisor-approved-ai-generated",
+      "sha256": "16dec10c7b538d3d38f186880119629d827f2e8343ad4305961ac1c1a7657dee"
     }
   ],
-  "assetCount": 68,
+  "assetCount": 75,
   "generatedArt": [
     {
       "id": "portraits-ai.warden",
@@ -835,6 +898,97 @@
       "license": "supervisor-approved-ai-generated",
       "bytes": 84644,
       "sha256": "42a6a5e0e1dd221174698b6fd8b78c66bb5d74b10c377f7a8a60a2a80ba21d54"
+    },
+    {
+      "id": "portraits-ai.lamplighter",
+      "path": "assets/portraits-ai/lamplighter.webp",
+      "source": "media-generation-char-lamplighter-azhu-0-1c8ee211-8ee1-4320-9832-06bdfcc57d57.webp",
+      "technique": "edge-connected luminance matte; alpha WebP",
+      "license": "supervisor-approved-ai-generated",
+      "bytes": 87776,
+      "dimensions": [
+        416,
+        815
+      ],
+      "sha256": "bfaff40bee03f4a4cdfb6cf5cdaba6c3367e37e063e7773485c36e152ebeb616"
+    },
+    {
+      "id": "portraits-ai.bat",
+      "path": "assets/portraits-ai/bat.webp",
+      "source": "media-generation-enemy-bat-0-cc81ca3e-60d1-437c-843f-dca0dbe739fa.webp",
+      "technique": "edge-connected luminance matte; alpha WebP",
+      "license": "supervisor-approved-ai-generated",
+      "bytes": 77230,
+      "dimensions": [
+        416,
+        796
+      ],
+      "sha256": "9b40f701185dc80650c74caf54d5958f24eddae5aa1d494186fa87e73e1aa696"
+    },
+    {
+      "id": "portraits-ai.rust",
+      "path": "assets/portraits-ai/rust.webp",
+      "source": "media-generation-enemy-rust-0-d597ce30-d0a6-4a18-ae76-1ce87623189a.webp",
+      "technique": "edge-connected luminance matte; alpha WebP",
+      "license": "supervisor-approved-ai-generated",
+      "bytes": 98194,
+      "dimensions": [
+        416,
+        822
+      ],
+      "sha256": "8310f43844cf639ae80241a68a1153ac89cb79baa613f7831bc6db988b4764f0"
+    },
+    {
+      "id": "portraits-ai.bride",
+      "path": "assets/portraits-ai/bride.webp",
+      "source": "media-generation-enemy-bride-0-c78deb12-d62d-4495-bc39-d71a9ead5f6b.webp",
+      "technique": "edge-connected luminance matte; alpha WebP",
+      "license": "supervisor-approved-ai-generated",
+      "bytes": 88074,
+      "dimensions": [
+        416,
+        814
+      ],
+      "sha256": "dc44ffba4bcfe06bc00750795ce436f1546c5cb6ad8d4aac7b2eec50fece768c"
+    },
+    {
+      "id": "portraits-ai.captain",
+      "path": "assets/portraits-ai/captain.webp",
+      "source": "media-generation-enemy-captain-0-ff7c84ba-0296-440d-a06b-0d1f8f36d8ba.webp",
+      "technique": "edge-connected luminance matte; alpha WebP",
+      "license": "supervisor-approved-ai-generated",
+      "bytes": 99478,
+      "dimensions": [
+        416,
+        807
+      ],
+      "sha256": "3f1c4adc24c6d650cc9df27435f44697d2a71abc24a64b4d0855d1aefe1d1aee"
+    },
+    {
+      "id": "portraits-ai.paper",
+      "path": "assets/portraits-ai/paper.webp",
+      "source": "media-generation-enemy-paper-0-74a12abf-4b39-42cd-a087-ea0efccbe6f8.webp",
+      "technique": "edge-connected luminance matte; alpha WebP",
+      "license": "supervisor-approved-ai-generated",
+      "bytes": 32400,
+      "dimensions": [
+        416,
+        296
+      ],
+      "sha256": "b902c11af8aeb1631e5a41373b267fe3859bd1bd133d8a7ad5dcb31eac83d07c"
+    },
+    {
+      "id": "portraits-ai.serpent",
+      "path": "assets/portraits-ai/serpent.webp",
+      "source": "media-generation-enemy-serpent-0-ce08b933-44c2-4f94-b143-50fc1191a787.webp",
+      "technique": "edge-connected luminance matte; alpha WebP",
+      "license": "supervisor-approved-ai-generated",
+      "bytes": 80298,
+      "dimensions": [
+        416,
+        620
+      ],
+      "sha256": "16dec10c7b538d3d38f186880119629d827f2e8343ad4305961ac1c1a7657dee"
     }
   ]
 }

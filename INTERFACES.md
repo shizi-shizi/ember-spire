@@ -1,4 +1,16 @@
-# 《烬塔》v4 三线接口契约
+# 《烬塔》v5 整合接口契约
+
+## v5 合并补充（2026-12-15）
+
+- v5 所有权：cards=js/data/cards.js、js/cards.js；world=js/data/enemies/events/relics.js、js/enemies/events/relics.js；systems=js/ui.js、js/storage.js、js/map.js、js/core.js、js/data/characters.js；fx=js/fx.js、css/** 与 index.html 引用。下文 v4 规则继续有效，本文补充优先。
+- 产品 E.VERSION=5.0.0，SAVE_VERSION=2 不变；108 卡、25 敌人、24 事件、40 遗物、3 角色。进阶 0–5，25 成就、最近 20 局战绩、数字/文本种子。
+- cards.js 包装 startBattle/endTurn/playCard/rewards；所有新卡沿用 combat 效果原语。UI 在建立关键词索引前 Object.assign(glossary,E.cardKeywords)；neutral 牌显示无色，保留 arch=guard 的旧规则兼容。
+- 新角色 lamplighter 的首燃/绝式与战斗成就统计由 ui.js 包装；起始牌含 ashguard、tailsting。世界线 optional reserveEmber/worldFlags/hundredfoldUsed 缺失按默认值处理；events.js 为 E.visit 接 rest/map 钩子，shop 接折扣。victory 遗物在 reward 阶段仍须执行。
+- v5 不增加 FX API 或事件类型，保留第 4 节契约。afterRender 必须在渲染后消费队列；震屏只移动 battlefield。临时 FX DOM 上限 96，常驻粒子手机 18/桌面 40，Canvas DPR≤1.5；reduced-motion 保留规则结算与状态显示。
+- 资源清单 75 项（42 SVG + 33 WebP），28 张角色/敌人立绘，UI 按 ID 映射至 portraits-ai；build 内嵌 54 项唯一资源并保留 21 兼容别名。v5 检查点 versions/v5.html；v4 及更早检查点不可覆写。
+- 合并与验证证据见 STATUS.md、reports/v5-merge-audit.json、reports/v5-validation.json；没有 commit/push。
+
+以下为继承的 v4 接口与约束，旧版数字由上面的 v5 补充替代。
 
 三条 lane 并行开发，靠这份文档对齐。规则：
 - 接口以本文为准；任何线想改接口，先在自己 STATUS-*.md 提出并更新本文对应条目，

@@ -1,6 +1,74 @@
-# 《烬塔 EMBER SPIRE》迭代记录
+# 《烬塔 EMBER SPIRE》v5 整合与验收
 
-当前产品：4.0.0（v4 已交付）。index.html 是文件夹版入口，dist/ember-spire-single.html 是离线单文件版；历史检查点保存在 versions/，检查点 versions/v4.html。
+当前产品：**5.0.0 / v5**。文件夹入口 index.html；离线单文件 dist/ember-spire-single.html；检查点 versions/v5.html。2026-12-15 完成整合，已 commit / push。v4 及更早检查点字节未变。
+
+**FINAL: ready**
+
+## 最终内容
+
+| 内容 | v4 → v5 / 最终状态 |
+| --- | --- |
+| 卡牌 | 71 → **108**；新增 37（焚忆 9、幽毒 9、铁誓 9、无色 10），全部可升级；先天、留手、焚尽、加权奖励和无色标签/协同提示 |
+| 敌人 | 19 → **25**（含两位分阶段 Boss）；噬忆蝠、锈甲傀、哭嫁女、沉船翁、纸人军、灯芯蛇进入对应幕/普通/精英池 |
+| 奇遇 | 14 → **24**；共 53 个选项，新增条件事件链、下一战余烬、旗标和残忆代价 |
+| 遗物 | 28 → **40**；12 件新遗物接入燃牌、施毒、淬炼、回合、绝式、歇脚、商店、地图钩子 |
+| 角色 | 2 → **3**；灯匠·阿烛，30 灰晶解锁；起始牌组含新卡灰甲续明 ashguard、尾蛊藏锋 tailsting；首燃额外余烬、长明引绝式 |
+| 进度系统 | 普通 + 进阶 I–V，逐级累积并通关解锁；**25** 成就；最近 **20** 局战绩；数字/文本种子输入与分享 |
+| 规则说明 | **77** 图鉴/状态/遗物条目（含 4 个新卡关键词与 40 遗物）；六步教程保留 |
+| 美术 | 七张新透明 WebP 立绘，共 **28** 角色/敌人立绘；清单 **75** 项 = 42 SVG + 33 WebP |
+| 特效 | 分级斩击/残影、白闪/停顿/震屏、破盾和血条损耗、中毒/灼烧/治疗/状态、出牌/燃牌/弃牌、环境余烬/雾光、Boss 入场/二相、胜负演出及 UI 动效 |
+
+## 文件所有权与跨线钩子
+
+- 已读四份 STATUS-V5-*、INTERFACES.md 和 v4 STATUS；按文件列表核对每条 lane 相对 Git v4 基线的 diff，只选其所有权文件。fx 的 css/style.css、js/fx.js 为源；index.html 引用与 v4 一致，无需变更。未整体覆盖目录，未带入 lane 的 shots、STATUS 或临时文件。逐文件源/基线/最终 SHA-256 与取舍见 reports/v5-merge-audit.json。
+- cards：新效果原语均由既有 combat switch 实现，cards.js 包装 startBattle/endTurn/playCard/rewards；UI 在 keywordKeys 前合并 cardKeywords，卡面与奖励按 neutral 显示无色。焚尽先完成本牌结算，再逐张燃牌，修复燃牌被动致死中断本牌结算。
+- systems：阿烛使用 ashguard/tailsting；burnCard/ultimate 角色钩子、loseHp/visit/checkBattle/endTurn 成就统计、settle 战绩和进阶解锁接通。UI 实测首燃、绝式、毒杀、无伤 Boss 成就和战绩；schema 2 保持兼容。
+- world：map 从敌人表筛选遭遇，无额外硬编码名单；events 接入 reserveEmber/worldFlags、条件链；map/rest/shop 与 12 件遗物钩子接通。复核发现 world 线 active 检查误跳过 reward 阶段胜利遗物，整合修复 ashvial 回血与 coppercoin 金币，保留其既有效果。
+- fx：UI 出牌/燃牌/弃牌 API 与 battle.fx 队列承接受击、状态、抽牌、死亡、绝式等；afterRender 触发 Boss/二相/胜负演出。阿烛绝式名从角色数据取得。震屏改为移动 battlefield，避免整张战斗背景重绘；手机重复模糊阴影减轻。
+- 所有权外的整合修改仅为 manifest/七张资源、测试/报告/文档、打包输出和 js/ai.js 模拟策略。AI 的抽牌/能量评分修正空转；该文件只由测试注入，不在 index 或离线包游戏脚本内。tests/harness.cjs 镜像 UI 的阿烛结算，使模拟与浏览器规则一致。没有引入其他 lane 的音频/战斗/旧美术替换。
+
+## 立绘流程与肉眼检查
+
+- 先读取 lanes/art5/tools/cutout_art5.py，复用 connected_black_matte（默认阈值 3、仅边缘连通近黑）、1.8% 裁切留边、预乘透明度 LANCZOS、416×832 上限、WebP method=6 / alpha_quality=90 / 质量阶梯与 120000-byte 上限。七张复算结果 SHA-256 与产物一致，未重复覆盖已验证素材。
+- 原图来源对应 char-lamplighter-azhu、enemy-bat/rust/bride/captain/paper/serpent，输出 assets/portraits-ai/{lamplighter,bat,rust,bride,captain,paper,serpent}.webp；manifest 登记路径、来源和哈希。UI 按 ID 解析，单文件直接嵌入；资源检查与 28 张浏览器 decode 均过。
+- 亲自查看 shots/v5-portrait-cutouts-review.png 的七张棋盘底成品：主体、衣甲、翼/蛇/灯架轮廓保留，未见明显破损；又在三尺寸选人/新敌战斗中复核。流程与来源见 reports/v5-art.json。
+
+## 最终平衡（1,200 局，进阶 0）
+
+固定种子确定性贪心 AI、三角色各 400 局、三卡包全开、无局外属性加成；最终报告 reports/v5-balance.json 含每局种子/角色/构筑/层数/死因。这是模拟代理，不代表人类玩家胜率。
+
+| 指标 | 最终结果 |
+| --- | --- |
+| 通关 | **441 / 1,200（36.75%）**，目标 25–45% |
+| 前三层存活 / 超时 | 100% / 0 |
+| 平均回合 / 场战斗 / 估算时长 | 49.90 / 11.32 / 16.5 分钟 |
+| 焚忆 | 117 / 402（29.10%） |
+| 幽毒 | 158 / 399（39.60%） |
+| 铁誓 | 166 / 399（41.60%） |
+| 沈烬 / 苏蘅 / 阿烛 | 25.50% / 43.50% / 41.25% |
+
+整合数值调整：沈烬生命 78→88，一张 cut 换为先天 firstspark；阿烛加入 ashguard/tailsting。修正模拟器抽牌/能量空转后，中途批次为 434/1200（36.17%）；恢复胜利遗物效果后最终 441/1200（36.75%）。没有为凑目标改变敌人或新卡的 lane 数值。角色差 18 个百分点，构筑差 12.5 个百分点，留待真实玩家数据校准。
+
+## 验证证据
+
+- 所有项目 JS/CJS 语法（35 文件，游戏/本地 vendor/测试）、Python build.py 编译、git diff --check 全过；39 项引擎自检全过；14 组整合检查覆盖 37 新牌基础/升级、六新敌实际池/召唤/暴怒、53 事件选项/条件链、12 新遗物/旧胜利遗物、进阶 I–V、20 局战绩上限和重复结算；75 素材哈希全过。reports/v5-validation.json、reports/v5-integration.json。
+- 文件夹版和单文件版使用同一 tests/v5-acceptance.cjs（性能另用 tests/v5-performance.cjs），各 **73 / 73** 张截图，三视口 1440×900 / 844×390 / 667×375，完整教程/战斗/奖励/事件/商店/歇脚/双幕 Boss/二相/通关/死亡重开、角色解锁续局、设置、77 条图鉴、25 成就、战绩、种子、原生动画/Canvas/Web Audio 降级全部通过；每版脚本错误/外网请求/失败资源均为 **0/0/0**。
+- 旧档由未修改 versions/v4.html 的真实 E.newRun 与实际地图访问生成地图/战斗 schema 2 存档；注入新版后读入、继续、validSave 均通过；另覆盖 v1 战斗、v2 地图、5 类坏档。两版各 9 个存档用例，详见 acceptance 报告 saves。
+- 竖屏 390×844 显示旋转引导，#app/#overlay inert 且 Space/UI action 不结算，转回横屏恢复；两种手机初始五张手牌/操作按钮/立绘边界检查全过，0 横向溢出。反复 20 次菜单切换后临时 FX 节点为 0、常驻粒子层为 1。
+- **60fps 目标：**常态代表采样 60.0–60.0fps；大击/燃牌/Boss 入场代表两秒采样 53.5–59.5fps。每场景三次采样全部保留，以中位值报告；共 48 段，最长单帧 116.7ms，未出现 200ms 长帧。临时节点上限 96、手机/桌面常驻粒子 18/40、Canvas DPR≤1.5，reduced-motion 降级。浏览器共享 VM 测量，未承诺实体手机稳定 60fps。
+- 已亲自审阅七张抠图、桌面/844×390/667×375 选人及阿烛、新敌战斗、竖屏、大击/燃牌/Boss 入场瞬间图；shots/v5-review-contact.png 为总览。单文件关键截图再次复核。原图在 shots/v5-folder-* 与 shots/v5-single-*，以各报告 screenshots 列表为最终证据；旧中途截图不计入验收数量。
+- 构建：python3 build.py 输出 **4,604,799 bytes**，嵌入 54 项唯一素材 + 21 兼容立绘别名；file:// 双版实测无外网。dist 与 versions/v5.html 字节完全一致，SHA-256 **19abaf06e68b52b36faffa30c1ab96798b51c1f73019583769ec2dfdb3b0bfb6**。历史 v4 SHA-256 保持 cacc0f8e02dc74e2672892eca1f99378c12e14eb65e37d90412a28f94e917277。
+
+## 中途问题与处理记录
+
+- 续跑先保留原 20 份改动和七张立绘，核对已有工作后继续，没有重置目录。
+- 单文件初期 FX 单次采样 26.7fps：降低粒子/节点上限、手机过滤器开销，震屏收窄到 battlefield，并把截图编码与 rAF 采样分开。连续截图流程的 idle 后续也曾降到约30fps，另用空白页/v4/v5 双版作独立对照（reports/v5-performance-control.json，58–60fps）；保留低帧调查记录 reports/v5-performance-investigation.json。最终将性能测量与截图长流程分离，每个版式独立浏览器、每场景固定三段并保留全部样本，以中位值报告；最终指标见上。
+- 单文件一次浏览器意外关闭，未当作通过；重新执行完整验收。新增系统钩子测试过快换 DOM 导致本地图片 ERR_ABORTED，测试改为每次实际画面等待图片 decode 后再换场，最终 failed=0。
+- 胜利遗物回归已修复并重跑平衡和双版验收；没有未解决阻塞。已知限制为共享 VM 性能代理、无实体手机和人类平衡数据、浏览器全屏/锁方向支持差异（旋转引导兜底）。
+
+---
+
+以下保留 v4 及更早迭代记录。
 
 ## Round 1 · v1.0 · 2026-12-15 约 03:11 CST（恢复后基线）
 

@@ -1,10 +1,55 @@
 (function(E){
  'use strict';
- E.randomRelic=r=>{const a=Object.keys(E.relics).filter(id=>!E.has(r,id));return a.length?E.pick(r,a):null;};
+ E.randomRelic=(r,rarity)=>{
+  const a=Object.values(E.relics).filter(x=>!E.has(r,x.id)&&(!rarity||x.rarity===rarity));
+  if(!a.length)return null;
+  const weight=x=>x.rarity==='普通'?5:x.rarity==='稀有'?3:1,total=a.reduce((sum,x)=>sum+weight(x),0);
+  let roll=E.rand(r)*total;for(const relic of a){roll-=weight(relic);if(roll<0)return relic.id;}return a[a.length-1].id;
+ };
  E.addRelic=(r,id)=>{if(id&&E.relics[id]&&!E.has(r,id))r.relics.push(id);else r.gold+=25;};
- E.trigger=(r,event,context)=>{const b=r.battle;if(!b)return;context=context||{};
-  const conditions={firstTurn:()=>b.turn===1,firstBurn:()=>b.burnsThisTurn===1,secondBurn:()=>b.burnsThisTurn===2,thirdCard:()=>b.played%3===0,boss:()=>r.current.type==='boss',elite:()=>r.current.type==='elite',previousBurn:()=>b.previousBurns>0,firstSkill:()=>context.card&&context.card.type==='技能'&&!b.firstSkill};
-  for(const id of r.relics){const relic=E.relics[id];if(!relic)continue;for(const hook of relic.hooks){if(hook.event!==event||hook.when&&(!conditions[hook.when]||!conditions[hook.when]()))continue;for(const eff of hook.effects){if(eff.kind==='draw')E.draw(r,eff.n);else if(eff.kind==='block')E.block(r,eff.n);else if(eff.kind==='energy')b.energy+=eff.n;else if(eff.kind==='ember')b.ember=Math.min(12,b.ember+eff.n);else if(eff.kind==='heal')r.hp=Math.min(r.maxHp,r.hp+eff.n);else if(eff.kind==='gold')r.gold+=eff.n;else b.status[eff.kind]=(b.status[eff.kind]||0)+eff.n;}}}
-  if(event==='play'&&context.card&&context.card.type==='技能')b.firstSkill=true;
+ E.relicDiscount=r=>r.relics.reduce((n,id)=>n+(E.relics[id]?.shopDiscount||0),0);
+ E.relicRemoveDiscount=r=>r.relics.reduce((n,id)=>n+(E.relics[id]?.removeDiscount||0),0);
+ E.trigger=(r,event,context)=>{
+  const b=r.battle,active=!!b&&r.phase==='battle';context=context||{};
+  if(!active&&!['rest','map','shop','victory'].includes(event))return;
+  const card=context.card,cardType=card&&(E.cards[card.id]?.type||card.type);
+  const isPoisonCard=!!(card&&card.effects&&card.effects.some(e=>['poison','poisonDouble','venom','toxicstrike'].includes(e.kind)));
+  const conditions={
+   firstTurn:()=>active&&b.turn===1,
+   firstBurn:()=>active&&b.burnsThisTurn===1,
+   secondBurn:()=>active&&b.burnsThisTurn===2,
+   thirdCard:()=>active&&b.played%3===0,
+   boss:()=>r.current&&r.current.type==='boss',
+   elite:()=>r.current&&r.current.type==='elite',
+   previousBurn:()=>active&&b.previousBurns>0,
+   firstSkill:()=>active&&card&&card.type==='技能'&&!b.firstSkill,
+   burnedAttack:()=>active&&event==='burn'&&cardType==='攻击',
+   burnedSkill:()=>active&&event==='burn'&&cardType==='技能',
+   playsPoison:()=>active&&event==='play'&&isPoisonCard&&b.enemies.some(e=>e.hp>0&&e.status.poison>0),
+   poisonedEnemy:()=>active&&b.enemies.some(e=>e.hp>0&&e.status.poison>0),
+   temperedCard:()=>active&&event==='play'&&!!(card&&card.temper),
+   firstTemperedBattle:()=>active&&event==='play'&&!!(card&&card.temper)&&!b.hundredfoldUsed,
+   emberLow:()=>active&&b.ember<2,
+   eventNode:()=>context.node&&context.node.type==='event',
+   eliteNode:()=>context.node&&context.node.type==='elite'
+  };
+  for(const id of r.relics){
+   const relic=E.relics[id];if(!relic)continue;
+   for(const hook of relic.hooks){
+    if(hook.event!==event||hook.when&&(!conditions[hook.when]||!conditions[hook.when]()))continue;
+    if(hook.when==='firstTemperedBattle'&&active)b.hundredfoldUsed=true;
+    for(const eff of hook.effects){
+     if(eff.kind==='draw'){if(active)E.draw(r,eff.n);}
+     else if(eff.kind==='block'){if(active)E.block(r,eff.n);}
+     else if(eff.kind==='energy'){if(active)b.energy+=eff.n;}
+     else if(eff.kind==='ember'){if(active)b.ember=Math.min(12,b.ember+eff.n);else r.reserveEmber=Math.min(12,(r.reserveEmber||0)+eff.n);}
+     else if(eff.kind==='heal')r.hp=Math.min(r.maxHp,r.hp+eff.n);
+     else if(eff.kind==='gold')r.gold+=eff.n;
+     else if(active)b.status[eff.kind]=(b.status[eff.kind]||0)+eff.n;
+    }
+   }
+  }
+  if(event==='play'&&active&&card&&card.type==='技能')b.firstSkill=true;
+  if(event==='start'&&active&&r.reserveEmber){b.ember=Math.min(12,b.ember+r.reserveEmber);r.reserveEmber=0;}
  };
 })(window.ES);

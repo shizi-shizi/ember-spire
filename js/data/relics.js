@@ -1,12 +1,13 @@
 (function(E){
  'use strict';
  const data=[
- ['emberpin','不熄针','✣','每场战斗开始时获得1余烬。'],['cinderseal','烬印','♨','每回合第一次燃牌，额外获得1余烬。'],['glassmask','琉璃面','◒','攻击满生命敌人时，该次攻击伤害+5（在虚弱与易伤之前）。'],['bronzeleaf','三叶铜','❧','每打出3张牌，抽1张牌。'],['thornring','荆指环','✹','战斗开始时获得2反伤。'],['ashvial','温灰瓶','♙','每场战斗胜利后回复3生命。'],['starmap','旧星图','✧','第一回合额外抽2张牌。'],['sootboots','踏灰履','⌁','第一回合额外获得1能量。'],['jadejar','青玉蛊','◈','每场战斗第一次施加中毒，额外施加1层。'],['twinbell','双响铃','♧','每回合第二次燃牌时，抽1张牌。'],['coppercoin','无主钱','◎','战斗胜利后额外获得8金铢。'],['lastpage','最后一页','▧','每局一次，受到致命伤时改为保留1生命，并获得12格挡。'],['nightseed','夜种','♧','进入歇脚点时，回复3生命（不影响歇息或升级选择）。'],['wardknot','守城结','⬡','回合开始时，最多保留4格挡，可与牌的保留效果相加。'],['sunshard','日轮碎片','☀','塔主战斗每回合额外获得1能量。'],['bloodwax','血蜡','◉','每回合第一次燃牌时，回复1生命。'],['mothwing','灰蛾翅','⋈','上回合燃过牌时，本回合额外抽1张牌。'],['irontooth','铁齿','✦','每次释放绝式后，获得3力量。'],['teacup','空茶盏','◡','每次完成奇遇后，回复3生命。'],['mirrorplate','碎铜镜','◇','每回合第一次受到攻击时，在格挡前减少2伤害。'],['charmscroll','纸上灵','▤','每回合第一次打出技能牌，抽1张牌。'],['threadring','红线结','⌘','每次燃牌额外获得1格挡。'],['hollowflute','空心笛','♬','回合结束时若手牌为空，获得6格挡。'],['obsidian','乌曜石','◆','每回合第一次施加灼烧时，同时对该目标施加1虚弱。'],['silverhook','银秤钩','⚖','商店卡牌便宜12金铢，删牌便宜20金铢。'],['moonpearl','月光珠','☽','每场战斗第一回合获得12格挡。'],['rustcompass','锈罗盘','✥','每场精英战开始时，获得2力量、1余烬。'],['soulwick','引魂芯','♧','每击败一个敌人，获得1余烬。']
+  ['emberpin','不熄针','✣','每场战斗开始时获得1余烬。','普通'],['cinderseal','烬印','♨','每回合第一次燃牌，额外获得1余烬。','稀有'],['glassmask','琉璃面','◒','攻击满生命敌人时，该次攻击伤害+5（在虚弱与易伤之前）。','稀有'],['bronzeleaf','三叶铜','❧','每打出3张牌，抽1张牌。','普通'],['thornring','荆指环','✹','战斗开始时获得2反伤。','普通'],['ashvial','温灰瓶','♙','每场战斗胜利后回复3生命。','普通'],['starmap','旧星图','✧','第一回合额外抽2张牌。','传说'],['sootboots','踏灰履','⌁','第一回合额外获得1能量。','稀有'],['jadejar','青玉蛊','◈','每场战斗第一次施加中毒，额外施加1层。','普通'],['twinbell','双响铃','♧','每回合第二次燃牌时，抽1张牌。','稀有'],['coppercoin','无主钱','◎','战斗胜利后额外获得8金铢。','普通'],['lastpage','最后一页','▧','每局一次，受到致命伤时改为保留1生命，并获得12格挡。','传说'],['nightseed','夜种','♧','进入歇脚点时，回复3生命（不影响歇息或升级选择）。','普通'],['wardknot','守城结','⬡','回合开始时，最多保留4格挡，可与牌的保留效果相加。','稀有'],['sunshard','日轮碎片','☀','塔主战斗每回合额外获得1能量。','传说'],['bloodwax','血蜡','◉','每回合第一次燃牌时，回复1生命。','稀有'],['mothwing','灰蛾翅','⋈','上回合燃过牌时，本回合额外抽1张牌。','稀有'],['irontooth','铁齿','✦','每次释放绝式后，获得3力量。','传说'],['teacup','空茶盏','◡','每次完成奇遇后，回复3生命。','普通'],['mirrorplate','碎铜镜','◇','每回合第一次受到攻击时，在格挡前减少2伤害。','稀有'],['charmscroll','纸上灵','▤','每回合第一次打出技能牌，抽1张牌。','普通'],['threadring','红线结','⌘','每次燃牌额外获得1格挡。','普通'],['hollowflute','空心笛','♬','回合结束时若手牌为空，获得6格挡。','普通'],['obsidian','乌曜石','◆','每回合第一次施加灼烧时，同时对该目标施加1虚弱。','传说'],['silverhook','银秤钩','⚖','商店卡牌便宜12金铢，删牌便宜20金铢。','稀有',12,20],['moonpearl','月光珠','☽','每场战斗第一回合获得12格挡。','稀有'],['rustcompass','锈罗盘','✥','每场精英战开始时，获得2力量、1余烬。','传说'],['soulwick','引魂芯','♧','每击败一个敌人，获得1余烬。','传说'],
+  ['coalclip','焦箝','⋔','燃掉技能牌时，额外获得1余烬。','普通'],['cindertray','烬盘','▱','燃掉攻击牌时，获得2格挡。','普通'],['venombead','毒脉珠','◉','打出施毒牌时，若场上已有中毒敌人，获得3格挡。','稀有'],['sporecharm','孢铃','❧','回合开始时，若有中毒敌人，获得1余烬。','稀有'],['temperednail','淬火钉','⌁','打出淬炼牌时，获得3格挡。','普通'],['hundredfold','百炼契','✦','每场战斗第一次打出淬炼牌时，获得1余烬。','传说'],['wickreserve','续芯','♨','回合开始时，若余烬少于2，获得1余烬。','稀有'],['aftercinder','余烬回礼','✧','释放绝式后返还1余烬。','稀有'],['ashpillow','灰枕','▤','进入歇脚点时额外回复4生命。','普通'],['tallyhook','掌柜算盘','⚖','商店卡牌和删牌便宜10金铢，可与银秤钩叠加。','稀有',10,10],['roadtoken','旧道签','⌖','经过奇遇节点，为下一场战斗储存1余烬。','稀有'],['waystone','断路石','◆','进入精英节点时获得12金铢。','普通']
  ];
- E.relics=Object.fromEntries(data.map(([id,name,icon,desc])=>[id,{id,name,icon,desc}]));
+ E.relics=Object.fromEntries(data.map(([id,name,icon,desc,rarity,shopDiscount,removeDiscount])=>[id,{id,name,icon,desc,rarity,shopDiscount:shopDiscount||0,removeDiscount:removeDiscount||0}]));
 
-
- // Hooks compose existing battle primitives. Special rules declare a named mechanic.
+ // Hooks compose existing battle primitives; map, rest, and shop events are
+ // dispatched by the world layer when those nodes are visited.
  const hooks={
   emberpin:[{event:'start',effects:[{kind:'ember',n:1}]}],
   cinderseal:[{event:'burn',when:'firstBurn',effects:[{kind:'ember',n:1}]}],
@@ -25,8 +26,19 @@
   threadring:[{event:'burn',effects:[{kind:'block',n:1}]}],
   moonpearl:[{event:'turn',when:'firstTurn',effects:[{kind:'block',n:12}]}],
   rustcompass:[{event:'start',when:'elite',effects:[{kind:'strength',n:2},{kind:'ember',n:1}]}],
-  soulwick:[{event:'kill',effects:[{kind:'ember',n:1}]}]
+  soulwick:[{event:'kill',effects:[{kind:'ember',n:1}]}],
+  coalclip:[{event:'burn',when:'burnedSkill',effects:[{kind:'ember',n:1}]}],
+  cindertray:[{event:'burn',when:'burnedAttack',effects:[{kind:'block',n:2}]}],
+  venombead:[{event:'play',when:'playsPoison',effects:[{kind:'block',n:3}]}],
+  sporecharm:[{event:'turn',when:'poisonedEnemy',effects:[{kind:'ember',n:1}]}],
+  temperednail:[{event:'play',when:'temperedCard',effects:[{kind:'block',n:3}]}],
+  hundredfold:[{event:'play',when:'firstTemperedBattle',effects:[{kind:'ember',n:1}]}],
+  wickreserve:[{event:'turn',when:'emberLow',effects:[{kind:'ember',n:1}]}],
+  aftercinder:[{event:'ultimate',effects:[{kind:'ember',n:1}]}],
+  ashpillow:[{event:'rest',effects:[{kind:'heal',n:4}]}],
+  roadtoken:[{event:'map',when:'eventNode',effects:[{kind:'ember',n:1}]}],
+  waystone:[{event:'map',when:'eliteNode',effects:[{kind:'gold',n:12}]}]
  };
- const mechanics={glassmask:'fullHealthAttack',jadejar:'firstPoison',lastpage:'fatalRescue',nightseed:'restHeal',wardknot:'retainBlock',teacup:'eventHeal',mirrorplate:'firstHitReduction',hollowflute:'emptyHandBlock',obsidian:'firstBurnWeak',silverhook:'shopDiscount'};
+ const mechanics={glassmask:'fullHealthAttack',jadejar:'firstPoison',lastpage:'fatalRescue',nightseed:'restHeal',wardknot:'retainBlock',teacup:'eventHeal',mirrorplate:'firstHitReduction',hollowflute:'emptyHandBlock',obsidian:'firstBurnWeak',silverhook:'shopDiscount',tallyhook:'shopDiscount'};
  for(const [id,r] of Object.entries(E.relics)){r.hooks=hooks[id]||[];r.mechanic=mechanics[id]||null;}
 })(window.ES);

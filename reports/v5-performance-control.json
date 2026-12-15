@@ -1,0 +1,82 @@
+[
+  {
+    "target": "about:blank",
+    "samples": [
+      {
+        "fps": 60,
+        "maxFrameMs": 16.8,
+        "slow": 0
+      },
+      {
+        "fps": 60,
+        "maxFrameMs": 16.8,
+        "slow": 0
+      },
+      {
+        "fps": 60,
+        "maxFrameMs": 16.8,
+        "slow": 0
+      }
+    ]
+  },
+  {
+    "target": "versions/v4.html",
+    "samples": [
+      {
+        "fps": 60,
+        "maxFrameMs": 16.8,
+        "slow": 0
+      },
+      {
+        "fps": 60,
+        "maxFrameMs": 16.8,
+        "slow": 0
+      },
+      {
+        "fps": 60,
+        "maxFrameMs": 16.8,
+        "slow": 0
+      }
+    ]
+  },
+  {
+    "target": "index.html",
+    "samples": [
+      {
+        "fps": 60,
+        "maxFrameMs": 16.8,
+        "slow": 0
+      },
+      {
+        "fps": 60,
+        "maxFrameMs": 16.8,
+        "slow": 0
+      },
+      {
+        "fps": 59,
+        "maxFrameMs": 33.4,
+        "slow": 2
+      }
+    ]
+  },
+  {
+    "target": "dist/ember-spire-single.html",
+    "samples": [
+      {
+        "fps": 58,
+        "maxFrameMs": 33.4,
+        "slow": 4
+      },
+      {
+        "fps": 60,
+        "maxFrameMs": 16.8,
+        "slow": 0
+      },
+      {
+        "fps": 60,
+        "maxFrameMs": 16.8,
+        "slow": 0
+      }
+    ]
+  }
+]

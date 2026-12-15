@@ -1,7 +1,7 @@
 (function (E) {
   'use strict';
   E.cards = {};
-  const add = (id,name,cost,type,arch,rarity,effects) => E.cards[id] = {id,name,cost,type,arch,rarity,effects};
+  const add = (id,name,cost,type,arch,rarity,effects,meta) => E.cards[id] = Object.assign({id,name,cost,type,arch,rarity,effects},meta||{});
   const f = (kind,n,up,extra) => Object.assign({kind,n,up},extra || {});
   add('cut','余烬斩',1,'攻击','ember','初始',[f('damage',6,3)]);
   add('guard','守夜',1,'技能','guard','初始',[f('block',6,3)]);
@@ -74,6 +74,63 @@
  add('discipline','百炼',1,'技能','guard','普通',[f('strength',1,1),f('block',7,2)]);
  add('watchlight','夜读',2,'能力','guard','传说',[f('drawturn',1,1)]);
  ['meteor','fireheart','bloom','decay','unbroken','watchlight'].forEach((id,i)=>E.cards[id].unlock=['firepack','firepack','poisonpack','poisonpack','guardpack','guardpack'][i]);
+
+ // v5：37 张新牌。旧 id 与旧牌数据保持原样；所有新牌均有可见的数值升级。
+ E.cardKeywords={
+  innate:{name:'先天',one:'战斗开始时保证进入起手手牌。',detail:'先天牌会优先替换普通起手牌；它仍按正常费用打出，也可被燃掉。'},
+  retainCard:{name:'留手',one:'回合结束时若仍在手牌，保留到下回合。',detail:'留手牌会优先加入下回合的五张起手抽牌，不额外增加手牌上限；打出或燃掉后不再保留。'},
+  burnHand:{name:'焚尽',one:'打出时燃掉其余手牌，逐张触发燃牌收益。',detail:'先逐张燃掉其余手牌，再结算本牌。燃牌会获得余烬，并触发角色天赋、遗物及燃牌能力；已燃掉的牌本场不会再抽到。'},
+  colorless:{name:'无色牌',one:'不属于焚忆、幽毒或铁誓专属构筑。',detail:'无色牌可以进入任一牌组，仍能从流派牌面与既有机制中受益。'}
+ };
+ const v5=(id,name,cost,type,arch,rarity,effects,meta)=>add(id,name,cost,type,arch,rarity,effects,Object.assign({v5Card:true,rewardWeight:1.3},meta||{}));
+ // 焚忆：余烬蓄势、灼烧爆发、燃牌回馈与多段攻击。
+ v5('emberledger','焚灯谱',1,'能力','ember','稀有',[f('emberturn',1,1)],{tags:['余烬','蓄势']});
+ v5('ashledger','灰烬账册',2,'能力','ember','稀有',[f('burnstrike',1,1),f('afterglow',1,1)],{tags:['燃牌','余烬','抽牌'],rewardWeight:1.35});
+ v5('flamewheel','回焰七转',1,'攻击','ember','普通',[f('damage',3,1,{hits:3})],{tags:['多段','攻击']});
+ v5('cinderline','余烬穿心',1,'攻击','ember','普通',[f('damageEmber',4,3,{factor:1.5})],{tags:['余烬','攻击']});
+ v5('fieldburn','千灯同焚',2,'技能','ember','稀有',[f('burn',3,2,{all:true}),f('ember',1,1)],{tags:['灼烧','余烬'],rewardWeight:1.35});
+ v5('kindlingdraw','拾薪读火',0,'技能','ember','普通',[f('draw',1,1),f('ember',1,1)],{tags:['抽牌','余烬']});
+ v5('ashguard','灰甲续明',1,'技能','ember','普通',[f('blockPerBurn',2,1),f('block',3,2)],{tags:['燃牌','格挡']});
+ v5('firstspark','灯芯先声',1,'攻击','ember','普通',[f('damage',7,3)],{innate:true,tags:['先天','攻击']});
+ v5('burnfolio','焚卷成灰',1,'技能','ember','稀有',[f('ember',1,1),f('block',3,2)],{burnHand:true,tags:['焚尽','燃牌','余烬'],rewardWeight:1.35});
+ // 幽毒：持续叠层、毒击触发、护毒并行与衰减管理。
+ v5('venomheart','千蛊同脉',2,'能力','poison','稀有',[f('venom',1,1)],{tags:['中毒','每回合'] ,rewardWeight:1.35});
+ v5('stingloop','毒锋回环',1,'能力','poison','稀有',[f('toxicstrike',1,1)],{tags:['中毒','攻击触发'],rewardWeight:1.35});
+ v5('acidrain','青幕腐雨',2,'技能','poison','传说',[f('poison',3,2,{all:true})],{tags:['中毒','全体'],rewardWeight:1.4});
+ v5('molt','蜕影刺',1,'攻击','poison','普通',[f('damage',3,2),f('poison',4,2)],{tags:['中毒','攻击']});
+ v5('tailsting','尾蛊藏锋',0,'攻击','poison','普通',[f('damage',2,1),f('poison',2,1)],{tags:['中毒','低费']});
+ v5('silkroot','毒丝生甲',1,'技能','poison','普通',[f('block',6,3),f('poison',2,1,{all:true})],{tags:['中毒','格挡']});
+ v5('eclipsestrike','蚀月追魂',1,'攻击','poison','普通',[f('damagePoison',5,3)],{tags:['中毒','攻击']});
+ v5('bloomguard','腐花结盾',1,'技能','poison','稀有',[f('poison',2,1),f('blockPerPoison',0.5,0.5)],{tags:['中毒','格挡'],rewardWeight:1.35});
+ v5('poisonpage','留青秘页',1,'技能','poison','普通',[f('poison',4,2)],{retainCard:true,tags:['中毒','留手']});
+ // 铁誓：留存格挡、攻击节奏、燃牌铸盾与反击引擎。
+ v5('ironclock','不坠城规',2,'能力','guard','稀有',[f('retain',3,2),f('retaliate',3,2)],{tags:['保留格挡','反伤'],rewardWeight:1.35});
+ v5('triplewall','三叠拒锋',1,'攻击','guard','普通',[f('block',4,2),f('damage',4,1,{hits:3})],{tags:['多段','格挡']});
+ v5('ironchain','铁索回声',1,'攻击','guard','普通',[f('damage',4,1,{hits:3})],{tags:['多段','攻击']});
+ v5('bulwarkmemory','守城遗策',1,'技能','guard','普通',[f('block',8,3)],{retainCard:true,tags:['格挡','留手']});
+ v5('alloyguard','百炼余甲',1,'技能','guard','普通',[f('blockPerBurn',2,1),f('blockPerPoison',0.5,0.5)],{tags:['燃牌','中毒','格挡']});
+ v5('needlewall','针城',2,'能力','guard','稀有',[f('thorns',2,1),f('dex',1,1)],{tags:['反伤','敏捷'],rewardWeight:1.35});
+ v5('oathengine','铁誓连环',2,'能力','guard','稀有',[f('comboshield',4,2),f('dex',1,1)],{tags:['连续攻击','格挡'],rewardWeight:1.35});
+ v5('temperblow','炉边淬击',1,'攻击','guard','普通',[f('damage',6,3),f('ember',1,1)],{tags:['余烬','攻击']});
+ v5('ironstart','立身如铁',1,'技能','guard','普通',[f('block',7,3)],{innate:true,tags:['先天','格挡']});
+ // 无色牌用 guard 作为现有 UI 的视觉兼容流派；neutral/colorless 标签决定其数据归属。
+ const neutral=(id,name,cost,type,rarity,effects,meta)=>v5(id,name,cost,type,'guard',rarity,effects,Object.assign({neutral:true,faction:'colorless',archetypeTag:'无色',displayArch:'colorless',tags:['无色']},meta||{}));
+ neutral('quietferry','泊舟',0,'技能','普通',[f('block',4,2)],{innate:true,tags:['无色','先天','格挡']});
+ neutral('oldscroll','无字旧卷',1,'能力','稀有',[f('drawturn',1,1)],{tags:['无色','抽牌','持续'],rewardWeight:1.35});
+ neutral('windbell','借风听钟',1,'技能','普通',[f('draw',1,1),f('block',3,2)],{retainCard:true,tags:['无色','抽牌','留手']});
+ neutral('redthread','红线因果',1,'攻击','普通',[f('damage',8,3),f('vulnerable',1,1)],{tags:['无色','易伤','攻击']});
+ neutral('onebreath','一息尚存',1,'技能','普通',[f('heal',4,2),f('cleanse',1,1)],{tags:['无色','净化','回复']});
+ neutral('borrowedember','掌中借火',0,'技能','普通',[f('ember',1,1),f('energy',1,1)],{tags:['无色','余烬','能量']});
+ neutral('needlerain','千针过隙',1,'攻击','普通',[f('damage',2,1,{hits:4})],{tags:['无色','多段','攻击']});
+ neutral('cloudstep','拨云',1,'技能','普通',[f('cleanse',1,1),f('block',5,2)],{tags:['无色','净化','格挡']});
+ neutral('nightnotes','守夜笔记',1,'技能','普通',[f('draw',1,1),f('block',2,2)],{retainCard:true,tags:['无色','抽牌','留手']});
+ neutral('lastembers','万火皆烬',1,'技能','稀有',[f('ember',1,1),f('block',3,2)],{burnHand:true,tags:['无色','焚尽','燃牌','余烬'],rewardWeight:1.35});
+ const effectTags={ember:'余烬',damageEmber:'余烬',emberturn:'余烬',burn:'灼烧',burnstrike:'燃牌',afterglow:'燃牌',blockPerBurn:'燃牌',poison:'中毒',poisonDouble:'中毒',venom:'中毒',toxicstrike:'中毒',damagePoison:'中毒',blockPerPoison:'中毒',block:'格挡',retain:'保留格挡',retaliate:'反伤',thorns:'反伤',dex:'敏捷',draw:'抽牌',drawturn:'抽牌',vulnerable:'易伤'};
+ Object.values(E.cards).forEach(c=>{
+  c.archetypeTag=c.archetypeTag||(c.arch==='ember'?'焚忆':c.arch==='poison'?'幽毒':'铁誓');
+  if(!c.tags)c.tags=[...new Set(c.effects.map(e=>effectTags[e.kind]).filter(Boolean))];
+  c.tags=[...new Set(c.tags)];
+ });
  add('debris','残忆',0,'技能','ember','废牌',[f('selfhurt',2,-1)]);
  const artSets={ 'ember-seal':['cut','spark','kindle','inferno','scorch','sacredfire','pyre','focus','oath','echo','lantern','debris'], 'ember-lantern':['cleave','cinder','twinflame','firestep','redletter','meteor','salvage','phoenix','sunwheel','burnthread','warmth','fireheart','blazeblade','ashstorm'], 'poison-lotus':['needle','fang','spore','dew','rot','bloom','dusk','herb','hive','silk','nightdew','mire','decay','lotus'], 'poison-moth':['mist','venom','coil','ghostwalk','toxinblade','incense','moss','toxic','slow'], 'guard-mirror':['guard','sunder','thorns','bastion','ashwall','bell','counter','ironwind','tower','mirror','parry','chain','earthquake','resolve','discipline'], 'guard-knot':['rivet','vow','unbroken','fortify','greenwall','stillwater','watchlight'] };
  for(const [key,ids] of Object.entries(artSets))ids.forEach(id=>{if(E.cards[id])E.cards[id].art=key;});

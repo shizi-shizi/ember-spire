@@ -12,5 +12,5 @@ for(const asset of manifest.assets){
 }
 const E=require('./harness.cjs')();for(const card of Object.values(E.cards))assert(listed.has('assets/cards/'+(card.art||card.arch)+'.svg'),'missing card art '+card.id);
 for(const id of [...Object.keys(E.characters),...Object.keys(E.enemies)])assert(listed.has('assets/portraits-ai/'+id+'.webp'),'missing AI portrait '+id);
-assert(webp===26,'expected 21 portraits + 3 scenes + 2 cards');
-console.log('PASS '+manifest.assets.length+' manifest hashes: '+svg+' SVG + '+webp+' WebP; nested references local; all 21 portraits and card art registered.');
+assert(webp===33,'expected 28 portraits + 3 scenes + 2 cards');
+console.log('PASS '+manifest.assets.length+' manifest hashes: '+svg+' SVG + '+webp+' WebP; nested references local; all 28 portraits and card art registered.');

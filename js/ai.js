@@ -19,7 +19,9 @@
     case'poison':score+=ts.reduce((s,t)=>s+Math.min(t.hp,n*2.5),0);break;case'burn':score+=ts.reduce((s,t)=>s+Math.min(t.hp,n*2),0);break;case'venom':score+=alive(r).reduce((s,t)=>s+Math.min(t.hp,n*10),0);break;
     case'weak':score+=ts.reduce((s,t)=>s+(t.intent.kind==='attack'?Math.min(10,t.intent.n*(t.intent.hits||1)*.25*n):2),0);break;
     case'vulnerable':score+=n*2.5;break;case'poisonDouble':score+=(enemy.status.poison||0)*(n-1)*2.6;break;
-    case'draw':score+=n*(b.hand.length<8?5:1);break;case'energy':score+=n*(b.hand.length>2?6:2);break;case'ember':score+=n*(b.ember>=4?7:3);break;
+    case'draw':score+=n*(b.hand.length<4?3:b.hand.length<7?1.5:.4);break;
+    case'energy':score+=Math.min(n,Math.max(0,3-(b.energy-c.cost)))*2.5;break;
+    case'ember':score+=n*(b.ember>=4?7:3);break;
     case'heal':score+=Math.min(r.maxHp-r.hp,n)*2;break;case'selfhurt':score-=n*2;break;case'cleanse':score+=['poison','burn','weak','vulnerable'].reduce((s,k)=>s+(b.status[k]||0)*2,0);break;
     default:score+=this.cardValue(card.id,c.arch,card.up)*(b.turn<4?1:.6)/c.effects.length;
    }}score=score/(Math.max(.6,c.cost)+.5);if(score>bestScore){bestScore=score;best={type:'play',uid:card.uid,target:enemy.uid,empower:false};const value=c.effects.reduce((s,e)=>s+(['damage','block','poison','burn'].includes(e.kind)?e.n*(e.hits||1):0),0);best.empower=b.ember>=2&&b.ember<5&&value>=10;}}

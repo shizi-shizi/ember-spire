@@ -1,0 +1,69 @@
+{
+  "method": "art5 cutout_art5.py connected_black_matte threshold 3; edge-connected near-black removal; 1.8% crop pad; premultiplied LANCZOS; max 416x832; WebP quality 82 down to 66, alpha_quality 90, method 6, under 120000 bytes",
+  "review": "Seven cutouts personally reviewed over checkerboard in shots/v5-portrait-cutouts-review.png; silhouettes and edges retained.",
+  "assets": [
+    {
+      "id": "portraits-ai.lamplighter",
+      "path": "assets/portraits-ai/lamplighter.webp",
+      "purpose": "v5 character or enemy AI portrait",
+      "version": "5.0.0",
+      "author": "Ember Spire project, AI-assisted original generation",
+      "license": "supervisor-approved-ai-generated",
+      "sha256": "bfaff40bee03f4a4cdfb6cf5cdaba6c3367e37e063e7773485c36e152ebeb616"
+    },
+    {
+      "id": "portraits-ai.bat",
+      "path": "assets/portraits-ai/bat.webp",
+      "purpose": "v5 character or enemy AI portrait",
+      "version": "5.0.0",
+      "author": "Ember Spire project, AI-assisted original generation",
+      "license": "supervisor-approved-ai-generated",
+      "sha256": "9b40f701185dc80650c74caf54d5958f24eddae5aa1d494186fa87e73e1aa696"
+    },
+    {
+      "id": "portraits-ai.rust",
+      "path": "assets/portraits-ai/rust.webp",
+      "purpose": "v5 character or enemy AI portrait",
+      "version": "5.0.0",
+      "author": "Ember Spire project, AI-assisted original generation",
+      "license": "supervisor-approved-ai-generated",
+      "sha256": "8310f43844cf639ae80241a68a1153ac89cb79baa613f7831bc6db988b4764f0"
+    },
+    {
+      "id": "portraits-ai.bride",
+      "path": "assets/portraits-ai/bride.webp",
+      "purpose": "v5 character or enemy AI portrait",
+      "version": "5.0.0",
+      "author": "Ember Spire project, AI-assisted original generation",
+      "license": "supervisor-approved-ai-generated",
+      "sha256": "dc44ffba4bcfe06bc00750795ce436f1546c5cb6ad8d4aac7b2eec50fece768c"
+    },
+    {
+      "id": "portraits-ai.captain",
+      "path": "assets/portraits-ai/captain.webp",
+      "purpose": "v5 character or enemy AI portrait",
+      "version": "5.0.0",
+      "author": "Ember Spire project, AI-assisted original generation",
+      "license": "supervisor-approved-ai-generated",
+      "sha256": "3f1c4adc24c6d650cc9df27435f44697d2a71abc24a64b4d0855d1aefe1d1aee"
+    },
+    {
+      "id": "portraits-ai.paper",
+      "path": "assets/portraits-ai/paper.webp",
+      "purpose": "v5 character or enemy AI portrait",
+      "version": "5.0.0",
+      "author": "Ember Spire project, AI-assisted original generation",
+      "license": "supervisor-approved-ai-generated",
+      "sha256": "b902c11af8aeb1631e5a41373b267fe3859bd1bd133d8a7ad5dcb31eac83d07c"
+    },
+    {
+      "id": "portraits-ai.serpent",
+      "path": "assets/portraits-ai/serpent.webp",
+      "purpose": "v5 character or enemy AI portrait",
+      "version": "5.0.0",
+      "author": "Ember Spire project, AI-assisted original generation",
+      "license": "supervisor-approved-ai-generated",
+      "sha256": "16dec10c7b538d3d38f186880119629d827f2e8343ad4305961ac1c1a7657dee"
+    }
+  ]
+}

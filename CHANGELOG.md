@@ -1,5 +1,15 @@
 # Changelog
 
+## 5.0.0 · v5 — 2026-12-15
+
+- Expanded 71→108 cards, 19→25 enemies, 14→24 events, and 28→40 relics. Added innate, retained, burn-hand and colorless cards, weighted rewards, enemy summons/enrage, a conditional event chain, reserved ember, and new map/rest/shop/relic interactions.
+- Added Lamplighter Azhu with ashguard/tailsting starter cards, first-burn bonus ember and the Long Light ultimate; seven approved art5 alpha WebP portraits bring the cast to 28 portraits. All 75 assets have hashes and provenance.
+- Added cumulative ascensions I–V, 25 achievements, the latest 20 run records, and numeric/text shareable seeds. Kept schema 2 and verified real v4 snapshot map/battle saves in both editions.
+- Integrated the 77-entry glossary and colorless labels; connected card/burn/status/boss/result FX. Reduced mobile glow cost, bounded particles/nodes, limited shake to the battlefield, and corrected Azhu's ultimate banner.
+- Fixed burn-hand resolution interrupted by a lethal burn passive and restored legacy victory relic healing/gold after reward transition. Updated the test-only AI draw/energy scoring and headless Azhu rules to match gameplay.
+- Final ascension-0 balance: 441/1,200 (36.75%), all three characters, 100% first-three-floor survival, zero timeouts. Warden HP 78→88 and one cut→firstspark; full distributions and limitations are in STATUS.md.
+- Passed 35 JS/CJS syntax checks, 39 engine checks, 14 integration groups, 75 asset hashes, both offline browser editions and 146 final screenshots. Recorded repeated FX frame samples, portrait rotation/input guards, old/corrupt saves, native fallbacks and zero script/external/resource errors. Saved versions/v5.html; v4 and earlier checkpoints remain byte-identical.
+
 ## 4.0.0 · v4 — 2026-12-15
 
 - Integrated the approved art5 portraits for both heroes and all 19 enemies, alpha WebP cutouts, enlarged combat figures, breathing/lunge/hit/death motion, layered battle scenes, and the new title visual. Added the supplied Act II scene, ember attack illustration, and poison illustration; other card art retains its existing mapping. All 68 art files are registered with hashes and provenance.
