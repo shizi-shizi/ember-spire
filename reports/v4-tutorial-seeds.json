@@ -1,0 +1,97 @@
+{
+  "runs": 150,
+  "firstTurnVictories": [
+    {
+      "seed": 7,
+      "enemy": "candle",
+      "phase": "reward",
+      "turn": 1,
+      "hp": 0
+    },
+    {
+      "seed": 17,
+      "enemy": "candle",
+      "phase": "reward",
+      "turn": 1,
+      "hp": 0
+    },
+    {
+      "seed": 18,
+      "enemy": "moth",
+      "phase": "reward",
+      "turn": 1,
+      "hp": 0
+    },
+    {
+      "seed": 33,
+      "enemy": "moth",
+      "phase": "reward",
+      "turn": 1,
+      "hp": 0
+    },
+    {
+      "seed": 52,
+      "enemy": "wolf",
+      "phase": "reward",
+      "turn": 1,
+      "hp": 0
+    },
+    {
+      "seed": 80,
+      "enemy": "candle",
+      "phase": "reward",
+      "turn": 1,
+      "hp": 0
+    },
+    {
+      "seed": 82,
+      "enemy": "wolf",
+      "phase": "reward",
+      "turn": 1,
+      "hp": 0
+    },
+    {
+      "seed": 95,
+      "enemy": "candle",
+      "phase": "reward",
+      "turn": 1,
+      "hp": 0
+    },
+    {
+      "seed": 96,
+      "enemy": "moth",
+      "phase": "reward",
+      "turn": 1,
+      "hp": 0
+    },
+    {
+      "seed": 97,
+      "enemy": "wolf",
+      "phase": "reward",
+      "turn": 1,
+      "hp": 0
+    },
+    {
+      "seed": 110,
+      "enemy": "candle",
+      "phase": "reward",
+      "turn": 1,
+      "hp": 0
+    },
+    {
+      "seed": 146,
+      "enemy": "moth",
+      "phase": "reward",
+      "turn": 1,
+      "hp": 0
+    },
+    {
+      "seed": 148,
+      "enemy": "candle",
+      "phase": "reward",
+      "turn": 1,
+      "hp": 0
+    }
+  ],
+  "explanation": "Burn may kill the first enemy at end turn; a successful six-step tutorial need not reach turn 2."
+}

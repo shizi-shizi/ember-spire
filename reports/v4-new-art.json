@@ -1,0 +1,42 @@
+[
+  {
+    "source": "media-generation-scene-act2-0-37400e11-c2b2-417b-8331-2980f28a7d56.webp",
+    "path": "assets/scenes/act2-art5.webp",
+    "dimensions": [
+      1368,
+      456
+    ],
+    "bytes": 77826,
+    "sha256": "069b54a9d40d79128db5b5386ef25f5b8420a701c8cab4bf474096934be3e533"
+  },
+  {
+    "source": "media-generation-title-keyart-0-7c02fbd4-fb1b-4a76-be03-e30f2b9a3ea2.webp",
+    "path": "assets/scenes/title-keyart.webp",
+    "dimensions": [
+      1368,
+      456
+    ],
+    "bytes": 41448,
+    "sha256": "f261c0398ca442ed299b820298a9b1029fe75d672f762e5fe47a31ee77e6b4b1"
+  },
+  {
+    "source": "media-generation-card-ember-attack-0-a7b5b62b-30de-4e45-b59d-f3d67ae2d833.webp",
+    "path": "assets/cards/ember-attack-ai.webp",
+    "dimensions": [
+      384,
+      256
+    ],
+    "bytes": 21014,
+    "sha256": "5055cde107e20ee411425e16857da70a8de6b217490fdf01877e460cbe40e9aa"
+  },
+  {
+    "source": "media-generation-card-poison-0-0ec8b58c-f0d2-4bb4-84d6-e1b5006654fd.webp",
+    "path": "assets/cards/poison-ai.webp",
+    "dimensions": [
+      384,
+      256
+    ],
+    "bytes": 21990,
+    "sha256": "d2c6b6c6f65473631dbc770363ddc4f5c2f8f298d18b5934b2eb20c8f8783012"
+  }
+]

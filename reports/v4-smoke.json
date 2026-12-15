@@ -1,0 +1,398 @@
+[
+  {
+    "name": "desktop",
+    "docWidth": 1440,
+    "errors": [],
+    "images": [],
+    "cards": [
+      {
+        "x": 317,
+        "right": 461,
+        "y": 695,
+        "bottom": 884,
+        "inside": true
+      },
+      {
+        "x": 471,
+        "right": 615,
+        "y": 695,
+        "bottom": 884,
+        "inside": true
+      },
+      {
+        "x": 625,
+        "right": 769,
+        "y": 695,
+        "bottom": 884,
+        "inside": true
+      },
+      {
+        "x": 779,
+        "right": 923,
+        "y": 695,
+        "bottom": 884,
+        "inside": true
+      },
+      {
+        "x": 933,
+        "right": 1077,
+        "y": 695,
+        "bottom": 884,
+        "inside": true
+      }
+    ],
+    "portrait": [
+      {
+        "x": 409.203125,
+        "y": 181.5,
+        "width": 210,
+        "height": 297,
+        "top": 181.5,
+        "right": 619.203125,
+        "bottom": 478.5,
+        "left": 409.203125
+      },
+      {
+        "x": 820.796875,
+        "y": 181.5,
+        "width": 210,
+        "height": 297,
+        "top": 181.5,
+        "right": 1030.796875,
+        "bottom": 478.5,
+        "left": 820.796875
+      }
+    ],
+    "buttons": [
+      {
+        "text": "出牌 →",
+        "box": {
+          "x": 1278,
+          "y": 694.5,
+          "width": 136,
+          "height": 32,
+          "top": 694.5,
+          "right": 1414,
+          "bottom": 726.5,
+          "left": 1278
+        }
+      },
+      {
+        "text": "燃掉选中牌 +1♨",
+        "box": {
+          "x": 1278,
+          "y": 732.5,
+          "width": 136,
+          "height": 32,
+          "top": 732.5,
+          "right": 1414,
+          "bottom": 764.5,
+          "left": 1278
+        }
+      },
+      {
+        "text": "烬化 · 2♨",
+        "box": {
+          "x": 1278,
+          "y": 770.5,
+          "width": 136,
+          "height": 32,
+          "top": 770.5,
+          "right": 1414,
+          "bottom": 802.5,
+          "left": 1278
+        }
+      },
+      {
+        "text": "绝式 · 6♨",
+        "box": {
+          "x": 1278,
+          "y": 808.5,
+          "width": 136,
+          "height": 32,
+          "top": 808.5,
+          "right": 1414,
+          "bottom": 840.5,
+          "left": 1278
+        }
+      },
+      {
+        "text": "结束回合 ↵",
+        "box": {
+          "x": 1278,
+          "y": 850.5,
+          "width": 136,
+          "height": 32,
+          "top": 850.5,
+          "right": 1414,
+          "bottom": 882.5,
+          "left": 1278
+        }
+      }
+    ]
+  },
+  {
+    "name": "844x390",
+    "docWidth": 844,
+    "errors": [],
+    "images": [],
+    "cards": [
+      {
+        "x": 135,
+        "right": 231,
+        "y": 264,
+        "bottom": 380,
+        "inside": true
+      },
+      {
+        "x": 238,
+        "right": 334,
+        "y": 264,
+        "bottom": 380,
+        "inside": true
+      },
+      {
+        "x": 341,
+        "right": 437,
+        "y": 264,
+        "bottom": 380,
+        "inside": true
+      },
+      {
+        "x": 444,
+        "right": 540,
+        "y": 264,
+        "bottom": 380,
+        "inside": true
+      },
+      {
+        "x": 547,
+        "right": 643,
+        "y": 264,
+        "bottom": 380,
+        "inside": true
+      }
+    ],
+    "portrait": [
+      {
+        "x": 236.515625,
+        "y": 72.203125,
+        "width": 145,
+        "height": 124.796875,
+        "top": 72.203125,
+        "right": 381.515625,
+        "bottom": 197,
+        "left": 236.515625
+      },
+      {
+        "x": 457.46875,
+        "y": 72.203125,
+        "width": 150,
+        "height": 124.796875,
+        "top": 72.203125,
+        "right": 607.46875,
+        "bottom": 197,
+        "left": 457.46875
+      }
+    ],
+    "buttons": [
+      {
+        "text": "出牌 →",
+        "box": {
+          "x": 722,
+          "y": 268,
+          "width": 112,
+          "height": 26,
+          "top": 268,
+          "right": 834,
+          "bottom": 294,
+          "left": 722
+        }
+      },
+      {
+        "text": "燃掉选中牌 +1♨",
+        "box": {
+          "x": 722,
+          "y": 297,
+          "width": 112,
+          "height": 26,
+          "top": 297,
+          "right": 834,
+          "bottom": 323,
+          "left": 722
+        }
+      },
+      {
+        "text": "烬化 · 2♨",
+        "box": {
+          "x": 722,
+          "y": 326,
+          "width": 54.5,
+          "height": 26,
+          "top": 326,
+          "right": 776.5,
+          "bottom": 352,
+          "left": 722
+        }
+      },
+      {
+        "text": "绝式 · 6♨",
+        "box": {
+          "x": 779.5,
+          "y": 326,
+          "width": 54.5,
+          "height": 26,
+          "top": 326,
+          "right": 834,
+          "bottom": 352,
+          "left": 779.5
+        }
+      },
+      {
+        "text": "结束回合 ↵",
+        "box": {
+          "x": 722,
+          "y": 355,
+          "width": 112,
+          "height": 26,
+          "top": 355,
+          "right": 834,
+          "bottom": 381,
+          "left": 722
+        }
+      }
+    ]
+  },
+  {
+    "name": "667x375",
+    "docWidth": 667,
+    "errors": [],
+    "images": [],
+    "cards": [
+      {
+        "x": 54,
+        "right": 137,
+        "y": 249,
+        "bottom": 365,
+        "inside": true
+      },
+      {
+        "x": 144,
+        "right": 227,
+        "y": 249,
+        "bottom": 365,
+        "inside": true
+      },
+      {
+        "x": 234,
+        "right": 317,
+        "y": 249,
+        "bottom": 365,
+        "inside": true
+      },
+      {
+        "x": 324,
+        "right": 407,
+        "y": 249,
+        "bottom": 365,
+        "inside": true
+      },
+      {
+        "x": 414,
+        "right": 497,
+        "y": 249,
+        "bottom": 365,
+        "inside": true
+      }
+    ],
+    "portrait": [
+      {
+        "x": 175.15625,
+        "y": 62,
+        "width": 132,
+        "height": 120,
+        "top": 62,
+        "right": 307.15625,
+        "bottom": 182,
+        "left": 175.15625
+      },
+      {
+        "x": 353.84375,
+        "y": 62,
+        "width": 138,
+        "height": 120,
+        "top": 62,
+        "right": 491.84375,
+        "bottom": 182,
+        "left": 353.84375
+      }
+    ],
+    "buttons": [
+      {
+        "text": "出牌 →",
+        "box": {
+          "x": 565,
+          "y": 251.203125,
+          "width": 95,
+          "height": 26,
+          "top": 251.203125,
+          "right": 660,
+          "bottom": 277.203125,
+          "left": 565
+        }
+      },
+      {
+        "text": "燃掉选中牌 +1♨",
+        "box": {
+          "x": 565,
+          "y": 280.203125,
+          "width": 95,
+          "height": 26,
+          "top": 280.203125,
+          "right": 660,
+          "bottom": 306.203125,
+          "left": 565
+        }
+      },
+      {
+        "text": "烬化 · 2♨",
+        "box": {
+          "x": 565,
+          "y": 309.203125,
+          "width": 46,
+          "height": 29.59375,
+          "top": 309.203125,
+          "right": 611,
+          "bottom": 338.796875,
+          "left": 565
+        }
+      },
+      {
+        "text": "绝式 · 6♨",
+        "box": {
+          "x": 614,
+          "y": 309.203125,
+          "width": 46,
+          "height": 29.59375,
+          "top": 309.203125,
+          "right": 660,
+          "bottom": 338.796875,
+          "left": 614
+        }
+      },
+      {
+        "text": "结束回合 ↵",
+        "box": {
+          "x": 565,
+          "y": 341.796875,
+          "width": 95,
+          "height": 26,
+          "top": 341.796875,
+          "right": 660,
+          "bottom": 367.796875,
+          "left": 565
+        }
+      }
+    ]
+  }
+]

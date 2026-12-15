@@ -1,5 +1,15 @@
 # Changelog
 
+## 4.0.0 · v4 — 2026-12-15
+
+- Integrated the approved art5 portraits for both heroes and all 19 enemies, alpha WebP cutouts, enlarged combat figures, breathing/lunge/hit/death motion, layered battle scenes, and the new title visual. Added the supplied Act II scene, ember attack illustration, and poison illustration; other card art retains its existing mapping. All 68 art files are registered with hashes and provenance.
+- Added tiered slash/impact effects, shields, poison mist, fire, healing/status numbers, draw/discard/burn motion, enemy attack feedback, boss entry/phase transitions, and victory/defeat presentation.
+- Rebuilt four looping musical arrangements and distinct SFX with native Web Audio, crossfades, persistent volume/mute controls, canonical audio-ready events, and visible first-input unlock feedback. Offline RMS checks cover the actual arrangements; unregistered SFX kinds are silent.
+- Added a six-step replayable tutorial, 61 glossary/status/relic entries, clickable card keywords, reward synergy cues, and permanent tempering branches at rest stops. Poison now ticks before action and decays by one; burn bursts for 2 per stack after action, consumes block first, and clears.
+- Enforced landscape with a portrait guide and paused input, optional automatic fullscreen/orientation lock, and compact 844×390 / 667×375 hands and controls. Fixed tutorial highlighting that moved enemy intent under the topbar on compact screens.
+- Repeated the deterministic 1,200-run balance batch: 434 wins (36.17%), 100% first-three-floor survival, zero timeouts. Archetype and character differences are recorded in STATUS.md and reports/v4-balance.json.
+- Bundling now embeds WebP art once and aliases the 21 compatibility portrait paths. Folder and single-file acceptance use the same tutorial, combat, boss, audio, rotation, old/corrupt save, offline-resource, and native-fallback checks; reports and the versions/v4.html checkpoint accompany delivery.
+
 ## 2.2.0 — 2026-12-15
 
 - Reworked compact landscape combat so actions and five-card hands remain visible at 844×390 and 667×375; added boss phase cues and improved selected-card guidance.

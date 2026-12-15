@@ -1,5 +1,5 @@
 {
-  "version": "2.2.0",
+  "version": "4.0.0",
   "styleContract": "docs/style-contract.md",
   "externalAssets": false,
   "assets": [
@@ -97,190 +97,190 @@
       "id": "portraits.archivist",
       "path": "assets/portraits/archivist.svg",
       "purpose": "character or enemy layered illustration",
-      "version": "2.2.0",
-      "author": "Ember Spire project",
-      "license": "original-project-art",
-      "sha256": "0e2e1ea63d45ca8174b627765ccfe29d748f9cf5f53b9698f222547aa9d523f2"
+      "version": "4.0.0-art5",
+      "author": "supervisor-provided AI generation; project cutout and integration",
+      "license": "supervisor-approved-ai-generated",
+      "sha256": "5cda22f0cbbd84ec6c7d19b235e1766fe4030433f98a7066aaa4630974b33051"
     },
     {
       "id": "portraits.assassin",
       "path": "assets/portraits/assassin.svg",
       "purpose": "character or enemy layered illustration",
-      "version": "2.2.0",
-      "author": "Ember Spire project",
-      "license": "original-project-art",
-      "sha256": "d12b8d92bce123edb3a86d49748a2b99c972b8f044eea04b9dd9e7d3064f388c"
+      "version": "4.0.0-art5",
+      "author": "supervisor-provided AI generation; project cutout and integration",
+      "license": "supervisor-approved-ai-generated",
+      "sha256": "f2a07223bd9e287806cb01d696dcc51ca36acfd23a3a33b7092c5cdd6f18ee81"
     },
     {
       "id": "portraits.bandit",
       "path": "assets/portraits/bandit.svg",
       "purpose": "character or enemy layered illustration",
-      "version": "2.2.0",
-      "author": "Ember Spire project",
-      "license": "original-project-art",
-      "sha256": "a63a5311295396f158ff35f8e6e507d5327dcc690fb4fcfcb6414cd3e4981a71"
+      "version": "4.0.0-art5",
+      "author": "supervisor-provided AI generation; project cutout and integration",
+      "license": "supervisor-approved-ai-generated",
+      "sha256": "1c9ddddaf359798ee9b736aea7f5dcde1978dd6c17120baa2eef4b93968489da"
     },
     {
       "id": "portraits.bellkeeper",
       "path": "assets/portraits/bellkeeper.svg",
       "purpose": "character or enemy layered illustration",
-      "version": "2.2.0",
-      "author": "Ember Spire project",
-      "license": "original-project-art",
-      "sha256": "9550b16aede49b796e83b5355c52ddacf073692d135d026d9d8573973df38927"
+      "version": "4.0.0-art5",
+      "author": "supervisor-provided AI generation; project cutout and integration",
+      "license": "supervisor-approved-ai-generated",
+      "sha256": "884b4ab087e97d7ed5186a47941a7a41bd2a5e4b3fca5a043073668dec2aab29"
     },
     {
       "id": "portraits.candle",
       "path": "assets/portraits/candle.svg",
       "purpose": "character or enemy layered illustration",
-      "version": "2.2.0",
-      "author": "Ember Spire project",
-      "license": "original-project-art",
-      "sha256": "0a4df62231ce78caa78a96fbe2c28dd1ea91fd260956a06ab4b6bc2f7662fc02"
+      "version": "4.0.0-art5",
+      "author": "supervisor-provided AI generation; project cutout and integration",
+      "license": "supervisor-approved-ai-generated",
+      "sha256": "2c3ccbaf1e6208523d4ca86b4302fdc1c65ebd18812ff5f975a31c9964d18c45"
     },
     {
       "id": "portraits.censer",
       "path": "assets/portraits/censer.svg",
       "purpose": "character or enemy layered illustration",
-      "version": "2.2.0",
-      "author": "Ember Spire project",
-      "license": "original-project-art",
-      "sha256": "9ba22a4d46a4096a7807140b564f5bd06249c3b8e0ba7739840cebb877cbc90f"
+      "version": "4.0.0-art5",
+      "author": "supervisor-provided AI generation; project cutout and integration",
+      "license": "supervisor-approved-ai-generated",
+      "sha256": "4b0ca7eac432c0fc542ab0309b579438df0ee094e7fc22670692c5d0d1a19357"
     },
     {
       "id": "portraits.empress",
       "path": "assets/portraits/empress.svg",
       "purpose": "character or enemy layered illustration",
-      "version": "2.2.0",
-      "author": "Ember Spire project",
-      "license": "original-project-art",
-      "sha256": "98844108038e391c5bc98f85d17bf25950cadda8f645c2f6227eda723fa3ce6a"
+      "version": "4.0.0-art5",
+      "author": "supervisor-provided AI generation; project cutout and integration",
+      "license": "supervisor-approved-ai-generated",
+      "sha256": "254d70a42e5867cf3649c0a2bf5de7f1ded79f7ee5ce380e9cbba1cc937a3149"
     },
     {
       "id": "portraits.executioner",
       "path": "assets/portraits/executioner.svg",
       "purpose": "character or enemy layered illustration",
-      "version": "2.2.0",
-      "author": "Ember Spire project",
-      "license": "original-project-art",
-      "sha256": "133656d264694c618000e091f223026ac6bb038afcfb2d8de001c5755886cae7"
+      "version": "4.0.0-art5",
+      "author": "supervisor-provided AI generation; project cutout and integration",
+      "license": "supervisor-approved-ai-generated",
+      "sha256": "f4149412e1a2b9e884166234bc70a84ecbfea94a6a572fad9b9c402d91017554"
     },
     {
       "id": "portraits.ferryman",
       "path": "assets/portraits/ferryman.svg",
       "purpose": "character or enemy layered illustration",
-      "version": "2.2.0",
-      "author": "Ember Spire project",
-      "license": "original-project-art",
-      "sha256": "e1dafbc50387f2076c7a0d442933814afbfe0bfca7eca2c829ed5620eaa83313"
+      "version": "4.0.0-art5",
+      "author": "supervisor-provided AI generation; project cutout and integration",
+      "license": "supervisor-approved-ai-generated",
+      "sha256": "d0434347ce05f953793a62a655b31435de872b108ae6c39d92ab4816e6be0a89"
     },
     {
       "id": "portraits.herbalist",
       "path": "assets/portraits/herbalist.svg",
       "purpose": "character or enemy layered illustration",
-      "version": "2.2.0",
-      "author": "Ember Spire project",
-      "license": "original-project-art",
-      "sha256": "17b8be216314c4174d04556c9ff145349bfc8ec599b08dffca1f3a4142fd8aec"
+      "version": "4.0.0-art5",
+      "author": "supervisor-provided AI generation; project cutout and integration",
+      "license": "supervisor-approved-ai-generated",
+      "sha256": "416edb3ca8db8aa728507efa3e615c6dca50b6d63bbbad92f127223a8686f4b0"
     },
     {
       "id": "portraits.kiln",
       "path": "assets/portraits/kiln.svg",
       "purpose": "character or enemy layered illustration",
-      "version": "2.2.0",
-      "author": "Ember Spire project",
-      "license": "original-project-art",
-      "sha256": "dd900d4ebb81900892e35050f0b4f4900db80f46d75c104ec23461f272050b55"
+      "version": "4.0.0-art5",
+      "author": "supervisor-provided AI generation; project cutout and integration",
+      "license": "supervisor-approved-ai-generated",
+      "sha256": "46c68892fa86f803d60b0519ad9061c14f466a963767f8867d2caba01b9f108b"
     },
     {
       "id": "portraits.moth",
       "path": "assets/portraits/moth.svg",
       "purpose": "character or enemy layered illustration",
-      "version": "2.2.0",
-      "author": "Ember Spire project",
-      "license": "original-project-art",
-      "sha256": "03a9257ee9b70ac550668bb933a4687cc6e6a20e3c59651f9d96e6da6288870c"
+      "version": "4.0.0-art5",
+      "author": "supervisor-provided AI generation; project cutout and integration",
+      "license": "supervisor-approved-ai-generated",
+      "sha256": "5ac265b9c364fe6588ad2dcc9d0f0ef8dfc0aad80b54b3593af06d0f8dad0874"
     },
     {
       "id": "portraits.porcelain",
       "path": "assets/portraits/porcelain.svg",
       "purpose": "character or enemy layered illustration",
-      "version": "2.2.0",
-      "author": "Ember Spire project",
-      "license": "original-project-art",
-      "sha256": "31ec3ec3f297b3cb8c7a095d1eb3c3f0146e8165065d07470c7b8f9cadd82111"
+      "version": "4.0.0-art5",
+      "author": "supervisor-provided AI generation; project cutout and integration",
+      "license": "supervisor-approved-ai-generated",
+      "sha256": "875780f7408ecb322e632a1c7d027dec3be32c08c63a9c7682e78219d4d7adf2"
     },
     {
       "id": "portraits.puppet",
       "path": "assets/portraits/puppet.svg",
       "purpose": "character or enemy layered illustration",
-      "version": "2.2.0",
-      "author": "Ember Spire project",
-      "license": "original-project-art",
-      "sha256": "808074432903ed0755743a24cef85a514f6addf487471ed4a78f942ecf61073c"
+      "version": "4.0.0-art5",
+      "author": "supervisor-provided AI generation; project cutout and integration",
+      "license": "supervisor-approved-ai-generated",
+      "sha256": "a47aa82cb7bbc11fc6fb97cdacc3f826a244d9d647a449cac51313bab39542d4"
     },
     {
       "id": "portraits.scribe",
       "path": "assets/portraits/scribe.svg",
       "purpose": "character or enemy layered illustration",
-      "version": "2.2.0",
-      "author": "Ember Spire project",
-      "license": "original-project-art",
-      "sha256": "a2e184f7d5dad1086d7a4e0cabeaa3c846bba0abf79c91130536239def4d73aa"
+      "version": "4.0.0-art5",
+      "author": "supervisor-provided AI generation; project cutout and integration",
+      "license": "supervisor-approved-ai-generated",
+      "sha256": "fd2f169e4b9edfa23ba2076152e279e919f850afaf725050f66663d1a23e8236"
     },
     {
       "id": "portraits.sentry",
       "path": "assets/portraits/sentry.svg",
       "purpose": "character or enemy layered illustration",
-      "version": "2.2.0",
-      "author": "Ember Spire project",
-      "license": "original-project-art",
-      "sha256": "e7609e081fd0e040f018c585d5b98a685acaa4d692d2bb639e9371eb4c759dec"
+      "version": "4.0.0-art5",
+      "author": "supervisor-provided AI generation; project cutout and integration",
+      "license": "supervisor-approved-ai-generated",
+      "sha256": "3321f1fdb98bf5174efaabe6ebca3c1b79dc5ecba8d7a0c69d8d29d0e9584d76"
     },
     {
       "id": "portraits.thornqueen",
       "path": "assets/portraits/thornqueen.svg",
       "purpose": "character or enemy layered illustration",
-      "version": "2.2.0",
-      "author": "Ember Spire project",
-      "license": "original-project-art",
-      "sha256": "58dfacacf9f7bdcef748ca97055c7d6dd0e6eb6561327d5d10b2a7cc766f1a9e"
+      "version": "4.0.0-art5",
+      "author": "supervisor-provided AI generation; project cutout and integration",
+      "license": "supervisor-approved-ai-generated",
+      "sha256": "181af813a047212b58036c3937e4b1221f7b8c5f1af03800def79934b7c213e9"
     },
     {
       "id": "portraits.warden",
       "path": "assets/portraits/warden.svg",
       "purpose": "character or enemy layered illustration",
-      "version": "2.2.0",
-      "author": "Ember Spire project",
-      "license": "original-project-art",
-      "sha256": "07f48e139bf6b0dbe9d0f292948658730ea6d01eaefd72e72b2d930aab355785"
+      "version": "4.0.0-art5",
+      "author": "supervisor-provided AI generation; project cutout and integration",
+      "license": "supervisor-approved-ai-generated",
+      "sha256": "2acb50d99a25a13262d46be8fa529f5ff84f0d307e3dce030da9e11a0d0de77f"
     },
     {
       "id": "portraits.widow",
       "path": "assets/portraits/widow.svg",
       "purpose": "character or enemy layered illustration",
-      "version": "2.2.0",
-      "author": "Ember Spire project",
-      "license": "original-project-art",
-      "sha256": "1d1d406f83fd91ba807efe4a54924a7bb48672426bc7244215e396b9b900f2d7"
+      "version": "4.0.0-art5",
+      "author": "supervisor-provided AI generation; project cutout and integration",
+      "license": "supervisor-approved-ai-generated",
+      "sha256": "610a01e94ccbbc0d8fa851efc6b7dadd89c1668e8501dfdb4d443ec6f91868b2"
     },
     {
       "id": "portraits.wisp",
       "path": "assets/portraits/wisp.svg",
       "purpose": "character or enemy layered illustration",
-      "version": "2.2.0",
-      "author": "Ember Spire project",
-      "license": "original-project-art",
-      "sha256": "ac8569192e65b98ff8eb56258de90eb51778cd223ad9404a8e0b1b3b6ce1bda7"
+      "version": "4.0.0-art5",
+      "author": "supervisor-provided AI generation; project cutout and integration",
+      "license": "supervisor-approved-ai-generated",
+      "sha256": "1515646167c2a2924e13fffe80c3ed39017f64c799a38af93b921034240631f6"
     },
     {
       "id": "portraits.wolf",
       "path": "assets/portraits/wolf.svg",
       "purpose": "character or enemy layered illustration",
-      "version": "2.2.0",
-      "author": "Ember Spire project",
-      "license": "original-project-art",
-      "sha256": "54d053e41717ea136c03694d7260793257102b7eef4e2f244e2b868b8790300b"
+      "version": "4.0.0-art5",
+      "author": "supervisor-provided AI generation; project cutout and integration",
+      "license": "supervisor-approved-ai-generated",
+      "sha256": "588a3f26a60eab0c32b89eb152b316b297dac3937876c781d2ebf45261445763"
     },
     {
       "id": "scenes.battle1-far",
@@ -380,7 +380,461 @@
       "author": "Ember Spire project",
       "license": "original-project-art",
       "sha256": "dabc0e095c5db6139d777220a886d13ba6943a6a64515c129a0e85b0eb9fda00"
+    },
+    {
+      "id": "scenes.act2-art5",
+      "path": "assets/scenes/act2-art5.webp",
+      "purpose": "v4 original AI-assisted scene / card illustration",
+      "version": "4.0.0",
+      "author": "Ember Spire project, AI-assisted original generation",
+      "license": "original-project-art",
+      "source": "media-generation-scene-act2-0-37400e11-c2b2-417b-8331-2980f28a7d56.webp",
+      "dimensions": [
+        1368,
+        456
+      ],
+      "sha256": "069b54a9d40d79128db5b5386ef25f5b8420a701c8cab4bf474096934be3e533"
+    },
+    {
+      "id": "scenes.title-keyart",
+      "path": "assets/scenes/title-keyart.webp",
+      "purpose": "v4 original AI-assisted scene / card illustration",
+      "version": "4.0.0",
+      "author": "Ember Spire project, AI-assisted original generation",
+      "license": "original-project-art",
+      "source": "media-generation-title-keyart-0-7c02fbd4-fb1b-4a76-be03-e30f2b9a3ea2.webp",
+      "dimensions": [
+        1368,
+        456
+      ],
+      "sha256": "f261c0398ca442ed299b820298a9b1029fe75d672f762e5fe47a31ee77e6b4b1"
+    },
+    {
+      "id": "cards.ember-attack-ai",
+      "path": "assets/cards/ember-attack-ai.webp",
+      "purpose": "v4 original AI-assisted scene / card illustration",
+      "version": "4.0.0",
+      "author": "Ember Spire project, AI-assisted original generation",
+      "license": "original-project-art",
+      "source": "media-generation-card-ember-attack-0-a7b5b62b-30de-4e45-b59d-f3d67ae2d833.webp",
+      "dimensions": [
+        384,
+        256
+      ],
+      "sha256": "5055cde107e20ee411425e16857da70a8de6b217490fdf01877e460cbe40e9aa"
+    },
+    {
+      "id": "cards.poison-ai",
+      "path": "assets/cards/poison-ai.webp",
+      "purpose": "v4 original AI-assisted scene / card illustration",
+      "version": "4.0.0",
+      "author": "Ember Spire project, AI-assisted original generation",
+      "license": "original-project-art",
+      "source": "media-generation-card-poison-0-0ec8b58c-f0d2-4bb4-84d6-e1b5006654fd.webp",
+      "dimensions": [
+        384,
+        256
+      ],
+      "sha256": "d2c6b6c6f65473631dbc770363ddc4f5c2f8f298d18b5934b2eb20c8f8783012"
+    },
+    {
+      "id": "portraits-ai.archivist",
+      "path": "assets/portraits-ai/archivist.webp",
+      "purpose": "approved art5 AI portrait",
+      "version": "4.0.0",
+      "author": "Ember Spire project, AI-assisted original generation",
+      "license": "original-project-art",
+      "sha256": "02163b0db704eef44d61fcc5da5c6020f86425ebe02e05fd0d587130dadb8f03"
+    },
+    {
+      "id": "portraits-ai.assassin",
+      "path": "assets/portraits-ai/assassin.webp",
+      "purpose": "approved art5 AI portrait",
+      "version": "4.0.0",
+      "author": "Ember Spire project, AI-assisted original generation",
+      "license": "original-project-art",
+      "sha256": "bda894679ce79ef9632f60a15aaa5d9bf824183e82b1fe5a14e584eca67d61fe"
+    },
+    {
+      "id": "portraits-ai.bandit",
+      "path": "assets/portraits-ai/bandit.webp",
+      "purpose": "approved art5 AI portrait",
+      "version": "4.0.0",
+      "author": "Ember Spire project, AI-assisted original generation",
+      "license": "original-project-art",
+      "sha256": "2e64c4c3c1ea3754599d0d2e9222d324ade3b5bc56170855e1db61a711c49dee"
+    },
+    {
+      "id": "portraits-ai.bellkeeper",
+      "path": "assets/portraits-ai/bellkeeper.webp",
+      "purpose": "approved art5 AI portrait",
+      "version": "4.0.0",
+      "author": "Ember Spire project, AI-assisted original generation",
+      "license": "original-project-art",
+      "sha256": "ee3932f48ebd1ccb83e045eeddc5f9b6ea3c3cd31c50b2e9a6cba42c3270158e"
+    },
+    {
+      "id": "portraits-ai.candle",
+      "path": "assets/portraits-ai/candle.webp",
+      "purpose": "approved art5 AI portrait",
+      "version": "4.0.0",
+      "author": "Ember Spire project, AI-assisted original generation",
+      "license": "original-project-art",
+      "sha256": "76b2c1d8f604ed6500f777600d7023029ee0387aefffc5c5631f53519b4e6557"
+    },
+    {
+      "id": "portraits-ai.censer",
+      "path": "assets/portraits-ai/censer.webp",
+      "purpose": "approved art5 AI portrait",
+      "version": "4.0.0",
+      "author": "Ember Spire project, AI-assisted original generation",
+      "license": "original-project-art",
+      "sha256": "a05dc46485937fbcdbbe7d1904409ac10a29b3450855cd2aaeeda5d961c9e0f3"
+    },
+    {
+      "id": "portraits-ai.empress",
+      "path": "assets/portraits-ai/empress.webp",
+      "purpose": "approved art5 AI portrait",
+      "version": "4.0.0",
+      "author": "Ember Spire project, AI-assisted original generation",
+      "license": "original-project-art",
+      "sha256": "6d069f06f38f7272addbce614ccb77ccb37cc65307f38aac2f93316c6f53b727"
+    },
+    {
+      "id": "portraits-ai.executioner",
+      "path": "assets/portraits-ai/executioner.webp",
+      "purpose": "approved art5 AI portrait",
+      "version": "4.0.0",
+      "author": "Ember Spire project, AI-assisted original generation",
+      "license": "original-project-art",
+      "sha256": "5354f4584b8bd724a332cecab3b93ea4b7a8033ed1bf6e753192c3e26de17828"
+    },
+    {
+      "id": "portraits-ai.ferryman",
+      "path": "assets/portraits-ai/ferryman.webp",
+      "purpose": "approved art5 AI portrait",
+      "version": "4.0.0",
+      "author": "Ember Spire project, AI-assisted original generation",
+      "license": "original-project-art",
+      "sha256": "b23ab5c13633d699087aee14e288f06b11461ca37db7ee8c511d5fe9f13f5a36"
+    },
+    {
+      "id": "portraits-ai.herbalist",
+      "path": "assets/portraits-ai/herbalist.webp",
+      "purpose": "approved art5 AI portrait",
+      "version": "4.0.0",
+      "author": "Ember Spire project, AI-assisted original generation",
+      "license": "original-project-art",
+      "sha256": "9d2edfaa573972ebc2dd33efd90b047e3afe6b770cedf600c41157ceb64fe4b6"
+    },
+    {
+      "id": "portraits-ai.kiln",
+      "path": "assets/portraits-ai/kiln.webp",
+      "purpose": "approved art5 AI portrait",
+      "version": "4.0.0",
+      "author": "Ember Spire project, AI-assisted original generation",
+      "license": "original-project-art",
+      "sha256": "d7eda0548b2366805a6e14931b6c789781af06974b81b64ffbd131b8a6098e77"
+    },
+    {
+      "id": "portraits-ai.moth",
+      "path": "assets/portraits-ai/moth.webp",
+      "purpose": "approved art5 AI portrait",
+      "version": "4.0.0",
+      "author": "Ember Spire project, AI-assisted original generation",
+      "license": "original-project-art",
+      "sha256": "19df8784d14a98deb548cb6852ed8874ec16504b4d9088cddfcbe58f42bd1bb1"
+    },
+    {
+      "id": "portraits-ai.porcelain",
+      "path": "assets/portraits-ai/porcelain.webp",
+      "purpose": "approved art5 AI portrait",
+      "version": "4.0.0",
+      "author": "Ember Spire project, AI-assisted original generation",
+      "license": "original-project-art",
+      "sha256": "92d3e64d3d2ab77e957d333be265b60a3912f97d16d1e6ebfa33f21a531e82bd"
+    },
+    {
+      "id": "portraits-ai.puppet",
+      "path": "assets/portraits-ai/puppet.webp",
+      "purpose": "approved art5 AI portrait",
+      "version": "4.0.0",
+      "author": "Ember Spire project, AI-assisted original generation",
+      "license": "original-project-art",
+      "sha256": "ce639048a0d5f7ca23bc8adb838528ae443b7b69d16d6909958d2cb8a1a95cde"
+    },
+    {
+      "id": "portraits-ai.scribe",
+      "path": "assets/portraits-ai/scribe.webp",
+      "purpose": "approved art5 AI portrait",
+      "version": "4.0.0",
+      "author": "Ember Spire project, AI-assisted original generation",
+      "license": "original-project-art",
+      "sha256": "f67e7ffb0c846a6c973dc98d0dd14ea35b48d9397a70a08cec7dd3f66afbfc4d"
+    },
+    {
+      "id": "portraits-ai.sentry",
+      "path": "assets/portraits-ai/sentry.webp",
+      "purpose": "approved art5 AI portrait",
+      "version": "4.0.0",
+      "author": "Ember Spire project, AI-assisted original generation",
+      "license": "original-project-art",
+      "sha256": "0106be6cc21d3c5911f93dfca1977103fd24dd66ad476f5293b17e6e65e2484b"
+    },
+    {
+      "id": "portraits-ai.thornqueen",
+      "path": "assets/portraits-ai/thornqueen.webp",
+      "purpose": "approved art5 AI portrait",
+      "version": "4.0.0",
+      "author": "Ember Spire project, AI-assisted original generation",
+      "license": "original-project-art",
+      "sha256": "b367d53a6bc8fedb3d85070dc05ee43fac5cbdb9dea69bf173db6d400276949c"
+    },
+    {
+      "id": "portraits-ai.warden",
+      "path": "assets/portraits-ai/warden.webp",
+      "purpose": "approved art5 AI portrait",
+      "version": "4.0.0",
+      "author": "Ember Spire project, AI-assisted original generation",
+      "license": "original-project-art",
+      "sha256": "7b1bf95b5a5dcb7468fd178cf1a2df4f1b8767b24698b25ddb7174020b0afd9d"
+    },
+    {
+      "id": "portraits-ai.widow",
+      "path": "assets/portraits-ai/widow.webp",
+      "purpose": "approved art5 AI portrait",
+      "version": "4.0.0",
+      "author": "Ember Spire project, AI-assisted original generation",
+      "license": "original-project-art",
+      "sha256": "6ca6121ea9d95a5955dd5993a25db519f5d263763aec7201e64f2107fc49920d"
+    },
+    {
+      "id": "portraits-ai.wisp",
+      "path": "assets/portraits-ai/wisp.webp",
+      "purpose": "approved art5 AI portrait",
+      "version": "4.0.0",
+      "author": "Ember Spire project, AI-assisted original generation",
+      "license": "original-project-art",
+      "sha256": "6484c4ec225eb88c65a72086e1de72b647f6a9aa468523f1ac617e0f0807913d"
+    },
+    {
+      "id": "portraits-ai.wolf",
+      "path": "assets/portraits-ai/wolf.webp",
+      "purpose": "approved art5 AI portrait",
+      "version": "4.0.0",
+      "author": "Ember Spire project, AI-assisted original generation",
+      "license": "original-project-art",
+      "sha256": "edb8a3f682def748e6c9d2178d990db164c91c49b19bc04ce0c38ad64839e67b"
+    },
+    {
+      "id": "scenes.act1-art5",
+      "path": "assets/scenes/act1-art5.webp",
+      "purpose": "act I scene",
+      "version": "4.0.0",
+      "author": "Ember Spire project, AI-assisted original generation",
+      "license": "original-project-art",
+      "sha256": "42a6a5e0e1dd221174698b6fd8b78c66bb5d74b10c377f7a8a60a2a80ba21d54"
     }
   ],
-  "assetCount": 42
+  "assetCount": 68,
+  "generatedArt": [
+    {
+      "id": "portraits-ai.warden",
+      "path": "assets/portraits-ai/warden.webp",
+      "source": "media-generation-hero-draw3-anime-dark-0-341e7853-4175-49b2-80f5-40f88979a7f3.webp",
+      "technique": "edge-connected luminance matte; alpha WebP",
+      "license": "supervisor-approved-ai-generated",
+      "bytes": 57380,
+      "sha256": "7b1bf95b5a5dcb7468fd178cf1a2df4f1b8767b24698b25ddb7174020b0afd9d"
+    },
+    {
+      "id": "portraits-ai.herbalist",
+      "path": "assets/portraits-ai/herbalist.webp",
+      "source": "media-generation-char-herbalist-suheng-0-218f23cf-13dc-48be-97c2-b84b3ce6cc02.webp",
+      "technique": "edge-connected luminance matte; alpha WebP",
+      "license": "supervisor-approved-ai-generated",
+      "bytes": 58004,
+      "sha256": "9d2edfaa573972ebc2dd33efd90b047e3afe6b770cedf600c41157ceb64fe4b6"
+    },
+    {
+      "id": "portraits-ai.moth",
+      "path": "assets/portraits-ai/moth.webp",
+      "source": "media-generation-enemy-moth-0-3144013e-07ca-463a-a235-279fc56d394f.webp",
+      "technique": "edge-connected luminance matte; alpha WebP",
+      "license": "supervisor-approved-ai-generated",
+      "bytes": 91018,
+      "sha256": "19df8784d14a98deb548cb6852ed8874ec16504b4d9088cddfcbe58f42bd1bb1"
+    },
+    {
+      "id": "portraits-ai.sentry",
+      "path": "assets/portraits-ai/sentry.webp",
+      "source": "media-generation-enemy-sentry-0-b478d12a-74c2-48c0-8303-94b707d48017.webp",
+      "technique": "edge-connected luminance matte; alpha WebP",
+      "license": "supervisor-approved-ai-generated",
+      "bytes": 78700,
+      "sha256": "0106be6cc21d3c5911f93dfca1977103fd24dd66ad476f5293b17e6e65e2484b"
+    },
+    {
+      "id": "portraits-ai.scribe",
+      "path": "assets/portraits-ai/scribe.webp",
+      "source": "media-generation-enemy-scribe-0-b0d34ab7-ceb0-443d-95e6-c119432bc7ea.webp",
+      "technique": "edge-connected luminance matte; alpha WebP",
+      "license": "supervisor-approved-ai-generated",
+      "bytes": 99924,
+      "sha256": "f67e7ffb0c846a6c973dc98d0dd14ea35b48d9397a70a08cec7dd3f66afbfc4d"
+    },
+    {
+      "id": "portraits-ai.wolf",
+      "path": "assets/portraits-ai/wolf.webp",
+      "source": "media-generation-enemy-draw1-porcelain-dog-0-d7adb5e6-d19e-402e-9238-f26e08294567.webp",
+      "technique": "edge-connected luminance matte; alpha WebP",
+      "license": "supervisor-approved-ai-generated",
+      "bytes": 92460,
+      "sha256": "edb8a3f682def748e6c9d2178d990db164c91c49b19bc04ce0c38ad64839e67b"
+    },
+    {
+      "id": "portraits-ai.bellkeeper",
+      "path": "assets/portraits-ai/bellkeeper.webp",
+      "source": "media-generation-enemy-bellkeeper-0-5626d7ab-3c77-45db-a423-dea77526db63.webp",
+      "technique": "edge-connected luminance matte; alpha WebP",
+      "license": "supervisor-approved-ai-generated",
+      "bytes": 95694,
+      "sha256": "ee3932f48ebd1ccb83e045eeddc5f9b6ea3c3cd31c50b2e9a6cba42c3270158e"
+    },
+    {
+      "id": "portraits-ai.kiln",
+      "path": "assets/portraits-ai/kiln.webp",
+      "source": "media-generation-boss-kiln-0-018c30ad-c609-4803-9393-841927dd413d.webp",
+      "technique": "edge-connected luminance matte; alpha WebP",
+      "license": "supervisor-approved-ai-generated",
+      "bytes": 104388,
+      "sha256": "d7eda0548b2366805a6e14931b6c789781af06974b81b64ffbd131b8a6098e77"
+    },
+    {
+      "id": "portraits-ai.candle",
+      "path": "assets/portraits-ai/candle.webp",
+      "source": "media-generation-enemy-candle-0-9e759ed9-7ced-4939-81ea-a956c79dd59e.webp",
+      "technique": "edge-connected luminance matte; alpha WebP",
+      "license": "supervisor-approved-ai-generated",
+      "bytes": 48964,
+      "sha256": "76b2c1d8f604ed6500f777600d7023029ee0387aefffc5c5631f53519b4e6557"
+    },
+    {
+      "id": "portraits-ai.bandit",
+      "path": "assets/portraits-ai/bandit.webp",
+      "source": "media-generation-enemy-bandit-0-4dccf856-1bfd-477d-a1e0-b9e54b05e877.webp",
+      "technique": "edge-connected luminance matte; alpha WebP",
+      "license": "supervisor-approved-ai-generated",
+      "bytes": 84448,
+      "sha256": "2e64c4c3c1ea3754599d0d2e9222d324ade3b5bc56170855e1db61a711c49dee"
+    },
+    {
+      "id": "portraits-ai.archivist",
+      "path": "assets/portraits-ai/archivist.webp",
+      "source": "media-generation-enemy-archivist-0-ccccc8d0-c81e-4fd5-a041-39b87940e9e2.webp",
+      "technique": "edge-connected luminance matte; alpha WebP",
+      "license": "supervisor-approved-ai-generated",
+      "bytes": 106954,
+      "sha256": "02163b0db704eef44d61fcc5da5c6020f86425ebe02e05fd0d587130dadb8f03"
+    },
+    {
+      "id": "portraits-ai.widow",
+      "path": "assets/portraits-ai/widow.webp",
+      "source": "media-generation-enemy-widow-0-1e61170b-1f52-4fd7-a03d-d81574affbd0.webp",
+      "technique": "edge-connected luminance matte; alpha WebP",
+      "license": "supervisor-approved-ai-generated",
+      "bytes": 87968,
+      "sha256": "6ca6121ea9d95a5955dd5993a25db519f5d263763aec7201e64f2107fc49920d"
+    },
+    {
+      "id": "portraits-ai.assassin",
+      "path": "assets/portraits-ai/assassin.webp",
+      "source": "media-generation-enemy-assassin-0-ef393a89-fba5-4e30-9476-b20a1256cc5c.webp",
+      "technique": "edge-connected luminance matte; alpha WebP",
+      "license": "supervisor-approved-ai-generated",
+      "bytes": 60080,
+      "sha256": "bda894679ce79ef9632f60a15aaa5d9bf824183e82b1fe5a14e584eca67d61fe"
+    },
+    {
+      "id": "portraits-ai.censer",
+      "path": "assets/portraits-ai/censer.webp",
+      "source": "media-generation-enemy-censer-0-bc130edd-f7f6-4364-a2d6-c473199685be.webp",
+      "technique": "edge-connected luminance matte; alpha WebP",
+      "license": "supervisor-approved-ai-generated",
+      "bytes": 101640,
+      "sha256": "a05dc46485937fbcdbbe7d1904409ac10a29b3450855cd2aaeeda5d961c9e0f3"
+    },
+    {
+      "id": "portraits-ai.porcelain",
+      "path": "assets/portraits-ai/porcelain.webp",
+      "source": "media-generation-enemy-porcelain-0-101f7abe-b65d-4f88-82bf-7f4b7dc01979.webp",
+      "technique": "edge-connected luminance matte; alpha WebP",
+      "license": "supervisor-approved-ai-generated",
+      "bytes": 117066,
+      "sha256": "92d3e64d3d2ab77e957d333be265b60a3912f97d16d1e6ebfa33f21a531e82bd"
+    },
+    {
+      "id": "portraits-ai.ferryman",
+      "path": "assets/portraits-ai/ferryman.webp",
+      "source": "media-generation-enemy-ferryman-0-fe93d6da-3590-4595-a3f7-8714c4212aa1.webp",
+      "technique": "edge-connected luminance matte; alpha WebP",
+      "license": "supervisor-approved-ai-generated",
+      "bytes": 75548,
+      "sha256": "b23ab5c13633d699087aee14e288f06b11461ca37db7ee8c511d5fe9f13f5a36"
+    },
+    {
+      "id": "portraits-ai.puppet",
+      "path": "assets/portraits-ai/puppet.webp",
+      "source": "media-generation-enemy-puppet-0-06a93b57-907f-44f9-bcea-b4496478da25.webp",
+      "technique": "edge-connected luminance matte; alpha WebP",
+      "license": "supervisor-approved-ai-generated",
+      "bytes": 90398,
+      "sha256": "ce639048a0d5f7ca23bc8adb838528ae443b7b69d16d6909958d2cb8a1a95cde"
+    },
+    {
+      "id": "portraits-ai.executioner",
+      "path": "assets/portraits-ai/executioner.webp",
+      "source": "media-generation-enemy-executioner-0-0499f39b-fb5a-4dd9-bfbe-4584a60f3ab4.webp",
+      "technique": "edge-connected luminance matte; alpha WebP",
+      "license": "supervisor-approved-ai-generated",
+      "bytes": 86516,
+      "sha256": "5354f4584b8bd724a332cecab3b93ea4b7a8033ed1bf6e753192c3e26de17828"
+    },
+    {
+      "id": "portraits-ai.thornqueen",
+      "path": "assets/portraits-ai/thornqueen.webp",
+      "source": "media-generation-enemy-thornqueen-0-817065e8-3496-46d4-b17f-ae9a4a0c63f8.webp",
+      "technique": "edge-connected luminance matte; alpha WebP",
+      "license": "supervisor-approved-ai-generated",
+      "bytes": 81406,
+      "sha256": "b367d53a6bc8fedb3d85070dc05ee43fac5cbdb9dea69bf173db6d400276949c"
+    },
+    {
+      "id": "portraits-ai.empress",
+      "path": "assets/portraits-ai/empress.webp",
+      "source": "media-generation-boss-empress-0-b563f5ff-5f5d-4b99-9a0f-5290d5ac03cb.webp",
+      "technique": "edge-connected luminance matte; alpha WebP",
+      "license": "supervisor-approved-ai-generated",
+      "bytes": 83446,
+      "sha256": "6d069f06f38f7272addbce614ccb77ccb37cc65307f38aac2f93316c6f53b727"
+    },
+    {
+      "id": "portraits-ai.wisp",
+      "path": "assets/portraits-ai/wisp.webp",
+      "source": "media-generation-enemy-wisp-0-0a86e38c-74af-4573-a6b6-c19b2c755323.webp",
+      "technique": "edge-connected luminance matte; alpha WebP",
+      "license": "supervisor-approved-ai-generated",
+      "bytes": 77632,
+      "sha256": "6484c4ec225eb88c65a72086e1de72b647f6a9aa468523f1ac617e0f0807913d"
+    },
+    {
+      "id": "scenes.act1-art5",
+      "path": "assets/scenes/act1-art5.webp",
+      "source": "media-generation-scene-act1-0-f6b32b21-0f32-42e8-a497-849b53ddabc5.webp",
+      "technique": "downsampled and compressed WebP",
+      "license": "supervisor-approved-ai-generated",
+      "bytes": 84644,
+      "sha256": "42a6a5e0e1dd221174698b6fd8b78c66bb5d74b10c377f7a8a60a2a80ba21d54"
+    }
+  ]
 }

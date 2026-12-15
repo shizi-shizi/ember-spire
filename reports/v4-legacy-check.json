@@ -1,0 +1,169 @@
+{
+  "snapshots": [
+    {
+      "version": "v1",
+      "saveVersion": 1
+    },
+    {
+      "version": "v2",
+      "saveVersion": 2
+    },
+    {
+      "version": "v2.1",
+      "saveVersion": 2
+    },
+    {
+      "version": "v3",
+      "saveVersion": 2
+    }
+  ],
+  "checks": [
+    {
+      "target": "index.html",
+      "version": "v1",
+      "phase": "map",
+      "seed": 778899,
+      "valid": true,
+      "schema": 2,
+      "pass": true
+    },
+    {
+      "target": "index.html",
+      "version": "v1",
+      "phase": "battle",
+      "seed": 778899,
+      "valid": true,
+      "schema": 2,
+      "pass": true
+    },
+    {
+      "target": "index.html",
+      "version": "v2",
+      "phase": "map",
+      "seed": 778899,
+      "valid": true,
+      "schema": 2,
+      "pass": true
+    },
+    {
+      "target": "index.html",
+      "version": "v2",
+      "phase": "battle",
+      "seed": 778899,
+      "valid": true,
+      "schema": 2,
+      "pass": true
+    },
+    {
+      "target": "index.html",
+      "version": "v2.1",
+      "phase": "map",
+      "seed": 778899,
+      "valid": true,
+      "schema": 2,
+      "pass": true
+    },
+    {
+      "target": "index.html",
+      "version": "v2.1",
+      "phase": "battle",
+      "seed": 778899,
+      "valid": true,
+      "schema": 2,
+      "pass": true
+    },
+    {
+      "target": "index.html",
+      "version": "v3",
+      "phase": "map",
+      "seed": 778899,
+      "valid": true,
+      "schema": 2,
+      "pass": true
+    },
+    {
+      "target": "index.html",
+      "version": "v3",
+      "phase": "battle",
+      "seed": 778899,
+      "valid": true,
+      "schema": 2,
+      "pass": true
+    },
+    {
+      "target": "dist/ember-spire-single.html",
+      "version": "v1",
+      "phase": "map",
+      "seed": 778899,
+      "valid": true,
+      "schema": 2,
+      "pass": true
+    },
+    {
+      "target": "dist/ember-spire-single.html",
+      "version": "v1",
+      "phase": "battle",
+      "seed": 778899,
+      "valid": true,
+      "schema": 2,
+      "pass": true
+    },
+    {
+      "target": "dist/ember-spire-single.html",
+      "version": "v2",
+      "phase": "map",
+      "seed": 778899,
+      "valid": true,
+      "schema": 2,
+      "pass": true
+    },
+    {
+      "target": "dist/ember-spire-single.html",
+      "version": "v2",
+      "phase": "battle",
+      "seed": 778899,
+      "valid": true,
+      "schema": 2,
+      "pass": true
+    },
+    {
+      "target": "dist/ember-spire-single.html",
+      "version": "v2.1",
+      "phase": "map",
+      "seed": 778899,
+      "valid": true,
+      "schema": 2,
+      "pass": true
+    },
+    {
+      "target": "dist/ember-spire-single.html",
+      "version": "v2.1",
+      "phase": "battle",
+      "seed": 778899,
+      "valid": true,
+      "schema": 2,
+      "pass": true
+    },
+    {
+      "target": "dist/ember-spire-single.html",
+      "version": "v3",
+      "phase": "map",
+      "seed": 778899,
+      "valid": true,
+      "schema": 2,
+      "pass": true
+    },
+    {
+      "target": "dist/ember-spire-single.html",
+      "version": "v3",
+      "phase": "battle",
+      "seed": 778899,
+      "valid": true,
+      "schema": 2,
+      "pass": true
+    }
+  ],
+  "errors": [],
+  "external": [],
+  "pass": true
+}

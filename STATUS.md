@@ -1,6 +1,6 @@
 # 《烬塔 EMBER SPIRE》迭代记录
 
-当前产品：2.2.0（v3 体验轮）。index.html 是文件夹版入口，dist/ember-spire-single.html 是离线单文件版；versions/v1.html、versions/v2.html、versions/v2.1.html 和 versions/v3.html 是打包检查点。
+当前产品：4.0.0（v4 合并验收中）。index.html 是文件夹版入口，dist/ember-spire-single.html 是离线单文件版；历史检查点保存在 versions/，本轮将补齐 versions/v4.html。
 
 ## Round 1 · v1.0 · 2026-12-15 约 03:11 CST（恢复后基线）
 
@@ -99,3 +99,14 @@
 - 已知限制：40.42% 是固定贪心 AI 的代理结果，不等于人类胜率；构筑模拟区间为 35.75%–48.75%，跨度 13 个百分点，仍需真实玩家数据校准。15.6 分钟按回合/遭遇耗时估算。触控、旋转与音频通过 Chromium 仿真检查，仍需实体手机复核。
 
 FINAL: ready
+
+## EMBER-SPIRE-ROGELIKE-ROUND6 · v4 恢复验收 · 2026-12-15
+
+- 从已有合并工作区继续；已读 V4-BRIEF.md、INTERFACES.md 及 audio/guide/art5 状态。保留 reports/v4-merge.json 的逐文件合并记录；未使用淘汰的 art/art2/art4 立绘。四张新增图及 manifest 记录、指定牌面映射均已核对。
+- 已有引擎 29 项、1,200 局 36.17% 平衡、音频 RMS 和 smoke 报告留存，继续做最终版本复核。
+- 文件夹版首次完整验收已通过桌面与 844×390，在 667×375 发现教程高亮把 .intent 的 absolute 改为 relative，导致意图被顶栏拦截；已修复 CSS 定位继承，等待全流程复验。验收脚本改为每张截图落盘报告、每个视口打印进度。
+- 当前为未完成验收检查点；尚未推送，最终数据与交付摘要将在本节继续追加。
+- 续跑检查点：两版完整验收均已通过一次，每版 55 张截图、3 个视口、9 个旧档/坏档用例、双幕胜利、角色解锁续局、原生降级；errors/external/failed 均为 0。迁移夹具先清空活动 run，避免 pagehide 自动存档覆盖注入的旧档；额外用 versions/v1/v2/v2.1/v3 真实快照生成的地图和战斗存档，在两版共 16 项迁移全部通过（reports/v4-legacy-check.json）。
+- 复跑中发现测试对随机首战“结束教程必须进入第 2 回合”的假设过窄；150 个种子中 13 个会在第 1 回合末因灼烧清场而进入奖励。测试改用固定首战 seed=123321，游戏规则不变，最终再以同一脚本跑两版。
+- 本轮已重跑 1,200 局：434 胜 / 36.17%，首三层存活 100%，0 超时；焚忆 32.75%、幽毒 43.75%、铁誓 32.00%；沈烬 31.00%、苏蘅 41.33%。双版本实际音频代码离线测量一致且通过，BGM RMS -21.8 至 -20.4 dBFS，关键 SFX 峰值最高 -4.0 dBFS。完整数据将在最终汇总表登记。
+- 单文件与 versions/v4.html 已同步：3,782,534 bytes，SHA-256 9a033af5686daf970e920f714d439ce0f1a9101262dad2f464f6ad0a3f235973。README、CHANGELOG、INTERFACES 和视觉契约已更新 v4；尚待最终截图审阅和汇总。

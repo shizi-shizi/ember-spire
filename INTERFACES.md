@@ -1,0 +1,97 @@
+# 《烬塔》v4 三线接口契约
+
+三条 lane 并行开发，靠这份文档对齐。规则：
+- 接口以本文为准；任何线想改接口，先在自己 STATUS-*.md 提出并更新本文对应条目，
+  监督者合并时按本文验收。不要靠猜对方的实现。
+- 文件所有权不变：art5=assets/css/js/fx.js/index.html引用/build.py；audio=js/audio.js；
+  guide=js/ui.js/combat/cards/data/enemies/events/relics/ai/autotest。
+- 最终合并采用 art5；art/art2/art4 已淘汰。逐文件来源见 reports/v4-merge.json，
+  合并后的钩子与哈希复核见 reports/v4-ownership-check.json。
+
+## 1. 音频 API（audio 线实现，guide/art 调用）
+- `E.audio.start()` 首次触摸/按键后调用，幂等；启动成功后 `E.audio.started===true`，
+  并派发 `window` 事件 `ember-audio-ready`（guide 可据此显示"声音已开启"）。
+- 同时保留 audio lane 的 `ember-audio-unlocked` 与 `E.audio.onUnlock(fn)`；两个
+  解锁事件的 detail 均为 `{ok,backend,muted,volume}`，每次页面启动只通知一次。
+  audio 通过 `E.UI.toast` 显示反馈；`ember-audio-change` 的
+  `{muted,volume,scene}` 用于同步设置和顶栏控件。
+- `E.audio.scene(name)`：name ∈ menu|combat|elite|boss，切换淡入淡出，幂等。
+- `E.audio.sfx(kind)`：kind 至少含 card, draw, slash, hit, block, burn, poison,
+  fire, heal, click, reward, upgrade, turn, ultimate, victory, defeat。
+  未知 kind 必须安全忽略（不抛错）。新增 kind 在本文登记。
+- 实际音色名为 `cardPlay`、`cardDraw`、`uiClick`，分别兼容别名
+  `card`、`draw`、`click`/`ui`；其余沿用上面的名字。未知 kind 不发声。
+- `E.audio.toggle()` 返回 muted 布尔；`E.audio.muted` 可读；
+  `E.audio.setVolume(0..1)` / `E.audio.volume` 音量持久化。
+- 音频失败绝不阻塞游戏：所有方法 try/catch 兜底。
+- v4 用原生 Web Audio 编曲和合成，四场景约 1.15 秒淡变；Tone.js 保留本地
+  兼容文件，不承担 v4 音频。`_renderOffline({scene|sfx,duration,volume})`
+  仅供 tests/audio-measure.cjs 做实际编曲的 48 kHz 双声道离线验证。
+
+## 2. DOM 钩子（guide 线产出结构，art 线负责样式与动画）
+- 实体：`[data-entity="<uid>"]`，内含 `.portrait`（立绘容器）、`.hp-bar`、
+  `.status-row`；状态图标 `.status-icon[data-status="<id>"]`（可点击，guide 绑定说明弹窗）。
+- 敌人意图：`.intent[data-intent="<kind>"]`（可点击看说明）。
+- 手牌：`.hand .card[data-card="<uid>"]`，选中态 `.card.selected`，
+  关键词 `<button class="keyword" data-keyword="<id>">`（guide 绑定定义弹窗）。
+- 引导层：`.tutorial-overlay` 内 `.tutorial-bubble`、高亮目标加 `.tutorial-highlight`；
+  art 线给高亮做脉冲描边，guide 线负责步骤逻辑。
+- 图鉴/说明弹窗复用现有 modal 结构，内容区 `.glossary-body`，条目 `.glossary-entry`。
+- 新 class 命名：小写连字符；guide 新增结构类必须登记到本文，art 线补样式；
+  art 线不得依赖未登记的类名，guide 线不得内联写死颜色/尺寸（结构除外）。
+- v4 新结构：`.tutorial-card`、`.tutorial-hint`、`.glossary-list`、`.keyword-link`、
+  `.battle-relics`、`.battle-relic`、`.reward-synergy`、`.archetype-tag`、
+  `.temper-branches`、`.temper-card`、`.tempered`、`.volume-control`、`.settings-actions`。
+  设置滑杆 `[data-audio-volume]` 绑定 volume/setVolume，
+  `[data-audio-value]` 显示百分比与静音状态。
+- `.tutorial-highlight` 只提供高亮；`.intent.tutorial-highlight` 保持 absolute，
+  不得改变意图锚点。844×390 / 667×375 初始五张手牌与操作按钮须完整可点。
+
+## 3. 状态与关键词 ID（guide 线定义，art 线做图标/视觉，audio 线做对应音效）
+- 状态 id：poison 中毒 / burn 灼烧 / weak 虚弱 / vulnerable 易伤 / strength 力量 /
+  dex 敏捷 / thorns 反伤 / regen 再生 / block 格挡。
+- 扩展状态 id：chargedDamage 蓄力 / retain 保留格挡 / ritual 仪式；
+  图鉴另含 fuel 燃牌、temper 分支淬炼、phase 塔主二相和各 intent-* 类型。
+- 机制 id：ember 余烬 / empower 烬化 / ultimate 绝式 / intent 意图。
+- 每个 id 必须有：中文名、一句话说明、详细说明（guide 图鉴）、图标（art）、
+  施加时音效 kind（audio，默认映射 poison→poison、burn→fire、其余→hit，可在本文改）。
+
+## 4. 特效 API（art 线在 js/fx.js 实现，guide 线调用）
+- 保留现有：`E.fx.enter(scene)`、`E.fx.cardPlay(uid,targetUid)`、`E.fx.burn(uid)`、
+  `E.fx.encounter(run)`、`E.fx.afterRender(run)`。
+- 战斗事件队列 `run.battle.fx[]`：元素 `{type, target, n}`，
+  type ∈ damage|block|poison|burn|heal|ember|status|death|ultimate；
+  guide 线结算时 push，art 线 afterRender 消费并演出（含数字、粒子、震屏分级）。
+  新增 type 在本文登记，未知 type 安全忽略。
+- 新 type：`draw`（`card` 是抽到的 uid）、`discard`（`cards` 是弃牌 uid 数组）；
+  可选字段 `attack/source/tier` 区分挥砍来源及 small/ember/ultimate，
+  `status/apply` 区分状态施加与伤害。`E.fx.discard(uids)` 在结束回合前克隆手牌
+  做飞行动画；其余事件在 afterRender 中消费。`E.fx.metrics` 供验收确认演出已触发。
+- 特效不得阻塞结算：纯视觉，reduced-motion 时降级。
+
+## 5. 数据与存档
+- 卡牌/敌人/遗物/事件数据结构变更必须向后兼容旧存档，或提供迁移并在
+  STATUS-GUIDE.md 说明；存档 key 与 version 由 guide 线管理。
+- 平衡模拟入口与报告格式保持现有约定（reports/*.json）。
+- 产品 `E.VERSION=4.0.0`，存档 schema 继续用 `SAVE_VERSION=2`；
+  `run.tutorial` 和 `card.temper` 为可选字段。旧档缺失时使用默认流程。
+- 灼烧在敌人预告行动后爆发（玩家则在自己回合结束），每层 2 点，先削格挡再伤生命，
+  随后清空；中毒在行动前无视格挡扣层数生命，再衰减 1 层。
+- 美术由 manifest 管理 42 SVG + 26 WebP；UI 将 portraits/* 映射至 art5 WebP，
+  build.py 内嵌 47 个唯一素材并为 21 个旧 SVG 立绘路径建立别名。
+  焚忆攻击牌使用 ember-attack-ai，幽毒施毒牌使用 poison-ai，其余保留原流派插图。
+
+## 6. 合并验收（监督者）
+- 按文件所有权同步三线 → 对照本文逐项核对接口 → 完整验证（语法/自检/平衡/
+  截图/音频 RMS/单文件/无外网）→ 监督者验收后推送 GitHub。本轮不 push。
+
+## 7. 横屏强制（2026-12-15 玩家反馈：竖屏游玩体验差）
+- 游戏为横屏设计。竖屏（portrait 且宽度<高度）时显示全屏旋转引导层
+  `.rotate-overlay`（手机旋转动画+文字"请横屏游玩"），盖住游戏并暂停交互；
+  转到横屏自动消失。guide 线产出结构与显隐逻辑，art 线负责样式动画。
+- 隐藏使用 hidden 属性；竖屏为 #app/#overlay 设置 inert，同时阻止 UI action、
+  键盘和指针结算。resize/orientationchange 后恢复横屏交互。
+- 首次触摸后尝试 `document.documentElement.requestFullscreen()` +
+  `screen.orientation.lock('landscape')`（Android Chrome 支持；失败静默降级到引导层，
+  不得报错阻塞）。提供设置开关可关闭自动全屏。
+- 竖屏下不得出现横向滚动、按钮遮挡手牌等破版面——要么引导层盖住，要么完整可用。

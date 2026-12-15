@@ -1,0 +1,138 @@
+{
+  "version": "4.0.0",
+  "pass": true,
+  "checks": [
+    {
+      "name": "确定性地图",
+      "pass": true
+    },
+    {
+      "name": "双幕路线各12层",
+      "pass": true
+    },
+    {
+      "name": "首层可达",
+      "pass": true
+    },
+    {
+      "name": "内容下限",
+      "pass": true
+    },
+    {
+      "name": "角色初始牌组",
+      "pass": true
+    },
+    {
+      "name": "三条构筑均有多套独立牌图",
+      "pass": true,
+      "detail": {
+        "ember": [
+          "ember-seal",
+          "ember-lantern"
+        ],
+        "poison": [
+          "poison-lotus",
+          "poison-moth"
+        ],
+        "guard": [
+          "guard-mirror",
+          "guard-knot"
+        ]
+      }
+    },
+    {
+      "name": "每张牌效果文案存在",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "青玉蛊仅强化每场战斗的首次施毒",
+      "pass": true
+    },
+    {
+      "name": "灼烧在敌人行动后爆发并先削格挡",
+      "pass": true
+    },
+    {
+      "name": "中毒在敌人行动前无视格挡且只衰减一层",
+      "pass": true
+    },
+    {
+      "name": "玩家受到灼烧后有完整回合应对",
+      "pass": true
+    },
+    {
+      "name": "玩家格挡可抵消回合末灼烧",
+      "pass": true
+    },
+    {
+      "name": "三流派分支淬炼会生成不同效果",
+      "pass": true
+    },
+    {
+      "name": "灼烧和中毒牌面规则有明确区分",
+      "pass": true
+    },
+    {
+      "name": "卡牌效果均由规则原语覆盖",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "战斗抽5张牌",
+      "pass": true
+    },
+    {
+      "name": "燃牌生成余烬并移出循环",
+      "pass": true
+    },
+    {
+      "name": "多段伤害结算",
+      "pass": true
+    },
+    {
+      "name": "敌方中毒结算",
+      "pass": true
+    },
+    {
+      "name": "地图战斗/奖励闭环",
+      "pass": true
+    },
+    {
+      "name": "事件数据可选",
+      "pass": true
+    },
+    {
+      "name": "事件效果返回地图",
+      "pass": true
+    },
+    {
+      "name": "商店库存与删牌",
+      "pass": true
+    },
+    {
+      "name": "第一幕Boss转入幕间",
+      "pass": true
+    },
+    {
+      "name": "第二幕Boss可结算胜利",
+      "pass": true
+    },
+    {
+      "name": "存档读写",
+      "pass": true
+    },
+    {
+      "name": "v2局内存档可恢复",
+      "pass": true
+    },
+    {
+      "name": "v1局内存档迁移",
+      "pass": true
+    },
+    {
+      "name": "损坏存档安全回退",
+      "pass": true
+    }
+  ]
+}

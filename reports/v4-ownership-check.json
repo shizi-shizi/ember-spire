@@ -1,0 +1,527 @@
+{
+  "pass": true,
+  "policy": "Explicit file ownership retained; audio, guide, approved art5 only; art/art2/art4 excluded",
+  "files": [
+    {
+      "lane": "audio",
+      "path": "js/audio.js",
+      "currentSha256": "6cd48bbff74375f295e1f9ce73ee0c7ce538d6ba0917ed99603992bbc763394b",
+      "sourceSha256": "0d228b0686c98fa7868bdbbf91139e0ba65a0de6e45671b0ea5b354e7cf7e817",
+      "integrationChanged": true
+    },
+    {
+      "lane": "audio",
+      "path": "tests/audio-measure.cjs",
+      "currentSha256": "656b7041e48e70dc6ec9a10d2e381ee7119b3961ca6546f7ea6a9157c27e9822",
+      "sourceSha256": "d27620ab7de24933f48c490428ca4b68227d901e451c63da0943a655c553db98",
+      "integrationChanged": true
+    },
+    {
+      "lane": "guide",
+      "path": "js/ui.js",
+      "currentSha256": "8ab53104da19a5e44b6c4f72b0967dc06fdd27b9b9cf3d5a4df35d39c44307c1",
+      "sourceSha256": "776c3c821ab640ac26dea9a1ef49e9cc4f8debf967e5ae8ecee1f8c331718136",
+      "integrationChanged": true
+    },
+    {
+      "lane": "guide",
+      "path": "js/combat.js",
+      "currentSha256": "d4cb60381a61876e8ad2e9eb2d9d3de92746573ae8b4063c69691b154ad93f25",
+      "sourceSha256": "6bbb6632062aeb8e50ad0bdc705ad17d7c40f611d552801c1d383fe4a93562d0",
+      "integrationChanged": true
+    },
+    {
+      "lane": "guide",
+      "path": "js/cards.js",
+      "currentSha256": "d14dac8006469b082f12361a48578349fb66a81dd8699d63aef4a03a2b9f2fa7",
+      "sourceSha256": "d14dac8006469b082f12361a48578349fb66a81dd8699d63aef4a03a2b9f2fa7",
+      "integrationChanged": false
+    },
+    {
+      "lane": "guide",
+      "path": "js/enemies.js",
+      "currentSha256": "30924a8e74a446b60c5f63d6474d25e3f6fc79d162a146e2103187ea993b18f0",
+      "sourceSha256": "30924a8e74a446b60c5f63d6474d25e3f6fc79d162a146e2103187ea993b18f0",
+      "integrationChanged": false
+    },
+    {
+      "lane": "guide",
+      "path": "js/ai.js",
+      "currentSha256": "1fb95e87afe603ee8bf6125a294a77e3a481fb8aa19962e5d57cbea435893975",
+      "sourceSha256": "1fb95e87afe603ee8bf6125a294a77e3a481fb8aa19962e5d57cbea435893975",
+      "integrationChanged": false
+    },
+    {
+      "lane": "guide",
+      "path": "js/autotest.js",
+      "currentSha256": "cfc412c0271e3b70ab396dd6d9eda7692ac7729910c49968fe9a986df9ab5104",
+      "sourceSha256": "cfc412c0271e3b70ab396dd6d9eda7692ac7729910c49968fe9a986df9ab5104",
+      "integrationChanged": false
+    },
+    {
+      "lane": "guide",
+      "path": "js/data/enemies.js",
+      "currentSha256": "114f5a35cf18f515f1d930725a57a12e5b049ed5492fdc9d3e0da79c536a214c",
+      "sourceSha256": "114f5a35cf18f515f1d930725a57a12e5b049ed5492fdc9d3e0da79c536a214c",
+      "integrationChanged": false
+    },
+    {
+      "lane": "art5",
+      "path": "js/fx.js",
+      "currentSha256": "1bc9444a22833b4eab9841409de54e83368039717295dfa55d0fe3e8bf31faf2",
+      "sourceSha256": "01b0e4e4f081406f9b9d3eea74ac1b326234fd7005d102cfbad0317a4d230fe0",
+      "integrationChanged": true
+    },
+    {
+      "lane": "art5",
+      "path": "css/style.css",
+      "currentSha256": "d455b7c538e5cdd71bf7b97770b0c4771c07710a9915faa31f3ddedb78c182f3",
+      "sourceSha256": "8ac57d770d9abe679d34252771a963c004bbf469d0b7d38cfb8697f4da7ed0cb",
+      "integrationChanged": true
+    },
+    {
+      "lane": "art5",
+      "path": "assets/manifest.json",
+      "currentSha256": "fe1f74a9843154a9392a5da634d59dbbba0d922c1bce9c4b98d5e5662ba6d647",
+      "sourceSha256": "84bbb5b839a352f647a46f6038a4b10a171c6ed9cfeb42d08dd76334f9664028",
+      "integrationChanged": true
+    },
+    {
+      "lane": "art5",
+      "path": "assets/portraits-ai/archivist.webp",
+      "currentSha256": "02163b0db704eef44d61fcc5da5c6020f86425ebe02e05fd0d587130dadb8f03",
+      "sourceSha256": "02163b0db704eef44d61fcc5da5c6020f86425ebe02e05fd0d587130dadb8f03",
+      "integrationChanged": false
+    },
+    {
+      "lane": "art5",
+      "path": "assets/portraits-ai/assassin.webp",
+      "currentSha256": "bda894679ce79ef9632f60a15aaa5d9bf824183e82b1fe5a14e584eca67d61fe",
+      "sourceSha256": "bda894679ce79ef9632f60a15aaa5d9bf824183e82b1fe5a14e584eca67d61fe",
+      "integrationChanged": false
+    },
+    {
+      "lane": "art5",
+      "path": "assets/portraits-ai/bandit.webp",
+      "currentSha256": "2e64c4c3c1ea3754599d0d2e9222d324ade3b5bc56170855e1db61a711c49dee",
+      "sourceSha256": "2e64c4c3c1ea3754599d0d2e9222d324ade3b5bc56170855e1db61a711c49dee",
+      "integrationChanged": false
+    },
+    {
+      "lane": "art5",
+      "path": "assets/portraits-ai/bellkeeper.webp",
+      "currentSha256": "ee3932f48ebd1ccb83e045eeddc5f9b6ea3c3cd31c50b2e9a6cba42c3270158e",
+      "sourceSha256": "ee3932f48ebd1ccb83e045eeddc5f9b6ea3c3cd31c50b2e9a6cba42c3270158e",
+      "integrationChanged": false
+    },
+    {
+      "lane": "art5",
+      "path": "assets/portraits-ai/candle.webp",
+      "currentSha256": "76b2c1d8f604ed6500f777600d7023029ee0387aefffc5c5631f53519b4e6557",
+      "sourceSha256": "76b2c1d8f604ed6500f777600d7023029ee0387aefffc5c5631f53519b4e6557",
+      "integrationChanged": false
+    },
+    {
+      "lane": "art5",
+      "path": "assets/portraits-ai/censer.webp",
+      "currentSha256": "a05dc46485937fbcdbbe7d1904409ac10a29b3450855cd2aaeeda5d961c9e0f3",
+      "sourceSha256": "a05dc46485937fbcdbbe7d1904409ac10a29b3450855cd2aaeeda5d961c9e0f3",
+      "integrationChanged": false
+    },
+    {
+      "lane": "art5",
+      "path": "assets/portraits-ai/empress.webp",
+      "currentSha256": "6d069f06f38f7272addbce614ccb77ccb37cc65307f38aac2f93316c6f53b727",
+      "sourceSha256": "6d069f06f38f7272addbce614ccb77ccb37cc65307f38aac2f93316c6f53b727",
+      "integrationChanged": false
+    },
+    {
+      "lane": "art5",
+      "path": "assets/portraits-ai/executioner.webp",
+      "currentSha256": "5354f4584b8bd724a332cecab3b93ea4b7a8033ed1bf6e753192c3e26de17828",
+      "sourceSha256": "5354f4584b8bd724a332cecab3b93ea4b7a8033ed1bf6e753192c3e26de17828",
+      "integrationChanged": false
+    },
+    {
+      "lane": "art5",
+      "path": "assets/portraits-ai/ferryman.webp",
+      "currentSha256": "b23ab5c13633d699087aee14e288f06b11461ca37db7ee8c511d5fe9f13f5a36",
+      "sourceSha256": "b23ab5c13633d699087aee14e288f06b11461ca37db7ee8c511d5fe9f13f5a36",
+      "integrationChanged": false
+    },
+    {
+      "lane": "art5",
+      "path": "assets/portraits-ai/herbalist.webp",
+      "currentSha256": "9d2edfaa573972ebc2dd33efd90b047e3afe6b770cedf600c41157ceb64fe4b6",
+      "sourceSha256": "9d2edfaa573972ebc2dd33efd90b047e3afe6b770cedf600c41157ceb64fe4b6",
+      "integrationChanged": false
+    },
+    {
+      "lane": "art5",
+      "path": "assets/portraits-ai/kiln.webp",
+      "currentSha256": "d7eda0548b2366805a6e14931b6c789781af06974b81b64ffbd131b8a6098e77",
+      "sourceSha256": "d7eda0548b2366805a6e14931b6c789781af06974b81b64ffbd131b8a6098e77",
+      "integrationChanged": false
+    },
+    {
+      "lane": "art5",
+      "path": "assets/portraits-ai/moth.webp",
+      "currentSha256": "19df8784d14a98deb548cb6852ed8874ec16504b4d9088cddfcbe58f42bd1bb1",
+      "sourceSha256": "19df8784d14a98deb548cb6852ed8874ec16504b4d9088cddfcbe58f42bd1bb1",
+      "integrationChanged": false
+    },
+    {
+      "lane": "art5",
+      "path": "assets/portraits-ai/porcelain.webp",
+      "currentSha256": "92d3e64d3d2ab77e957d333be265b60a3912f97d16d1e6ebfa33f21a531e82bd",
+      "sourceSha256": "92d3e64d3d2ab77e957d333be265b60a3912f97d16d1e6ebfa33f21a531e82bd",
+      "integrationChanged": false
+    },
+    {
+      "lane": "art5",
+      "path": "assets/portraits-ai/puppet.webp",
+      "currentSha256": "ce639048a0d5f7ca23bc8adb838528ae443b7b69d16d6909958d2cb8a1a95cde",
+      "sourceSha256": "ce639048a0d5f7ca23bc8adb838528ae443b7b69d16d6909958d2cb8a1a95cde",
+      "integrationChanged": false
+    },
+    {
+      "lane": "art5",
+      "path": "assets/portraits-ai/scribe.webp",
+      "currentSha256": "f67e7ffb0c846a6c973dc98d0dd14ea35b48d9397a70a08cec7dd3f66afbfc4d",
+      "sourceSha256": "f67e7ffb0c846a6c973dc98d0dd14ea35b48d9397a70a08cec7dd3f66afbfc4d",
+      "integrationChanged": false
+    },
+    {
+      "lane": "art5",
+      "path": "assets/portraits-ai/sentry.webp",
+      "currentSha256": "0106be6cc21d3c5911f93dfca1977103fd24dd66ad476f5293b17e6e65e2484b",
+      "sourceSha256": "0106be6cc21d3c5911f93dfca1977103fd24dd66ad476f5293b17e6e65e2484b",
+      "integrationChanged": false
+    },
+    {
+      "lane": "art5",
+      "path": "assets/portraits-ai/thornqueen.webp",
+      "currentSha256": "b367d53a6bc8fedb3d85070dc05ee43fac5cbdb9dea69bf173db6d400276949c",
+      "sourceSha256": "b367d53a6bc8fedb3d85070dc05ee43fac5cbdb9dea69bf173db6d400276949c",
+      "integrationChanged": false
+    },
+    {
+      "lane": "art5",
+      "path": "assets/portraits-ai/warden.webp",
+      "currentSha256": "7b1bf95b5a5dcb7468fd178cf1a2df4f1b8767b24698b25ddb7174020b0afd9d",
+      "sourceSha256": "7b1bf95b5a5dcb7468fd178cf1a2df4f1b8767b24698b25ddb7174020b0afd9d",
+      "integrationChanged": false
+    },
+    {
+      "lane": "art5",
+      "path": "assets/portraits-ai/widow.webp",
+      "currentSha256": "6ca6121ea9d95a5955dd5993a25db519f5d263763aec7201e64f2107fc49920d",
+      "sourceSha256": "6ca6121ea9d95a5955dd5993a25db519f5d263763aec7201e64f2107fc49920d",
+      "integrationChanged": false
+    },
+    {
+      "lane": "art5",
+      "path": "assets/portraits-ai/wisp.webp",
+      "currentSha256": "6484c4ec225eb88c65a72086e1de72b647f6a9aa468523f1ac617e0f0807913d",
+      "sourceSha256": "6484c4ec225eb88c65a72086e1de72b647f6a9aa468523f1ac617e0f0807913d",
+      "integrationChanged": false
+    },
+    {
+      "lane": "art5",
+      "path": "assets/portraits-ai/wolf.webp",
+      "currentSha256": "edb8a3f682def748e6c9d2178d990db164c91c49b19bc04ce0c38ad64839e67b",
+      "sourceSha256": "edb8a3f682def748e6c9d2178d990db164c91c49b19bc04ce0c38ad64839e67b",
+      "integrationChanged": false
+    },
+    {
+      "lane": "art5",
+      "path": "assets/scenes/act1-art5.webp",
+      "currentSha256": "42a6a5e0e1dd221174698b6fd8b78c66bb5d74b10c377f7a8a60a2a80ba21d54",
+      "sourceSha256": "42a6a5e0e1dd221174698b6fd8b78c66bb5d74b10c377f7a8a60a2a80ba21d54",
+      "integrationChanged": false
+    },
+    {
+      "lane": "art5",
+      "path": "assets/portraits/archivist.svg",
+      "currentSha256": "5cda22f0cbbd84ec6c7d19b235e1766fe4030433f98a7066aaa4630974b33051",
+      "sourceSha256": "5cda22f0cbbd84ec6c7d19b235e1766fe4030433f98a7066aaa4630974b33051",
+      "integrationChanged": false
+    },
+    {
+      "lane": "art5",
+      "path": "assets/portraits/assassin.svg",
+      "currentSha256": "f2a07223bd9e287806cb01d696dcc51ca36acfd23a3a33b7092c5cdd6f18ee81",
+      "sourceSha256": "f2a07223bd9e287806cb01d696dcc51ca36acfd23a3a33b7092c5cdd6f18ee81",
+      "integrationChanged": false
+    },
+    {
+      "lane": "art5",
+      "path": "assets/portraits/bandit.svg",
+      "currentSha256": "1c9ddddaf359798ee9b736aea7f5dcde1978dd6c17120baa2eef4b93968489da",
+      "sourceSha256": "1c9ddddaf359798ee9b736aea7f5dcde1978dd6c17120baa2eef4b93968489da",
+      "integrationChanged": false
+    },
+    {
+      "lane": "art5",
+      "path": "assets/portraits/bellkeeper.svg",
+      "currentSha256": "884b4ab087e97d7ed5186a47941a7a41bd2a5e4b3fca5a043073668dec2aab29",
+      "sourceSha256": "884b4ab087e97d7ed5186a47941a7a41bd2a5e4b3fca5a043073668dec2aab29",
+      "integrationChanged": false
+    },
+    {
+      "lane": "art5",
+      "path": "assets/portraits/candle.svg",
+      "currentSha256": "2c3ccbaf1e6208523d4ca86b4302fdc1c65ebd18812ff5f975a31c9964d18c45",
+      "sourceSha256": "2c3ccbaf1e6208523d4ca86b4302fdc1c65ebd18812ff5f975a31c9964d18c45",
+      "integrationChanged": false
+    },
+    {
+      "lane": "art5",
+      "path": "assets/portraits/censer.svg",
+      "currentSha256": "4b0ca7eac432c0fc542ab0309b579438df0ee094e7fc22670692c5d0d1a19357",
+      "sourceSha256": "4b0ca7eac432c0fc542ab0309b579438df0ee094e7fc22670692c5d0d1a19357",
+      "integrationChanged": false
+    },
+    {
+      "lane": "art5",
+      "path": "assets/portraits/empress.svg",
+      "currentSha256": "254d70a42e5867cf3649c0a2bf5de7f1ded79f7ee5ce380e9cbba1cc937a3149",
+      "sourceSha256": "254d70a42e5867cf3649c0a2bf5de7f1ded79f7ee5ce380e9cbba1cc937a3149",
+      "integrationChanged": false
+    },
+    {
+      "lane": "art5",
+      "path": "assets/portraits/executioner.svg",
+      "currentSha256": "f4149412e1a2b9e884166234bc70a84ecbfea94a6a572fad9b9c402d91017554",
+      "sourceSha256": "f4149412e1a2b9e884166234bc70a84ecbfea94a6a572fad9b9c402d91017554",
+      "integrationChanged": false
+    },
+    {
+      "lane": "art5",
+      "path": "assets/portraits/ferryman.svg",
+      "currentSha256": "d0434347ce05f953793a62a655b31435de872b108ae6c39d92ab4816e6be0a89",
+      "sourceSha256": "d0434347ce05f953793a62a655b31435de872b108ae6c39d92ab4816e6be0a89",
+      "integrationChanged": false
+    },
+    {
+      "lane": "art5",
+      "path": "assets/portraits/herbalist.svg",
+      "currentSha256": "416edb3ca8db8aa728507efa3e615c6dca50b6d63bbbad92f127223a8686f4b0",
+      "sourceSha256": "416edb3ca8db8aa728507efa3e615c6dca50b6d63bbbad92f127223a8686f4b0",
+      "integrationChanged": false
+    },
+    {
+      "lane": "art5",
+      "path": "assets/portraits/kiln.svg",
+      "currentSha256": "46c68892fa86f803d60b0519ad9061c14f466a963767f8867d2caba01b9f108b",
+      "sourceSha256": "46c68892fa86f803d60b0519ad9061c14f466a963767f8867d2caba01b9f108b",
+      "integrationChanged": false
+    },
+    {
+      "lane": "art5",
+      "path": "assets/portraits/moth.svg",
+      "currentSha256": "5ac265b9c364fe6588ad2dcc9d0f0ef8dfc0aad80b54b3593af06d0f8dad0874",
+      "sourceSha256": "5ac265b9c364fe6588ad2dcc9d0f0ef8dfc0aad80b54b3593af06d0f8dad0874",
+      "integrationChanged": false
+    },
+    {
+      "lane": "art5",
+      "path": "assets/portraits/porcelain.svg",
+      "currentSha256": "875780f7408ecb322e632a1c7d027dec3be32c08c63a9c7682e78219d4d7adf2",
+      "sourceSha256": "875780f7408ecb322e632a1c7d027dec3be32c08c63a9c7682e78219d4d7adf2",
+      "integrationChanged": false
+    },
+    {
+      "lane": "art5",
+      "path": "assets/portraits/puppet.svg",
+      "currentSha256": "a47aa82cb7bbc11fc6fb97cdacc3f826a244d9d647a449cac51313bab39542d4",
+      "sourceSha256": "a47aa82cb7bbc11fc6fb97cdacc3f826a244d9d647a449cac51313bab39542d4",
+      "integrationChanged": false
+    },
+    {
+      "lane": "art5",
+      "path": "assets/portraits/scribe.svg",
+      "currentSha256": "fd2f169e4b9edfa23ba2076152e279e919f850afaf725050f66663d1a23e8236",
+      "sourceSha256": "fd2f169e4b9edfa23ba2076152e279e919f850afaf725050f66663d1a23e8236",
+      "integrationChanged": false
+    },
+    {
+      "lane": "art5",
+      "path": "assets/portraits/sentry.svg",
+      "currentSha256": "3321f1fdb98bf5174efaabe6ebca3c1b79dc5ecba8d7a0c69d8d29d0e9584d76",
+      "sourceSha256": "3321f1fdb98bf5174efaabe6ebca3c1b79dc5ecba8d7a0c69d8d29d0e9584d76",
+      "integrationChanged": false
+    },
+    {
+      "lane": "art5",
+      "path": "assets/portraits/thornqueen.svg",
+      "currentSha256": "181af813a047212b58036c3937e4b1221f7b8c5f1af03800def79934b7c213e9",
+      "sourceSha256": "181af813a047212b58036c3937e4b1221f7b8c5f1af03800def79934b7c213e9",
+      "integrationChanged": false
+    },
+    {
+      "lane": "art5",
+      "path": "assets/portraits/warden.svg",
+      "currentSha256": "2acb50d99a25a13262d46be8fa529f5ff84f0d307e3dce030da9e11a0d0de77f",
+      "sourceSha256": "2acb50d99a25a13262d46be8fa529f5ff84f0d307e3dce030da9e11a0d0de77f",
+      "integrationChanged": false
+    },
+    {
+      "lane": "art5",
+      "path": "assets/portraits/widow.svg",
+      "currentSha256": "610a01e94ccbbc0d8fa851efc6b7dadd89c1668e8501dfdb4d443ec6f91868b2",
+      "sourceSha256": "610a01e94ccbbc0d8fa851efc6b7dadd89c1668e8501dfdb4d443ec6f91868b2",
+      "integrationChanged": false
+    },
+    {
+      "lane": "art5",
+      "path": "assets/portraits/wisp.svg",
+      "currentSha256": "1515646167c2a2924e13fffe80c3ed39017f64c799a38af93b921034240631f6",
+      "sourceSha256": "1515646167c2a2924e13fffe80c3ed39017f64c799a38af93b921034240631f6",
+      "integrationChanged": false
+    },
+    {
+      "lane": "art5",
+      "path": "assets/portraits/wolf.svg",
+      "currentSha256": "588a3f26a60eab0c32b89eb152b316b297dac3937876c781d2ebf45261445763",
+      "sourceSha256": "588a3f26a60eab0c32b89eb152b316b297dac3937876c781d2ebf45261445763",
+      "integrationChanged": false
+    }
+  ],
+  "portraits": [
+    {
+      "path": "assets/portraits-ai/archivist.webp",
+      "sha256": "02163b0db704eef44d61fcc5da5c6020f86425ebe02e05fd0d587130dadb8f03",
+      "source": "art5",
+      "pass": true
+    },
+    {
+      "path": "assets/portraits-ai/assassin.webp",
+      "sha256": "bda894679ce79ef9632f60a15aaa5d9bf824183e82b1fe5a14e584eca67d61fe",
+      "source": "art5",
+      "pass": true
+    },
+    {
+      "path": "assets/portraits-ai/bandit.webp",
+      "sha256": "2e64c4c3c1ea3754599d0d2e9222d324ade3b5bc56170855e1db61a711c49dee",
+      "source": "art5",
+      "pass": true
+    },
+    {
+      "path": "assets/portraits-ai/bellkeeper.webp",
+      "sha256": "ee3932f48ebd1ccb83e045eeddc5f9b6ea3c3cd31c50b2e9a6cba42c3270158e",
+      "source": "art5",
+      "pass": true
+    },
+    {
+      "path": "assets/portraits-ai/candle.webp",
+      "sha256": "76b2c1d8f604ed6500f777600d7023029ee0387aefffc5c5631f53519b4e6557",
+      "source": "art5",
+      "pass": true
+    },
+    {
+      "path": "assets/portraits-ai/censer.webp",
+      "sha256": "a05dc46485937fbcdbbe7d1904409ac10a29b3450855cd2aaeeda5d961c9e0f3",
+      "source": "art5",
+      "pass": true
+    },
+    {
+      "path": "assets/portraits-ai/empress.webp",
+      "sha256": "6d069f06f38f7272addbce614ccb77ccb37cc65307f38aac2f93316c6f53b727",
+      "source": "art5",
+      "pass": true
+    },
+    {
+      "path": "assets/portraits-ai/executioner.webp",
+      "sha256": "5354f4584b8bd724a332cecab3b93ea4b7a8033ed1bf6e753192c3e26de17828",
+      "source": "art5",
+      "pass": true
+    },
+    {
+      "path": "assets/portraits-ai/ferryman.webp",
+      "sha256": "b23ab5c13633d699087aee14e288f06b11461ca37db7ee8c511d5fe9f13f5a36",
+      "source": "art5",
+      "pass": true
+    },
+    {
+      "path": "assets/portraits-ai/herbalist.webp",
+      "sha256": "9d2edfaa573972ebc2dd33efd90b047e3afe6b770cedf600c41157ceb64fe4b6",
+      "source": "art5",
+      "pass": true
+    },
+    {
+      "path": "assets/portraits-ai/kiln.webp",
+      "sha256": "d7eda0548b2366805a6e14931b6c789781af06974b81b64ffbd131b8a6098e77",
+      "source": "art5",
+      "pass": true
+    },
+    {
+      "path": "assets/portraits-ai/moth.webp",
+      "sha256": "19df8784d14a98deb548cb6852ed8874ec16504b4d9088cddfcbe58f42bd1bb1",
+      "source": "art5",
+      "pass": true
+    },
+    {
+      "path": "assets/portraits-ai/porcelain.webp",
+      "sha256": "92d3e64d3d2ab77e957d333be265b60a3912f97d16d1e6ebfa33f21a531e82bd",
+      "source": "art5",
+      "pass": true
+    },
+    {
+      "path": "assets/portraits-ai/puppet.webp",
+      "sha256": "ce639048a0d5f7ca23bc8adb838528ae443b7b69d16d6909958d2cb8a1a95cde",
+      "source": "art5",
+      "pass": true
+    },
+    {
+      "path": "assets/portraits-ai/scribe.webp",
+      "sha256": "f67e7ffb0c846a6c973dc98d0dd14ea35b48d9397a70a08cec7dd3f66afbfc4d",
+      "source": "art5",
+      "pass": true
+    },
+    {
+      "path": "assets/portraits-ai/sentry.webp",
+      "sha256": "0106be6cc21d3c5911f93dfca1977103fd24dd66ad476f5293b17e6e65e2484b",
+      "source": "art5",
+      "pass": true
+    },
+    {
+      "path": "assets/portraits-ai/thornqueen.webp",
+      "sha256": "b367d53a6bc8fedb3d85070dc05ee43fac5cbdb9dea69bf173db6d400276949c",
+      "source": "art5",
+      "pass": true
+    },
+    {
+      "path": "assets/portraits-ai/warden.webp",
+      "sha256": "7b1bf95b5a5dcb7468fd178cf1a2df4f1b8767b24698b25ddb7174020b0afd9d",
+      "source": "art5",
+      "pass": true
+    },
+    {
+      "path": "assets/portraits-ai/widow.webp",
+      "sha256": "6ca6121ea9d95a5955dd5993a25db519f5d263763aec7201e64f2107fc49920d",
+      "source": "art5",
+      "pass": true
+    },
+    {
+      "path": "assets/portraits-ai/wisp.webp",
+      "sha256": "6484c4ec225eb88c65a72086e1de72b647f6a9aa468523f1ac617e0f0807913d",
+      "source": "art5",
+      "pass": true
+    },
+    {
+      "path": "assets/portraits-ai/wolf.webp",
+      "sha256": "edb8a3f682def748e6c9d2178d990db164c91c49b19bc04ce0c38ad64839e67b",
+      "source": "art5",
+      "pass": true
+    }
+  ],
+  "guideUnchangedFromSource": [
+    "js/data/cards.js",
+    "js/data/characters.js",
+    "js/data/events.js",
+    "js/data/relics.js",
+    "js/events.js",
+    "js/relics.js"
+  ]
+}

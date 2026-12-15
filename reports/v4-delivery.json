@@ -1,0 +1,504 @@
+{
+  "pass": true,
+  "status": "ready for supervisor review; not pushed",
+  "version": "4.0.0",
+  "date": "2026-12-15",
+  "ownership": "audio/guide/art5 only; 21 portraits exactly match approved art5 sources",
+  "build": {
+    "pass": true,
+    "bytes": 3782584,
+    "sizeMiB": 3.607,
+    "sha256": "cacc0f8e02dc74e2672892eca1f99378c12e14eb65e37d90412a28f94e917277",
+    "checkpoint": "versions/v4.html",
+    "checkpointMatches": true,
+    "embeddedAssets": 47,
+    "portraitAliases": 21,
+    "externalRuntimeReferences": 0
+  },
+  "source": {
+    "pass": true,
+    "jsSyntaxFiles": 31,
+    "jsSourceFiles": 18,
+    "pythonBuildSyntax": true,
+    "engineChecks": 29
+  },
+  "balance": {
+    "version": "4.0.0",
+    "policy": "deterministic-greedy-v2; retains a final damage/status source; fixed seed sequence; all three card packs; no meta stat bonuses",
+    "runs": 1200,
+    "wins": 434,
+    "clearRate": 36.17,
+    "firstThreeSurvival": 100,
+    "meanTurns": 44.36,
+    "meanBattles": 11.32,
+    "estimatedMinutes": 15.6,
+    "archetypes": {
+      "ember": {
+        "runs": 400,
+        "wins": 131,
+        "clearRate": 32.75,
+        "meanTurns": 43.07
+      },
+      "poison": {
+        "runs": 400,
+        "wins": 175,
+        "clearRate": 43.75,
+        "meanTurns": 44.06
+      },
+      "guard": {
+        "runs": 400,
+        "wins": 128,
+        "clearRate": 32,
+        "meanTurns": 45.95
+      }
+    },
+    "characters": {
+      "warden": {
+        "runs": 600,
+        "wins": 186,
+        "clearRate": 31
+      },
+      "herbalist": {
+        "runs": 600,
+        "wins": 248,
+        "clearRate": 41.33
+      }
+    },
+    "deaths": {
+      "忘川织母": 674,
+      "失忆灯灵": 54,
+      "红线傀": 11,
+      "记忆代价": 8,
+      "折影客": 5,
+      "沉香兽": 4,
+      "织灰娘": 3,
+      "灼烧爆发": 2,
+      "中毒": 2,
+      "无舟渡叟": 1,
+      "沉香兽 · 反伤": 1,
+      "无面炉主": 1
+    },
+    "timeouts": 0
+  },
+  "acceptance": {
+    "folder": {
+      "pass": true,
+      "viewports": [
+        "desktop",
+        "844x390",
+        "667x375"
+      ],
+      "screenshots": 55,
+      "saves": 9,
+      "flows": [
+        {
+          "phase": "won",
+          "act": 2,
+          "steps": 372,
+          "bosses": [
+            {
+              "act": 1,
+              "id": "kiln"
+            },
+            {
+              "act": 2,
+              "id": "empress"
+            }
+          ],
+          "seed": 91535
+        },
+        {
+          "secondCharacter": "unlock/start/reload passed",
+          "victoryFxSfx": true
+        },
+        {
+          "fallback": {
+            "fx": {
+              "animation": "native",
+              "particles": "canvas",
+              "reduced": false
+            },
+            "audio": "native"
+          }
+        }
+      ],
+      "pageErrors": 0,
+      "externalRequests": 0,
+      "failedResources": 0,
+      "internalBlobAborts": 0
+    },
+    "single": {
+      "pass": true,
+      "viewports": [
+        "desktop",
+        "844x390",
+        "667x375"
+      ],
+      "screenshots": 55,
+      "saves": 9,
+      "flows": [
+        {
+          "phase": "won",
+          "act": 2,
+          "steps": 372,
+          "bosses": [
+            {
+              "act": 1,
+              "id": "kiln"
+            },
+            {
+              "act": 2,
+              "id": "empress"
+            }
+          ],
+          "seed": 91535
+        },
+        {
+          "secondCharacter": "unlock/start/reload passed",
+          "victoryFxSfx": true
+        },
+        {
+          "fallback": {
+            "fx": {
+              "animation": "native",
+              "particles": "canvas",
+              "reduced": false
+            },
+            "audio": "native"
+          }
+        }
+      ],
+      "pageErrors": 0,
+      "externalRequests": 0,
+      "failedResources": 0,
+      "internalBlobAborts": 0
+    }
+  },
+  "audio": {
+    "folder": {
+      "pass": true,
+      "sampleRate": 48000,
+      "channels": 2,
+      "masterVolume": 0.78,
+      "metrics": [
+        {
+          "type": "BGM",
+          "name": "menu",
+          "rms": 0.08137374674145452,
+          "peak": 0.40029358863830566,
+          "rmsDb": -21.790313741123146,
+          "peakDb": -7.9524273156247895
+        },
+        {
+          "type": "BGM",
+          "name": "combat",
+          "rms": 0.08831459980639214,
+          "peak": 0.5354869365692139,
+          "rmsDb": -21.079349894196792,
+          "peakDb": -5.4250223900171815
+        },
+        {
+          "type": "BGM",
+          "name": "elite",
+          "rms": 0.09496780317953302,
+          "peak": 0.5954048037528992,
+          "rmsDb": -20.448472161907038,
+          "peakDb": -4.50375331535254
+        },
+        {
+          "type": "BGM",
+          "name": "boss",
+          "rms": 0.09396332695430601,
+          "peak": 0.5428021550178528,
+          "rmsDb": -20.540832291631297,
+          "peakDb": -5.307168735702755
+        },
+        {
+          "type": "SFX",
+          "name": "cardPlay",
+          "rms": 0.05902124343661463,
+          "peak": 0.3389601409435272,
+          "rmsDb": -24.57983290384696,
+          "peakDb": -9.39702736844772
+        },
+        {
+          "type": "SFX",
+          "name": "cardDraw",
+          "rms": 0.03481982960048708,
+          "peak": 0.23103488981723785,
+          "rmsDb": -29.16346717083513,
+          "peakDb": -12.726448600346146
+        },
+        {
+          "type": "SFX",
+          "name": "slash",
+          "rms": 0.03635740460605582,
+          "peak": 0.33561837673187256,
+          "rmsDb": -28.78814253402837,
+          "peakDb": -9.4830853493133
+        },
+        {
+          "type": "SFX",
+          "name": "hit",
+          "rms": 0.07613597805667119,
+          "peak": 0.40868937969207764,
+          "rmsDb": -22.36820137731221,
+          "peakDb": -7.772132956610069
+        },
+        {
+          "type": "SFX",
+          "name": "block",
+          "rms": 0.04592455402718231,
+          "peak": 0.2532152235507965,
+          "rmsDb": -26.75910104860823,
+          "peakDb": -11.930203753081264
+        },
+        {
+          "type": "SFX",
+          "name": "burn",
+          "rms": 0.052773939949348814,
+          "peak": 0.43016013503074646,
+          "rmsDb": -25.5516096289128,
+          "peakDb": -7.327396804047288
+        },
+        {
+          "type": "SFX",
+          "name": "poison",
+          "rms": 0.07696693123982265,
+          "peak": 0.32003211975097656,
+          "rmsDb": -22.2739165783284,
+          "peakDb": -9.896128637940977
+        },
+        {
+          "type": "SFX",
+          "name": "fire",
+          "rms": 0.05728931523309272,
+          "peak": 0.32405009865760803,
+          "rmsDb": -24.83852737496465,
+          "peakDb": -9.787756839782212
+        },
+        {
+          "type": "SFX",
+          "name": "heal",
+          "rms": 0.05724970928069995,
+          "peak": 0.28756770491600037,
+          "rmsDb": -24.8445342873976,
+          "peakDb": -10.825197773593274
+        },
+        {
+          "type": "SFX",
+          "name": "uiClick",
+          "rms": 0.017599569084140253,
+          "peak": 0.27656689286231995,
+          "rmsDb": -35.08995931038871,
+          "peakDb": -11.163996188638567
+        },
+        {
+          "type": "SFX",
+          "name": "reward",
+          "rms": 0.0628178438055474,
+          "peak": 0.3095645010471344,
+          "rmsDb": -24.038339492918904,
+          "peakDb": -10.1849769470744
+        },
+        {
+          "type": "SFX",
+          "name": "victory",
+          "rms": 0.12178401941091196,
+          "peak": 0.6288065910339355,
+          "rmsDb": -18.288193928150392,
+          "peakDb": -4.029658295013354
+        },
+        {
+          "type": "SFX",
+          "name": "defeat",
+          "rms": 0.1137774549269978,
+          "peak": 0.4587397575378418,
+          "rmsDb": -18.878875702720734,
+          "peakDb": -6.768672385890486
+        }
+      ],
+      "unlockFeedback": "声音已开启",
+      "unknownSilent": true
+    },
+    "single": {
+      "pass": true,
+      "sampleRate": 48000,
+      "channels": 2,
+      "masterVolume": 0.78,
+      "metrics": [
+        {
+          "type": "BGM",
+          "name": "menu",
+          "rms": 0.08137374675935237,
+          "peak": 0.40029358863830566,
+          "rmsDb": -21.790313739212714,
+          "peakDb": -7.9524273156247895
+        },
+        {
+          "type": "BGM",
+          "name": "combat",
+          "rms": 0.08831459981166122,
+          "peak": 0.5354869961738586,
+          "rmsDb": -21.07934989367857,
+          "peakDb": -5.425021423197447
+        },
+        {
+          "type": "BGM",
+          "name": "elite",
+          "rms": 0.09496780312208489,
+          "peak": 0.595404863357544,
+          "rmsDb": -20.448472167161327,
+          "peakDb": -4.503752445827576
+        },
+        {
+          "type": "BGM",
+          "name": "boss",
+          "rms": 0.0939633269234042,
+          "peak": 0.5428022742271423,
+          "rmsDb": -20.540832294487828,
+          "peakDb": -5.3071668281225985
+        },
+        {
+          "type": "SFX",
+          "name": "cardPlay",
+          "rms": 0.05902124343661463,
+          "peak": 0.3389601409435272,
+          "rmsDb": -24.57983290384696,
+          "peakDb": -9.39702736844772
+        },
+        {
+          "type": "SFX",
+          "name": "cardDraw",
+          "rms": 0.03481982960048708,
+          "peak": 0.23103488981723785,
+          "rmsDb": -29.16346717083513,
+          "peakDb": -12.726448600346146
+        },
+        {
+          "type": "SFX",
+          "name": "slash",
+          "rms": 0.03635740460605582,
+          "peak": 0.33561837673187256,
+          "rmsDb": -28.78814253402837,
+          "peakDb": -9.4830853493133
+        },
+        {
+          "type": "SFX",
+          "name": "hit",
+          "rms": 0.07613597805667119,
+          "peak": 0.40868937969207764,
+          "rmsDb": -22.36820137731221,
+          "peakDb": -7.772132956610069
+        },
+        {
+          "type": "SFX",
+          "name": "block",
+          "rms": 0.04592455399472162,
+          "peak": 0.2532152235507965,
+          "rmsDb": -26.75910105474765,
+          "peakDb": -11.930203753081264
+        },
+        {
+          "type": "SFX",
+          "name": "burn",
+          "rms": 0.052773939949348814,
+          "peak": 0.43016013503074646,
+          "rmsDb": -25.5516096289128,
+          "peakDb": -7.327396804047288
+        },
+        {
+          "type": "SFX",
+          "name": "poison",
+          "rms": 0.07696693123982265,
+          "peak": 0.32003211975097656,
+          "rmsDb": -22.2739165783284,
+          "peakDb": -9.896128637940977
+        },
+        {
+          "type": "SFX",
+          "name": "fire",
+          "rms": 0.057289315252015506,
+          "peak": 0.32405009865760803,
+          "rmsDb": -24.838527372095676,
+          "peakDb": -9.787756839782212
+        },
+        {
+          "type": "SFX",
+          "name": "heal",
+          "rms": 0.05724970927768691,
+          "peak": 0.287567675113678,
+          "rmsDb": -24.844534287854735,
+          "peakDb": -10.825198673762841
+        },
+        {
+          "type": "SFX",
+          "name": "uiClick",
+          "rms": 0.017599569084140253,
+          "peak": 0.27656689286231995,
+          "rmsDb": -35.08995931038871,
+          "peakDb": -11.163996188638567
+        },
+        {
+          "type": "SFX",
+          "name": "reward",
+          "rms": 0.0628178438055474,
+          "peak": 0.3095645010471344,
+          "rmsDb": -24.038339492918904,
+          "peakDb": -10.1849769470744
+        },
+        {
+          "type": "SFX",
+          "name": "victory",
+          "rms": 0.12178401955619968,
+          "peak": 0.6288065910339355,
+          "rmsDb": -18.28819391778817,
+          "peakDb": -4.029658295013354
+        },
+        {
+          "type": "SFX",
+          "name": "defeat",
+          "rms": 0.11377745487658608,
+          "peak": 0.4587397575378418,
+          "rmsDb": -18.878875706569218,
+          "peakDb": -6.768672385890486
+        }
+      ],
+      "unlockFeedback": "声音已开启",
+      "unknownSilent": true
+    }
+  },
+  "historicalSaveCases": 16,
+  "screenshots": 110,
+  "knownLimits": [
+    "2D composite animation; no physical phone FPS/speaker measurements",
+    "Greedy AI proxy: archetype gap 11.75 points; character gap 10.33 points",
+    "Browser fullscreen/orientation support varies; portrait guide is fallback",
+    "Act II generated backdrop uses existing SVG parallax overlays; no new skeletal rig"
+  ],
+  "sourceSha256": {
+    "index.html": "1307b069cd2069a5f7edb194819a63e749b788fcb8e7109f680cb42596664541",
+    "css/style.css": "d455b7c538e5cdd71bf7b97770b0c4771c07710a9915faa31f3ddedb78c182f3",
+    "build.py": "24a134e7262a4261cc912d38fc4316fc60ee9da00e35a96e654976b04e3dbfe1",
+    "assets/manifest.json": "fe1f74a9843154a9392a5da634d59dbbba0d922c1bce9c4b98d5e5662ba6d647",
+    "vendor/LICENSES.md": "bba326fc7b156b37dd358355856c1b3389c8436aeab4b4a1dd49da2e9a508180",
+    "js/ai.js": "1fb95e87afe603ee8bf6125a294a77e3a481fb8aa19962e5d57cbea435893975",
+    "js/audio.js": "6cd48bbff74375f295e1f9ce73ee0c7ce538d6ba0917ed99603992bbc763394b",
+    "js/autotest.js": "cfc412c0271e3b70ab396dd6d9eda7692ac7729910c49968fe9a986df9ab5104",
+    "js/cards.js": "d14dac8006469b082f12361a48578349fb66a81dd8699d63aef4a03a2b9f2fa7",
+    "js/combat.js": "d4cb60381a61876e8ad2e9eb2d9d3de92746573ae8b4063c69691b154ad93f25",
+    "js/core.js": "8e18034052647e75d18915e5a2b39c7d90d373b956d6b4f2942d53d1a840f953",
+    "js/data/cards.js": "e85dde3e7ce3bb3384733b98dce4eaabf93ef4e4c4301580a84b0764c08c5669",
+    "js/data/characters.js": "e2e2f937f716228a061dd8af504db5f130864a9cc2908cb29d7502730c6d39b8",
+    "js/data/enemies.js": "114f5a35cf18f515f1d930725a57a12e5b049ed5492fdc9d3e0da79c536a214c",
+    "js/data/events.js": "0f5de4156364143d89b28a34194cb5506504ed6bf54df8b8a58106341f0f092b",
+    "js/data/relics.js": "29eaf8886154f47bdd9ef9945a4fedc2c99860315a14146b788f457d118ca180",
+    "js/enemies.js": "30924a8e74a446b60c5f63d6474d25e3f6fc79d162a146e2103187ea993b18f0",
+    "js/events.js": "75028a6df3f8a71ff5e773e0d7d6e51c32203546ce2a54043e2c96dcfefdd942",
+    "js/fx.js": "1bc9444a22833b4eab9841409de54e83368039717295dfa55d0fe3e8bf31faf2",
+    "js/map.js": "b1d593028159e2b8384947f54c47bc3f654de0fae232fc565f868c175e188daf",
+    "js/relics.js": "d181560f2b31f2a0df84a35f066b5e8ffc26d636cf8f9fbd340feb559385a1de",
+    "js/storage.js": "9792d01798368e960ee41b94f56826766bc27dbad3e4b94ef99f842aa0979f89",
+    "js/ui.js": "8ab53104da19a5e44b6c4f72b0967dc06fdd27b9b9cf3d5a4df35d39c44307c1"
+  }
+}

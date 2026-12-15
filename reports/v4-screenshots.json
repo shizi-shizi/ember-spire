@@ -1,0 +1,672 @@
+{
+  "pass": true,
+  "count": 110,
+  "screenshots": [
+    {
+      "path": "shots/v4-folder-menu-desktop.png",
+      "width": 1440,
+      "height": 900,
+      "bytes": 1730950
+    },
+    {
+      "path": "shots/v4-folder-select-desktop.png",
+      "width": 1440,
+      "height": 900,
+      "bytes": 1459075
+    },
+    {
+      "path": "shots/v4-folder-tutorial-desktop.png",
+      "width": 1440,
+      "height": 900,
+      "bytes": 1600711
+    },
+    {
+      "path": "shots/v4-folder-battle-desktop.png",
+      "width": 1440,
+      "height": 900,
+      "bytes": 1558672
+    },
+    {
+      "path": "shots/v4-folder-settings-desktop.png",
+      "width": 1440,
+      "height": 900,
+      "bytes": 165884
+    },
+    {
+      "path": "shots/v4-folder-glossary-desktop.png",
+      "width": 1440,
+      "height": 900,
+      "bytes": 310492
+    },
+    {
+      "path": "shots/v4-folder-glossary-burn-desktop.png",
+      "width": 1440,
+      "height": 900,
+      "bytes": 223365
+    },
+    {
+      "path": "shots/v4-folder-reward-desktop.png",
+      "width": 1440,
+      "height": 900,
+      "bytes": 1301172
+    },
+    {
+      "path": "shots/v4-folder-event-desktop.png",
+      "width": 1440,
+      "height": 900,
+      "bytes": 1240221
+    },
+    {
+      "path": "shots/v4-folder-shop-desktop.png",
+      "width": 1440,
+      "height": 900,
+      "bytes": 1272654
+    },
+    {
+      "path": "shots/v4-folder-temper-desktop.png",
+      "width": 1440,
+      "height": 900,
+      "bytes": 267286
+    },
+    {
+      "path": "shots/v4-folder-elite-desktop.png",
+      "width": 1440,
+      "height": 900,
+      "bytes": 1612147
+    },
+    {
+      "path": "shots/v4-folder-boss-act1-desktop.png",
+      "width": 1440,
+      "height": 900,
+      "bytes": 1597816
+    },
+    {
+      "path": "shots/v4-folder-boss-act2-desktop.png",
+      "width": 1440,
+      "height": 900,
+      "bytes": 1678722
+    },
+    {
+      "path": "shots/v4-folder-boss-phase2-desktop.png",
+      "width": 1440,
+      "height": 900,
+      "bytes": 1683348
+    },
+    {
+      "path": "shots/v4-folder-effects-desktop.png",
+      "width": 1440,
+      "height": 900,
+      "bytes": 1648156
+    },
+    {
+      "path": "shots/v4-folder-rotate-desktop.png",
+      "width": 390,
+      "height": 844,
+      "bytes": 161717
+    },
+    {
+      "path": "shots/v4-folder-defeat-desktop.png",
+      "width": 1440,
+      "height": 900,
+      "bytes": 1334396
+    },
+    {
+      "path": "shots/v4-folder-menu-844x390.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 496920
+    },
+    {
+      "path": "shots/v4-folder-select-844x390.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 419053
+    },
+    {
+      "path": "shots/v4-folder-tutorial-844x390.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 439927
+    },
+    {
+      "path": "shots/v4-folder-battle-844x390.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 435335
+    },
+    {
+      "path": "shots/v4-folder-settings-844x390.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 41890
+    },
+    {
+      "path": "shots/v4-folder-glossary-844x390.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 90996
+    },
+    {
+      "path": "shots/v4-folder-glossary-burn-844x390.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 83985
+    },
+    {
+      "path": "shots/v4-folder-reward-844x390.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 373297
+    },
+    {
+      "path": "shots/v4-folder-event-844x390.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 338799
+    },
+    {
+      "path": "shots/v4-folder-shop-844x390.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 354487
+    },
+    {
+      "path": "shots/v4-folder-temper-844x390.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 82720
+    },
+    {
+      "path": "shots/v4-folder-elite-844x390.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 443268
+    },
+    {
+      "path": "shots/v4-folder-boss-act1-844x390.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 441318
+    },
+    {
+      "path": "shots/v4-folder-boss-act2-844x390.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 465670
+    },
+    {
+      "path": "shots/v4-folder-boss-phase2-844x390.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 468551
+    },
+    {
+      "path": "shots/v4-folder-effects-844x390.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 475847
+    },
+    {
+      "path": "shots/v4-folder-rotate-844x390.png",
+      "width": 390,
+      "height": 844,
+      "bytes": 161717
+    },
+    {
+      "path": "shots/v4-folder-defeat-844x390.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 371964
+    },
+    {
+      "path": "shots/v4-folder-menu-667x375.png",
+      "width": 667,
+      "height": 375,
+      "bytes": 387248
+    },
+    {
+      "path": "shots/v4-folder-select-667x375.png",
+      "width": 667,
+      "height": 375,
+      "bytes": 324844
+    },
+    {
+      "path": "shots/v4-folder-tutorial-667x375.png",
+      "width": 667,
+      "height": 375,
+      "bytes": 323443
+    },
+    {
+      "path": "shots/v4-folder-battle-667x375.png",
+      "width": 667,
+      "height": 375,
+      "bytes": 327424
+    },
+    {
+      "path": "shots/v4-folder-settings-667x375.png",
+      "width": 667,
+      "height": 375,
+      "bytes": 36669
+    },
+    {
+      "path": "shots/v4-folder-glossary-667x375.png",
+      "width": 667,
+      "height": 375,
+      "bytes": 84237
+    },
+    {
+      "path": "shots/v4-folder-glossary-burn-667x375.png",
+      "width": 667,
+      "height": 375,
+      "bytes": 72917
+    },
+    {
+      "path": "shots/v4-folder-reward-667x375.png",
+      "width": 667,
+      "height": 375,
+      "bytes": 310451
+    },
+    {
+      "path": "shots/v4-folder-event-667x375.png",
+      "width": 667,
+      "height": 375,
+      "bytes": 268358
+    },
+    {
+      "path": "shots/v4-folder-shop-667x375.png",
+      "width": 667,
+      "height": 375,
+      "bytes": 275734
+    },
+    {
+      "path": "shots/v4-folder-temper-667x375.png",
+      "width": 667,
+      "height": 375,
+      "bytes": 88281
+    },
+    {
+      "path": "shots/v4-folder-elite-667x375.png",
+      "width": 667,
+      "height": 375,
+      "bytes": 328233
+    },
+    {
+      "path": "shots/v4-folder-boss-act1-667x375.png",
+      "width": 667,
+      "height": 375,
+      "bytes": 323566
+    },
+    {
+      "path": "shots/v4-folder-boss-act2-667x375.png",
+      "width": 667,
+      "height": 375,
+      "bytes": 342205
+    },
+    {
+      "path": "shots/v4-folder-boss-phase2-667x375.png",
+      "width": 667,
+      "height": 375,
+      "bytes": 344772
+    },
+    {
+      "path": "shots/v4-folder-effects-667x375.png",
+      "width": 667,
+      "height": 375,
+      "bytes": 352943
+    },
+    {
+      "path": "shots/v4-folder-rotate-667x375.png",
+      "width": 390,
+      "height": 844,
+      "bytes": 161717
+    },
+    {
+      "path": "shots/v4-folder-defeat-667x375.png",
+      "width": 667,
+      "height": 375,
+      "bytes": 293561
+    },
+    {
+      "path": "shots/v4-folder-victory.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 367915
+    },
+    {
+      "path": "shots/v4-single-menu-desktop.png",
+      "width": 1440,
+      "height": 900,
+      "bytes": 1730950
+    },
+    {
+      "path": "shots/v4-single-select-desktop.png",
+      "width": 1440,
+      "height": 900,
+      "bytes": 1459075
+    },
+    {
+      "path": "shots/v4-single-tutorial-desktop.png",
+      "width": 1440,
+      "height": 900,
+      "bytes": 1600711
+    },
+    {
+      "path": "shots/v4-single-battle-desktop.png",
+      "width": 1440,
+      "height": 900,
+      "bytes": 1558672
+    },
+    {
+      "path": "shots/v4-single-settings-desktop.png",
+      "width": 1440,
+      "height": 900,
+      "bytes": 165884
+    },
+    {
+      "path": "shots/v4-single-glossary-desktop.png",
+      "width": 1440,
+      "height": 900,
+      "bytes": 310492
+    },
+    {
+      "path": "shots/v4-single-glossary-burn-desktop.png",
+      "width": 1440,
+      "height": 900,
+      "bytes": 223365
+    },
+    {
+      "path": "shots/v4-single-reward-desktop.png",
+      "width": 1440,
+      "height": 900,
+      "bytes": 1301187
+    },
+    {
+      "path": "shots/v4-single-event-desktop.png",
+      "width": 1440,
+      "height": 900,
+      "bytes": 1240221
+    },
+    {
+      "path": "shots/v4-single-shop-desktop.png",
+      "width": 1440,
+      "height": 900,
+      "bytes": 1272654
+    },
+    {
+      "path": "shots/v4-single-temper-desktop.png",
+      "width": 1440,
+      "height": 900,
+      "bytes": 267286
+    },
+    {
+      "path": "shots/v4-single-elite-desktop.png",
+      "width": 1440,
+      "height": 900,
+      "bytes": 1612147
+    },
+    {
+      "path": "shots/v4-single-boss-act1-desktop.png",
+      "width": 1440,
+      "height": 900,
+      "bytes": 1597816
+    },
+    {
+      "path": "shots/v4-single-boss-act2-desktop.png",
+      "width": 1440,
+      "height": 900,
+      "bytes": 1678722
+    },
+    {
+      "path": "shots/v4-single-boss-phase2-desktop.png",
+      "width": 1440,
+      "height": 900,
+      "bytes": 1683348
+    },
+    {
+      "path": "shots/v4-single-effects-desktop.png",
+      "width": 1440,
+      "height": 900,
+      "bytes": 1656684
+    },
+    {
+      "path": "shots/v4-single-rotate-desktop.png",
+      "width": 390,
+      "height": 844,
+      "bytes": 161717
+    },
+    {
+      "path": "shots/v4-single-defeat-desktop.png",
+      "width": 1440,
+      "height": 900,
+      "bytes": 1334396
+    },
+    {
+      "path": "shots/v4-single-menu-844x390.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 496920
+    },
+    {
+      "path": "shots/v4-single-select-844x390.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 419053
+    },
+    {
+      "path": "shots/v4-single-tutorial-844x390.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 439927
+    },
+    {
+      "path": "shots/v4-single-battle-844x390.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 429323
+    },
+    {
+      "path": "shots/v4-single-settings-844x390.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 41890
+    },
+    {
+      "path": "shots/v4-single-glossary-844x390.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 90996
+    },
+    {
+      "path": "shots/v4-single-glossary-burn-844x390.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 83985
+    },
+    {
+      "path": "shots/v4-single-reward-844x390.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 373204
+    },
+    {
+      "path": "shots/v4-single-event-844x390.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 338799
+    },
+    {
+      "path": "shots/v4-single-shop-844x390.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 354487
+    },
+    {
+      "path": "shots/v4-single-temper-844x390.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 82720
+    },
+    {
+      "path": "shots/v4-single-elite-844x390.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 443268
+    },
+    {
+      "path": "shots/v4-single-boss-act1-844x390.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 441318
+    },
+    {
+      "path": "shots/v4-single-boss-act2-844x390.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 465670
+    },
+    {
+      "path": "shots/v4-single-boss-phase2-844x390.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 468551
+    },
+    {
+      "path": "shots/v4-single-effects-844x390.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 476565
+    },
+    {
+      "path": "shots/v4-single-rotate-844x390.png",
+      "width": 390,
+      "height": 844,
+      "bytes": 161717
+    },
+    {
+      "path": "shots/v4-single-defeat-844x390.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 371964
+    },
+    {
+      "path": "shots/v4-single-menu-667x375.png",
+      "width": 667,
+      "height": 375,
+      "bytes": 387248
+    },
+    {
+      "path": "shots/v4-single-select-667x375.png",
+      "width": 667,
+      "height": 375,
+      "bytes": 324844
+    },
+    {
+      "path": "shots/v4-single-tutorial-667x375.png",
+      "width": 667,
+      "height": 375,
+      "bytes": 323443
+    },
+    {
+      "path": "shots/v4-single-battle-667x375.png",
+      "width": 667,
+      "height": 375,
+      "bytes": 325636
+    },
+    {
+      "path": "shots/v4-single-settings-667x375.png",
+      "width": 667,
+      "height": 375,
+      "bytes": 36669
+    },
+    {
+      "path": "shots/v4-single-glossary-667x375.png",
+      "width": 667,
+      "height": 375,
+      "bytes": 84237
+    },
+    {
+      "path": "shots/v4-single-glossary-burn-667x375.png",
+      "width": 667,
+      "height": 375,
+      "bytes": 72917
+    },
+    {
+      "path": "shots/v4-single-reward-667x375.png",
+      "width": 667,
+      "height": 375,
+      "bytes": 310372
+    },
+    {
+      "path": "shots/v4-single-event-667x375.png",
+      "width": 667,
+      "height": 375,
+      "bytes": 268358
+    },
+    {
+      "path": "shots/v4-single-shop-667x375.png",
+      "width": 667,
+      "height": 375,
+      "bytes": 275734
+    },
+    {
+      "path": "shots/v4-single-temper-667x375.png",
+      "width": 667,
+      "height": 375,
+      "bytes": 88281
+    },
+    {
+      "path": "shots/v4-single-elite-667x375.png",
+      "width": 667,
+      "height": 375,
+      "bytes": 328233
+    },
+    {
+      "path": "shots/v4-single-boss-act1-667x375.png",
+      "width": 667,
+      "height": 375,
+      "bytes": 323566
+    },
+    {
+      "path": "shots/v4-single-boss-act2-667x375.png",
+      "width": 667,
+      "height": 375,
+      "bytes": 342205
+    },
+    {
+      "path": "shots/v4-single-boss-phase2-667x375.png",
+      "width": 667,
+      "height": 375,
+      "bytes": 344772
+    },
+    {
+      "path": "shots/v4-single-effects-667x375.png",
+      "width": 667,
+      "height": 375,
+      "bytes": 352918
+    },
+    {
+      "path": "shots/v4-single-rotate-667x375.png",
+      "width": 390,
+      "height": 844,
+      "bytes": 161717
+    },
+    {
+      "path": "shots/v4-single-defeat-667x375.png",
+      "width": 667,
+      "height": 375,
+      "bytes": 293561
+    },
+    {
+      "path": "shots/v4-single-victory.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 367915
+    }
+  ],
+  "reviewSheets": [
+    "shots/v4-folder-review.jpg",
+    "shots/v4-single-review.jpg",
+    "shots/v4-effects-rotation-review.jpg",
+    "shots/v4-v3-comparison.jpg"
+  ]
+}
