@@ -1,0 +1,1218 @@
+{
+  "version": "7.0.0",
+  "inheritedSuite": "tests/v6-acceptance.cjs",
+  "target": "dist/ember-spire-single.html",
+  "viewports": [
+    {
+      "name": "desktop",
+      "initial": {
+        "seed": 123321,
+        "width": 1440,
+        "height": 900,
+        "docWidth": 1440,
+        "images": [
+          {
+            "ok": true,
+            "width": 300,
+            "height": 131
+          },
+          {
+            "ok": true,
+            "width": 300,
+            "height": 131
+          },
+          {
+            "ok": true,
+            "width": 300,
+            "height": 131
+          },
+          {
+            "ok": true,
+            "width": 416,
+            "height": 832
+          },
+          {
+            "ok": true,
+            "width": 416,
+            "height": 832
+          },
+          {
+            "ok": true,
+            "width": 229,
+            "height": 150
+          },
+          {
+            "ok": true,
+            "width": 384,
+            "height": 256
+          },
+          {
+            "ok": true,
+            "width": 384,
+            "height": 256
+          },
+          {
+            "ok": true,
+            "width": 384,
+            "height": 256
+          },
+          {
+            "ok": true,
+            "width": 384,
+            "height": 256
+          }
+        ],
+        "cards": [
+          {
+            "left": 317,
+            "top": 695,
+            "right": 461,
+            "bottom": 884,
+            "width": 144,
+            "height": 189,
+            "inside": true
+          },
+          {
+            "left": 471,
+            "top": 695,
+            "right": 615,
+            "bottom": 884,
+            "width": 144,
+            "height": 189,
+            "inside": true
+          },
+          {
+            "left": 625,
+            "top": 695,
+            "right": 769,
+            "bottom": 884,
+            "width": 144,
+            "height": 189,
+            "inside": true
+          },
+          {
+            "left": 779,
+            "top": 695,
+            "right": 923,
+            "bottom": 884,
+            "width": 144,
+            "height": 189,
+            "inside": true
+          },
+          {
+            "left": 933,
+            "top": 695,
+            "right": 1077,
+            "bottom": 884,
+            "width": 144,
+            "height": 189,
+            "inside": true
+          }
+        ],
+        "portraits": [
+          {
+            "left": 409.203125,
+            "top": 181.5,
+            "right": 619.203125,
+            "bottom": 478.5,
+            "width": 210,
+            "height": 297
+          },
+          {
+            "left": 820.796875,
+            "top": 181.5,
+            "right": 1030.796875,
+            "bottom": 478.5,
+            "width": 210,
+            "height": 297
+          }
+        ],
+        "actions": [
+          {
+            "left": 1278,
+            "top": 694.5,
+            "right": 1414,
+            "bottom": 726.5,
+            "width": 136,
+            "height": 32
+          },
+          {
+            "left": 1278,
+            "top": 732.5,
+            "right": 1414,
+            "bottom": 764.5,
+            "width": 136,
+            "height": 32
+          },
+          {
+            "left": 1278,
+            "top": 770.5,
+            "right": 1414,
+            "bottom": 802.5,
+            "width": 136,
+            "height": 32
+          },
+          {
+            "left": 1278,
+            "top": 808.5,
+            "right": 1414,
+            "bottom": 840.5,
+            "width": 136,
+            "height": 32
+          },
+          {
+            "left": 1278,
+            "top": 850.5,
+            "right": 1414,
+            "bottom": 882.5,
+            "width": 136,
+            "height": 32
+          }
+        ]
+      },
+      "metrics": {
+        "encounter": 6,
+        "draw": 48,
+        "cardPlay": 3,
+        "damage": 8,
+        "block": 4,
+        "burnCard": 1,
+        "ember": 1,
+        "discardCards": 2,
+        "blockBreak": 2,
+        "discard": 2,
+        "poison": 3,
+        "reward": 1,
+        "death": 2,
+        "phase": 1,
+        "burn": 3,
+        "status": 1,
+        "heal": 1,
+        "ultimate": 1
+      },
+      "performance": null,
+      "sfx": [
+        "uiClick",
+        "cardDraw",
+        "card",
+        "slash",
+        "hit",
+        "block",
+        "burn",
+        "fire",
+        "turn",
+        "poison",
+        "reward",
+        "upgrade",
+        "ultimate",
+        "heal",
+        "defeat"
+      ],
+      "portraits": [
+        {
+          "id": "warden",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "id": "herbalist",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "id": "lamplighter",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "id": "moth",
+          "width": 416,
+          "height": 624
+        },
+        {
+          "id": "sentry",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "id": "scribe",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "id": "wolf",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "id": "bellkeeper",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "id": "kiln",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "id": "candle",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "id": "bandit",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "id": "archivist",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "id": "bat",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "id": "rust",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "id": "bride",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "id": "widow",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "id": "assassin",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "id": "censer",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "id": "porcelain",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "id": "ferryman",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "id": "puppet",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "id": "captain",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "id": "paper",
+          "width": 416,
+          "height": 277
+        },
+        {
+          "id": "executioner",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "id": "thornqueen",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "id": "serpent",
+          "width": 416,
+          "height": 624
+        },
+        {
+          "id": "empress",
+          "width": 416,
+          "height": 624
+        },
+        {
+          "id": "wisp",
+          "width": 416,
+          "height": 832
+        }
+      ],
+      "cleanup": {
+        "transients": 0,
+        "particleLayers": 1
+      },
+      "tutorial": "six steps by actual clicks",
+      "rotation": "portrait inert + keyboard/action guard; landscape restored"
+    },
+    {
+      "name": "844x390",
+      "initial": {
+        "seed": 123321,
+        "width": 844,
+        "height": 390,
+        "docWidth": 844,
+        "images": [
+          {
+            "ok": true,
+            "width": 300,
+            "height": 131
+          },
+          {
+            "ok": true,
+            "width": 300,
+            "height": 131
+          },
+          {
+            "ok": true,
+            "width": 300,
+            "height": 131
+          },
+          {
+            "ok": true,
+            "width": 416,
+            "height": 832
+          },
+          {
+            "ok": true,
+            "width": 416,
+            "height": 832
+          },
+          {
+            "ok": true,
+            "width": 229,
+            "height": 150
+          },
+          {
+            "ok": true,
+            "width": 384,
+            "height": 256
+          },
+          {
+            "ok": true,
+            "width": 384,
+            "height": 256
+          },
+          {
+            "ok": true,
+            "width": 384,
+            "height": 256
+          },
+          {
+            "ok": true,
+            "width": 384,
+            "height": 256
+          }
+        ],
+        "cards": [
+          {
+            "left": 135,
+            "top": 261,
+            "right": 231,
+            "bottom": 380,
+            "width": 96,
+            "height": 119,
+            "inside": true
+          },
+          {
+            "left": 238,
+            "top": 261,
+            "right": 334,
+            "bottom": 380,
+            "width": 96,
+            "height": 119,
+            "inside": true
+          },
+          {
+            "left": 341,
+            "top": 261,
+            "right": 437,
+            "bottom": 380,
+            "width": 96,
+            "height": 119,
+            "inside": true
+          },
+          {
+            "left": 444,
+            "top": 261,
+            "right": 540,
+            "bottom": 380,
+            "width": 96,
+            "height": 119,
+            "inside": true
+          },
+          {
+            "left": 547,
+            "top": 261,
+            "right": 643,
+            "bottom": 380,
+            "width": 96,
+            "height": 119,
+            "inside": true
+          }
+        ],
+        "portraits": [
+          {
+            "left": 236.51443481445312,
+            "top": 67.11621856689453,
+            "right": 381.5382995605469,
+            "bottom": 191.94082641601562,
+            "width": 145.02386474609375,
+            "height": 124.8246078491211
+          },
+          {
+            "left": 457.4673767089844,
+            "top": 67.10254669189453,
+            "right": 607.494873046875,
+            "bottom": 191.93243408203125,
+            "width": 150.02749633789062,
+            "height": 124.82988739013672
+          }
+        ],
+        "actions": [
+          {
+            "left": 722,
+            "top": 266.5,
+            "right": 834,
+            "bottom": 292.5,
+            "width": 112,
+            "height": 26
+          },
+          {
+            "left": 722,
+            "top": 295.5,
+            "right": 834,
+            "bottom": 321.5,
+            "width": 112,
+            "height": 26
+          },
+          {
+            "left": 722,
+            "top": 324.5,
+            "right": 776.5,
+            "bottom": 350.5,
+            "width": 54.5,
+            "height": 26
+          },
+          {
+            "left": 779.5,
+            "top": 324.5,
+            "right": 834,
+            "bottom": 350.5,
+            "width": 54.5,
+            "height": 26
+          },
+          {
+            "left": 722,
+            "top": 353.5,
+            "right": 834,
+            "bottom": 379.5,
+            "width": 112,
+            "height": 26
+          }
+        ]
+      },
+      "metrics": {
+        "encounter": 6,
+        "draw": 48,
+        "cardPlay": 3,
+        "damage": 8,
+        "block": 4,
+        "burnCard": 1,
+        "ember": 1,
+        "discardCards": 2,
+        "blockBreak": 2,
+        "discard": 2,
+        "poison": 3,
+        "reward": 1,
+        "death": 2,
+        "phase": 1,
+        "burn": 3,
+        "status": 1,
+        "heal": 1,
+        "ultimate": 1
+      },
+      "performance": null,
+      "sfx": [
+        "uiClick",
+        "cardDraw",
+        "card",
+        "slash",
+        "hit",
+        "block",
+        "burn",
+        "fire",
+        "turn",
+        "poison",
+        "reward",
+        "upgrade",
+        "ultimate",
+        "heal",
+        "defeat"
+      ],
+      "portraits": [
+        {
+          "id": "warden",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "id": "herbalist",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "id": "lamplighter",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "id": "moth",
+          "width": 416,
+          "height": 624
+        },
+        {
+          "id": "sentry",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "id": "scribe",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "id": "wolf",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "id": "bellkeeper",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "id": "kiln",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "id": "candle",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "id": "bandit",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "id": "archivist",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "id": "bat",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "id": "rust",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "id": "bride",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "id": "widow",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "id": "assassin",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "id": "censer",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "id": "porcelain",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "id": "ferryman",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "id": "puppet",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "id": "captain",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "id": "paper",
+          "width": 416,
+          "height": 277
+        },
+        {
+          "id": "executioner",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "id": "thornqueen",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "id": "serpent",
+          "width": 416,
+          "height": 624
+        },
+        {
+          "id": "empress",
+          "width": 416,
+          "height": 624
+        },
+        {
+          "id": "wisp",
+          "width": 416,
+          "height": 832
+        }
+      ],
+      "cleanup": {
+        "transients": 0,
+        "particleLayers": 1
+      },
+      "tutorial": "six steps by actual clicks",
+      "rotation": "portrait inert + keyboard/action guard; landscape restored"
+    },
+    {
+      "name": "667x375",
+      "initial": {
+        "seed": 123321,
+        "width": 667,
+        "height": 375,
+        "docWidth": 667,
+        "images": [
+          {
+            "ok": true,
+            "width": 300,
+            "height": 131
+          },
+          {
+            "ok": true,
+            "width": 300,
+            "height": 131
+          },
+          {
+            "ok": true,
+            "width": 300,
+            "height": 131
+          },
+          {
+            "ok": true,
+            "width": 416,
+            "height": 832
+          },
+          {
+            "ok": true,
+            "width": 416,
+            "height": 832
+          },
+          {
+            "ok": true,
+            "width": 229,
+            "height": 150
+          },
+          {
+            "ok": true,
+            "width": 384,
+            "height": 256
+          },
+          {
+            "ok": true,
+            "width": 384,
+            "height": 256
+          },
+          {
+            "ok": true,
+            "width": 384,
+            "height": 256
+          },
+          {
+            "ok": true,
+            "width": 384,
+            "height": 256
+          }
+        ],
+        "cards": [
+          {
+            "left": 54,
+            "top": 246,
+            "right": 140,
+            "bottom": 365,
+            "width": 86,
+            "height": 119,
+            "inside": true
+          },
+          {
+            "left": 147,
+            "top": 246,
+            "right": 233,
+            "bottom": 365,
+            "width": 86,
+            "height": 119,
+            "inside": true
+          },
+          {
+            "left": 240,
+            "top": 246,
+            "right": 326,
+            "bottom": 365,
+            "width": 86,
+            "height": 119,
+            "inside": true
+          },
+          {
+            "left": 333,
+            "top": 246,
+            "right": 419,
+            "bottom": 365,
+            "width": 86,
+            "height": 119,
+            "inside": true
+          },
+          {
+            "left": 426,
+            "top": 246,
+            "right": 512,
+            "bottom": 365,
+            "width": 86,
+            "height": 119,
+            "inside": true
+          }
+        ],
+        "portraits": [
+          {
+            "left": 175.15582275390625,
+            "top": 56.96806716918945,
+            "right": 307.16436767578125,
+            "bottom": 176.97748184204102,
+            "width": 132.008544921875,
+            "height": 120.00941467285156
+          },
+          {
+            "left": 353.84326171875,
+            "top": 56.96303176879883,
+            "right": 491.85308837890625,
+            "bottom": 176.97433853149414,
+            "width": 138.00982666015625,
+            "height": 120.01130676269531
+          }
+        ],
+        "actions": [
+          {
+            "left": 565,
+            "top": 249.703125,
+            "right": 660,
+            "bottom": 275.703125,
+            "width": 95,
+            "height": 26
+          },
+          {
+            "left": 565,
+            "top": 278.703125,
+            "right": 660,
+            "bottom": 304.703125,
+            "width": 95,
+            "height": 26
+          },
+          {
+            "left": 565,
+            "top": 307.703125,
+            "right": 611,
+            "bottom": 337.296875,
+            "width": 46,
+            "height": 29.59375
+          },
+          {
+            "left": 614,
+            "top": 307.703125,
+            "right": 660,
+            "bottom": 337.296875,
+            "width": 46,
+            "height": 29.59375
+          },
+          {
+            "left": 565,
+            "top": 340.296875,
+            "right": 660,
+            "bottom": 366.296875,
+            "width": 95,
+            "height": 26
+          }
+        ]
+      },
+      "metrics": {
+        "encounter": 6,
+        "draw": 48,
+        "cardPlay": 3,
+        "damage": 8,
+        "block": 4,
+        "burnCard": 1,
+        "ember": 1,
+        "discardCards": 2,
+        "blockBreak": 2,
+        "discard": 2,
+        "poison": 3,
+        "reward": 1,
+        "death": 2,
+        "phase": 1,
+        "burn": 3,
+        "status": 1,
+        "heal": 1,
+        "ultimate": 1
+      },
+      "performance": null,
+      "sfx": [
+        "uiClick",
+        "cardDraw",
+        "card",
+        "slash",
+        "hit",
+        "block",
+        "burn",
+        "fire",
+        "turn",
+        "poison",
+        "reward",
+        "upgrade",
+        "ultimate",
+        "heal",
+        "defeat"
+      ],
+      "portraits": [
+        {
+          "id": "warden",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "id": "herbalist",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "id": "lamplighter",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "id": "moth",
+          "width": 416,
+          "height": 624
+        },
+        {
+          "id": "sentry",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "id": "scribe",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "id": "wolf",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "id": "bellkeeper",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "id": "kiln",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "id": "candle",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "id": "bandit",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "id": "archivist",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "id": "bat",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "id": "rust",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "id": "bride",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "id": "widow",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "id": "assassin",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "id": "censer",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "id": "porcelain",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "id": "ferryman",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "id": "puppet",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "id": "captain",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "id": "paper",
+          "width": 416,
+          "height": 277
+        },
+        {
+          "id": "executioner",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "id": "thornqueen",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "id": "serpent",
+          "width": 416,
+          "height": 624
+        },
+        {
+          "id": "empress",
+          "width": 416,
+          "height": 624
+        },
+        {
+          "id": "wisp",
+          "width": 416,
+          "height": 832
+        }
+      ],
+      "cleanup": {
+        "transients": 0,
+        "particleLayers": 1
+      },
+      "tutorial": "six steps by actual clicks",
+      "rotation": "portrait inert + keyboard/action guard; landscape restored"
+    }
+  ],
+  "saves": [
+    {
+      "name": "v5-map",
+      "seed": 778899,
+      "phase": "map",
+      "pass": true
+    },
+    {
+      "name": "v5-battle",
+      "seed": 778899,
+      "phase": "battle",
+      "pass": true
+    },
+    {
+      "name": "v1-battle",
+      "seed": 778899,
+      "phase": "battle",
+      "pass": true
+    },
+    {
+      "name": "v2-map",
+      "seed": 778899,
+      "phase": "map",
+      "pass": true
+    },
+    {
+      "bad": "{",
+      "pass": true
+    },
+    {
+      "bad": "null",
+      "pass": true
+    },
+    {
+      "bad": "[]",
+      "pass": true
+    },
+    {
+      "bad": "{\"version\":2,\"char\":\"warden\"}",
+      "pass": true
+    },
+    {
+      "bad": "{\"version\":2,\"char\":\"warden\",\"seed\":778899,\"rng\":2839019551,",
+      "pass": true
+    }
+  ],
+  "flows": [
+    {
+      "phase": "won",
+      "act": 2,
+      "steps": 330,
+      "bosses": [
+        {
+          "act": 1,
+          "id": "kiln"
+        },
+        {
+          "act": 2,
+          "id": "empress"
+        }
+      ],
+      "seed": 487485
+    },
+    {
+      "secondCharacter": "unlock/start/reload passed",
+      "victoryFxSfx": true
+    }
+  ],
+  "screenshots": [
+    "shots/v7-single-menu-desktop.png",
+    "shots/v7-single-achievements-desktop.png",
+    "shots/v7-single-history-desktop.png",
+    "shots/v7-single-select-desktop.png",
+    "shots/v7-single-select-lamplighter-desktop.png",
+    "shots/v7-single-tutorial-desktop.png",
+    "shots/v7-single-battle-desktop.png",
+    "shots/v7-single-settings-desktop.png",
+    "shots/v7-single-glossary-desktop.png",
+    "shots/v7-single-glossary-burn-desktop.png",
+    "shots/v7-single-reward-desktop.png",
+    "shots/v7-single-event-desktop.png",
+    "shots/v7-single-shop-desktop.png",
+    "shots/v7-single-temper-desktop.png",
+    "shots/v7-single-new-enemy-bat-desktop.png",
+    "shots/v7-single-elite-desktop.png",
+    "shots/v7-single-boss-act1-desktop.png",
+    "shots/v7-single-boss-act2-desktop.png",
+    "shots/v7-single-boss-phase2-desktop.png",
+    "shots/v7-single-effects-desktop.png",
+    "shots/v7-single-rotate-desktop.png",
+    "shots/v7-single-defeat-desktop.png",
+    "shots/v7-single-menu-844x390.png",
+    "shots/v7-single-achievements-844x390.png",
+    "shots/v7-single-history-844x390.png",
+    "shots/v7-single-select-844x390.png",
+    "shots/v7-single-select-lamplighter-844x390.png",
+    "shots/v7-single-tutorial-844x390.png",
+    "shots/v7-single-battle-844x390.png",
+    "shots/v7-single-settings-844x390.png",
+    "shots/v7-single-glossary-844x390.png",
+    "shots/v7-single-glossary-burn-844x390.png",
+    "shots/v7-single-reward-844x390.png",
+    "shots/v7-single-event-844x390.png",
+    "shots/v7-single-shop-844x390.png",
+    "shots/v7-single-temper-844x390.png",
+    "shots/v7-single-new-enemy-bat-844x390.png",
+    "shots/v7-single-elite-844x390.png",
+    "shots/v7-single-boss-act1-844x390.png",
+    "shots/v7-single-boss-act2-844x390.png",
+    "shots/v7-single-boss-phase2-844x390.png",
+    "shots/v7-single-effects-844x390.png",
+    "shots/v7-single-fx-large-hit-844x390.png",
+    "shots/v7-single-fx-card-burn-844x390.png",
+    "shots/v7-single-fx-boss-entry-844x390.png",
+    "shots/v7-single-rotate-844x390.png",
+    "shots/v7-single-defeat-844x390.png",
+    "shots/v7-single-menu-667x375.png",
+    "shots/v7-single-achievements-667x375.png",
+    "shots/v7-single-history-667x375.png",
+    "shots/v7-single-select-667x375.png",
+    "shots/v7-single-select-lamplighter-667x375.png",
+    "shots/v7-single-tutorial-667x375.png",
+    "shots/v7-single-battle-667x375.png",
+    "shots/v7-single-settings-667x375.png",
+    "shots/v7-single-glossary-667x375.png",
+    "shots/v7-single-glossary-burn-667x375.png",
+    "shots/v7-single-reward-667x375.png",
+    "shots/v7-single-event-667x375.png",
+    "shots/v7-single-shop-667x375.png",
+    "shots/v7-single-temper-667x375.png",
+    "shots/v7-single-new-enemy-bat-667x375.png",
+    "shots/v7-single-elite-667x375.png",
+    "shots/v7-single-boss-act1-667x375.png",
+    "shots/v7-single-boss-act2-667x375.png",
+    "shots/v7-single-boss-phase2-667x375.png",
+    "shots/v7-single-effects-667x375.png",
+    "shots/v7-single-fx-large-hit-667x375.png",
+    "shots/v7-single-fx-card-burn-667x375.png",
+    "shots/v7-single-fx-boss-entry-667x375.png",
+    "shots/v7-single-rotate-667x375.png",
+    "shots/v7-single-defeat-667x375.png",
+    "shots/v7-single-victory.png"
+  ],
+  "errors": [],
+  "external": [],
+  "internalBlobAborts": [],
+  "failed": [],
+  "pass": false,
+  "failure": "Error: v6 systems hook ultimateBanner\n    at assert (/home/hatch/workspace/goals/goal/files/roguelike/tests/v6-acceptance.cjs:5:34)\n    at main (/home/hatch/workspace/goals/goal/files/roguelike/tests/v6-acceptance.cjs:98:259)\n    at async /home/hatch/workspace/goals/goal/files/roguelike/tests/v6-acceptance.cjs:105:16"
+}

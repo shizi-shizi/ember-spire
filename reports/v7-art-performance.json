@@ -1,0 +1,116 @@
+{
+  "method": "Sequential v6/v7 headless Chromium, normal motion, same five-card fixture, 3 x 1500ms RAF samples after warmup; shared VM proxy, no physical phone data",
+  "cases": [
+    {
+      "edition": "v6",
+      "width": 844,
+      "height": 390,
+      "samples": [
+        {
+          "fps": 16,
+          "maxFrameMs": 183.3,
+          "over33": 15
+        },
+        {
+          "fps": 16,
+          "maxFrameMs": 133.3,
+          "over33": 15
+        },
+        {
+          "fps": 26.4,
+          "maxFrameMs": 100,
+          "over33": 15
+        }
+      ],
+      "medianFps": 16
+    },
+    {
+      "edition": "v6",
+      "width": 667,
+      "height": 375,
+      "samples": [
+        {
+          "fps": 27.3,
+          "maxFrameMs": 100,
+          "over33": 18
+        },
+        {
+          "fps": 24.4,
+          "maxFrameMs": 100,
+          "over33": 15
+        },
+        {
+          "fps": 35.3,
+          "maxFrameMs": 83.3,
+          "over33": 11
+        }
+      ],
+      "medianFps": 27.3
+    },
+    {
+      "edition": "v7",
+      "width": 844,
+      "height": 390,
+      "samples": [
+        {
+          "fps": 26.7,
+          "maxFrameMs": 100,
+          "over33": 16
+        },
+        {
+          "fps": 27.7,
+          "maxFrameMs": 83.3,
+          "over33": 15
+        },
+        {
+          "fps": 22.7,
+          "maxFrameMs": 166.6,
+          "over33": 14
+        }
+      ],
+      "medianFps": 26.7
+    },
+    {
+      "edition": "v7",
+      "width": 667,
+      "height": 375,
+      "samples": [
+        {
+          "fps": 12,
+          "maxFrameMs": 183.3,
+          "over33": 14
+        },
+        {
+          "fps": 13.3,
+          "maxFrameMs": 166.6,
+          "over33": 16
+        },
+        {
+          "fps": 16.7,
+          "maxFrameMs": 116.7,
+          "over33": 15
+        }
+      ],
+      "medianFps": 13.3
+    }
+  ],
+  "errors": [],
+  "external": [],
+  "comparison": [
+    {
+      "width": 844,
+      "beforeMedianFps": 16,
+      "afterMedianFps": 26.7,
+      "ratio": 1.669,
+      "target60Reached": false
+    },
+    {
+      "width": 667,
+      "beforeMedianFps": 27.3,
+      "afterMedianFps": 13.3,
+      "ratio": 0.487,
+      "target60Reached": false
+    }
+  ],
+  "noRuntimeErrors": true
+}

@@ -1,0 +1,1322 @@
+{
+  "method": "v6 immutable checkpoint vs v7 folder, deterministic random=0.5, one browser page at a time, actual battle FX API trigger with local timer/WAAPI seek to slash125/burn190/ultimate250/death240ms. Existing infinite decorations frozen at time0 and ambient canvas hidden in BOTH to isolate transient geometry, color and timing. Governor hidden flag freezes tier during screenshot. Economy explicitly selected with same governor before freezing. Screenshot tests separate from FPS measurement. Pixel screenshots are compared; full-tier MAE<=0.1 is treated as visually equivalent, with identical FX node/metric contracts.",
+  "cases": [
+    {
+      "edition": "v6",
+      "viewport": "844x390",
+      "kind": "battle",
+      "screenshot": "shots/v7-perf/fx/v6-844x390-battle.png",
+      "fx": null,
+      "quality": null
+    },
+    {
+      "edition": "v6",
+      "viewport": "844x390",
+      "kind": "slash",
+      "screenshot": "shots/v7-perf/fx/v6-844x390-slash.png",
+      "fx": {
+        "kind": "slash",
+        "time": 125,
+        "nodes": [
+          "number-ring",
+          "slash",
+          "impact-core",
+          "shockwave",
+          "white-flash",
+          "lantern-pulse"
+        ],
+        "metrics": {
+          "encounter": 1,
+          "draw": 12,
+          "damage": 1
+        }
+      },
+      "quality": null
+    },
+    {
+      "edition": "v6",
+      "viewport": "844x390",
+      "kind": "burn",
+      "screenshot": "shots/v7-perf/fx/v6-844x390-burn.png",
+      "fx": {
+        "kind": "burn",
+        "time": 190,
+        "nodes": [
+          "number-ring",
+          "slash",
+          "impact-core",
+          "shockwave",
+          "white-flash",
+          "lantern-pulse",
+          "fire",
+          "burn-ring",
+          "lantern-pulse"
+        ],
+        "metrics": {
+          "encounter": 1,
+          "draw": 18,
+          "damage": 1,
+          "burn": 1
+        }
+      },
+      "quality": null
+    },
+    {
+      "edition": "v6",
+      "viewport": "844x390",
+      "kind": "ultimate",
+      "screenshot": "shots/v7-perf/fx/v6-844x390-ultimate.png",
+      "fx": {
+        "kind": "ultimate",
+        "time": 250,
+        "nodes": [
+          "number-ring",
+          "slash",
+          "impact-core",
+          "shockwave",
+          "white-flash",
+          "lantern-pulse",
+          "fire",
+          "burn-ring",
+          "lantern-pulse",
+          "ultimate",
+          "nova",
+          "lantern-pulse",
+          "fire",
+          "burn-ring",
+          "lantern-pulse",
+          "status",
+          "fire",
+          "burn-ring",
+          "lantern-pulse",
+          "status",
+          "shield"
+        ],
+        "metrics": {
+          "encounter": 1,
+          "draw": 24,
+          "damage": 1,
+          "burn": 3,
+          "ultimate": 1,
+          "status": 2,
+          "block": 1
+        }
+      },
+      "quality": null
+    },
+    {
+      "edition": "v6",
+      "viewport": "844x390",
+      "kind": "death",
+      "screenshot": "shots/v7-perf/fx/v6-844x390-death.png",
+      "fx": {
+        "kind": "death",
+        "time": 240,
+        "nodes": [
+          "impact-core",
+          "shockwave",
+          "white-flash",
+          "lantern-pulse",
+          "fire",
+          "burn-ring",
+          "lantern-pulse",
+          "ultimate",
+          "nova",
+          "lantern-pulse",
+          "fire",
+          "burn-ring",
+          "lantern-pulse",
+          "status",
+          "fire",
+          "burn-ring",
+          "lantern-pulse",
+          "status",
+          "shield",
+          "slash",
+          "dissolve-silhouette",
+          "dissolve",
+          "shockwave",
+          "lantern-pulse",
+          "kill-wave"
+        ],
+        "metrics": {
+          "encounter": 1,
+          "draw": 30,
+          "damage": 2,
+          "burn": 3,
+          "ultimate": 1,
+          "status": 2,
+          "block": 1,
+          "blockBreak": 1,
+          "death": 1
+        }
+      },
+      "quality": null
+    },
+    {
+      "edition": "v7-full",
+      "viewport": "844x390",
+      "kind": "battle",
+      "screenshot": "shots/v7-perf/fx/v7-full-844x390-battle.png",
+      "fx": null,
+      "quality": {
+        "tier": "full",
+        "ambientFps": 60,
+        "particleScale": 1,
+        "reason": "initial",
+        "ambientTarget": 18,
+        "ambientParticles": 18
+      }
+    },
+    {
+      "edition": "v7-full",
+      "viewport": "844x390",
+      "kind": "slash",
+      "screenshot": "shots/v7-perf/fx/v7-full-844x390-slash.png",
+      "fx": {
+        "kind": "slash",
+        "time": 125,
+        "nodes": [
+          "number-ring",
+          "slash",
+          "impact-core",
+          "shockwave",
+          "white-flash",
+          "lantern-pulse"
+        ],
+        "metrics": {
+          "encounter": 1,
+          "draw": 12,
+          "damage": 1
+        }
+      },
+      "quality": {
+        "tier": "full",
+        "ambientFps": 60,
+        "particleScale": 1,
+        "reason": "initial",
+        "ambientTarget": 18,
+        "ambientParticles": 18
+      }
+    },
+    {
+      "edition": "v7-full",
+      "viewport": "844x390",
+      "kind": "burn",
+      "screenshot": "shots/v7-perf/fx/v7-full-844x390-burn.png",
+      "fx": {
+        "kind": "burn",
+        "time": 190,
+        "nodes": [
+          "number-ring",
+          "slash",
+          "impact-core",
+          "shockwave",
+          "white-flash",
+          "lantern-pulse",
+          "fire",
+          "burn-ring",
+          "lantern-pulse"
+        ],
+        "metrics": {
+          "encounter": 1,
+          "draw": 18,
+          "damage": 1,
+          "burn": 1
+        }
+      },
+      "quality": {
+        "tier": "full",
+        "ambientFps": 60,
+        "particleScale": 1,
+        "reason": "initial",
+        "ambientTarget": 18,
+        "ambientParticles": 18
+      }
+    },
+    {
+      "edition": "v7-full",
+      "viewport": "844x390",
+      "kind": "ultimate",
+      "screenshot": "shots/v7-perf/fx/v7-full-844x390-ultimate.png",
+      "fx": {
+        "kind": "ultimate",
+        "time": 250,
+        "nodes": [
+          "number-ring",
+          "slash",
+          "impact-core",
+          "shockwave",
+          "white-flash",
+          "lantern-pulse",
+          "fire",
+          "burn-ring",
+          "lantern-pulse",
+          "ultimate",
+          "nova",
+          "lantern-pulse",
+          "fire",
+          "burn-ring",
+          "lantern-pulse",
+          "status",
+          "fire",
+          "burn-ring",
+          "lantern-pulse",
+          "status",
+          "shield"
+        ],
+        "metrics": {
+          "encounter": 1,
+          "draw": 24,
+          "damage": 1,
+          "burn": 3,
+          "ultimate": 1,
+          "status": 2,
+          "block": 1
+        }
+      },
+      "quality": {
+        "tier": "full",
+        "ambientFps": 60,
+        "particleScale": 1,
+        "reason": "initial",
+        "ambientTarget": 18,
+        "ambientParticles": 18
+      }
+    },
+    {
+      "edition": "v7-full",
+      "viewport": "844x390",
+      "kind": "death",
+      "screenshot": "shots/v7-perf/fx/v7-full-844x390-death.png",
+      "fx": {
+        "kind": "death",
+        "time": 240,
+        "nodes": [
+          "impact-core",
+          "shockwave",
+          "white-flash",
+          "lantern-pulse",
+          "fire",
+          "burn-ring",
+          "lantern-pulse",
+          "ultimate",
+          "nova",
+          "lantern-pulse",
+          "fire",
+          "burn-ring",
+          "lantern-pulse",
+          "status",
+          "fire",
+          "burn-ring",
+          "lantern-pulse",
+          "status",
+          "shield",
+          "slash",
+          "dissolve-silhouette",
+          "dissolve",
+          "shockwave",
+          "lantern-pulse",
+          "kill-wave"
+        ],
+        "metrics": {
+          "encounter": 1,
+          "draw": 30,
+          "damage": 2,
+          "burn": 3,
+          "ultimate": 1,
+          "status": 2,
+          "block": 1,
+          "blockBreak": 1,
+          "death": 1
+        }
+      },
+      "quality": {
+        "tier": "full",
+        "ambientFps": 60,
+        "particleScale": 1,
+        "reason": "initial",
+        "ambientTarget": 18,
+        "ambientParticles": 18
+      }
+    },
+    {
+      "edition": "v7-economy",
+      "viewport": "844x390",
+      "kind": "battle",
+      "screenshot": "shots/v7-perf/fx/v7-economy-844x390-battle.png",
+      "fx": null,
+      "quality": {
+        "tier": "economy",
+        "ambientFps": 20,
+        "particleScale": 0.6,
+        "reason": "sustained-low-fps",
+        "ambientTarget": 11,
+        "ambientParticles": 16
+      }
+    },
+    {
+      "edition": "v7-economy",
+      "viewport": "844x390",
+      "kind": "slash",
+      "screenshot": "shots/v7-perf/fx/v7-economy-844x390-slash.png",
+      "fx": {
+        "kind": "slash",
+        "time": 125,
+        "nodes": [
+          "number-ring",
+          "slash",
+          "impact-core",
+          "shockwave",
+          "white-flash",
+          "lantern-pulse"
+        ],
+        "metrics": {
+          "encounter": 1,
+          "draw": 12,
+          "damage": 1
+        }
+      },
+      "quality": {
+        "tier": "economy",
+        "ambientFps": 20,
+        "particleScale": 0.6,
+        "reason": "sustained-low-fps",
+        "ambientTarget": 11,
+        "ambientParticles": 16
+      }
+    },
+    {
+      "edition": "v7-economy",
+      "viewport": "844x390",
+      "kind": "burn",
+      "screenshot": "shots/v7-perf/fx/v7-economy-844x390-burn.png",
+      "fx": {
+        "kind": "burn",
+        "time": 190,
+        "nodes": [
+          "number-ring",
+          "slash",
+          "impact-core",
+          "shockwave",
+          "white-flash",
+          "lantern-pulse",
+          "fire",
+          "burn-ring",
+          "lantern-pulse"
+        ],
+        "metrics": {
+          "encounter": 1,
+          "draw": 18,
+          "damage": 1,
+          "burn": 1
+        }
+      },
+      "quality": {
+        "tier": "economy",
+        "ambientFps": 20,
+        "particleScale": 0.6,
+        "reason": "sustained-low-fps",
+        "ambientTarget": 11,
+        "ambientParticles": 16
+      }
+    },
+    {
+      "edition": "v7-economy",
+      "viewport": "844x390",
+      "kind": "ultimate",
+      "screenshot": "shots/v7-perf/fx/v7-economy-844x390-ultimate.png",
+      "fx": {
+        "kind": "ultimate",
+        "time": 250,
+        "nodes": [
+          "number-ring",
+          "slash",
+          "impact-core",
+          "shockwave",
+          "white-flash",
+          "lantern-pulse",
+          "fire",
+          "burn-ring",
+          "lantern-pulse",
+          "ultimate",
+          "nova",
+          "lantern-pulse",
+          "fire",
+          "burn-ring",
+          "lantern-pulse",
+          "status",
+          "fire",
+          "burn-ring",
+          "lantern-pulse",
+          "status",
+          "shield"
+        ],
+        "metrics": {
+          "encounter": 1,
+          "draw": 24,
+          "damage": 1,
+          "burn": 3,
+          "ultimate": 1,
+          "status": 2,
+          "block": 1
+        }
+      },
+      "quality": {
+        "tier": "economy",
+        "ambientFps": 20,
+        "particleScale": 0.6,
+        "reason": "sustained-low-fps",
+        "ambientTarget": 11,
+        "ambientParticles": 16
+      }
+    },
+    {
+      "edition": "v7-economy",
+      "viewport": "844x390",
+      "kind": "death",
+      "screenshot": "shots/v7-perf/fx/v7-economy-844x390-death.png",
+      "fx": {
+        "kind": "death",
+        "time": 240,
+        "nodes": [
+          "impact-core",
+          "shockwave",
+          "white-flash",
+          "lantern-pulse",
+          "fire",
+          "burn-ring",
+          "lantern-pulse",
+          "ultimate",
+          "nova",
+          "lantern-pulse",
+          "fire",
+          "burn-ring",
+          "lantern-pulse",
+          "status",
+          "fire",
+          "burn-ring",
+          "lantern-pulse",
+          "status",
+          "shield",
+          "slash",
+          "dissolve-silhouette",
+          "dissolve",
+          "shockwave",
+          "lantern-pulse",
+          "kill-wave"
+        ],
+        "metrics": {
+          "encounter": 1,
+          "draw": 30,
+          "damage": 2,
+          "burn": 3,
+          "ultimate": 1,
+          "status": 2,
+          "block": 1,
+          "blockBreak": 1,
+          "death": 1
+        }
+      },
+      "quality": {
+        "tier": "economy",
+        "ambientFps": 20,
+        "particleScale": 0.6,
+        "reason": "sustained-low-fps",
+        "ambientTarget": 11,
+        "ambientParticles": 16
+      }
+    },
+    {
+      "edition": "v6",
+      "viewport": "667x375",
+      "kind": "battle",
+      "screenshot": "shots/v7-perf/fx/v6-667x375-battle.png",
+      "fx": null,
+      "quality": null
+    },
+    {
+      "edition": "v6",
+      "viewport": "667x375",
+      "kind": "slash",
+      "screenshot": "shots/v7-perf/fx/v6-667x375-slash.png",
+      "fx": {
+        "kind": "slash",
+        "time": 125,
+        "nodes": [
+          "number-ring",
+          "slash",
+          "impact-core",
+          "shockwave",
+          "white-flash",
+          "lantern-pulse"
+        ],
+        "metrics": {
+          "encounter": 1,
+          "draw": 12,
+          "damage": 1
+        }
+      },
+      "quality": null
+    },
+    {
+      "edition": "v6",
+      "viewport": "667x375",
+      "kind": "burn",
+      "screenshot": "shots/v7-perf/fx/v6-667x375-burn.png",
+      "fx": {
+        "kind": "burn",
+        "time": 190,
+        "nodes": [
+          "number-ring",
+          "slash",
+          "impact-core",
+          "shockwave",
+          "white-flash",
+          "lantern-pulse",
+          "fire",
+          "burn-ring",
+          "lantern-pulse"
+        ],
+        "metrics": {
+          "encounter": 1,
+          "draw": 18,
+          "damage": 1,
+          "burn": 1
+        }
+      },
+      "quality": null
+    },
+    {
+      "edition": "v6",
+      "viewport": "667x375",
+      "kind": "ultimate",
+      "screenshot": "shots/v7-perf/fx/v6-667x375-ultimate.png",
+      "fx": {
+        "kind": "ultimate",
+        "time": 250,
+        "nodes": [
+          "number-ring",
+          "slash",
+          "impact-core",
+          "shockwave",
+          "white-flash",
+          "lantern-pulse",
+          "fire",
+          "burn-ring",
+          "lantern-pulse",
+          "ultimate",
+          "nova",
+          "lantern-pulse",
+          "fire",
+          "burn-ring",
+          "lantern-pulse",
+          "status",
+          "fire",
+          "burn-ring",
+          "lantern-pulse",
+          "status",
+          "shield"
+        ],
+        "metrics": {
+          "encounter": 1,
+          "draw": 24,
+          "damage": 1,
+          "burn": 3,
+          "ultimate": 1,
+          "status": 2,
+          "block": 1
+        }
+      },
+      "quality": null
+    },
+    {
+      "edition": "v6",
+      "viewport": "667x375",
+      "kind": "death",
+      "screenshot": "shots/v7-perf/fx/v6-667x375-death.png",
+      "fx": {
+        "kind": "death",
+        "time": 240,
+        "nodes": [
+          "impact-core",
+          "shockwave",
+          "white-flash",
+          "lantern-pulse",
+          "fire",
+          "burn-ring",
+          "lantern-pulse",
+          "ultimate",
+          "nova",
+          "lantern-pulse",
+          "fire",
+          "burn-ring",
+          "lantern-pulse",
+          "status",
+          "fire",
+          "burn-ring",
+          "lantern-pulse",
+          "status",
+          "shield",
+          "slash",
+          "dissolve-silhouette",
+          "dissolve",
+          "shockwave",
+          "lantern-pulse",
+          "kill-wave"
+        ],
+        "metrics": {
+          "encounter": 1,
+          "draw": 30,
+          "damage": 2,
+          "burn": 3,
+          "ultimate": 1,
+          "status": 2,
+          "block": 1,
+          "blockBreak": 1,
+          "death": 1
+        }
+      },
+      "quality": null
+    },
+    {
+      "edition": "v7-full",
+      "viewport": "667x375",
+      "kind": "battle",
+      "screenshot": "shots/v7-perf/fx/v7-full-667x375-battle.png",
+      "fx": null,
+      "quality": {
+        "tier": "full",
+        "ambientFps": 60,
+        "particleScale": 1,
+        "reason": "initial",
+        "ambientTarget": 18,
+        "ambientParticles": 18
+      }
+    },
+    {
+      "edition": "v7-full",
+      "viewport": "667x375",
+      "kind": "slash",
+      "screenshot": "shots/v7-perf/fx/v7-full-667x375-slash.png",
+      "fx": {
+        "kind": "slash",
+        "time": 125,
+        "nodes": [
+          "number-ring",
+          "slash",
+          "impact-core",
+          "shockwave",
+          "white-flash",
+          "lantern-pulse"
+        ],
+        "metrics": {
+          "encounter": 1,
+          "draw": 12,
+          "damage": 1
+        }
+      },
+      "quality": {
+        "tier": "full",
+        "ambientFps": 60,
+        "particleScale": 1,
+        "reason": "initial",
+        "ambientTarget": 18,
+        "ambientParticles": 18
+      }
+    },
+    {
+      "edition": "v7-full",
+      "viewport": "667x375",
+      "kind": "burn",
+      "screenshot": "shots/v7-perf/fx/v7-full-667x375-burn.png",
+      "fx": {
+        "kind": "burn",
+        "time": 190,
+        "nodes": [
+          "number-ring",
+          "slash",
+          "impact-core",
+          "shockwave",
+          "white-flash",
+          "lantern-pulse",
+          "fire",
+          "burn-ring",
+          "lantern-pulse"
+        ],
+        "metrics": {
+          "encounter": 1,
+          "draw": 18,
+          "damage": 1,
+          "burn": 1
+        }
+      },
+      "quality": {
+        "tier": "full",
+        "ambientFps": 60,
+        "particleScale": 1,
+        "reason": "initial",
+        "ambientTarget": 18,
+        "ambientParticles": 18
+      }
+    },
+    {
+      "edition": "v7-full",
+      "viewport": "667x375",
+      "kind": "ultimate",
+      "screenshot": "shots/v7-perf/fx/v7-full-667x375-ultimate.png",
+      "fx": {
+        "kind": "ultimate",
+        "time": 250,
+        "nodes": [
+          "number-ring",
+          "slash",
+          "impact-core",
+          "shockwave",
+          "white-flash",
+          "lantern-pulse",
+          "fire",
+          "burn-ring",
+          "lantern-pulse",
+          "ultimate",
+          "nova",
+          "lantern-pulse",
+          "fire",
+          "burn-ring",
+          "lantern-pulse",
+          "status",
+          "fire",
+          "burn-ring",
+          "lantern-pulse",
+          "status",
+          "shield"
+        ],
+        "metrics": {
+          "encounter": 1,
+          "draw": 24,
+          "damage": 1,
+          "burn": 3,
+          "ultimate": 1,
+          "status": 2,
+          "block": 1
+        }
+      },
+      "quality": {
+        "tier": "full",
+        "ambientFps": 60,
+        "particleScale": 1,
+        "reason": "initial",
+        "ambientTarget": 18,
+        "ambientParticles": 18
+      }
+    },
+    {
+      "edition": "v7-full",
+      "viewport": "667x375",
+      "kind": "death",
+      "screenshot": "shots/v7-perf/fx/v7-full-667x375-death.png",
+      "fx": {
+        "kind": "death",
+        "time": 240,
+        "nodes": [
+          "impact-core",
+          "shockwave",
+          "white-flash",
+          "lantern-pulse",
+          "fire",
+          "burn-ring",
+          "lantern-pulse",
+          "ultimate",
+          "nova",
+          "lantern-pulse",
+          "fire",
+          "burn-ring",
+          "lantern-pulse",
+          "status",
+          "fire",
+          "burn-ring",
+          "lantern-pulse",
+          "status",
+          "shield",
+          "slash",
+          "dissolve-silhouette",
+          "dissolve",
+          "shockwave",
+          "lantern-pulse",
+          "kill-wave"
+        ],
+        "metrics": {
+          "encounter": 1,
+          "draw": 30,
+          "damage": 2,
+          "burn": 3,
+          "ultimate": 1,
+          "status": 2,
+          "block": 1,
+          "blockBreak": 1,
+          "death": 1
+        }
+      },
+      "quality": {
+        "tier": "full",
+        "ambientFps": 60,
+        "particleScale": 1,
+        "reason": "initial",
+        "ambientTarget": 18,
+        "ambientParticles": 18
+      }
+    },
+    {
+      "edition": "v7-economy",
+      "viewport": "667x375",
+      "kind": "battle",
+      "screenshot": "shots/v7-perf/fx/v7-economy-667x375-battle.png",
+      "fx": null,
+      "quality": {
+        "tier": "economy",
+        "ambientFps": 20,
+        "particleScale": 0.6,
+        "reason": "sustained-low-fps",
+        "ambientTarget": 11,
+        "ambientParticles": 16
+      }
+    },
+    {
+      "edition": "v7-economy",
+      "viewport": "667x375",
+      "kind": "slash",
+      "screenshot": "shots/v7-perf/fx/v7-economy-667x375-slash.png",
+      "fx": {
+        "kind": "slash",
+        "time": 125,
+        "nodes": [
+          "number-ring",
+          "slash",
+          "impact-core",
+          "shockwave",
+          "white-flash",
+          "lantern-pulse"
+        ],
+        "metrics": {
+          "encounter": 1,
+          "draw": 12,
+          "damage": 1
+        }
+      },
+      "quality": {
+        "tier": "economy",
+        "ambientFps": 20,
+        "particleScale": 0.6,
+        "reason": "sustained-low-fps",
+        "ambientTarget": 11,
+        "ambientParticles": 16
+      }
+    },
+    {
+      "edition": "v7-economy",
+      "viewport": "667x375",
+      "kind": "burn",
+      "screenshot": "shots/v7-perf/fx/v7-economy-667x375-burn.png",
+      "fx": {
+        "kind": "burn",
+        "time": 190,
+        "nodes": [
+          "number-ring",
+          "slash",
+          "impact-core",
+          "shockwave",
+          "white-flash",
+          "lantern-pulse",
+          "fire",
+          "burn-ring",
+          "lantern-pulse"
+        ],
+        "metrics": {
+          "encounter": 1,
+          "draw": 18,
+          "damage": 1,
+          "burn": 1
+        }
+      },
+      "quality": {
+        "tier": "economy",
+        "ambientFps": 20,
+        "particleScale": 0.6,
+        "reason": "sustained-low-fps",
+        "ambientTarget": 11,
+        "ambientParticles": 16
+      }
+    },
+    {
+      "edition": "v7-economy",
+      "viewport": "667x375",
+      "kind": "ultimate",
+      "screenshot": "shots/v7-perf/fx/v7-economy-667x375-ultimate.png",
+      "fx": {
+        "kind": "ultimate",
+        "time": 250,
+        "nodes": [
+          "number-ring",
+          "slash",
+          "impact-core",
+          "shockwave",
+          "white-flash",
+          "lantern-pulse",
+          "fire",
+          "burn-ring",
+          "lantern-pulse",
+          "ultimate",
+          "nova",
+          "lantern-pulse",
+          "fire",
+          "burn-ring",
+          "lantern-pulse",
+          "status",
+          "fire",
+          "burn-ring",
+          "lantern-pulse",
+          "status",
+          "shield"
+        ],
+        "metrics": {
+          "encounter": 1,
+          "draw": 24,
+          "damage": 1,
+          "burn": 3,
+          "ultimate": 1,
+          "status": 2,
+          "block": 1
+        }
+      },
+      "quality": {
+        "tier": "economy",
+        "ambientFps": 20,
+        "particleScale": 0.6,
+        "reason": "sustained-low-fps",
+        "ambientTarget": 11,
+        "ambientParticles": 16
+      }
+    },
+    {
+      "edition": "v7-economy",
+      "viewport": "667x375",
+      "kind": "death",
+      "screenshot": "shots/v7-perf/fx/v7-economy-667x375-death.png",
+      "fx": {
+        "kind": "death",
+        "time": 240,
+        "nodes": [
+          "impact-core",
+          "shockwave",
+          "white-flash",
+          "lantern-pulse",
+          "fire",
+          "burn-ring",
+          "lantern-pulse",
+          "ultimate",
+          "nova",
+          "lantern-pulse",
+          "fire",
+          "burn-ring",
+          "lantern-pulse",
+          "status",
+          "fire",
+          "burn-ring",
+          "lantern-pulse",
+          "status",
+          "shield",
+          "slash",
+          "dissolve-silhouette",
+          "dissolve",
+          "shockwave",
+          "lantern-pulse",
+          "kill-wave"
+        ],
+        "metrics": {
+          "encounter": 1,
+          "draw": 30,
+          "damage": 2,
+          "burn": 3,
+          "ultimate": 1,
+          "status": 2,
+          "block": 1,
+          "blockBreak": 1,
+          "death": 1
+        }
+      },
+      "quality": {
+        "tier": "economy",
+        "ambientFps": 20,
+        "particleScale": 0.6,
+        "reason": "sustained-low-fps",
+        "ambientTarget": 11,
+        "ambientParticles": 16
+      }
+    }
+  ],
+  "errors": [],
+  "external": [],
+  "pass": true,
+  "comparisons": [
+    {
+      "viewport": "844x390",
+      "kind": "battle",
+      "edition": "v7-full",
+      "pixelIdentical": false,
+      "meanAbsoluteChannelError": 0.0007544456596589298,
+      "maxChannelError": 13,
+      "changedBounds": [
+        139,
+        265,
+        223,
+        380
+      ],
+      "fxContractEqual": true
+    },
+    {
+      "viewport": "844x390",
+      "kind": "battle",
+      "edition": "v7-economy",
+      "pixelIdentical": false,
+      "meanAbsoluteChannelError": 0.10294689512698992,
+      "maxChannelError": 13,
+      "changedBounds": [
+        42,
+        174,
+        811,
+        380
+      ]
+    },
+    {
+      "viewport": "844x390",
+      "kind": "slash",
+      "edition": "v7-full",
+      "pixelIdentical": true,
+      "meanAbsoluteChannelError": 0,
+      "maxChannelError": 0,
+      "changedBounds": null,
+      "fxContractEqual": true
+    },
+    {
+      "viewport": "844x390",
+      "kind": "slash",
+      "edition": "v7-economy",
+      "pixelIdentical": false,
+      "meanAbsoluteChannelError": 0.11967938591161341,
+      "maxChannelError": 8,
+      "changedBounds": [
+        42,
+        174,
+        812,
+        253
+      ]
+    },
+    {
+      "viewport": "844x390",
+      "kind": "burn",
+      "edition": "v7-full",
+      "pixelIdentical": true,
+      "meanAbsoluteChannelError": 0,
+      "maxChannelError": 0,
+      "changedBounds": null,
+      "fxContractEqual": true
+    },
+    {
+      "viewport": "844x390",
+      "kind": "burn",
+      "edition": "v7-economy",
+      "pixelIdentical": false,
+      "meanAbsoluteChannelError": 0.11611374407582938,
+      "maxChannelError": 8,
+      "changedBounds": [
+        42,
+        174,
+        811,
+        253
+      ]
+    },
+    {
+      "viewport": "844x390",
+      "kind": "ultimate",
+      "edition": "v7-full",
+      "pixelIdentical": true,
+      "meanAbsoluteChannelError": 0,
+      "maxChannelError": 0,
+      "changedBounds": null,
+      "fxContractEqual": true
+    },
+    {
+      "viewport": "844x390",
+      "kind": "ultimate",
+      "edition": "v7-economy",
+      "pixelIdentical": false,
+      "meanAbsoluteChannelError": 0.10170332563697493,
+      "maxChannelError": 7,
+      "changedBounds": [
+        42,
+        174,
+        811,
+        253
+      ]
+    },
+    {
+      "viewport": "844x390",
+      "kind": "death",
+      "edition": "v7-full",
+      "pixelIdentical": false,
+      "meanAbsoluteChannelError": 0.03851318507716612,
+      "maxChannelError": 5,
+      "changedBounds": [
+        392,
+        62,
+        702,
+        212
+      ],
+      "fxContractEqual": true
+    },
+    {
+      "viewport": "844x390",
+      "kind": "death",
+      "edition": "v7-economy",
+      "pixelIdentical": false,
+      "meanAbsoluteChannelError": 0.12191031717098068,
+      "maxChannelError": 8,
+      "changedBounds": [
+        42,
+        70,
+        811,
+        253
+      ]
+    },
+    {
+      "viewport": "667x375",
+      "kind": "battle",
+      "edition": "v7-full",
+      "pixelIdentical": false,
+      "meanAbsoluteChannelError": 0.0007622855239047143,
+      "maxChannelError": 2,
+      "changedBounds": [
+        58,
+        250,
+        130,
+        365
+      ],
+      "fxContractEqual": true
+    },
+    {
+      "viewport": "667x375",
+      "kind": "battle",
+      "edition": "v7-economy",
+      "pixelIdentical": false,
+      "meanAbsoluteChannelError": 0.10719840079960019,
+      "maxChannelError": 8,
+      "changedBounds": [
+        31,
+        160,
+        643,
+        365
+      ]
+    },
+    {
+      "viewport": "667x375",
+      "kind": "slash",
+      "edition": "v7-full",
+      "pixelIdentical": true,
+      "meanAbsoluteChannelError": 0,
+      "maxChannelError": 0,
+      "changedBounds": null,
+      "fxContractEqual": true
+    },
+    {
+      "viewport": "667x375",
+      "kind": "slash",
+      "edition": "v7-economy",
+      "pixelIdentical": false,
+      "meanAbsoluteChannelError": 0.12366483424954189,
+      "maxChannelError": 8,
+      "changedBounds": [
+        32,
+        160,
+        643,
+        239
+      ]
+    },
+    {
+      "viewport": "667x375",
+      "kind": "burn",
+      "edition": "v7-full",
+      "pixelIdentical": true,
+      "meanAbsoluteChannelError": 0,
+      "maxChannelError": 0,
+      "changedBounds": null,
+      "fxContractEqual": true
+    },
+    {
+      "viewport": "667x375",
+      "kind": "burn",
+      "edition": "v7-economy",
+      "pixelIdentical": false,
+      "meanAbsoluteChannelError": 0.11845010827919374,
+      "maxChannelError": 8,
+      "changedBounds": [
+        31,
+        160,
+        643,
+        239
+      ]
+    },
+    {
+      "viewport": "667x375",
+      "kind": "ultimate",
+      "edition": "v7-full",
+      "pixelIdentical": true,
+      "meanAbsoluteChannelError": 0,
+      "maxChannelError": 0,
+      "changedBounds": null,
+      "fxContractEqual": true
+    },
+    {
+      "viewport": "667x375",
+      "kind": "ultimate",
+      "edition": "v7-economy",
+      "pixelIdentical": false,
+      "meanAbsoluteChannelError": 0.1003471597534566,
+      "maxChannelError": 8,
+      "changedBounds": [
+        31,
+        160,
+        643,
+        239
+      ]
+    },
+    {
+      "viewport": "667x375",
+      "kind": "death",
+      "edition": "v7-full",
+      "pixelIdentical": false,
+      "meanAbsoluteChannelError": 0.04803864734299517,
+      "maxChannelError": 11,
+      "changedBounds": [
+        300,
+        51,
+        573,
+        197
+      ],
+      "fxContractEqual": true
+    },
+    {
+      "viewport": "667x375",
+      "kind": "death",
+      "edition": "v7-economy",
+      "pixelIdentical": false,
+      "meanAbsoluteChannelError": 0.12422588705647176,
+      "maxChannelError": 8,
+      "changedBounds": [
+        31,
+        160,
+        643,
+        239
+      ]
+    }
+  ]
+}

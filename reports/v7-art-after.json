@@ -1,0 +1,5040 @@
+{
+  "phase": "after",
+  "entry": "index.html",
+  "entrySha256": "1307b069cd2069a5f7edb194819a63e749b788fcb8e7109f680cb42596664541",
+  "fixture": {
+    "seed": "v7-art-compare",
+    "hand": [
+      "cut",
+      "needle",
+      "thorns",
+      "meteor",
+      "quietferry"
+    ],
+    "reducedMotion": true
+  },
+  "screenshots": [
+    "shots/v7-art/after/menu-844x390.png",
+    "shots/v7-art/after/achievements-844x390.png",
+    "shots/v7-art/after/history-844x390.png",
+    "shots/v7-art/after/select-844x390.png",
+    "shots/v7-art/after/select-lamplighter-844x390.png",
+    "shots/v7-art/after/map-844x390.png",
+    "shots/v7-art/after/battle-844x390.png",
+    "shots/v7-art/after/elite-844x390.png",
+    "shots/v7-art/after/boss-844x390.png",
+    "shots/v7-art/after/shop-844x390.png",
+    "shots/v7-art/after/event-844x390.png",
+    "shots/v7-art/after/rest-844x390.png",
+    "shots/v7-art/after/map-act2-844x390.png",
+    "shots/v7-art/after/battle-act2-844x390.png",
+    "shots/v7-art/after/elite-act2-844x390.png",
+    "shots/v7-art/after/boss-act2-844x390.png",
+    "shots/v7-art/after/shop-act2-844x390.png",
+    "shots/v7-art/after/event-act2-844x390.png",
+    "shots/v7-art/after/rest-act2-844x390.png",
+    "shots/v7-art/after/codex-844x390.png",
+    "shots/v7-art/after/atlas-01-844x390.png",
+    "shots/v7-art/after/atlas-02-844x390.png",
+    "shots/v7-art/after/atlas-03-844x390.png",
+    "shots/v7-art/after/atlas-04-844x390.png",
+    "shots/v7-art/after/atlas-05-844x390.png",
+    "shots/v7-art/after/atlas-06-844x390.png",
+    "shots/v7-art/after/atlas-07-844x390.png",
+    "shots/v7-art/after/atlas-08-844x390.png",
+    "shots/v7-art/after/atlas-09-844x390.png",
+    "shots/v7-art/after/menu-667x375.png",
+    "shots/v7-art/after/achievements-667x375.png",
+    "shots/v7-art/after/history-667x375.png",
+    "shots/v7-art/after/select-667x375.png",
+    "shots/v7-art/after/select-lamplighter-667x375.png",
+    "shots/v7-art/after/map-667x375.png",
+    "shots/v7-art/after/battle-667x375.png",
+    "shots/v7-art/after/elite-667x375.png",
+    "shots/v7-art/after/boss-667x375.png",
+    "shots/v7-art/after/shop-667x375.png",
+    "shots/v7-art/after/event-667x375.png",
+    "shots/v7-art/after/rest-667x375.png",
+    "shots/v7-art/after/map-act2-667x375.png",
+    "shots/v7-art/after/battle-act2-667x375.png",
+    "shots/v7-art/after/elite-act2-667x375.png",
+    "shots/v7-art/after/boss-act2-667x375.png",
+    "shots/v7-art/after/shop-act2-667x375.png",
+    "shots/v7-art/after/event-act2-667x375.png",
+    "shots/v7-art/after/rest-act2-667x375.png",
+    "shots/v7-art/after/codex-667x375.png"
+  ],
+  "geometry": [
+    {
+      "name": "menu",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "width": 844,
+      "height": 390,
+      "docWidth": 844,
+      "images": [
+        {
+          "ok": true
+        }
+      ],
+      "cards": [],
+      "actions": [],
+      "intents": [],
+      "portraits": []
+    },
+    {
+      "name": "achievements",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "width": 844,
+      "height": 390,
+      "docWidth": 844,
+      "images": [],
+      "cards": [],
+      "actions": [],
+      "intents": [],
+      "portraits": []
+    },
+    {
+      "name": "history",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "width": 844,
+      "height": 390,
+      "docWidth": 844,
+      "images": [],
+      "cards": [],
+      "actions": [],
+      "intents": [],
+      "portraits": []
+    },
+    {
+      "name": "select",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "width": 844,
+      "height": 390,
+      "docWidth": 844,
+      "images": [
+        {
+          "ok": true
+        }
+      ],
+      "cards": [],
+      "actions": [],
+      "intents": [],
+      "portraits": []
+    },
+    {
+      "name": "select-lamplighter",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "width": 844,
+      "height": 390,
+      "docWidth": 844,
+      "images": [
+        {
+          "ok": true
+        }
+      ],
+      "cards": [],
+      "actions": [],
+      "intents": [],
+      "portraits": []
+    },
+    {
+      "name": "map",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "width": 844,
+      "height": 390,
+      "docWidth": 844,
+      "images": [],
+      "cards": [],
+      "actions": [],
+      "intents": [],
+      "portraits": []
+    },
+    {
+      "name": "battle",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "width": 844,
+      "height": 390,
+      "docWidth": 844,
+      "images": [
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        }
+      ],
+      "cards": [
+        {
+          "id": "c11",
+          "x": 135,
+          "y": 261,
+          "right": 231,
+          "bottom": 380,
+          "width": 96,
+          "height": 119,
+          "inside": true
+        },
+        {
+          "id": "c12",
+          "x": 238,
+          "y": 261,
+          "right": 334,
+          "bottom": 380,
+          "width": 96,
+          "height": 119,
+          "inside": true
+        },
+        {
+          "id": "c13",
+          "x": 341,
+          "y": 261,
+          "right": 437,
+          "bottom": 380,
+          "width": 96,
+          "height": 119,
+          "inside": true
+        },
+        {
+          "id": "c14",
+          "x": 444,
+          "y": 261,
+          "right": 540,
+          "bottom": 380,
+          "width": 96,
+          "height": 119,
+          "inside": true
+        },
+        {
+          "id": "c15",
+          "x": 547,
+          "y": 261,
+          "right": 643,
+          "bottom": 380,
+          "width": 96,
+          "height": 119,
+          "inside": true
+        }
+      ],
+      "actions": [
+        {
+          "x": 722,
+          "y": 266.5,
+          "right": 834,
+          "bottom": 292.5,
+          "width": 112,
+          "height": 26
+        },
+        {
+          "x": 722,
+          "y": 295.5,
+          "right": 834,
+          "bottom": 321.5,
+          "width": 112,
+          "height": 26
+        },
+        {
+          "x": 722,
+          "y": 324.5,
+          "right": 776.5,
+          "bottom": 350.5,
+          "width": 54.5,
+          "height": 26
+        },
+        {
+          "x": 779.5,
+          "y": 324.5,
+          "right": 834,
+          "bottom": 350.5,
+          "width": 54.5,
+          "height": 26
+        },
+        {
+          "x": 722,
+          "y": 353.5,
+          "right": 834,
+          "bottom": 379.5,
+          "width": 112,
+          "height": 26
+        }
+      ],
+      "intents": [
+        {
+          "x": 412.3671875,
+          "y": 49.703125,
+          "right": 477.5703125,
+          "bottom": 69.203125,
+          "width": 65.203125,
+          "height": 19.5
+        },
+        {
+          "x": 587.484375,
+          "y": 48.703125,
+          "right": 652.453125,
+          "bottom": 68.203125,
+          "width": 64.96875,
+          "height": 19.5
+        }
+      ],
+      "portraits": [
+        {
+          "x": 149.015625,
+          "y": 68.203125,
+          "right": 294.015625,
+          "bottom": 193,
+          "width": 145,
+          "height": 124.796875
+        },
+        {
+          "x": 369.96875,
+          "y": 68.203125,
+          "right": 519.96875,
+          "bottom": 193,
+          "width": 150,
+          "height": 124.796875
+        },
+        {
+          "x": 544.96875,
+          "y": 67.203125,
+          "right": 694.96875,
+          "bottom": 192,
+          "width": 150,
+          "height": 124.796875
+        }
+      ]
+    },
+    {
+      "name": "elite",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "width": 844,
+      "height": 390,
+      "docWidth": 844,
+      "images": [
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        }
+      ],
+      "cards": [
+        {
+          "id": "c11",
+          "x": 135,
+          "y": 261,
+          "right": 231,
+          "bottom": 380,
+          "width": 96,
+          "height": 119,
+          "inside": true
+        },
+        {
+          "id": "c12",
+          "x": 238,
+          "y": 261,
+          "right": 334,
+          "bottom": 380,
+          "width": 96,
+          "height": 119,
+          "inside": true
+        },
+        {
+          "id": "c13",
+          "x": 341,
+          "y": 261,
+          "right": 437,
+          "bottom": 380,
+          "width": 96,
+          "height": 119,
+          "inside": true
+        },
+        {
+          "id": "c14",
+          "x": 444,
+          "y": 261,
+          "right": 540,
+          "bottom": 380,
+          "width": 96,
+          "height": 119,
+          "inside": true
+        },
+        {
+          "id": "c15",
+          "x": 547,
+          "y": 261,
+          "right": 643,
+          "bottom": 380,
+          "width": 96,
+          "height": 119,
+          "inside": true
+        }
+      ],
+      "actions": [
+        {
+          "x": 722,
+          "y": 266.5,
+          "right": 834,
+          "bottom": 292.5,
+          "width": 112,
+          "height": 26
+        },
+        {
+          "x": 722,
+          "y": 295.5,
+          "right": 834,
+          "bottom": 321.5,
+          "width": 112,
+          "height": 26
+        },
+        {
+          "x": 722,
+          "y": 324.5,
+          "right": 776.5,
+          "bottom": 350.5,
+          "width": 54.5,
+          "height": 26
+        },
+        {
+          "x": 779.5,
+          "y": 324.5,
+          "right": 834,
+          "bottom": 350.5,
+          "width": 54.5,
+          "height": 26
+        },
+        {
+          "x": 722,
+          "y": 353.5,
+          "right": 834,
+          "bottom": 379.5,
+          "width": 112,
+          "height": 26
+        }
+      ],
+      "intents": [
+        {
+          "x": 412.3671875,
+          "y": 49.703125,
+          "right": 477.5703125,
+          "bottom": 69.203125,
+          "width": 65.203125,
+          "height": 19.5
+        },
+        {
+          "x": 587.484375,
+          "y": 48.703125,
+          "right": 652.453125,
+          "bottom": 68.203125,
+          "width": 64.96875,
+          "height": 19.5
+        }
+      ],
+      "portraits": [
+        {
+          "x": 149.015625,
+          "y": 68.203125,
+          "right": 294.015625,
+          "bottom": 193,
+          "width": 145,
+          "height": 124.796875
+        },
+        {
+          "x": 369.96875,
+          "y": 68.203125,
+          "right": 519.96875,
+          "bottom": 193,
+          "width": 150,
+          "height": 124.796875
+        },
+        {
+          "x": 544.96875,
+          "y": 67.203125,
+          "right": 694.96875,
+          "bottom": 192,
+          "width": 150,
+          "height": 124.796875
+        }
+      ]
+    },
+    {
+      "name": "boss",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "width": 844,
+      "height": 390,
+      "docWidth": 844,
+      "images": [
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        }
+      ],
+      "cards": [
+        {
+          "id": "c11",
+          "x": 135,
+          "y": 261,
+          "right": 231,
+          "bottom": 380,
+          "width": 96,
+          "height": 119,
+          "inside": true
+        },
+        {
+          "id": "c12",
+          "x": 238,
+          "y": 261,
+          "right": 334,
+          "bottom": 380,
+          "width": 96,
+          "height": 119,
+          "inside": true
+        },
+        {
+          "id": "c13",
+          "x": 341,
+          "y": 261,
+          "right": 437,
+          "bottom": 380,
+          "width": 96,
+          "height": 119,
+          "inside": true
+        },
+        {
+          "id": "c14",
+          "x": 444,
+          "y": 261,
+          "right": 540,
+          "bottom": 380,
+          "width": 96,
+          "height": 119,
+          "inside": true
+        },
+        {
+          "id": "c15",
+          "x": 547,
+          "y": 261,
+          "right": 643,
+          "bottom": 380,
+          "width": 96,
+          "height": 119,
+          "inside": true
+        }
+      ],
+      "actions": [
+        {
+          "x": 722,
+          "y": 266.5,
+          "right": 834,
+          "bottom": 292.5,
+          "width": 112,
+          "height": 26
+        },
+        {
+          "x": 722,
+          "y": 295.5,
+          "right": 834,
+          "bottom": 321.5,
+          "width": 112,
+          "height": 26
+        },
+        {
+          "x": 722,
+          "y": 324.5,
+          "right": 776.5,
+          "bottom": 350.5,
+          "width": 54.5,
+          "height": 26
+        },
+        {
+          "x": 779.5,
+          "y": 324.5,
+          "right": 834,
+          "bottom": 350.5,
+          "width": 54.5,
+          "height": 26
+        },
+        {
+          "x": 722,
+          "y": 353.5,
+          "right": 834,
+          "bottom": 379.5,
+          "width": 112,
+          "height": 26
+        }
+      ],
+      "intents": [
+        {
+          "x": 496.9609375,
+          "y": 49.703125,
+          "right": 567.9765625,
+          "bottom": 69.203125,
+          "width": 71.015625,
+          "height": 19.5
+        }
+      ],
+      "portraits": [
+        {
+          "x": 236.515625,
+          "y": 68.203125,
+          "right": 381.515625,
+          "bottom": 193,
+          "width": 145,
+          "height": 124.796875
+        },
+        {
+          "x": 457.46875,
+          "y": 68.203125,
+          "right": 607.46875,
+          "bottom": 193,
+          "width": 150,
+          "height": 124.796875
+        }
+      ]
+    },
+    {
+      "name": "shop",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "width": 844,
+      "height": 390,
+      "docWidth": 844,
+      "images": [
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        }
+      ],
+      "cards": [],
+      "actions": [],
+      "intents": [],
+      "portraits": []
+    },
+    {
+      "name": "event",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "width": 844,
+      "height": 390,
+      "docWidth": 844,
+      "images": [
+        {
+          "ok": true
+        }
+      ],
+      "cards": [],
+      "actions": [],
+      "intents": [],
+      "portraits": []
+    },
+    {
+      "name": "rest",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "width": 844,
+      "height": 390,
+      "docWidth": 844,
+      "images": [
+        {
+          "ok": true
+        }
+      ],
+      "cards": [],
+      "actions": [],
+      "intents": [],
+      "portraits": []
+    },
+    {
+      "name": "map-act2",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "width": 844,
+      "height": 390,
+      "docWidth": 844,
+      "images": [],
+      "cards": [],
+      "actions": [],
+      "intents": [],
+      "portraits": []
+    },
+    {
+      "name": "battle-act2",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "width": 844,
+      "height": 390,
+      "docWidth": 844,
+      "images": [
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        }
+      ],
+      "cards": [
+        {
+          "id": "c11",
+          "x": 135,
+          "y": 261,
+          "right": 231,
+          "bottom": 380,
+          "width": 96,
+          "height": 119,
+          "inside": true
+        },
+        {
+          "id": "c12",
+          "x": 238,
+          "y": 261,
+          "right": 334,
+          "bottom": 380,
+          "width": 96,
+          "height": 119,
+          "inside": true
+        },
+        {
+          "id": "c13",
+          "x": 341,
+          "y": 261,
+          "right": 437,
+          "bottom": 380,
+          "width": 96,
+          "height": 119,
+          "inside": true
+        },
+        {
+          "id": "c14",
+          "x": 444,
+          "y": 261,
+          "right": 540,
+          "bottom": 380,
+          "width": 96,
+          "height": 119,
+          "inside": true
+        },
+        {
+          "id": "c15",
+          "x": 547,
+          "y": 261,
+          "right": 643,
+          "bottom": 380,
+          "width": 96,
+          "height": 119,
+          "inside": true
+        }
+      ],
+      "actions": [
+        {
+          "x": 722,
+          "y": 266.5,
+          "right": 834,
+          "bottom": 292.5,
+          "width": 112,
+          "height": 26
+        },
+        {
+          "x": 722,
+          "y": 295.5,
+          "right": 834,
+          "bottom": 321.5,
+          "width": 112,
+          "height": 26
+        },
+        {
+          "x": 722,
+          "y": 324.5,
+          "right": 776.5,
+          "bottom": 350.5,
+          "width": 54.5,
+          "height": 26
+        },
+        {
+          "x": 779.5,
+          "y": 324.5,
+          "right": 834,
+          "bottom": 350.5,
+          "width": 54.5,
+          "height": 26
+        },
+        {
+          "x": 722,
+          "y": 353.5,
+          "right": 834,
+          "bottom": 379.5,
+          "width": 112,
+          "height": 26
+        }
+      ],
+      "intents": [
+        {
+          "x": 412.3671875,
+          "y": 49.703125,
+          "right": 477.5703125,
+          "bottom": 69.203125,
+          "width": 65.203125,
+          "height": 19.5
+        },
+        {
+          "x": 578.390625,
+          "y": 48.703125,
+          "right": 661.546875,
+          "bottom": 68.203125,
+          "width": 83.15625,
+          "height": 19.5
+        }
+      ],
+      "portraits": [
+        {
+          "x": 149.015625,
+          "y": 68.203125,
+          "right": 294.015625,
+          "bottom": 193,
+          "width": 145,
+          "height": 124.796875
+        },
+        {
+          "x": 369.96875,
+          "y": 68.203125,
+          "right": 519.96875,
+          "bottom": 193,
+          "width": 150,
+          "height": 124.796875
+        },
+        {
+          "x": 544.96875,
+          "y": 67.203125,
+          "right": 694.96875,
+          "bottom": 192,
+          "width": 150,
+          "height": 124.796875
+        }
+      ]
+    },
+    {
+      "name": "elite-act2",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "width": 844,
+      "height": 390,
+      "docWidth": 844,
+      "images": [
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        }
+      ],
+      "cards": [
+        {
+          "id": "c11",
+          "x": 135,
+          "y": 261,
+          "right": 231,
+          "bottom": 380,
+          "width": 96,
+          "height": 119,
+          "inside": true
+        },
+        {
+          "id": "c12",
+          "x": 238,
+          "y": 261,
+          "right": 334,
+          "bottom": 380,
+          "width": 96,
+          "height": 119,
+          "inside": true
+        },
+        {
+          "id": "c13",
+          "x": 341,
+          "y": 261,
+          "right": 437,
+          "bottom": 380,
+          "width": 96,
+          "height": 119,
+          "inside": true
+        },
+        {
+          "id": "c14",
+          "x": 444,
+          "y": 261,
+          "right": 540,
+          "bottom": 380,
+          "width": 96,
+          "height": 119,
+          "inside": true
+        },
+        {
+          "id": "c15",
+          "x": 547,
+          "y": 261,
+          "right": 643,
+          "bottom": 380,
+          "width": 96,
+          "height": 119,
+          "inside": true
+        }
+      ],
+      "actions": [
+        {
+          "x": 722,
+          "y": 266.5,
+          "right": 834,
+          "bottom": 292.5,
+          "width": 112,
+          "height": 26
+        },
+        {
+          "x": 722,
+          "y": 295.5,
+          "right": 834,
+          "bottom": 321.5,
+          "width": 112,
+          "height": 26
+        },
+        {
+          "x": 722,
+          "y": 324.5,
+          "right": 776.5,
+          "bottom": 350.5,
+          "width": 54.5,
+          "height": 26
+        },
+        {
+          "x": 779.5,
+          "y": 324.5,
+          "right": 834,
+          "bottom": 350.5,
+          "width": 54.5,
+          "height": 26
+        },
+        {
+          "x": 722,
+          "y": 353.5,
+          "right": 834,
+          "bottom": 379.5,
+          "width": 112,
+          "height": 26
+        }
+      ],
+      "intents": [
+        {
+          "x": 412.3671875,
+          "y": 49.703125,
+          "right": 477.5703125,
+          "bottom": 69.203125,
+          "width": 65.203125,
+          "height": 19.5
+        },
+        {
+          "x": 578.390625,
+          "y": 48.703125,
+          "right": 661.546875,
+          "bottom": 68.203125,
+          "width": 83.15625,
+          "height": 19.5
+        }
+      ],
+      "portraits": [
+        {
+          "x": 149.015625,
+          "y": 68.203125,
+          "right": 294.015625,
+          "bottom": 193,
+          "width": 145,
+          "height": 124.796875
+        },
+        {
+          "x": 369.96875,
+          "y": 68.203125,
+          "right": 519.96875,
+          "bottom": 193,
+          "width": 150,
+          "height": 124.796875
+        },
+        {
+          "x": 544.96875,
+          "y": 67.203125,
+          "right": 694.96875,
+          "bottom": 192,
+          "width": 150,
+          "height": 124.796875
+        }
+      ]
+    },
+    {
+      "name": "boss-act2",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "width": 844,
+      "height": 390,
+      "docWidth": 844,
+      "images": [
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        }
+      ],
+      "cards": [
+        {
+          "id": "c11",
+          "x": 135,
+          "y": 261,
+          "right": 231,
+          "bottom": 380,
+          "width": 96,
+          "height": 119,
+          "inside": true
+        },
+        {
+          "id": "c12",
+          "x": 238,
+          "y": 261,
+          "right": 334,
+          "bottom": 380,
+          "width": 96,
+          "height": 119,
+          "inside": true
+        },
+        {
+          "id": "c13",
+          "x": 341,
+          "y": 261,
+          "right": 437,
+          "bottom": 380,
+          "width": 96,
+          "height": 119,
+          "inside": true
+        },
+        {
+          "id": "c14",
+          "x": 444,
+          "y": 261,
+          "right": 540,
+          "bottom": 380,
+          "width": 96,
+          "height": 119,
+          "inside": true
+        },
+        {
+          "id": "c15",
+          "x": 547,
+          "y": 261,
+          "right": 643,
+          "bottom": 380,
+          "width": 96,
+          "height": 119,
+          "inside": true
+        }
+      ],
+      "actions": [
+        {
+          "x": 722,
+          "y": 266.5,
+          "right": 834,
+          "bottom": 292.5,
+          "width": 112,
+          "height": 26
+        },
+        {
+          "x": 722,
+          "y": 295.5,
+          "right": 834,
+          "bottom": 321.5,
+          "width": 112,
+          "height": 26
+        },
+        {
+          "x": 722,
+          "y": 324.5,
+          "right": 776.5,
+          "bottom": 350.5,
+          "width": 54.5,
+          "height": 26
+        },
+        {
+          "x": 779.5,
+          "y": 324.5,
+          "right": 834,
+          "bottom": 350.5,
+          "width": 54.5,
+          "height": 26
+        },
+        {
+          "x": 722,
+          "y": 353.5,
+          "right": 834,
+          "bottom": 379.5,
+          "width": 112,
+          "height": 26
+        }
+      ],
+      "intents": [
+        {
+          "x": 479.6640625,
+          "y": 49.703125,
+          "right": 585.2734375,
+          "bottom": 69.203125,
+          "width": 105.609375,
+          "height": 19.5
+        }
+      ],
+      "portraits": [
+        {
+          "x": 236.515625,
+          "y": 68.203125,
+          "right": 381.515625,
+          "bottom": 193,
+          "width": 145,
+          "height": 124.796875
+        },
+        {
+          "x": 457.46875,
+          "y": 68.203125,
+          "right": 607.46875,
+          "bottom": 193,
+          "width": 150,
+          "height": 124.796875
+        }
+      ]
+    },
+    {
+      "name": "shop-act2",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "width": 844,
+      "height": 390,
+      "docWidth": 844,
+      "images": [
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        }
+      ],
+      "cards": [],
+      "actions": [],
+      "intents": [],
+      "portraits": []
+    },
+    {
+      "name": "event-act2",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "width": 844,
+      "height": 390,
+      "docWidth": 844,
+      "images": [
+        {
+          "ok": true
+        }
+      ],
+      "cards": [],
+      "actions": [],
+      "intents": [],
+      "portraits": []
+    },
+    {
+      "name": "rest-act2",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "width": 844,
+      "height": 390,
+      "docWidth": 844,
+      "images": [
+        {
+          "ok": true
+        }
+      ],
+      "cards": [],
+      "actions": [],
+      "intents": [],
+      "portraits": []
+    },
+    {
+      "name": "codex",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "width": 844,
+      "height": 390,
+      "docWidth": 844,
+      "images": [
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        }
+      ],
+      "cards": [
+        {
+          "id": "c11",
+          "x": 135,
+          "y": 261,
+          "right": 231,
+          "bottom": 380,
+          "width": 96,
+          "height": 119,
+          "inside": true
+        },
+        {
+          "id": "c12",
+          "x": 238,
+          "y": 261,
+          "right": 334,
+          "bottom": 380,
+          "width": 96,
+          "height": 119,
+          "inside": true
+        },
+        {
+          "id": "c13",
+          "x": 341,
+          "y": 261,
+          "right": 437,
+          "bottom": 380,
+          "width": 96,
+          "height": 119,
+          "inside": true
+        },
+        {
+          "id": "c14",
+          "x": 444,
+          "y": 261,
+          "right": 540,
+          "bottom": 380,
+          "width": 96,
+          "height": 119,
+          "inside": true
+        },
+        {
+          "id": "c15",
+          "x": 547,
+          "y": 261,
+          "right": 643,
+          "bottom": 380,
+          "width": 96,
+          "height": 119,
+          "inside": true
+        }
+      ],
+      "actions": [
+        {
+          "x": 722,
+          "y": 266.5,
+          "right": 834,
+          "bottom": 292.5,
+          "width": 112,
+          "height": 26
+        },
+        {
+          "x": 722,
+          "y": 295.5,
+          "right": 834,
+          "bottom": 321.5,
+          "width": 112,
+          "height": 26
+        },
+        {
+          "x": 722,
+          "y": 324.5,
+          "right": 776.5,
+          "bottom": 350.5,
+          "width": 54.5,
+          "height": 26
+        },
+        {
+          "x": 779.5,
+          "y": 324.5,
+          "right": 834,
+          "bottom": 350.5,
+          "width": 54.5,
+          "height": 26
+        },
+        {
+          "x": 722,
+          "y": 353.5,
+          "right": 834,
+          "bottom": 379.5,
+          "width": 112,
+          "height": 26
+        }
+      ],
+      "intents": [
+        {
+          "x": 412.3671875,
+          "y": 49.703125,
+          "right": 477.5703125,
+          "bottom": 69.203125,
+          "width": 65.203125,
+          "height": 19.5
+        },
+        {
+          "x": 587.484375,
+          "y": 48.703125,
+          "right": 652.453125,
+          "bottom": 68.203125,
+          "width": 64.96875,
+          "height": 19.5
+        }
+      ],
+      "portraits": [
+        {
+          "x": 149.015625,
+          "y": 68.203125,
+          "right": 294.015625,
+          "bottom": 193,
+          "width": 145,
+          "height": 124.796875
+        },
+        {
+          "x": 369.96875,
+          "y": 68.203125,
+          "right": 519.96875,
+          "bottom": 193,
+          "width": 150,
+          "height": 124.796875
+        },
+        {
+          "x": 544.96875,
+          "y": 67.203125,
+          "right": 694.96875,
+          "bottom": 192,
+          "width": 150,
+          "height": 124.796875
+        }
+      ]
+    },
+    {
+      "name": "atlas-01",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "width": 844,
+      "height": 390,
+      "docWidth": 844,
+      "images": [
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        }
+      ],
+      "cards": [],
+      "actions": [],
+      "intents": [],
+      "portraits": []
+    },
+    {
+      "name": "atlas-02",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "width": 844,
+      "height": 390,
+      "docWidth": 844,
+      "images": [
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        }
+      ],
+      "cards": [],
+      "actions": [],
+      "intents": [],
+      "portraits": []
+    },
+    {
+      "name": "atlas-03",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "width": 844,
+      "height": 390,
+      "docWidth": 844,
+      "images": [
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        }
+      ],
+      "cards": [],
+      "actions": [],
+      "intents": [],
+      "portraits": []
+    },
+    {
+      "name": "atlas-04",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "width": 844,
+      "height": 390,
+      "docWidth": 844,
+      "images": [
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        }
+      ],
+      "cards": [],
+      "actions": [],
+      "intents": [],
+      "portraits": []
+    },
+    {
+      "name": "atlas-05",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "width": 844,
+      "height": 390,
+      "docWidth": 844,
+      "images": [
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        }
+      ],
+      "cards": [],
+      "actions": [],
+      "intents": [],
+      "portraits": []
+    },
+    {
+      "name": "atlas-06",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "width": 844,
+      "height": 390,
+      "docWidth": 844,
+      "images": [
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        }
+      ],
+      "cards": [],
+      "actions": [],
+      "intents": [],
+      "portraits": []
+    },
+    {
+      "name": "atlas-07",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "width": 844,
+      "height": 390,
+      "docWidth": 844,
+      "images": [
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        }
+      ],
+      "cards": [],
+      "actions": [],
+      "intents": [],
+      "portraits": []
+    },
+    {
+      "name": "atlas-08",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "width": 844,
+      "height": 390,
+      "docWidth": 844,
+      "images": [
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        }
+      ],
+      "cards": [],
+      "actions": [],
+      "intents": [],
+      "portraits": []
+    },
+    {
+      "name": "atlas-09",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "width": 844,
+      "height": 390,
+      "docWidth": 844,
+      "images": [
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        }
+      ],
+      "cards": [],
+      "actions": [],
+      "intents": [],
+      "portraits": []
+    },
+    {
+      "name": "menu",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "width": 667,
+      "height": 375,
+      "docWidth": 667,
+      "images": [
+        {
+          "ok": true
+        }
+      ],
+      "cards": [],
+      "actions": [],
+      "intents": [],
+      "portraits": []
+    },
+    {
+      "name": "achievements",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "width": 667,
+      "height": 375,
+      "docWidth": 667,
+      "images": [],
+      "cards": [],
+      "actions": [],
+      "intents": [],
+      "portraits": []
+    },
+    {
+      "name": "history",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "width": 667,
+      "height": 375,
+      "docWidth": 667,
+      "images": [],
+      "cards": [],
+      "actions": [],
+      "intents": [],
+      "portraits": []
+    },
+    {
+      "name": "select",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "width": 667,
+      "height": 375,
+      "docWidth": 667,
+      "images": [
+        {
+          "ok": true
+        }
+      ],
+      "cards": [],
+      "actions": [],
+      "intents": [],
+      "portraits": []
+    },
+    {
+      "name": "select-lamplighter",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "width": 667,
+      "height": 375,
+      "docWidth": 667,
+      "images": [
+        {
+          "ok": true
+        }
+      ],
+      "cards": [],
+      "actions": [],
+      "intents": [],
+      "portraits": []
+    },
+    {
+      "name": "map",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "width": 667,
+      "height": 375,
+      "docWidth": 667,
+      "images": [],
+      "cards": [],
+      "actions": [],
+      "intents": [],
+      "portraits": []
+    },
+    {
+      "name": "battle",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "width": 667,
+      "height": 375,
+      "docWidth": 667,
+      "images": [
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        }
+      ],
+      "cards": [
+        {
+          "id": "c11",
+          "x": 54,
+          "y": 246,
+          "right": 140,
+          "bottom": 365,
+          "width": 86,
+          "height": 119,
+          "inside": true
+        },
+        {
+          "id": "c12",
+          "x": 147,
+          "y": 246,
+          "right": 233,
+          "bottom": 365,
+          "width": 86,
+          "height": 119,
+          "inside": true
+        },
+        {
+          "id": "c13",
+          "x": 240,
+          "y": 246,
+          "right": 326,
+          "bottom": 365,
+          "width": 86,
+          "height": 119,
+          "inside": true
+        },
+        {
+          "id": "c14",
+          "x": 333,
+          "y": 246,
+          "right": 419,
+          "bottom": 365,
+          "width": 86,
+          "height": 119,
+          "inside": true
+        },
+        {
+          "id": "c15",
+          "x": 426,
+          "y": 246,
+          "right": 512,
+          "bottom": 365,
+          "width": 86,
+          "height": 119,
+          "inside": true
+        }
+      ],
+      "actions": [
+        {
+          "x": 565,
+          "y": 249.703125,
+          "right": 660,
+          "bottom": 275.703125,
+          "width": 95,
+          "height": 26
+        },
+        {
+          "x": 565,
+          "y": 278.703125,
+          "right": 660,
+          "bottom": 304.703125,
+          "width": 95,
+          "height": 26
+        },
+        {
+          "x": 565,
+          "y": 307.703125,
+          "right": 611,
+          "bottom": 337.296875,
+          "width": 46,
+          "height": 29.59375
+        },
+        {
+          "x": 614,
+          "y": 307.703125,
+          "right": 660,
+          "bottom": 337.296875,
+          "width": 46,
+          "height": 29.59375
+        },
+        {
+          "x": 565,
+          "y": 340.296875,
+          "right": 660,
+          "bottom": 366.296875,
+          "width": 95,
+          "height": 26
+        }
+      ],
+      "intents": [
+        {
+          "x": 316.2421875,
+          "y": 39.5,
+          "right": 381.4453125,
+          "bottom": 59,
+          "width": 65.203125,
+          "height": 19.5
+        },
+        {
+          "x": 464.359375,
+          "y": 38.5,
+          "right": 529.328125,
+          "bottom": 58,
+          "width": 64.96875,
+          "height": 19.5
+        }
+      ],
+      "portraits": [
+        {
+          "x": 101.15625,
+          "y": 58,
+          "right": 233.15625,
+          "bottom": 178,
+          "width": 132,
+          "height": 120
+        },
+        {
+          "x": 279.84375,
+          "y": 58,
+          "right": 417.84375,
+          "bottom": 178,
+          "width": 138,
+          "height": 120
+        },
+        {
+          "x": 427.84375,
+          "y": 57,
+          "right": 565.84375,
+          "bottom": 177,
+          "width": 138,
+          "height": 120
+        }
+      ]
+    },
+    {
+      "name": "elite",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "width": 667,
+      "height": 375,
+      "docWidth": 667,
+      "images": [
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        }
+      ],
+      "cards": [
+        {
+          "id": "c11",
+          "x": 54,
+          "y": 246,
+          "right": 140,
+          "bottom": 365,
+          "width": 86,
+          "height": 119,
+          "inside": true
+        },
+        {
+          "id": "c12",
+          "x": 147,
+          "y": 246,
+          "right": 233,
+          "bottom": 365,
+          "width": 86,
+          "height": 119,
+          "inside": true
+        },
+        {
+          "id": "c13",
+          "x": 240,
+          "y": 246,
+          "right": 326,
+          "bottom": 365,
+          "width": 86,
+          "height": 119,
+          "inside": true
+        },
+        {
+          "id": "c14",
+          "x": 333,
+          "y": 246,
+          "right": 419,
+          "bottom": 365,
+          "width": 86,
+          "height": 119,
+          "inside": true
+        },
+        {
+          "id": "c15",
+          "x": 426,
+          "y": 246,
+          "right": 512,
+          "bottom": 365,
+          "width": 86,
+          "height": 119,
+          "inside": true
+        }
+      ],
+      "actions": [
+        {
+          "x": 565,
+          "y": 249.703125,
+          "right": 660,
+          "bottom": 275.703125,
+          "width": 95,
+          "height": 26
+        },
+        {
+          "x": 565,
+          "y": 278.703125,
+          "right": 660,
+          "bottom": 304.703125,
+          "width": 95,
+          "height": 26
+        },
+        {
+          "x": 565,
+          "y": 307.703125,
+          "right": 611,
+          "bottom": 337.296875,
+          "width": 46,
+          "height": 29.59375
+        },
+        {
+          "x": 614,
+          "y": 307.703125,
+          "right": 660,
+          "bottom": 337.296875,
+          "width": 46,
+          "height": 29.59375
+        },
+        {
+          "x": 565,
+          "y": 340.296875,
+          "right": 660,
+          "bottom": 366.296875,
+          "width": 95,
+          "height": 26
+        }
+      ],
+      "intents": [
+        {
+          "x": 316.2421875,
+          "y": 39.5,
+          "right": 381.4453125,
+          "bottom": 59,
+          "width": 65.203125,
+          "height": 19.5
+        },
+        {
+          "x": 464.359375,
+          "y": 38.5,
+          "right": 529.328125,
+          "bottom": 58,
+          "width": 64.96875,
+          "height": 19.5
+        }
+      ],
+      "portraits": [
+        {
+          "x": 101.15625,
+          "y": 58,
+          "right": 233.15625,
+          "bottom": 178,
+          "width": 132,
+          "height": 120
+        },
+        {
+          "x": 279.84375,
+          "y": 58,
+          "right": 417.84375,
+          "bottom": 178,
+          "width": 138,
+          "height": 120
+        },
+        {
+          "x": 427.84375,
+          "y": 57,
+          "right": 565.84375,
+          "bottom": 177,
+          "width": 138,
+          "height": 120
+        }
+      ]
+    },
+    {
+      "name": "boss",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "width": 667,
+      "height": 375,
+      "docWidth": 667,
+      "images": [
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        }
+      ],
+      "cards": [
+        {
+          "id": "c11",
+          "x": 54,
+          "y": 246,
+          "right": 140,
+          "bottom": 365,
+          "width": 86,
+          "height": 119,
+          "inside": true
+        },
+        {
+          "id": "c12",
+          "x": 147,
+          "y": 246,
+          "right": 233,
+          "bottom": 365,
+          "width": 86,
+          "height": 119,
+          "inside": true
+        },
+        {
+          "id": "c13",
+          "x": 240,
+          "y": 246,
+          "right": 326,
+          "bottom": 365,
+          "width": 86,
+          "height": 119,
+          "inside": true
+        },
+        {
+          "id": "c14",
+          "x": 333,
+          "y": 246,
+          "right": 419,
+          "bottom": 365,
+          "width": 86,
+          "height": 119,
+          "inside": true
+        },
+        {
+          "id": "c15",
+          "x": 426,
+          "y": 246,
+          "right": 512,
+          "bottom": 365,
+          "width": 86,
+          "height": 119,
+          "inside": true
+        }
+      ],
+      "actions": [
+        {
+          "x": 565,
+          "y": 249.703125,
+          "right": 660,
+          "bottom": 275.703125,
+          "width": 95,
+          "height": 26
+        },
+        {
+          "x": 565,
+          "y": 278.703125,
+          "right": 660,
+          "bottom": 304.703125,
+          "width": 95,
+          "height": 26
+        },
+        {
+          "x": 565,
+          "y": 307.703125,
+          "right": 611,
+          "bottom": 337.296875,
+          "width": 46,
+          "height": 29.59375
+        },
+        {
+          "x": 614,
+          "y": 307.703125,
+          "right": 660,
+          "bottom": 337.296875,
+          "width": 46,
+          "height": 29.59375
+        },
+        {
+          "x": 565,
+          "y": 340.296875,
+          "right": 660,
+          "bottom": 366.296875,
+          "width": 95,
+          "height": 26
+        }
+      ],
+      "intents": [
+        {
+          "x": 387.3359375,
+          "y": 39.5,
+          "right": 458.3515625,
+          "bottom": 59,
+          "width": 71.015625,
+          "height": 19.5
+        }
+      ],
+      "portraits": [
+        {
+          "x": 175.15625,
+          "y": 58,
+          "right": 307.15625,
+          "bottom": 178,
+          "width": 132,
+          "height": 120
+        },
+        {
+          "x": 353.84375,
+          "y": 58,
+          "right": 491.84375,
+          "bottom": 178,
+          "width": 138,
+          "height": 120
+        }
+      ]
+    },
+    {
+      "name": "shop",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "width": 667,
+      "height": 375,
+      "docWidth": 667,
+      "images": [
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        }
+      ],
+      "cards": [],
+      "actions": [],
+      "intents": [],
+      "portraits": []
+    },
+    {
+      "name": "event",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "width": 667,
+      "height": 375,
+      "docWidth": 667,
+      "images": [
+        {
+          "ok": true
+        }
+      ],
+      "cards": [],
+      "actions": [],
+      "intents": [],
+      "portraits": []
+    },
+    {
+      "name": "rest",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "width": 667,
+      "height": 375,
+      "docWidth": 667,
+      "images": [
+        {
+          "ok": true
+        }
+      ],
+      "cards": [],
+      "actions": [],
+      "intents": [],
+      "portraits": []
+    },
+    {
+      "name": "map-act2",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "width": 667,
+      "height": 375,
+      "docWidth": 667,
+      "images": [],
+      "cards": [],
+      "actions": [],
+      "intents": [],
+      "portraits": []
+    },
+    {
+      "name": "battle-act2",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "width": 667,
+      "height": 375,
+      "docWidth": 667,
+      "images": [
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        }
+      ],
+      "cards": [
+        {
+          "id": "c11",
+          "x": 54,
+          "y": 246,
+          "right": 140,
+          "bottom": 365,
+          "width": 86,
+          "height": 119,
+          "inside": true
+        },
+        {
+          "id": "c12",
+          "x": 147,
+          "y": 246,
+          "right": 233,
+          "bottom": 365,
+          "width": 86,
+          "height": 119,
+          "inside": true
+        },
+        {
+          "id": "c13",
+          "x": 240,
+          "y": 246,
+          "right": 326,
+          "bottom": 365,
+          "width": 86,
+          "height": 119,
+          "inside": true
+        },
+        {
+          "id": "c14",
+          "x": 333,
+          "y": 246,
+          "right": 419,
+          "bottom": 365,
+          "width": 86,
+          "height": 119,
+          "inside": true
+        },
+        {
+          "id": "c15",
+          "x": 426,
+          "y": 246,
+          "right": 512,
+          "bottom": 365,
+          "width": 86,
+          "height": 119,
+          "inside": true
+        }
+      ],
+      "actions": [
+        {
+          "x": 565,
+          "y": 249.703125,
+          "right": 660,
+          "bottom": 275.703125,
+          "width": 95,
+          "height": 26
+        },
+        {
+          "x": 565,
+          "y": 278.703125,
+          "right": 660,
+          "bottom": 304.703125,
+          "width": 95,
+          "height": 26
+        },
+        {
+          "x": 565,
+          "y": 307.703125,
+          "right": 611,
+          "bottom": 337.296875,
+          "width": 46,
+          "height": 29.59375
+        },
+        {
+          "x": 614,
+          "y": 307.703125,
+          "right": 660,
+          "bottom": 337.296875,
+          "width": 46,
+          "height": 29.59375
+        },
+        {
+          "x": 565,
+          "y": 340.296875,
+          "right": 660,
+          "bottom": 366.296875,
+          "width": 95,
+          "height": 26
+        }
+      ],
+      "intents": [
+        {
+          "x": 316.2421875,
+          "y": 39.5,
+          "right": 381.4453125,
+          "bottom": 59,
+          "width": 65.203125,
+          "height": 19.5
+        },
+        {
+          "x": 455.265625,
+          "y": 38.5,
+          "right": 538.421875,
+          "bottom": 58,
+          "width": 83.15625,
+          "height": 19.5
+        }
+      ],
+      "portraits": [
+        {
+          "x": 101.15625,
+          "y": 58,
+          "right": 233.15625,
+          "bottom": 178,
+          "width": 132,
+          "height": 120
+        },
+        {
+          "x": 279.84375,
+          "y": 58,
+          "right": 417.84375,
+          "bottom": 178,
+          "width": 138,
+          "height": 120
+        },
+        {
+          "x": 427.84375,
+          "y": 57,
+          "right": 565.84375,
+          "bottom": 177,
+          "width": 138,
+          "height": 120
+        }
+      ]
+    },
+    {
+      "name": "elite-act2",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "width": 667,
+      "height": 375,
+      "docWidth": 667,
+      "images": [
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        }
+      ],
+      "cards": [
+        {
+          "id": "c11",
+          "x": 54,
+          "y": 246,
+          "right": 140,
+          "bottom": 365,
+          "width": 86,
+          "height": 119,
+          "inside": true
+        },
+        {
+          "id": "c12",
+          "x": 147,
+          "y": 246,
+          "right": 233,
+          "bottom": 365,
+          "width": 86,
+          "height": 119,
+          "inside": true
+        },
+        {
+          "id": "c13",
+          "x": 240,
+          "y": 246,
+          "right": 326,
+          "bottom": 365,
+          "width": 86,
+          "height": 119,
+          "inside": true
+        },
+        {
+          "id": "c14",
+          "x": 333,
+          "y": 246,
+          "right": 419,
+          "bottom": 365,
+          "width": 86,
+          "height": 119,
+          "inside": true
+        },
+        {
+          "id": "c15",
+          "x": 426,
+          "y": 246,
+          "right": 512,
+          "bottom": 365,
+          "width": 86,
+          "height": 119,
+          "inside": true
+        }
+      ],
+      "actions": [
+        {
+          "x": 565,
+          "y": 249.703125,
+          "right": 660,
+          "bottom": 275.703125,
+          "width": 95,
+          "height": 26
+        },
+        {
+          "x": 565,
+          "y": 278.703125,
+          "right": 660,
+          "bottom": 304.703125,
+          "width": 95,
+          "height": 26
+        },
+        {
+          "x": 565,
+          "y": 307.703125,
+          "right": 611,
+          "bottom": 337.296875,
+          "width": 46,
+          "height": 29.59375
+        },
+        {
+          "x": 614,
+          "y": 307.703125,
+          "right": 660,
+          "bottom": 337.296875,
+          "width": 46,
+          "height": 29.59375
+        },
+        {
+          "x": 565,
+          "y": 340.296875,
+          "right": 660,
+          "bottom": 366.296875,
+          "width": 95,
+          "height": 26
+        }
+      ],
+      "intents": [
+        {
+          "x": 316.2421875,
+          "y": 39.5,
+          "right": 381.4453125,
+          "bottom": 59,
+          "width": 65.203125,
+          "height": 19.5
+        },
+        {
+          "x": 455.265625,
+          "y": 38.5,
+          "right": 538.421875,
+          "bottom": 58,
+          "width": 83.15625,
+          "height": 19.5
+        }
+      ],
+      "portraits": [
+        {
+          "x": 101.15625,
+          "y": 58,
+          "right": 233.15625,
+          "bottom": 178,
+          "width": 132,
+          "height": 120
+        },
+        {
+          "x": 279.84375,
+          "y": 58,
+          "right": 417.84375,
+          "bottom": 178,
+          "width": 138,
+          "height": 120
+        },
+        {
+          "x": 427.84375,
+          "y": 57,
+          "right": 565.84375,
+          "bottom": 177,
+          "width": 138,
+          "height": 120
+        }
+      ]
+    },
+    {
+      "name": "boss-act2",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "width": 667,
+      "height": 375,
+      "docWidth": 667,
+      "images": [
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        }
+      ],
+      "cards": [
+        {
+          "id": "c11",
+          "x": 54,
+          "y": 246,
+          "right": 140,
+          "bottom": 365,
+          "width": 86,
+          "height": 119,
+          "inside": true
+        },
+        {
+          "id": "c12",
+          "x": 147,
+          "y": 246,
+          "right": 233,
+          "bottom": 365,
+          "width": 86,
+          "height": 119,
+          "inside": true
+        },
+        {
+          "id": "c13",
+          "x": 240,
+          "y": 246,
+          "right": 326,
+          "bottom": 365,
+          "width": 86,
+          "height": 119,
+          "inside": true
+        },
+        {
+          "id": "c14",
+          "x": 333,
+          "y": 246,
+          "right": 419,
+          "bottom": 365,
+          "width": 86,
+          "height": 119,
+          "inside": true
+        },
+        {
+          "id": "c15",
+          "x": 426,
+          "y": 246,
+          "right": 512,
+          "bottom": 365,
+          "width": 86,
+          "height": 119,
+          "inside": true
+        }
+      ],
+      "actions": [
+        {
+          "x": 565,
+          "y": 249.703125,
+          "right": 660,
+          "bottom": 275.703125,
+          "width": 95,
+          "height": 26
+        },
+        {
+          "x": 565,
+          "y": 278.703125,
+          "right": 660,
+          "bottom": 304.703125,
+          "width": 95,
+          "height": 26
+        },
+        {
+          "x": 565,
+          "y": 307.703125,
+          "right": 611,
+          "bottom": 337.296875,
+          "width": 46,
+          "height": 29.59375
+        },
+        {
+          "x": 614,
+          "y": 307.703125,
+          "right": 660,
+          "bottom": 337.296875,
+          "width": 46,
+          "height": 29.59375
+        },
+        {
+          "x": 565,
+          "y": 340.296875,
+          "right": 660,
+          "bottom": 366.296875,
+          "width": 95,
+          "height": 26
+        }
+      ],
+      "intents": [
+        {
+          "x": 370.0390625,
+          "y": 39.5,
+          "right": 475.6484375,
+          "bottom": 59,
+          "width": 105.609375,
+          "height": 19.5
+        }
+      ],
+      "portraits": [
+        {
+          "x": 175.15625,
+          "y": 58,
+          "right": 307.15625,
+          "bottom": 178,
+          "width": 132,
+          "height": 120
+        },
+        {
+          "x": 353.84375,
+          "y": 58,
+          "right": 491.84375,
+          "bottom": 178,
+          "width": 138,
+          "height": 120
+        }
+      ]
+    },
+    {
+      "name": "shop-act2",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "width": 667,
+      "height": 375,
+      "docWidth": 667,
+      "images": [
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        }
+      ],
+      "cards": [],
+      "actions": [],
+      "intents": [],
+      "portraits": []
+    },
+    {
+      "name": "event-act2",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "width": 667,
+      "height": 375,
+      "docWidth": 667,
+      "images": [
+        {
+          "ok": true
+        }
+      ],
+      "cards": [],
+      "actions": [],
+      "intents": [],
+      "portraits": []
+    },
+    {
+      "name": "rest-act2",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "width": 667,
+      "height": 375,
+      "docWidth": 667,
+      "images": [
+        {
+          "ok": true
+        }
+      ],
+      "cards": [],
+      "actions": [],
+      "intents": [],
+      "portraits": []
+    },
+    {
+      "name": "codex",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "width": 667,
+      "height": 375,
+      "docWidth": 667,
+      "images": [
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        }
+      ],
+      "cards": [
+        {
+          "id": "c11",
+          "x": 54,
+          "y": 246,
+          "right": 140,
+          "bottom": 365,
+          "width": 86,
+          "height": 119,
+          "inside": true
+        },
+        {
+          "id": "c12",
+          "x": 147,
+          "y": 246,
+          "right": 233,
+          "bottom": 365,
+          "width": 86,
+          "height": 119,
+          "inside": true
+        },
+        {
+          "id": "c13",
+          "x": 240,
+          "y": 246,
+          "right": 326,
+          "bottom": 365,
+          "width": 86,
+          "height": 119,
+          "inside": true
+        },
+        {
+          "id": "c14",
+          "x": 333,
+          "y": 246,
+          "right": 419,
+          "bottom": 365,
+          "width": 86,
+          "height": 119,
+          "inside": true
+        },
+        {
+          "id": "c15",
+          "x": 426,
+          "y": 246,
+          "right": 512,
+          "bottom": 365,
+          "width": 86,
+          "height": 119,
+          "inside": true
+        }
+      ],
+      "actions": [
+        {
+          "x": 565,
+          "y": 249.703125,
+          "right": 660,
+          "bottom": 275.703125,
+          "width": 95,
+          "height": 26
+        },
+        {
+          "x": 565,
+          "y": 278.703125,
+          "right": 660,
+          "bottom": 304.703125,
+          "width": 95,
+          "height": 26
+        },
+        {
+          "x": 565,
+          "y": 307.703125,
+          "right": 611,
+          "bottom": 337.296875,
+          "width": 46,
+          "height": 29.59375
+        },
+        {
+          "x": 614,
+          "y": 307.703125,
+          "right": 660,
+          "bottom": 337.296875,
+          "width": 46,
+          "height": 29.59375
+        },
+        {
+          "x": 565,
+          "y": 340.296875,
+          "right": 660,
+          "bottom": 366.296875,
+          "width": 95,
+          "height": 26
+        }
+      ],
+      "intents": [
+        {
+          "x": 316.2421875,
+          "y": 39.5,
+          "right": 381.4453125,
+          "bottom": 59,
+          "width": 65.203125,
+          "height": 19.5
+        },
+        {
+          "x": 464.359375,
+          "y": 38.5,
+          "right": 529.328125,
+          "bottom": 58,
+          "width": 64.96875,
+          "height": 19.5
+        }
+      ],
+      "portraits": [
+        {
+          "x": 101.15625,
+          "y": 58,
+          "right": 233.15625,
+          "bottom": 178,
+          "width": 132,
+          "height": 120
+        },
+        {
+          "x": 279.84375,
+          "y": 58,
+          "right": 417.84375,
+          "bottom": 178,
+          "width": 138,
+          "height": 120
+        },
+        {
+          "x": 427.84375,
+          "y": 57,
+          "right": 565.84375,
+          "bottom": 177,
+          "width": 138,
+          "height": 120
+        }
+      ]
+    }
+  ],
+  "cardMappings": [
+    {
+      "id": "cut",
+      "up": false,
+      "name": "余烬斩",
+      "mapping": "url('../assets/cards/v7/cut.svg')",
+      "ariaLabel": "余烬斩，1能量。对目标造成6伤害。"
+    },
+    {
+      "id": "cut",
+      "up": true,
+      "name": "余烬斩",
+      "mapping": "url('../assets/cards/v7/cut.svg')",
+      "ariaLabel": "余烬斩，1能量。对目标造成9伤害。"
+    },
+    {
+      "id": "guard",
+      "up": false,
+      "name": "守夜",
+      "mapping": "url('../assets/cards/v7/guard.svg')",
+      "ariaLabel": "守夜，1能量。获得6格挡。"
+    },
+    {
+      "id": "guard",
+      "up": true,
+      "name": "守夜",
+      "mapping": "url('../assets/cards/v7/guard.svg')",
+      "ariaLabel": "守夜，1能量。获得9格挡。"
+    },
+    {
+      "id": "spark",
+      "up": false,
+      "name": "火种",
+      "mapping": "url('../assets/cards/v7/spark.svg')",
+      "ariaLabel": "火种，0能量。获得1余烬。"
+    },
+    {
+      "id": "spark",
+      "up": true,
+      "name": "火种",
+      "mapping": "url('../assets/cards/v7/spark.svg')",
+      "ariaLabel": "火种，0能量。获得2余烬。"
+    },
+    {
+      "id": "kindle",
+      "up": false,
+      "name": "借火",
+      "mapping": "url('../assets/cards/v7/kindle.svg')",
+      "ariaLabel": "借火，1能量。对目标造成5伤害；使目标获得3灼烧（行动后每层造成2点，先削格挡再清空）。"
+    },
+    {
+      "id": "kindle",
+      "up": true,
+      "name": "借火",
+      "mapping": "url('../assets/cards/v7/kindle.svg')",
+      "ariaLabel": "借火，1能量。对目标造成8伤害；使目标获得5灼烧（行动后每层造成2点，先削格挡再清空）。"
+    },
+    {
+      "id": "cleave",
+      "up": false,
+      "name": "断灯",
+      "mapping": "url('../assets/cards/v7/cleave.svg')",
+      "ariaLabel": "断灯，2能量。对所有敌人造成11伤害。"
+    },
+    {
+      "id": "cleave",
+      "up": true,
+      "name": "断灯",
+      "mapping": "url('../assets/cards/v7/cleave.svg')",
+      "ariaLabel": "断灯，2能量。对所有敌人造成15伤害。"
+    },
+    {
+      "id": "ashwall",
+      "up": false,
+      "name": "烬墙",
+      "mapping": "url('../assets/cards/v7/ashwall.svg')",
+      "ariaLabel": "烬墙，1能量。获得8格挡；获得1余烬。"
+    },
+    {
+      "id": "ashwall",
+      "up": true,
+      "name": "烬墙",
+      "mapping": "url('../assets/cards/v7/ashwall.svg')",
+      "ariaLabel": "烬墙，1能量。获得11格挡；获得1余烬。"
+    },
+    {
+      "id": "needle",
+      "up": false,
+      "name": "青毒针",
+      "mapping": "url('../assets/cards/v7/needle.svg')",
+      "ariaLabel": "青毒针，1能量。对目标造成3伤害；使目标获得3中毒（行动前按层数伤害并减1层，无视格挡）。"
+    },
+    {
+      "id": "needle",
+      "up": true,
+      "name": "青毒针",
+      "mapping": "url('../assets/cards/v7/needle.svg')",
+      "ariaLabel": "青毒针，1能量。对目标造成5伤害；使目标获得5中毒（行动前按层数伤害并减1层，无视格挡）。"
+    },
+    {
+      "id": "mist",
+      "up": false,
+      "name": "雾隐",
+      "mapping": "url('../assets/cards/v7/mist.svg')",
+      "ariaLabel": "雾隐，1能量。获得5格挡；使目标获得2虚弱。"
+    },
+    {
+      "id": "mist",
+      "up": true,
+      "name": "雾隐",
+      "mapping": "url('../assets/cards/v7/mist.svg')",
+      "ariaLabel": "雾隐，1能量。获得8格挡；使目标获得3虚弱。"
+    },
+    {
+      "id": "inferno",
+      "up": false,
+      "name": "焚城",
+      "mapping": "url('../assets/cards/v7/inferno.svg')",
+      "ariaLabel": "焚城，2能量。对目标造成18伤害；使目标获得4灼烧（行动后每层造成2点，先削格挡再清空）。"
+    },
+    {
+      "id": "inferno",
+      "up": true,
+      "name": "焚城",
+      "mapping": "url('../assets/cards/v7/inferno.svg')",
+      "ariaLabel": "焚城，2能量。对目标造成23伤害；使目标获得6灼烧（行动后每层造成2点，先削格挡再清空）。"
+    },
+    {
+      "id": "cinder",
+      "up": false,
+      "name": "烬雨",
+      "mapping": "url('../assets/cards/v7/cinder.svg')",
+      "ariaLabel": "烬雨，1能量。对所有敌人造成4伤害；使所有敌人获得2灼烧（行动后每层造成2点，先削格挡再清空）。"
+    },
+    {
+      "id": "cinder",
+      "up": true,
+      "name": "烬雨",
+      "mapping": "url('../assets/cards/v7/cinder.svg')",
+      "ariaLabel": "烬雨，1能量。对所有敌人造成6伤害；使所有敌人获得3灼烧（行动后每层造成2点，先削格挡再清空）。"
+    },
+    {
+      "id": "bell",
+      "up": false,
+      "name": "铜铃",
+      "mapping": "url('../assets/cards/v7/bell.svg')",
+      "ariaLabel": "铜铃，0能量。获得3格挡；抽1张牌。"
+    },
+    {
+      "id": "bell",
+      "up": true,
+      "name": "铜铃",
+      "mapping": "url('../assets/cards/v7/bell.svg')",
+      "ariaLabel": "铜铃，0能量。获得5格挡；抽1张牌。"
+    },
+    {
+      "id": "sunder",
+      "up": false,
+      "name": "碎碑",
+      "mapping": "url('../assets/cards/v7/sunder.svg')",
+      "ariaLabel": "碎碑，1能量。对目标造成7伤害；使目标获得2易伤。"
+    },
+    {
+      "id": "sunder",
+      "up": true,
+      "name": "碎碑",
+      "mapping": "url('../assets/cards/v7/sunder.svg')",
+      "ariaLabel": "碎碑，1能量。对目标造成10伤害；使目标获得3易伤。"
+    },
+    {
+      "id": "thorns",
+      "up": false,
+      "name": "棘甲",
+      "mapping": "url('../assets/cards/v7/thorns.svg')",
+      "ariaLabel": "棘甲，1能量。获得3反伤。打出后本场移除。"
+    },
+    {
+      "id": "thorns",
+      "up": true,
+      "name": "棘甲",
+      "mapping": "url('../assets/cards/v7/thorns.svg')",
+      "ariaLabel": "棘甲，1能量。获得4反伤。打出后本场移除。"
+    },
+    {
+      "id": "venom",
+      "up": false,
+      "name": "养蛊",
+      "mapping": "url('../assets/cards/v7/venom.svg')",
+      "ariaLabel": "养蛊，1能量。每回合开始时，使所有敌人获得1中毒。打出后本场移除。"
+    },
+    {
+      "id": "venom",
+      "up": true,
+      "name": "养蛊",
+      "mapping": "url('../assets/cards/v7/venom.svg')",
+      "ariaLabel": "养蛊，1能量。每回合开始时，使所有敌人获得2中毒。打出后本场移除。"
+    },
+    {
+      "id": "focus",
+      "up": false,
+      "name": "燃心",
+      "mapping": "url('../assets/cards/v7/focus.svg')",
+      "ariaLabel": "燃心，1能量。获得2力量。打出后本场移除。"
+    },
+    {
+      "id": "focus",
+      "up": true,
+      "name": "燃心",
+      "mapping": "url('../assets/cards/v7/focus.svg')",
+      "ariaLabel": "燃心，1能量。获得3力量。打出后本场移除。"
+    },
+    {
+      "id": "bastion",
+      "up": false,
+      "name": "沉城",
+      "mapping": "url('../assets/cards/v7/bastion.svg')",
+      "ariaLabel": "沉城，2能量。获得16格挡。"
+    },
+    {
+      "id": "bastion",
+      "up": true,
+      "name": "沉城",
+      "mapping": "url('../assets/cards/v7/bastion.svg')",
+      "ariaLabel": "沉城，2能量。获得21格挡。"
+    },
+    {
+      "id": "moss",
+      "up": false,
+      "name": "苔息",
+      "mapping": "url('../assets/cards/v7/moss.svg')",
+      "ariaLabel": "苔息，1能量。获得3再生。"
+    },
+    {
+      "id": "moss",
+      "up": true,
+      "name": "苔息",
+      "mapping": "url('../assets/cards/v7/moss.svg')",
+      "ariaLabel": "苔息，1能量。获得4再生。"
+    },
+    {
+      "id": "echo",
+      "up": false,
+      "name": "回声",
+      "mapping": "url('../assets/cards/v7/echo.svg')",
+      "ariaLabel": "回声，0能量。抽2张牌。"
+    },
+    {
+      "id": "echo",
+      "up": true,
+      "name": "回声",
+      "mapping": "url('../assets/cards/v7/echo.svg')",
+      "ariaLabel": "回声，0能量。抽3张牌。"
+    },
+    {
+      "id": "toxic",
+      "up": false,
+      "name": "蚀骨",
+      "mapping": "url('../assets/cards/v7/toxic.svg')",
+      "ariaLabel": "蚀骨，2能量。使目标获得7中毒（行动前按层数伤害并减1层，无视格挡）。"
+    },
+    {
+      "id": "toxic",
+      "up": true,
+      "name": "蚀骨",
+      "mapping": "url('../assets/cards/v7/toxic.svg')",
+      "ariaLabel": "蚀骨，2能量。使目标获得10中毒（行动前按层数伤害并减1层，无视格挡）。"
+    },
+    {
+      "id": "lantern",
+      "up": false,
+      "name": "悬灯",
+      "mapping": "url('../assets/cards/v7/lantern.svg')",
+      "ariaLabel": "悬灯，1能量。获得1能量；抽2张牌。"
+    },
+    {
+      "id": "lantern",
+      "up": true,
+      "name": "悬灯",
+      "mapping": "url('../assets/cards/v7/lantern.svg')",
+      "ariaLabel": "悬灯，1能量。获得1能量；抽3张牌。"
+    },
+    {
+      "id": "twinflame",
+      "up": false,
+      "name": "双生焰",
+      "mapping": "url('../assets/cards/v7/twinflame.svg')",
+      "ariaLabel": "双生焰，1能量。对目标造成4伤害，连续2次。"
+    },
+    {
+      "id": "twinflame",
+      "up": true,
+      "name": "双生焰",
+      "mapping": "url('../assets/cards/v7/twinflame.svg')",
+      "ariaLabel": "双生焰，1能量。对目标造成6伤害，连续2次。"
+    },
+    {
+      "id": "firestep",
+      "up": false,
+      "name": "踏火",
+      "mapping": "url('../assets/cards/v7/firestep.svg')",
+      "ariaLabel": "踏火，1能量。获得4格挡；使目标获得3灼烧（行动后每层造成2点，先削格挡再清空）。"
+    },
+    {
+      "id": "firestep",
+      "up": true,
+      "name": "踏火",
+      "mapping": "url('../assets/cards/v7/firestep.svg')",
+      "ariaLabel": "踏火，1能量。获得7格挡；使目标获得5灼烧（行动后每层造成2点，先削格挡再清空）。"
+    },
+    {
+      "id": "redletter",
+      "up": false,
+      "name": "血字家书",
+      "mapping": "url('../assets/cards/v7/redletter.svg')",
+      "ariaLabel": "血字家书，0能量。失去3生命（无视格挡）；获得2能量。"
+    },
+    {
+      "id": "redletter",
+      "up": true,
+      "name": "血字家书",
+      "mapping": "url('../assets/cards/v7/redletter.svg')",
+      "ariaLabel": "血字家书，0能量。失去2生命（无视格挡）；获得2能量。"
+    },
+    {
+      "id": "oath",
+      "up": false,
+      "name": "灯前誓",
+      "mapping": "url('../assets/cards/v7/oath.svg')",
+      "ariaLabel": "灯前誓，1能量。获得2余烬；使所有敌人获得1虚弱。"
+    },
+    {
+      "id": "oath",
+      "up": true,
+      "name": "灯前誓",
+      "mapping": "url('../assets/cards/v7/oath.svg')",
+      "ariaLabel": "灯前誓，1能量。获得3余烬；使所有敌人获得1虚弱。"
+    },
+    {
+      "id": "meteor",
+      "up": false,
+      "name": "陨灯",
+      "mapping": "url('../assets/cards/v7/meteor.svg')",
+      "ariaLabel": "陨灯，3能量。对所有敌人造成14伤害；使所有敌人获得3灼烧（行动后每层造成2点，先削格挡再清空）。"
+    },
+    {
+      "id": "meteor",
+      "up": true,
+      "name": "陨灯",
+      "mapping": "url('../assets/cards/v7/meteor.svg')",
+      "ariaLabel": "陨灯，3能量。对所有敌人造成18伤害；使所有敌人获得5灼烧（行动后每层造成2点，先削格挡再清空）。"
+    },
+    {
+      "id": "scorch",
+      "up": false,
+      "name": "焦痕",
+      "mapping": "url('../assets/cards/v7/scorch.svg')",
+      "ariaLabel": "焦痕，1能量。对目标造成10伤害；使目标获得1虚弱。"
+    },
+    {
+      "id": "scorch",
+      "up": true,
+      "name": "焦痕",
+      "mapping": "url('../assets/cards/v7/scorch.svg')",
+      "ariaLabel": "焦痕，1能量。对目标造成13伤害；使目标获得2虚弱。"
+    },
+    {
+      "id": "salvage",
+      "up": false,
+      "name": "拾烬",
+      "mapping": "url('../assets/cards/v7/salvage.svg')",
+      "ariaLabel": "拾烬，1能量。抽2张牌；获得1余烬。"
+    },
+    {
+      "id": "salvage",
+      "up": true,
+      "name": "拾烬",
+      "mapping": "url('../assets/cards/v7/salvage.svg')",
+      "ariaLabel": "拾烬，1能量。抽3张牌；获得1余烬。"
+    },
+    {
+      "id": "pyre",
+      "up": false,
+      "name": "不熄炉",
+      "mapping": "url('../assets/cards/v7/pyre.svg')",
+      "ariaLabel": "不熄炉，2能量。每回合开始时获得1余烬。打出后本场移除。"
+    },
+    {
+      "id": "pyre",
+      "up": true,
+      "name": "不熄炉",
+      "mapping": "url('../assets/cards/v7/pyre.svg')",
+      "ariaLabel": "不熄炉，2能量。每回合开始时获得2余烬。打出后本场移除。"
+    },
+    {
+      "id": "phoenix",
+      "up": false,
+      "name": "归巢火",
+      "mapping": "url('../assets/cards/v7/phoenix.svg')",
+      "ariaLabel": "归巢火，1能量。回复5生命；使目标获得4灼烧（行动后每层造成2点，先削格挡再清空）。"
+    },
+    {
+      "id": "phoenix",
+      "up": true,
+      "name": "归巢火",
+      "mapping": "url('../assets/cards/v7/phoenix.svg')",
+      "ariaLabel": "归巢火，1能量。回复7生命；使目标获得6灼烧（行动后每层造成2点，先削格挡再清空）。"
+    },
+    {
+      "id": "sunwheel",
+      "up": false,
+      "name": "赤轮",
+      "mapping": "url('../assets/cards/v7/sunwheel.svg')",
+      "ariaLabel": "赤轮，2能量。对目标造成7伤害，连续3次。"
+    },
+    {
+      "id": "sunwheel",
+      "up": true,
+      "name": "赤轮",
+      "mapping": "url('../assets/cards/v7/sunwheel.svg')",
+      "ariaLabel": "赤轮，2能量。对目标造成9伤害，连续3次。"
+    },
+    {
+      "id": "burnthread",
+      "up": false,
+      "name": "烬线",
+      "mapping": "url('../assets/cards/v7/burnthread.svg')",
+      "ariaLabel": "烬线，1能量。每次燃牌，对随机存活敌人造成2伤害（不加力量）。打出后本场移除。"
+    },
+    {
+      "id": "burnthread",
+      "up": true,
+      "name": "烬线",
+      "mapping": "url('../assets/cards/v7/burnthread.svg')",
+      "ariaLabel": "烬线，1能量。每次燃牌，对随机存活敌人造成3伤害（不加力量）。打出后本场移除。"
+    },
+    {
+      "id": "warmth",
+      "up": false,
+      "name": "余温成书",
+      "mapping": "url('../assets/cards/v7/warmth.svg')",
+      "ariaLabel": "余温成书，1能量。每回合第一次燃牌，抽1张牌。打出后本场移除。"
+    },
+    {
+      "id": "warmth",
+      "up": true,
+      "name": "余温成书",
+      "mapping": "url('../assets/cards/v7/warmth.svg')",
+      "ariaLabel": "余温成书，1能量。每回合第一次燃牌，抽2张牌。打出后本场移除。"
+    },
+    {
+      "id": "fireheart",
+      "up": false,
+      "name": "燧心",
+      "mapping": "url('../assets/cards/v7/fireheart.svg')",
+      "ariaLabel": "燧心，2能量。每回合开始时获得1力量。打出后本场移除。"
+    },
+    {
+      "id": "fireheart",
+      "up": true,
+      "name": "燧心",
+      "mapping": "url('../assets/cards/v7/fireheart.svg')",
+      "ariaLabel": "燧心，2能量。每回合开始时获得2力量。打出后本场移除。"
+    },
+    {
+      "id": "blazeblade",
+      "up": false,
+      "name": "薪火刃",
+      "mapping": "url('../assets/cards/v7/blazeblade.svg')",
+      "ariaLabel": "薪火刃，1能量。造成6＋当前余烬×2的攻击伤害。"
+    },
+    {
+      "id": "blazeblade",
+      "up": true,
+      "name": "薪火刃",
+      "mapping": "url('../assets/cards/v7/blazeblade.svg')",
+      "ariaLabel": "薪火刃，1能量。造成9＋当前余烬×2的攻击伤害。"
+    },
+    {
+      "id": "ashstorm",
+      "up": false,
+      "name": "焚雪",
+      "mapping": "url('../assets/cards/v7/ashstorm.svg')",
+      "ariaLabel": "焚雪，2能量。使所有敌人获得6灼烧（行动后每层造成2点，先削格挡再清空）。"
+    },
+    {
+      "id": "ashstorm",
+      "up": true,
+      "name": "焚雪",
+      "mapping": "url('../assets/cards/v7/ashstorm.svg')",
+      "ariaLabel": "焚雪，2能量。使所有敌人获得8灼烧（行动后每层造成2点，先削格挡再清空）。"
+    },
+    {
+      "id": "sacredfire",
+      "up": false,
+      "name": "一炬天明",
+      "mapping": "url('../assets/cards/v7/sacredfire.svg')",
+      "ariaLabel": "一炬天明，3能量。对目标造成26伤害；获得2余烬。"
+    },
+    {
+      "id": "sacredfire",
+      "up": true,
+      "name": "一炬天明",
+      "mapping": "url('../assets/cards/v7/sacredfire.svg')",
+      "ariaLabel": "一炬天明，3能量。对目标造成33伤害；获得3余烬。"
+    },
+    {
+      "id": "fang",
+      "up": false,
+      "name": "蛇吻",
+      "mapping": "url('../assets/cards/v7/fang.svg')",
+      "ariaLabel": "蛇吻，0能量。对目标造成3伤害；使目标获得2中毒（行动前按层数伤害并减1层，无视格挡）。"
+    },
+    {
+      "id": "fang",
+      "up": true,
+      "name": "蛇吻",
+      "mapping": "url('../assets/cards/v7/fang.svg')",
+      "ariaLabel": "蛇吻，0能量。对目标造成5伤害；使目标获得3中毒（行动前按层数伤害并减1层，无视格挡）。"
+    },
+    {
+      "id": "spore",
+      "up": false,
+      "name": "孢雨",
+      "mapping": "url('../assets/cards/v7/spore.svg')",
+      "ariaLabel": "孢雨，1能量。使所有敌人获得2中毒（行动前按层数伤害并减1层，无视格挡）。"
+    },
+    {
+      "id": "spore",
+      "up": true,
+      "name": "孢雨",
+      "mapping": "url('../assets/cards/v7/spore.svg')",
+      "ariaLabel": "孢雨，1能量。使所有敌人获得4中毒（行动前按层数伤害并减1层，无视格挡）。"
+    },
+    {
+      "id": "dew",
+      "up": false,
+      "name": "草露",
+      "mapping": "url('../assets/cards/v7/dew.svg')",
+      "ariaLabel": "草露，1能量。获得7格挡；获得2再生。"
+    },
+    {
+      "id": "dew",
+      "up": true,
+      "name": "草露",
+      "mapping": "url('../assets/cards/v7/dew.svg')",
+      "ariaLabel": "草露，1能量。获得10格挡；获得3再生。"
+    },
+    {
+      "id": "rot",
+      "up": false,
+      "name": "腐叶",
+      "mapping": "url('../assets/cards/v7/rot.svg')",
+      "ariaLabel": "腐叶，1能量。使目标获得1虚弱；使目标获得4中毒（行动前按层数伤害并减1层，无视格挡）。"
+    },
+    {
+      "id": "rot",
+      "up": true,
+      "name": "腐叶",
+      "mapping": "url('../assets/cards/v7/rot.svg')",
+      "ariaLabel": "腐叶，1能量。使目标获得2虚弱；使目标获得6中毒（行动前按层数伤害并减1层，无视格挡）。"
+    },
+    {
+      "id": "coil",
+      "up": false,
+      "name": "蚀心刺",
+      "mapping": "url('../assets/cards/v7/coil.svg')",
+      "ariaLabel": "蚀心刺，1能量。造成6＋目标中毒层数的攻击伤害。"
+    },
+    {
+      "id": "coil",
+      "up": true,
+      "name": "蚀心刺",
+      "mapping": "url('../assets/cards/v7/coil.svg')",
+      "ariaLabel": "蚀心刺，1能量。造成9＋目标中毒层数的攻击伤害。"
+    },
+    {
+      "id": "bloom",
+      "up": false,
+      "name": "百蛊盛放",
+      "mapping": "url('../assets/cards/v7/bloom.svg')",
+      "ariaLabel": "百蛊盛放，2能量。使目标现有中毒层数变为2倍（不受烬化加倍）；使目标获得2中毒（行动前按层数伤害并减1层，无视格挡）。"
+    },
+    {
+      "id": "bloom",
+      "up": true,
+      "name": "百蛊盛放",
+      "mapping": "url('../assets/cards/v7/bloom.svg')",
+      "ariaLabel": "百蛊盛放，2能量。使目标现有中毒层数变为2倍（不受烬化加倍）；使目标获得4中毒（行动前按层数伤害并减1层，无视格挡）。"
+    },
+    {
+      "id": "dusk",
+      "up": false,
+      "name": "薄暮",
+      "mapping": "url('../assets/cards/v7/dusk.svg')",
+      "ariaLabel": "薄暮，1能量。使目标获得5中毒（行动前按层数伤害并减1层，无视格挡）；获得5格挡。"
+    },
+    {
+      "id": "dusk",
+      "up": true,
+      "name": "薄暮",
+      "mapping": "url('../assets/cards/v7/dusk.svg')",
+      "ariaLabel": "薄暮，1能量。使目标获得7中毒（行动前按层数伤害并减1层，无视格挡）；获得7格挡。"
+    },
+    {
+      "id": "slow",
+      "up": false,
+      "name": "迟暮",
+      "mapping": "url('../assets/cards/v7/slow.svg')",
+      "ariaLabel": "迟暮，1能量。使所有敌人获得2虚弱。"
+    },
+    {
+      "id": "slow",
+      "up": true,
+      "name": "迟暮",
+      "mapping": "url('../assets/cards/v7/slow.svg')",
+      "ariaLabel": "迟暮，1能量。使所有敌人获得3虚弱。"
+    },
+    {
+      "id": "herb",
+      "up": false,
+      "name": "采药",
+      "mapping": "url('../assets/cards/v7/herb.svg')",
+      "ariaLabel": "采药，1能量。回复4生命；抽1张牌。"
+    },
+    {
+      "id": "herb",
+      "up": true,
+      "name": "采药",
+      "mapping": "url('../assets/cards/v7/herb.svg')",
+      "ariaLabel": "采药，1能量。回复6生命；抽1张牌。"
+    },
+    {
+      "id": "hive",
+      "up": false,
+      "name": "蛊巢",
+      "mapping": "url('../assets/cards/v7/hive.svg')",
+      "ariaLabel": "蛊巢，2能量。每回合开始时，使所有敌人获得1中毒；使所有敌人获得2中毒（行动前按层数伤害并减1层，无视格挡）。打出后本场移除。"
+    },
+    {
+      "id": "hive",
+      "up": true,
+      "name": "蛊巢",
+      "mapping": "url('../assets/cards/v7/hive.svg')",
+      "ariaLabel": "蛊巢，2能量。每回合开始时，使所有敌人获得2中毒；使所有敌人获得3中毒（行动前按层数伤害并减1层，无视格挡）。打出后本场移除。"
+    },
+    {
+      "id": "silk",
+      "up": false,
+      "name": "缠丝",
+      "mapping": "url('../assets/cards/v7/silk.svg')",
+      "ariaLabel": "缠丝，2能量。获得10格挡；使所有敌人获得2中毒（行动前按层数伤害并减1层，无视格挡）。"
+    },
+    {
+      "id": "silk",
+      "up": true,
+      "name": "缠丝",
+      "mapping": "url('../assets/cards/v7/silk.svg')",
+      "ariaLabel": "缠丝，2能量。获得14格挡；使所有敌人获得4中毒（行动前按层数伤害并减1层，无视格挡）。"
+    },
+    {
+      "id": "ghostwalk",
+      "up": false,
+      "name": "夜渡",
+      "mapping": "url('../assets/cards/v7/ghostwalk.svg')",
+      "ariaLabel": "夜渡，1能量。获得9格挡；抽1张牌。"
+    },
+    {
+      "id": "ghostwalk",
+      "up": true,
+      "name": "夜渡",
+      "mapping": "url('../assets/cards/v7/ghostwalk.svg')",
+      "ariaLabel": "夜渡，1能量。获得12格挡；抽1张牌。"
+    },
+    {
+      "id": "toxinblade",
+      "up": false,
+      "name": "青刃",
+      "mapping": "url('../assets/cards/v7/toxinblade.svg')",
+      "ariaLabel": "青刃，1能量。对目标造成5伤害；使目标获得4中毒（行动前按层数伤害并减1层，无视格挡）。"
+    },
+    {
+      "id": "toxinblade",
+      "up": true,
+      "name": "青刃",
+      "mapping": "url('../assets/cards/v7/toxinblade.svg')",
+      "ariaLabel": "青刃，1能量。对目标造成7伤害；使目标获得6中毒（行动前按层数伤害并减1层，无视格挡）。"
+    },
+    {
+      "id": "nightdew",
+      "up": false,
+      "name": "夜露",
+      "mapping": "url('../assets/cards/v7/nightdew.svg')",
+      "ariaLabel": "夜露，1能量。使目标获得2中毒（行动前按层数伤害并减1层，无视格挡）；抽2张牌。"
+    },
+    {
+      "id": "nightdew",
+      "up": true,
+      "name": "夜露",
+      "mapping": "url('../assets/cards/v7/nightdew.svg')",
+      "ariaLabel": "夜露，1能量。使目标获得3中毒（行动前按层数伤害并减1层，无视格挡）；抽3张牌。"
+    },
+    {
+      "id": "mire",
+      "up": false,
+      "name": "泥沼",
+      "mapping": "url('../assets/cards/v7/mire.svg')",
+      "ariaLabel": "泥沼，1能量。使目标获得2易伤；使目标获得3中毒（行动前按层数伤害并减1层，无视格挡）。"
+    },
+    {
+      "id": "mire",
+      "up": true,
+      "name": "泥沼",
+      "mapping": "url('../assets/cards/v7/mire.svg')",
+      "ariaLabel": "泥沼，1能量。使目标获得3易伤；使目标获得5中毒（行动前按层数伤害并减1层，无视格挡）。"
+    },
+    {
+      "id": "incense",
+      "up": false,
+      "name": "毒香",
+      "mapping": "url('../assets/cards/v7/incense.svg')",
+      "ariaLabel": "毒香，1能量。每次攻击命中时，施加1中毒。打出后本场移除。"
+    },
+    {
+      "id": "incense",
+      "up": true,
+      "name": "毒香",
+      "mapping": "url('../assets/cards/v7/incense.svg')",
+      "ariaLabel": "毒香，1能量。每次攻击命中时，施加2中毒。打出后本场移除。"
+    },
+    {
+      "id": "decay",
+      "up": false,
+      "name": "万物归尘",
+      "mapping": "url('../assets/cards/v7/decay.svg')",
+      "ariaLabel": "万物归尘，2能量。使所有敌人获得8中毒（行动前按层数伤害并减1层，无视格挡）。"
+    },
+    {
+      "id": "decay",
+      "up": true,
+      "name": "万物归尘",
+      "mapping": "url('../assets/cards/v7/decay.svg')",
+      "ariaLabel": "万物归尘，2能量。使所有敌人获得11中毒（行动前按层数伤害并减1层，无视格挡）。"
+    },
+    {
+      "id": "lotus",
+      "up": false,
+      "name": "寒莲",
+      "mapping": "url('../assets/cards/v7/lotus.svg')",
+      "ariaLabel": "寒莲，2能量。获得4再生；获得8格挡。"
+    },
+    {
+      "id": "lotus",
+      "up": true,
+      "name": "寒莲",
+      "mapping": "url('../assets/cards/v7/lotus.svg')",
+      "ariaLabel": "寒莲，2能量。获得5再生；获得11格挡。"
+    },
+    {
+      "id": "counter",
+      "up": false,
+      "name": "铜壁回锋",
+      "mapping": "url('../assets/cards/v7/counter.svg')",
+      "ariaLabel": "铜壁回锋，1能量。造成当前格挡×1的攻击伤害。"
+    },
+    {
+      "id": "counter",
+      "up": true,
+      "name": "铜壁回锋",
+      "mapping": "url('../assets/cards/v7/counter.svg')",
+      "ariaLabel": "铜壁回锋，1能量。造成当前格挡×1.5的攻击伤害。"
+    },
+    {
+      "id": "ironwind",
+      "up": false,
+      "name": "铁风",
+      "mapping": "url('../assets/cards/v7/ironwind.svg')",
+      "ariaLabel": "铁风，1能量。获得6格挡；对目标造成6伤害。"
+    },
+    {
+      "id": "ironwind",
+      "up": true,
+      "name": "铁风",
+      "mapping": "url('../assets/cards/v7/ironwind.svg')",
+      "ariaLabel": "铁风，1能量。获得9格挡；对目标造成9伤害。"
+    },
+    {
+      "id": "tower",
+      "up": false,
+      "name": "孤塔",
+      "mapping": "url('../assets/cards/v7/tower.svg')",
+      "ariaLabel": "孤塔，3能量。获得22格挡。"
+    },
+    {
+      "id": "tower",
+      "up": true,
+      "name": "孤塔",
+      "mapping": "url('../assets/cards/v7/tower.svg')",
+      "ariaLabel": "孤塔，3能量。获得29格挡。"
+    },
+    {
+      "id": "rivet",
+      "up": false,
+      "name": "铆骨",
+      "mapping": "url('../assets/cards/v7/rivet.svg')",
+      "ariaLabel": "铆骨，1能量。获得2敏捷（每次获得格挡时额外增加对应数值）。打出后本场移除。"
+    },
+    {
+      "id": "rivet",
+      "up": true,
+      "name": "铆骨",
+      "mapping": "url('../assets/cards/v7/rivet.svg')",
+      "ariaLabel": "铆骨，1能量。获得3敏捷（每次获得格挡时额外增加对应数值）。打出后本场移除。"
+    },
+    {
+      "id": "vow",
+      "up": false,
+      "name": "三叩誓",
+      "mapping": "url('../assets/cards/v7/vow.svg')",
+      "ariaLabel": "三叩誓，1能量。每打出3张攻击牌，获得5格挡。打出后本场移除。"
+    },
+    {
+      "id": "vow",
+      "up": true,
+      "name": "三叩誓",
+      "mapping": "url('../assets/cards/v7/vow.svg')",
+      "ariaLabel": "三叩誓，1能量。每打出3张攻击牌，获得8格挡。打出后本场移除。"
+    },
+    {
+      "id": "mirror",
+      "up": false,
+      "name": "照夜铜",
+      "mapping": "url('../assets/cards/v7/mirror.svg')",
+      "ariaLabel": "照夜铜，1能量。回合结束时若有格挡，对所有敌人造成4伤害（不加力量）。打出后本场移除。"
+    },
+    {
+      "id": "mirror",
+      "up": true,
+      "name": "照夜铜",
+      "mapping": "url('../assets/cards/v7/mirror.svg')",
+      "ariaLabel": "照夜铜，1能量。回合结束时若有格挡，对所有敌人造成6伤害（不加力量）。打出后本场移除。"
+    },
+    {
+      "id": "unbroken",
+      "up": false,
+      "name": "不动城",
+      "mapping": "url('../assets/cards/v7/unbroken.svg')",
+      "ariaLabel": "不动城，2能量。下回合开始时最多保留6格挡。打出后本场移除。"
+    },
+    {
+      "id": "unbroken",
+      "up": true,
+      "name": "不动城",
+      "mapping": "url('../assets/cards/v7/unbroken.svg')",
+      "ariaLabel": "不动城，2能量。下回合开始时最多保留9格挡。打出后本场移除。"
+    },
+    {
+      "id": "parry",
+      "up": false,
+      "name": "带棘的拥抱",
+      "mapping": "url('../assets/cards/v7/parry.svg')",
+      "ariaLabel": "带棘的拥抱，1能量。获得4格挡；获得2反伤。"
+    },
+    {
+      "id": "parry",
+      "up": true,
+      "name": "带棘的拥抱",
+      "mapping": "url('../assets/cards/v7/parry.svg')",
+      "ariaLabel": "带棘的拥抱，1能量。获得7格挡；获得3反伤。"
+    },
+    {
+      "id": "chain",
+      "up": false,
+      "name": "锁江",
+      "mapping": "url('../assets/cards/v7/chain.svg')",
+      "ariaLabel": "锁江，1能量。对目标造成4伤害，连续3次。"
+    },
+    {
+      "id": "chain",
+      "up": true,
+      "name": "锁江",
+      "mapping": "url('../assets/cards/v7/chain.svg')",
+      "ariaLabel": "锁江，1能量。对目标造成5伤害，连续3次。"
+    },
+    {
+      "id": "earthquake",
+      "up": false,
+      "name": "裂地钟",
+      "mapping": "url('../assets/cards/v7/earthquake.svg')",
+      "ariaLabel": "裂地钟，2能量。对所有敌人造成8伤害；获得6格挡。"
+    },
+    {
+      "id": "earthquake",
+      "up": true,
+      "name": "裂地钟",
+      "mapping": "url('../assets/cards/v7/earthquake.svg')",
+      "ariaLabel": "裂地钟，2能量。对所有敌人造成11伤害；获得9格挡。"
+    },
+    {
+      "id": "fortify",
+      "up": false,
+      "name": "积灰成垒",
+      "mapping": "url('../assets/cards/v7/fortify.svg')",
+      "ariaLabel": "积灰成垒，1能量。获得本场燃牌数×3格挡。"
+    },
+    {
+      "id": "fortify",
+      "up": true,
+      "name": "积灰成垒",
+      "mapping": "url('../assets/cards/v7/fortify.svg')",
+      "ariaLabel": "积灰成垒，1能量。获得本场燃牌数×4格挡。"
+    },
+    {
+      "id": "greenwall",
+      "up": false,
+      "name": "苔城",
+      "mapping": "url('../assets/cards/v7/greenwall.svg')",
+      "ariaLabel": "苔城，1能量。获得所有存活敌人中毒总层数×1格挡（向下取整）。"
+    },
+    {
+      "id": "greenwall",
+      "up": true,
+      "name": "苔城",
+      "mapping": "url('../assets/cards/v7/greenwall.svg')",
+      "ariaLabel": "苔城，1能量。获得所有存活敌人中毒总层数×1.5格挡（向下取整）。"
+    },
+    {
+      "id": "resolve",
+      "up": false,
+      "name": "洗尘",
+      "mapping": "url('../assets/cards/v7/resolve.svg')",
+      "ariaLabel": "洗尘，1能量。依次清除最多2种负面状态（虚弱、易伤、中毒、灼烧）；获得5格挡。"
+    },
+    {
+      "id": "resolve",
+      "up": true,
+      "name": "洗尘",
+      "mapping": "url('../assets/cards/v7/resolve.svg')",
+      "ariaLabel": "洗尘，1能量。依次清除最多4种负面状态（虚弱、易伤、中毒、灼烧）；获得8格挡。"
+    },
+    {
+      "id": "stillwater",
+      "up": false,
+      "name": "止水",
+      "mapping": "url('../assets/cards/v7/stillwater.svg')",
+      "ariaLabel": "止水，1能量。抽2张牌；获得3格挡。"
+    },
+    {
+      "id": "stillwater",
+      "up": true,
+      "name": "止水",
+      "mapping": "url('../assets/cards/v7/stillwater.svg')",
+      "ariaLabel": "止水，1能量。抽3张牌；获得5格挡。"
+    },
+    {
+      "id": "discipline",
+      "up": false,
+      "name": "百炼",
+      "mapping": "url('../assets/cards/v7/discipline.svg')",
+      "ariaLabel": "百炼，1能量。获得1力量；获得7格挡。"
+    },
+    {
+      "id": "discipline",
+      "up": true,
+      "name": "百炼",
+      "mapping": "url('../assets/cards/v7/discipline.svg')",
+      "ariaLabel": "百炼，1能量。获得2力量；获得9格挡。"
+    },
+    {
+      "id": "watchlight",
+      "up": false,
+      "name": "夜读",
+      "mapping": "url('../assets/cards/v7/watchlight.svg')",
+      "ariaLabel": "夜读，2能量。每回合开始时额外抽1张牌。打出后本场移除。"
+    },
+    {
+      "id": "watchlight",
+      "up": true,
+      "name": "夜读",
+      "mapping": "url('../assets/cards/v7/watchlight.svg')",
+      "ariaLabel": "夜读，2能量。每回合开始时额外抽2张牌。打出后本场移除。"
+    },
+    {
+      "id": "emberledger",
+      "up": false,
+      "name": "焚灯谱",
+      "mapping": "url('../assets/cards/v7/emberledger.svg')",
+      "ariaLabel": "焚灯谱，1能量。每回合开始时获得1余烬。打出后本场移除。协同标签：余烬、蓄势。"
+    },
+    {
+      "id": "emberledger",
+      "up": true,
+      "name": "焚灯谱",
+      "mapping": "url('../assets/cards/v7/emberledger.svg')",
+      "ariaLabel": "焚灯谱，1能量。每回合开始时获得2余烬。打出后本场移除。协同标签：余烬、蓄势。"
+    },
+    {
+      "id": "ashledger",
+      "up": false,
+      "name": "灰烬账册",
+      "mapping": "url('../assets/cards/v7/ashledger.svg')",
+      "ariaLabel": "灰烬账册，2能量。每次燃牌，对随机存活敌人造成1伤害（不加力量）；每回合第一次燃牌，抽1张牌。打出后本场移除。协同标签：燃牌、余烬、抽牌。"
+    },
+    {
+      "id": "ashledger",
+      "up": true,
+      "name": "灰烬账册",
+      "mapping": "url('../assets/cards/v7/ashledger.svg')",
+      "ariaLabel": "灰烬账册，2能量。每次燃牌，对随机存活敌人造成2伤害（不加力量）；每回合第一次燃牌，抽2张牌。打出后本场移除。协同标签：燃牌、余烬、抽牌。"
+    },
+    {
+      "id": "flamewheel",
+      "up": false,
+      "name": "回焰七转",
+      "mapping": "url('../assets/cards/v7/flamewheel.svg')",
+      "ariaLabel": "回焰七转，1能量。对目标造成3伤害，连续3次。协同标签：多段、攻击。"
+    },
+    {
+      "id": "flamewheel",
+      "up": true,
+      "name": "回焰七转",
+      "mapping": "url('../assets/cards/v7/flamewheel.svg')",
+      "ariaLabel": "回焰七转，1能量。对目标造成4伤害，连续3次。协同标签：多段、攻击。"
+    },
+    {
+      "id": "cinderline",
+      "up": false,
+      "name": "余烬穿心",
+      "mapping": "url('../assets/cards/v7/cinderline.svg')",
+      "ariaLabel": "余烬穿心，1能量。造成4＋当前余烬×1.5的攻击伤害。协同标签：余烬、攻击。"
+    },
+    {
+      "id": "cinderline",
+      "up": true,
+      "name": "余烬穿心",
+      "mapping": "url('../assets/cards/v7/cinderline.svg')",
+      "ariaLabel": "余烬穿心，1能量。造成7＋当前余烬×1.5的攻击伤害。协同标签：余烬、攻击。"
+    },
+    {
+      "id": "fieldburn",
+      "up": false,
+      "name": "千灯同焚",
+      "mapping": "url('../assets/cards/v7/fieldburn.svg')",
+      "ariaLabel": "千灯同焚，2能量。使所有敌人获得3灼烧（行动后每层造成2点，先削格挡再清空）；获得1余烬。协同标签：灼烧、余烬。"
+    },
+    {
+      "id": "fieldburn",
+      "up": true,
+      "name": "千灯同焚",
+      "mapping": "url('../assets/cards/v7/fieldburn.svg')",
+      "ariaLabel": "千灯同焚，2能量。使所有敌人获得5灼烧（行动后每层造成2点，先削格挡再清空）；获得2余烬。协同标签：灼烧、余烬。"
+    },
+    {
+      "id": "kindlingdraw",
+      "up": false,
+      "name": "拾薪读火",
+      "mapping": "url('../assets/cards/v7/kindlingdraw.svg')",
+      "ariaLabel": "拾薪读火，0能量。抽1张牌；获得1余烬。协同标签：抽牌、余烬。"
+    },
+    {
+      "id": "kindlingdraw",
+      "up": true,
+      "name": "拾薪读火",
+      "mapping": "url('../assets/cards/v7/kindlingdraw.svg')",
+      "ariaLabel": "拾薪读火，0能量。抽2张牌；获得2余烬。协同标签：抽牌、余烬。"
+    },
+    {
+      "id": "ashguard",
+      "up": false,
+      "name": "灰甲续明",
+      "mapping": "url('../assets/cards/v7/ashguard.svg')",
+      "ariaLabel": "灰甲续明，1能量。获得本场燃牌数×2格挡；获得3格挡。协同标签：燃牌、格挡。"
+    },
+    {
+      "id": "ashguard",
+      "up": true,
+      "name": "灰甲续明",
+      "mapping": "url('../assets/cards/v7/ashguard.svg')",
+      "ariaLabel": "灰甲续明，1能量。获得本场燃牌数×3格挡；获得5格挡。协同标签：燃牌、格挡。"
+    },
+    {
+      "id": "firstspark",
+      "up": false,
+      "name": "灯芯先声",
+      "mapping": "url('../assets/cards/v7/firstspark.svg')",
+      "ariaLabel": "灯芯先声，1能量。对目标造成7伤害。先天：战斗开始时保证进入起手手牌。协同标签：先天、攻击。"
+    },
+    {
+      "id": "firstspark",
+      "up": true,
+      "name": "灯芯先声",
+      "mapping": "url('../assets/cards/v7/firstspark.svg')",
+      "ariaLabel": "灯芯先声，1能量。对目标造成10伤害。先天：战斗开始时保证进入起手手牌。协同标签：先天、攻击。"
+    },
+    {
+      "id": "burnfolio",
+      "up": false,
+      "name": "焚卷成灰",
+      "mapping": "url('../assets/cards/v7/burnfolio.svg')",
+      "ariaLabel": "焚卷成灰，1能量。获得1余烬；获得3格挡。焚尽：打出时燃掉其余手牌，并逐张触发燃牌收益。协同标签：焚尽、燃牌、余烬。"
+    },
+    {
+      "id": "burnfolio",
+      "up": true,
+      "name": "焚卷成灰",
+      "mapping": "url('../assets/cards/v7/burnfolio.svg')",
+      "ariaLabel": "焚卷成灰，1能量。获得2余烬；获得5格挡。焚尽：打出时燃掉其余手牌，并逐张触发燃牌收益。协同标签：焚尽、燃牌、余烬。"
+    },
+    {
+      "id": "venomheart",
+      "up": false,
+      "name": "千蛊同脉",
+      "mapping": "url('../assets/cards/v7/venomheart.svg')",
+      "ariaLabel": "千蛊同脉，2能量。每回合开始时，使所有敌人获得1中毒。打出后本场移除。协同标签：中毒、每回合。"
+    },
+    {
+      "id": "venomheart",
+      "up": true,
+      "name": "千蛊同脉",
+      "mapping": "url('../assets/cards/v7/venomheart.svg')",
+      "ariaLabel": "千蛊同脉，2能量。每回合开始时，使所有敌人获得2中毒。打出后本场移除。协同标签：中毒、每回合。"
+    },
+    {
+      "id": "stingloop",
+      "up": false,
+      "name": "毒锋回环",
+      "mapping": "url('../assets/cards/v7/stingloop.svg')",
+      "ariaLabel": "毒锋回环，1能量。每次攻击命中时，施加1中毒。打出后本场移除。协同标签：中毒、攻击触发。"
+    },
+    {
+      "id": "stingloop",
+      "up": true,
+      "name": "毒锋回环",
+      "mapping": "url('../assets/cards/v7/stingloop.svg')",
+      "ariaLabel": "毒锋回环，1能量。每次攻击命中时，施加2中毒。打出后本场移除。协同标签：中毒、攻击触发。"
+    },
+    {
+      "id": "acidrain",
+      "up": false,
+      "name": "青幕腐雨",
+      "mapping": "url('../assets/cards/v7/acidrain.svg')",
+      "ariaLabel": "青幕腐雨，2能量。使所有敌人获得3中毒（行动前按层数伤害并减1层，无视格挡）。协同标签：中毒、全体。"
+    },
+    {
+      "id": "acidrain",
+      "up": true,
+      "name": "青幕腐雨",
+      "mapping": "url('../assets/cards/v7/acidrain.svg')",
+      "ariaLabel": "青幕腐雨，2能量。使所有敌人获得5中毒（行动前按层数伤害并减1层，无视格挡）。协同标签：中毒、全体。"
+    },
+    {
+      "id": "molt",
+      "up": false,
+      "name": "蜕影刺",
+      "mapping": "url('../assets/cards/v7/molt.svg')",
+      "ariaLabel": "蜕影刺，1能量。对目标造成3伤害；使目标获得4中毒（行动前按层数伤害并减1层，无视格挡）。协同标签：中毒、攻击。"
+    },
+    {
+      "id": "molt",
+      "up": true,
+      "name": "蜕影刺",
+      "mapping": "url('../assets/cards/v7/molt.svg')",
+      "ariaLabel": "蜕影刺，1能量。对目标造成5伤害；使目标获得6中毒（行动前按层数伤害并减1层，无视格挡）。协同标签：中毒、攻击。"
+    },
+    {
+      "id": "tailsting",
+      "up": false,
+      "name": "尾蛊藏锋",
+      "mapping": "url('../assets/cards/v7/tailsting.svg')",
+      "ariaLabel": "尾蛊藏锋，0能量。对目标造成2伤害；使目标获得2中毒（行动前按层数伤害并减1层，无视格挡）。协同标签：中毒、低费。"
+    },
+    {
+      "id": "tailsting",
+      "up": true,
+      "name": "尾蛊藏锋",
+      "mapping": "url('../assets/cards/v7/tailsting.svg')",
+      "ariaLabel": "尾蛊藏锋，0能量。对目标造成3伤害；使目标获得3中毒（行动前按层数伤害并减1层，无视格挡）。协同标签：中毒、低费。"
+    },
+    {
+      "id": "silkroot",
+      "up": false,
+      "name": "毒丝生甲",
+      "mapping": "url('../assets/cards/v7/silkroot.svg')",
+      "ariaLabel": "毒丝生甲，1能量。获得6格挡；使所有敌人获得2中毒（行动前按层数伤害并减1层，无视格挡）。协同标签：中毒、格挡。"
+    },
+    {
+      "id": "silkroot",
+      "up": true,
+      "name": "毒丝生甲",
+      "mapping": "url('../assets/cards/v7/silkroot.svg')",
+      "ariaLabel": "毒丝生甲，1能量。获得9格挡；使所有敌人获得3中毒（行动前按层数伤害并减1层，无视格挡）。协同标签：中毒、格挡。"
+    },
+    {
+      "id": "eclipsestrike",
+      "up": false,
+      "name": "蚀月追魂",
+      "mapping": "url('../assets/cards/v7/eclipsestrike.svg')",
+      "ariaLabel": "蚀月追魂，1能量。造成5＋目标中毒层数的攻击伤害。协同标签：中毒、攻击。"
+    },
+    {
+      "id": "eclipsestrike",
+      "up": true,
+      "name": "蚀月追魂",
+      "mapping": "url('../assets/cards/v7/eclipsestrike.svg')",
+      "ariaLabel": "蚀月追魂，1能量。造成8＋目标中毒层数的攻击伤害。协同标签：中毒、攻击。"
+    },
+    {
+      "id": "bloomguard",
+      "up": false,
+      "name": "腐花结盾",
+      "mapping": "url('../assets/cards/v7/bloomguard.svg')",
+      "ariaLabel": "腐花结盾，1能量。使目标获得2中毒（行动前按层数伤害并减1层，无视格挡）；获得所有存活敌人中毒总层数×0.5格挡（向下取整）。协同标签：中毒、格挡。"
+    },
+    {
+      "id": "bloomguard",
+      "up": true,
+      "name": "腐花结盾",
+      "mapping": "url('../assets/cards/v7/bloomguard.svg')",
+      "ariaLabel": "腐花结盾，1能量。使目标获得3中毒（行动前按层数伤害并减1层，无视格挡）；获得所有存活敌人中毒总层数×1格挡（向下取整）。协同标签：中毒、格挡。"
+    },
+    {
+      "id": "poisonpage",
+      "up": false,
+      "name": "留青秘页",
+      "mapping": "url('../assets/cards/v7/poisonpage.svg')",
+      "ariaLabel": "留青秘页，1能量。使目标获得4中毒（行动前按层数伤害并减1层，无视格挡）。留手：回合结束时若仍在手牌，保留到下回合。协同标签：中毒、留手。"
+    },
+    {
+      "id": "poisonpage",
+      "up": true,
+      "name": "留青秘页",
+      "mapping": "url('../assets/cards/v7/poisonpage.svg')",
+      "ariaLabel": "留青秘页，1能量。使目标获得6中毒（行动前按层数伤害并减1层，无视格挡）。留手：回合结束时若仍在手牌，保留到下回合。协同标签：中毒、留手。"
+    },
+    {
+      "id": "ironclock",
+      "up": false,
+      "name": "不坠城规",
+      "mapping": "url('../assets/cards/v7/ironclock.svg')",
+      "ariaLabel": "不坠城规，2能量。下回合开始时最多保留3格挡；回合结束时若有格挡，对所有敌人造成3伤害（不加力量）。打出后本场移除。协同标签：保留格挡、反伤。"
+    },
+    {
+      "id": "ironclock",
+      "up": true,
+      "name": "不坠城规",
+      "mapping": "url('../assets/cards/v7/ironclock.svg')",
+      "ariaLabel": "不坠城规，2能量。下回合开始时最多保留5格挡；回合结束时若有格挡，对所有敌人造成5伤害（不加力量）。打出后本场移除。协同标签：保留格挡、反伤。"
+    },
+    {
+      "id": "triplewall",
+      "up": false,
+      "name": "三叠拒锋",
+      "mapping": "url('../assets/cards/v7/triplewall.svg')",
+      "ariaLabel": "三叠拒锋，1能量。获得4格挡；对目标造成4伤害，连续3次。协同标签：多段、格挡。"
+    },
+    {
+      "id": "triplewall",
+      "up": true,
+      "name": "三叠拒锋",
+      "mapping": "url('../assets/cards/v7/triplewall.svg')",
+      "ariaLabel": "三叠拒锋，1能量。获得6格挡；对目标造成5伤害，连续3次。协同标签：多段、格挡。"
+    },
+    {
+      "id": "ironchain",
+      "up": false,
+      "name": "铁索回声",
+      "mapping": "url('../assets/cards/v7/ironchain.svg')",
+      "ariaLabel": "铁索回声，1能量。对目标造成4伤害，连续3次。协同标签：多段、攻击。"
+    },
+    {
+      "id": "ironchain",
+      "up": true,
+      "name": "铁索回声",
+      "mapping": "url('../assets/cards/v7/ironchain.svg')",
+      "ariaLabel": "铁索回声，1能量。对目标造成5伤害，连续3次。协同标签：多段、攻击。"
+    },
+    {
+      "id": "bulwarkmemory",
+      "up": false,
+      "name": "守城遗策",
+      "mapping": "url('../assets/cards/v7/bulwarkmemory.svg')",
+      "ariaLabel": "守城遗策，1能量。获得8格挡。留手：回合结束时若仍在手牌，保留到下回合。协同标签：格挡、留手。"
+    },
+    {
+      "id": "bulwarkmemory",
+      "up": true,
+      "name": "守城遗策",
+      "mapping": "url('../assets/cards/v7/bulwarkmemory.svg')",
+      "ariaLabel": "守城遗策，1能量。获得11格挡。留手：回合结束时若仍在手牌，保留到下回合。协同标签：格挡、留手。"
+    },
+    {
+      "id": "alloyguard",
+      "up": false,
+      "name": "百炼余甲",
+      "mapping": "url('../assets/cards/v7/alloyguard.svg')",
+      "ariaLabel": "百炼余甲，1能量。获得本场燃牌数×2格挡；获得所有存活敌人中毒总层数×0.5格挡（向下取整）。协同标签：燃牌、中毒、格挡。"
+    },
+    {
+      "id": "alloyguard",
+      "up": true,
+      "name": "百炼余甲",
+      "mapping": "url('../assets/cards/v7/alloyguard.svg')",
+      "ariaLabel": "百炼余甲，1能量。获得本场燃牌数×3格挡；获得所有存活敌人中毒总层数×1格挡（向下取整）。协同标签：燃牌、中毒、格挡。"
+    },
+    {
+      "id": "needlewall",
+      "up": false,
+      "name": "针城",
+      "mapping": "url('../assets/cards/v7/needlewall.svg')",
+      "ariaLabel": "针城，2能量。获得2反伤；获得1敏捷（每次获得格挡时额外增加对应数值）。打出后本场移除。协同标签：反伤、敏捷。"
+    },
+    {
+      "id": "needlewall",
+      "up": true,
+      "name": "针城",
+      "mapping": "url('../assets/cards/v7/needlewall.svg')",
+      "ariaLabel": "针城，2能量。获得3反伤；获得2敏捷（每次获得格挡时额外增加对应数值）。打出后本场移除。协同标签：反伤、敏捷。"
+    },
+    {
+      "id": "oathengine",
+      "up": false,
+      "name": "铁誓连环",
+      "mapping": "url('../assets/cards/v7/oathengine.svg')",
+      "ariaLabel": "铁誓连环，2能量。每打出3张攻击牌，获得4格挡；获得1敏捷（每次获得格挡时额外增加对应数值）。打出后本场移除。协同标签：连续攻击、格挡。"
+    },
+    {
+      "id": "oathengine",
+      "up": true,
+      "name": "铁誓连环",
+      "mapping": "url('../assets/cards/v7/oathengine.svg')",
+      "ariaLabel": "铁誓连环，2能量。每打出3张攻击牌，获得6格挡；获得2敏捷（每次获得格挡时额外增加对应数值）。打出后本场移除。协同标签：连续攻击、格挡。"
+    },
+    {
+      "id": "temperblow",
+      "up": false,
+      "name": "炉边淬击",
+      "mapping": "url('../assets/cards/v7/temperblow.svg')",
+      "ariaLabel": "炉边淬击，1能量。对目标造成6伤害；获得1余烬。协同标签：余烬、攻击。"
+    },
+    {
+      "id": "temperblow",
+      "up": true,
+      "name": "炉边淬击",
+      "mapping": "url('../assets/cards/v7/temperblow.svg')",
+      "ariaLabel": "炉边淬击，1能量。对目标造成9伤害；获得2余烬。协同标签：余烬、攻击。"
+    },
+    {
+      "id": "ironstart",
+      "up": false,
+      "name": "立身如铁",
+      "mapping": "url('../assets/cards/v7/ironstart.svg')",
+      "ariaLabel": "立身如铁，1能量。获得7格挡。先天：战斗开始时保证进入起手手牌。协同标签：先天、格挡。"
+    },
+    {
+      "id": "ironstart",
+      "up": true,
+      "name": "立身如铁",
+      "mapping": "url('../assets/cards/v7/ironstart.svg')",
+      "ariaLabel": "立身如铁，1能量。获得10格挡。先天：战斗开始时保证进入起手手牌。协同标签：先天、格挡。"
+    },
+    {
+      "id": "quietferry",
+      "up": false,
+      "name": "泊舟",
+      "mapping": "url('../assets/cards/v7/quietferry.svg')",
+      "ariaLabel": "泊舟，0能量。获得4格挡。先天：战斗开始时保证进入起手手牌。无色牌：可进入任一构筑。协同标签：无色、先天、格挡。"
+    },
+    {
+      "id": "quietferry",
+      "up": true,
+      "name": "泊舟",
+      "mapping": "url('../assets/cards/v7/quietferry.svg')",
+      "ariaLabel": "泊舟，0能量。获得6格挡。先天：战斗开始时保证进入起手手牌。无色牌：可进入任一构筑。协同标签：无色、先天、格挡。"
+    },
+    {
+      "id": "oldscroll",
+      "up": false,
+      "name": "无字旧卷",
+      "mapping": "url('../assets/cards/v7/oldscroll.svg')",
+      "ariaLabel": "无字旧卷，1能量。每回合开始时额外抽1张牌。打出后本场移除。无色牌：可进入任一构筑。协同标签：无色、抽牌、持续。"
+    },
+    {
+      "id": "oldscroll",
+      "up": true,
+      "name": "无字旧卷",
+      "mapping": "url('../assets/cards/v7/oldscroll.svg')",
+      "ariaLabel": "无字旧卷，1能量。每回合开始时额外抽2张牌。打出后本场移除。无色牌：可进入任一构筑。协同标签：无色、抽牌、持续。"
+    },
+    {
+      "id": "windbell",
+      "up": false,
+      "name": "借风听钟",
+      "mapping": "url('../assets/cards/v7/windbell.svg')",
+      "ariaLabel": "借风听钟，1能量。抽1张牌；获得3格挡。留手：回合结束时若仍在手牌，保留到下回合。无色牌：可进入任一构筑。协同标签：无色、抽牌、留手。"
+    },
+    {
+      "id": "windbell",
+      "up": true,
+      "name": "借风听钟",
+      "mapping": "url('../assets/cards/v7/windbell.svg')",
+      "ariaLabel": "借风听钟，1能量。抽2张牌；获得5格挡。留手：回合结束时若仍在手牌，保留到下回合。无色牌：可进入任一构筑。协同标签：无色、抽牌、留手。"
+    },
+    {
+      "id": "redthread",
+      "up": false,
+      "name": "红线因果",
+      "mapping": "url('../assets/cards/v7/redthread.svg')",
+      "ariaLabel": "红线因果，1能量。对目标造成8伤害；使目标获得1易伤。无色牌：可进入任一构筑。协同标签：无色、易伤、攻击。"
+    },
+    {
+      "id": "redthread",
+      "up": true,
+      "name": "红线因果",
+      "mapping": "url('../assets/cards/v7/redthread.svg')",
+      "ariaLabel": "红线因果，1能量。对目标造成11伤害；使目标获得2易伤。无色牌：可进入任一构筑。协同标签：无色、易伤、攻击。"
+    },
+    {
+      "id": "onebreath",
+      "up": false,
+      "name": "一息尚存",
+      "mapping": "url('../assets/cards/v7/onebreath.svg')",
+      "ariaLabel": "一息尚存，1能量。回复4生命；依次清除最多1种负面状态（虚弱、易伤、中毒、灼烧）。无色牌：可进入任一构筑。协同标签：无色、净化、回复。"
+    },
+    {
+      "id": "onebreath",
+      "up": true,
+      "name": "一息尚存",
+      "mapping": "url('../assets/cards/v7/onebreath.svg')",
+      "ariaLabel": "一息尚存，1能量。回复6生命；依次清除最多2种负面状态（虚弱、易伤、中毒、灼烧）。无色牌：可进入任一构筑。协同标签：无色、净化、回复。"
+    },
+    {
+      "id": "borrowedember",
+      "up": false,
+      "name": "掌中借火",
+      "mapping": "url('../assets/cards/v7/borrowedember.svg')",
+      "ariaLabel": "掌中借火，0能量。获得1余烬；获得1能量。无色牌：可进入任一构筑。协同标签：无色、余烬、能量。"
+    },
+    {
+      "id": "borrowedember",
+      "up": true,
+      "name": "掌中借火",
+      "mapping": "url('../assets/cards/v7/borrowedember.svg')",
+      "ariaLabel": "掌中借火，0能量。获得2余烬；获得2能量。无色牌：可进入任一构筑。协同标签：无色、余烬、能量。"
+    },
+    {
+      "id": "needlerain",
+      "up": false,
+      "name": "千针过隙",
+      "mapping": "url('../assets/cards/v7/needlerain.svg')",
+      "ariaLabel": "千针过隙，1能量。对目标造成2伤害，连续4次。无色牌：可进入任一构筑。协同标签：无色、多段、攻击。"
+    },
+    {
+      "id": "needlerain",
+      "up": true,
+      "name": "千针过隙",
+      "mapping": "url('../assets/cards/v7/needlerain.svg')",
+      "ariaLabel": "千针过隙，1能量。对目标造成3伤害，连续4次。无色牌：可进入任一构筑。协同标签：无色、多段、攻击。"
+    },
+    {
+      "id": "cloudstep",
+      "up": false,
+      "name": "拨云",
+      "mapping": "url('../assets/cards/v7/cloudstep.svg')",
+      "ariaLabel": "拨云，1能量。依次清除最多1种负面状态（虚弱、易伤、中毒、灼烧）；获得5格挡。无色牌：可进入任一构筑。协同标签：无色、净化、格挡。"
+    },
+    {
+      "id": "cloudstep",
+      "up": true,
+      "name": "拨云",
+      "mapping": "url('../assets/cards/v7/cloudstep.svg')",
+      "ariaLabel": "拨云，1能量。依次清除最多2种负面状态（虚弱、易伤、中毒、灼烧）；获得7格挡。无色牌：可进入任一构筑。协同标签：无色、净化、格挡。"
+    },
+    {
+      "id": "nightnotes",
+      "up": false,
+      "name": "守夜笔记",
+      "mapping": "url('../assets/cards/v7/nightnotes.svg')",
+      "ariaLabel": "守夜笔记，1能量。抽1张牌；获得2格挡。留手：回合结束时若仍在手牌，保留到下回合。无色牌：可进入任一构筑。协同标签：无色、抽牌、留手。"
+    },
+    {
+      "id": "nightnotes",
+      "up": true,
+      "name": "守夜笔记",
+      "mapping": "url('../assets/cards/v7/nightnotes.svg')",
+      "ariaLabel": "守夜笔记，1能量。抽2张牌；获得4格挡。留手：回合结束时若仍在手牌，保留到下回合。无色牌：可进入任一构筑。协同标签：无色、抽牌、留手。"
+    },
+    {
+      "id": "lastembers",
+      "up": false,
+      "name": "万火皆烬",
+      "mapping": "url('../assets/cards/v7/lastembers.svg')",
+      "ariaLabel": "万火皆烬，1能量。获得1余烬；获得3格挡。焚尽：打出时燃掉其余手牌，并逐张触发燃牌收益。无色牌：可进入任一构筑。协同标签：无色、焚尽、燃牌、余烬。"
+    },
+    {
+      "id": "lastembers",
+      "up": true,
+      "name": "万火皆烬",
+      "mapping": "url('../assets/cards/v7/lastembers.svg')",
+      "ariaLabel": "万火皆烬，1能量。获得2余烬；获得5格挡。焚尽：打出时燃掉其余手牌，并逐张触发燃牌收益。无色牌：可进入任一构筑。协同标签：无色、焚尽、燃牌、余烬。"
+    },
+    {
+      "id": "debris",
+      "up": false,
+      "name": "残忆",
+      "mapping": "url('../assets/cards/v7/debris.svg')",
+      "ariaLabel": "残忆，0能量。失去2生命（无视格挡）。"
+    },
+    {
+      "id": "debris",
+      "up": true,
+      "name": "残忆",
+      "mapping": "url('../assets/cards/v7/debris.svg')",
+      "ariaLabel": "残忆，0能量。失去1生命（无视格挡）。"
+    }
+  ],
+  "errors": [],
+  "externalRequests": [],
+  "failedResources": [],
+  "ignoredInternalBlobAborts": [],
+  "pass": true
+}

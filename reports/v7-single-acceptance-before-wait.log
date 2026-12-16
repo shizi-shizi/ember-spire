@@ -1,0 +1,4 @@
+Error: portrait overlay missing {"width":390,"height":844,"hidden":true,"display":"none","paused":false,"fullscreen":false}
+    at assert (/home/hatch/workspace/goals/goal/files/roguelike/tests/v6-acceptance.cjs:5:34)
+    at main (/home/hatch/workspace/goals/goal/files/roguelike/tests/v6-acceptance.cjs:78:460)
+    at async /home/hatch/workspace/goals/goal/files/roguelike/tests/v6-acceptance.cjs:105:16

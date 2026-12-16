@@ -1,0 +1,2403 @@
+{
+  "created": "2026-12-16T00:45:08.300Z",
+  "method": "Same-source --unpacked versus packed; file://; DecompressionStream explicitly unavailable; constant random=0.5; ambient particles hidden in both (resource pixels/source fidelity are the subject); governor suspended by document.hidden override after high-tier recovery; all pre-existing animations finished or paused at time 0; transient WAAPI and timers seek to same local effect time. Ambient-visible screenshots are separate. Packed/unpacked pixels must match or have mean channel error <=0.1/255 for transient portrait rasterization.",
+  "cases": [
+    {
+      "edition": "unpacked",
+      "viewport": "844x390",
+      "kind": "menu",
+      "screenshot": "shots/v7-perf/package/unpacked-844x390-menu.png",
+      "screenshotFile": {
+        "file": "shots/v7-perf/package/unpacked-844x390-menu.png",
+        "bytes": 383199,
+        "sha256": "d50f99d03e6abf666e9eebd316778a6076c4f2ffe071df384d6fc17509042c5e"
+      },
+      "info": {
+        "libraries": {
+          "gsap": true,
+          "tsParticles": true,
+          "Tone": true
+        },
+        "decompressionStream": "undefined",
+        "package": null
+      },
+      "fx": null,
+      "images": [
+        {
+          "src": "data:image/webp;base64,UklGRuChAABXRUJQVlA4INShAABwfQOdASpYBcgBP",
+          "loaded": true,
+          "width": 1368,
+          "height": 456
+        }
+      ]
+    },
+    {
+      "edition": "unpacked",
+      "viewport": "844x390",
+      "kind": "battle",
+      "screenshot": "shots/v7-perf/package/unpacked-844x390-battle.png",
+      "screenshotFile": {
+        "file": "shots/v7-perf/package/unpacked-844x390-battle.png",
+        "bytes": 369661,
+        "sha256": "6ad5f341b97869e469a344628ac3f83dfe9b1ba690a850e95983550cbc76fef4"
+      },
+      "info": {
+        "libraries": {
+          "gsap": true,
+          "tsParticles": true,
+          "Tone": true
+        },
+        "decompressionStream": "undefined",
+        "package": null
+      },
+      "fx": null,
+      "images": [
+        {
+          "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcm",
+          "loaded": true,
+          "width": 300,
+          "height": 131
+        },
+        {
+          "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcm",
+          "loaded": true,
+          "width": 300,
+          "height": 131
+        },
+        {
+          "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcm",
+          "loaded": true,
+          "width": 300,
+          "height": 131
+        },
+        {
+          "src": "data:image/webp;base64,UklGRoQjAgBXRUJQVlA4WAoAAAAQAAAAnwEAPwMAQ",
+          "loaded": true,
+          "width": 416,
+          "height": 832
+        },
+        {
+          "src": "data:image/webp;base64,UklGRtrDAQBXRUJQVlA4WAoAAAAQAAAAnwEAPwMAQ",
+          "loaded": true,
+          "width": 416,
+          "height": 832
+        },
+        {
+          "src": "data:image/webp;base64,UklGRrKEAQBXRUJQVlA4WAoAAAAQAAAAnwEAPwMAQ",
+          "loaded": true,
+          "width": 416,
+          "height": 832
+        },
+        {
+          "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcm",
+          "loaded": true,
+          "width": 229,
+          "height": 150
+        },
+        {
+          "src": "data:image/webp;base64,UklGRt5VAABXRUJQVlA4INJVAADQMgGdASqAAQABP",
+          "loaded": true,
+          "width": 384,
+          "height": 256
+        },
+        {
+          "src": "data:image/webp;base64,UklGRg5SAABXRUJQVlA4IAJSAADwIAGdASqAAQABP",
+          "loaded": true,
+          "width": 384,
+          "height": 256
+        },
+        {
+          "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcm",
+          "loaded": true,
+          "width": 229,
+          "height": 150
+        },
+        {
+          "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcm",
+          "loaded": true,
+          "width": 229,
+          "height": 150
+        }
+      ]
+    },
+    {
+      "edition": "unpacked",
+      "viewport": "844x390",
+      "kind": "slash",
+      "screenshot": "shots/v7-perf/package/unpacked-844x390-slash.png",
+      "screenshotFile": {
+        "file": "shots/v7-perf/package/unpacked-844x390-slash.png",
+        "bytes": 376528,
+        "sha256": "e0db4dd19be2dbf9d79a595837f3d35bece620144741186fd4bedd0830b6a45c"
+      },
+      "info": {
+        "libraries": {
+          "gsap": true,
+          "tsParticles": true,
+          "Tone": true
+        },
+        "decompressionStream": "undefined",
+        "package": null
+      },
+      "fx": {
+        "kind": "slash",
+        "time": 125,
+        "nodes": [
+          "number-ring",
+          "slash",
+          "impact-core",
+          "shockwave",
+          "white-flash",
+          "lantern-pulse"
+        ],
+        "metrics": {
+          "encounter": 1,
+          "draw": 6,
+          "damage": 1
+        }
+      },
+      "images": [
+        {
+          "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcm",
+          "loaded": true,
+          "width": 300,
+          "height": 131
+        },
+        {
+          "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcm",
+          "loaded": true,
+          "width": 300,
+          "height": 131
+        },
+        {
+          "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcm",
+          "loaded": true,
+          "width": 300,
+          "height": 131
+        },
+        {
+          "src": "data:image/webp;base64,UklGRoQjAgBXRUJQVlA4WAoAAAAQAAAAnwEAPwMAQ",
+          "loaded": true,
+          "width": 416,
+          "height": 832
+        },
+        {
+          "src": "data:image/webp;base64,UklGRtrDAQBXRUJQVlA4WAoAAAAQAAAAnwEAPwMAQ",
+          "loaded": true,
+          "width": 416,
+          "height": 832
+        },
+        {
+          "src": "data:image/webp;base64,UklGRrKEAQBXRUJQVlA4WAoAAAAQAAAAnwEAPwMAQ",
+          "loaded": true,
+          "width": 416,
+          "height": 832
+        },
+        {
+          "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcm",
+          "loaded": true,
+          "width": 229,
+          "height": 150
+        },
+        {
+          "src": "data:image/webp;base64,UklGRt5VAABXRUJQVlA4INJVAADQMgGdASqAAQABP",
+          "loaded": true,
+          "width": 384,
+          "height": 256
+        },
+        {
+          "src": "data:image/webp;base64,UklGRg5SAABXRUJQVlA4IAJSAADwIAGdASqAAQABP",
+          "loaded": true,
+          "width": 384,
+          "height": 256
+        },
+        {
+          "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcm",
+          "loaded": true,
+          "width": 229,
+          "height": 150
+        },
+        {
+          "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcm",
+          "loaded": true,
+          "width": 229,
+          "height": 150
+        }
+      ]
+    },
+    {
+      "edition": "unpacked",
+      "viewport": "844x390",
+      "kind": "burn",
+      "screenshot": "shots/v7-perf/package/unpacked-844x390-burn.png",
+      "screenshotFile": {
+        "file": "shots/v7-perf/package/unpacked-844x390-burn.png",
+        "bytes": 371743,
+        "sha256": "0c65089d873a8312bdab19e245366d30b529842c4770b70d54fdb146fbe8415e"
+      },
+      "info": {
+        "libraries": {
+          "gsap": true,
+          "tsParticles": true,
+          "Tone": true
+        },
+        "decompressionStream": "undefined",
+        "package": null
+      },
+      "fx": {
+        "kind": "burn",
+        "time": 190,
+        "nodes": [
+          "fire",
+          "burn-ring",
+          "lantern-pulse"
+        ],
+        "metrics": {
+          "encounter": 1,
+          "draw": 6,
+          "burn": 1
+        }
+      },
+      "images": [
+        {
+          "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcm",
+          "loaded": true,
+          "width": 300,
+          "height": 131
+        },
+        {
+          "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcm",
+          "loaded": true,
+          "width": 300,
+          "height": 131
+        },
+        {
+          "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcm",
+          "loaded": true,
+          "width": 300,
+          "height": 131
+        },
+        {
+          "src": "data:image/webp;base64,UklGRoQjAgBXRUJQVlA4WAoAAAAQAAAAnwEAPwMAQ",
+          "loaded": true,
+          "width": 416,
+          "height": 832
+        },
+        {
+          "src": "data:image/webp;base64,UklGRtrDAQBXRUJQVlA4WAoAAAAQAAAAnwEAPwMAQ",
+          "loaded": true,
+          "width": 416,
+          "height": 832
+        },
+        {
+          "src": "data:image/webp;base64,UklGRrKEAQBXRUJQVlA4WAoAAAAQAAAAnwEAPwMAQ",
+          "loaded": true,
+          "width": 416,
+          "height": 832
+        },
+        {
+          "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcm",
+          "loaded": true,
+          "width": 229,
+          "height": 150
+        },
+        {
+          "src": "data:image/webp;base64,UklGRt5VAABXRUJQVlA4INJVAADQMgGdASqAAQABP",
+          "loaded": true,
+          "width": 384,
+          "height": 256
+        },
+        {
+          "src": "data:image/webp;base64,UklGRg5SAABXRUJQVlA4IAJSAADwIAGdASqAAQABP",
+          "loaded": true,
+          "width": 384,
+          "height": 256
+        },
+        {
+          "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcm",
+          "loaded": true,
+          "width": 229,
+          "height": 150
+        },
+        {
+          "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcm",
+          "loaded": true,
+          "width": 229,
+          "height": 150
+        }
+      ]
+    },
+    {
+      "edition": "unpacked",
+      "viewport": "844x390",
+      "kind": "ultimate",
+      "screenshot": "shots/v7-perf/package/unpacked-844x390-ultimate.png",
+      "screenshotFile": {
+        "file": "shots/v7-perf/package/unpacked-844x390-ultimate.png",
+        "bytes": 375401,
+        "sha256": "d4ab0abb8819f9a4d67003b4052c6938fd9c0341147e335aa4ed88e625373d1e"
+      },
+      "info": {
+        "libraries": {
+          "gsap": true,
+          "tsParticles": true,
+          "Tone": true
+        },
+        "decompressionStream": "undefined",
+        "package": null
+      },
+      "fx": {
+        "kind": "ultimate",
+        "time": 250,
+        "nodes": [
+          "ultimate",
+          "nova",
+          "lantern-pulse",
+          "fire",
+          "burn-ring",
+          "lantern-pulse",
+          "status",
+          "fire",
+          "burn-ring",
+          "lantern-pulse",
+          "status",
+          "shield"
+        ],
+        "metrics": {
+          "encounter": 1,
+          "draw": 6,
+          "ultimate": 1,
+          "burn": 2,
+          "status": 2,
+          "block": 1
+        }
+      },
+      "images": [
+        {
+          "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcm",
+          "loaded": true,
+          "width": 300,
+          "height": 131
+        },
+        {
+          "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcm",
+          "loaded": true,
+          "width": 300,
+          "height": 131
+        },
+        {
+          "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcm",
+          "loaded": true,
+          "width": 300,
+          "height": 131
+        },
+        {
+          "src": "data:image/webp;base64,UklGRoQjAgBXRUJQVlA4WAoAAAAQAAAAnwEAPwMAQ",
+          "loaded": true,
+          "width": 416,
+          "height": 832
+        },
+        {
+          "src": "data:image/webp;base64,UklGRtrDAQBXRUJQVlA4WAoAAAAQAAAAnwEAPwMAQ",
+          "loaded": true,
+          "width": 416,
+          "height": 832
+        },
+        {
+          "src": "data:image/webp;base64,UklGRrKEAQBXRUJQVlA4WAoAAAAQAAAAnwEAPwMAQ",
+          "loaded": true,
+          "width": 416,
+          "height": 832
+        },
+        {
+          "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcm",
+          "loaded": true,
+          "width": 229,
+          "height": 150
+        },
+        {
+          "src": "data:image/webp;base64,UklGRt5VAABXRUJQVlA4INJVAADQMgGdASqAAQABP",
+          "loaded": true,
+          "width": 384,
+          "height": 256
+        },
+        {
+          "src": "data:image/webp;base64,UklGRg5SAABXRUJQVlA4IAJSAADwIAGdASqAAQABP",
+          "loaded": true,
+          "width": 384,
+          "height": 256
+        },
+        {
+          "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcm",
+          "loaded": true,
+          "width": 229,
+          "height": 150
+        },
+        {
+          "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcm",
+          "loaded": true,
+          "width": 229,
+          "height": 150
+        }
+      ]
+    },
+    {
+      "edition": "unpacked",
+      "viewport": "844x390",
+      "kind": "death",
+      "screenshot": "shots/v7-perf/package/unpacked-844x390-death.png",
+      "screenshotFile": {
+        "file": "shots/v7-perf/package/unpacked-844x390-death.png",
+        "bytes": 370752,
+        "sha256": "697ba973641daefbf4d39c4cbe23757ff0d62b18c4b3592f9c3e2c260ff5f100"
+      },
+      "info": {
+        "libraries": {
+          "gsap": true,
+          "tsParticles": true,
+          "Tone": true
+        },
+        "decompressionStream": "undefined",
+        "package": null
+      },
+      "fx": {
+        "kind": "death",
+        "time": 240,
+        "nodes": [
+          "slash",
+          "dissolve-silhouette",
+          "dissolve",
+          "shockwave",
+          "lantern-pulse",
+          "kill-wave"
+        ],
+        "metrics": {
+          "encounter": 1,
+          "draw": 6,
+          "damage": 1,
+          "death": 1
+        }
+      },
+      "images": [
+        {
+          "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcm",
+          "loaded": true,
+          "width": 300,
+          "height": 131
+        },
+        {
+          "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcm",
+          "loaded": true,
+          "width": 300,
+          "height": 131
+        },
+        {
+          "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcm",
+          "loaded": true,
+          "width": 300,
+          "height": 131
+        },
+        {
+          "src": "data:image/webp;base64,UklGRoQjAgBXRUJQVlA4WAoAAAAQAAAAnwEAPwMAQ",
+          "loaded": true,
+          "width": 416,
+          "height": 832
+        },
+        {
+          "src": "data:image/webp;base64,UklGRrKEAQBXRUJQVlA4WAoAAAAQAAAAnwEAPwMAQ",
+          "loaded": true,
+          "width": 416,
+          "height": 832
+        },
+        {
+          "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcm",
+          "loaded": true,
+          "width": 229,
+          "height": 150
+        },
+        {
+          "src": "data:image/webp;base64,UklGRt5VAABXRUJQVlA4INJVAADQMgGdASqAAQABP",
+          "loaded": true,
+          "width": 384,
+          "height": 256
+        },
+        {
+          "src": "data:image/webp;base64,UklGRg5SAABXRUJQVlA4IAJSAADwIAGdASqAAQABP",
+          "loaded": true,
+          "width": 384,
+          "height": 256
+        },
+        {
+          "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcm",
+          "loaded": true,
+          "width": 229,
+          "height": 150
+        },
+        {
+          "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcm",
+          "loaded": true,
+          "width": 229,
+          "height": 150
+        },
+        {
+          "src": "data:image/webp;base64,UklGRtrDAQBXRUJQVlA4WAoAAAAQAAAAnwEAPwMAQ",
+          "loaded": true,
+          "width": 416,
+          "height": 832
+        }
+      ]
+    },
+    {
+      "edition": "packed",
+      "viewport": "844x390",
+      "kind": "menu",
+      "screenshot": "shots/v7-perf/package/packed-844x390-menu.png",
+      "screenshotFile": {
+        "file": "shots/v7-perf/package/packed-844x390-menu.png",
+        "bytes": 383199,
+        "sha256": "d50f99d03e6abf666e9eebd316778a6076c4f2ffe071df384d6fc17509042c5e"
+      },
+      "info": {
+        "libraries": {
+          "gsap": true,
+          "tsParticles": true,
+          "Tone": true
+        },
+        "decompressionStream": "undefined",
+        "package": {
+          "format": "lossless-deflate-base85",
+          "unpackMs": 4414.5,
+          "imagesMs": 3014.399999999907,
+          "sourcesMs": 317.3000000002794,
+          "executeMs": 1082.7999999998137,
+          "imageBytes": 4253904,
+          "imageCount": 194
+        }
+      },
+      "fx": null,
+      "images": [
+        {
+          "src": "blob:null/1ecadc87-693e-494b-8e60-459091321e57",
+          "loaded": true,
+          "width": 1368,
+          "height": 456
+        }
+      ]
+    },
+    {
+      "edition": "packed",
+      "viewport": "844x390",
+      "kind": "battle",
+      "screenshot": "shots/v7-perf/package/packed-844x390-battle.png",
+      "screenshotFile": {
+        "file": "shots/v7-perf/package/packed-844x390-battle.png",
+        "bytes": 369661,
+        "sha256": "6ad5f341b97869e469a344628ac3f83dfe9b1ba690a850e95983550cbc76fef4"
+      },
+      "info": {
+        "libraries": {
+          "gsap": true,
+          "tsParticles": true,
+          "Tone": true
+        },
+        "decompressionStream": "undefined",
+        "package": {
+          "format": "lossless-deflate-base85",
+          "unpackMs": 4414.5,
+          "imagesMs": 3014.399999999907,
+          "sourcesMs": 317.3000000002794,
+          "executeMs": 1082.7999999998137,
+          "imageBytes": 4253904,
+          "imageCount": 194
+        }
+      },
+      "fx": null,
+      "images": [
+        {
+          "src": "blob:null/a73995f8-f328-4498-9cb2-c2a07418404e",
+          "loaded": true,
+          "width": 300,
+          "height": 131
+        },
+        {
+          "src": "blob:null/16177438-d9a1-4c9d-8f5b-f873ae1d0be5",
+          "loaded": true,
+          "width": 300,
+          "height": 131
+        },
+        {
+          "src": "blob:null/66e98232-20e5-4a4f-96bc-cfa08f25ab41",
+          "loaded": true,
+          "width": 300,
+          "height": 131
+        },
+        {
+          "src": "blob:null/c806c062-83d3-459d-9e40-3c55bebc7def",
+          "loaded": true,
+          "width": 416,
+          "height": 832
+        },
+        {
+          "src": "blob:null/8ea5882f-70d8-4b82-a1b6-0624fe20ac24",
+          "loaded": true,
+          "width": 416,
+          "height": 832
+        },
+        {
+          "src": "blob:null/61751158-57aa-487a-b2f3-f6db3b0a5781",
+          "loaded": true,
+          "width": 416,
+          "height": 832
+        },
+        {
+          "src": "blob:null/4b190cb9-98c4-4f47-ab40-4d41bd4d50dd",
+          "loaded": true,
+          "width": 229,
+          "height": 150
+        },
+        {
+          "src": "blob:null/ac308068-bde3-4bbe-99cb-6d45e44affb2",
+          "loaded": true,
+          "width": 384,
+          "height": 256
+        },
+        {
+          "src": "blob:null/3e28dc91-050a-474d-9501-b44651b1cd6d",
+          "loaded": true,
+          "width": 384,
+          "height": 256
+        },
+        {
+          "src": "blob:null/4da83845-0636-461e-b3f2-83a6fa19005a",
+          "loaded": true,
+          "width": 229,
+          "height": 150
+        },
+        {
+          "src": "blob:null/59cf78fc-bd6d-47b8-aab9-dc06a4e436cd",
+          "loaded": true,
+          "width": 229,
+          "height": 150
+        }
+      ]
+    },
+    {
+      "edition": "packed",
+      "viewport": "844x390",
+      "kind": "slash",
+      "screenshot": "shots/v7-perf/package/packed-844x390-slash.png",
+      "screenshotFile": {
+        "file": "shots/v7-perf/package/packed-844x390-slash.png",
+        "bytes": 376528,
+        "sha256": "e0db4dd19be2dbf9d79a595837f3d35bece620144741186fd4bedd0830b6a45c"
+      },
+      "info": {
+        "libraries": {
+          "gsap": true,
+          "tsParticles": true,
+          "Tone": true
+        },
+        "decompressionStream": "undefined",
+        "package": {
+          "format": "lossless-deflate-base85",
+          "unpackMs": 4414.5,
+          "imagesMs": 3014.399999999907,
+          "sourcesMs": 317.3000000002794,
+          "executeMs": 1082.7999999998137,
+          "imageBytes": 4253904,
+          "imageCount": 194
+        }
+      },
+      "fx": {
+        "kind": "slash",
+        "time": 125,
+        "nodes": [
+          "number-ring",
+          "slash",
+          "impact-core",
+          "shockwave",
+          "white-flash",
+          "lantern-pulse"
+        ],
+        "metrics": {
+          "encounter": 1,
+          "draw": 6,
+          "damage": 1
+        }
+      },
+      "images": [
+        {
+          "src": "blob:null/da3bb756-1123-42d8-ad01-0efaa5519983",
+          "loaded": true,
+          "width": 300,
+          "height": 131
+        },
+        {
+          "src": "blob:null/f95f1d27-309e-48eb-9876-42dd6e42fa26",
+          "loaded": true,
+          "width": 300,
+          "height": 131
+        },
+        {
+          "src": "blob:null/9abf219c-3794-46d5-86ca-1e7521418d34",
+          "loaded": true,
+          "width": 300,
+          "height": 131
+        },
+        {
+          "src": "blob:null/3ebf9282-34d6-4e6b-ad25-6ce26a2960cb",
+          "loaded": true,
+          "width": 416,
+          "height": 832
+        },
+        {
+          "src": "blob:null/babeb3b0-f667-4d56-bae4-fe171171b36f",
+          "loaded": true,
+          "width": 416,
+          "height": 832
+        },
+        {
+          "src": "blob:null/0ec948bf-4a0d-4dbe-9ec2-2a6ff9878bac",
+          "loaded": true,
+          "width": 416,
+          "height": 832
+        },
+        {
+          "src": "blob:null/0c1df6b4-556b-4671-a911-359df0d61afc",
+          "loaded": true,
+          "width": 229,
+          "height": 150
+        },
+        {
+          "src": "blob:null/685ae1c8-0253-4f0b-bf3b-7579c4ab0e8d",
+          "loaded": true,
+          "width": 384,
+          "height": 256
+        },
+        {
+          "src": "blob:null/b237aead-d235-4d81-a54c-7906f82d473a",
+          "loaded": true,
+          "width": 384,
+          "height": 256
+        },
+        {
+          "src": "blob:null/7eeb2a19-64c4-47df-9c69-936c47e7bea6",
+          "loaded": true,
+          "width": 229,
+          "height": 150
+        },
+        {
+          "src": "blob:null/de376d4f-b5e2-44e7-afcc-ceb23d58fb5d",
+          "loaded": true,
+          "width": 229,
+          "height": 150
+        }
+      ]
+    },
+    {
+      "edition": "packed",
+      "viewport": "844x390",
+      "kind": "burn",
+      "screenshot": "shots/v7-perf/package/packed-844x390-burn.png",
+      "screenshotFile": {
+        "file": "shots/v7-perf/package/packed-844x390-burn.png",
+        "bytes": 371743,
+        "sha256": "0c65089d873a8312bdab19e245366d30b529842c4770b70d54fdb146fbe8415e"
+      },
+      "info": {
+        "libraries": {
+          "gsap": true,
+          "tsParticles": true,
+          "Tone": true
+        },
+        "decompressionStream": "undefined",
+        "package": {
+          "format": "lossless-deflate-base85",
+          "unpackMs": 4414.5,
+          "imagesMs": 3014.399999999907,
+          "sourcesMs": 317.3000000002794,
+          "executeMs": 1082.7999999998137,
+          "imageBytes": 4253904,
+          "imageCount": 194
+        }
+      },
+      "fx": {
+        "kind": "burn",
+        "time": 190,
+        "nodes": [
+          "fire",
+          "burn-ring",
+          "lantern-pulse"
+        ],
+        "metrics": {
+          "encounter": 1,
+          "draw": 6,
+          "burn": 1
+        }
+      },
+      "images": [
+        {
+          "src": "blob:null/b1af15e4-12a1-4aab-a531-be0e4d6a18cd",
+          "loaded": true,
+          "width": 300,
+          "height": 131
+        },
+        {
+          "src": "blob:null/006fa79f-6908-4848-840f-987087fbbc90",
+          "loaded": true,
+          "width": 300,
+          "height": 131
+        },
+        {
+          "src": "blob:null/ec5d7688-26aa-4ae2-833f-49fb981b316a",
+          "loaded": true,
+          "width": 300,
+          "height": 131
+        },
+        {
+          "src": "blob:null/fc186f72-281b-459b-a287-372a2c4e0bec",
+          "loaded": true,
+          "width": 416,
+          "height": 832
+        },
+        {
+          "src": "blob:null/59837245-3ab7-487b-bccd-7fb93f2961fc",
+          "loaded": true,
+          "width": 416,
+          "height": 832
+        },
+        {
+          "src": "blob:null/bfbaba1d-7b89-43d2-855f-ada9812c5b90",
+          "loaded": true,
+          "width": 416,
+          "height": 832
+        },
+        {
+          "src": "blob:null/f6a51980-7638-49cb-ba15-6066adab8070",
+          "loaded": true,
+          "width": 229,
+          "height": 150
+        },
+        {
+          "src": "blob:null/78bbcf88-fb48-4e0f-89ab-07d0288be0bd",
+          "loaded": true,
+          "width": 384,
+          "height": 256
+        },
+        {
+          "src": "blob:null/6e657ceb-b274-4f76-aa78-c50d04fdf7a8",
+          "loaded": true,
+          "width": 384,
+          "height": 256
+        },
+        {
+          "src": "blob:null/00ae6245-617d-46b6-964e-fc4cd4ebbdb3",
+          "loaded": true,
+          "width": 229,
+          "height": 150
+        },
+        {
+          "src": "blob:null/49edd5b4-2b80-4dee-b69b-b82b4b2af007",
+          "loaded": true,
+          "width": 229,
+          "height": 150
+        }
+      ]
+    },
+    {
+      "edition": "packed",
+      "viewport": "844x390",
+      "kind": "ultimate",
+      "screenshot": "shots/v7-perf/package/packed-844x390-ultimate.png",
+      "screenshotFile": {
+        "file": "shots/v7-perf/package/packed-844x390-ultimate.png",
+        "bytes": 375401,
+        "sha256": "d4ab0abb8819f9a4d67003b4052c6938fd9c0341147e335aa4ed88e625373d1e"
+      },
+      "info": {
+        "libraries": {
+          "gsap": true,
+          "tsParticles": true,
+          "Tone": true
+        },
+        "decompressionStream": "undefined",
+        "package": {
+          "format": "lossless-deflate-base85",
+          "unpackMs": 4414.5,
+          "imagesMs": 3014.399999999907,
+          "sourcesMs": 317.3000000002794,
+          "executeMs": 1082.7999999998137,
+          "imageBytes": 4253904,
+          "imageCount": 194
+        }
+      },
+      "fx": {
+        "kind": "ultimate",
+        "time": 250,
+        "nodes": [
+          "ultimate",
+          "nova",
+          "lantern-pulse",
+          "fire",
+          "burn-ring",
+          "lantern-pulse",
+          "status",
+          "fire",
+          "burn-ring",
+          "lantern-pulse",
+          "status",
+          "shield"
+        ],
+        "metrics": {
+          "encounter": 1,
+          "draw": 6,
+          "ultimate": 1,
+          "burn": 2,
+          "status": 2,
+          "block": 1
+        }
+      },
+      "images": [
+        {
+          "src": "blob:null/63162378-3ad5-4647-a670-08f8d2b88431",
+          "loaded": true,
+          "width": 300,
+          "height": 131
+        },
+        {
+          "src": "blob:null/92400639-0c73-43a9-916a-06b9b7fd8d19",
+          "loaded": true,
+          "width": 300,
+          "height": 131
+        },
+        {
+          "src": "blob:null/a7c3c81f-4280-4906-830c-f3778d5979b0",
+          "loaded": true,
+          "width": 300,
+          "height": 131
+        },
+        {
+          "src": "blob:null/8b596f4a-51ad-4e0a-ab8a-bbceae7f8418",
+          "loaded": true,
+          "width": 416,
+          "height": 832
+        },
+        {
+          "src": "blob:null/b37fdeac-030f-4cc4-93b2-7b45f8704f29",
+          "loaded": true,
+          "width": 416,
+          "height": 832
+        },
+        {
+          "src": "blob:null/c96ceaa5-145b-47e0-89e8-1bd283118a0a",
+          "loaded": true,
+          "width": 416,
+          "height": 832
+        },
+        {
+          "src": "blob:null/4a7b04bb-9789-4c04-a10f-6398894be76f",
+          "loaded": true,
+          "width": 229,
+          "height": 150
+        },
+        {
+          "src": "blob:null/9ecaf58c-4279-416e-aa47-fdf2981d34ae",
+          "loaded": true,
+          "width": 384,
+          "height": 256
+        },
+        {
+          "src": "blob:null/cbdcedb5-b555-4e2d-b470-666b1194994e",
+          "loaded": true,
+          "width": 384,
+          "height": 256
+        },
+        {
+          "src": "blob:null/6f0d6a9d-4eb2-4074-b819-3a89af749c9a",
+          "loaded": true,
+          "width": 229,
+          "height": 150
+        },
+        {
+          "src": "blob:null/70b9c392-62b0-4d09-b132-0ff01287b375",
+          "loaded": true,
+          "width": 229,
+          "height": 150
+        }
+      ]
+    },
+    {
+      "edition": "packed",
+      "viewport": "844x390",
+      "kind": "death",
+      "screenshot": "shots/v7-perf/package/packed-844x390-death.png",
+      "screenshotFile": {
+        "file": "shots/v7-perf/package/packed-844x390-death.png",
+        "bytes": 370752,
+        "sha256": "697ba973641daefbf4d39c4cbe23757ff0d62b18c4b3592f9c3e2c260ff5f100"
+      },
+      "info": {
+        "libraries": {
+          "gsap": true,
+          "tsParticles": true,
+          "Tone": true
+        },
+        "decompressionStream": "undefined",
+        "package": {
+          "format": "lossless-deflate-base85",
+          "unpackMs": 4414.5,
+          "imagesMs": 3014.399999999907,
+          "sourcesMs": 317.3000000002794,
+          "executeMs": 1082.7999999998137,
+          "imageBytes": 4253904,
+          "imageCount": 194
+        }
+      },
+      "fx": {
+        "kind": "death",
+        "time": 240,
+        "nodes": [
+          "slash",
+          "dissolve-silhouette",
+          "dissolve",
+          "shockwave",
+          "lantern-pulse",
+          "kill-wave"
+        ],
+        "metrics": {
+          "encounter": 1,
+          "draw": 6,
+          "damage": 1,
+          "death": 1
+        }
+      },
+      "images": [
+        {
+          "src": "blob:null/64ded7ec-0f5b-4cb8-ad6f-ae2d2d626465",
+          "loaded": true,
+          "width": 300,
+          "height": 131
+        },
+        {
+          "src": "blob:null/b29e9108-8401-4a6d-8fe8-3ffa0c4c04da",
+          "loaded": true,
+          "width": 300,
+          "height": 131
+        },
+        {
+          "src": "blob:null/55e25fd9-f291-4aa2-b1e1-c8afcb307f5d",
+          "loaded": true,
+          "width": 300,
+          "height": 131
+        },
+        {
+          "src": "blob:null/f51f6bf5-f046-434f-8d66-8fd81dc902b0",
+          "loaded": true,
+          "width": 416,
+          "height": 832
+        },
+        {
+          "src": "blob:null/4ad7fdfd-052d-43ae-afa1-955587005ee0",
+          "loaded": true,
+          "width": 416,
+          "height": 832
+        },
+        {
+          "src": "blob:null/99ce632b-fbdd-40c6-a2d1-e681fe3969f3",
+          "loaded": true,
+          "width": 229,
+          "height": 150
+        },
+        {
+          "src": "blob:null/960444a9-b7ed-499c-9490-2e48e3dabcfc",
+          "loaded": true,
+          "width": 384,
+          "height": 256
+        },
+        {
+          "src": "blob:null/28eebe67-1def-4d7c-81a8-69cf204250dc",
+          "loaded": true,
+          "width": 384,
+          "height": 256
+        },
+        {
+          "src": "blob:null/83500a5f-e71d-4309-8482-8968a67b1f6a",
+          "loaded": true,
+          "width": 229,
+          "height": 150
+        },
+        {
+          "src": "blob:null/840e40db-888d-4a4d-8b04-bb062cb8657b",
+          "loaded": true,
+          "width": 229,
+          "height": 150
+        },
+        {
+          "src": "blob:null/25fe5acf-9563-4e14-a822-5404b077f31d",
+          "loaded": true,
+          "width": 416,
+          "height": 832
+        }
+      ]
+    },
+    {
+      "edition": "unpacked",
+      "viewport": "667x375",
+      "kind": "menu",
+      "screenshot": "shots/v7-perf/package/unpacked-667x375-menu.png",
+      "screenshotFile": {
+        "file": "shots/v7-perf/package/unpacked-667x375-menu.png",
+        "bytes": 306715,
+        "sha256": "ae06fe5909335c5d99f311028d4845cda83ffb493019464b47444fe836144682"
+      },
+      "info": {
+        "libraries": {
+          "gsap": true,
+          "tsParticles": true,
+          "Tone": true
+        },
+        "decompressionStream": "undefined",
+        "package": null
+      },
+      "fx": null,
+      "images": [
+        {
+          "src": "data:image/webp;base64,UklGRuChAABXRUJQVlA4INShAABwfQOdASpYBcgBP",
+          "loaded": true,
+          "width": 1368,
+          "height": 456
+        }
+      ]
+    },
+    {
+      "edition": "unpacked",
+      "viewport": "667x375",
+      "kind": "battle",
+      "screenshot": "shots/v7-perf/package/unpacked-667x375-battle.png",
+      "screenshotFile": {
+        "file": "shots/v7-perf/package/unpacked-667x375-battle.png",
+        "bytes": 306566,
+        "sha256": "eefa92fca77e149de980afc0cea6eadaf3bc7bd28c05ed0e7ce15887c15d7e77"
+      },
+      "info": {
+        "libraries": {
+          "gsap": true,
+          "tsParticles": true,
+          "Tone": true
+        },
+        "decompressionStream": "undefined",
+        "package": null
+      },
+      "fx": null,
+      "images": [
+        {
+          "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcm",
+          "loaded": true,
+          "width": 300,
+          "height": 131
+        },
+        {
+          "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcm",
+          "loaded": true,
+          "width": 300,
+          "height": 131
+        },
+        {
+          "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcm",
+          "loaded": true,
+          "width": 300,
+          "height": 131
+        },
+        {
+          "src": "data:image/webp;base64,UklGRoQjAgBXRUJQVlA4WAoAAAAQAAAAnwEAPwMAQ",
+          "loaded": true,
+          "width": 416,
+          "height": 832
+        },
+        {
+          "src": "data:image/webp;base64,UklGRtrDAQBXRUJQVlA4WAoAAAAQAAAAnwEAPwMAQ",
+          "loaded": true,
+          "width": 416,
+          "height": 832
+        },
+        {
+          "src": "data:image/webp;base64,UklGRrKEAQBXRUJQVlA4WAoAAAAQAAAAnwEAPwMAQ",
+          "loaded": true,
+          "width": 416,
+          "height": 832
+        },
+        {
+          "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcm",
+          "loaded": true,
+          "width": 229,
+          "height": 150
+        },
+        {
+          "src": "data:image/webp;base64,UklGRt5VAABXRUJQVlA4INJVAADQMgGdASqAAQABP",
+          "loaded": true,
+          "width": 384,
+          "height": 256
+        },
+        {
+          "src": "data:image/webp;base64,UklGRg5SAABXRUJQVlA4IAJSAADwIAGdASqAAQABP",
+          "loaded": true,
+          "width": 384,
+          "height": 256
+        },
+        {
+          "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcm",
+          "loaded": true,
+          "width": 229,
+          "height": 150
+        },
+        {
+          "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcm",
+          "loaded": true,
+          "width": 229,
+          "height": 150
+        }
+      ]
+    },
+    {
+      "edition": "unpacked",
+      "viewport": "667x375",
+      "kind": "slash",
+      "screenshot": "shots/v7-perf/package/unpacked-667x375-slash.png",
+      "screenshotFile": {
+        "file": "shots/v7-perf/package/unpacked-667x375-slash.png",
+        "bytes": 307993,
+        "sha256": "801b9462ae9147a5f1476f218cbcaa9f2067657f6a09333a1d0dee2796d4f31f"
+      },
+      "info": {
+        "libraries": {
+          "gsap": true,
+          "tsParticles": true,
+          "Tone": true
+        },
+        "decompressionStream": "undefined",
+        "package": null
+      },
+      "fx": {
+        "kind": "slash",
+        "time": 125,
+        "nodes": [
+          "number-ring",
+          "slash",
+          "impact-core",
+          "shockwave",
+          "white-flash",
+          "lantern-pulse"
+        ],
+        "metrics": {
+          "encounter": 1,
+          "draw": 6,
+          "damage": 1
+        }
+      },
+      "images": [
+        {
+          "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcm",
+          "loaded": true,
+          "width": 300,
+          "height": 131
+        },
+        {
+          "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcm",
+          "loaded": true,
+          "width": 300,
+          "height": 131
+        },
+        {
+          "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcm",
+          "loaded": true,
+          "width": 300,
+          "height": 131
+        },
+        {
+          "src": "data:image/webp;base64,UklGRoQjAgBXRUJQVlA4WAoAAAAQAAAAnwEAPwMAQ",
+          "loaded": true,
+          "width": 416,
+          "height": 832
+        },
+        {
+          "src": "data:image/webp;base64,UklGRtrDAQBXRUJQVlA4WAoAAAAQAAAAnwEAPwMAQ",
+          "loaded": true,
+          "width": 416,
+          "height": 832
+        },
+        {
+          "src": "data:image/webp;base64,UklGRrKEAQBXRUJQVlA4WAoAAAAQAAAAnwEAPwMAQ",
+          "loaded": true,
+          "width": 416,
+          "height": 832
+        },
+        {
+          "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcm",
+          "loaded": true,
+          "width": 229,
+          "height": 150
+        },
+        {
+          "src": "data:image/webp;base64,UklGRt5VAABXRUJQVlA4INJVAADQMgGdASqAAQABP",
+          "loaded": true,
+          "width": 384,
+          "height": 256
+        },
+        {
+          "src": "data:image/webp;base64,UklGRg5SAABXRUJQVlA4IAJSAADwIAGdASqAAQABP",
+          "loaded": true,
+          "width": 384,
+          "height": 256
+        },
+        {
+          "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcm",
+          "loaded": true,
+          "width": 229,
+          "height": 150
+        },
+        {
+          "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcm",
+          "loaded": true,
+          "width": 229,
+          "height": 150
+        }
+      ]
+    },
+    {
+      "edition": "unpacked",
+      "viewport": "667x375",
+      "kind": "burn",
+      "screenshot": "shots/v7-perf/package/unpacked-667x375-burn.png",
+      "screenshotFile": {
+        "file": "shots/v7-perf/package/unpacked-667x375-burn.png",
+        "bytes": 308192,
+        "sha256": "575194d031d240199ffbe75c4c9fc064b8da46e592d81ab86ccb64e1fcc79372"
+      },
+      "info": {
+        "libraries": {
+          "gsap": true,
+          "tsParticles": true,
+          "Tone": true
+        },
+        "decompressionStream": "undefined",
+        "package": null
+      },
+      "fx": {
+        "kind": "burn",
+        "time": 190,
+        "nodes": [
+          "fire",
+          "burn-ring",
+          "lantern-pulse"
+        ],
+        "metrics": {
+          "encounter": 1,
+          "draw": 6,
+          "burn": 1
+        }
+      },
+      "images": [
+        {
+          "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcm",
+          "loaded": true,
+          "width": 300,
+          "height": 131
+        },
+        {
+          "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcm",
+          "loaded": true,
+          "width": 300,
+          "height": 131
+        },
+        {
+          "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcm",
+          "loaded": true,
+          "width": 300,
+          "height": 131
+        },
+        {
+          "src": "data:image/webp;base64,UklGRoQjAgBXRUJQVlA4WAoAAAAQAAAAnwEAPwMAQ",
+          "loaded": true,
+          "width": 416,
+          "height": 832
+        },
+        {
+          "src": "data:image/webp;base64,UklGRtrDAQBXRUJQVlA4WAoAAAAQAAAAnwEAPwMAQ",
+          "loaded": true,
+          "width": 416,
+          "height": 832
+        },
+        {
+          "src": "data:image/webp;base64,UklGRrKEAQBXRUJQVlA4WAoAAAAQAAAAnwEAPwMAQ",
+          "loaded": true,
+          "width": 416,
+          "height": 832
+        },
+        {
+          "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcm",
+          "loaded": true,
+          "width": 229,
+          "height": 150
+        },
+        {
+          "src": "data:image/webp;base64,UklGRt5VAABXRUJQVlA4INJVAADQMgGdASqAAQABP",
+          "loaded": true,
+          "width": 384,
+          "height": 256
+        },
+        {
+          "src": "data:image/webp;base64,UklGRg5SAABXRUJQVlA4IAJSAADwIAGdASqAAQABP",
+          "loaded": true,
+          "width": 384,
+          "height": 256
+        },
+        {
+          "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcm",
+          "loaded": true,
+          "width": 229,
+          "height": 150
+        },
+        {
+          "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcm",
+          "loaded": true,
+          "width": 229,
+          "height": 150
+        }
+      ]
+    },
+    {
+      "edition": "unpacked",
+      "viewport": "667x375",
+      "kind": "ultimate",
+      "screenshot": "shots/v7-perf/package/unpacked-667x375-ultimate.png",
+      "screenshotFile": {
+        "file": "shots/v7-perf/package/unpacked-667x375-ultimate.png",
+        "bytes": 312317,
+        "sha256": "3c711184009346f9c08d34bbc76cf8428a98cb10068ff200108d81e8ad17e8b9"
+      },
+      "info": {
+        "libraries": {
+          "gsap": true,
+          "tsParticles": true,
+          "Tone": true
+        },
+        "decompressionStream": "undefined",
+        "package": null
+      },
+      "fx": {
+        "kind": "ultimate",
+        "time": 250,
+        "nodes": [
+          "ultimate",
+          "nova",
+          "lantern-pulse",
+          "fire",
+          "burn-ring",
+          "lantern-pulse",
+          "status",
+          "fire",
+          "burn-ring",
+          "lantern-pulse",
+          "status",
+          "shield"
+        ],
+        "metrics": {
+          "encounter": 1,
+          "draw": 6,
+          "ultimate": 1,
+          "burn": 2,
+          "status": 2,
+          "block": 1
+        }
+      },
+      "images": [
+        {
+          "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcm",
+          "loaded": true,
+          "width": 300,
+          "height": 131
+        },
+        {
+          "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcm",
+          "loaded": true,
+          "width": 300,
+          "height": 131
+        },
+        {
+          "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcm",
+          "loaded": true,
+          "width": 300,
+          "height": 131
+        },
+        {
+          "src": "data:image/webp;base64,UklGRoQjAgBXRUJQVlA4WAoAAAAQAAAAnwEAPwMAQ",
+          "loaded": true,
+          "width": 416,
+          "height": 832
+        },
+        {
+          "src": "data:image/webp;base64,UklGRtrDAQBXRUJQVlA4WAoAAAAQAAAAnwEAPwMAQ",
+          "loaded": true,
+          "width": 416,
+          "height": 832
+        },
+        {
+          "src": "data:image/webp;base64,UklGRrKEAQBXRUJQVlA4WAoAAAAQAAAAnwEAPwMAQ",
+          "loaded": true,
+          "width": 416,
+          "height": 832
+        },
+        {
+          "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcm",
+          "loaded": true,
+          "width": 229,
+          "height": 150
+        },
+        {
+          "src": "data:image/webp;base64,UklGRt5VAABXRUJQVlA4INJVAADQMgGdASqAAQABP",
+          "loaded": true,
+          "width": 384,
+          "height": 256
+        },
+        {
+          "src": "data:image/webp;base64,UklGRg5SAABXRUJQVlA4IAJSAADwIAGdASqAAQABP",
+          "loaded": true,
+          "width": 384,
+          "height": 256
+        },
+        {
+          "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcm",
+          "loaded": true,
+          "width": 229,
+          "height": 150
+        },
+        {
+          "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcm",
+          "loaded": true,
+          "width": 229,
+          "height": 150
+        }
+      ]
+    },
+    {
+      "edition": "unpacked",
+      "viewport": "667x375",
+      "kind": "death",
+      "screenshot": "shots/v7-perf/package/unpacked-667x375-death.png",
+      "screenshotFile": {
+        "file": "shots/v7-perf/package/unpacked-667x375-death.png",
+        "bytes": 305352,
+        "sha256": "7cc8df401e82b784ea0e6efb8cb0409e1ce60f39d9a4e81b6b3e4d794a2f52b2"
+      },
+      "info": {
+        "libraries": {
+          "gsap": true,
+          "tsParticles": true,
+          "Tone": true
+        },
+        "decompressionStream": "undefined",
+        "package": null
+      },
+      "fx": {
+        "kind": "death",
+        "time": 240,
+        "nodes": [
+          "slash",
+          "dissolve-silhouette",
+          "dissolve",
+          "shockwave",
+          "lantern-pulse",
+          "kill-wave"
+        ],
+        "metrics": {
+          "encounter": 1,
+          "draw": 6,
+          "damage": 1,
+          "death": 1
+        }
+      },
+      "images": [
+        {
+          "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcm",
+          "loaded": true,
+          "width": 300,
+          "height": 131
+        },
+        {
+          "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcm",
+          "loaded": true,
+          "width": 300,
+          "height": 131
+        },
+        {
+          "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcm",
+          "loaded": true,
+          "width": 300,
+          "height": 131
+        },
+        {
+          "src": "data:image/webp;base64,UklGRoQjAgBXRUJQVlA4WAoAAAAQAAAAnwEAPwMAQ",
+          "loaded": true,
+          "width": 416,
+          "height": 832
+        },
+        {
+          "src": "data:image/webp;base64,UklGRrKEAQBXRUJQVlA4WAoAAAAQAAAAnwEAPwMAQ",
+          "loaded": true,
+          "width": 416,
+          "height": 832
+        },
+        {
+          "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcm",
+          "loaded": true,
+          "width": 229,
+          "height": 150
+        },
+        {
+          "src": "data:image/webp;base64,UklGRt5VAABXRUJQVlA4INJVAADQMgGdASqAAQABP",
+          "loaded": true,
+          "width": 384,
+          "height": 256
+        },
+        {
+          "src": "data:image/webp;base64,UklGRg5SAABXRUJQVlA4IAJSAADwIAGdASqAAQABP",
+          "loaded": true,
+          "width": 384,
+          "height": 256
+        },
+        {
+          "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcm",
+          "loaded": true,
+          "width": 229,
+          "height": 150
+        },
+        {
+          "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcm",
+          "loaded": true,
+          "width": 229,
+          "height": 150
+        },
+        {
+          "src": "data:image/webp;base64,UklGRtrDAQBXRUJQVlA4WAoAAAAQAAAAnwEAPwMAQ",
+          "loaded": true,
+          "width": 416,
+          "height": 832
+        }
+      ]
+    },
+    {
+      "edition": "packed",
+      "viewport": "667x375",
+      "kind": "menu",
+      "screenshot": "shots/v7-perf/package/packed-667x375-menu.png",
+      "screenshotFile": {
+        "file": "shots/v7-perf/package/packed-667x375-menu.png",
+        "bytes": 306715,
+        "sha256": "ae06fe5909335c5d99f311028d4845cda83ffb493019464b47444fe836144682"
+      },
+      "info": {
+        "libraries": {
+          "gsap": true,
+          "tsParticles": true,
+          "Tone": true
+        },
+        "decompressionStream": "undefined",
+        "package": {
+          "format": "lossless-deflate-base85",
+          "unpackMs": 905.5,
+          "imagesMs": 387.60000000009313,
+          "sourcesMs": 108.10000000009313,
+          "executeMs": 409.79999999981374,
+          "imageBytes": 4253904,
+          "imageCount": 194
+        }
+      },
+      "fx": null,
+      "images": [
+        {
+          "src": "blob:null/45805a5c-0735-4f04-9721-5addf4af6320",
+          "loaded": true,
+          "width": 1368,
+          "height": 456
+        }
+      ]
+    },
+    {
+      "edition": "packed",
+      "viewport": "667x375",
+      "kind": "battle",
+      "screenshot": "shots/v7-perf/package/packed-667x375-battle.png",
+      "screenshotFile": {
+        "file": "shots/v7-perf/package/packed-667x375-battle.png",
+        "bytes": 306566,
+        "sha256": "eefa92fca77e149de980afc0cea6eadaf3bc7bd28c05ed0e7ce15887c15d7e77"
+      },
+      "info": {
+        "libraries": {
+          "gsap": true,
+          "tsParticles": true,
+          "Tone": true
+        },
+        "decompressionStream": "undefined",
+        "package": {
+          "format": "lossless-deflate-base85",
+          "unpackMs": 905.5,
+          "imagesMs": 387.60000000009313,
+          "sourcesMs": 108.10000000009313,
+          "executeMs": 409.79999999981374,
+          "imageBytes": 4253904,
+          "imageCount": 194
+        }
+      },
+      "fx": null,
+      "images": [
+        {
+          "src": "blob:null/5294401d-4ff9-44bf-a9c8-c9d5d9efefd0",
+          "loaded": true,
+          "width": 300,
+          "height": 131
+        },
+        {
+          "src": "blob:null/3923a5c6-937b-42e6-ae99-78f73ff51f03",
+          "loaded": true,
+          "width": 300,
+          "height": 131
+        },
+        {
+          "src": "blob:null/89d395a7-2d28-4ea9-b491-bec121d4da0b",
+          "loaded": true,
+          "width": 300,
+          "height": 131
+        },
+        {
+          "src": "blob:null/3522892d-3520-4440-bd13-deeb699628dd",
+          "loaded": true,
+          "width": 416,
+          "height": 832
+        },
+        {
+          "src": "blob:null/a8d9b698-0e05-49b9-9446-70490eabe8a6",
+          "loaded": true,
+          "width": 416,
+          "height": 832
+        },
+        {
+          "src": "blob:null/50f133e6-4e94-4639-9ba6-00b87dc781ae",
+          "loaded": true,
+          "width": 416,
+          "height": 832
+        },
+        {
+          "src": "blob:null/0ae69a45-e9cb-41b4-a6f4-c9a680c5eb19",
+          "loaded": true,
+          "width": 229,
+          "height": 150
+        },
+        {
+          "src": "blob:null/4a9c966e-ce5d-43ec-86d4-838872f2aa82",
+          "loaded": true,
+          "width": 384,
+          "height": 256
+        },
+        {
+          "src": "blob:null/f3d8ba18-5b96-4112-8aa0-e502046405e5",
+          "loaded": true,
+          "width": 384,
+          "height": 256
+        },
+        {
+          "src": "blob:null/87557d26-44bd-4610-ba17-484f88ed1a64",
+          "loaded": true,
+          "width": 229,
+          "height": 150
+        },
+        {
+          "src": "blob:null/b3495a13-50e6-40c9-87eb-5fccaec83d60",
+          "loaded": true,
+          "width": 229,
+          "height": 150
+        }
+      ]
+    },
+    {
+      "edition": "packed",
+      "viewport": "667x375",
+      "kind": "slash",
+      "screenshot": "shots/v7-perf/package/packed-667x375-slash.png",
+      "screenshotFile": {
+        "file": "shots/v7-perf/package/packed-667x375-slash.png",
+        "bytes": 307993,
+        "sha256": "801b9462ae9147a5f1476f218cbcaa9f2067657f6a09333a1d0dee2796d4f31f"
+      },
+      "info": {
+        "libraries": {
+          "gsap": true,
+          "tsParticles": true,
+          "Tone": true
+        },
+        "decompressionStream": "undefined",
+        "package": {
+          "format": "lossless-deflate-base85",
+          "unpackMs": 905.5,
+          "imagesMs": 387.60000000009313,
+          "sourcesMs": 108.10000000009313,
+          "executeMs": 409.79999999981374,
+          "imageBytes": 4253904,
+          "imageCount": 194
+        }
+      },
+      "fx": {
+        "kind": "slash",
+        "time": 125,
+        "nodes": [
+          "number-ring",
+          "slash",
+          "impact-core",
+          "shockwave",
+          "white-flash",
+          "lantern-pulse"
+        ],
+        "metrics": {
+          "encounter": 1,
+          "draw": 6,
+          "damage": 1
+        }
+      },
+      "images": [
+        {
+          "src": "blob:null/3566cbcf-b9d1-4f73-bb48-391b96b9d6dc",
+          "loaded": true,
+          "width": 300,
+          "height": 131
+        },
+        {
+          "src": "blob:null/bd2d5aa9-d0e8-4a0d-ad50-a055bd5dd219",
+          "loaded": true,
+          "width": 300,
+          "height": 131
+        },
+        {
+          "src": "blob:null/5958cbeb-498f-4817-9797-ae0a15bd2979",
+          "loaded": true,
+          "width": 300,
+          "height": 131
+        },
+        {
+          "src": "blob:null/05939aa3-6a33-40aa-b7d6-8ecf9edcb39a",
+          "loaded": true,
+          "width": 416,
+          "height": 832
+        },
+        {
+          "src": "blob:null/82947bcc-7ad0-4140-b733-726dd580df4b",
+          "loaded": true,
+          "width": 416,
+          "height": 832
+        },
+        {
+          "src": "blob:null/76b3b831-5889-4f13-9f6a-2fd7e3ace3d4",
+          "loaded": true,
+          "width": 416,
+          "height": 832
+        },
+        {
+          "src": "blob:null/c81272f2-e385-46a4-afb4-06a4f30e68d9",
+          "loaded": true,
+          "width": 229,
+          "height": 150
+        },
+        {
+          "src": "blob:null/34079261-f657-4844-b6ec-2d2e3daee99a",
+          "loaded": true,
+          "width": 384,
+          "height": 256
+        },
+        {
+          "src": "blob:null/70f329df-c51e-49c2-a506-f6751b1ae7ea",
+          "loaded": true,
+          "width": 384,
+          "height": 256
+        },
+        {
+          "src": "blob:null/c1f7f517-062d-4d1e-a2a1-a9c343e66461",
+          "loaded": true,
+          "width": 229,
+          "height": 150
+        },
+        {
+          "src": "blob:null/182b2d37-8d8d-4355-bd7b-efc1572c211b",
+          "loaded": true,
+          "width": 229,
+          "height": 150
+        }
+      ]
+    },
+    {
+      "edition": "packed",
+      "viewport": "667x375",
+      "kind": "burn",
+      "screenshot": "shots/v7-perf/package/packed-667x375-burn.png",
+      "screenshotFile": {
+        "file": "shots/v7-perf/package/packed-667x375-burn.png",
+        "bytes": 308192,
+        "sha256": "575194d031d240199ffbe75c4c9fc064b8da46e592d81ab86ccb64e1fcc79372"
+      },
+      "info": {
+        "libraries": {
+          "gsap": true,
+          "tsParticles": true,
+          "Tone": true
+        },
+        "decompressionStream": "undefined",
+        "package": {
+          "format": "lossless-deflate-base85",
+          "unpackMs": 905.5,
+          "imagesMs": 387.60000000009313,
+          "sourcesMs": 108.10000000009313,
+          "executeMs": 409.79999999981374,
+          "imageBytes": 4253904,
+          "imageCount": 194
+        }
+      },
+      "fx": {
+        "kind": "burn",
+        "time": 190,
+        "nodes": [
+          "fire",
+          "burn-ring",
+          "lantern-pulse"
+        ],
+        "metrics": {
+          "encounter": 1,
+          "draw": 6,
+          "burn": 1
+        }
+      },
+      "images": [
+        {
+          "src": "blob:null/fe82c2a8-0495-4278-a089-850e7c7ffb0b",
+          "loaded": true,
+          "width": 300,
+          "height": 131
+        },
+        {
+          "src": "blob:null/b90558b6-131c-4fc5-a936-08534e367f3f",
+          "loaded": true,
+          "width": 300,
+          "height": 131
+        },
+        {
+          "src": "blob:null/08fbdd3b-f50a-42cd-a237-cf6b04c2e910",
+          "loaded": true,
+          "width": 300,
+          "height": 131
+        },
+        {
+          "src": "blob:null/fdbc636b-936d-4309-91f7-c10d3ce9249f",
+          "loaded": true,
+          "width": 416,
+          "height": 832
+        },
+        {
+          "src": "blob:null/483e43f9-1f0a-4f0d-a4b8-7caf3d27c758",
+          "loaded": true,
+          "width": 416,
+          "height": 832
+        },
+        {
+          "src": "blob:null/970e7959-a6f8-465c-9d93-bb506d45368f",
+          "loaded": true,
+          "width": 416,
+          "height": 832
+        },
+        {
+          "src": "blob:null/a210b463-2c83-4110-befc-782081049bfa",
+          "loaded": true,
+          "width": 229,
+          "height": 150
+        },
+        {
+          "src": "blob:null/758bfbac-3ff9-4e5d-9c6f-b949fe97bee7",
+          "loaded": true,
+          "width": 384,
+          "height": 256
+        },
+        {
+          "src": "blob:null/b0c9b0b9-5c82-4559-911a-279384582dc1",
+          "loaded": true,
+          "width": 384,
+          "height": 256
+        },
+        {
+          "src": "blob:null/dd967755-b4b8-4083-a0a6-74586c791aa8",
+          "loaded": true,
+          "width": 229,
+          "height": 150
+        },
+        {
+          "src": "blob:null/ea381ac9-4ef5-4782-8ac4-5649a5acbdd1",
+          "loaded": true,
+          "width": 229,
+          "height": 150
+        }
+      ]
+    },
+    {
+      "edition": "packed",
+      "viewport": "667x375",
+      "kind": "ultimate",
+      "screenshot": "shots/v7-perf/package/packed-667x375-ultimate.png",
+      "screenshotFile": {
+        "file": "shots/v7-perf/package/packed-667x375-ultimate.png",
+        "bytes": 312317,
+        "sha256": "3c711184009346f9c08d34bbc76cf8428a98cb10068ff200108d81e8ad17e8b9"
+      },
+      "info": {
+        "libraries": {
+          "gsap": true,
+          "tsParticles": true,
+          "Tone": true
+        },
+        "decompressionStream": "undefined",
+        "package": {
+          "format": "lossless-deflate-base85",
+          "unpackMs": 905.5,
+          "imagesMs": 387.60000000009313,
+          "sourcesMs": 108.10000000009313,
+          "executeMs": 409.79999999981374,
+          "imageBytes": 4253904,
+          "imageCount": 194
+        }
+      },
+      "fx": {
+        "kind": "ultimate",
+        "time": 250,
+        "nodes": [
+          "ultimate",
+          "nova",
+          "lantern-pulse",
+          "fire",
+          "burn-ring",
+          "lantern-pulse",
+          "status",
+          "fire",
+          "burn-ring",
+          "lantern-pulse",
+          "status",
+          "shield"
+        ],
+        "metrics": {
+          "encounter": 1,
+          "draw": 6,
+          "ultimate": 1,
+          "burn": 2,
+          "status": 2,
+          "block": 1
+        }
+      },
+      "images": [
+        {
+          "src": "blob:null/fe7a7aad-8455-4345-b0b3-119253a36641",
+          "loaded": true,
+          "width": 300,
+          "height": 131
+        },
+        {
+          "src": "blob:null/d70c29fc-14fc-4d98-9ed3-7db422b8d6b8",
+          "loaded": true,
+          "width": 300,
+          "height": 131
+        },
+        {
+          "src": "blob:null/a10c7a7f-49c1-4cad-bc6a-d1d687532df1",
+          "loaded": true,
+          "width": 300,
+          "height": 131
+        },
+        {
+          "src": "blob:null/445fce52-4c52-49d1-8eed-f58508fdf840",
+          "loaded": true,
+          "width": 416,
+          "height": 832
+        },
+        {
+          "src": "blob:null/6dd3c073-8ecd-42b1-b448-a8710ed7daa0",
+          "loaded": true,
+          "width": 416,
+          "height": 832
+        },
+        {
+          "src": "blob:null/6e4aa95e-4ed6-4a36-8c93-7333fc4bbdf9",
+          "loaded": true,
+          "width": 416,
+          "height": 832
+        },
+        {
+          "src": "blob:null/83fc40bf-5883-4119-ae7c-a24146d65854",
+          "loaded": true,
+          "width": 229,
+          "height": 150
+        },
+        {
+          "src": "blob:null/a3b23d88-39bd-4114-b4e4-0ce56a86daf0",
+          "loaded": true,
+          "width": 384,
+          "height": 256
+        },
+        {
+          "src": "blob:null/19a0f452-b555-4f2f-bae1-b152e5b801b9",
+          "loaded": true,
+          "width": 384,
+          "height": 256
+        },
+        {
+          "src": "blob:null/6b8ebae6-3869-44a3-a82f-f4aeba63efb0",
+          "loaded": true,
+          "width": 229,
+          "height": 150
+        },
+        {
+          "src": "blob:null/d9051859-d502-4e1f-9162-319834fc02a3",
+          "loaded": true,
+          "width": 229,
+          "height": 150
+        }
+      ]
+    },
+    {
+      "edition": "packed",
+      "viewport": "667x375",
+      "kind": "death",
+      "screenshot": "shots/v7-perf/package/packed-667x375-death.png",
+      "screenshotFile": {
+        "file": "shots/v7-perf/package/packed-667x375-death.png",
+        "bytes": 305352,
+        "sha256": "7cc8df401e82b784ea0e6efb8cb0409e1ce60f39d9a4e81b6b3e4d794a2f52b2"
+      },
+      "info": {
+        "libraries": {
+          "gsap": true,
+          "tsParticles": true,
+          "Tone": true
+        },
+        "decompressionStream": "undefined",
+        "package": {
+          "format": "lossless-deflate-base85",
+          "unpackMs": 905.5,
+          "imagesMs": 387.60000000009313,
+          "sourcesMs": 108.10000000009313,
+          "executeMs": 409.79999999981374,
+          "imageBytes": 4253904,
+          "imageCount": 194
+        }
+      },
+      "fx": {
+        "kind": "death",
+        "time": 240,
+        "nodes": [
+          "slash",
+          "dissolve-silhouette",
+          "dissolve",
+          "shockwave",
+          "lantern-pulse",
+          "kill-wave"
+        ],
+        "metrics": {
+          "encounter": 1,
+          "draw": 6,
+          "damage": 1,
+          "death": 1
+        }
+      },
+      "images": [
+        {
+          "src": "blob:null/3a909ff4-0296-4691-b313-2dd46fabeff8",
+          "loaded": true,
+          "width": 300,
+          "height": 131
+        },
+        {
+          "src": "blob:null/9d2daad0-2525-46ce-8065-69b0bbb92606",
+          "loaded": true,
+          "width": 300,
+          "height": 131
+        },
+        {
+          "src": "blob:null/e3120a1e-2e84-4012-80af-4bf8a5c35f76",
+          "loaded": true,
+          "width": 300,
+          "height": 131
+        },
+        {
+          "src": "blob:null/42e4d6e9-649e-4019-b46c-ad2aa72c7aaa",
+          "loaded": true,
+          "width": 416,
+          "height": 832
+        },
+        {
+          "src": "blob:null/0b1ae1b3-f758-48ca-acd1-8ced4178c42e",
+          "loaded": true,
+          "width": 416,
+          "height": 832
+        },
+        {
+          "src": "blob:null/424509f8-5510-4cf0-b0dc-aa44545f32cf",
+          "loaded": true,
+          "width": 229,
+          "height": 150
+        },
+        {
+          "src": "blob:null/aa086cb3-7e00-4e59-bcf0-0dcb2c91f581",
+          "loaded": true,
+          "width": 384,
+          "height": 256
+        },
+        {
+          "src": "blob:null/9a88e141-be41-48bd-bb5c-afa80e8afa65",
+          "loaded": true,
+          "width": 384,
+          "height": 256
+        },
+        {
+          "src": "blob:null/c335e899-95d6-40da-8d62-e0568b2db01e",
+          "loaded": true,
+          "width": 229,
+          "height": 150
+        },
+        {
+          "src": "blob:null/4e2bdc85-d8cc-4148-af67-225c4fbf6648",
+          "loaded": true,
+          "width": 229,
+          "height": 150
+        },
+        {
+          "src": "blob:null/8dea19bc-c46f-4eed-af5e-8bbb44dfe179",
+          "loaded": true,
+          "width": 416,
+          "height": 832
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "external": [],
+  "failed": [],
+  "pass": true,
+  "inputs": [
+    {
+      "file": ".tools/v7-unpacked.html",
+      "bytes": 7425176,
+      "sha256": "fcaa112cf59973e29ef6dae5dd43dc967692fb9e3746ede8a3d0cb212deebd26"
+    },
+    {
+      "file": "dist/ember-spire-single.html",
+      "bytes": 5696120,
+      "sha256": "61938fb6213fe7d40e7415a151d25f6289655b976564787c93e4b840f59a89b5"
+    },
+    {
+      "file": "tools/v7-perf-package-proof.cjs",
+      "bytes": 9287,
+      "sha256": "d1a7917e46a4bc2162a4ae4aecc8e5eb53331f8a4d612d8a686169fe94e9ef80"
+    }
+  ],
+  "pixelComparisons": [
+    {
+      "viewport": "844x390",
+      "kind": "menu",
+      "pixelIdentical": true,
+      "meanAbsoluteChannelError": 0,
+      "maxChannelError": 0,
+      "changedBounds": null
+    },
+    {
+      "viewport": "844x390",
+      "kind": "battle",
+      "pixelIdentical": true,
+      "meanAbsoluteChannelError": 0,
+      "maxChannelError": 0,
+      "changedBounds": null
+    },
+    {
+      "viewport": "844x390",
+      "kind": "slash",
+      "pixelIdentical": true,
+      "meanAbsoluteChannelError": 0,
+      "maxChannelError": 0,
+      "changedBounds": null
+    },
+    {
+      "viewport": "844x390",
+      "kind": "burn",
+      "pixelIdentical": true,
+      "meanAbsoluteChannelError": 0,
+      "maxChannelError": 0,
+      "changedBounds": null
+    },
+    {
+      "viewport": "844x390",
+      "kind": "ultimate",
+      "pixelIdentical": true,
+      "meanAbsoluteChannelError": 0,
+      "maxChannelError": 0,
+      "changedBounds": null
+    },
+    {
+      "viewport": "844x390",
+      "kind": "death",
+      "pixelIdentical": true,
+      "meanAbsoluteChannelError": 0,
+      "maxChannelError": 0,
+      "changedBounds": null
+    },
+    {
+      "viewport": "667x375",
+      "kind": "menu",
+      "pixelIdentical": true,
+      "meanAbsoluteChannelError": 0,
+      "maxChannelError": 0,
+      "changedBounds": null
+    },
+    {
+      "viewport": "667x375",
+      "kind": "battle",
+      "pixelIdentical": true,
+      "meanAbsoluteChannelError": 0,
+      "maxChannelError": 0,
+      "changedBounds": null
+    },
+    {
+      "viewport": "667x375",
+      "kind": "slash",
+      "pixelIdentical": true,
+      "meanAbsoluteChannelError": 0,
+      "maxChannelError": 0,
+      "changedBounds": null
+    },
+    {
+      "viewport": "667x375",
+      "kind": "burn",
+      "pixelIdentical": true,
+      "meanAbsoluteChannelError": 0,
+      "maxChannelError": 0,
+      "changedBounds": null
+    },
+    {
+      "viewport": "667x375",
+      "kind": "ultimate",
+      "pixelIdentical": true,
+      "meanAbsoluteChannelError": 0,
+      "maxChannelError": 0,
+      "changedBounds": null
+    },
+    {
+      "viewport": "667x375",
+      "kind": "death",
+      "pixelIdentical": true,
+      "meanAbsoluteChannelError": 0,
+      "maxChannelError": 0,
+      "changedBounds": null
+    }
+  ],
+  "inputsUnchanged": true,
+  "finished": "2026-12-16T00:47:34.704Z"
+}

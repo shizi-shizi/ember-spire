@@ -1,0 +1,324 @@
+{
+  "version": "7.0.0",
+  "syntax": [
+    {
+      "path": "js/ai.js",
+      "pass": true,
+      "error": null
+    },
+    {
+      "path": "js/audio.js",
+      "pass": true,
+      "error": null
+    },
+    {
+      "path": "js/autotest.js",
+      "pass": true,
+      "error": null
+    },
+    {
+      "path": "js/cards.js",
+      "pass": true,
+      "error": null
+    },
+    {
+      "path": "js/combat.js",
+      "pass": true,
+      "error": null
+    },
+    {
+      "path": "js/core.js",
+      "pass": true,
+      "error": null
+    },
+    {
+      "path": "js/data/cards.js",
+      "pass": true,
+      "error": null
+    },
+    {
+      "path": "js/data/characters.js",
+      "pass": true,
+      "error": null
+    },
+    {
+      "path": "js/data/enemies.js",
+      "pass": true,
+      "error": null
+    },
+    {
+      "path": "js/data/events.js",
+      "pass": true,
+      "error": null
+    },
+    {
+      "path": "js/data/relics.js",
+      "pass": true,
+      "error": null
+    },
+    {
+      "path": "js/enemies.js",
+      "pass": true,
+      "error": null
+    },
+    {
+      "path": "js/events.js",
+      "pass": true,
+      "error": null
+    },
+    {
+      "path": "js/fx.js",
+      "pass": true,
+      "error": null
+    },
+    {
+      "path": "js/map.js",
+      "pass": true,
+      "error": null
+    },
+    {
+      "path": "js/relics.js",
+      "pass": true,
+      "error": null
+    },
+    {
+      "path": "js/storage.js",
+      "pass": true,
+      "error": null
+    },
+    {
+      "path": "js/ui.js",
+      "pass": true,
+      "error": null
+    },
+    {
+      "path": "tests/assets.test.cjs",
+      "pass": true,
+      "error": null
+    },
+    {
+      "path": "tests/audio-measure.cjs",
+      "pass": true,
+      "error": null
+    },
+    {
+      "path": "tests/browser.cjs",
+      "pass": true,
+      "error": null
+    },
+    {
+      "path": "tests/engine.test.cjs",
+      "pass": true,
+      "error": null
+    },
+    {
+      "path": "tests/harness.cjs",
+      "pass": true,
+      "error": null
+    },
+    {
+      "path": "tests/rapid-touch.cjs",
+      "pass": true,
+      "error": null
+    },
+    {
+      "path": "tests/robustness.cjs",
+      "pass": true,
+      "error": null
+    },
+    {
+      "path": "tests/round3-screenshots.cjs",
+      "pass": true,
+      "error": null
+    },
+    {
+      "path": "tests/simulate-v5.cjs",
+      "pass": true,
+      "error": null
+    },
+    {
+      "path": "tests/simulate.cjs",
+      "pass": true,
+      "error": null
+    },
+    {
+      "path": "tests/v4-acceptance.cjs",
+      "pass": true,
+      "error": null
+    },
+    {
+      "path": "tests/v5-acceptance.cjs",
+      "pass": true,
+      "error": null
+    },
+    {
+      "path": "tests/v5-integration.cjs",
+      "pass": true,
+      "error": null
+    },
+    {
+      "path": "tests/v5-performance.cjs",
+      "pass": true,
+      "error": null
+    },
+    {
+      "path": "tests/v6-acceptance.cjs",
+      "pass": true,
+      "error": null
+    },
+    {
+      "path": "tests/v6-performance.cjs",
+      "pass": true,
+      "error": null
+    },
+    {
+      "path": "tests/v7-acceptance.cjs",
+      "pass": true,
+      "error": null
+    },
+    {
+      "path": "tests/v7-depth-ai.cjs",
+      "pass": true,
+      "error": null
+    },
+    {
+      "path": "tests/v7-depth-browser.cjs",
+      "pass": true,
+      "error": null
+    },
+    {
+      "path": "tests/v7-depth-cards.cjs",
+      "pass": true,
+      "error": null
+    },
+    {
+      "path": "tests/v7-depth-fullscreen.cjs",
+      "pass": true,
+      "error": null
+    },
+    {
+      "path": "tests/v7-depth-integration.cjs",
+      "pass": true,
+      "error": null
+    },
+    {
+      "path": "tests/v7-depth-legacy.cjs",
+      "pass": true,
+      "error": null
+    },
+    {
+      "path": "tests/v7-depth-simulate.cjs",
+      "pass": true,
+      "error": null
+    },
+    {
+      "path": "tests/v7-depth-world.cjs",
+      "pass": true,
+      "error": null
+    },
+    {
+      "path": "tests/v7-merge-hooks.cjs",
+      "pass": true,
+      "error": null
+    },
+    {
+      "path": "tests/v7-perf-fx.cjs",
+      "pass": true,
+      "error": null
+    },
+    {
+      "path": "tests/v7-perf-smoke.cjs",
+      "pass": true,
+      "error": null
+    },
+    {
+      "path": "tests/v7-perf.cjs",
+      "pass": true,
+      "error": null
+    },
+    {
+      "path": "tools/v6-evidence.cjs",
+      "pass": true,
+      "error": null
+    },
+    {
+      "path": "tools/v6-fx-evidence.cjs",
+      "pass": true,
+      "error": null
+    },
+    {
+      "path": "tools/v7-art-evidence.cjs",
+      "pass": true,
+      "error": null
+    },
+    {
+      "path": "tools/v7-art-performance.cjs",
+      "pass": true,
+      "error": null
+    },
+    {
+      "path": "tools/v7-card-art.cjs",
+      "pass": true,
+      "error": null
+    },
+    {
+      "path": "tools/v7-card-contact.cjs",
+      "pass": true,
+      "error": null
+    },
+    {
+      "path": "tools/v7-perf-io.cjs",
+      "pass": true,
+      "error": null
+    },
+    {
+      "path": "tools/v7-perf-package-check.cjs",
+      "pass": true,
+      "error": null
+    },
+    {
+      "path": "tools/v7-perf-package-proof.cjs",
+      "pass": true,
+      "error": null
+    },
+    {
+      "path": "tools/v7-perf-package-runtime.js",
+      "pass": true,
+      "error": null
+    },
+    {
+      "path": "tools/v7-perf-portrait-proof.cjs",
+      "pass": true,
+      "error": null
+    },
+    {
+      "path": "tools/v7-perf-trace.cjs",
+      "pass": true,
+      "error": null
+    },
+    {
+      "path": "tools/v7-perf-visual.cjs",
+      "pass": true,
+      "error": null
+    },
+    {
+      "path": "vendor/Tone.js",
+      "pass": true,
+      "error": null
+    },
+    {
+      "path": "vendor/gsap.min.js",
+      "pass": true,
+      "error": null
+    },
+    {
+      "path": "vendor/tsparticles.bundle.min.js",
+      "pass": true,
+      "error": null
+    }
+  ],
+  "syntaxCount": 63,
+  "pythonBuildSyntax": true,
+  "gitDiffCheck": true,
+  "pass": true
+}

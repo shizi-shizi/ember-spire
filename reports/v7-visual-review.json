@@ -1,0 +1,57 @@
+{
+  "version": "7.0.0",
+  "date": "2026-12-16",
+  "method": "Primary merge agent personally opened and inspected the generated images using view_image; these are new merged-build captures, not copied lane screenshots.",
+  "viewports": [
+    "844x390",
+    "667x375",
+    "1440x900",
+    "390x844 portrait"
+  ],
+  "reviewed": [
+    "shots/v7-compare-844x390.png",
+    "shots/v7-compare-667x375.png",
+    "shots/v7-folder-boss-act2-desktop.png",
+    "shots/v7-initial-review.png",
+    "shots/v7-compact-review.png",
+    "shots/v7-depth-review.png",
+    "shots/v7-perf/package/comparison.png"
+  ],
+  "comparison": "shots/v7-merge/v6-v7-comparison.png",
+  "verdicts": [
+    {
+      "item": "Before v6 / after v7 menu, map, battle and shop at both mobile landscape sizes",
+      "pass": true,
+      "detail": "Act space and original illustration changes are visible; card costs, intents and route nodes remain distinguishable."
+    },
+    {
+      "item": "Battle with five cards at all three landscape sizes",
+      "pass": true,
+      "detail": "Hand and combat action bounds fit. New recovery cards retain their declared existing art instead of a missing background."
+    },
+    {
+      "item": "Palette, portrait edges and grounding",
+      "pass": true,
+      "detail": "Original v6 portrait bytes, contact shadows and shared grade remain intact; new static architecture stays behind entities."
+    },
+    {
+      "item": "New depth mechanics and fullscreen control",
+      "pass": true,
+      "detail": "Viewed both burn branches, resolved recovery, elite preview, build recap, seed replay and native fullscreen button proof."
+    },
+    {
+      "item": "Portrait guide",
+      "pass": true,
+      "detail": "Guide covers the game; automated checks verify inert and blocked turn settlement."
+    }
+  ],
+  "artLimit": "Original v7 vectors follow an engraved/cut-paper style. This merge does not claim new commercial-scale painted artwork or physical-phone FPS.",
+  "pass": true,
+  "packagePixelProof": {
+    "report": "reports/v7-perf-package-proof.json",
+    "comparisons": 12,
+    "pixelIdentical": 12,
+    "maximumMeanAbsoluteChannelError": 0,
+    "personallyViewedComparison": true
+  }
+}

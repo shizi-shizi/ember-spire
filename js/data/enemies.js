@@ -1,6 +1,12 @@
 (function(E){'use strict';
   const a = (n,hits) => ({kind:'attack',n,hits:hits||1});
   const g = n => ({kind:'guard',n});
+  // v7 modifiers share existing portraits and intent/status FX. Missing variant means legacy rules.
+  E.eliteModifiers = {
+    cinderseal:{id:'cinderseal',name:'封薪',summary:'首次燃牌使下次攻击蓄力；烬化可熄灭。',detail:'每回合首次燃牌，使此精英下次攻击蓄力4。任意烬化牌在结算前清除这项蓄力，原有蓄力保留。进阶V：每回合前两次燃牌均触发，封薪蓄力最多8。'},
+    mirror:{id:'mirror',name:'照影',summary:'先普通攻击破镜，再烬化可避开护盾。',detail:'每回合首次烬化牌结算前，此精英获得6格挡。先打出1张未烬化的攻击牌，可使照影本回合失效。进阶V：需要先打出2张未烬化攻击牌。照影每回合最多护盾一次。'},
+    tithe:{id:'tithe',name:'索忆',summary:'首次燃掉的牌退回弃牌，精英获得格挡。',detail:'每回合首次燃牌后，那张牌从燃尽区退回弃牌堆，燃牌收益照常触发；此精英获得5格挡。因此可燃掉重要牌保留构筑，但须处理护盾。进阶V：每回合前两次燃牌均触发；已退回的牌不能成为回燃回收目标。'}
+  };
   E.enemies = {
     moth:{id:'moth',name:'食烬蛾',hp:24,act:1,pattern:[a(6),a(4,2),g(5)]},
     sentry:{id:'sentry',name:'空甲卫',hp:32,act:1,pattern:[g(9),a(11),{kind:'buff',n:2},a(5,2)]},

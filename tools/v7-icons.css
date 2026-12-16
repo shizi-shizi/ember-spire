@@ -1,0 +1,27 @@
+/* Original pictograms; same silhouettes in route, intent and status views. */
+.intent[data-intent="attack"]{--intent-icon:url("../assets/icons/v7/attack.svg")}
+.intent[data-intent="guard"]{--intent-icon:url("../assets/icons/v7/guard.svg")}
+.intent[data-intent="charge"]{--intent-icon:url("../assets/icons/v7/charge.svg")}
+.intent[data-intent="buff"]{--intent-icon:url("../assets/icons/v7/buff.svg")}
+.intent[data-intent="debuff"]{--intent-icon:url("../assets/icons/v7/debuff.svg")}
+.intent[data-intent="junk"]{--intent-icon:url("../assets/icons/v7/junk.svg")}
+.intent[data-intent="summon"]{--intent-icon:url("../assets/icons/v7/summon.svg")}
+.status-icon[data-status="burn"]{--status-icon:url("../assets/icons/v7/burn.svg")}
+.status-icon[data-status="poison"]{--status-icon:url("../assets/icons/v7/poison.svg")}
+.status-icon[data-status="weak"]{--status-icon:url("../assets/icons/v7/weak.svg")}
+.status-icon[data-status="vulnerable"]{--status-icon:url("../assets/icons/v7/vulnerable.svg")}
+.status-icon[data-status="strength"]{--status-icon:url("../assets/icons/v7/strength.svg")}
+.status-icon[data-status="dex"]{--status-icon:url("../assets/icons/v7/dex.svg")}
+.status-icon[data-status="thorns"]{--status-icon:url("../assets/icons/v7/thorns.svg")}
+.status-icon[data-status="regen"]{--status-icon:url("../assets/icons/v7/regen.svg")}
+.status-icon[data-status="ritual"]{--status-icon:url("../assets/icons/v7/ritual.svg")}
+.status-icon[data-status="retain"]{--status-icon:url("../assets/icons/v7/retain.svg")}
+.status-icon[data-status="chargedDamage"]{--status-icon:url("../assets/icons/v7/charge.svg")}
+.status-icon[data-status="block"]{--status-icon:url("../assets/icons/v7/guard.svg")}
+.map-node.fight{--node-icon:url("../assets/icons/v7/attack.svg")}
+.map-node.elite{--node-icon:url("../assets/icons/v7/elite.svg")}
+.map-node.boss{--node-icon:url("../assets/icons/v7/boss.svg")}
+.map-node.event{--node-icon:url("../assets/icons/v7/event.svg")}
+.map-node.shop{--node-icon:url("../assets/icons/v7/shop.svg")}
+.map-node.rest{--node-icon:url("../assets/icons/v7/rest.svg")}
+.map-node.chest{--node-icon:url("../assets/icons/v7/chest.svg")}

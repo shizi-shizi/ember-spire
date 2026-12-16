@@ -1,0 +1,1626 @@
+{
+  "version": "7.0.0",
+  "date": "2026-12-16",
+  "generatedUtc": "2026-12-16T01:13:54.887867+00:00",
+  "pass": true,
+  "final": "ready",
+  "gates": [
+    {
+      "name": "release-version",
+      "pass": true,
+      "evidence": [
+        "js/core.js",
+        "assets/manifest.json"
+      ],
+      "saveSchema": 2
+    },
+    {
+      "name": "javascript-and-python-syntax",
+      "pass": true,
+      "evidence": [
+        "reports/v7-syntax.json"
+      ],
+      "jsCjsFiles": 63
+    },
+    {
+      "name": "engine-existing-and-v7-unit-tests",
+      "pass": true,
+      "evidence": [
+        "reports/v7-unit-validation.json"
+      ],
+      "engineChecks": 39,
+      "manifestAssets": 215,
+      "depthIntegrationGroups": 10,
+      "inheritedV5Groups": 14,
+      "cardsGroups": 11,
+      "worldGroups": 9,
+      "aiGroups": 5,
+      "fxGroups": 8
+    },
+    {
+      "name": "fixed-seed-greedy-balance",
+      "pass": true,
+      "evidence": [
+        "reports/v7-balance.json",
+        "reports/v7-depth-balance.json"
+      ],
+      "summary": {
+        "seedSequence": "(i*7919+12345) >>> 0; characters[i%3], archetypes[floor(i/3)%3]",
+        "version": "7.0.0",
+        "policy": "deterministic-greedy-v7; prepare burn recovery/chain before play; all three characters and card packs; ascension 0; no meta stat bonuses; fixed seed sequence",
+        "runs": 1200,
+        "wins": 439,
+        "clearRate": 36.58,
+        "firstThreeSurvival": 100,
+        "meanTurns": 49.42,
+        "meanBattles": 11.32,
+        "estimatedMinutes": 16.4,
+        "archetypes": {
+          "ember": {
+            "runs": 402,
+            "wins": 124,
+            "clearRate": 30.85
+          },
+          "poison": {
+            "runs": 399,
+            "wins": 172,
+            "clearRate": 43.11
+          },
+          "guard": {
+            "runs": 399,
+            "wins": 143,
+            "clearRate": 35.84
+          }
+        },
+        "characters": {
+          "warden": {
+            "runs": 400,
+            "wins": 115,
+            "clearRate": 28.75
+          },
+          "herbalist": {
+            "runs": 400,
+            "wins": 168,
+            "clearRate": 42
+          },
+          "lamplighter": {
+            "runs": 400,
+            "wins": 156,
+            "clearRate": 39
+          }
+        },
+        "meanEmpowers": 12.65,
+        "meanRekindles": 2.39,
+        "meanRecovered": 7.04,
+        "crossBreakdown": {
+          "warden": {
+            "ember": {
+              "runs": 134,
+              "wins": 26,
+              "clearRate": 19.4
+            },
+            "poison": {
+              "runs": 133,
+              "wins": 53,
+              "clearRate": 39.85
+            },
+            "guard": {
+              "runs": 133,
+              "wins": 36,
+              "clearRate": 27.07
+            }
+          },
+          "herbalist": {
+            "ember": {
+              "runs": 134,
+              "wins": 55,
+              "clearRate": 41.04
+            },
+            "poison": {
+              "runs": 133,
+              "wins": 58,
+              "clearRate": 43.61
+            },
+            "guard": {
+              "runs": 133,
+              "wins": 55,
+              "clearRate": 41.35
+            }
+          },
+          "lamplighter": {
+            "ember": {
+              "runs": 134,
+              "wins": 43,
+              "clearRate": 32.09
+            },
+            "poison": {
+              "runs": 133,
+              "wins": 61,
+              "clearRate": 45.86
+            },
+            "guard": {
+              "runs": 133,
+              "wins": 52,
+              "clearRate": 39.1
+            }
+          }
+        },
+        "variantEncounters": {
+          "cinderseal": 522,
+          "mirror": 474,
+          "tithe": 509
+        },
+        "deaths": {
+          "忘川织母": 665,
+          "失忆灯灵": 71,
+          "纸人军": 9,
+          "红线傀": 4,
+          "折影客": 3,
+          "中毒": 2,
+          "织灰娘": 2,
+          "沉船翁": 2,
+          "灼烧爆发": 2,
+          "百裂瓷偶": 1
+        },
+        "timeouts": 0,
+        "checks": {
+          "withinClearRateTarget": true,
+          "zeroTimeouts": true
+        },
+        "codeHashes": {
+          "js/ai.js": "bfcb22ba1ed0affd500029e0c08c3b3a10e7779988ed779d1630157b50660ec2",
+          "js/combat.js": "b46c878e2b736ffd759358813e3dbdc73f695a286722fb37bb9656b4646da19a",
+          "js/data/cards.js": "24c7980b54ebfb852407085ef1ee38035c88f5e5a579af0e3324c2dbdd3f9c2d",
+          "js/data/characters.js": "71481cc644aab3ebf75f0f46acea93f8f4136e0aedf61625b5a1d69a6e062dc3",
+          "js/enemies.js": "fcb5e2e22fec13ca93cc557fb9e0f7893867bb9b619f1b476386f0737ae692ff",
+          "js/map.js": "73cc41580b6c15f70a25425de9a8ae05e4f71b5ac9cd0a3b613d2e5ecaa29d9c",
+          "js/relics.js": "321bae62c920ce2f41583c6afb4bf583133911e92256ffa2f1cde9b3db8da9b0",
+          "js/data/relics.js": "808fc47512142332166d7601fa94ebe83fda488cdfd8d05748d2cf4ef1bb29a1",
+          "tests/harness.cjs": "e85469b4f49becae302b4ec35a43449f33bbc99a19d873eedbbdbbebd71c513a"
+        }
+      },
+      "limits": "Ascension 0, no meta stat bonuses; fixed greedy policy. Overall 25–45% gate; cross-subgroups can differ. Not a human win-rate estimate."
+    },
+    {
+      "name": "rebuilt-single-file-and-v7-checkpoint",
+      "pass": true,
+      "evidence": [
+        "reports/v7-build.json",
+        "dist/ember-spire-single.html",
+        "versions/v7.html"
+      ],
+      "bytes": 5696120,
+      "sha256": "61938fb6213fe7d40e7415a151d25f6289655b976564787c93e4b840f59a89b5",
+      "finalRebuildMatchesTestedArtifact": true
+    },
+    {
+      "name": "v7-folder-acceptance",
+      "pass": true,
+      "evidence": [
+        "reports/v7-folder-acceptance.json"
+      ],
+      "target": "index.html",
+      "screenshots": 73,
+      "viewports": [
+        [
+          667,
+          375
+        ],
+        [
+          844,
+          390
+        ],
+        [
+          1440,
+          900
+        ]
+      ],
+      "flows": [
+        {
+          "phase": "won",
+          "act": 2,
+          "steps": 330,
+          "bosses": [
+            {
+              "act": 1,
+              "id": "kiln"
+            },
+            {
+              "act": 2,
+              "id": "empress"
+            }
+          ],
+          "seed": 487485
+        },
+        {
+          "secondCharacter": "unlock/start/reload passed",
+          "victoryFxSfx": true
+        },
+        {
+          "v5Systems": {
+            "firstBurnBonus": true,
+            "ultimate": true,
+            "ultimateBanner": true,
+            "poisonKill": true,
+            "poisonAchievement": true,
+            "noDamageBoss": true,
+            "bossAchievement": true,
+            "history": true,
+            "firstJourney": true
+          }
+        },
+        {
+          "fallback": {
+            "fx": {
+              "animation": "native",
+              "particles": "compositor",
+              "reduced": false
+            },
+            "audio": "native"
+          }
+        }
+      ]
+    },
+    {
+      "name": "v7-single-acceptance",
+      "pass": true,
+      "evidence": [
+        "reports/v7-single-acceptance.json"
+      ],
+      "target": "dist/ember-spire-single.html",
+      "screenshots": 73,
+      "viewports": [
+        [
+          667,
+          375
+        ],
+        [
+          844,
+          390
+        ],
+        [
+          1440,
+          900
+        ]
+      ],
+      "flows": [
+        {
+          "phase": "won",
+          "act": 2,
+          "steps": 330,
+          "bosses": [
+            {
+              "act": 1,
+              "id": "kiln"
+            },
+            {
+              "act": 2,
+              "id": "empress"
+            }
+          ],
+          "seed": 487485
+        },
+        {
+          "secondCharacter": "unlock/start/reload passed",
+          "victoryFxSfx": true
+        },
+        {
+          "v5Systems": {
+            "firstBurnBonus": true,
+            "ultimate": true,
+            "ultimateBanner": true,
+            "poisonKill": true,
+            "poisonAchievement": true,
+            "noDamageBoss": true,
+            "bossAchievement": true,
+            "history": true,
+            "firstJourney": true
+          }
+        },
+        {
+          "fallback": {
+            "fx": {
+              "animation": "native",
+              "particles": "compositor",
+              "reduced": false
+            },
+            "audio": "native"
+          }
+        }
+      ]
+    },
+    {
+      "name": "v7-depth-browser",
+      "pass": true,
+      "evidence": [
+        "reports/v7-depth-browser.json"
+      ],
+      "checks": 19,
+      "screenshots": 11
+    },
+    {
+      "name": "v7-depth-browser-single",
+      "pass": true,
+      "evidence": [
+        "reports/v7-depth-browser-single.json"
+      ],
+      "checks": 19,
+      "screenshots": 11
+    },
+    {
+      "name": "fullscreen-five-bug-requirements",
+      "pass": true,
+      "evidence": [
+        "reports/v7-depth-fullscreen.json",
+        "shots/v7-depth/folder-fullscreen-button-mobile.png",
+        "shots/v7-depth/single-fullscreen-button-mobile.png"
+      ],
+      "checks": 53,
+      "requirements": [
+        "Trusted gestures retry after rejection until fullscreen exists, then stop.",
+        "Settings ON enters immediately; OFF exits immediately.",
+        "Top-bar manual fullscreen toggle is visible and follows actual state.",
+        "Landscape lock attempted after entry; failures silent.",
+        "Mobile native and mocked paths plus button screenshots."
+      ]
+    },
+    {
+      "name": "real-v1-through-v6-save-migration",
+      "pass": true,
+      "evidence": [
+        "reports/v7-depth-legacy.json"
+      ],
+      "realCheckpoints": [
+        "versions/v1.html",
+        "versions/v2.html",
+        "versions/v3.html",
+        "versions/v4.html",
+        "versions/v5.html",
+        "versions/v6.html"
+      ],
+      "migrations": 24,
+      "corruptCases": 14
+    },
+    {
+      "name": "file-protocol-offline-smoke",
+      "pass": true,
+      "evidence": [
+        "reports/v7-perf-smoke.json"
+      ],
+      "operations": [
+        "UI attack",
+        "UI burn",
+        "end turn",
+        "reload and restore battle"
+      ],
+      "modes": [
+        "default",
+        "native",
+        "reduced"
+      ],
+      "portraitsDecodedPerMode": 28
+    },
+    {
+      "name": "cross-lane-ui-and-act-scenery",
+      "pass": true,
+      "evidence": [
+        "reports/v7-merge-hooks.json"
+      ],
+      "screenshots": 32,
+      "nodeTypes": [
+        "shop",
+        "event",
+        "rest",
+        "chest"
+      ],
+      "everyRenderAct": true,
+      "cardForms": 228,
+      "originalCardArt": 108,
+      "reusedDepthArt": 6,
+      "lockedAchievementsChecked": true
+    },
+    {
+      "name": "lossless-package-integrity",
+      "pass": true,
+      "evidence": [
+        "reports/v7-perf-package-integrity.json"
+      ],
+      "uniqueAssets": 194,
+      "aliases": 21,
+      "deflateFixtures": 156,
+      "imageTransforms": "none"
+    },
+    {
+      "name": "packed-unpacked-pixel-equality",
+      "pass": true,
+      "evidence": [
+        "reports/v7-perf-package-proof.json",
+        "shots/v7-perf/package/comparison.png"
+      ],
+      "comparisons": 12,
+      "pixelIdentical": 12,
+      "maxChannelError": 0,
+      "decompressionStreamDisabled": true
+    },
+    {
+      "name": "performance-measurements-complete",
+      "pass": true,
+      "evidence": [
+        "reports/v7-performance.json",
+        "reports/v7-performance-844x390.json",
+        "reports/v7-performance-667x375.json"
+      ],
+      "cases": 16,
+      "samples": 48,
+      "repetitions": 3,
+      "comparisons": [
+        {
+          "viewport": "844x390",
+          "kind": "idle",
+          "pairs": [
+            {
+              "rep": 0,
+              "rawRatio": 1.0435645058700502,
+              "normalizedRatio": 1.0435645058700502
+            },
+            {
+              "rep": 1,
+              "rawRatio": 1.4815549494448568,
+              "normalizedRatio": 1.350146344860882
+            },
+            {
+              "rep": 2,
+              "rawRatio": 1.0138888888888888,
+              "normalizedRatio": 1.0310734463276836
+            }
+          ],
+          "medianPairedRawRatio": 1.044,
+          "medianPairedNormalizedRatio": 1.044,
+          "ratioOfMedianNormalized": 1.35
+        },
+        {
+          "viewport": "844x390",
+          "kind": "hit",
+          "pairs": [
+            {
+              "rep": 0,
+              "rawRatio": 1.1199999999999994,
+              "normalizedRatio": 1.2145388984247443
+            },
+            {
+              "rep": 1,
+              "rawRatio": 1.7531000298747352,
+              "normalizedRatio": 2.030343980853143
+            },
+            {
+              "rep": 2,
+              "rawRatio": 1.1666102132326848,
+              "normalizedRatio": 1.124842282296592
+            }
+          ],
+          "medianPairedRawRatio": 1.167,
+          "medianPairedNormalizedRatio": 1.215,
+          "ratioOfMedianNormalized": 1.27
+        },
+        {
+          "viewport": "844x390",
+          "kind": "burn",
+          "pairs": [
+            {
+              "rep": 0,
+              "rawRatio": 3.4450250000000007,
+              "normalizedRatio": 2.481016072126528
+            },
+            {
+              "rep": 1,
+              "rawRatio": 0.9166666666666671,
+              "normalizedRatio": 0.8985240486358306
+            },
+            {
+              "rep": 2,
+              "rawRatio": 1.3110395629055078,
+              "normalizedRatio": 1.5005205295564212
+            }
+          ],
+          "medianPairedRawRatio": 1.311,
+          "medianPairedNormalizedRatio": 1.501,
+          "ratioOfMedianNormalized": 1.498
+        },
+        {
+          "viewport": "844x390",
+          "kind": "boss",
+          "pairs": [
+            {
+              "rep": 0,
+              "rawRatio": 0.9062050604978674,
+              "normalizedRatio": 1.0033394761904408
+            },
+            {
+              "rep": 1,
+              "rawRatio": 0.6271497434302595,
+              "normalizedRatio": 0.6793570095505882
+            },
+            {
+              "rep": 2,
+              "rawRatio": 1.0369312675766653,
+              "normalizedRatio": 1.1904995727315126
+            }
+          ],
+          "medianPairedRawRatio": 0.906,
+          "medianPairedNormalizedRatio": 1.003,
+          "ratioOfMedianNormalized": 0.997
+        },
+        {
+          "viewport": "667x375",
+          "kind": "idle",
+          "pairs": [
+            {
+              "rep": 0,
+              "rawRatio": 0.9864375681840721,
+              "normalizedRatio": 0.9867031896163982
+            },
+            {
+              "rep": 1,
+              "rawRatio": 1.0744180327868853,
+              "normalizedRatio": 1.0555993486864417
+            },
+            {
+              "rep": 2,
+              "rawRatio": 0.9489882352941179,
+              "normalizedRatio": 1.1096583030339877
+            }
+          ],
+          "medianPairedRawRatio": 0.986,
+          "medianPairedNormalizedRatio": 1.056,
+          "ratioOfMedianNormalized": 1.056
+        },
+        {
+          "viewport": "667x375",
+          "kind": "hit",
+          "pairs": [
+            {
+              "rep": 0,
+              "rawRatio": 1.4176143237357857,
+              "normalizedRatio": 1.7001026091872848
+            },
+            {
+              "rep": 1,
+              "rawRatio": 1.2916249999999998,
+              "normalizedRatio": 1.3099064079765017
+            },
+            {
+              "rep": 2,
+              "rawRatio": 1.1800674736454553,
+              "normalizedRatio": 1.0988728564334647
+            }
+          ],
+          "medianPairedRawRatio": 1.292,
+          "medianPairedNormalizedRatio": 1.31,
+          "ratioOfMedianNormalized": 1.309
+        },
+        {
+          "viewport": "667x375",
+          "kind": "burn",
+          "pairs": [
+            {
+              "rep": 0,
+              "rawRatio": 0.8108108108108109,
+              "normalizedRatio": 1.0144271697525347
+            },
+            {
+              "rep": 1,
+              "rawRatio": 2.7048226988720887,
+              "normalizedRatio": 2.42890572425066
+            },
+            {
+              "rep": 2,
+              "rawRatio": 1.5000714319729513,
+              "normalizedRatio": 1.3382317301551554
+            }
+          ],
+          "medianPairedRawRatio": 1.5,
+          "medianPairedNormalizedRatio": 1.338,
+          "ratioOfMedianNormalized": 1.502
+        },
+        {
+          "viewport": "667x375",
+          "kind": "boss",
+          "pairs": [
+            {
+              "rep": 0,
+              "rawRatio": 2.088621428571429,
+              "normalizedRatio": 2.276830281387551
+            },
+            {
+              "rep": 1,
+              "rawRatio": 1.1866052435825494,
+              "normalizedRatio": 1.2255155843124685
+            },
+            {
+              "rep": 2,
+              "rawRatio": 2.094161538461539,
+              "normalizedRatio": 1.8629046093243518
+            }
+          ],
+          "medianPairedRawRatio": 2.089,
+          "medianPairedNormalizedRatio": 1.863,
+          "ratioOfMedianNormalized": 1.864
+        }
+      ],
+      "limits": "Shared VM and software renderer only. Controls measure scheduling drift, not equivalent GPU load. Post-control can inherit raster queue pressure. Ratios are diagnostic, not a physical-phone speedup guarantee.",
+      "passMeaning": "Completed measurements and zero page/external/resource errors; pass does NOT mean 60 FPS or a performance win."
+    },
+    {
+      "name": "personally-viewed-visual-evidence",
+      "pass": true,
+      "evidence": [
+        "reports/v7-visual-review.json",
+        "shots/v7-compare-844x390.png",
+        "shots/v7-compare-667x375.png",
+        "shots/v7-folder-boss-act2-desktop.png",
+        "shots/v7-initial-review.png",
+        "shots/v7-compact-review.png",
+        "shots/v7-depth-review.png",
+        "shots/v7-perf/package/comparison.png",
+        "shots/v7-merge/v6-v7-comparison.png"
+      ],
+      "viewports": [
+        "844x390",
+        "667x375",
+        "1440x900",
+        "390x844 portrait"
+      ]
+    },
+    {
+      "name": "portrait-rotation-guide",
+      "pass": true,
+      "evidence": [
+        "reports/v7-folder-acceptance.json",
+        "reports/v7-single-acceptance.json",
+        "shots/v7-single-rotate-844x390.png"
+      ],
+      "portraitViewport": "390x844",
+      "inputPausedWithInert": true
+    },
+    {
+      "name": "zero-external-requests-and-browser-errors",
+      "pass": true,
+      "evidence": [
+        "reports/v7-depth-browser-single.json",
+        "reports/v7-depth-browser.json",
+        "reports/v7-depth-fullscreen.json",
+        "reports/v7-depth-legacy.json",
+        "reports/v7-folder-acceptance.json",
+        "reports/v7-merge-hooks.json",
+        "reports/v7-perf-package-proof.json",
+        "reports/v7-perf-smoke.json",
+        "reports/v7-performance-667x375.json",
+        "reports/v7-performance-844x390.json",
+        "reports/v7-performance.json",
+        "reports/v7-single-acceptance.json"
+      ],
+      "counts": [
+        {
+          "report": "reports/v7-folder-acceptance.json",
+          "field": "errors",
+          "count": 0
+        },
+        {
+          "report": "reports/v7-folder-acceptance.json",
+          "field": "external",
+          "count": 0
+        },
+        {
+          "report": "reports/v7-folder-acceptance.json",
+          "field": "failed",
+          "count": 0
+        },
+        {
+          "report": "reports/v7-folder-acceptance.json",
+          "field": "internalBlobAborts",
+          "count": 0
+        },
+        {
+          "report": "reports/v7-single-acceptance.json",
+          "field": "errors",
+          "count": 0
+        },
+        {
+          "report": "reports/v7-single-acceptance.json",
+          "field": "external",
+          "count": 0
+        },
+        {
+          "report": "reports/v7-single-acceptance.json",
+          "field": "failed",
+          "count": 0
+        },
+        {
+          "report": "reports/v7-single-acceptance.json",
+          "field": "internalBlobAborts",
+          "count": 0
+        },
+        {
+          "report": "reports/v7-depth-browser.json",
+          "field": "errors",
+          "count": 0
+        },
+        {
+          "report": "reports/v7-depth-browser.json",
+          "field": "external",
+          "count": 0
+        },
+        {
+          "report": "reports/v7-depth-browser.json",
+          "field": "failed",
+          "count": 0
+        },
+        {
+          "report": "reports/v7-depth-browser.json",
+          "field": "internalBlobAborts",
+          "count": 0
+        },
+        {
+          "report": "reports/v7-depth-browser-single.json",
+          "field": "errors",
+          "count": 0
+        },
+        {
+          "report": "reports/v7-depth-browser-single.json",
+          "field": "external",
+          "count": 0
+        },
+        {
+          "report": "reports/v7-depth-browser-single.json",
+          "field": "failed",
+          "count": 0
+        },
+        {
+          "report": "reports/v7-depth-browser-single.json",
+          "field": "internalBlobAborts",
+          "count": 0
+        },
+        {
+          "report": "reports/v7-depth-fullscreen.json",
+          "field": "errors",
+          "count": 0
+        },
+        {
+          "report": "reports/v7-depth-fullscreen.json",
+          "field": "external",
+          "count": 0
+        },
+        {
+          "report": "reports/v7-depth-fullscreen.json",
+          "field": "failed",
+          "count": 0
+        },
+        {
+          "report": "reports/v7-depth-legacy.json",
+          "field": "errors",
+          "count": 0
+        },
+        {
+          "report": "reports/v7-depth-legacy.json",
+          "field": "external",
+          "count": 0
+        },
+        {
+          "report": "reports/v7-depth-legacy.json",
+          "field": "failed",
+          "count": 0
+        },
+        {
+          "report": "reports/v7-perf-smoke.json",
+          "field": "errors",
+          "count": 0
+        },
+        {
+          "report": "reports/v7-perf-smoke.json",
+          "field": "external",
+          "count": 0
+        },
+        {
+          "report": "reports/v7-perf-smoke.json",
+          "field": "failed",
+          "count": 0
+        },
+        {
+          "report": "reports/v7-merge-hooks.json",
+          "field": "errors",
+          "count": 0
+        },
+        {
+          "report": "reports/v7-merge-hooks.json",
+          "field": "external",
+          "count": 0
+        },
+        {
+          "report": "reports/v7-merge-hooks.json",
+          "field": "failed",
+          "count": 0
+        },
+        {
+          "report": "reports/v7-merge-hooks.json",
+          "field": "internalBlobAborts",
+          "count": 0
+        },
+        {
+          "report": "reports/v7-perf-package-proof.json",
+          "field": "errors",
+          "count": 0
+        },
+        {
+          "report": "reports/v7-perf-package-proof.json",
+          "field": "external",
+          "count": 0
+        },
+        {
+          "report": "reports/v7-perf-package-proof.json",
+          "field": "failed",
+          "count": 0
+        },
+        {
+          "report": "reports/v7-performance-844x390.json",
+          "field": "errors",
+          "count": 0
+        },
+        {
+          "report": "reports/v7-performance-844x390.json",
+          "field": "external",
+          "count": 0
+        },
+        {
+          "report": "reports/v7-performance-844x390.json",
+          "field": "failed",
+          "count": 0
+        },
+        {
+          "report": "reports/v7-performance-667x375.json",
+          "field": "errors",
+          "count": 0
+        },
+        {
+          "report": "reports/v7-performance-667x375.json",
+          "field": "external",
+          "count": 0
+        },
+        {
+          "report": "reports/v7-performance-667x375.json",
+          "field": "failed",
+          "count": 0
+        },
+        {
+          "report": "reports/v7-performance.json",
+          "field": "errors",
+          "count": 0
+        },
+        {
+          "report": "reports/v7-performance.json",
+          "field": "external",
+          "count": 0
+        },
+        {
+          "report": "reports/v7-performance.json",
+          "field": "failed",
+          "count": 0
+        }
+      ]
+    },
+    {
+      "name": "test-input-hashes-current",
+      "pass": true,
+      "evidence": [
+        "reports/v7-balance.json",
+        "reports/v7-perf-smoke.json",
+        "reports/v7-perf-package-proof.json",
+        "reports/v7-performance.json"
+      ],
+      "inputs": [
+        {
+          "report": "reports/v7-perf-smoke.json",
+          "file": "dist/ember-spire-single.html",
+          "sha256": "61938fb6213fe7d40e7415a151d25f6289655b976564787c93e4b840f59a89b5",
+          "matches": true
+        },
+        {
+          "report": "reports/v7-perf-smoke.json",
+          "file": "tests/v7-perf-smoke.cjs",
+          "sha256": "79b50c4bea5b43e49c9e5bf90226608ca777e875f8d9929c84f08f42d236a9db",
+          "matches": true
+        },
+        {
+          "report": "reports/v7-perf-package-proof.json",
+          "file": ".tools/v7-unpacked.html",
+          "sha256": "fcaa112cf59973e29ef6dae5dd43dc967692fb9e3746ede8a3d0cb212deebd26",
+          "matches": true
+        },
+        {
+          "report": "reports/v7-perf-package-proof.json",
+          "file": "dist/ember-spire-single.html",
+          "sha256": "61938fb6213fe7d40e7415a151d25f6289655b976564787c93e4b840f59a89b5",
+          "matches": true
+        },
+        {
+          "report": "reports/v7-perf-package-proof.json",
+          "file": "tools/v7-perf-package-proof.cjs",
+          "sha256": "d1a7917e46a4bc2162a4ae4aecc8e5eb53331f8a4d612d8a686169fe94e9ef80",
+          "matches": true
+        },
+        {
+          "report": "reports/v7-performance-844x390.json",
+          "file": "versions/v6.html",
+          "sha256": "c32e833619ac40cd5aa9ae7f97cadaedd4fb1f9d999564e8b3013bcbac4a97e6",
+          "matches": true
+        },
+        {
+          "report": "reports/v7-performance-844x390.json",
+          "file": "dist/ember-spire-single.html",
+          "sha256": "61938fb6213fe7d40e7415a151d25f6289655b976564787c93e4b840f59a89b5",
+          "matches": true
+        },
+        {
+          "report": "reports/v7-performance-844x390.json",
+          "file": "js/fx.js",
+          "sha256": "b7a9b6fac0e55ffd815c82f9589942abea2f4e97a34b59ea40e59c4f834b9e23",
+          "matches": true
+        },
+        {
+          "report": "reports/v7-performance-844x390.json",
+          "file": "js/audio.js",
+          "sha256": "6cd48bbff74375f295e1f9ce73ee0c7ce538d6ba0917ed99603992bbc763394b",
+          "matches": true
+        },
+        {
+          "report": "reports/v7-performance-844x390.json",
+          "file": "build.py",
+          "sha256": "5d7a7fd69398251e00a13b63736959b76d11cc258ff98b87f55998690f0377a7",
+          "matches": true
+        },
+        {
+          "report": "reports/v7-performance-844x390.json",
+          "file": "tools/v7-perf-package-runtime.js",
+          "sha256": "e7b71059f2343e694cf7647456a8c26945e99d4a54c810b4deae1c52482bcefd",
+          "matches": true
+        },
+        {
+          "report": "reports/v7-performance-844x390.json",
+          "file": "tests/v7-perf.cjs",
+          "sha256": "3c13bdf2498deeb0af97aea4f42dea67f36894881bc7cb638ae1d25df5710fa1",
+          "matches": true
+        },
+        {
+          "report": "reports/v7-performance-667x375.json",
+          "file": "versions/v6.html",
+          "sha256": "c32e833619ac40cd5aa9ae7f97cadaedd4fb1f9d999564e8b3013bcbac4a97e6",
+          "matches": true
+        },
+        {
+          "report": "reports/v7-performance-667x375.json",
+          "file": "dist/ember-spire-single.html",
+          "sha256": "61938fb6213fe7d40e7415a151d25f6289655b976564787c93e4b840f59a89b5",
+          "matches": true
+        },
+        {
+          "report": "reports/v7-performance-667x375.json",
+          "file": "js/fx.js",
+          "sha256": "b7a9b6fac0e55ffd815c82f9589942abea2f4e97a34b59ea40e59c4f834b9e23",
+          "matches": true
+        },
+        {
+          "report": "reports/v7-performance-667x375.json",
+          "file": "js/audio.js",
+          "sha256": "6cd48bbff74375f295e1f9ce73ee0c7ce538d6ba0917ed99603992bbc763394b",
+          "matches": true
+        },
+        {
+          "report": "reports/v7-performance-667x375.json",
+          "file": "build.py",
+          "sha256": "5d7a7fd69398251e00a13b63736959b76d11cc258ff98b87f55998690f0377a7",
+          "matches": true
+        },
+        {
+          "report": "reports/v7-performance-667x375.json",
+          "file": "tools/v7-perf-package-runtime.js",
+          "sha256": "e7b71059f2343e694cf7647456a8c26945e99d4a54c810b4deae1c52482bcefd",
+          "matches": true
+        },
+        {
+          "report": "reports/v7-performance-667x375.json",
+          "file": "tests/v7-perf.cjs",
+          "sha256": "3c13bdf2498deeb0af97aea4f42dea67f36894881bc7cb638ae1d25df5710fa1",
+          "matches": true
+        },
+        {
+          "report": "reports/v7-performance.json",
+          "file": "versions/v6.html",
+          "sha256": "c32e833619ac40cd5aa9ae7f97cadaedd4fb1f9d999564e8b3013bcbac4a97e6",
+          "matches": true
+        },
+        {
+          "report": "reports/v7-performance.json",
+          "file": "dist/ember-spire-single.html",
+          "sha256": "61938fb6213fe7d40e7415a151d25f6289655b976564787c93e4b840f59a89b5",
+          "matches": true
+        },
+        {
+          "report": "reports/v7-performance.json",
+          "file": "js/fx.js",
+          "sha256": "b7a9b6fac0e55ffd815c82f9589942abea2f4e97a34b59ea40e59c4f834b9e23",
+          "matches": true
+        },
+        {
+          "report": "reports/v7-performance.json",
+          "file": "js/audio.js",
+          "sha256": "6cd48bbff74375f295e1f9ce73ee0c7ce538d6ba0917ed99603992bbc763394b",
+          "matches": true
+        },
+        {
+          "report": "reports/v7-performance.json",
+          "file": "build.py",
+          "sha256": "5d7a7fd69398251e00a13b63736959b76d11cc258ff98b87f55998690f0377a7",
+          "matches": true
+        },
+        {
+          "report": "reports/v7-performance.json",
+          "file": "tools/v7-perf-package-runtime.js",
+          "sha256": "e7b71059f2343e694cf7647456a8c26945e99d4a54c810b4deae1c52482bcefd",
+          "matches": true
+        },
+        {
+          "report": "reports/v7-performance.json",
+          "file": "tests/v7-perf.cjs",
+          "sha256": "3c13bdf2498deeb0af97aea4f42dea67f36894881bc7cb638ae1d25df5710fa1",
+          "matches": true
+        },
+        {
+          "report": "reports/v7-balance.json",
+          "file": "js/ai.js",
+          "sha256": "bfcb22ba1ed0affd500029e0c08c3b3a10e7779988ed779d1630157b50660ec2",
+          "matches": true
+        },
+        {
+          "report": "reports/v7-balance.json",
+          "file": "js/combat.js",
+          "sha256": "b46c878e2b736ffd759358813e3dbdc73f695a286722fb37bb9656b4646da19a",
+          "matches": true
+        },
+        {
+          "report": "reports/v7-balance.json",
+          "file": "js/data/cards.js",
+          "sha256": "24c7980b54ebfb852407085ef1ee38035c88f5e5a579af0e3324c2dbdd3f9c2d",
+          "matches": true
+        },
+        {
+          "report": "reports/v7-balance.json",
+          "file": "js/data/characters.js",
+          "sha256": "71481cc644aab3ebf75f0f46acea93f8f4136e0aedf61625b5a1d69a6e062dc3",
+          "matches": true
+        },
+        {
+          "report": "reports/v7-balance.json",
+          "file": "js/enemies.js",
+          "sha256": "fcb5e2e22fec13ca93cc557fb9e0f7893867bb9b619f1b476386f0737ae692ff",
+          "matches": true
+        },
+        {
+          "report": "reports/v7-balance.json",
+          "file": "js/map.js",
+          "sha256": "73cc41580b6c15f70a25425de9a8ae05e4f71b5ac9cd0a3b613d2e5ecaa29d9c",
+          "matches": true
+        },
+        {
+          "report": "reports/v7-balance.json",
+          "file": "js/relics.js",
+          "sha256": "321bae62c920ce2f41583c6afb4bf583133911e92256ffa2f1cde9b3db8da9b0",
+          "matches": true
+        },
+        {
+          "report": "reports/v7-balance.json",
+          "file": "js/data/relics.js",
+          "sha256": "808fc47512142332166d7601fa94ebe83fda488cdfd8d05748d2cf4ef1bb29a1",
+          "matches": true
+        },
+        {
+          "report": "reports/v7-balance.json",
+          "file": "tests/harness.cjs",
+          "sha256": "e85469b4f49becae302b4ec35a43449f33bbc99a19d873eedbbdbbebd71c513a",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "name": "ownership-assets-and-immutable-history",
+      "pass": true,
+      "evidence": [
+        "reports/v7-merge-audit.json"
+      ],
+      "historicalCheckpoints": [
+        {
+          "path": "versions/v1.html",
+          "bytes": 86208,
+          "sha256": "d1283182de0ce1ad8d46e1e2825b8daa1e54b5228d62146355488978d896dbda",
+          "baselineSha256": "d1283182de0ce1ad8d46e1e2825b8daa1e54b5228d62146355488978d896dbda",
+          "byteIdentical": true
+        },
+        {
+          "path": "versions/v2.1.html",
+          "bytes": 823899,
+          "sha256": "d620160905296bec7acd3f2d625c1b1414a510fe212085cbc5047f2a8a2fcbad",
+          "baselineSha256": "d620160905296bec7acd3f2d625c1b1414a510fe212085cbc5047f2a8a2fcbad",
+          "byteIdentical": true
+        },
+        {
+          "path": "versions/v2.html",
+          "bytes": 823442,
+          "sha256": "c3af6cfef971d8564b5c29be259f48e17b18fc3acb4f6db44ba6369e9e338ef1",
+          "baselineSha256": "c3af6cfef971d8564b5c29be259f48e17b18fc3acb4f6db44ba6369e9e338ef1",
+          "byteIdentical": true
+        },
+        {
+          "path": "versions/v3.html",
+          "bytes": 841930,
+          "sha256": "744a03c786b176621f125ffa79af22dbcd182b03e030597534c89024b23dc851",
+          "baselineSha256": "744a03c786b176621f125ffa79af22dbcd182b03e030597534c89024b23dc851",
+          "byteIdentical": true
+        },
+        {
+          "path": "versions/v4.html",
+          "bytes": 3782584,
+          "sha256": "cacc0f8e02dc74e2672892eca1f99378c12e14eb65e37d90412a28f94e917277",
+          "baselineSha256": "cacc0f8e02dc74e2672892eca1f99378c12e14eb65e37d90412a28f94e917277",
+          "byteIdentical": true
+        },
+        {
+          "path": "versions/v5.html",
+          "bytes": 4604799,
+          "sha256": "19abaf06e68b52b36faffa30c1ab96798b51c1f73019583769ec2dfdb3b0bfb6",
+          "baselineSha256": "19abaf06e68b52b36faffa30c1ab96798b51c1f73019583769ec2dfdb3b0bfb6",
+          "byteIdentical": true
+        },
+        {
+          "path": "versions/v6.html",
+          "bytes": 6302637,
+          "sha256": "c32e833619ac40cd5aa9ae7f97cadaedd4fb1f9d999564e8b3013bcbac4a97e6",
+          "baselineSha256": "c32e833619ac40cd5aa9ae7f97cadaedd4fb1f9d999564e8b3013bcbac4a97e6",
+          "byteIdentical": true
+        }
+      ],
+      "artAssetsPreserved": 215
+    },
+    {
+      "name": "uncommitted-delivery",
+      "pass": true,
+      "evidence": [
+        "reports/v7-merge-audit.json"
+      ],
+      "head": "7aeafecf28f8d772f0a11f02ea473048d9019f49",
+      "commitPerformed": false,
+      "pushPerformed": false
+    },
+    {
+      "name": "release-documentation-ready",
+      "pass": true,
+      "evidence": [
+        "STATUS.md",
+        "README.md",
+        "CHANGELOG.md",
+        "INTERFACES.md"
+      ]
+    },
+    {
+      "name": "final-diff-whitespace",
+      "pass": true,
+      "evidence": [
+        "git diff --check"
+      ],
+      "exitCode": 0,
+      "output": ""
+    },
+    {
+      "name": "browser-processes-complete",
+      "pass": true,
+      "evidence": [
+        "reports/v7-browser-validation.json"
+      ],
+      "tasks": 11
+    }
+  ],
+  "build": {
+    "format": "lossless-deflate-base85",
+    "output": "dist/ember-spire-single.html",
+    "bytes": 5696120,
+    "sha256": "61938fb6213fe7d40e7415a151d25f6289655b976564787c93e4b840f59a89b5",
+    "uniqueAssets": 194,
+    "aliases": 21,
+    "assetBytes": 4253904,
+    "sourceJsBytes": 880443,
+    "sourceCssBytes": 113409,
+    "imageTransform": "none; embedded asset bytes match originals exactly",
+    "portraitWidth": null,
+    "encodedAssetBytes": 5317745,
+    "sourceJsPackedBytes": 307654,
+    "sourceCssPackedBytes": 34903,
+    "runtimeBytes": 6898
+  },
+  "sizeComparison": {
+    "v6Bytes": 6302637,
+    "perfLaneOnlyBytes": 5160584,
+    "artLaneOnlyBytes": 7389972,
+    "mergedBytes": 5696120,
+    "mergedVsV6Bytes": -606517,
+    "mergedVsV6Percent": -9.62,
+    "mergedVsArtLaneBytes": -1693852
+  },
+  "balance": {
+    "seedSequence": "(i*7919+12345) >>> 0; characters[i%3], archetypes[floor(i/3)%3]",
+    "version": "7.0.0",
+    "policy": "deterministic-greedy-v7; prepare burn recovery/chain before play; all three characters and card packs; ascension 0; no meta stat bonuses; fixed seed sequence",
+    "runs": 1200,
+    "wins": 439,
+    "clearRate": 36.58,
+    "firstThreeSurvival": 100,
+    "meanTurns": 49.42,
+    "meanBattles": 11.32,
+    "estimatedMinutes": 16.4,
+    "archetypes": {
+      "ember": {
+        "runs": 402,
+        "wins": 124,
+        "clearRate": 30.85
+      },
+      "poison": {
+        "runs": 399,
+        "wins": 172,
+        "clearRate": 43.11
+      },
+      "guard": {
+        "runs": 399,
+        "wins": 143,
+        "clearRate": 35.84
+      }
+    },
+    "characters": {
+      "warden": {
+        "runs": 400,
+        "wins": 115,
+        "clearRate": 28.75
+      },
+      "herbalist": {
+        "runs": 400,
+        "wins": 168,
+        "clearRate": 42
+      },
+      "lamplighter": {
+        "runs": 400,
+        "wins": 156,
+        "clearRate": 39
+      }
+    },
+    "meanEmpowers": 12.65,
+    "meanRekindles": 2.39,
+    "meanRecovered": 7.04,
+    "crossBreakdown": {
+      "warden": {
+        "ember": {
+          "runs": 134,
+          "wins": 26,
+          "clearRate": 19.4
+        },
+        "poison": {
+          "runs": 133,
+          "wins": 53,
+          "clearRate": 39.85
+        },
+        "guard": {
+          "runs": 133,
+          "wins": 36,
+          "clearRate": 27.07
+        }
+      },
+      "herbalist": {
+        "ember": {
+          "runs": 134,
+          "wins": 55,
+          "clearRate": 41.04
+        },
+        "poison": {
+          "runs": 133,
+          "wins": 58,
+          "clearRate": 43.61
+        },
+        "guard": {
+          "runs": 133,
+          "wins": 55,
+          "clearRate": 41.35
+        }
+      },
+      "lamplighter": {
+        "ember": {
+          "runs": 134,
+          "wins": 43,
+          "clearRate": 32.09
+        },
+        "poison": {
+          "runs": 133,
+          "wins": 61,
+          "clearRate": 45.86
+        },
+        "guard": {
+          "runs": 133,
+          "wins": 52,
+          "clearRate": 39.1
+        }
+      }
+    },
+    "variantEncounters": {
+      "cinderseal": 522,
+      "mirror": 474,
+      "tithe": 509
+    },
+    "deaths": {
+      "忘川织母": 665,
+      "失忆灯灵": 71,
+      "纸人军": 9,
+      "红线傀": 4,
+      "折影客": 3,
+      "中毒": 2,
+      "织灰娘": 2,
+      "沉船翁": 2,
+      "灼烧爆发": 2,
+      "百裂瓷偶": 1
+    },
+    "timeouts": 0,
+    "checks": {
+      "withinClearRateTarget": true,
+      "zeroTimeouts": true
+    }
+  },
+  "sourceFingerprints": [
+    {
+      "path": "assets/manifest.json",
+      "sha256": "da7cbe8687c6ffdd3e84f2356d65a3da8dcf3e01e41de31c3498691a71cb8029",
+      "bytes": 95162
+    },
+    {
+      "path": "build.py",
+      "sha256": "5d7a7fd69398251e00a13b63736959b76d11cc258ff98b87f55998690f0377a7",
+      "bytes": 8905
+    },
+    {
+      "path": "css/style.css",
+      "sha256": "1f254d9b37382e53eb0751bb8ff4b9fba1a6f7d46f1ad9dcdd717f1f2b3931a7",
+      "bytes": 114682
+    },
+    {
+      "path": "index.html",
+      "sha256": "1307b069cd2069a5f7edb194819a63e749b788fcb8e7109f680cb42596664541",
+      "bytes": 1428
+    },
+    {
+      "path": "js/ai.js",
+      "sha256": "bfcb22ba1ed0affd500029e0c08c3b3a10e7779988ed779d1630157b50660ec2",
+      "bytes": 9452
+    },
+    {
+      "path": "js/audio.js",
+      "sha256": "6cd48bbff74375f295e1f9ce73ee0c7ce538d6ba0917ed99603992bbc763394b",
+      "bytes": 17128
+    },
+    {
+      "path": "js/autotest.js",
+      "sha256": "cfc412c0271e3b70ab396dd6d9eda7692ac7729910c49968fe9a986df9ab5104",
+      "bytes": 7667
+    },
+    {
+      "path": "js/cards.js",
+      "sha256": "eab92272f9a9c0c5fd74625f29d88bc5eb72ba0d8f5d997792a372e95723e64e",
+      "bytes": 12166
+    },
+    {
+      "path": "js/combat.js",
+      "sha256": "b46c878e2b736ffd759358813e3dbdc73f695a286722fb37bb9656b4646da19a",
+      "bytes": 14373
+    },
+    {
+      "path": "js/core.js",
+      "sha256": "7dce22489696b254ee80f99eb0111193f331fa9b892b6ad884666e591c768645",
+      "bytes": 2665
+    },
+    {
+      "path": "js/data/cards.js",
+      "sha256": "24c7980b54ebfb852407085ef1ee38035c88f5e5a579af0e3324c2dbdd3f9c2d",
+      "bytes": 16680
+    },
+    {
+      "path": "js/data/characters.js",
+      "sha256": "71481cc644aab3ebf75f0f46acea93f8f4136e0aedf61625b5a1d69a6e062dc3",
+      "bytes": 2040
+    },
+    {
+      "path": "js/data/enemies.js",
+      "sha256": "29360b4098e969c4be202fa84f3554d380cedb4da8f780a624ab95324882f84c",
+      "bytes": 4597
+    },
+    {
+      "path": "js/data/events.js",
+      "sha256": "3a97967075dca2775461aab7b5dee81ddb05cd55da1e95c77e0599052325e43b",
+      "bytes": 10356
+    },
+    {
+      "path": "js/data/relics.js",
+      "sha256": "808fc47512142332166d7601fa94ebe83fda488cdfd8d05748d2cf4ef1bb29a1",
+      "bytes": 7236
+    },
+    {
+      "path": "js/enemies.js",
+      "sha256": "fcb5e2e22fec13ca93cc557fb9e0f7893867bb9b619f1b476386f0737ae692ff",
+      "bytes": 4399
+    },
+    {
+      "path": "js/events.js",
+      "sha256": "3c0d9e1d6e88c261c4d70522926578fe331ebff2e3d36dc05195f5e18f88403d",
+      "bytes": 3106
+    },
+    {
+      "path": "js/fx.js",
+      "sha256": "b7a9b6fac0e55ffd815c82f9589942abea2f4e97a34b59ea40e59c4f834b9e23",
+      "bytes": 56570
+    },
+    {
+      "path": "js/map.js",
+      "sha256": "73cc41580b6c15f70a25425de9a8ae05e4f71b5ac9cd0a3b613d2e5ecaa29d9c",
+      "bytes": 5671
+    },
+    {
+      "path": "js/relics.js",
+      "sha256": "321bae62c920ce2f41583c6afb4bf583133911e92256ffa2f1cde9b3db8da9b0",
+      "bytes": 3973
+    },
+    {
+      "path": "js/storage.js",
+      "sha256": "31f9e039ab83af7a0d74b40bf4b613887b62adc7c00c85b479786d691995f8cf",
+      "bytes": 9100
+    },
+    {
+      "path": "js/ui.js",
+      "sha256": "fd85f80880868a3d50c09e438691810d82c390cb3957975c6bd90a30cb82ac1b",
+      "bytes": 73085
+    },
+    {
+      "path": "tools/v7-perf-package-runtime.js",
+      "sha256": "e7b71059f2343e694cf7647456a8c26945e99d4a54c810b4deae1c52482bcefd",
+      "bytes": 6898
+    },
+    {
+      "path": "vendor/LICENSES.md",
+      "sha256": "bba326fc7b156b37dd358355856c1b3389c8436aeab4b4a1dd49da2e9a508180",
+      "bytes": 1459
+    },
+    {
+      "path": "vendor/TONE-BUNDLE-NOTICES.txt",
+      "sha256": "1134a6b5614278c592b6ba0168868b7080660d76ce883600e7746fa0afe5338e",
+      "bytes": 135
+    },
+    {
+      "path": "vendor/TONE-LICENSE.md",
+      "sha256": "391ed5af60b7b5d1f74b31040c5fa645e6e238f3d9b4c971941a262a675bbdcd",
+      "bytes": 1072
+    },
+    {
+      "path": "vendor/TSPARTICLES-LICENSE",
+      "sha256": "c5c18dbc27f490f2ef90e0b574b8c40f534e495d2cb8a6f1c4bb1183a9c381a4",
+      "bytes": 1069
+    },
+    {
+      "path": "vendor/Tone.js",
+      "sha256": "e290952fa43d9a7a780182a83c6fccf44d79cb7ae2cba102ef1f2b9d98124e22",
+      "bytes": 345500
+    },
+    {
+      "path": "vendor/gsap.min.js",
+      "sha256": "986059bbe1f7ee827095feb2b66a53268b0a7c11af727b53f48d003f009ddcd0",
+      "bytes": 73356
+    },
+    {
+      "path": "vendor/tsparticles.bundle.min.js",
+      "sha256": "6c9b0d6912ce0a80d8d41627f85adf3c9b7200485da89be1309f3cb365746291",
+      "bytes": 210807
+    }
+  ],
+  "authoritativeReports": [
+    {
+      "path": "reports/v7-syntax.json",
+      "sha256": "9fb7336d4ecbad02b84ffd4da43ec363242da9a0a90c33f995abbede3410816e",
+      "pass": true
+    },
+    {
+      "path": "reports/v7-unit-validation.json",
+      "sha256": "dfd81a8eeff8d32b5fcfc9c6b326db1f716a80c7c634c12420cbfe68caa97bd3",
+      "pass": true
+    },
+    {
+      "path": "reports/v7-folder-acceptance.json",
+      "sha256": "4f909242d4ef79a7f41325bc17ba8e9c3d39862b27198c6f0b8b7073acdb2556",
+      "pass": true
+    },
+    {
+      "path": "reports/v7-single-acceptance.json",
+      "sha256": "361b4b5d3e3e32e90e168e2a946c936efc69db99a73cf2d1157801007f059a65",
+      "pass": true
+    },
+    {
+      "path": "reports/v7-depth-browser.json",
+      "sha256": "f63d4d508f989572cc012256b5ca519bc2ff0a8e678cb0bdae71e34f2e6c4adb",
+      "pass": true
+    },
+    {
+      "path": "reports/v7-depth-browser-single.json",
+      "sha256": "5602b75662ea20f5b4a6565ad4adf9911fcc3a12eda6111a178534ef540646a9",
+      "pass": true
+    },
+    {
+      "path": "reports/v7-depth-fullscreen.json",
+      "sha256": "23bbcbda7e9876ce416f576947c12cfbef928a8f7b2fe38ddf9262f31e16e036",
+      "pass": true
+    },
+    {
+      "path": "reports/v7-depth-legacy.json",
+      "sha256": "3373c2d901c62814c184ebc5ace2dc5981bc905cb2fdd34ad9bc7b6444bd3843",
+      "pass": true
+    },
+    {
+      "path": "reports/v7-perf-smoke.json",
+      "sha256": "f11fa46f9ef1caab76016af0e1fb4be3257cb32b3c922b78b0814c1f382bc580",
+      "pass": true
+    },
+    {
+      "path": "reports/v7-merge-hooks.json",
+      "sha256": "3680aed998c4905bf17133ff276318b4b499bfe2a5a2fd84fafa8dcc3d8b1a46",
+      "pass": true
+    },
+    {
+      "path": "reports/v7-perf-package-integrity.json",
+      "sha256": "590d5dab30a77a904a27d878be5c4bad0b08cee3d07581e4a7b334016a17e681",
+      "pass": true
+    },
+    {
+      "path": "reports/v7-perf-package-proof.json",
+      "sha256": "1408326e7c0d6fa74283eb70a9bebdf54f23d447a13a80e538353937720d1a64",
+      "pass": true
+    },
+    {
+      "path": "reports/v7-performance-844x390.json",
+      "sha256": "a0c1bf431bac77827330339dd9c185eaab555701dca555349b1e5fb77d925a0e",
+      "pass": true
+    },
+    {
+      "path": "reports/v7-performance-667x375.json",
+      "sha256": "622244ba5327f1a1d0a2c3e73b40cec26777f95746f79c38663cdd7705837754",
+      "pass": true
+    },
+    {
+      "path": "reports/v7-performance.json",
+      "sha256": "437fe387458adba92d5f71c7393df74a02cc7081f4836e90455a8ed65b3f2d19",
+      "pass": true
+    },
+    {
+      "path": "reports/v7-browser-validation.json",
+      "sha256": "593330e973b2374b9ba0d2ecb9d8a0a66ade663dddf2144101f2a761ef992b0a",
+      "pass": true
+    },
+    {
+      "path": "reports/v7-visual-review.json",
+      "sha256": "4047a26447092bbb8ed3b987c62b8b86f5bdda3549d40c0d2a7730328dff308b",
+      "pass": true
+    }
+  ],
+  "audit": "reports/v7-merge-audit.json",
+  "auditHashNote": "Audit is regenerated after this report and includes this report hash; no circular audit hash is stored here.",
+  "provenanceNote": "Other lane-origin reports remain as provenance. Preserved interrupted and pre-fix test reports are historical attempts; final gates use the authoritative successful reruns above.",
+  "blockers": [],
+  "limitations": [
+    "Shared-VM/software-renderer FPS does not establish physical-phone performance.",
+    "Deterministic greedy simulation does not establish human clear rate."
+  ]
+}

@@ -1,4 +1,18 @@
-# 《烬塔》v6 整合接口契约
+# 《烬塔》v7 整合接口契约
+
+## v7 整合补充（2026-12-16）
+
+- 产品 `E.VERSION=7.0.0`，`SAVE_VERSION=2` 与存储 key 保持兼容。114 卡、3 角色、25 敌人、43 遗物、24 事件、25 成就；图鉴 88 项。
+- 文件所有权：art=assets/**、css/style.css、入口资产引用与美术工具；depth=js/data/**、cards/combat/enemies/events/relics/map/core/storage/ui/ai；perf=js/fx.js、js/audio.js、build.py 与性能工具。逐文件来源和历史检查点哈希见 reports/v7-merge-audit.json。
+- `nodeScreen()` 主 `.node-screen` 每次重绘输出 `data-act=String(run.act)`；商店、事件、歇脚、遗珍均使用对应幕景。`.card[data-card-id]` 是定义 ID；108 张原创卡图按此映射，六张新牌沿用声明的旧 SVG。成就 `.relic-entry.is-locked[data-locked="true"]` 保留菱形标记与 0.74 可读透明度。
+- 烬化选择 `empowerMode:flare|rekindle|cancel`，下一次有效出牌支付 2 余烬。回燃每回合一次，只回收有实际来源记录的燃牌 UID。旧 `empower=true` 仍是烈燃，旧移除区不追溯补发回收。
+- 精英变化 `cinderseal|mirror|tithe` 由独立哈希确定，不消耗路线 RNG；`data-glossary="variant:<id>"` 用于说明。复盘/重玩为 `recap:run|<historyIndex>` / `replay:run|<historyIndex>`；旧 history 缺少 recap 仍可使用。
+- 每个可信 pointerdown/click 在未全屏时重试；设置开关即时进入/退出，`fullscreenToggle` 的 ⛶ 按钮跟随实际状态，控件自身手势不会退出后反弹。进入后尝试 landscape 锁定，失败静默；竖屏沿用 inert 引导暂停结算。
+- 不增加 FX 类型；回收/返烬/精英变化复用 status、draw、ember、chargedDamage、block。临时 FX 上限 96；full/balanced/economy 只调整环境装饰，reduced-motion 不启动常驻质量/环境循环；瞬态关键帧与 v6 一致。
+- 单文件用无损 DEFLATE/base85 储存源码，215 条资源路径共享 194 个唯一 Blob 与 21 个立绘别名。艺术资源字节与 art lane 完全一致；CSS 变量共享资源，消除卡图在 CSS 与 resolver 的重复内嵌。证明见 reports/v7-perf-package-*.json。
+- versions/v7.html 与 dist/ember-spire-single.html 字节一致；v1–v6（含 v2.1）不可改写。本轮不 commit/push。最终验收见 STATUS.md 与 reports/v7-*.json。
+
+以下保留历版接口记录，当前数量与行为以上述 v7 补充为准。
 
 ## v6 整合补充（2026-12-15）
 

@@ -1,0 +1,68 @@
+{
+  "validation": {
+    "protectedFilesUnchanged": true,
+    "protectedCount": 94,
+    "baselineProtectedMatch": true,
+    "build": {
+      "path": "shots/v7-depth/ember-spire-single.html",
+      "bytes": 6325297,
+      "sha256": "9644f50cb38958f5cd933fe6dfa21a93316a93d127830da1418affb2731fce72"
+    },
+    "pass": true
+  },
+  "syntaxCount": 23,
+  "syntaxPass": true,
+  "reports": {
+    "v7-depth-integration": true,
+    "v7-depth-cards": true,
+    "v7-depth-world": true,
+    "v7-depth-ai": true,
+    "v7-depth-browser": true,
+    "v7-depth-browser-single": true,
+    "v7-depth-fullscreen": true,
+    "v7-depth-legacy": true
+  },
+  "allReportsPass": true,
+  "balance": {
+    "runs": 1200,
+    "wins": 439,
+    "clearRate": 36.58,
+    "firstThreeSurvival": 100,
+    "timeouts": 0,
+    "archetypes": {
+      "ember": {
+        "runs": 402,
+        "wins": 124,
+        "clearRate": 30.85
+      },
+      "poison": {
+        "runs": 399,
+        "wins": 172,
+        "clearRate": 43.11
+      },
+      "guard": {
+        "runs": 399,
+        "wins": 143,
+        "clearRate": 35.84
+      }
+    },
+    "characters": {
+      "warden": {
+        "runs": 400,
+        "wins": 115,
+        "clearRate": 28.75
+      },
+      "herbalist": {
+        "runs": 400,
+        "wins": 168,
+        "clearRate": 42
+      },
+      "lamplighter": {
+        "runs": 400,
+        "wins": 156,
+        "clearRate": 39
+      }
+    }
+  },
+  "protectedChanged": []
+}

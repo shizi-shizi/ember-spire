@@ -1,0 +1,207 @@
+{
+  "version": "7.0.0",
+  "method": "Per-task final browser results and recovered attempts. Performance ran last in two sequential viewport batches without screenshot, browser, or simulation work in parallel. All final exits recorded; attempt bookkeeping times are distinguished from result-file write times.",
+  "tasks": [
+    {
+      "task": "folder-acceptance",
+      "command": [
+        "node",
+        "tests/v7-acceptance.cjs",
+        "index.html",
+        "v7-folder"
+      ],
+      "status": "pass",
+      "exitCode": 0,
+      "pass_": true,
+      "log": "reports/v7-folder-acceptance-run.log",
+      "report": "reports/v7-folder-acceptance.json",
+      "screenshots": 73
+    },
+    {
+      "task": "single-acceptance",
+      "command": [
+        "node",
+        "tests/v7-acceptance.cjs",
+        "dist/ember-spire-single.html",
+        "v7-single"
+      ],
+      "status": "pass",
+      "log": "reports/v7-single-acceptance-run.log",
+      "exitCode": 0,
+      "pass_": true,
+      "attempts": [
+        {
+          "status": "fail",
+          "report": "reports/v7-single-acceptance-before-wait.json",
+          "reason": "Fixed 180ms resize wait sampled before orientation event"
+        },
+        {
+          "status": "fail",
+          "report": "reports/v7-single-acceptance-before-banner.json",
+          "reason": "Transient banner sampled after asynchronous image decode exceeded its lifetime"
+        },
+        {
+          "status": "pass",
+          "report": "reports/v7-single-acceptance.json",
+          "reason": "Full corrected inherited acceptance rerun, all three viewports and 73 captures"
+        }
+      ],
+      "firstAttemptStarted": "2026-12-16T00:29:03.393411+00:00",
+      "finalStatusRecordedAt": "2026-12-16T00:50:56.789297+00:00",
+      "successfulResultFileWrittenAt": "2026-12-16T00:47:43.778735+00:00",
+      "timeNote": "The start refers to the first attempt; the final status timestamp is bookkeeping after retries. The successful result was already written before performance began."
+    },
+    {
+      "task": "depth-folder",
+      "command": [
+        "node",
+        "tests/v7-depth-browser.cjs",
+        "index.html",
+        "folder"
+      ],
+      "started": "2026-12-16T00:35:48.168419+00:00",
+      "status": "pass",
+      "log": "reports/v7-depth-folder-run.log",
+      "exitCode": 0,
+      "pass_": true,
+      "finished": "2026-12-16T00:36:17.109592+00:00"
+    },
+    {
+      "task": "depth-single",
+      "command": [
+        "node",
+        "tests/v7-depth-browser.cjs",
+        "dist/ember-spire-single.html",
+        "single"
+      ],
+      "started": "2026-12-16T00:36:17.170262+00:00",
+      "status": "pass",
+      "log": "reports/v7-depth-single-run.log",
+      "exitCode": 0,
+      "pass_": true,
+      "finished": "2026-12-16T00:36:42.165687+00:00"
+    },
+    {
+      "task": "fullscreen",
+      "command": [
+        "node",
+        "tests/v7-depth-fullscreen.cjs",
+        "index.html",
+        "dist/ember-spire-single.html"
+      ],
+      "started": "2026-12-16T00:36:42.166479+00:00",
+      "status": "pass",
+      "log": "reports/v7-fullscreen-run.log",
+      "exitCode": 0,
+      "pass_": true,
+      "finished": "2026-12-16T00:37:06.199585+00:00"
+    },
+    {
+      "task": "legacy",
+      "command": [
+        "node",
+        "tests/v7-depth-legacy.cjs",
+        "index.html",
+        "dist/ember-spire-single.html"
+      ],
+      "started": "2026-12-16T00:37:06.202467+00:00",
+      "status": "pass",
+      "log": "reports/v7-legacy-run.log",
+      "exitCode": 0,
+      "pass_": true,
+      "finished": "2026-12-16T00:39:11.087427+00:00"
+    },
+    {
+      "task": "offline-smoke",
+      "command": [
+        "node",
+        "tests/v7-perf-smoke.cjs"
+      ],
+      "started": "2026-12-16T00:39:11.088277+00:00",
+      "status": "pass",
+      "log": "reports/v7-offline-smoke-run.log",
+      "exitCode": 0,
+      "pass_": true,
+      "finished": "2026-12-16T00:39:53.888365+00:00"
+    },
+    {
+      "task": "merge-hooks",
+      "command": [
+        "node",
+        "tests/v7-merge-hooks.cjs"
+      ],
+      "started": "2026-12-16T00:39:53.889324+00:00",
+      "status": "pass",
+      "log": "reports/v7-merge-hooks-run.log",
+      "attempts": [
+        {
+          "status": "interrupted",
+          "exitCode": 143,
+          "report": "reports/v7-merge-hooks-interrupted.json"
+        },
+        {
+          "status": "pass",
+          "exitCode": 0,
+          "report": "reports/v7-merge-hooks.json"
+        }
+      ],
+      "exitCode": 0,
+      "pass_": true
+    },
+    {
+      "task": "package-pixels",
+      "status": "pass",
+      "exitCode": 0,
+      "report": "reports/v7-perf-package-proof.json",
+      "comparisons": 12,
+      "allPixelIdentical": true
+    },
+    {
+      "task": "performance-844x390",
+      "command": [
+        "node",
+        "tests/v7-perf.cjs",
+        "--sizes=844x390",
+        "--file=dist/ember-spire-single.html",
+        "--out=reports/v7-performance-844x390.json"
+      ],
+      "started": "2026-12-16T00:49:50.350Z",
+      "finished": "2026-12-16T00:55:03.574Z",
+      "status": "pass",
+      "exitCode": 0,
+      "pass_": true,
+      "log": "reports/v7-performance-844x390-run.log",
+      "report": "reports/v7-performance-844x390.json",
+      "cases": 8,
+      "samples": 24,
+      "inputsUnchanged": true
+    },
+    {
+      "task": "performance-667x375",
+      "command": [
+        "node",
+        "tests/v7-perf.cjs",
+        "--sizes=667x375",
+        "--file=dist/ember-spire-single.html",
+        "--out=reports/v7-performance-667x375.json"
+      ],
+      "started": "2026-12-16T00:55:54.308Z",
+      "finished": "2026-12-16T01:01:25.271Z",
+      "status": "pass",
+      "exitCode": 0,
+      "pass_": true,
+      "log": "reports/v7-performance-667x375-run.log",
+      "report": "reports/v7-performance-667x375.json",
+      "cases": 8,
+      "samples": 24,
+      "inputsUnchanged": true
+    }
+  ],
+  "interruption": {
+    "exitCode": 143,
+    "reason": "Long-running orchestration process received SIGTERM after completed depth/fullscreen/legacy/smoke checks. Continue remaining tasks individually; preserve completed evidence."
+  },
+  "remaining": [],
+  "pass": true,
+  "performanceSummary": "reports/v7-performance.json"
+}

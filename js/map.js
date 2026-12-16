@@ -6,11 +6,18 @@
   const text=String(value).trim();if(/^\d+$/.test(text))return Number(text)>>>0;
   let hash=2166136261;for(let i=0;i<text.length;i++){hash^=text.charCodeAt(i);hash=Math.imul(hash,16777619);}return hash>>>0;
  };
+ // Variant selection uses a separate seed hash so v1-v6 RNG streams remain intact.
+ E.eliteVariantForNode=(r,node)=>{
+  const ids=Object.keys(E.eliteModifiers||{});if(!ids.length)return null;
+  const key=(r.seed>>>0)+':'+(r.act||1)+':'+(node&&node.id||'elite');
+  let hash=2166136261;for(let i=0;i<key.length;i++){hash^=key.charCodeAt(i);hash=Math.imul(hash,16777619);}
+  return ids[(hash>>>0)%ids.length];
+ };
  const legacyMakeEnemy=E.makeEnemy;
  E.makeEnemy=(r,id,index)=>{
   const level=Math.max(0,Math.min(5,Number(r.difficulty)||0));r.difficulty=0;
   let enemy;try{enemy=legacyMakeEnemy(r,id,index);}finally{r.difficulty=level;}
-  if(level>=1){enemy.maxHp=Math.ceil(enemy.maxHp*1.1);enemy.hp=enemy.maxHp;}enemy.ascension=level;return enemy;
+  if(level>=1){enemy.maxHp=Math.ceil(enemy.maxHp*1.1);enemy.hp=enemy.maxHp;}enemy.ascension=level;if(E.enemies[id].elite&&r.current&&r.current.type==='elite'){enemy.variant=E.eliteModifiers[r.current.variant]?r.current.variant:E.eliteVariantForNode(r,r.current);enemy.variantHeat=0;enemy.variantBurns=0;enemy.variantAttacks=0;enemy.variantMirrorUsed=false;}return enemy;
  };
  const legacyEnemyAttack=E.enemyAttack;
  E.enemyAttack=(r,e,n)=>{
@@ -41,7 +48,7 @@
    if(y===9)type=['fight','event','fight'][x];
    if(y===10)type=r.difficulty>=3?'fight':'rest';
    if(y===E.ACT_ROWS-1)type='boss';
-   row.push({id:r.act+'-'+y+'-'+x,row:y,lane:x,type,done:false});
+   const node={id:r.act+'-'+y+'-'+x,row:y,lane:x,type,done:false};if(type==='elite')node.variant=E.eliteVariantForNode(r,node);row.push(node);
   }rows.push(row);}return rows;
  };
  E.canVisit=(r,n)=>n.row===r.floor+1&&(r.floor<0||n.type==='boss'||Math.abs(n.lane-r.lane)<=1);

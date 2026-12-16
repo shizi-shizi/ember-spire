@@ -1,0 +1,120 @@
+{
+  "method": "Sequential v6/v7 headless Chromium, normal motion, same five-card fixture, 3 x 1500ms RAF samples after warmup; shared VM proxy, no physical phone data",
+  "editionOrder": [
+    "v7",
+    "v6"
+  ],
+  "cases": [
+    {
+      "edition": "v7",
+      "width": 844,
+      "height": 390,
+      "samples": [
+        {
+          "fps": 32.3,
+          "maxFrameMs": 83.4,
+          "over33": 15
+        },
+        {
+          "fps": 42.2,
+          "maxFrameMs": 83.3,
+          "over33": 11
+        },
+        {
+          "fps": 60,
+          "maxFrameMs": 16.8,
+          "over33": 0
+        }
+      ],
+      "medianFps": 42.2
+    },
+    {
+      "edition": "v7",
+      "width": 667,
+      "height": 375,
+      "samples": [
+        {
+          "fps": 46,
+          "maxFrameMs": 66.7,
+          "over33": 9
+        },
+        {
+          "fps": 60,
+          "maxFrameMs": 16.8,
+          "over33": 0
+        },
+        {
+          "fps": 31.3,
+          "maxFrameMs": 100.1,
+          "over33": 12
+        }
+      ],
+      "medianFps": 46
+    },
+    {
+      "edition": "v6",
+      "width": 844,
+      "height": 390,
+      "samples": [
+        {
+          "fps": 9.7,
+          "maxFrameMs": 283.4,
+          "over33": 12
+        },
+        {
+          "fps": 10,
+          "maxFrameMs": 183.4,
+          "over33": 10
+        },
+        {
+          "fps": 11,
+          "maxFrameMs": 200,
+          "over33": 14
+        }
+      ],
+      "medianFps": 10
+    },
+    {
+      "edition": "v6",
+      "width": 667,
+      "height": 375,
+      "samples": [
+        {
+          "fps": 24.3,
+          "maxFrameMs": 83.4,
+          "over33": 16
+        },
+        {
+          "fps": 26.7,
+          "maxFrameMs": 83.4,
+          "over33": 17
+        },
+        {
+          "fps": 42.9,
+          "maxFrameMs": 83.3,
+          "over33": 9
+        }
+      ],
+      "medianFps": 26.7
+    }
+  ],
+  "errors": [],
+  "external": [],
+  "comparison": [
+    {
+      "width": 844,
+      "beforeMedianFps": 10,
+      "afterMedianFps": 42.2,
+      "ratio": 4.22,
+      "target60Reached": false
+    },
+    {
+      "width": 667,
+      "beforeMedianFps": 26.7,
+      "afterMedianFps": 46,
+      "ratio": 1.723,
+      "target60Reached": false
+    }
+  ],
+  "noRuntimeErrors": true
+}

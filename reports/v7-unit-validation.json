@@ -1,0 +1,55 @@
+{
+  "version": "7.0.0",
+  "pass": true,
+  "tests": [
+    {
+      "test": "tests/engine.test.cjs",
+      "exitCode": 0,
+      "pass": true,
+      "stdout": "{\n  \"version\": \"7.0.0\",\n  \"pass\": true,\n  \"checks\": [\n    {\n      \"name\": \"确定性地图\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"双幕路线各12层\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"首层可达\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"内容下限\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"角色初始牌组\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"三条构筑均有多套独立牌图\",\n      \"pass\": true,\n      \"detail\": {\n        \"ember\": [\n          \"ember-seal\",\n          \"ember-lantern\"\n        ],\n        \"poison\": [\n          \"poison-lotus\",\n          \"poison-moth\"\n        ],\n        \"guard\": [\n          \"guard-mirror\",\n          \"guard-knot\"\n        ]\n      }\n    },\n    {\n      \"name\": \"每张牌效果文案存在\",\n      \"pass\": true,\n      \"detail\": []\n    },\n    {\n      \"name\": \"青玉蛊仅强化每场战斗的首次施毒\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"灼烧在敌人行动后爆发并先削格挡\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"中毒在敌人行动前无视格挡且只衰减一层\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"玩家受到灼烧后有完整回合应对\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"玩家格挡可抵消回合末灼烧\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"三流派分支淬炼会生成不同效果\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"灼烧和中毒牌面规则有明确区分\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"卡牌效果均由规则原语覆盖\",\n      \"pass\": true,\n      \"detail\": []\n    },\n    {\n      \"name\": \"战斗抽5张牌\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"燃牌生成余烬并移出循环\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"多段伤害结算\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"敌方中毒结算\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"地图战斗/奖励闭环\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"事件数据可选\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"事件效果返回地图\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"商店库存与删牌\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"第一幕Boss转入幕间\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"第二幕Boss可结算胜利\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"存档读写\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"v2局内存档可恢复\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"v1局内存档迁移\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"损坏存档安全回退\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"v5牌池数量与流派分布\",\n      \"pass\": true,\n      \"detail\": {\n        \"ember\": 9,\n        \"poison\": 9,\n        \"guard\": 9,\n        \"neutral\": 10\n      }\n    },\n    {\n      \"name\": \"每张v5牌升级改变效果数值\",\n      \"pass\": true,\n      \"detail\": []\n    },\n    {\n      \"name\": \"新牌含先天、留手与燃牌词条数据\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"加权奖励无重复且新牌权重生效\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"先天牌进入战斗起手\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"留手牌保留至下一回合\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"焚尽牌逐张触发燃牌并打出本牌\",\n      \"pass\": true,\n      \"detail\": {\n        \"burns\": 4,\n        \"exhaust\": 4\n      }\n    },\n    {\n      \"name\": \"焚牌触发致死被动时先完成焚尽牌结算\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"阿烛每回合首次燃牌获得额外余烬\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"阿烛绝式灼烧虚弱与格挡结算\",\n      \"pass\": true\n    }\n  ]\n}\n",
+      "stderr": ""
+    },
+    {
+      "test": "tests/assets.test.cjs",
+      "exitCode": 0,
+      "pass": true,
+      "stdout": "PASS 215 manifest hashes: 182 SVG + 33 WebP; nested references local; all 28 portraits and card art registered.\n",
+      "stderr": ""
+    },
+    {
+      "test": "tests/v7-depth-integration.cjs",
+      "exitCode": 0,
+      "pass": true,
+      "stdout": "PASS 14 v5 integration groups\nPASS 10 v7 integration groups + 39 engine checks\n",
+      "stderr": ""
+    },
+    {
+      "test": "tests/v7-depth-cards.cjs",
+      "exitCode": 0,
+      "pass": true,
+      "stdout": "PASS 11 v7 depth card groups\n",
+      "stderr": ""
+    },
+    {
+      "test": "tests/v7-depth-world.cjs",
+      "exitCode": 0,
+      "pass": true,
+      "stdout": "PASS 9 v7 world groups\n",
+      "stderr": ""
+    },
+    {
+      "test": "tests/v7-depth-ai.cjs",
+      "exitCode": 0,
+      "pass": true,
+      "stdout": "PASS 5 v7 greedy-policy groups\n",
+      "stderr": ""
+    },
+    {
+      "test": "tests/v7-perf-fx.cjs",
+      "exitCode": 0,
+      "pass": true,
+      "stdout": "PASS sustained low FPS requires three complete windows per step\nPASS recovery is six good windows per tier and does not jump tiers\nPASS intermediate FPS breaks low/recovery streaks and invalid values are ignored\nPASS visibility change discards partial windows and hidden samples\nPASS quality state is read-only and uses no save/settings storage\nPASS ambient particle count never exceeds the tier cap while stepping down\nPASS reduced motion schedules no ambient/quality RAF and refuses adaptation\nPASS v6 transient shapes, keyframes, timing and particle counts remain byte-identical\n",
+      "stderr": ""
+    }
+  ]
+}

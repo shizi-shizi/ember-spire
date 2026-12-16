@@ -1,0 +1,7 @@
+PASS v7-single viewport desktop
+PASS v7-single viewport 844x390
+PASS v7-single viewport 667x375
+Error: v6 systems hook ultimateBanner
+    at assert (/home/hatch/workspace/goals/goal/files/roguelike/tests/v6-acceptance.cjs:5:34)
+    at main (/home/hatch/workspace/goals/goal/files/roguelike/tests/v6-acceptance.cjs:98:259)
+    at async /home/hatch/workspace/goals/goal/files/roguelike/tests/v6-acceptance.cjs:105:16

@@ -1,5 +1,14 @@
 # Changelog
 
+## 7.0.0 · v7 — 2026-12-16
+
+- Merged art/depth/perf by file ownership. Added 108 original card illustrations, layered act scenery, 25 icons, rarity/archetype shapes, clearer numerals, and unified map/shop/meta panels. Stable card IDs cover all 114 cards; six depth additions reuse their declared existing illustrations.
+- Added 烈燃/回燃 decisions, tracked burn recovery, six synergistic cards, three relics, Shen Jin recovery refunds, three deterministic elite modifiers, build recaps, and seed replay. Content totals: 114 cards, 43 relics, three characters, 25 enemies, 24 events, 88 glossary entries.
+- Fixed fullscreen: retries after rejected gestures, immediate settings ON/OFF, visible ⛶ controls, landscape locking after entry, and silent unsupported-API fallback. All node screens synchronize act scenery on every render.
+- Adopted the ambient FX governor and lossless DEFLATE/base85 packaging. CSS shares Blob assets with the resolver, removing duplicate art embedding. Original art bytes and transient FX contracts are preserved; reduced-motion disables continuous decoration.
+- Fixed-seed greedy balance: 439/1,200 clears (36.58%), zero timeouts. The merged single file is 5,696,120 bytes, 9.62% smaller than v6; performance evidence remains a shared-VM proxy.
+- Kept schema 2/storage keys compatible and v1–v6 checkpoints unchanged. Release checkpoint versions/v7.html matches dist/ember-spire-single.html; validation and ownership evidence are in STATUS.md and reports/v7-*.json. No commit/push in this merge.
+
 ## 6.0.0 · v6 — 2026-12-15
 
 - Merged the art polish lane: 28 rematted alpha WebP portraits, shared deep teal / warm gold / cinnabar grading, background retreat, grounded contact shadows and fog, unified card and panel materials, and static grain/vignette treatment across menu, map, event, shop, rest, and combat.

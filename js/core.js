@@ -1,13 +1,13 @@
 (function () {
   'use strict';
-  const E = window.ES = { VERSION: '6.0.0', SAVE_VERSION: 2, ACT_ROWS: 12 };
+  const E = window.ES = { VERSION: '7.0.0', SAVE_VERSION: 2, ACT_ROWS: 12 };
   E.ASCENSION_MODIFIERS = [
-    '普通难度，无额外修正。',
+    '普通难度；精英节点预告封薪、照影或索忆变化。',
     '敌人生命提高10%。',
     '敌人生命提高10%，攻击伤害提高10%。',
     '敌人生命与攻击伤害提高10%，每幕少一个歇脚点。',
     '敌人生命与攻击伤害提高10%，每幕少一个歇脚点并增加一个精英节点。',
-    '敌人生命与攻击伤害提高10%，每幕少一个歇脚点并增加一个精英节点；Boss二相攻击额外+2、灼烧意图+1，起始牌组加入「残忆」。'
+    '敌人生命与攻击伤害提高10%，每幕少一个歇脚点并增加一个精英节点；Boss二相攻击额外+2、灼烧意图+1，精英变化强化（封薪/索忆各前2燃，照影需2次普攻），起始牌组加入「残忆」。'
   ];
   E.balance={hp:[1,1.5],attack:[1,1.3],bossHp:1.5,bossAttack:1.28};
   E.clamp = (v, a, b) => Math.max(a, Math.min(b, v));

@@ -1,0 +1,601 @@
+{
+  "created": "2026-12-16T00:39:13.791Z",
+  "method": "Sequential file:// single-file browser smoke. Click a playable attack and burn a card through UI; end turn; reload saved battle. All 28 portraits decoded. Separate native and reduced-motion contexts. No HTTP server.",
+  "cases": [
+    {
+      "mode": "default",
+      "info": {
+        "package": {
+          "format": "lossless-deflate-base85",
+          "unpackMs": 1688,
+          "imagesMs": 583.3999999999069,
+          "sourcesMs": 114.20000000018626,
+          "executeMs": 990.3999999999069,
+          "imageBytes": 4253904,
+          "imageCount": 194
+        },
+        "backend": {
+          "animation": "native",
+          "particles": "compositor",
+          "reduced": false
+        },
+        "quality": {
+          "tier": "full",
+          "ambientFps": 60,
+          "particleScale": 1,
+          "reason": "initial",
+          "ambientTarget": 18,
+          "ambientParticles": 18
+        },
+        "assets": 215
+      },
+      "portraits": [
+        {
+          "path": "assets/portraits-ai/archivist.webp",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "path": "assets/portraits-ai/assassin.webp",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "path": "assets/portraits-ai/bandit.webp",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "path": "assets/portraits-ai/bellkeeper.webp",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "path": "assets/portraits-ai/candle.webp",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "path": "assets/portraits-ai/censer.webp",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "path": "assets/portraits-ai/empress.webp",
+          "width": 416,
+          "height": 624
+        },
+        {
+          "path": "assets/portraits-ai/executioner.webp",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "path": "assets/portraits-ai/ferryman.webp",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "path": "assets/portraits-ai/herbalist.webp",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "path": "assets/portraits-ai/kiln.webp",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "path": "assets/portraits-ai/moth.webp",
+          "width": 416,
+          "height": 624
+        },
+        {
+          "path": "assets/portraits-ai/porcelain.webp",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "path": "assets/portraits-ai/puppet.webp",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "path": "assets/portraits-ai/scribe.webp",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "path": "assets/portraits-ai/sentry.webp",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "path": "assets/portraits-ai/thornqueen.webp",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "path": "assets/portraits-ai/warden.webp",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "path": "assets/portraits-ai/widow.webp",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "path": "assets/portraits-ai/wisp.webp",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "path": "assets/portraits-ai/wolf.webp",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "path": "assets/portraits-ai/lamplighter.webp",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "path": "assets/portraits-ai/bat.webp",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "path": "assets/portraits-ai/rust.webp",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "path": "assets/portraits-ai/bride.webp",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "path": "assets/portraits-ai/captain.webp",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "path": "assets/portraits-ai/paper.webp",
+          "width": 416,
+          "height": 277
+        },
+        {
+          "path": "assets/portraits-ai/serpent.webp",
+          "width": 416,
+          "height": 624
+        }
+      ],
+      "beforeReload": {
+        "seed": 123321,
+        "hp": 84,
+        "turn": 2,
+        "fx": {
+          "encounter": 1,
+          "draw": 12,
+          "cardPlay": 1,
+          "damage": 3,
+          "burnCard": 1,
+          "block": 1,
+          "ember": 1,
+          "discardCards": 1,
+          "blockBreak": 1,
+          "discard": 1
+        }
+      },
+      "afterReload": {
+        "seed": 123321,
+        "hp": 84,
+        "turn": 2
+      },
+      "resourceCount": 0
+    },
+    {
+      "mode": "native",
+      "info": {
+        "package": {
+          "format": "lossless-deflate-base85",
+          "unpackMs": 1208.4000000003725,
+          "imagesMs": 498.90000000037253,
+          "sourcesMs": 292.6999999997206,
+          "executeMs": 416.89999999990687,
+          "imageBytes": 4253904,
+          "imageCount": 194
+        },
+        "backend": {
+          "animation": "native",
+          "particles": "compositor",
+          "reduced": false
+        },
+        "quality": {
+          "tier": "full",
+          "ambientFps": 60,
+          "particleScale": 1,
+          "reason": "initial",
+          "ambientTarget": 18,
+          "ambientParticles": 18
+        },
+        "assets": 215
+      },
+      "portraits": [
+        {
+          "path": "assets/portraits-ai/archivist.webp",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "path": "assets/portraits-ai/assassin.webp",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "path": "assets/portraits-ai/bandit.webp",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "path": "assets/portraits-ai/bellkeeper.webp",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "path": "assets/portraits-ai/candle.webp",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "path": "assets/portraits-ai/censer.webp",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "path": "assets/portraits-ai/empress.webp",
+          "width": 416,
+          "height": 624
+        },
+        {
+          "path": "assets/portraits-ai/executioner.webp",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "path": "assets/portraits-ai/ferryman.webp",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "path": "assets/portraits-ai/herbalist.webp",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "path": "assets/portraits-ai/kiln.webp",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "path": "assets/portraits-ai/moth.webp",
+          "width": 416,
+          "height": 624
+        },
+        {
+          "path": "assets/portraits-ai/porcelain.webp",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "path": "assets/portraits-ai/puppet.webp",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "path": "assets/portraits-ai/scribe.webp",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "path": "assets/portraits-ai/sentry.webp",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "path": "assets/portraits-ai/thornqueen.webp",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "path": "assets/portraits-ai/warden.webp",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "path": "assets/portraits-ai/widow.webp",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "path": "assets/portraits-ai/wisp.webp",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "path": "assets/portraits-ai/wolf.webp",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "path": "assets/portraits-ai/lamplighter.webp",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "path": "assets/portraits-ai/bat.webp",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "path": "assets/portraits-ai/rust.webp",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "path": "assets/portraits-ai/bride.webp",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "path": "assets/portraits-ai/captain.webp",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "path": "assets/portraits-ai/paper.webp",
+          "width": 416,
+          "height": 277
+        },
+        {
+          "path": "assets/portraits-ai/serpent.webp",
+          "width": 416,
+          "height": 624
+        }
+      ],
+      "beforeReload": {
+        "seed": 123321,
+        "hp": 84,
+        "turn": 2,
+        "fx": {
+          "encounter": 1,
+          "draw": 12,
+          "cardPlay": 1,
+          "damage": 3,
+          "burnCard": 1,
+          "block": 1,
+          "ember": 1,
+          "discardCards": 1,
+          "blockBreak": 1,
+          "discard": 1
+        }
+      },
+      "afterReload": {
+        "seed": 123321,
+        "hp": 84,
+        "turn": 2
+      },
+      "resourceCount": 0
+    },
+    {
+      "mode": "reduced",
+      "info": {
+        "package": {
+          "format": "lossless-deflate-base85",
+          "unpackMs": 1276.3999999999069,
+          "imagesMs": 581,
+          "sourcesMs": 208.29999999981374,
+          "executeMs": 487.10000000009313,
+          "imageBytes": 4253904,
+          "imageCount": 194
+        },
+        "backend": {
+          "animation": "native",
+          "particles": null,
+          "reduced": true
+        },
+        "quality": {
+          "tier": "reduced",
+          "ambientFps": 0,
+          "particleScale": 0,
+          "reason": "prefers-reduced-motion"
+        },
+        "assets": 215
+      },
+      "portraits": [
+        {
+          "path": "assets/portraits-ai/archivist.webp",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "path": "assets/portraits-ai/assassin.webp",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "path": "assets/portraits-ai/bandit.webp",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "path": "assets/portraits-ai/bellkeeper.webp",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "path": "assets/portraits-ai/candle.webp",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "path": "assets/portraits-ai/censer.webp",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "path": "assets/portraits-ai/empress.webp",
+          "width": 416,
+          "height": 624
+        },
+        {
+          "path": "assets/portraits-ai/executioner.webp",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "path": "assets/portraits-ai/ferryman.webp",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "path": "assets/portraits-ai/herbalist.webp",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "path": "assets/portraits-ai/kiln.webp",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "path": "assets/portraits-ai/moth.webp",
+          "width": 416,
+          "height": 624
+        },
+        {
+          "path": "assets/portraits-ai/porcelain.webp",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "path": "assets/portraits-ai/puppet.webp",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "path": "assets/portraits-ai/scribe.webp",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "path": "assets/portraits-ai/sentry.webp",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "path": "assets/portraits-ai/thornqueen.webp",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "path": "assets/portraits-ai/warden.webp",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "path": "assets/portraits-ai/widow.webp",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "path": "assets/portraits-ai/wisp.webp",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "path": "assets/portraits-ai/wolf.webp",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "path": "assets/portraits-ai/lamplighter.webp",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "path": "assets/portraits-ai/bat.webp",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "path": "assets/portraits-ai/rust.webp",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "path": "assets/portraits-ai/bride.webp",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "path": "assets/portraits-ai/captain.webp",
+          "width": 416,
+          "height": 832
+        },
+        {
+          "path": "assets/portraits-ai/paper.webp",
+          "width": 416,
+          "height": 277
+        },
+        {
+          "path": "assets/portraits-ai/serpent.webp",
+          "width": 416,
+          "height": 624
+        }
+      ],
+      "beforeReload": {
+        "seed": 123321,
+        "hp": 84,
+        "turn": 2,
+        "fx": {
+          "encounter": 1,
+          "draw": 12,
+          "cardPlay": 1,
+          "damage": 3,
+          "burnCard": 1,
+          "block": 1,
+          "ember": 1,
+          "discardCards": 1,
+          "blockBreak": 1,
+          "discard": 1
+        }
+      },
+      "afterReload": {
+        "seed": 123321,
+        "hp": 84,
+        "turn": 2
+      },
+      "resourceCount": 0
+    }
+  ],
+  "errors": [],
+  "external": [],
+  "failed": [],
+  "pass": true,
+  "inputs": [
+    {
+      "file": "dist/ember-spire-single.html",
+      "bytes": 5696120,
+      "sha256": "61938fb6213fe7d40e7415a151d25f6289655b976564787c93e4b840f59a89b5"
+    },
+    {
+      "file": "tests/v7-perf-smoke.cjs",
+      "bytes": 5826,
+      "sha256": "79b50c4bea5b43e49c9e5bf90226608ca777e875f8d9929c84f08f42d236a9db"
+    }
+  ],
+  "inputsUnchanged": true,
+  "finished": "2026-12-16T00:39:53.576Z"
+}

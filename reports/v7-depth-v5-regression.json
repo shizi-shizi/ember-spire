@@ -1,0 +1,62 @@
+{
+  "version": "7.0.0",
+  "pass": true,
+  "checks": [
+    {
+      "name": "exact final content and v5 starter IDs",
+      "pass": true
+    },
+    {
+      "name": "37 new cards resolve through combat, base and upgraded",
+      "pass": true
+    },
+    {
+      "name": "six new enemies generate through actual map pools",
+      "pass": true
+    },
+    {
+      "name": "bride and paper summon; captain enrage",
+      "pass": true
+    },
+    {
+      "name": "all 53 event choices and the conditional chain",
+      "pass": true
+    },
+    {
+      "name": "coalclip and cindertray burn hooks",
+      "pass": true
+    },
+    {
+      "name": "venombead and sporecharm poison hooks",
+      "pass": true
+    },
+    {
+      "name": "temperednail and hundredfold temper hooks",
+      "pass": true
+    },
+    {
+      "name": "wickreserve and aftercinder ember hooks",
+      "pass": true
+    },
+    {
+      "name": "ashpillow rest and tallyhook stacked shop discounts",
+      "pass": true
+    },
+    {
+      "name": "roadtoken reserve consumption and waystone elite reward",
+      "pass": true
+    },
+    {
+      "name": "legacy victory healing and gold still trigger in reward phase",
+      "pass": true
+    },
+    {
+      "name": "ascension I-V cumulative enemy, map and starter modifiers",
+      "pass": true
+    },
+    {
+      "name": "ascension progression, history cap, settlement idempotence",
+      "pass": true
+    }
+  ]
+}

@@ -8,10 +8,10 @@
  E.getCard=c=>{
   const d=E.cards[c.id];if(!d)throw new Error('Unknown card '+c.id);
   const effects=d.effects.map(e=>Object.assign({},e,{n:e.n+(c.up?e.up||0:0)}));
-  const targeted=effects.filter(e=>['damage','damageEmber','damagePoison','damageBlock','poison','burn','weak','vulnerable'].includes(e.kind));
+  const targeted=effects.filter(e=>['damage','damageEmber','damagePoison','damageBlock','damagePerBurn','poison','burn','weak','vulnerable'].includes(e.kind));
   const all=targeted.some(e=>e.all);
   switch(c.temper){
-   case'ember_edge':{const hit=effects.find(e=>['damage','damageEmber','damagePoison','damageBlock'].includes(e.kind));if(hit)hit.n+=2;else effects.push({kind:'ember',n:1});break;}
+   case'ember_edge':{const hit=effects.find(e=>['damage','damageEmber','damagePoison','damageBlock','damagePerBurn'].includes(e.kind));if(hit)hit.n+=2;else effects.push({kind:'ember',n:1});break;}
    case'ember_flare':effects.push({kind:'burn',n:1,all:targeted.length?all:true});break;
    case'poison_deep':effects.push(targeted.length?{kind:'poison',n:1,all}:{kind:'block',n:1});break;
    case'poison_mend':effects.push({kind:'regen',n:1});break;
@@ -21,10 +21,10 @@
   return Object.assign({},d,{up:!!c.up,uid:c.uid,temper:c.temper||null,temperName:(E.temperOptions[d.arch]||[]).find(x=>x.id===c.temper)?.name||null,effects});
  };
  E.effectText=e=>{const n=e.n,p=e.all?'所有敌人':'目标';return ({
-  damage:'对'+p+'造成'+n+'伤害'+(e.hits?'，连续'+e.hits+'次':''),block:'获得'+n+'格挡',poison:'使'+p+'获得'+n+'中毒（行动前按层数伤害并减1层，无视格挡）',burn:'使'+p+'获得'+n+'灼烧（行动后每层造成2点，先削格挡再清空）',draw:'抽'+n+'张牌',energy:'获得'+n+'能量',ember:'获得'+n+'余烬',strength:'获得'+n+'力量',thorns:'获得'+n+'反伤',weak:'使'+p+'获得'+n+'虚弱',vulnerable:'使'+p+'获得'+n+'易伤',regen:'获得'+n+'再生',heal:'回复'+n+'生命',venom:'每回合开始时，使所有敌人获得'+n+'中毒',dex:'获得'+n+'敏捷（每次获得格挡时额外增加对应数值）',selfhurt:'失去'+n+'生命（无视格挡）',damageEmber:'造成'+n+'＋当前余烬×'+e.factor+'的攻击伤害',damagePoison:'造成'+n+'＋目标中毒层数的攻击伤害',damageBlock:'造成当前格挡×'+n+'的攻击伤害',poisonDouble:'使目标现有中毒层数变为'+n+'倍（不受烬化加倍）',blockPerBurn:'获得本场燃牌数×'+n+'格挡',blockPerPoison:'获得所有存活敌人中毒总层数×'+n+'格挡（向下取整）',cleanse:'依次清除最多'+n+'种负面状态（虚弱、易伤、中毒、灼烧）',emberturn:'每回合开始时获得'+n+'余烬',burnstrike:'每次燃牌，对随机存活敌人造成'+n+'伤害（不加力量）',afterglow:'每回合第一次燃牌，抽'+n+'张牌',ritual:'每回合开始时获得'+n+'力量',toxicstrike:'每次攻击命中时，施加'+n+'中毒',comboshield:'每打出3张攻击牌，获得'+n+'格挡',retaliate:'回合结束时若有格挡，对所有敌人造成'+n+'伤害（不加力量）',retain:'下回合开始时最多保留'+n+'格挡',drawturn:'每回合开始时额外抽'+n+'张牌'
+  recoverBurn:'回收最近燃掉的'+n+'张牌至弃牌堆（不受烈燃加倍）',damagePerBurn:'对'+p+'造成本回合燃牌数×'+n+'的攻击伤害',chainEmber:'连燃：本回合燃牌至少2张时，获得'+n+'余烬（不受烈燃加倍）',empowerDraw:'烬读：以烈燃或回燃打出时，抽'+n+'张牌（不受烈燃加倍）',damage:'对'+p+'造成'+n+'伤害'+(e.hits?'，连续'+e.hits+'次':''),block:'获得'+n+'格挡',poison:'使'+p+'获得'+n+'中毒（行动前按层数伤害并减1层，无视格挡）',burn:'使'+p+'获得'+n+'灼烧（行动后每层造成2点，先削格挡再清空）',draw:'抽'+n+'张牌',energy:'获得'+n+'能量',ember:'获得'+n+'余烬',strength:'获得'+n+'力量',thorns:'获得'+n+'反伤',weak:'使'+p+'获得'+n+'虚弱',vulnerable:'使'+p+'获得'+n+'易伤',regen:'获得'+n+'再生',heal:'回复'+n+'生命',venom:'每回合开始时，使所有敌人获得'+n+'中毒',dex:'获得'+n+'敏捷（每次获得格挡时额外增加对应数值）',selfhurt:'失去'+n+'生命（无视格挡）',damageEmber:'造成'+n+'＋当前余烬×'+e.factor+'的攻击伤害',damagePoison:'造成'+n+'＋目标中毒层数的攻击伤害',damageBlock:'造成当前格挡×'+n+'的攻击伤害',poisonDouble:'使目标现有中毒层数变为'+n+'倍（不受烬化加倍）',blockPerBurn:'获得本场燃牌数×'+n+'格挡',blockPerPoison:'获得所有存活敌人中毒总层数×'+n+'格挡（向下取整）',cleanse:'依次清除最多'+n+'种负面状态（虚弱、易伤、中毒、灼烧）',emberturn:'每回合开始时获得'+n+'余烬',burnstrike:'每次燃牌，对随机存活敌人造成'+n+'伤害（不加力量）',afterglow:'每回合第一次燃牌，抽'+n+'张牌',ritual:'每回合开始时获得'+n+'力量',toxicstrike:'每次攻击命中时，施加'+n+'中毒',comboshield:'每打出3张攻击牌，获得'+n+'格挡',retaliate:'回合结束时若有格挡，对所有敌人造成'+n+'伤害（不加力量）',retain:'下回合开始时最多保留'+n+'格挡',drawturn:'每回合开始时额外抽'+n+'张牌'
  })[e.kind]||('未知效果 '+e.kind);};
- E.cardText=c=>{const d=E.getCard(c);let text=d.effects.map(E.effectText).join('；')+'。';if(d.temperName)text+='已淬炼：'+d.temperName+'。';if(d.type==='能力')text+='打出后本场移除。';if(d.innate)text+='先天：战斗开始时保证进入起手手牌。';if(d.retainCard)text+='留手：回合结束时若仍在手牌，保留到下回合。';if(d.burnHand)text+='焚尽：打出时燃掉其余手牌，并逐张触发燃牌收益。';if(d.neutral)text+='无色牌：可进入任一构筑。';if(d.v5Card&&d.tags&&d.tags.length)text+='协同标签：'+d.tags.join('、')+'。';return text;};
- E.needsTarget=c=>E.getCard(c).effects.some(e=>['damage','damageEmber','damagePoison','damageBlock','poison','poisonDouble','burn','weak','vulnerable'].includes(e.kind)&&!e.all);
+ E.cardText=c=>{const d=E.getCard(c);let text=d.effects.map(E.effectText).join('；')+'。';if(d.temperName)text+='已淬炼：'+d.temperName+'。';if(d.type==='能力')text+='打出后本场移除。';if(d.innate)text+='先天：战斗开始时保证进入起手手牌。';if(d.retainCard)text+='留手：回合结束时若仍在手牌，保留到下回合。';if(d.burnHand)text+='焚尽：打出时燃掉其余手牌，并逐张触发燃牌收益。';if(d.neutral)text+='无色牌：可进入任一构筑。';if((d.v5Card||d.v7Card)&&d.tags&&d.tags.length)text+='协同标签：'+d.tags.join('、')+'。';return text;};
+ E.needsTarget=c=>E.getCard(c).effects.some(e=>['damage','damageEmber','damagePoison','damageBlock','damagePerBurn','poison','poisonDouble','burn','weak','vulnerable'].includes(e.kind)&&!e.all);
 
  // Card-only hooks let this lane add draw/burn behavior without changing combat.js.
  const hookAssignment=(name,wrap)=>{
@@ -84,6 +84,15 @@
   return {pass:checks.every(c=>c.pass),checks};
  };
  hookAssignment('selftest',original=>function(){
-  const result=original(),extra=E.cardEngineSelftest();if(result&&Array.isArray(result.checks)){result.checks.push(...extra.checks);result.pass=!!result.pass&&extra.pass;return result;}return {pass:extra.pass,checks:extra.checks};
+  const result=original(),extra=E.cardEngineSelftest();if(result&&Array.isArray(result.checks)){
+   // The inherited checker predates v7. Validate against the combat engine's
+   // explicit registry so new primitives work and unknown effects still fail.
+   const coverage=result.checks.find(c=>c.name==='卡牌效果均由规则原语覆盖');
+   if(coverage&&Array.isArray(E.combatEffectKinds)){
+    const actual=[...new Set(Object.values(E.cards).flatMap(c=>c.effects.map(e=>e.kind)))];
+    coverage.detail=actual.filter(kind=>!E.combatEffectKinds.includes(kind));coverage.pass=coverage.detail.length===0;
+   }
+   result.checks.push(...extra.checks);result.pass=result.checks.every(c=>c.pass);return result;
+  }return {pass:extra.pass,checks:extra.checks};
  });
 })(window.ES);

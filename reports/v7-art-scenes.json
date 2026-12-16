@@ -1,0 +1,97 @@
+{
+  "version": "v7-art",
+  "generator": "tools/v7-scene-art.py",
+  "externalAssets": false,
+  "filters": 0,
+  "animations": 0,
+  "assets": [
+    {
+      "path": "assets/scenes/battle1-far.svg",
+      "bytes": 1557,
+      "sha256": "6a650ab825ffc0bb78f1121d17053fef5b4cd22f3217cb8c29bb1521e2da6b43"
+    },
+    {
+      "path": "assets/scenes/battle1-middle.svg",
+      "bytes": 2026,
+      "sha256": "7b679ae49060658b0b752f41216913c39b225a63e835ecb1e32f74c617ca3a02"
+    },
+    {
+      "path": "assets/scenes/battle1-near.svg",
+      "bytes": 1245,
+      "sha256": "7a01692521bcae6b397d373ce9633bfc045541402f80979bd80a2004b2cfd1d9"
+    },
+    {
+      "path": "assets/scenes/battle2-far.svg",
+      "bytes": 1175,
+      "sha256": "f7ef921ffaab8ab6c750cc557583a06c0ca059431aa160e046d86e9ad9e88b7c"
+    },
+    {
+      "path": "assets/scenes/battle2-middle.svg",
+      "bytes": 3444,
+      "sha256": "d8ba83dbd88f9c0d914c478e12f72659d6c619620849333b23e8cc95c6ccac7d"
+    },
+    {
+      "path": "assets/scenes/battle2-near.svg",
+      "bytes": 1128,
+      "sha256": "2c50eb567740a07a446dbc4906a43f123dba8fb0ef3ba183c17d25ff292ecb2f"
+    },
+    {
+      "path": "assets/scenes/v7/elite-standards.svg",
+      "bytes": 997,
+      "sha256": "e8cb29bb4a838164126ca5d1832c3f50850396c004c43112f64d383ee8869bfd"
+    },
+    {
+      "path": "assets/scenes/v7/boss-mandala.svg",
+      "bytes": 1084,
+      "sha256": "fe635ab27c539ba7db8dabc26746f88ef518c796eab6b708399cbf4fafb3d51b"
+    },
+    {
+      "path": "assets/scenes/v7/map-act1.svg",
+      "bytes": 1488,
+      "sha256": "2f4dacb8f1a51b031a05cf54d4e34c7c966c56f9693138f77028e1232e3e5caa"
+    },
+    {
+      "path": "assets/scenes/v7/map-act2.svg",
+      "bytes": 1469,
+      "sha256": "2293d73220b802d9222074258768236f9d02388e338f35b73d3fd0961f3a236e"
+    },
+    {
+      "path": "assets/scenes/v7/node-act1.svg",
+      "bytes": 1525,
+      "sha256": "38a26315d0bc03b2e180bded68dd05361bb63df0b56bb8c530991ee5ed89726f"
+    },
+    {
+      "path": "assets/scenes/v7/node-act2.svg",
+      "bytes": 2280,
+      "sha256": "b84d166fffb45e2da89923f049fca598ab8fcb76469cd6bd134074bca5bc25c1"
+    },
+    {
+      "path": "assets/scenes/event.svg",
+      "bytes": 3691,
+      "sha256": "cd8e9c48aeeb84aa98b45a8bd84a165b974585c78c4674fc68f74937c3e1aadb"
+    },
+    {
+      "path": "assets/scenes/rest.svg",
+      "bytes": 2801,
+      "sha256": "b70a50eeb80f5c3aa70629d9176a71bff7cf52979780f9978709e24fa3c1c299"
+    },
+    {
+      "path": "assets/scenes/shop.svg",
+      "bytes": 3402,
+      "sha256": "97aea03d809b95dbedea5b38d29265967373d7e3dbfade10497730a0a52ae9dc"
+    },
+    {
+      "path": "assets/scenes/v7/title-foreground.svg",
+      "bytes": 1028,
+      "sha256": "cbeba3fc6d48443ee726cede52f96790f1718bdb7c53ad01fc810592cbdb4098"
+    }
+  ],
+  "integration": {
+    "requiredNodeActHook": ".node-screen[data-act=\"1\"|\"2\"] from run.act; node screens in v6 lack act information. CSS defaults to act1 and includes act2 treatment ready for merge.",
+    "nodeTypeHooks": "existing .shop-screen / :has([data-action^=\"rest:\"]) / :has([data-action^=\"event:\"])",
+    "combat": "existing .act1/.act2 + .elite-battle/.boss-battle",
+    "map": "existing .act1/.act2"
+  },
+  "notes": "Original architectural silhouettes, separate far/mid/foreground, source-linked warm pools, quiet negative space; no portrait, grade, FX timing or JS change.",
+  "totalAssetBytes": 30340
+}

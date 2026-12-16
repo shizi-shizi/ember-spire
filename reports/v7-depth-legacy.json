@@ -1,0 +1,497 @@
+{
+  "kind": "real-checkpoint-save-migration",
+  "viewport": {
+    "width": 844,
+    "height": 390
+  },
+  "sources": [
+    {
+      "version": 1,
+      "source": "versions/v1.html",
+      "product": "1.0",
+      "seed": 770001,
+      "mapRows": 7,
+      "burnedUid": "c6"
+    },
+    {
+      "version": 2,
+      "source": "versions/v2.html",
+      "product": "2.0.0",
+      "seed": 770002,
+      "mapRows": 12,
+      "burnedUid": "c3"
+    },
+    {
+      "version": 3,
+      "source": "versions/v3.html",
+      "product": "2.2.0",
+      "seed": 770003,
+      "mapRows": 12,
+      "burnedUid": "c2"
+    },
+    {
+      "version": 4,
+      "source": "versions/v4.html",
+      "product": "4.0.0",
+      "seed": 770004,
+      "mapRows": 12,
+      "burnedUid": "c1"
+    },
+    {
+      "version": 5,
+      "source": "versions/v5.html",
+      "product": "5.0.0",
+      "seed": 770005,
+      "mapRows": 12,
+      "burnedUid": "c1"
+    },
+    {
+      "version": 6,
+      "source": "versions/v6.html",
+      "product": "6.0.0",
+      "seed": 770006,
+      "mapRows": 12,
+      "burnedUid": "c10"
+    }
+  ],
+  "targets": [
+    {
+      "target": "index.html",
+      "protocol": "file:",
+      "migration": [
+        {
+          "source": "versions/v1.html",
+          "product": "1.0",
+          "phase": "map",
+          "seed": 770001,
+          "rngPreserved": true,
+          "schema": 2,
+          "missingV7FieldsDefaulted": true,
+          "continuation": {
+            "pass": true,
+            "phase": "battle"
+          }
+        },
+        {
+          "source": "versions/v1.html",
+          "product": "1.0",
+          "phase": "battle",
+          "seed": 770001,
+          "rngPreserved": true,
+          "schema": 2,
+          "missingV7FieldsDefaulted": true,
+          "noRetrospectiveRecovery": true,
+          "continuation": {
+            "pass": true,
+            "newBurnRecoverable": true,
+            "oldExhaustRetained": true,
+            "legacyEmpowerResolved": true,
+            "phase": "battle"
+          }
+        },
+        {
+          "source": "versions/v2.html",
+          "product": "2.0.0",
+          "phase": "map",
+          "seed": 770002,
+          "rngPreserved": true,
+          "schema": 2,
+          "missingV7FieldsDefaulted": true,
+          "continuation": {
+            "pass": true,
+            "phase": "battle"
+          }
+        },
+        {
+          "source": "versions/v2.html",
+          "product": "2.0.0",
+          "phase": "battle",
+          "seed": 770002,
+          "rngPreserved": true,
+          "schema": 2,
+          "missingV7FieldsDefaulted": true,
+          "noRetrospectiveRecovery": true,
+          "continuation": {
+            "pass": true,
+            "newBurnRecoverable": true,
+            "oldExhaustRetained": true,
+            "legacyEmpowerResolved": true,
+            "phase": "battle"
+          }
+        },
+        {
+          "source": "versions/v3.html",
+          "product": "2.2.0",
+          "phase": "map",
+          "seed": 770003,
+          "rngPreserved": true,
+          "schema": 2,
+          "missingV7FieldsDefaulted": true,
+          "continuation": {
+            "pass": true,
+            "phase": "battle"
+          }
+        },
+        {
+          "source": "versions/v3.html",
+          "product": "2.2.0",
+          "phase": "battle",
+          "seed": 770003,
+          "rngPreserved": true,
+          "schema": 2,
+          "missingV7FieldsDefaulted": true,
+          "noRetrospectiveRecovery": true,
+          "continuation": {
+            "pass": true,
+            "newBurnRecoverable": true,
+            "oldExhaustRetained": true,
+            "legacyEmpowerResolved": true,
+            "phase": "battle"
+          }
+        },
+        {
+          "source": "versions/v4.html",
+          "product": "4.0.0",
+          "phase": "map",
+          "seed": 770004,
+          "rngPreserved": true,
+          "schema": 2,
+          "missingV7FieldsDefaulted": true,
+          "continuation": {
+            "pass": true,
+            "phase": "battle"
+          }
+        },
+        {
+          "source": "versions/v4.html",
+          "product": "4.0.0",
+          "phase": "battle",
+          "seed": 770004,
+          "rngPreserved": true,
+          "schema": 2,
+          "missingV7FieldsDefaulted": true,
+          "noRetrospectiveRecovery": true,
+          "continuation": {
+            "pass": true,
+            "newBurnRecoverable": true,
+            "oldExhaustRetained": true,
+            "legacyEmpowerResolved": true,
+            "phase": "battle"
+          }
+        },
+        {
+          "source": "versions/v5.html",
+          "product": "5.0.0",
+          "phase": "map",
+          "seed": 770005,
+          "rngPreserved": true,
+          "schema": 2,
+          "missingV7FieldsDefaulted": true,
+          "continuation": {
+            "pass": true,
+            "phase": "battle"
+          }
+        },
+        {
+          "source": "versions/v5.html",
+          "product": "5.0.0",
+          "phase": "battle",
+          "seed": 770005,
+          "rngPreserved": true,
+          "schema": 2,
+          "missingV7FieldsDefaulted": true,
+          "noRetrospectiveRecovery": true,
+          "continuation": {
+            "pass": true,
+            "newBurnRecoverable": true,
+            "oldExhaustRetained": true,
+            "legacyEmpowerResolved": true,
+            "phase": "battle"
+          }
+        },
+        {
+          "source": "versions/v6.html",
+          "product": "6.0.0",
+          "phase": "map",
+          "seed": 770006,
+          "rngPreserved": true,
+          "schema": 2,
+          "missingV7FieldsDefaulted": true,
+          "continuation": {
+            "pass": true,
+            "phase": "battle"
+          }
+        },
+        {
+          "source": "versions/v6.html",
+          "product": "6.0.0",
+          "phase": "battle",
+          "seed": 770006,
+          "rngPreserved": true,
+          "schema": 2,
+          "missingV7FieldsDefaulted": true,
+          "noRetrospectiveRecovery": true,
+          "continuation": {
+            "pass": true,
+            "newBurnRecoverable": true,
+            "oldExhaustRetained": true,
+            "legacyEmpowerResolved": true,
+            "phase": "battle"
+          }
+        }
+      ],
+      "corrupt": [
+        {
+          "name": "invalid-json",
+          "pass": true
+        },
+        {
+          "name": "null",
+          "pass": true
+        },
+        {
+          "name": "array",
+          "pass": true
+        },
+        {
+          "name": "partial",
+          "pass": true
+        },
+        {
+          "name": "invalid-old-enemies",
+          "pass": true
+        },
+        {
+          "name": "missing-old-hand",
+          "pass": true
+        },
+        {
+          "name": "unknown-old-card",
+          "pass": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "target": "dist/ember-spire-single.html",
+      "protocol": "file:",
+      "migration": [
+        {
+          "source": "versions/v1.html",
+          "product": "1.0",
+          "phase": "map",
+          "seed": 770001,
+          "rngPreserved": true,
+          "schema": 2,
+          "missingV7FieldsDefaulted": true,
+          "continuation": {
+            "pass": true,
+            "phase": "battle"
+          }
+        },
+        {
+          "source": "versions/v1.html",
+          "product": "1.0",
+          "phase": "battle",
+          "seed": 770001,
+          "rngPreserved": true,
+          "schema": 2,
+          "missingV7FieldsDefaulted": true,
+          "noRetrospectiveRecovery": true,
+          "continuation": {
+            "pass": true,
+            "newBurnRecoverable": true,
+            "oldExhaustRetained": true,
+            "legacyEmpowerResolved": true,
+            "phase": "battle"
+          }
+        },
+        {
+          "source": "versions/v2.html",
+          "product": "2.0.0",
+          "phase": "map",
+          "seed": 770002,
+          "rngPreserved": true,
+          "schema": 2,
+          "missingV7FieldsDefaulted": true,
+          "continuation": {
+            "pass": true,
+            "phase": "battle"
+          }
+        },
+        {
+          "source": "versions/v2.html",
+          "product": "2.0.0",
+          "phase": "battle",
+          "seed": 770002,
+          "rngPreserved": true,
+          "schema": 2,
+          "missingV7FieldsDefaulted": true,
+          "noRetrospectiveRecovery": true,
+          "continuation": {
+            "pass": true,
+            "newBurnRecoverable": true,
+            "oldExhaustRetained": true,
+            "legacyEmpowerResolved": true,
+            "phase": "battle"
+          }
+        },
+        {
+          "source": "versions/v3.html",
+          "product": "2.2.0",
+          "phase": "map",
+          "seed": 770003,
+          "rngPreserved": true,
+          "schema": 2,
+          "missingV7FieldsDefaulted": true,
+          "continuation": {
+            "pass": true,
+            "phase": "battle"
+          }
+        },
+        {
+          "source": "versions/v3.html",
+          "product": "2.2.0",
+          "phase": "battle",
+          "seed": 770003,
+          "rngPreserved": true,
+          "schema": 2,
+          "missingV7FieldsDefaulted": true,
+          "noRetrospectiveRecovery": true,
+          "continuation": {
+            "pass": true,
+            "newBurnRecoverable": true,
+            "oldExhaustRetained": true,
+            "legacyEmpowerResolved": true,
+            "phase": "battle"
+          }
+        },
+        {
+          "source": "versions/v4.html",
+          "product": "4.0.0",
+          "phase": "map",
+          "seed": 770004,
+          "rngPreserved": true,
+          "schema": 2,
+          "missingV7FieldsDefaulted": true,
+          "continuation": {
+            "pass": true,
+            "phase": "battle"
+          }
+        },
+        {
+          "source": "versions/v4.html",
+          "product": "4.0.0",
+          "phase": "battle",
+          "seed": 770004,
+          "rngPreserved": true,
+          "schema": 2,
+          "missingV7FieldsDefaulted": true,
+          "noRetrospectiveRecovery": true,
+          "continuation": {
+            "pass": true,
+            "newBurnRecoverable": true,
+            "oldExhaustRetained": true,
+            "legacyEmpowerResolved": true,
+            "phase": "battle"
+          }
+        },
+        {
+          "source": "versions/v5.html",
+          "product": "5.0.0",
+          "phase": "map",
+          "seed": 770005,
+          "rngPreserved": true,
+          "schema": 2,
+          "missingV7FieldsDefaulted": true,
+          "continuation": {
+            "pass": true,
+            "phase": "battle"
+          }
+        },
+        {
+          "source": "versions/v5.html",
+          "product": "5.0.0",
+          "phase": "battle",
+          "seed": 770005,
+          "rngPreserved": true,
+          "schema": 2,
+          "missingV7FieldsDefaulted": true,
+          "noRetrospectiveRecovery": true,
+          "continuation": {
+            "pass": true,
+            "newBurnRecoverable": true,
+            "oldExhaustRetained": true,
+            "legacyEmpowerResolved": true,
+            "phase": "battle"
+          }
+        },
+        {
+          "source": "versions/v6.html",
+          "product": "6.0.0",
+          "phase": "map",
+          "seed": 770006,
+          "rngPreserved": true,
+          "schema": 2,
+          "missingV7FieldsDefaulted": true,
+          "continuation": {
+            "pass": true,
+            "phase": "battle"
+          }
+        },
+        {
+          "source": "versions/v6.html",
+          "product": "6.0.0",
+          "phase": "battle",
+          "seed": 770006,
+          "rngPreserved": true,
+          "schema": 2,
+          "missingV7FieldsDefaulted": true,
+          "noRetrospectiveRecovery": true,
+          "continuation": {
+            "pass": true,
+            "newBurnRecoverable": true,
+            "oldExhaustRetained": true,
+            "legacyEmpowerResolved": true,
+            "phase": "battle"
+          }
+        }
+      ],
+      "corrupt": [
+        {
+          "name": "invalid-json",
+          "pass": true
+        },
+        {
+          "name": "null",
+          "pass": true
+        },
+        {
+          "name": "array",
+          "pass": true
+        },
+        {
+          "name": "partial",
+          "pass": true
+        },
+        {
+          "name": "invalid-old-enemies",
+          "pass": true
+        },
+        {
+          "name": "missing-old-hand",
+          "pass": true
+        },
+        {
+          "name": "unknown-old-card",
+          "pass": true
+        }
+      ],
+      "pass": true
+    }
+  ],
+  "errors": [],
+  "external": [],
+  "failed": [],
+  "pass": true
+}

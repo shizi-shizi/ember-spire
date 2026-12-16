@@ -1,0 +1,3050 @@
+{
+  "phase": "before",
+  "entry": "versions/v6.html",
+  "entrySha256": "c32e833619ac40cd5aa9ae7f97cadaedd4fb1f9d999564e8b3013bcbac4a97e6",
+  "fixture": {
+    "seed": "v7-art-compare",
+    "hand": [
+      "cut",
+      "needle",
+      "thorns",
+      "meteor",
+      "quietferry"
+    ],
+    "reducedMotion": true
+  },
+  "screenshots": [
+    "shots/v7-art/before/menu-844x390.png",
+    "shots/v7-art/before/achievements-844x390.png",
+    "shots/v7-art/before/history-844x390.png",
+    "shots/v7-art/before/select-844x390.png",
+    "shots/v7-art/before/select-lamplighter-844x390.png",
+    "shots/v7-art/before/map-844x390.png",
+    "shots/v7-art/before/battle-844x390.png",
+    "shots/v7-art/before/elite-844x390.png",
+    "shots/v7-art/before/boss-844x390.png",
+    "shots/v7-art/before/shop-844x390.png",
+    "shots/v7-art/before/event-844x390.png",
+    "shots/v7-art/before/rest-844x390.png",
+    "shots/v7-art/before/map-act2-844x390.png",
+    "shots/v7-art/before/battle-act2-844x390.png",
+    "shots/v7-art/before/elite-act2-844x390.png",
+    "shots/v7-art/before/boss-act2-844x390.png",
+    "shots/v7-art/before/shop-act2-844x390.png",
+    "shots/v7-art/before/event-act2-844x390.png",
+    "shots/v7-art/before/rest-act2-844x390.png",
+    "shots/v7-art/before/codex-844x390.png",
+    "shots/v7-art/before/menu-667x375.png",
+    "shots/v7-art/before/achievements-667x375.png",
+    "shots/v7-art/before/history-667x375.png",
+    "shots/v7-art/before/select-667x375.png",
+    "shots/v7-art/before/select-lamplighter-667x375.png",
+    "shots/v7-art/before/map-667x375.png",
+    "shots/v7-art/before/battle-667x375.png",
+    "shots/v7-art/before/elite-667x375.png",
+    "shots/v7-art/before/boss-667x375.png",
+    "shots/v7-art/before/shop-667x375.png",
+    "shots/v7-art/before/event-667x375.png",
+    "shots/v7-art/before/rest-667x375.png",
+    "shots/v7-art/before/map-act2-667x375.png",
+    "shots/v7-art/before/battle-act2-667x375.png",
+    "shots/v7-art/before/elite-act2-667x375.png",
+    "shots/v7-art/before/boss-act2-667x375.png",
+    "shots/v7-art/before/shop-act2-667x375.png",
+    "shots/v7-art/before/event-act2-667x375.png",
+    "shots/v7-art/before/rest-act2-667x375.png",
+    "shots/v7-art/before/codex-667x375.png"
+  ],
+  "geometry": [
+    {
+      "name": "menu",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "width": 844,
+      "height": 390,
+      "docWidth": 844,
+      "images": [
+        {
+          "ok": true
+        }
+      ],
+      "cards": [],
+      "actions": [],
+      "intents": [],
+      "portraits": []
+    },
+    {
+      "name": "achievements",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "width": 844,
+      "height": 390,
+      "docWidth": 844,
+      "images": [],
+      "cards": [],
+      "actions": [],
+      "intents": [],
+      "portraits": []
+    },
+    {
+      "name": "history",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "width": 844,
+      "height": 390,
+      "docWidth": 844,
+      "images": [],
+      "cards": [],
+      "actions": [],
+      "intents": [],
+      "portraits": []
+    },
+    {
+      "name": "select",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "width": 844,
+      "height": 390,
+      "docWidth": 844,
+      "images": [
+        {
+          "ok": true
+        }
+      ],
+      "cards": [],
+      "actions": [],
+      "intents": [],
+      "portraits": []
+    },
+    {
+      "name": "select-lamplighter",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "width": 844,
+      "height": 390,
+      "docWidth": 844,
+      "images": [
+        {
+          "ok": true
+        }
+      ],
+      "cards": [],
+      "actions": [],
+      "intents": [],
+      "portraits": []
+    },
+    {
+      "name": "map",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "width": 844,
+      "height": 390,
+      "docWidth": 844,
+      "images": [],
+      "cards": [],
+      "actions": [],
+      "intents": [],
+      "portraits": []
+    },
+    {
+      "name": "battle",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "width": 844,
+      "height": 390,
+      "docWidth": 844,
+      "images": [
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        }
+      ],
+      "cards": [
+        {
+          "id": "c11",
+          "x": 135,
+          "y": 264,
+          "right": 231,
+          "bottom": 380,
+          "width": 96,
+          "height": 116,
+          "inside": true
+        },
+        {
+          "id": "c12",
+          "x": 238,
+          "y": 264,
+          "right": 334,
+          "bottom": 380,
+          "width": 96,
+          "height": 116,
+          "inside": true
+        },
+        {
+          "id": "c13",
+          "x": 341,
+          "y": 264,
+          "right": 437,
+          "bottom": 380,
+          "width": 96,
+          "height": 116,
+          "inside": true
+        },
+        {
+          "id": "c14",
+          "x": 444,
+          "y": 264,
+          "right": 540,
+          "bottom": 380,
+          "width": 96,
+          "height": 116,
+          "inside": true
+        },
+        {
+          "id": "c15",
+          "x": 547,
+          "y": 264,
+          "right": 643,
+          "bottom": 380,
+          "width": 96,
+          "height": 116,
+          "inside": true
+        }
+      ],
+      "actions": [
+        {
+          "x": 722,
+          "y": 268,
+          "right": 834,
+          "bottom": 294,
+          "width": 112,
+          "height": 26
+        },
+        {
+          "x": 722,
+          "y": 297,
+          "right": 834,
+          "bottom": 323,
+          "width": 112,
+          "height": 26
+        },
+        {
+          "x": 722,
+          "y": 326,
+          "right": 776.5,
+          "bottom": 352,
+          "width": 54.5,
+          "height": 26
+        },
+        {
+          "x": 779.5,
+          "y": 326,
+          "right": 834,
+          "bottom": 352,
+          "width": 54.5,
+          "height": 26
+        },
+        {
+          "x": 722,
+          "y": 355,
+          "right": 834,
+          "bottom": 381,
+          "width": 112,
+          "height": 26
+        }
+      ],
+      "intents": [
+        {
+          "x": 420.984375,
+          "y": 56.203125,
+          "right": 468.953125,
+          "bottom": 73.203125,
+          "width": 47.96875,
+          "height": 17
+        },
+        {
+          "x": 595.984375,
+          "y": 56.203125,
+          "right": 643.953125,
+          "bottom": 73.203125,
+          "width": 47.96875,
+          "height": 17
+        }
+      ],
+      "portraits": [
+        {
+          "x": 149.015625,
+          "y": 72.203125,
+          "right": 294.015625,
+          "bottom": 197,
+          "width": 145,
+          "height": 124.796875
+        },
+        {
+          "x": 369.96875,
+          "y": 72.203125,
+          "right": 519.96875,
+          "bottom": 197,
+          "width": 150,
+          "height": 124.796875
+        },
+        {
+          "x": 544.96875,
+          "y": 72.203125,
+          "right": 694.96875,
+          "bottom": 197,
+          "width": 150,
+          "height": 124.796875
+        }
+      ]
+    },
+    {
+      "name": "elite",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "width": 844,
+      "height": 390,
+      "docWidth": 844,
+      "images": [
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        }
+      ],
+      "cards": [
+        {
+          "id": "c11",
+          "x": 135,
+          "y": 264,
+          "right": 231,
+          "bottom": 380,
+          "width": 96,
+          "height": 116,
+          "inside": true
+        },
+        {
+          "id": "c12",
+          "x": 238,
+          "y": 264,
+          "right": 334,
+          "bottom": 380,
+          "width": 96,
+          "height": 116,
+          "inside": true
+        },
+        {
+          "id": "c13",
+          "x": 341,
+          "y": 264,
+          "right": 437,
+          "bottom": 380,
+          "width": 96,
+          "height": 116,
+          "inside": true
+        },
+        {
+          "id": "c14",
+          "x": 444,
+          "y": 264,
+          "right": 540,
+          "bottom": 380,
+          "width": 96,
+          "height": 116,
+          "inside": true
+        },
+        {
+          "id": "c15",
+          "x": 547,
+          "y": 264,
+          "right": 643,
+          "bottom": 380,
+          "width": 96,
+          "height": 116,
+          "inside": true
+        }
+      ],
+      "actions": [
+        {
+          "x": 722,
+          "y": 268,
+          "right": 834,
+          "bottom": 294,
+          "width": 112,
+          "height": 26
+        },
+        {
+          "x": 722,
+          "y": 297,
+          "right": 834,
+          "bottom": 323,
+          "width": 112,
+          "height": 26
+        },
+        {
+          "x": 722,
+          "y": 326,
+          "right": 776.5,
+          "bottom": 352,
+          "width": 54.5,
+          "height": 26
+        },
+        {
+          "x": 779.5,
+          "y": 326,
+          "right": 834,
+          "bottom": 352,
+          "width": 54.5,
+          "height": 26
+        },
+        {
+          "x": 722,
+          "y": 355,
+          "right": 834,
+          "bottom": 381,
+          "width": 112,
+          "height": 26
+        }
+      ],
+      "intents": [
+        {
+          "x": 420.984375,
+          "y": 56.203125,
+          "right": 468.953125,
+          "bottom": 73.203125,
+          "width": 47.96875,
+          "height": 17
+        },
+        {
+          "x": 595.984375,
+          "y": 56.203125,
+          "right": 643.953125,
+          "bottom": 73.203125,
+          "width": 47.96875,
+          "height": 17
+        }
+      ],
+      "portraits": [
+        {
+          "x": 149.015625,
+          "y": 72.203125,
+          "right": 294.015625,
+          "bottom": 197,
+          "width": 145,
+          "height": 124.796875
+        },
+        {
+          "x": 369.96875,
+          "y": 72.203125,
+          "right": 519.96875,
+          "bottom": 197,
+          "width": 150,
+          "height": 124.796875
+        },
+        {
+          "x": 544.96875,
+          "y": 72.203125,
+          "right": 694.96875,
+          "bottom": 197,
+          "width": 150,
+          "height": 124.796875
+        }
+      ]
+    },
+    {
+      "name": "boss",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "width": 844,
+      "height": 390,
+      "docWidth": 844,
+      "images": [
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        }
+      ],
+      "cards": [
+        {
+          "id": "c11",
+          "x": 135,
+          "y": 264,
+          "right": 231,
+          "bottom": 380,
+          "width": 96,
+          "height": 116,
+          "inside": true
+        },
+        {
+          "id": "c12",
+          "x": 238,
+          "y": 264,
+          "right": 334,
+          "bottom": 380,
+          "width": 96,
+          "height": 116,
+          "inside": true
+        },
+        {
+          "id": "c13",
+          "x": 341,
+          "y": 264,
+          "right": 437,
+          "bottom": 380,
+          "width": 96,
+          "height": 116,
+          "inside": true
+        },
+        {
+          "id": "c14",
+          "x": 444,
+          "y": 264,
+          "right": 540,
+          "bottom": 380,
+          "width": 96,
+          "height": 116,
+          "inside": true
+        },
+        {
+          "id": "c15",
+          "x": 547,
+          "y": 264,
+          "right": 643,
+          "bottom": 380,
+          "width": 96,
+          "height": 116,
+          "inside": true
+        }
+      ],
+      "actions": [
+        {
+          "x": 722,
+          "y": 268,
+          "right": 834,
+          "bottom": 294,
+          "width": 112,
+          "height": 26
+        },
+        {
+          "x": 722,
+          "y": 297,
+          "right": 834,
+          "bottom": 323,
+          "width": 112,
+          "height": 26
+        },
+        {
+          "x": 722,
+          "y": 326,
+          "right": 776.5,
+          "bottom": 352,
+          "width": 54.5,
+          "height": 26
+        },
+        {
+          "x": 779.5,
+          "y": 326,
+          "right": 834,
+          "bottom": 352,
+          "width": 54.5,
+          "height": 26
+        },
+        {
+          "x": 722,
+          "y": 355,
+          "right": 834,
+          "bottom": 381,
+          "width": 112,
+          "height": 26
+        }
+      ],
+      "intents": [
+        {
+          "x": 506.1953125,
+          "y": 56.203125,
+          "right": 558.7421875,
+          "bottom": 73.203125,
+          "width": 52.546875,
+          "height": 17
+        }
+      ],
+      "portraits": [
+        {
+          "x": 236.515625,
+          "y": 72.203125,
+          "right": 381.515625,
+          "bottom": 197,
+          "width": 145,
+          "height": 124.796875
+        },
+        {
+          "x": 457.46875,
+          "y": 72.203125,
+          "right": 607.46875,
+          "bottom": 197,
+          "width": 150,
+          "height": 124.796875
+        }
+      ]
+    },
+    {
+      "name": "shop",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "width": 844,
+      "height": 390,
+      "docWidth": 844,
+      "images": [
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        }
+      ],
+      "cards": [],
+      "actions": [],
+      "intents": [],
+      "portraits": []
+    },
+    {
+      "name": "event",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "width": 844,
+      "height": 390,
+      "docWidth": 844,
+      "images": [
+        {
+          "ok": true
+        }
+      ],
+      "cards": [],
+      "actions": [],
+      "intents": [],
+      "portraits": []
+    },
+    {
+      "name": "rest",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "width": 844,
+      "height": 390,
+      "docWidth": 844,
+      "images": [
+        {
+          "ok": true
+        }
+      ],
+      "cards": [],
+      "actions": [],
+      "intents": [],
+      "portraits": []
+    },
+    {
+      "name": "map-act2",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "width": 844,
+      "height": 390,
+      "docWidth": 844,
+      "images": [],
+      "cards": [],
+      "actions": [],
+      "intents": [],
+      "portraits": []
+    },
+    {
+      "name": "battle-act2",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "width": 844,
+      "height": 390,
+      "docWidth": 844,
+      "images": [
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        }
+      ],
+      "cards": [
+        {
+          "id": "c11",
+          "x": 135,
+          "y": 264,
+          "right": 231,
+          "bottom": 380,
+          "width": 96,
+          "height": 116,
+          "inside": true
+        },
+        {
+          "id": "c12",
+          "x": 238,
+          "y": 264,
+          "right": 334,
+          "bottom": 380,
+          "width": 96,
+          "height": 116,
+          "inside": true
+        },
+        {
+          "id": "c13",
+          "x": 341,
+          "y": 264,
+          "right": 437,
+          "bottom": 380,
+          "width": 96,
+          "height": 116,
+          "inside": true
+        },
+        {
+          "id": "c14",
+          "x": 444,
+          "y": 264,
+          "right": 540,
+          "bottom": 380,
+          "width": 96,
+          "height": 116,
+          "inside": true
+        },
+        {
+          "id": "c15",
+          "x": 547,
+          "y": 264,
+          "right": 643,
+          "bottom": 380,
+          "width": 96,
+          "height": 116,
+          "inside": true
+        }
+      ],
+      "actions": [
+        {
+          "x": 722,
+          "y": 268,
+          "right": 834,
+          "bottom": 294,
+          "width": 112,
+          "height": 26
+        },
+        {
+          "x": 722,
+          "y": 297,
+          "right": 834,
+          "bottom": 323,
+          "width": 112,
+          "height": 26
+        },
+        {
+          "x": 722,
+          "y": 326,
+          "right": 776.5,
+          "bottom": 352,
+          "width": 54.5,
+          "height": 26
+        },
+        {
+          "x": 779.5,
+          "y": 326,
+          "right": 834,
+          "bottom": 352,
+          "width": 54.5,
+          "height": 26
+        },
+        {
+          "x": 722,
+          "y": 355,
+          "right": 834,
+          "bottom": 381,
+          "width": 112,
+          "height": 26
+        }
+      ],
+      "intents": [
+        {
+          "x": 420.984375,
+          "y": 56.203125,
+          "right": 468.953125,
+          "bottom": 73.203125,
+          "width": 47.96875,
+          "height": 17
+        },
+        {
+          "x": 589.328125,
+          "y": 56.203125,
+          "right": 650.609375,
+          "bottom": 73.203125,
+          "width": 61.28125,
+          "height": 17
+        }
+      ],
+      "portraits": [
+        {
+          "x": 149.015625,
+          "y": 72.203125,
+          "right": 294.015625,
+          "bottom": 197,
+          "width": 145,
+          "height": 124.796875
+        },
+        {
+          "x": 369.96875,
+          "y": 72.203125,
+          "right": 519.96875,
+          "bottom": 197,
+          "width": 150,
+          "height": 124.796875
+        },
+        {
+          "x": 544.96875,
+          "y": 72.203125,
+          "right": 694.96875,
+          "bottom": 197,
+          "width": 150,
+          "height": 124.796875
+        }
+      ]
+    },
+    {
+      "name": "elite-act2",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "width": 844,
+      "height": 390,
+      "docWidth": 844,
+      "images": [
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        }
+      ],
+      "cards": [
+        {
+          "id": "c11",
+          "x": 135,
+          "y": 264,
+          "right": 231,
+          "bottom": 380,
+          "width": 96,
+          "height": 116,
+          "inside": true
+        },
+        {
+          "id": "c12",
+          "x": 238,
+          "y": 264,
+          "right": 334,
+          "bottom": 380,
+          "width": 96,
+          "height": 116,
+          "inside": true
+        },
+        {
+          "id": "c13",
+          "x": 341,
+          "y": 264,
+          "right": 437,
+          "bottom": 380,
+          "width": 96,
+          "height": 116,
+          "inside": true
+        },
+        {
+          "id": "c14",
+          "x": 444,
+          "y": 264,
+          "right": 540,
+          "bottom": 380,
+          "width": 96,
+          "height": 116,
+          "inside": true
+        },
+        {
+          "id": "c15",
+          "x": 547,
+          "y": 264,
+          "right": 643,
+          "bottom": 380,
+          "width": 96,
+          "height": 116,
+          "inside": true
+        }
+      ],
+      "actions": [
+        {
+          "x": 722,
+          "y": 268,
+          "right": 834,
+          "bottom": 294,
+          "width": 112,
+          "height": 26
+        },
+        {
+          "x": 722,
+          "y": 297,
+          "right": 834,
+          "bottom": 323,
+          "width": 112,
+          "height": 26
+        },
+        {
+          "x": 722,
+          "y": 326,
+          "right": 776.5,
+          "bottom": 352,
+          "width": 54.5,
+          "height": 26
+        },
+        {
+          "x": 779.5,
+          "y": 326,
+          "right": 834,
+          "bottom": 352,
+          "width": 54.5,
+          "height": 26
+        },
+        {
+          "x": 722,
+          "y": 355,
+          "right": 834,
+          "bottom": 381,
+          "width": 112,
+          "height": 26
+        }
+      ],
+      "intents": [
+        {
+          "x": 420.984375,
+          "y": 56.203125,
+          "right": 468.953125,
+          "bottom": 73.203125,
+          "width": 47.96875,
+          "height": 17
+        },
+        {
+          "x": 589.328125,
+          "y": 56.203125,
+          "right": 650.609375,
+          "bottom": 73.203125,
+          "width": 61.28125,
+          "height": 17
+        }
+      ],
+      "portraits": [
+        {
+          "x": 149.015625,
+          "y": 72.203125,
+          "right": 294.015625,
+          "bottom": 197,
+          "width": 145,
+          "height": 124.796875
+        },
+        {
+          "x": 369.96875,
+          "y": 72.203125,
+          "right": 519.96875,
+          "bottom": 197,
+          "width": 150,
+          "height": 124.796875
+        },
+        {
+          "x": 544.96875,
+          "y": 72.203125,
+          "right": 694.96875,
+          "bottom": 197,
+          "width": 150,
+          "height": 124.796875
+        }
+      ]
+    },
+    {
+      "name": "boss-act2",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "width": 844,
+      "height": 390,
+      "docWidth": 844,
+      "images": [
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        }
+      ],
+      "cards": [
+        {
+          "id": "c11",
+          "x": 135,
+          "y": 264,
+          "right": 231,
+          "bottom": 380,
+          "width": 96,
+          "height": 116,
+          "inside": true
+        },
+        {
+          "id": "c12",
+          "x": 238,
+          "y": 264,
+          "right": 334,
+          "bottom": 380,
+          "width": 96,
+          "height": 116,
+          "inside": true
+        },
+        {
+          "id": "c13",
+          "x": 341,
+          "y": 264,
+          "right": 437,
+          "bottom": 380,
+          "width": 96,
+          "height": 116,
+          "inside": true
+        },
+        {
+          "id": "c14",
+          "x": 444,
+          "y": 264,
+          "right": 540,
+          "bottom": 380,
+          "width": 96,
+          "height": 116,
+          "inside": true
+        },
+        {
+          "id": "c15",
+          "x": 547,
+          "y": 264,
+          "right": 643,
+          "bottom": 380,
+          "width": 96,
+          "height": 116,
+          "inside": true
+        }
+      ],
+      "actions": [
+        {
+          "x": 722,
+          "y": 268,
+          "right": 834,
+          "bottom": 294,
+          "width": 112,
+          "height": 26
+        },
+        {
+          "x": 722,
+          "y": 297,
+          "right": 834,
+          "bottom": 323,
+          "width": 112,
+          "height": 26
+        },
+        {
+          "x": 722,
+          "y": 326,
+          "right": 776.5,
+          "bottom": 352,
+          "width": 54.5,
+          "height": 26
+        },
+        {
+          "x": 779.5,
+          "y": 326,
+          "right": 834,
+          "bottom": 352,
+          "width": 54.5,
+          "height": 26
+        },
+        {
+          "x": 722,
+          "y": 355,
+          "right": 834,
+          "bottom": 381,
+          "width": 112,
+          "height": 26
+        }
+      ],
+      "intents": [
+        {
+          "x": 492.484375,
+          "y": 56.203125,
+          "right": 572.453125,
+          "bottom": 73.203125,
+          "width": 79.96875,
+          "height": 17
+        }
+      ],
+      "portraits": [
+        {
+          "x": 236.515625,
+          "y": 72.203125,
+          "right": 381.515625,
+          "bottom": 197,
+          "width": 145,
+          "height": 124.796875
+        },
+        {
+          "x": 457.46875,
+          "y": 72.203125,
+          "right": 607.46875,
+          "bottom": 197,
+          "width": 150,
+          "height": 124.796875
+        }
+      ]
+    },
+    {
+      "name": "shop-act2",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "width": 844,
+      "height": 390,
+      "docWidth": 844,
+      "images": [
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        }
+      ],
+      "cards": [],
+      "actions": [],
+      "intents": [],
+      "portraits": []
+    },
+    {
+      "name": "event-act2",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "width": 844,
+      "height": 390,
+      "docWidth": 844,
+      "images": [
+        {
+          "ok": true
+        }
+      ],
+      "cards": [],
+      "actions": [],
+      "intents": [],
+      "portraits": []
+    },
+    {
+      "name": "rest-act2",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "width": 844,
+      "height": 390,
+      "docWidth": 844,
+      "images": [
+        {
+          "ok": true
+        }
+      ],
+      "cards": [],
+      "actions": [],
+      "intents": [],
+      "portraits": []
+    },
+    {
+      "name": "codex",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "width": 844,
+      "height": 390,
+      "docWidth": 844,
+      "images": [
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        }
+      ],
+      "cards": [
+        {
+          "id": "c11",
+          "x": 135,
+          "y": 264,
+          "right": 231,
+          "bottom": 380,
+          "width": 96,
+          "height": 116,
+          "inside": true
+        },
+        {
+          "id": "c12",
+          "x": 238,
+          "y": 264,
+          "right": 334,
+          "bottom": 380,
+          "width": 96,
+          "height": 116,
+          "inside": true
+        },
+        {
+          "id": "c13",
+          "x": 341,
+          "y": 264,
+          "right": 437,
+          "bottom": 380,
+          "width": 96,
+          "height": 116,
+          "inside": true
+        },
+        {
+          "id": "c14",
+          "x": 444,
+          "y": 264,
+          "right": 540,
+          "bottom": 380,
+          "width": 96,
+          "height": 116,
+          "inside": true
+        },
+        {
+          "id": "c15",
+          "x": 547,
+          "y": 264,
+          "right": 643,
+          "bottom": 380,
+          "width": 96,
+          "height": 116,
+          "inside": true
+        }
+      ],
+      "actions": [
+        {
+          "x": 722,
+          "y": 268,
+          "right": 834,
+          "bottom": 294,
+          "width": 112,
+          "height": 26
+        },
+        {
+          "x": 722,
+          "y": 297,
+          "right": 834,
+          "bottom": 323,
+          "width": 112,
+          "height": 26
+        },
+        {
+          "x": 722,
+          "y": 326,
+          "right": 776.5,
+          "bottom": 352,
+          "width": 54.5,
+          "height": 26
+        },
+        {
+          "x": 779.5,
+          "y": 326,
+          "right": 834,
+          "bottom": 352,
+          "width": 54.5,
+          "height": 26
+        },
+        {
+          "x": 722,
+          "y": 355,
+          "right": 834,
+          "bottom": 381,
+          "width": 112,
+          "height": 26
+        }
+      ],
+      "intents": [
+        {
+          "x": 420.984375,
+          "y": 56.203125,
+          "right": 468.953125,
+          "bottom": 73.203125,
+          "width": 47.96875,
+          "height": 17
+        },
+        {
+          "x": 595.984375,
+          "y": 56.203125,
+          "right": 643.953125,
+          "bottom": 73.203125,
+          "width": 47.96875,
+          "height": 17
+        }
+      ],
+      "portraits": [
+        {
+          "x": 149.015625,
+          "y": 72.203125,
+          "right": 294.015625,
+          "bottom": 197,
+          "width": 145,
+          "height": 124.796875
+        },
+        {
+          "x": 369.96875,
+          "y": 72.203125,
+          "right": 519.96875,
+          "bottom": 197,
+          "width": 150,
+          "height": 124.796875
+        },
+        {
+          "x": 544.96875,
+          "y": 72.203125,
+          "right": 694.96875,
+          "bottom": 197,
+          "width": 150,
+          "height": 124.796875
+        }
+      ]
+    },
+    {
+      "name": "menu",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "width": 667,
+      "height": 375,
+      "docWidth": 667,
+      "images": [
+        {
+          "ok": true
+        }
+      ],
+      "cards": [],
+      "actions": [],
+      "intents": [],
+      "portraits": []
+    },
+    {
+      "name": "achievements",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "width": 667,
+      "height": 375,
+      "docWidth": 667,
+      "images": [],
+      "cards": [],
+      "actions": [],
+      "intents": [],
+      "portraits": []
+    },
+    {
+      "name": "history",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "width": 667,
+      "height": 375,
+      "docWidth": 667,
+      "images": [],
+      "cards": [],
+      "actions": [],
+      "intents": [],
+      "portraits": []
+    },
+    {
+      "name": "select",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "width": 667,
+      "height": 375,
+      "docWidth": 667,
+      "images": [
+        {
+          "ok": true
+        }
+      ],
+      "cards": [],
+      "actions": [],
+      "intents": [],
+      "portraits": []
+    },
+    {
+      "name": "select-lamplighter",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "width": 667,
+      "height": 375,
+      "docWidth": 667,
+      "images": [
+        {
+          "ok": true
+        }
+      ],
+      "cards": [],
+      "actions": [],
+      "intents": [],
+      "portraits": []
+    },
+    {
+      "name": "map",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "width": 667,
+      "height": 375,
+      "docWidth": 667,
+      "images": [],
+      "cards": [],
+      "actions": [],
+      "intents": [],
+      "portraits": []
+    },
+    {
+      "name": "battle",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "width": 667,
+      "height": 375,
+      "docWidth": 667,
+      "images": [
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        }
+      ],
+      "cards": [
+        {
+          "id": "c11",
+          "x": 54,
+          "y": 249,
+          "right": 137,
+          "bottom": 365,
+          "width": 83,
+          "height": 116,
+          "inside": true
+        },
+        {
+          "id": "c12",
+          "x": 144,
+          "y": 249,
+          "right": 227,
+          "bottom": 365,
+          "width": 83,
+          "height": 116,
+          "inside": true
+        },
+        {
+          "id": "c13",
+          "x": 234,
+          "y": 249,
+          "right": 317,
+          "bottom": 365,
+          "width": 83,
+          "height": 116,
+          "inside": true
+        },
+        {
+          "id": "c14",
+          "x": 324,
+          "y": 249,
+          "right": 407,
+          "bottom": 365,
+          "width": 83,
+          "height": 116,
+          "inside": true
+        },
+        {
+          "id": "c15",
+          "x": 414,
+          "y": 249,
+          "right": 497,
+          "bottom": 365,
+          "width": 83,
+          "height": 116,
+          "inside": true
+        }
+      ],
+      "actions": [
+        {
+          "x": 565,
+          "y": 251.203125,
+          "right": 660,
+          "bottom": 277.203125,
+          "width": 95,
+          "height": 26
+        },
+        {
+          "x": 565,
+          "y": 280.203125,
+          "right": 660,
+          "bottom": 306.203125,
+          "width": 95,
+          "height": 26
+        },
+        {
+          "x": 565,
+          "y": 309.203125,
+          "right": 611,
+          "bottom": 338.796875,
+          "width": 46,
+          "height": 29.59375
+        },
+        {
+          "x": 614,
+          "y": 309.203125,
+          "right": 660,
+          "bottom": 338.796875,
+          "width": 46,
+          "height": 29.59375
+        },
+        {
+          "x": 565,
+          "y": 341.796875,
+          "right": 660,
+          "bottom": 367.796875,
+          "width": 95,
+          "height": 26
+        }
+      ],
+      "intents": [
+        {
+          "x": 324.859375,
+          "y": 46,
+          "right": 372.828125,
+          "bottom": 63,
+          "width": 47.96875,
+          "height": 17
+        },
+        {
+          "x": 472.859375,
+          "y": 46,
+          "right": 520.828125,
+          "bottom": 63,
+          "width": 47.96875,
+          "height": 17
+        }
+      ],
+      "portraits": [
+        {
+          "x": 101.15625,
+          "y": 62,
+          "right": 233.15625,
+          "bottom": 182,
+          "width": 132,
+          "height": 120
+        },
+        {
+          "x": 279.84375,
+          "y": 62,
+          "right": 417.84375,
+          "bottom": 182,
+          "width": 138,
+          "height": 120
+        },
+        {
+          "x": 427.84375,
+          "y": 62,
+          "right": 565.84375,
+          "bottom": 182,
+          "width": 138,
+          "height": 120
+        }
+      ]
+    },
+    {
+      "name": "elite",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "width": 667,
+      "height": 375,
+      "docWidth": 667,
+      "images": [
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        }
+      ],
+      "cards": [
+        {
+          "id": "c11",
+          "x": 54,
+          "y": 249,
+          "right": 137,
+          "bottom": 365,
+          "width": 83,
+          "height": 116,
+          "inside": true
+        },
+        {
+          "id": "c12",
+          "x": 144,
+          "y": 249,
+          "right": 227,
+          "bottom": 365,
+          "width": 83,
+          "height": 116,
+          "inside": true
+        },
+        {
+          "id": "c13",
+          "x": 234,
+          "y": 249,
+          "right": 317,
+          "bottom": 365,
+          "width": 83,
+          "height": 116,
+          "inside": true
+        },
+        {
+          "id": "c14",
+          "x": 324,
+          "y": 249,
+          "right": 407,
+          "bottom": 365,
+          "width": 83,
+          "height": 116,
+          "inside": true
+        },
+        {
+          "id": "c15",
+          "x": 414,
+          "y": 249,
+          "right": 497,
+          "bottom": 365,
+          "width": 83,
+          "height": 116,
+          "inside": true
+        }
+      ],
+      "actions": [
+        {
+          "x": 565,
+          "y": 251.203125,
+          "right": 660,
+          "bottom": 277.203125,
+          "width": 95,
+          "height": 26
+        },
+        {
+          "x": 565,
+          "y": 280.203125,
+          "right": 660,
+          "bottom": 306.203125,
+          "width": 95,
+          "height": 26
+        },
+        {
+          "x": 565,
+          "y": 309.203125,
+          "right": 611,
+          "bottom": 338.796875,
+          "width": 46,
+          "height": 29.59375
+        },
+        {
+          "x": 614,
+          "y": 309.203125,
+          "right": 660,
+          "bottom": 338.796875,
+          "width": 46,
+          "height": 29.59375
+        },
+        {
+          "x": 565,
+          "y": 341.796875,
+          "right": 660,
+          "bottom": 367.796875,
+          "width": 95,
+          "height": 26
+        }
+      ],
+      "intents": [
+        {
+          "x": 324.859375,
+          "y": 46,
+          "right": 372.828125,
+          "bottom": 63,
+          "width": 47.96875,
+          "height": 17
+        },
+        {
+          "x": 472.859375,
+          "y": 46,
+          "right": 520.828125,
+          "bottom": 63,
+          "width": 47.96875,
+          "height": 17
+        }
+      ],
+      "portraits": [
+        {
+          "x": 101.15625,
+          "y": 62,
+          "right": 233.15625,
+          "bottom": 182,
+          "width": 132,
+          "height": 120
+        },
+        {
+          "x": 279.84375,
+          "y": 62,
+          "right": 417.84375,
+          "bottom": 182,
+          "width": 138,
+          "height": 120
+        },
+        {
+          "x": 427.84375,
+          "y": 62,
+          "right": 565.84375,
+          "bottom": 182,
+          "width": 138,
+          "height": 120
+        }
+      ]
+    },
+    {
+      "name": "boss",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "width": 667,
+      "height": 375,
+      "docWidth": 667,
+      "images": [
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        }
+      ],
+      "cards": [
+        {
+          "id": "c11",
+          "x": 54,
+          "y": 249,
+          "right": 137,
+          "bottom": 365,
+          "width": 83,
+          "height": 116,
+          "inside": true
+        },
+        {
+          "id": "c12",
+          "x": 144,
+          "y": 249,
+          "right": 227,
+          "bottom": 365,
+          "width": 83,
+          "height": 116,
+          "inside": true
+        },
+        {
+          "id": "c13",
+          "x": 234,
+          "y": 249,
+          "right": 317,
+          "bottom": 365,
+          "width": 83,
+          "height": 116,
+          "inside": true
+        },
+        {
+          "id": "c14",
+          "x": 324,
+          "y": 249,
+          "right": 407,
+          "bottom": 365,
+          "width": 83,
+          "height": 116,
+          "inside": true
+        },
+        {
+          "id": "c15",
+          "x": 414,
+          "y": 249,
+          "right": 497,
+          "bottom": 365,
+          "width": 83,
+          "height": 116,
+          "inside": true
+        }
+      ],
+      "actions": [
+        {
+          "x": 565,
+          "y": 251.203125,
+          "right": 660,
+          "bottom": 277.203125,
+          "width": 95,
+          "height": 26
+        },
+        {
+          "x": 565,
+          "y": 280.203125,
+          "right": 660,
+          "bottom": 306.203125,
+          "width": 95,
+          "height": 26
+        },
+        {
+          "x": 565,
+          "y": 309.203125,
+          "right": 611,
+          "bottom": 338.796875,
+          "width": 46,
+          "height": 29.59375
+        },
+        {
+          "x": 614,
+          "y": 309.203125,
+          "right": 660,
+          "bottom": 338.796875,
+          "width": 46,
+          "height": 29.59375
+        },
+        {
+          "x": 565,
+          "y": 341.796875,
+          "right": 660,
+          "bottom": 367.796875,
+          "width": 95,
+          "height": 26
+        }
+      ],
+      "intents": [
+        {
+          "x": 396.5703125,
+          "y": 46,
+          "right": 449.1171875,
+          "bottom": 63,
+          "width": 52.546875,
+          "height": 17
+        }
+      ],
+      "portraits": [
+        {
+          "x": 175.15625,
+          "y": 62,
+          "right": 307.15625,
+          "bottom": 182,
+          "width": 132,
+          "height": 120
+        },
+        {
+          "x": 353.84375,
+          "y": 62,
+          "right": 491.84375,
+          "bottom": 182,
+          "width": 138,
+          "height": 120
+        }
+      ]
+    },
+    {
+      "name": "shop",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "width": 667,
+      "height": 375,
+      "docWidth": 667,
+      "images": [
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        }
+      ],
+      "cards": [],
+      "actions": [],
+      "intents": [],
+      "portraits": []
+    },
+    {
+      "name": "event",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "width": 667,
+      "height": 375,
+      "docWidth": 667,
+      "images": [
+        {
+          "ok": true
+        }
+      ],
+      "cards": [],
+      "actions": [],
+      "intents": [],
+      "portraits": []
+    },
+    {
+      "name": "rest",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "width": 667,
+      "height": 375,
+      "docWidth": 667,
+      "images": [
+        {
+          "ok": true
+        }
+      ],
+      "cards": [],
+      "actions": [],
+      "intents": [],
+      "portraits": []
+    },
+    {
+      "name": "map-act2",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "width": 667,
+      "height": 375,
+      "docWidth": 667,
+      "images": [],
+      "cards": [],
+      "actions": [],
+      "intents": [],
+      "portraits": []
+    },
+    {
+      "name": "battle-act2",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "width": 667,
+      "height": 375,
+      "docWidth": 667,
+      "images": [
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        }
+      ],
+      "cards": [
+        {
+          "id": "c11",
+          "x": 54,
+          "y": 249,
+          "right": 137,
+          "bottom": 365,
+          "width": 83,
+          "height": 116,
+          "inside": true
+        },
+        {
+          "id": "c12",
+          "x": 144,
+          "y": 249,
+          "right": 227,
+          "bottom": 365,
+          "width": 83,
+          "height": 116,
+          "inside": true
+        },
+        {
+          "id": "c13",
+          "x": 234,
+          "y": 249,
+          "right": 317,
+          "bottom": 365,
+          "width": 83,
+          "height": 116,
+          "inside": true
+        },
+        {
+          "id": "c14",
+          "x": 324,
+          "y": 249,
+          "right": 407,
+          "bottom": 365,
+          "width": 83,
+          "height": 116,
+          "inside": true
+        },
+        {
+          "id": "c15",
+          "x": 414,
+          "y": 249,
+          "right": 497,
+          "bottom": 365,
+          "width": 83,
+          "height": 116,
+          "inside": true
+        }
+      ],
+      "actions": [
+        {
+          "x": 565,
+          "y": 251.203125,
+          "right": 660,
+          "bottom": 277.203125,
+          "width": 95,
+          "height": 26
+        },
+        {
+          "x": 565,
+          "y": 280.203125,
+          "right": 660,
+          "bottom": 306.203125,
+          "width": 95,
+          "height": 26
+        },
+        {
+          "x": 565,
+          "y": 309.203125,
+          "right": 611,
+          "bottom": 338.796875,
+          "width": 46,
+          "height": 29.59375
+        },
+        {
+          "x": 614,
+          "y": 309.203125,
+          "right": 660,
+          "bottom": 338.796875,
+          "width": 46,
+          "height": 29.59375
+        },
+        {
+          "x": 565,
+          "y": 341.796875,
+          "right": 660,
+          "bottom": 367.796875,
+          "width": 95,
+          "height": 26
+        }
+      ],
+      "intents": [
+        {
+          "x": 324.859375,
+          "y": 46,
+          "right": 372.828125,
+          "bottom": 63,
+          "width": 47.96875,
+          "height": 17
+        },
+        {
+          "x": 466.203125,
+          "y": 46,
+          "right": 527.484375,
+          "bottom": 63,
+          "width": 61.28125,
+          "height": 17
+        }
+      ],
+      "portraits": [
+        {
+          "x": 101.15625,
+          "y": 62,
+          "right": 233.15625,
+          "bottom": 182,
+          "width": 132,
+          "height": 120
+        },
+        {
+          "x": 279.84375,
+          "y": 62,
+          "right": 417.84375,
+          "bottom": 182,
+          "width": 138,
+          "height": 120
+        },
+        {
+          "x": 427.84375,
+          "y": 62,
+          "right": 565.84375,
+          "bottom": 182,
+          "width": 138,
+          "height": 120
+        }
+      ]
+    },
+    {
+      "name": "elite-act2",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "width": 667,
+      "height": 375,
+      "docWidth": 667,
+      "images": [
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        }
+      ],
+      "cards": [
+        {
+          "id": "c11",
+          "x": 54,
+          "y": 249,
+          "right": 137,
+          "bottom": 365,
+          "width": 83,
+          "height": 116,
+          "inside": true
+        },
+        {
+          "id": "c12",
+          "x": 144,
+          "y": 249,
+          "right": 227,
+          "bottom": 365,
+          "width": 83,
+          "height": 116,
+          "inside": true
+        },
+        {
+          "id": "c13",
+          "x": 234,
+          "y": 249,
+          "right": 317,
+          "bottom": 365,
+          "width": 83,
+          "height": 116,
+          "inside": true
+        },
+        {
+          "id": "c14",
+          "x": 324,
+          "y": 249,
+          "right": 407,
+          "bottom": 365,
+          "width": 83,
+          "height": 116,
+          "inside": true
+        },
+        {
+          "id": "c15",
+          "x": 414,
+          "y": 249,
+          "right": 497,
+          "bottom": 365,
+          "width": 83,
+          "height": 116,
+          "inside": true
+        }
+      ],
+      "actions": [
+        {
+          "x": 565,
+          "y": 251.203125,
+          "right": 660,
+          "bottom": 277.203125,
+          "width": 95,
+          "height": 26
+        },
+        {
+          "x": 565,
+          "y": 280.203125,
+          "right": 660,
+          "bottom": 306.203125,
+          "width": 95,
+          "height": 26
+        },
+        {
+          "x": 565,
+          "y": 309.203125,
+          "right": 611,
+          "bottom": 338.796875,
+          "width": 46,
+          "height": 29.59375
+        },
+        {
+          "x": 614,
+          "y": 309.203125,
+          "right": 660,
+          "bottom": 338.796875,
+          "width": 46,
+          "height": 29.59375
+        },
+        {
+          "x": 565,
+          "y": 341.796875,
+          "right": 660,
+          "bottom": 367.796875,
+          "width": 95,
+          "height": 26
+        }
+      ],
+      "intents": [
+        {
+          "x": 324.859375,
+          "y": 46,
+          "right": 372.828125,
+          "bottom": 63,
+          "width": 47.96875,
+          "height": 17
+        },
+        {
+          "x": 466.203125,
+          "y": 46,
+          "right": 527.484375,
+          "bottom": 63,
+          "width": 61.28125,
+          "height": 17
+        }
+      ],
+      "portraits": [
+        {
+          "x": 101.15625,
+          "y": 62,
+          "right": 233.15625,
+          "bottom": 182,
+          "width": 132,
+          "height": 120
+        },
+        {
+          "x": 279.84375,
+          "y": 62,
+          "right": 417.84375,
+          "bottom": 182,
+          "width": 138,
+          "height": 120
+        },
+        {
+          "x": 427.84375,
+          "y": 62,
+          "right": 565.84375,
+          "bottom": 182,
+          "width": 138,
+          "height": 120
+        }
+      ]
+    },
+    {
+      "name": "boss-act2",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "width": 667,
+      "height": 375,
+      "docWidth": 667,
+      "images": [
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        }
+      ],
+      "cards": [
+        {
+          "id": "c11",
+          "x": 54,
+          "y": 249,
+          "right": 137,
+          "bottom": 365,
+          "width": 83,
+          "height": 116,
+          "inside": true
+        },
+        {
+          "id": "c12",
+          "x": 144,
+          "y": 249,
+          "right": 227,
+          "bottom": 365,
+          "width": 83,
+          "height": 116,
+          "inside": true
+        },
+        {
+          "id": "c13",
+          "x": 234,
+          "y": 249,
+          "right": 317,
+          "bottom": 365,
+          "width": 83,
+          "height": 116,
+          "inside": true
+        },
+        {
+          "id": "c14",
+          "x": 324,
+          "y": 249,
+          "right": 407,
+          "bottom": 365,
+          "width": 83,
+          "height": 116,
+          "inside": true
+        },
+        {
+          "id": "c15",
+          "x": 414,
+          "y": 249,
+          "right": 497,
+          "bottom": 365,
+          "width": 83,
+          "height": 116,
+          "inside": true
+        }
+      ],
+      "actions": [
+        {
+          "x": 565,
+          "y": 251.203125,
+          "right": 660,
+          "bottom": 277.203125,
+          "width": 95,
+          "height": 26
+        },
+        {
+          "x": 565,
+          "y": 280.203125,
+          "right": 660,
+          "bottom": 306.203125,
+          "width": 95,
+          "height": 26
+        },
+        {
+          "x": 565,
+          "y": 309.203125,
+          "right": 611,
+          "bottom": 338.796875,
+          "width": 46,
+          "height": 29.59375
+        },
+        {
+          "x": 614,
+          "y": 309.203125,
+          "right": 660,
+          "bottom": 338.796875,
+          "width": 46,
+          "height": 29.59375
+        },
+        {
+          "x": 565,
+          "y": 341.796875,
+          "right": 660,
+          "bottom": 367.796875,
+          "width": 95,
+          "height": 26
+        }
+      ],
+      "intents": [
+        {
+          "x": 382.859375,
+          "y": 46,
+          "right": 462.828125,
+          "bottom": 63,
+          "width": 79.96875,
+          "height": 17
+        }
+      ],
+      "portraits": [
+        {
+          "x": 175.15625,
+          "y": 62,
+          "right": 307.15625,
+          "bottom": 182,
+          "width": 132,
+          "height": 120
+        },
+        {
+          "x": 353.84375,
+          "y": 62,
+          "right": 491.84375,
+          "bottom": 182,
+          "width": 138,
+          "height": 120
+        }
+      ]
+    },
+    {
+      "name": "shop-act2",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "width": 667,
+      "height": 375,
+      "docWidth": 667,
+      "images": [
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        }
+      ],
+      "cards": [],
+      "actions": [],
+      "intents": [],
+      "portraits": []
+    },
+    {
+      "name": "event-act2",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "width": 667,
+      "height": 375,
+      "docWidth": 667,
+      "images": [
+        {
+          "ok": true
+        }
+      ],
+      "cards": [],
+      "actions": [],
+      "intents": [],
+      "portraits": []
+    },
+    {
+      "name": "rest-act2",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "width": 667,
+      "height": 375,
+      "docWidth": 667,
+      "images": [
+        {
+          "ok": true
+        }
+      ],
+      "cards": [],
+      "actions": [],
+      "intents": [],
+      "portraits": []
+    },
+    {
+      "name": "codex",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "width": 667,
+      "height": 375,
+      "docWidth": 667,
+      "images": [
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        },
+        {
+          "ok": true
+        }
+      ],
+      "cards": [
+        {
+          "id": "c11",
+          "x": 54,
+          "y": 249,
+          "right": 137,
+          "bottom": 365,
+          "width": 83,
+          "height": 116,
+          "inside": true
+        },
+        {
+          "id": "c12",
+          "x": 144,
+          "y": 249,
+          "right": 227,
+          "bottom": 365,
+          "width": 83,
+          "height": 116,
+          "inside": true
+        },
+        {
+          "id": "c13",
+          "x": 234,
+          "y": 249,
+          "right": 317,
+          "bottom": 365,
+          "width": 83,
+          "height": 116,
+          "inside": true
+        },
+        {
+          "id": "c14",
+          "x": 324,
+          "y": 249,
+          "right": 407,
+          "bottom": 365,
+          "width": 83,
+          "height": 116,
+          "inside": true
+        },
+        {
+          "id": "c15",
+          "x": 414,
+          "y": 249,
+          "right": 497,
+          "bottom": 365,
+          "width": 83,
+          "height": 116,
+          "inside": true
+        }
+      ],
+      "actions": [
+        {
+          "x": 565,
+          "y": 251.203125,
+          "right": 660,
+          "bottom": 277.203125,
+          "width": 95,
+          "height": 26
+        },
+        {
+          "x": 565,
+          "y": 280.203125,
+          "right": 660,
+          "bottom": 306.203125,
+          "width": 95,
+          "height": 26
+        },
+        {
+          "x": 565,
+          "y": 309.203125,
+          "right": 611,
+          "bottom": 338.796875,
+          "width": 46,
+          "height": 29.59375
+        },
+        {
+          "x": 614,
+          "y": 309.203125,
+          "right": 660,
+          "bottom": 338.796875,
+          "width": 46,
+          "height": 29.59375
+        },
+        {
+          "x": 565,
+          "y": 341.796875,
+          "right": 660,
+          "bottom": 367.796875,
+          "width": 95,
+          "height": 26
+        }
+      ],
+      "intents": [
+        {
+          "x": 324.859375,
+          "y": 46,
+          "right": 372.828125,
+          "bottom": 63,
+          "width": 47.96875,
+          "height": 17
+        },
+        {
+          "x": 472.859375,
+          "y": 46,
+          "right": 520.828125,
+          "bottom": 63,
+          "width": 47.96875,
+          "height": 17
+        }
+      ],
+      "portraits": [
+        {
+          "x": 101.15625,
+          "y": 62,
+          "right": 233.15625,
+          "bottom": 182,
+          "width": 132,
+          "height": 120
+        },
+        {
+          "x": 279.84375,
+          "y": 62,
+          "right": 417.84375,
+          "bottom": 182,
+          "width": 138,
+          "height": 120
+        },
+        {
+          "x": 427.84375,
+          "y": 62,
+          "right": 565.84375,
+          "bottom": 182,
+          "width": 138,
+          "height": 120
+        }
+      ]
+    }
+  ],
+  "cardMappings": [],
+  "errors": [],
+  "externalRequests": [],
+  "failedResources": [],
+  "ignoredInternalBlobAborts": [],
+  "pass": true
+}

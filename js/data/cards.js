@@ -79,7 +79,10 @@
  E.cardKeywords={
   innate:{name:'先天',one:'战斗开始时保证进入起手手牌。',detail:'先天牌会优先替换普通起手牌；它仍按正常费用打出，也可被燃掉。'},
   retainCard:{name:'留手',one:'回合结束时若仍在手牌，保留到下回合。',detail:'留手牌会优先加入下回合的五张起手抽牌，不额外增加手牌上限；打出或燃掉后不再保留。'},
-  burnHand:{name:'焚尽',one:'打出时燃掉其余手牌，逐张触发燃牌收益。',detail:'先逐张燃掉其余手牌，再结算本牌。燃牌会获得余烬，并触发角色天赋、遗物及燃牌能力；已燃掉的牌本场不会再抽到。'},
+  burnHand:{name:'焚尽',one:'本牌结算后燃掉其余手牌，逐张触发燃牌收益。',detail:'先结算本牌，再逐张燃掉其余手牌。燃牌会获得余烬，并触发角色天赋、遗物及燃牌能力；燃牌可通过回燃或回收效果救回，能力牌正常打出后的移除不属于燃牌。'},
+  recoverBurn:{name:'回收',one:'将最近燃掉的牌放回弃牌堆。',detail:'从最近燃掉的牌开始，将指定数量放回弃牌堆；之后可正常洗回抽牌堆。仅限本场真正燃掉的牌，不能回收正常打出后移除的能力牌。回收数量不会被烈燃加倍。'},
+  burnChain:{name:'连燃',one:'本回合燃掉至少2张牌后，触发额外收益。',detail:'每回合重新计数。燃掉第二张牌前，应权衡将来还能否抽到关键牌；回收不会减少本回合燃牌计数。连燃的余烬收益不会被烈燃加倍。'},
+  empowerDraw:{name:'烬读',one:'以烈燃或回燃打出时，额外抽牌。',detail:'只有花费2余烬烬化本牌时才触发；烈燃与回燃都可以触发。抽牌数量不会被烈燃加倍，回燃本身的抽1张牌仍单独结算。'},
   colorless:{name:'无色牌',one:'不属于焚忆、幽毒或铁誓专属构筑。',detail:'无色牌可以进入任一牌组，仍能从流派牌面与既有机制中受益。'}
  };
  const v5=(id,name,cost,type,arch,rarity,effects,meta)=>add(id,name,cost,type,arch,rarity,effects,Object.assign({v5Card:true,rewardWeight:1.3},meta||{}));
@@ -125,6 +128,15 @@
  neutral('cloudstep','拨云',1,'技能','普通',[f('cleanse',1,1),f('block',5,2)],{tags:['无色','净化','格挡']});
  neutral('nightnotes','守夜笔记',1,'技能','普通',[f('draw',1,1),f('block',2,2)],{retainCard:true,tags:['无色','抽牌','留手']});
  neutral('lastembers','万火皆烬',1,'技能','稀有',[f('ember',1,1),f('block',3,2)],{burnHand:true,tags:['无色','焚尽','燃牌','余烬'],rewardWeight:1.35});
+
+ // v7 深度：用回收与连燃补齐燃牌后的续航抉择，不提高角色基础数值。
+ const v7=(id,name,cost,type,arch,rarity,effects,meta)=>add(id,name,cost,type,arch,rarity,effects,Object.assign({v7Card:true,rewardWeight:1.4},meta||{}));
+ v7('cinderrelay','连薪斩',1,'攻击','ember','普通',[f('damagePerBurn',3,1),f('burn',2,1)],{tags:['燃牌','连燃','灼烧'],art:'ember-lantern'});
+ v7('emberstitch','缝火刃',1,'攻击','ember','普通',[f('damage',5,3),f('recoverBurn',1,0)],{tags:['回收','燃牌','攻击'],art:'ember-seal'});
+ v7('oathsalvage','拾誓成甲',1,'技能','guard','普通',[f('block',5,3),f('recoverBurn',1,0)],{tags:['回收','燃牌','格挡'],art:'guard-knot'});
+ v7('ashcadence','灰垒鸣节',1,'技能','guard','稀有',[f('blockPerBurn',1,.5),f('chainEmber',1,1)],{tags:['燃牌','连燃','余烬','格挡'],art:'guard-mirror'});
+ v7('smokeseed','烟中留种',1,'技能','poison','普通',[f('poison',3,2),f('chainEmber',1,1)],{tags:['中毒','连燃','余烬'],art:'poison-lotus'});
+ v7('charredmap','焦痕路引',1,'技能','guard','普通',[f('block',3,2),f('empowerDraw',1,1)],{neutral:true,faction:'colorless',archetypeTag:'无色',displayArch:'colorless',tags:['无色','烬读','抽牌'],art:'guard-knot'});
  const effectTags={ember:'余烬',damageEmber:'余烬',emberturn:'余烬',burn:'灼烧',burnstrike:'燃牌',afterglow:'燃牌',blockPerBurn:'燃牌',poison:'中毒',poisonDouble:'中毒',venom:'中毒',toxicstrike:'中毒',damagePoison:'中毒',blockPerPoison:'中毒',block:'格挡',retain:'保留格挡',retaliate:'反伤',thorns:'反伤',dex:'敏捷',draw:'抽牌',drawturn:'抽牌',vulnerable:'易伤'};
  Object.values(E.cards).forEach(c=>{
   c.archetypeTag=c.archetypeTag||(c.arch==='ember'?'焚忆':c.arch==='poison'?'幽毒':'铁誓');

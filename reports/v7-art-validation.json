@@ -1,0 +1,836 @@
+{
+  "pass": true,
+  "protectedFiles": [
+    {
+      "path": "build.py",
+      "unchanged": true
+    },
+    {
+      "path": "index.html",
+      "unchanged": true
+    },
+    {
+      "path": "STATUS.md",
+      "unchanged": true
+    },
+    {
+      "path": "INTERFACES.md",
+      "unchanged": true
+    },
+    {
+      "path": "js/ai.js",
+      "unchanged": true
+    },
+    {
+      "path": "js/audio.js",
+      "unchanged": true
+    },
+    {
+      "path": "js/autotest.js",
+      "unchanged": true
+    },
+    {
+      "path": "js/cards.js",
+      "unchanged": true
+    },
+    {
+      "path": "js/combat.js",
+      "unchanged": true
+    },
+    {
+      "path": "js/core.js",
+      "unchanged": true
+    },
+    {
+      "path": "js/enemies.js",
+      "unchanged": true
+    },
+    {
+      "path": "js/events.js",
+      "unchanged": true
+    },
+    {
+      "path": "js/fx.js",
+      "unchanged": true
+    },
+    {
+      "path": "js/map.js",
+      "unchanged": true
+    },
+    {
+      "path": "js/relics.js",
+      "unchanged": true
+    },
+    {
+      "path": "js/storage.js",
+      "unchanged": true
+    },
+    {
+      "path": "js/ui.js",
+      "unchanged": true
+    },
+    {
+      "path": "js/data/cards.js",
+      "unchanged": true
+    },
+    {
+      "path": "js/data/characters.js",
+      "unchanged": true
+    },
+    {
+      "path": "js/data/enemies.js",
+      "unchanged": true
+    },
+    {
+      "path": "js/data/events.js",
+      "unchanged": true
+    },
+    {
+      "path": "js/data/relics.js",
+      "unchanged": true
+    },
+    {
+      "path": "tests/assets.test.cjs",
+      "unchanged": true
+    },
+    {
+      "path": "tests/audio-measure.cjs",
+      "unchanged": true
+    },
+    {
+      "path": "tests/browser.cjs",
+      "unchanged": true
+    },
+    {
+      "path": "tests/engine.test.cjs",
+      "unchanged": true
+    },
+    {
+      "path": "tests/harness.cjs",
+      "unchanged": true
+    },
+    {
+      "path": "tests/rapid-touch.cjs",
+      "unchanged": true
+    },
+    {
+      "path": "tests/robustness.cjs",
+      "unchanged": true
+    },
+    {
+      "path": "tests/round3-screenshots.cjs",
+      "unchanged": true
+    },
+    {
+      "path": "tests/simulate-v5.cjs",
+      "unchanged": true
+    },
+    {
+      "path": "tests/simulate.cjs",
+      "unchanged": true
+    },
+    {
+      "path": "tests/v4-acceptance.cjs",
+      "unchanged": true
+    },
+    {
+      "path": "tests/v5-acceptance.cjs",
+      "unchanged": true
+    },
+    {
+      "path": "tests/v5-integration.cjs",
+      "unchanged": true
+    },
+    {
+      "path": "tests/v5-performance.cjs",
+      "unchanged": true
+    },
+    {
+      "path": "tests/v6-acceptance.cjs",
+      "unchanged": true
+    },
+    {
+      "path": "tests/v6-performance.cjs",
+      "unchanged": true
+    },
+    {
+      "path": "versions/v1.html",
+      "unchanged": true
+    },
+    {
+      "path": "versions/v2.1.html",
+      "unchanged": true
+    },
+    {
+      "path": "versions/v2.html",
+      "unchanged": true
+    },
+    {
+      "path": "versions/v3.html",
+      "unchanged": true
+    },
+    {
+      "path": "versions/v4.html",
+      "unchanged": true
+    },
+    {
+      "path": "versions/v5.html",
+      "unchanged": true
+    },
+    {
+      "path": "versions/v6.html",
+      "unchanged": true
+    },
+    {
+      "path": "dist/ember-spire-single.html",
+      "unchanged": true
+    }
+  ],
+  "gameplayAndSavesUnchanged": true,
+  "manifest": {
+    "count": 215,
+    "hashesPass": 215,
+    "svg": 182,
+    "webp": 33
+  },
+  "added": [
+    {
+      "path": "assets/cards/v7/acidrain.svg",
+      "bytes": 4452
+    },
+    {
+      "path": "assets/cards/v7/alloyguard.svg",
+      "bytes": 3294
+    },
+    {
+      "path": "assets/cards/v7/ashguard.svg",
+      "bytes": 3083
+    },
+    {
+      "path": "assets/cards/v7/ashledger.svg",
+      "bytes": 3307
+    },
+    {
+      "path": "assets/cards/v7/ashstorm.svg",
+      "bytes": 4061
+    },
+    {
+      "path": "assets/cards/v7/ashwall.svg",
+      "bytes": 2945
+    },
+    {
+      "path": "assets/cards/v7/bastion.svg",
+      "bytes": 3290
+    },
+    {
+      "path": "assets/cards/v7/bell.svg",
+      "bytes": 3370
+    },
+    {
+      "path": "assets/cards/v7/blazeblade.svg",
+      "bytes": 3122
+    },
+    {
+      "path": "assets/cards/v7/bloom.svg",
+      "bytes": 3505
+    },
+    {
+      "path": "assets/cards/v7/bloomguard.svg",
+      "bytes": 3321
+    },
+    {
+      "path": "assets/cards/v7/borrowedember.svg",
+      "bytes": 2994
+    },
+    {
+      "path": "assets/cards/v7/bulwarkmemory.svg",
+      "bytes": 3021
+    },
+    {
+      "path": "assets/cards/v7/burnfolio.svg",
+      "bytes": 3720
+    },
+    {
+      "path": "assets/cards/v7/burnthread.svg",
+      "bytes": 2979
+    },
+    {
+      "path": "assets/cards/v7/chain.svg",
+      "bytes": 3343
+    },
+    {
+      "path": "assets/cards/v7/cinder.svg",
+      "bytes": 4058
+    },
+    {
+      "path": "assets/cards/v7/cinderline.svg",
+      "bytes": 3138
+    },
+    {
+      "path": "assets/cards/v7/cleave.svg",
+      "bytes": 3713
+    },
+    {
+      "path": "assets/cards/v7/cloudstep.svg",
+      "bytes": 3050
+    },
+    {
+      "path": "assets/cards/v7/coil.svg",
+      "bytes": 2965
+    },
+    {
+      "path": "assets/cards/v7/counter.svg",
+      "bytes": 3425
+    },
+    {
+      "path": "assets/cards/v7/cut.svg",
+      "bytes": 3025
+    },
+    {
+      "path": "assets/cards/v7/debris.svg",
+      "bytes": 3102
+    },
+    {
+      "path": "assets/cards/v7/decay.svg",
+      "bytes": 3402
+    },
+    {
+      "path": "assets/cards/v7/dew.svg",
+      "bytes": 3092
+    },
+    {
+      "path": "assets/cards/v7/discipline.svg",
+      "bytes": 3140
+    },
+    {
+      "path": "assets/cards/v7/dusk.svg",
+      "bytes": 3070
+    },
+    {
+      "path": "assets/cards/v7/earthquake.svg",
+      "bytes": 3377
+    },
+    {
+      "path": "assets/cards/v7/echo.svg",
+      "bytes": 3632
+    },
+    {
+      "path": "assets/cards/v7/eclipsestrike.svg",
+      "bytes": 3102
+    },
+    {
+      "path": "assets/cards/v7/emberledger.svg",
+      "bytes": 4461
+    },
+    {
+      "path": "assets/cards/v7/fang.svg",
+      "bytes": 3147
+    },
+    {
+      "path": "assets/cards/v7/fieldburn.svg",
+      "bytes": 4136
+    },
+    {
+      "path": "assets/cards/v7/fireheart.svg",
+      "bytes": 3547
+    },
+    {
+      "path": "assets/cards/v7/firestep.svg",
+      "bytes": 2890
+    },
+    {
+      "path": "assets/cards/v7/firstspark.svg",
+      "bytes": 2947
+    },
+    {
+      "path": "assets/cards/v7/flamewheel.svg",
+      "bytes": 3959
+    },
+    {
+      "path": "assets/cards/v7/focus.svg",
+      "bytes": 3124
+    },
+    {
+      "path": "assets/cards/v7/fortify.svg",
+      "bytes": 3043
+    },
+    {
+      "path": "assets/cards/v7/ghostwalk.svg",
+      "bytes": 3033
+    },
+    {
+      "path": "assets/cards/v7/greenwall.svg",
+      "bytes": 3876
+    },
+    {
+      "path": "assets/cards/v7/guard.svg",
+      "bytes": 3211
+    },
+    {
+      "path": "assets/cards/v7/herb.svg",
+      "bytes": 3516
+    },
+    {
+      "path": "assets/cards/v7/hive.svg",
+      "bytes": 3387
+    },
+    {
+      "path": "assets/cards/v7/incense.svg",
+      "bytes": 3512
+    },
+    {
+      "path": "assets/cards/v7/inferno.svg",
+      "bytes": 3514
+    },
+    {
+      "path": "assets/cards/v7/ironchain.svg",
+      "bytes": 4139
+    },
+    {
+      "path": "assets/cards/v7/ironclock.svg",
+      "bytes": 3892
+    },
+    {
+      "path": "assets/cards/v7/ironstart.svg",
+      "bytes": 3170
+    },
+    {
+      "path": "assets/cards/v7/ironwind.svg",
+      "bytes": 3219
+    },
+    {
+      "path": "assets/cards/v7/kindle.svg",
+      "bytes": 3287
+    },
+    {
+      "path": "assets/cards/v7/kindlingdraw.svg",
+      "bytes": 3418
+    },
+    {
+      "path": "assets/cards/v7/lantern.svg",
+      "bytes": 3310
+    },
+    {
+      "path": "assets/cards/v7/lastembers.svg",
+      "bytes": 3486
+    },
+    {
+      "path": "assets/cards/v7/lotus.svg",
+      "bytes": 3684
+    },
+    {
+      "path": "assets/cards/v7/meteor.svg",
+      "bytes": 3189
+    },
+    {
+      "path": "assets/cards/v7/mire.svg",
+      "bytes": 3213
+    },
+    {
+      "path": "assets/cards/v7/mirror.svg",
+      "bytes": 3554
+    },
+    {
+      "path": "assets/cards/v7/mist.svg",
+      "bytes": 2954
+    },
+    {
+      "path": "assets/cards/v7/molt.svg",
+      "bytes": 3232
+    },
+    {
+      "path": "assets/cards/v7/moss.svg",
+      "bytes": 3907
+    },
+    {
+      "path": "assets/cards/v7/needle.svg",
+      "bytes": 3048
+    },
+    {
+      "path": "assets/cards/v7/needlerain.svg",
+      "bytes": 4006
+    },
+    {
+      "path": "assets/cards/v7/needlewall.svg",
+      "bytes": 3643
+    },
+    {
+      "path": "assets/cards/v7/nightdew.svg",
+      "bytes": 3099
+    },
+    {
+      "path": "assets/cards/v7/nightnotes.svg",
+      "bytes": 3223
+    },
+    {
+      "path": "assets/cards/v7/oath.svg",
+      "bytes": 3259
+    },
+    {
+      "path": "assets/cards/v7/oathengine.svg",
+      "bytes": 4870
+    },
+    {
+      "path": "assets/cards/v7/oldscroll.svg",
+      "bytes": 3297
+    },
+    {
+      "path": "assets/cards/v7/onebreath.svg",
+      "bytes": 3127
+    },
+    {
+      "path": "assets/cards/v7/parry.svg",
+      "bytes": 3201
+    },
+    {
+      "path": "assets/cards/v7/phoenix.svg",
+      "bytes": 3325
+    },
+    {
+      "path": "assets/cards/v7/poisonpage.svg",
+      "bytes": 3196
+    },
+    {
+      "path": "assets/cards/v7/pyre.svg",
+      "bytes": 3191
+    },
+    {
+      "path": "assets/cards/v7/quietferry.svg",
+      "bytes": 3297
+    },
+    {
+      "path": "assets/cards/v7/redletter.svg",
+      "bytes": 3295
+    },
+    {
+      "path": "assets/cards/v7/redthread.svg",
+      "bytes": 2923
+    },
+    {
+      "path": "assets/cards/v7/resolve.svg",
+      "bytes": 3186
+    },
+    {
+      "path": "assets/cards/v7/rivet.svg",
+      "bytes": 3425
+    },
+    {
+      "path": "assets/cards/v7/rot.svg",
+      "bytes": 2957
+    },
+    {
+      "path": "assets/cards/v7/sacredfire.svg",
+      "bytes": 3369
+    },
+    {
+      "path": "assets/cards/v7/salvage.svg",
+      "bytes": 3198
+    },
+    {
+      "path": "assets/cards/v7/scorch.svg",
+      "bytes": 2955
+    },
+    {
+      "path": "assets/cards/v7/silk.svg",
+      "bytes": 3558
+    },
+    {
+      "path": "assets/cards/v7/silkroot.svg",
+      "bytes": 3680
+    },
+    {
+      "path": "assets/cards/v7/slow.svg",
+      "bytes": 3192
+    },
+    {
+      "path": "assets/cards/v7/spark.svg",
+      "bytes": 2835
+    },
+    {
+      "path": "assets/cards/v7/spore.svg",
+      "bytes": 4540
+    },
+    {
+      "path": "assets/cards/v7/stillwater.svg",
+      "bytes": 3246
+    },
+    {
+      "path": "assets/cards/v7/stingloop.svg",
+      "bytes": 4863
+    },
+    {
+      "path": "assets/cards/v7/sunder.svg",
+      "bytes": 3434
+    },
+    {
+      "path": "assets/cards/v7/sunwheel.svg",
+      "bytes": 4313
+    },
+    {
+      "path": "assets/cards/v7/tailsting.svg",
+      "bytes": 3170
+    },
+    {
+      "path": "assets/cards/v7/temperblow.svg",
+      "bytes": 3235
+    },
+    {
+      "path": "assets/cards/v7/thorns.svg",
+      "bytes": 3449
+    },
+    {
+      "path": "assets/cards/v7/tower.svg",
+      "bytes": 3102
+    },
+    {
+      "path": "assets/cards/v7/toxic.svg",
+      "bytes": 3130
+    },
+    {
+      "path": "assets/cards/v7/toxinblade.svg",
+      "bytes": 3170
+    },
+    {
+      "path": "assets/cards/v7/triplewall.svg",
+      "bytes": 3387
+    },
+    {
+      "path": "assets/cards/v7/twinflame.svg",
+      "bytes": 3009
+    },
+    {
+      "path": "assets/cards/v7/unbroken.svg",
+      "bytes": 3397
+    },
+    {
+      "path": "assets/cards/v7/venom.svg",
+      "bytes": 3422
+    },
+    {
+      "path": "assets/cards/v7/venomheart.svg",
+      "bytes": 4654
+    },
+    {
+      "path": "assets/cards/v7/vow.svg",
+      "bytes": 3229
+    },
+    {
+      "path": "assets/cards/v7/warmth.svg",
+      "bytes": 3295
+    },
+    {
+      "path": "assets/cards/v7/watchlight.svg",
+      "bytes": 3367
+    },
+    {
+      "path": "assets/cards/v7/windbell.svg",
+      "bytes": 3472
+    },
+    {
+      "path": "assets/icons/v7/attack.svg",
+      "bytes": 273
+    },
+    {
+      "path": "assets/icons/v7/boss.svg",
+      "bytes": 281
+    },
+    {
+      "path": "assets/icons/v7/buff.svg",
+      "bytes": 280
+    },
+    {
+      "path": "assets/icons/v7/burn.svg",
+      "bytes": 327
+    },
+    {
+      "path": "assets/icons/v7/charge.svg",
+      "bytes": 295
+    },
+    {
+      "path": "assets/icons/v7/chest.svg",
+      "bytes": 278
+    },
+    {
+      "path": "assets/icons/v7/debuff.svg",
+      "bytes": 265
+    },
+    {
+      "path": "assets/icons/v7/dex.svg",
+      "bytes": 302
+    },
+    {
+      "path": "assets/icons/v7/elite.svg",
+      "bytes": 291
+    },
+    {
+      "path": "assets/icons/v7/ember.svg",
+      "bytes": 295
+    },
+    {
+      "path": "assets/icons/v7/event.svg",
+      "bytes": 281
+    },
+    {
+      "path": "assets/icons/v7/guard.svg",
+      "bytes": 273
+    },
+    {
+      "path": "assets/icons/v7/junk.svg",
+      "bytes": 296
+    },
+    {
+      "path": "assets/icons/v7/neutral.svg",
+      "bytes": 267
+    },
+    {
+      "path": "assets/icons/v7/poison.svg",
+      "bytes": 300
+    },
+    {
+      "path": "assets/icons/v7/regen.svg",
+      "bytes": 273
+    },
+    {
+      "path": "assets/icons/v7/rest.svg",
+      "bytes": 309
+    },
+    {
+      "path": "assets/icons/v7/retain.svg",
+      "bytes": 278
+    },
+    {
+      "path": "assets/icons/v7/ritual.svg",
+      "bytes": 286
+    },
+    {
+      "path": "assets/icons/v7/shop.svg",
+      "bytes": 299
+    },
+    {
+      "path": "assets/icons/v7/strength.svg",
+      "bytes": 275
+    },
+    {
+      "path": "assets/icons/v7/summon.svg",
+      "bytes": 292
+    },
+    {
+      "path": "assets/icons/v7/thorns.svg",
+      "bytes": 282
+    },
+    {
+      "path": "assets/icons/v7/vulnerable.svg",
+      "bytes": 271
+    },
+    {
+      "path": "assets/icons/v7/weak.svg",
+      "bytes": 280
+    },
+    {
+      "path": "assets/scenes/v7/boss-mandala.svg",
+      "bytes": 1084
+    },
+    {
+      "path": "assets/scenes/v7/elite-standards.svg",
+      "bytes": 997
+    },
+    {
+      "path": "assets/scenes/v7/map-act1.svg",
+      "bytes": 1488
+    },
+    {
+      "path": "assets/scenes/v7/map-act2.svg",
+      "bytes": 1469
+    },
+    {
+      "path": "assets/scenes/v7/node-act1.svg",
+      "bytes": 1525
+    },
+    {
+      "path": "assets/scenes/v7/node-act2.svg",
+      "bytes": 2280
+    },
+    {
+      "path": "assets/scenes/v7/title-foreground.svg",
+      "bytes": 1028
+    }
+  ],
+  "changed": [
+    {
+      "path": "assets/scenes/battle1-far.svg",
+      "before": 778,
+      "after": 1557
+    },
+    {
+      "path": "assets/scenes/battle1-middle.svg",
+      "before": 432,
+      "after": 2026
+    },
+    {
+      "path": "assets/scenes/battle1-near.svg",
+      "before": 375,
+      "after": 1245
+    },
+    {
+      "path": "assets/scenes/battle2-far.svg",
+      "before": 778,
+      "after": 1175
+    },
+    {
+      "path": "assets/scenes/battle2-middle.svg",
+      "before": 612,
+      "after": 3444
+    },
+    {
+      "path": "assets/scenes/battle2-near.svg",
+      "before": 375,
+      "after": 1128
+    },
+    {
+      "path": "assets/scenes/event.svg",
+      "before": 982,
+      "after": 3691
+    },
+    {
+      "path": "assets/scenes/rest.svg",
+      "before": 950,
+      "after": 2801
+    },
+    {
+      "path": "assets/scenes/shop.svg",
+      "before": 914,
+      "after": 3402
+    }
+  ],
+  "addedAssetBytes": 384314,
+  "assetNetDeltaBytes": 398587,
+  "newArtSvgBudget": {
+    "count": 149,
+    "filters": 0,
+    "animations": 0
+  },
+  "newCssBudget": {
+    "bytes": 30454,
+    "keyframes": 0,
+    "fontFaceRequests": 0,
+    "imports": 0
+  },
+  "build": {
+    "command": "python3 build.py --output shots/v7-art/ember-spire-single.html",
+    "bytes": 7389972,
+    "sha256": "b6cd3185310378b7f18fd652d0f9664c8891137653beeefdafd054c062883f59",
+    "v6Bytes": 6302637,
+    "deltaBytes": 1087335,
+    "deltaPercent": 17.25,
+    "embeddedUniqueAssets": 194,
+    "portraitAliases": 21,
+    "growthJustification": "108 original vector illustrations, 25 pictograms, 7 new scene overlays and 9 deepened scene SVGs. Existing build.py embeds CSS image references and manifest resolver data separately; kept untouched for perf lane ownership. No new raster images or runtime libraries."
+  },
+  "integrationHooks": {
+    "required": ".node-screen[data-act=\"1\"|\"2\"] from run.act for node scene act differentiation; v6 DOM lacks act and safely uses act1.",
+    "optional": [
+      ".card[data-card-id=\"<stable card id>\"] for localization-independent artwork mapping",
+      ".relic-entry.is-locked for achievement contrast instead of v6 inline opacity selector"
+    ]
+  }
+}

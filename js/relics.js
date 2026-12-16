@@ -14,8 +14,13 @@
   if(!active&&!['rest','map','shop','victory'].includes(event))return;
   const card=context.card,cardType=card&&(E.cards[card.id]?.type||card.type);
   const isPoisonCard=!!(card&&card.effects&&card.effects.some(e=>['poison','poisonDouble','venom','toxicstrike'].includes(e.kind)));
+  if(active&&event==='burn'&&cardType==='攻击')b.attackFuelTurn=b.turn;
+  const recovered=Array.isArray(context.cards)?context.cards:[];
   const conditions={
    firstTurn:()=>active&&b.turn===1,
+   firstRecovery:()=>active&&event==='recover'&&recovered.length>0&&b.returnclaspTurn!==b.turn,
+   attackFuelToEmber:()=>active&&event==='play'&&card&&card.arch==='ember'&&b.attackFuelTurn===b.turn&&b.emberloomTurn!==b.turn,
+   firstPoisonRecovery:()=>active&&event==='recover'&&recovered.some(c=>E.cards[c.id]&&E.cards[c.id].arch==='poison')&&b.mouldwickTurn!==b.turn,
    firstBurn:()=>active&&b.burnsThisTurn===1,
    secondBurn:()=>active&&b.burnsThisTurn===2,
    thirdCard:()=>active&&b.played%3===0,
@@ -38,8 +43,12 @@
    for(const hook of relic.hooks){
     if(hook.event!==event||hook.when&&(!conditions[hook.when]||!conditions[hook.when]()))continue;
     if(hook.when==='firstTemperedBattle'&&active)b.hundredfoldUsed=true;
+    if(hook.when==='firstRecovery')b.returnclaspTurn=b.turn;
+    if(hook.when==='attackFuelToEmber')b.emberloomTurn=b.turn;
+    if(hook.when==='firstPoisonRecovery')b.mouldwickTurn=b.turn;
     for(const eff of hook.effects){
-     if(eff.kind==='draw'){if(active)E.draw(r,eff.n);}
+     if(eff.kind==='poisonExisting'){if(active)b.enemies.filter(e=>e.hp>0&&e.status.poison>0).forEach(e=>E.applyStatus(r,e,'poison',eff.n));}
+     else if(eff.kind==='draw'){if(active)E.draw(r,eff.n);}
      else if(eff.kind==='block'){if(active)E.block(r,eff.n);}
      else if(eff.kind==='energy'){if(active)b.energy+=eff.n;}
      else if(eff.kind==='ember'){if(active)b.ember=Math.min(12,b.ember+eff.n);else r.reserveEmber=Math.min(12,(r.reserveEmber||0)+eff.n);}

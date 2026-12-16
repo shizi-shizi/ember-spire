@@ -1,0 +1,143 @@
+{
+  "syntax": [
+    {
+      "file": "js/cards.js",
+      "pass": true,
+      "error": null
+    },
+    {
+      "file": "js/combat.js",
+      "pass": true,
+      "error": null
+    },
+    {
+      "file": "js/enemies.js",
+      "pass": true,
+      "error": null
+    },
+    {
+      "file": "js/events.js",
+      "pass": true,
+      "error": null
+    },
+    {
+      "file": "js/relics.js",
+      "pass": true,
+      "error": null
+    },
+    {
+      "file": "js/map.js",
+      "pass": true,
+      "error": null
+    },
+    {
+      "file": "js/core.js",
+      "pass": true,
+      "error": null
+    },
+    {
+      "file": "js/storage.js",
+      "pass": true,
+      "error": null
+    },
+    {
+      "file": "js/ui.js",
+      "pass": true,
+      "error": null
+    },
+    {
+      "file": "js/ai.js",
+      "pass": true,
+      "error": null
+    },
+    {
+      "file": "js/data/cards.js",
+      "pass": true,
+      "error": null
+    },
+    {
+      "file": "js/data/characters.js",
+      "pass": true,
+      "error": null
+    },
+    {
+      "file": "js/data/enemies.js",
+      "pass": true,
+      "error": null
+    },
+    {
+      "file": "js/data/events.js",
+      "pass": true,
+      "error": null
+    },
+    {
+      "file": "js/data/relics.js",
+      "pass": true,
+      "error": null
+    },
+    {
+      "file": "tests/v7-depth-world.cjs",
+      "pass": true,
+      "error": null
+    },
+    {
+      "file": "tests/v7-depth-cards.cjs",
+      "pass": true,
+      "error": null
+    },
+    {
+      "file": "tests/v7-depth-simulate.cjs",
+      "pass": true,
+      "error": null
+    },
+    {
+      "file": "tests/v7-depth-browser.cjs",
+      "pass": true,
+      "error": null
+    },
+    {
+      "file": "tests/v7-depth-integration.cjs",
+      "pass": true,
+      "error": null
+    },
+    {
+      "file": "tests/v7-depth-legacy.cjs",
+      "pass": true,
+      "error": null
+    },
+    {
+      "file": "tests/v7-depth-fullscreen.cjs",
+      "pass": true,
+      "error": null
+    },
+    {
+      "file": "tests/v7-depth-ai.cjs",
+      "pass": true,
+      "error": null
+    }
+  ],
+  "protectedFilesUnchanged": true,
+  "protectedCount": 94,
+  "changedOwnedSource": [
+    "js/cards.js",
+    "js/combat.js",
+    "js/enemies.js",
+    "js/relics.js",
+    "js/map.js",
+    "js/core.js",
+    "js/storage.js",
+    "js/ui.js",
+    "js/ai.js",
+    "js/data/cards.js",
+    "js/data/characters.js",
+    "js/data/enemies.js",
+    "js/data/relics.js"
+  ],
+  "baselineProtectedMatch": true,
+  "build": {
+    "path": "shots/v7-depth/ember-spire-single.html",
+    "bytes": 6325297,
+    "sha256": "9644f50cb38958f5cd933fe6dfa21a93316a93d127830da1418affb2731fce72"
+  },
+  "pass": true
+}

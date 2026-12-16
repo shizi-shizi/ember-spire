@@ -1,73 +1,74 @@
 # 烬塔 · EMBER SPIRE
 
-An original, offline Chinese deckbuilding roguelike about a tower powered by burned memories. Choose a route through two acts, build around one of three card traditions, and decide which cards to keep and which to burn.
+An original offline Chinese deckbuilding roguelike about a tower powered by burned memories. Choose a route through two acts, build around three card traditions, and decide which memories to keep, burn, or recover.
 
-**v6 · 6.0.0** keeps the v5 rules and content while merging the art and FX polish lanes: all 28 portraits are re-matted, scenes and UI share a deep teal, warm gold, and cinnabar grade, and combat timing, slash readability, and the 640ms death dissolve are refined.
+**v7 · 7.0.0** merges the art, depth, and performance lanes: 108 original card illustrations, act scenery, six new cards and three relics for burn/recovery builds, elite modifiers, run recaps, fullscreen controls, and a lossless offline package.
 
-![v5 desktop title screen](docs/screenshots/v5-menu-desktop.webp)
+![v7 landscape menu](docs/screenshots/v7-menu-844x390.webp)
 
-![v5 Lamplighter Azhu selection](docs/screenshots/v5-lamplighter-667x375.webp)
+![v7 compact battle](docs/screenshots/v7-battle-667x375.webp)
 
-![v5 new enemy on a compact phone](docs/screenshots/v5-bat-667x375.webp)
-
-![v5 large hit effect](docs/screenshots/v5-hit-844x390.webp)
-
-![v5 boss entrance](docs/screenshots/v5-boss-entry-844x390.webp)
+![v7 burn branch choice](docs/screenshots/v7-branches-844x390.webp)
 
 ## Play
 
-Open `index.html` in a modern browser, or open `dist/ember-spire-single.html` to play the portable single-file edition. Both builds work offline and save progress in the browser. No server, account, install, or network connection is needed.
+Open `index.html` or the portable `dist/ember-spire-single.html`. The release checkpoint is `versions/v7.html`. Both editions run from `file://`, work offline, and save in the browser. No server, account, or install is needed.
 
-A run crosses two acts of 12 floors each. The game includes 108 cards, three playable characters, 25 enemies, 40 relics, and 24 events. Combat, route choices, shops, rest stops, bosses, unlocks, and run saves are all playable.
+A run crosses two acts of 12 floors. There are **114 cards, three characters, 25 enemies, 43 relics, 24 events, 25 achievements, and 88 glossary entries**. Ascension I–V unlocks progressively. The latest 20 records retain seeds and optional build recaps.
 
 ## Controls
 
-- Play in landscape. Portrait orientation shows “请横屏游玩” and pauses input until the device rotates back. On supported touch browsers, the first interaction attempts fullscreen and landscape lock; automatic fullscreen can be disabled in settings.
-- Tap or click a card, then tap an enemy or press **Play**. Non-target cards can be played with the same button. Drag a card onto an enemy to attack.
-- Tap a card again, long-press it, hover over it, or right-click it to read the full rules and compare its upgraded text. Looking at a card never uses it.
-- Select a card and press **Burn** to remove it for the rest of that battle and gain one ember. Burned cards return to the deck after combat.
-- Spend two ember to empower the next card, or save six to use the character's ultimate.
-- Choose a reachable node on the map. Event and shop screens keep **Continue** at the bottom of the screen. Runs save automatically and can be resumed from the title screen.
-- On desktop, **Space** ends the turn, **Enter** activates a focused card or enemy, and **Esc** closes a detail panel.
-- The first battle teaches intent, attack, block, burn, empower, and end turn. Skip it or replay it from settings. Tap statuses, intents, relics, or highlighted card keywords to read their rules; the glossary has 77 entries.
-- Clear normal difficulty to unlock ascension I, then clear each tier to unlock the next, up to V. Achievements and the latest 20 run records are available from the title screen. Enter a number or text seed when selecting a character; copy it from the run header or history. Azhu unlocks for 30 ash crystals.
-- Rest stops offer healing, upgrades, or a permanent tempering branch. Burn deals 2 damage per stack after an enemy acts (after your turn for burn on the player), consumes block first, and clears. Poison deals its stack count before acting, bypasses block, then loses one stack.
-- The first click, touch, or keypress unlocks sound and shows a visible notice. Settings provide a persistent volume slider and mute switch; menu, combat, elite, and boss music crossfade.
+- Play in landscape. Portrait shows “请横屏游玩” and pauses input. **⛶** enters/exits fullscreen. Automatic fullscreen retries on subsequent gestures after rejection; the settings switch acts immediately. Landscape locking is attempted when supported.
+- Tap/click a card and an enemy, or press **出牌**. Dragging a card onto an enemy also attacks. Tap again, hold, hover, or right-click to inspect rules and upgrades.
+- **燃牌** gains one ember and removes the selected card from the battle cycle. Burned cards return after battle; recovery can retrieve cards actually burned during the current battle.
+- At two ember, **烬化** offers **烈燃** (double damage/block/burn/poison) or **回燃** (normal effects, recover the latest burned card, draw one; once per turn). Six ember pays for an ultimate. Shen Jin refunds two ember on the first successful recovery each turn.
+- Elite nodes preview **封薪 / 照影 / 索忆**. Tap the modifier for its rules. Shops/events keep **继续旅程** at the bottom; rest offers healing, upgrading, or tempering.
+- The first battle teaches six steps; settings can replay it. Tap keywords, intents, statuses, and relics for explanations. Results/history offer build recaps and seed replay through character selection. Azhu unlocks for 30 ash crystals.
+- Desktop: **Space** ends the turn, **Enter** activates a focused card/enemy, **Esc** closes details. The first gesture unlocks sound; settings persist volume/mute.
 
-## Screenshots
-
-The baseline images above show v5 at desktop 1440×900, landscape 844×390, and compact landscape 667×375. v6 acceptance captures cover the same three sizes plus the 390×844 portrait guide, rest/shop/event/boss flows, old saves, and mid-effect screenshots. The v6 review contact sheet and verdict are recorded in STATUS.md.
-
-## Build and technology
-
-The project uses plain JavaScript, CSS/Web Animations, SVG and alpha WebP art, Canvas particles, and native Web Audio synthesis. GSAP and tsParticles are bundled locally with native fallbacks; the legacy Tone.js bundle and its notices remain included. Build the offline single-file edition with Python 3:
+## Build and verify
 
 ```sh
-python3 build.py
+python3 build.py --report reports/v7-build.json
+node tests/engine.test.cjs
+node tests/assets.test.cjs
+node tests/v7-depth-integration.cjs
+node tests/v7-depth-cards.cjs
+node tests/v7-depth-world.cjs
+node tests/v7-depth-ai.cjs
+node tests/v7-depth-simulate.cjs 1200
+node tests/v7-perf-fx.cjs
+node tools/v7-perf-package-check.cjs
 ```
 
-The build writes `dist/ember-spire-single.html` with all art, code, styles, and library notices embedded. The verified checkpoint is `versions/v6.html`; v1–v5 checkpoints remain byte-identical. There are no external fonts, images, audio files, or runtime requests.
-
-Verification uses `node tests/engine.test.cjs`, `node tests/assets.test.cjs`, and `node tests/simulate-v5.cjs 1200`. Browser checks use the local Playwright installation in `.tools/node_modules/playwright`:
+Browser checks use local Playwright in `.tools/node_modules/playwright`:
 
 ```sh
-node tests/v6-acceptance.cjs index.html v6-folder
-node tests/v6-acceptance.cjs dist/ember-spire-single.html v6-single
-node tests/v6-performance.cjs
+node tests/v7-acceptance.cjs index.html v7-folder
+node tests/v7-acceptance.cjs dist/ember-spire-single.html v7-single
+node tests/v7-depth-browser.cjs index.html folder
+node tests/v7-depth-browser.cjs dist/ember-spire-single.html single
+node tests/v7-depth-fullscreen.cjs index.html dist/ember-spire-single.html
+node tests/v7-depth-legacy.cjs index.html dist/ember-spire-single.html
+node tests/v7-perf-smoke.cjs
+node tests/v7-merge-hooks.cjs
+node tests/v7-perf.cjs --file=dist/ember-spire-single.html --out=reports/v7-performance.json
 ```
 
-The deterministic 1,200-run batch remains unchanged at **441 wins (36.75%)**, zero timeouts, inside the 25–45% target. This is a greedy simulator. The performance harness uses headless Chromium in a shared VM; competing CPU work can put samples below its 48 FPS median threshold, so those results are not a physical-device measure. Hardware and human balance still need player feedback. Evidence and limits are in [STATUS.md](STATUS.md) and the v6 reports. Run `node tests/v5-integration.cjs` for the rules check and `node tests/v6-performance.cjs` for repeated frame samples.
+The build losslessly compresses source text with DEFLATE/base85 and shares Blob URLs for assets. All **215 manifest resources** retain original bytes: 182 SVG + 33 WebP, including 28 portraits. Six new cards reuse declared existing art. No art is resized or re-encoded. Historical v1–v6 checkpoints remain byte-identical.
+
+The merged single file is **5,696,120 bytes**, **9.62% smaller than v6**. Art lane alone was 7,389,972 bytes; perf lane alone was 5,160,584 bytes. The merged figure includes both new art and mechanics.
+
+The fixed-seed greedy simulation clears **439 / 1,200 runs (36.58%)**, zero timeouts. Archetypes: ember 30.85%, poison 43.11%, guard 35.84%; characters: Shen Jin 28.75%, Su Heng 42.00%, Azhu 39.00%. These are simulator results. Shared-VM browser performance does not establish physical phone FPS. Evidence and limits are in [STATUS.md](STATUS.md) and `reports/v7-*.json`.
 
 ## Credits and licenses
 
-No project-wide reuse license has been assigned.
-
-Game rules, writing, original SVG art, approved AI-assisted WebP art, and procedural audio are made for EMBER SPIRE. No third-party game art, game code, game writing, or sound assets are used. Art5 provides the approved portraits; the retired art/art2/art4 portrait lines are excluded. Runtime library notices and the exact bundled files are documented in [`vendor/LICENSES.md`](vendor/LICENSES.md).
+No project-wide reuse license has been assigned. Rules, writing, original SVG art, approved AI-assisted WebP art, and procedural audio were made for EMBER SPIRE. No third-party game art, code, writing, or sound assets are used. Sources, hashes, and provenance are in [`assets/manifest.json`](assets/manifest.json).
 
 | Library | Version | License | Use |
 | --- | --- | --- | --- |
-| GSAP | 3.15.1 | Webflow Standard “No Charge” GSAP License | Interface and combat animation |
-| tsParticles | 4.6.0 | MIT | Ember and impact particles |
-| Tone.js | 15.1.22 | MIT | Legacy compatibility bundle; v6 audio uses native Web Audio |
+| GSAP | 3.15.1 | Webflow Standard “No Charge” GSAP License | Local compatibility/animation library |
+| tsParticles | 4.6.0 | MIT | Local particle library with compositor fallback |
+| Tone.js | 15.1.22 | MIT | Legacy compatibility bundle; native Web Audio handles audio |
 
-All 42 SVG and 33 WebP files, hashes, and generated-art provenance are listed in [`assets/manifest.json`](assets/manifest.json). No runtime library was added for v6.
+Runtime files and notices are bundled locally; see [`vendor/LICENSES.md`](vendor/LICENSES.md). No runtime library was added for v7.

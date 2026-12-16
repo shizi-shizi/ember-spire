@@ -13,8 +13,8 @@
   r.difficulty=Math.max(0,Math.min(5,Math.floor(Number(r.difficulty)||0)));
   if(!finite(r.seed))r.seed=finite(r.rng)?r.rng>>>0:Date.now()>>>0;else r.seed=r.seed>>>0;
   if(!finite(r.started))r.started=Date.now();r.noDamageBossClears=finite(r.noDamageBossClears)?r.noDamageBossClears:0;if(typeof r.bossDamageTaken==='boolean')r.bossDamageTaken=r.bossDamageTaken;else r.bossDamageTaken=r.phase==='battle'&&!!(r.current&&r.current.type==='boss');r.bossClearRecorded=!!r.bossClearRecorded;
-  r.stats=r.stats||{};for(const key of ['damage','burns','turns','battles','kills','poisonKills'])if(!finite(r.stats[key]))r.stats[key]=0;
-  if(r.battle){const b=r.battle;b.powers=b.powers||{};b.status=b.status||{};b.discard=b.discard||[];b.exhaust=b.exhaust||[];b.fx=[];b.log=b.log||[];b.burnsTotal=b.burnsTotal||0;b.previousBurns=b.previousBurns||0;b.attacksThisTurn=b.attacksThisTurn||0;b.enemies&&b.enemies.forEach(e=>{e.status=e.status||{};e.ascension=r.difficulty;});}
+  r.stats=r.stats||{};for(const key of ['damage','burns','turns','battles','kills','poisonKills','empowers','rekindles','recovered'])if(!finite(r.stats[key]))r.stats[key]=0;
+  if(r.battle){const b=r.battle;b.powers=b.powers||{};b.status=b.status||{};b.discard=b.discard||[];b.exhaust=b.exhaust||[];b.fx=[];b.log=b.log||[];b.burnsTotal=b.burnsTotal||0;b.previousBurns=b.previousBurns||0;b.attacksThisTurn=b.attacksThisTurn||0;b.burnedUids=Array.isArray(b.burnedUids)?b.burnedUids.filter(uid=>typeof uid==='string'&&b.exhaust.some(c=>c.uid===uid)):[];b.rekindledThisTurn=!!b.rekindledThisTurn;if(![true,false,'flare','rekindle'].includes(b.empower))b.empower=false;b.enemies&&b.enemies.forEach(e=>{e.status=e.status||{};e.ascension=r.difficulty;});}
   return r;
  };
  E.validSave=r=>{
@@ -42,13 +42,21 @@
   m.characterClears=m.characterClears&&typeof m.characterClears==='object'&&!Array.isArray(m.characterClears)?m.characterClears:{};for(const id of Object.keys(E.characters))m.characterClears[id]=finite(m.characterClears[id])&&m.characterClears[id]>=0?m.characterClears[id]:0;
   return m;
  };
+ // Recaps are optional additions to schema 2; previous history entries stay readable.
+ E.buildRecap=r=>{
+  const counts={ember:0,poison:0,guard:0,neutral:0},cards={},tags={};
+  for(const c of r.deck||[]){const d=E.cards[c.id];if(!d)continue;counts[d.neutral?'neutral':d.arch]=(counts[d.neutral?'neutral':d.arch]||0)+1;const item=cards[c.id]||(cards[c.id]={id:c.id,count:0,upgraded:0,tempered:0});item.count++;if(c.up)item.upgraded++;if(c.temper)item.tempered++;for(const tag of d.tags||[])tags[tag]=(tags[tag]||0)+1;}
+  const score=c=>{const d=E.cards[c.id];return ({'传说':6,'稀有':4,'普通':2,'初始':0,'废牌':-5}[d.rarity]||0)+c.upgraded+c.tempered+c.count*.1;};
+  const keyCards=Object.values(cards).sort((a,b)=>score(b)-score(a)||a.id.localeCompare(b.id)).slice(0,4);
+  const stats=r.stats||{};return {counts,keyCards,relics:(r.relics||[]).filter(id=>E.relics[id]).slice(),tags:Object.keys(tags).sort((a,b)=>tags[b]-tags[a]||a.localeCompare(b)).slice(0,4).map(name=>({name,count:tags[name]})),burns:stats.burns||0,empowers:Math.max(0,(stats.empowers||0)-(stats.rekindles||0)),totalEmpowers:stats.empowers||0,rekindles:stats.rekindles||0,recovered:stats.recovered||0};
+ };
  E.settle=(r,m)=>{
   if(r.settled||!['won','lost'].includes(r.phase))return 0;
   const n=6+r.stats.battles*2+(r.phase==='won'?25:0),counts={ember:0,poison:0,guard:0};
   (r.deck||[]).forEach(c=>{const d=E.cards[c.id];if(d&&counts[d.arch]!==undefined)counts[d.arch]++;});
   const best=Math.max(counts.ember,counts.poison,counts.guard),archs=Object.keys(counts).filter(k=>counts[k]===best&&best>0),archNames={ember:'焚忆',poison:'幽毒',guard:'铁誓'};
   const archetype=archs.length===1?archNames[archs[0]]:'混合构筑',durationSec=Math.max(0,Math.floor((Date.now()-(finite(r.started)?r.started:Date.now()))/1000));
-  const entry={char:r.char,character:E.characters[r.char].name,archetype,act:r.act,floor:r.floor+1,result:r.phase,time:durationSec,seed:r.seed>>>0,difficulty:r.difficulty||0,when:Date.now()};
+  const entry={char:r.char,character:E.characters[r.char].name,archetype,act:r.act,floor:r.floor+1,result:r.phase,time:durationSec,seed:r.seed>>>0,difficulty:r.difficulty||0,when:Date.now(),recap:E.buildRecap(r)};
   m.shards+=n;m.runs++;m.totalBurns+=r.stats.burns||0;m.totalDamage+=r.stats.damage||0;m.totalKills+=r.stats.kills||0;m.poisonKills+=r.stats.poisonKills||0;m.noDamageBossClears+=r.noDamageBossClears||0;m.maxRelics=Math.max(m.maxRelics,r.relics.length);m.maxTempered=Math.max(m.maxTempered,r.deck.filter(c=>c.temper).length);m.maxAct=Math.max(m.maxAct,r.act);m.seededRuns++;
   if(r.phase==='won'){m.wins++;m.characterClears[r.char]=(m.characterClears[r.char]||0)+1;m.longestWinningTurns=Math.max(m.longestWinningTurns,r.stats.turns||0);m.unlockedAscension=Math.max(m.unlockedAscension,Math.min(5,(r.difficulty||0)+1));if(r.difficulty>0&&!m.ascensionClears.includes(r.difficulty))m.ascensionClears.push(r.difficulty);}
   m.history.unshift(entry);m.history=m.history.slice(0,20);r.settlementGain=n;r.settled=true;E.store.set('meta',m);E.save(r);return n;

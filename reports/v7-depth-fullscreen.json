@@ -1,0 +1,241 @@
+{
+  "kind": "mobile-fullscreen-regression",
+  "viewport": {
+    "width": 844,
+    "height": 390
+  },
+  "targets": [
+    {
+      "target": "index.html",
+      "checks": [
+        {
+          "name": "native mobile: fullscreen API available",
+          "pass": true
+        },
+        {
+          "name": "native mobile: visible top-bar symbol and accessible label",
+          "pass": true
+        },
+        {
+          "name": "native mobile: manual enter works with auto off and locks landscape",
+          "pass": true
+        },
+        {
+          "name": "native screenshot is 844x390",
+          "pass": true
+        },
+        {
+          "name": "native mobile: manual exit works and label updates",
+          "pass": true
+        },
+        {
+          "name": "native mobile: setting ON immediately enters",
+          "pass": true
+        },
+        {
+          "name": "native mobile: setting OFF immediately exits",
+          "pass": true
+        },
+        {
+          "name": "667x375: top-bar controls fit without overflow",
+          "pass": true
+        },
+        {
+          "name": "auto OFF suppresses touch and click requests",
+          "pass": true
+        },
+        {
+          "name": "untrusted synthetic events do not request fullscreen",
+          "pass": true
+        },
+        {
+          "name": "every trusted touch/click retries after rejected requests",
+          "pass": true
+        },
+        {
+          "name": "trusted keyboard click also retries",
+          "pass": true
+        },
+        {
+          "name": "synchronous request errors fail silently and remain retryable",
+          "pass": true
+        },
+        {
+          "name": "success stops retries and attempts landscape lock after entry",
+          "pass": true
+        },
+        {
+          "name": "no redundant request while fullscreen",
+          "pass": true
+        },
+        {
+          "name": "external fullscreen exit permits retry on next gesture",
+          "pass": true
+        },
+        {
+          "name": "setting OFF exits without auto-entering on its own gesture",
+          "pass": true
+        },
+        {
+          "name": "setting ON immediately enters in same user action",
+          "pass": true
+        },
+        {
+          "name": "manual exit remains effective for its whole gesture with auto ON",
+          "pass": true
+        },
+        {
+          "name": "next ordinary gesture honors auto ON after manual exit",
+          "pass": true
+        },
+        {
+          "name": "manual enter ignores auto OFF",
+          "pass": true
+        },
+        {
+          "name": "manual exit is not reversed by pointer/click auto handler",
+          "pass": true
+        },
+        {
+          "name": "manual entry can be retried after rejection",
+          "pass": true
+        },
+        {
+          "name": "synchronous orientation lock failure does not block entry",
+          "pass": true
+        },
+        {
+          "name": "missing orientation lock API does not block entry",
+          "pass": true
+        },
+        {
+          "name": "portrait gesture can enter before landscape lock; game remains paused",
+          "pass": true
+        },
+        {
+          "name": "code path removes one-shot/coarse-pointer gates and listens to pointerdown plus click",
+          "pass": true
+        }
+      ],
+      "screenshots": [
+        "shots/v7-depth/folder-fullscreen-button-mobile.png"
+      ]
+    },
+    {
+      "target": "dist/ember-spire-single.html",
+      "checks": [
+        {
+          "name": "native mobile: fullscreen API available",
+          "pass": true
+        },
+        {
+          "name": "native mobile: visible top-bar symbol and accessible label",
+          "pass": true
+        },
+        {
+          "name": "native mobile: manual enter works with auto off and locks landscape",
+          "pass": true
+        },
+        {
+          "name": "native screenshot is 844x390",
+          "pass": true
+        },
+        {
+          "name": "native mobile: manual exit works and label updates",
+          "pass": true
+        },
+        {
+          "name": "native mobile: setting ON immediately enters",
+          "pass": true
+        },
+        {
+          "name": "native mobile: setting OFF immediately exits",
+          "pass": true
+        },
+        {
+          "name": "667x375: top-bar controls fit without overflow",
+          "pass": true
+        },
+        {
+          "name": "auto OFF suppresses touch and click requests",
+          "pass": true
+        },
+        {
+          "name": "untrusted synthetic events do not request fullscreen",
+          "pass": true
+        },
+        {
+          "name": "every trusted touch/click retries after rejected requests",
+          "pass": true
+        },
+        {
+          "name": "trusted keyboard click also retries",
+          "pass": true
+        },
+        {
+          "name": "synchronous request errors fail silently and remain retryable",
+          "pass": true
+        },
+        {
+          "name": "success stops retries and attempts landscape lock after entry",
+          "pass": true
+        },
+        {
+          "name": "no redundant request while fullscreen",
+          "pass": true
+        },
+        {
+          "name": "external fullscreen exit permits retry on next gesture",
+          "pass": true
+        },
+        {
+          "name": "setting OFF exits without auto-entering on its own gesture",
+          "pass": true
+        },
+        {
+          "name": "setting ON immediately enters in same user action",
+          "pass": true
+        },
+        {
+          "name": "manual exit remains effective for its whole gesture with auto ON",
+          "pass": true
+        },
+        {
+          "name": "next ordinary gesture honors auto ON after manual exit",
+          "pass": true
+        },
+        {
+          "name": "manual enter ignores auto OFF",
+          "pass": true
+        },
+        {
+          "name": "manual exit is not reversed by pointer/click auto handler",
+          "pass": true
+        },
+        {
+          "name": "manual entry can be retried after rejection",
+          "pass": true
+        },
+        {
+          "name": "synchronous orientation lock failure does not block entry",
+          "pass": true
+        },
+        {
+          "name": "missing orientation lock API does not block entry",
+          "pass": true
+        },
+        {
+          "name": "portrait gesture can enter before landscape lock; game remains paused",
+          "pass": true
+        }
+      ],
+      "screenshots": [
+        "shots/v7-depth/single-fullscreen-button-mobile.png"
+      ]
+    }
+  ],
+  "errors": [],
+  "external": [],
+  "failed": [],
+  "pass": true
+}

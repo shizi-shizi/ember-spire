@@ -2,5 +2,51 @@
  E.makeEnemy=(r,id)=>{const t=E.enemies[id];if(!t)throw new Error('Unknown enemy '+id);const hp=Math.round(t.hp*(E.balance.hp[r.act-1]||1)*(t.boss?E.balance.bossHp:1)*(r.difficulty?1.15:1));r.enemySerial=(r.enemySerial||0)+1;return {id,uid:'e'+r.enemySerial,name:t.name,hp,maxHp:hp,block:0,status:t.thorns?{thorns:t.thorns}:{},step:0,intent:null,phase:1};};
  E.intent=e=>{const t=E.enemies[e.id],x=E.clone(t.pattern[e.step%t.pattern.length]),bossPhase=!!t.boss&&e.hp<=e.maxHp/2,enraged=!!t.enrageAt&&e.hp/e.maxHp<=t.enrageAt;e.phase=bossPhase||enraged?2:1;if(x.kind==='attack'&&e.phase===2)x.n+=3;if(x.kind==='debuff'&&x.status==='burn'&&bossPhase)x.n+=1;if(e.id==='empress'&&e.phase===2&&x.kind==='summon')return {kind:'charge',n:8};return x;};
  E.enemyAttack=(r,e,n)=>n*(E.balance.attack[r.act-1]||1)*(E.enemies[e.id].boss?E.balance.bossAttack:1)*(r.difficulty?1.12:1);
- E.intentText=(e,r)=>{const x=e.intent;if(!x)return '';const charge=e.status.chargedDamage||0,n=x.kind==='attack'?E.damageNumber(E.enemyAttack(r,e,x.n+charge),e.status,r.battle.status):x.n,text=({attack:'⚔ '+n+(x.hits>1?' × '+x.hits:'')+' · 攻击',guard:'⬡ '+n+' · 格挡',charge:'⌛ +'+n+' · 下次攻击蓄力',buff:'✦ +'+n+' · 获得力量',debuff:'◒ '+n+' · 施加'+(E.statusNames[x.status]||x.status),junk:'▧ '+n+' · 塞入残忆',summon:'✧ '+n+' · 召唤'+(E.enemies[x.id||'wisp']?.name||'灯灵')})[x.kind]||'';return e.id==='captain'&&e.phase===2&&x.kind==='attack'?text+' · 暴怒':text;};
+ E.intentText=(e,r)=>{const x=e.intent;if(!x)return '';const charge=e.status.chargedDamage||0,n=x.kind==='attack'?E.damageNumber(E.enemyAttack(r,e,x.n+charge),e.status,r.battle.status):x.n,text=({attack:'⚔ '+n+(x.hits>1?' × '+x.hits:'')+' · 攻击',guard:'⬡ '+n+' · 格挡',charge:'⌛ +'+n+' · 下次攻击蓄力',buff:'✦ +'+n+' · 获得力量',debuff:'◒ '+n+' · 施加'+(E.statusNames[x.status]||x.status),junk:'▧ '+n+' · 塞入残忆',summon:'✧ '+n+' · 召唤'+(E.enemies[x.id||'wisp']?.name||'灯灵')})[x.kind]||'';return (e.id==='captain'&&e.phase===2&&x.kind==='attack'?text+' · 暴怒':text)+(E.eliteModifiers[e.variant]?' · '+E.eliteModifiers[e.variant].name:'');};
+
+ const variants=r=>(r.battle&&r.battle.enemies||[]).filter(e=>e.hp>0&&E.eliteModifiers[e.variant]);
+ const ward=(r,e,n)=>{e.block+=n;r.battle.fx.push({type:'block',target:e.uid,n});};
+ const empowered=context=>!!(context&&(context.empowered||context.mode));
+ E.onVariantTurn=r=>{
+  for(const e of variants(r)){
+   // Attacks consume chargedDamage in combat.js. Keep only charge still pending.
+   e.variantHeat=Math.min(e.variantHeat||0,e.status.chargedDamage||0);
+   e.variantBurns=0;e.variantAttacks=0;e.variantMirrorUsed=false;
+  }
+ };
+ E.onVariantBurn=(r,card)=>{
+  const b=r.battle;
+  for(const e of variants(r)){
+   const limit=(e.ascension||0)>=5?2:1;
+   e.variantBurns=(e.variantBurns||0)+1;if(e.variantBurns>limit)continue;
+   if(e.variant==='cinderseal'){
+    const heat=Math.min(4*limit,(e.variantHeat||0)+4),gain=heat-(e.variantHeat||0);e.variantHeat=heat;
+    if(gain)E.applyStatus(r,e,'chargedDamage',gain);
+    E.log(r,e.name+' · 封薪蓄炉，烬化可熄灭。');
+   }else if(e.variant==='tithe'){
+    const index=b.exhaust.findIndex(c=>c.uid===card.uid);
+    if(index>=0){b.discard.push(b.exhaust.splice(index,1)[0]);if(Array.isArray(b.burnedUids))b.burnedUids=b.burnedUids.filter(uid=>uid!==card.uid);ward(r,e,5);E.log(r,e.name+' · 索忆：'+E.cards[card.id].name+'退回弃牌，精英获得5格挡。');}
+   }
+  }
+ };
+ E.onVariantPlay=(r,card,context)=>{
+  const isEmpowered=empowered(context);
+  for(const e of variants(r)){
+   if(e.variant==='cinderseal'&&isEmpowered&&e.variantHeat>0){
+    const heat=Math.min(e.variantHeat,e.status.chargedDamage||0);e.status.chargedDamage=Math.max(0,(e.status.chargedDamage||0)-heat);e.variantHeat=0;
+    r.battle.fx.push({type:'status',target:e.uid,status:'chargedDamage',n:'封薪熄灭'});E.log(r,e.name+' · 封薪被烬化熄灭。');
+   }else if(e.variant==='mirror'){
+    const needed=(e.ascension||0)>=5?2:1;
+    if(!isEmpowered&&card.type==='攻击')e.variantAttacks=(e.variantAttacks||0)+1;
+    if(isEmpowered&&!e.variantMirrorUsed){e.variantMirrorUsed=true;if((e.variantAttacks||0)<needed){ward(r,e,6);E.log(r,e.name+' · 照影获得6格挡；先普通攻击可破镜。');}}
+   }
+  }
+ };
+ E.eliteModifierHint=(r,e)=>{
+  if(!e||!E.eliteModifiers[e.variant])return '';
+  const advanced=(e.ascension||r.difficulty||0)>=5;
+  if(e.variant==='cinderseal')return (e.variantHeat>0?'封薪蓄力'+e.variantHeat+'：烬化可熄灭':'封薪：前'+(advanced?'2次':'1次')+'燃牌将蓄力');
+  if(e.variant==='mirror')return e.variantMirrorUsed?'照影本回合已结算':(e.variantAttacks||0)>=(advanced?2:1)?'照影已破，可安心烬化':'照影：先打'+Math.max(0,(advanced?2:1)-(e.variantAttacks||0))+'张普通攻击';
+  return '索忆：前'+(advanced?'2张':'1张')+'燃牌退回弃牌，敌方+5格挡';
+ };
 })(window.ES);

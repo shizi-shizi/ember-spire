@@ -1,0 +1,625 @@
+{
+  "schema": 1,
+  "created": "2026-12-15T20:50:27.289Z",
+  "mode": "compare",
+  "reps": 1,
+  "duration": 1600,
+  "warmup": 6500,
+  "method": {
+    "browser": "Playwright Chromium headless default software rendering; no GPU/CPU throttling",
+    "control": "Same ONE PAGE navigates to control before AND after every game sample; CSS transform/opacity square; no background game/control pages",
+    "normalization": "game FPS / mean(bracketing control FPS); medians of repeated paired ratios, not ratio of unrelated runs",
+    "windows": "1800ms default; first 800ms separately; effect starts on first rAF; no screenshots or tracing during FPS samples",
+    "limitations": "Shared VM and software rendering proxy only; control detects scheduling contention but cannot model GPU contention; physical-phone 60 FPS remains unverified",
+    "host": {
+      "cpus": 4,
+      "load": [
+        2.47,
+        3.96,
+        12.67
+      ]
+    },
+    "baseline": "versions/v6.html (unchanged 6.0.0)"
+  },
+  "cases": [
+    {
+      "edition": "v6",
+      "viewport": "844x390",
+      "kind": "idle",
+      "ablation": "normal",
+      "samples": [
+        {
+          "pre": {
+            "fps": 32.610085125366204,
+            "meanMs": 30.665360000000007,
+            "maxMs": 83.29999999999995,
+            "over33": 8,
+            "first800": {
+              "fps": 32.610085125366204,
+              "meanMs": 30.665360000000007,
+              "maxMs": 83.29999999999995,
+              "over33": 8
+            },
+            "deltas": [
+              16.633999999999986,
+              50,
+              16.600000000000023,
+              16.69999999999999,
+              16.600000000000023,
+              50,
+              16.69999999999999,
+              16.69999999999999,
+              16.600000000000023,
+              50.099999999999966,
+              16.600000000000023,
+              16.69999999999999,
+              16.69999999999999,
+              66.59999999999997,
+              16.600000000000023,
+              16.700000000000045,
+              50.10000000000002,
+              16.59999999999991,
+              16.600000000000023,
+              16.700000000000045,
+              66.69999999999993,
+              16.700000000000045,
+              83.29999999999995,
+              16.700000000000045,
+              66.70000000000005
+            ],
+            "mutations": {
+              "added": 0,
+              "removed": 0,
+              "attributes": 0
+            },
+            "maxFx": 0,
+            "domNodes": 5,
+            "quality": null,
+            "backend": null
+          },
+          "game": {
+            "fps": 28.77609747137698,
+            "meanMs": 34.75106382978722,
+            "maxMs": 100,
+            "over33": 17,
+            "first800": {
+              "fps": 32.5,
+              "meanMs": 30.76923076923077,
+              "maxMs": 66.70000000000073,
+              "over33": 8
+            },
+            "deltas": [
+              16.69999999999891,
+              33.30000000000109,
+              50,
+              16.69999999999891,
+              16.600000000000364,
+              16.700000000000728,
+              50,
+              33.29999999999927,
+              66.70000000000073,
+              16.69999999999891,
+              16.600000000000364,
+              16.700000000000728,
+              50,
+              16.69999999999891,
+              16.600000000000364,
+              66.70000000000073,
+              33.29999999999927,
+              16.700000000000728,
+              66.59999999999854,
+              16.700000000000728,
+              16.700000000000728,
+              49.899999999999636,
+              16.799999999999272,
+              16.600000000000364,
+              16.600000000000364,
+              50.100000000000364,
+              16.599999999998545,
+              16.700000000000728,
+              16.600000000000364,
+              50.100000000000364,
+              16.599999999998545,
+              16.700000000000728,
+              66.70000000000073,
+              49.899999999999636,
+              50,
+              16.69999999999891,
+              66.70000000000073,
+              33.29999999999927,
+              16.700000000000728,
+              66.70000000000073,
+              16.599999999998545,
+              83.40000000000146,
+              16.599999999998545,
+              16.600000000000364,
+              100,
+              66.70000000000073,
+              33.399999999999636
+            ],
+            "mutations": {
+              "added": 0,
+              "removed": 0,
+              "attributes": 0
+            },
+            "maxFx": 0,
+            "domNodes": 171,
+            "quality": null,
+            "backend": {
+              "animation": "native",
+              "particles": "tsParticles",
+              "reduced": false
+            }
+          },
+          "post": {
+            "fps": 51.6327100195367,
+            "meanMs": 19.36756756756757,
+            "maxMs": 50,
+            "over33": 2,
+            "first800": {
+              "fps": 51.6327100195367,
+              "meanMs": 19.36756756756757,
+              "maxMs": 50,
+              "over33": 2
+            },
+            "deltas": [
+              16.700000000000003,
+              16.599999999999994,
+              16.60000000000001,
+              16.700000000000003,
+              16.69999999999999,
+              16.700000000000017,
+              16.599999999999994,
+              16.69999999999999,
+              16.700000000000017,
+              16.69999999999999,
+              16.600000000000023,
+              16.69999999999999,
+              16.599999999999966,
+              16.700000000000045,
+              16.69999999999999,
+              16.69999999999999,
+              16.600000000000023,
+              16.69999999999999,
+              16.599999999999966,
+              16.700000000000045,
+              16.599999999999966,
+              16.69999999999999,
+              33.30000000000001,
+              16.69999999999999,
+              16.700000000000045,
+              16.600000000000023,
+              50,
+              16.699999999999932,
+              16.700000000000045,
+              16.699999999999932,
+              49.90000000000009,
+              16.699999999999932,
+              16.700000000000045,
+              16.600000000000023,
+              16.699999999999932,
+              33.30000000000007,
+              16.699999999999932
+            ],
+            "mutations": {
+              "added": 0,
+              "removed": 0,
+              "attributes": 0
+            },
+            "maxFx": 0,
+            "domNodes": 5,
+            "quality": null,
+            "backend": null
+          },
+          "normalizedFps": 0.6831705292275803,
+          "navigationMs": 2128,
+          "costs": {
+            "TaskDuration": 0.198,
+            "ScriptDuration": 0.013,
+            "LayoutDuration": 0,
+            "RecalcStyleDuration": 0.021,
+            "LayoutCount": 0,
+            "RecalcStyleCount": 49
+          },
+          "decode": {
+            "decodeMs": 308.5,
+            "images": [
+              {
+                "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAw",
+                "width": 225,
+                "height": 150,
+                "displayWidth": 844,
+                "displayHeight": 352,
+                "ms": 8.100000000093132
+              },
+              {
+                "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAw",
+                "width": 225,
+                "height": 150,
+                "displayWidth": 844,
+                "displayHeight": 352,
+                "ms": 8.200000000186265
+              },
+              {
+                "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAw",
+                "width": 225,
+                "height": 150,
+                "displayWidth": 844,
+                "displayHeight": 352,
+                "ms": 8.200000000186265
+              },
+              {
+                "src": "data:image/webp;base64,UklGRsa6AQBXRUJQVlA4WAoAAAAQAAAAnwEAPwMAQUxQSM8",
+                "width": 416,
+                "height": 832,
+                "displayWidth": 145,
+                "displayHeight": 125,
+                "ms": 201.20000000018626
+              },
+              {
+                "src": "data:image/webp;base64,UklGRnqBAQBXRUJQVlA4WAoAAAAQAAAAnwEAPwMAQUxQSHc",
+                "width": 416,
+                "height": 832,
+                "displayWidth": 150,
+                "displayHeight": 125,
+                "ms": 302.8000000002794
+              },
+              {
+                "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAw",
+                "width": 229,
+                "height": 150,
+                "displayWidth": 94,
+                "displayHeight": 26,
+                "ms": 8.200000000186265
+              },
+              {
+                "src": "data:image/webp;base64,UklGRg5SAABXRUJQVlA4IAJSAADwIAGdASqAAQABPmEokEW",
+                "width": 384,
+                "height": 256,
+                "displayWidth": 94,
+                "displayHeight": 26,
+                "ms": 308.3000000002794
+              },
+              {
+                "src": "data:image/webp;base64,UklGRg5SAABXRUJQVlA4IAJSAADwIAGdASqAAQABPmEokEW",
+                "width": 384,
+                "height": 256,
+                "displayWidth": 94,
+                "displayHeight": 26,
+                "ms": 308.3000000002794
+              },
+              {
+                "src": "data:image/webp;base64,UklGRg5SAABXRUJQVlA4IAJSAADwIAGdASqAAQABPmEokEW",
+                "width": 384,
+                "height": 256,
+                "displayWidth": 94,
+                "displayHeight": 26,
+                "ms": 308.3000000002794
+              },
+              {
+                "src": "data:image/webp;base64,UklGRg5SAABXRUJQVlA4IAJSAADwIAGdASqAAQABPmEokEW",
+                "width": 384,
+                "height": 256,
+                "displayWidth": 94,
+                "displayHeight": 26,
+                "ms": 308.3000000002794
+              }
+            ]
+          },
+          "hostLoad": [
+            2.08,
+            3.8,
+            12.47
+          ]
+        }
+      ],
+      "medianFps": 28.776,
+      "medianActiveFps": 32.5,
+      "medianControlFps": 42.121,
+      "medianNormalizedFps": 0.683,
+      "medianTaskMs": 198,
+      "medianScriptMs": 13,
+      "medianLayoutMs": 0
+    },
+    {
+      "edition": "v7",
+      "viewport": "844x390",
+      "kind": "idle",
+      "ablation": "normal",
+      "samples": [
+        {
+          "pre": {
+            "fps": 47.14285714285713,
+            "meanMs": 21.212121212121215,
+            "maxMs": 50.099999999999966,
+            "over33": 3,
+            "first800": {
+              "fps": 47.14285714285713,
+              "meanMs": 21.212121212121215,
+              "maxMs": 50.099999999999966,
+              "over33": 3
+            },
+            "deltas": [
+              16.700000000000003,
+              50,
+              16.69999999999999,
+              16.700000000000017,
+              16.5,
+              50.099999999999966,
+              16.600000000000023,
+              16.69999999999999,
+              16.69999999999999,
+              16.700000000000045,
+              33.299999999999955,
+              16.600000000000023,
+              16.69999999999999,
+              16.69999999999999,
+              50,
+              16.600000000000023,
+              16.69999999999999,
+              16.69999999999999,
+              16.600000000000023,
+              33.39999999999998,
+              16.600000000000023,
+              16.700000000000045,
+              16.699999999999932,
+              16.600000000000023,
+              16.700000000000045,
+              16.699999999999932,
+              16.600000000000023,
+              16.700000000000045,
+              16.699999999999932,
+              16.600000000000023,
+              33.299999999999955,
+              16.700000000000045,
+              16.700000000000045
+            ],
+            "mutations": {
+              "added": 0,
+              "removed": 0,
+              "attributes": 0
+            },
+            "maxFx": 0,
+            "domNodes": 5,
+            "quality": null,
+            "backend": null
+          },
+          "game": {
+            "fps": 17.755464397232604,
+            "meanMs": 56.32068965517239,
+            "maxMs": 183.40000000000146,
+            "over33": 16,
+            "first800": {
+              "fps": 25.5330014043151,
+              "meanMs": 39.164999999999964,
+              "maxMs": 83.39999999999964,
+              "over33": 8
+            },
+            "deltas": [
+              50,
+              16.699999999999818,
+              16.600000000000364,
+              33.399999999999636,
+              50,
+              16.699999999999818,
+              66.60000000000036,
+              16.699999999999818,
+              66.69999999999982,
+              33.30000000000109,
+              16.69999999999891,
+              66.60000000000036,
+              16.700000000000728,
+              16.69999999999891,
+              66.60000000000036,
+              16.700000000000728,
+              83.29999999999927,
+              16.700000000000728,
+              83.39999999999964,
+              33.19999999999891,
+              183.40000000000146,
+              83.29999999999927,
+              33.29999999999927,
+              66.70000000000073,
+              100,
+              116.70000000000073,
+              100,
+              99.89999999999964,
+              66.69999999999891
+            ],
+            "mutations": {
+              "added": 0,
+              "removed": 0,
+              "attributes": 0
+            },
+            "maxFx": 0,
+            "domNodes": 170,
+            "quality": {
+              "tier": "economy",
+              "ambientFps": 20,
+              "particleScale": 0.6,
+              "reason": "sustained-low-fps",
+              "ambientTarget": 11,
+              "ambientParticles": 12
+            },
+            "backend": {
+              "animation": "native",
+              "particles": "tsParticles",
+              "reduced": false
+            }
+          },
+          "post": {
+            "fps": 52.857142857142854,
+            "meanMs": 18.91891891891892,
+            "maxMs": 50,
+            "over33": 1,
+            "first800": {
+              "fps": 52.857142857142854,
+              "meanMs": 18.91891891891892,
+              "maxMs": 50,
+              "over33": 1
+            },
+            "deltas": [
+              16.69999999999999,
+              16.69999999999999,
+              50,
+              16.69999999999999,
+              16.700000000000045,
+              16.599999999999966,
+              16.69999999999999,
+              33.30000000000001,
+              16.69999999999999,
+              16.600000000000023,
+              16.69999999999999,
+              16.69999999999999,
+              33.30000000000001,
+              16.69999999999999,
+              16.600000000000023,
+              16.700000000000045,
+              16.59999999999991,
+              16.700000000000045,
+              16.700000000000045,
+              16.59999999999991,
+              16.700000000000045,
+              16.700000000000045,
+              16.59999999999991,
+              16.700000000000045,
+              33.39999999999998,
+              16.600000000000023,
+              16.700000000000045,
+              16.699999999999932,
+              16.600000000000023,
+              16.700000000000045,
+              16.59999999999991,
+              16.700000000000045,
+              16.600000000000023,
+              16.699999999999932,
+              16.700000000000045,
+              16.600000000000023,
+              16.699999999999932
+            ],
+            "mutations": {
+              "added": 0,
+              "removed": 0,
+              "attributes": 0
+            },
+            "maxFx": 0,
+            "domNodes": 5,
+            "quality": null,
+            "backend": null
+          },
+          "normalizedFps": 0.35510928794465213,
+          "navigationMs": 1179,
+          "costs": {
+            "TaskDuration": 0.161,
+            "ScriptDuration": 0.021,
+            "LayoutDuration": 0,
+            "RecalcStyleDuration": 0.019,
+            "LayoutCount": 0,
+            "RecalcStyleCount": 30
+          },
+          "decode": {
+            "decodeMs": 185,
+            "images": [
+              {
+                "src": "file:///home/hatch/workspace/goals/goal/hidden_files/lanes/v7-perf/ass",
+                "width": 225,
+                "height": 150,
+                "displayWidth": 844,
+                "displayHeight": 352,
+                "ms": 12
+              },
+              {
+                "src": "file:///home/hatch/workspace/goals/goal/hidden_files/lanes/v7-perf/ass",
+                "width": 225,
+                "height": 150,
+                "displayWidth": 844,
+                "displayHeight": 352,
+                "ms": 57
+              },
+              {
+                "src": "file:///home/hatch/workspace/goals/goal/hidden_files/lanes/v7-perf/ass",
+                "width": 225,
+                "height": 150,
+                "displayWidth": 844,
+                "displayHeight": 352,
+                "ms": 59.3000000002794
+              },
+              {
+                "src": "file:///home/hatch/workspace/goals/goal/hidden_files/lanes/v7-perf/ass",
+                "width": 416,
+                "height": 832,
+                "displayWidth": 145,
+                "displayHeight": 125,
+                "ms": 184.8000000002794
+              },
+              {
+                "src": "file:///home/hatch/workspace/goals/goal/hidden_files/lanes/v7-perf/ass",
+                "width": 416,
+                "height": 832,
+                "displayWidth": 150,
+                "displayHeight": 125,
+                "ms": 156.20000000018626
+              },
+              {
+                "src": "file:///home/hatch/workspace/goals/goal/hidden_files/lanes/v7-perf/ass",
+                "width": 229,
+                "height": 150,
+                "displayWidth": 94,
+                "displayHeight": 26,
+                "ms": 68.20000000018626
+              },
+              {
+                "src": "file:///home/hatch/workspace/goals/goal/hidden_files/lanes/v7-perf/ass",
+                "width": 384,
+                "height": 256,
+                "displayWidth": 94,
+                "displayHeight": 26,
+                "ms": 160
+              },
+              {
+                "src": "file:///home/hatch/workspace/goals/goal/hidden_files/lanes/v7-perf/ass",
+                "width": 384,
+                "height": 256,
+                "displayWidth": 94,
+                "displayHeight": 26,
+                "ms": 159.60000000009313
+              },
+              {
+                "src": "file:///home/hatch/workspace/goals/goal/hidden_files/lanes/v7-perf/ass",
+                "width": 384,
+                "height": 256,
+                "displayWidth": 94,
+                "displayHeight": 26,
+                "ms": 159.70000000018626
+              },
+              {
+                "src": "file:///home/hatch/workspace/goals/goal/hidden_files/lanes/v7-perf/ass",
+                "width": 384,
+                "height": 256,
+                "displayWidth": 94,
+                "displayHeight": 26,
+                "ms": 160
+              }
+            ]
+          },
+          "hostLoad": [
+            2.22,
+            3.77,
+            12.37
+          ]
+        }
+      ],
+      "medianFps": 17.755,
+      "medianActiveFps": 25.533,
+      "medianControlFps": 50,
+      "medianNormalizedFps": 0.355,
+      "medianTaskMs": 161,
+      "medianScriptMs": 21,
+      "medianLayoutMs": 0
+    }
+  ],
+  "errors": [],
+  "external": [],
+  "browserVersion": "160.0.8195.19",
+  "pass": true
+}

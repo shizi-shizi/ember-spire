@@ -1,0 +1,141 @@
+Simulated 200/1200
+Simulated 400/1200
+Simulated 600/1200
+Simulated 800/1200
+Simulated 1000/1200
+Simulated 1200/1200
+{
+  "seedSequence": "(i*7919+12345) >>> 0; characters[i%3], archetypes[floor(i/3)%3]",
+  "version": "7.0.0",
+  "policy": "deterministic-greedy-v7; prepare burn recovery/chain before play; all three characters and card packs; ascension 0; no meta stat bonuses; fixed seed sequence",
+  "runs": 1200,
+  "wins": 439,
+  "clearRate": 36.58,
+  "firstThreeSurvival": 100,
+  "meanTurns": 49.42,
+  "meanBattles": 11.32,
+  "estimatedMinutes": 16.4,
+  "archetypes": {
+    "ember": {
+      "runs": 402,
+      "wins": 124,
+      "clearRate": 30.85
+    },
+    "poison": {
+      "runs": 399,
+      "wins": 172,
+      "clearRate": 43.11
+    },
+    "guard": {
+      "runs": 399,
+      "wins": 143,
+      "clearRate": 35.84
+    }
+  },
+  "characters": {
+    "warden": {
+      "runs": 400,
+      "wins": 115,
+      "clearRate": 28.75
+    },
+    "herbalist": {
+      "runs": 400,
+      "wins": 168,
+      "clearRate": 42
+    },
+    "lamplighter": {
+      "runs": 400,
+      "wins": 156,
+      "clearRate": 39
+    }
+  },
+  "meanEmpowers": 12.65,
+  "meanRekindles": 2.39,
+  "meanRecovered": 7.04,
+  "crossBreakdown": {
+    "warden": {
+      "ember": {
+        "runs": 134,
+        "wins": 26,
+        "clearRate": 19.4
+      },
+      "poison": {
+        "runs": 133,
+        "wins": 53,
+        "clearRate": 39.85
+      },
+      "guard": {
+        "runs": 133,
+        "wins": 36,
+        "clearRate": 27.07
+      }
+    },
+    "herbalist": {
+      "ember": {
+        "runs": 134,
+        "wins": 55,
+        "clearRate": 41.04
+      },
+      "poison": {
+        "runs": 133,
+        "wins": 58,
+        "clearRate": 43.61
+      },
+      "guard": {
+        "runs": 133,
+        "wins": 55,
+        "clearRate": 41.35
+      }
+    },
+    "lamplighter": {
+      "ember": {
+        "runs": 134,
+        "wins": 43,
+        "clearRate": 32.09
+      },
+      "poison": {
+        "runs": 133,
+        "wins": 61,
+        "clearRate": 45.86
+      },
+      "guard": {
+        "runs": 133,
+        "wins": 52,
+        "clearRate": 39.1
+      }
+    }
+  },
+  "variantEncounters": {
+    "cinderseal": 522,
+    "mirror": 474,
+    "tithe": 509
+  },
+  "deaths": {
+    "忘川织母": 665,
+    "失忆灯灵": 71,
+    "纸人军": 9,
+    "红线傀": 4,
+    "折影客": 3,
+    "中毒": 2,
+    "织灰娘": 2,
+    "沉船翁": 2,
+    "灼烧爆发": 2,
+    "百裂瓷偶": 1
+  },
+  "timeouts": 0,
+  "checks": {
+    "withinClearRateTarget": true,
+    "zeroTimeouts": true
+  },
+  "codeHashes": {
+    "js/ai.js": "bfcb22ba1ed0affd500029e0c08c3b3a10e7779988ed779d1630157b50660ec2",
+    "js/combat.js": "b46c878e2b736ffd759358813e3dbdc73f695a286722fb37bb9656b4646da19a",
+    "js/data/cards.js": "24c7980b54ebfb852407085ef1ee38035c88f5e5a579af0e3324c2dbdd3f9c2d",
+    "js/data/characters.js": "71481cc644aab3ebf75f0f46acea93f8f4136e0aedf61625b5a1d69a6e062dc3",
+    "js/enemies.js": "fcb5e2e22fec13ca93cc557fb9e0f7893867bb9b619f1b476386f0737ae692ff",
+    "js/map.js": "73cc41580b6c15f70a25425de9a8ae05e4f71b5ac9cd0a3b613d2e5ecaa29d9c",
+    "js/relics.js": "321bae62c920ce2f41583c6afb4bf583133911e92256ffa2f1cde9b3db8da9b0",
+    "js/data/relics.js": "808fc47512142332166d7601fa94ebe83fda488cdfd8d05748d2cf4ef1bb29a1",
+    "tests/harness.cjs": "e85469b4f49becae302b4ec35a43449f33bbc99a19d873eedbbdbbebd71c513a"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "format": "v6-data-uri",
+  "output": "/tmp/ember-v7-320-unpacked.html",
+  "bytes": 4264600,
+  "sha256": "5ba0a134c117c3192650b2b1d0b1c6941c8a230532ed75a1413988654f1fbbe5",
+  "uniqueAssets": 54,
+  "aliases": 21,
+  "assetBytes": 2322213,
+  "sourceJsBytes": 857646,
+  "sourceCssBytes": 300544,
+  "imageTransform": "portraits resized to <= 320px, Lanczos, WebP quality=90 alpha_quality=90",
+  "portraitWidth": 320,
+  "encodedAssetBytes": null,
+  "sourceJsPackedBytes": null,
+  "sourceCssPackedBytes": null,
+  "runtimeBytes": null
+}

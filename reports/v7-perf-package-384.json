@@ -1,0 +1,17 @@
+{
+  "format": "lossless-deflate-base85",
+  "output": "dist/ember-spire-single-384.html",
+  "bytes": 4069611,
+  "sha256": "13876ebe1f3fd9ef550a1ce5bc0cbe0956888b3d22972a21852c246bd186916e",
+  "uniqueAssets": 53,
+  "aliases": 22,
+  "assetBytes": 2982178,
+  "sourceJsBytes": 857646,
+  "sourceCssBytes": 83914,
+  "imageTransform": "portraits resized to <= 384px, Lanczos, WebP quality=90 alpha_quality=90",
+  "portraitWidth": 384,
+  "encodedAssetBytes": 3727800,
+  "sourceJsPackedBytes": 298519,
+  "sourceCssPackedBytes": 25897,
+  "runtimeBytes": 6898
+}

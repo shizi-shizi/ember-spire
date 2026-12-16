@@ -1,0 +1,5437 @@
+{
+  "schema": 1,
+  "created": "2026-12-15T20:18:15.886Z",
+  "mode": "profile",
+  "reps": 3,
+  "duration": 1800,
+  "method": {
+    "browser": "Playwright Chromium headless default software rendering; no GPU/CPU throttling",
+    "control": "Same ONE PAGE navigates to control before AND after every game sample; CSS transform/opacity square; no background game/control pages",
+    "normalization": "game FPS / mean(bracketing control FPS); medians of repeated paired ratios, not ratio of unrelated runs",
+    "windows": "1800ms default; first 800ms separately; effect starts on first rAF; no screenshots or tracing during FPS samples",
+    "limitations": "Shared VM and software rendering proxy only; control detects scheduling contention but cannot model GPU contention; physical-phone 60 FPS remains unverified",
+    "host": {
+      "cpus": 4,
+      "load": [
+        2.71,
+        6.97,
+        4.51
+      ]
+    },
+    "baseline": "versions/v6.html (unchanged 6.0.0)"
+  },
+  "cases": [
+    {
+      "edition": "v6",
+      "viewport": "844x390",
+      "kind": "idle",
+      "ablation": "normal",
+      "samples": [
+        {
+          "pre": {
+            "fps": 32.09600893106335,
+            "meanMs": 31.156521739130437,
+            "maxMs": 66.79999999999995,
+            "over33": 7,
+            "first800": {
+              "fps": 32.09600893106335,
+              "meanMs": 31.156521739130437,
+              "maxMs": 66.79999999999995,
+              "over33": 7
+            },
+            "deltas": [
+              16.599999999999966,
+              16.600000000000023,
+              66.69999999999999,
+              16.69999999999999,
+              16.700000000000045,
+              66.69999999999993,
+              16.5,
+              16.700000000000045,
+              66.79999999999995,
+              16.600000000000023,
+              16.600000000000023,
+              66.70000000000005,
+              16.699999999999932,
+              16.700000000000045,
+              16.600000000000023,
+              50,
+              16.699999999999932,
+              16.700000000000045,
+              66.60000000000002,
+              16.59999999999991,
+              16.800000000000068,
+              66.60000000000002,
+              16.700000000000045
+            ],
+            "mutations": {
+              "added": 0,
+              "removed": 0,
+              "attributes": 0
+            },
+            "maxFx": 0,
+            "domNodes": 5,
+            "quality": null,
+            "backend": null
+          },
+          "game": {
+            "fps": 3.025108399717657,
+            "meanMs": 330.5666666666666,
+            "maxMs": 516.7000000000007,
+            "over33": 6,
+            "first800": {
+              "fps": 1.9353590090961845,
+              "meanMs": 516.7000000000007,
+              "maxMs": 516.7000000000007,
+              "over33": 1
+            },
+            "deltas": [
+              516.7000000000007,
+              366.6999999999989,
+              216.60000000000036,
+              216.70000000000073,
+              466.6999999999989,
+              200
+            ],
+            "mutations": {
+              "added": 0,
+              "removed": 0,
+              "attributes": 0
+            },
+            "maxFx": 0,
+            "domNodes": 171,
+            "quality": null,
+            "backend": {
+              "animation": "native",
+              "particles": "tsParticles",
+              "reduced": false
+            }
+          },
+          "post": {
+            "fps": 8.571428571428571,
+            "meanMs": 116.66666666666667,
+            "maxMs": 283.30000000000007,
+            "over33": 4,
+            "first800": {
+              "fps": 8.571428571428571,
+              "meanMs": 116.66666666666667,
+              "maxMs": 283.30000000000007,
+              "over33": 4
+            },
+            "deltas": [
+              283.30000000000007,
+              216.69999999999993,
+              100,
+              66.60000000000014,
+              16.699999999999818,
+              16.700000000000045
+            ],
+            "mutations": {
+              "added": 0,
+              "removed": 0,
+              "attributes": 0
+            },
+            "maxFx": 0,
+            "domNodes": 5,
+            "quality": null,
+            "backend": null
+          },
+          "normalizedFps": 0.14877300294774126,
+          "navigationMs": 5613,
+          "costs": {
+            "TaskDuration": 0.226,
+            "ScriptDuration": 0.009,
+            "LayoutDuration": 0,
+            "RecalcStyleDuration": 0.013,
+            "LayoutCount": 1,
+            "RecalcStyleCount": 7
+          },
+          "decode": {
+            "decodeMs": 683.1999999999534,
+            "images": [
+              {
+                "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAw",
+                "width": 225,
+                "height": 150,
+                "displayWidth": 844,
+                "displayHeight": 352,
+                "ms": 94.89999999990687
+              },
+              {
+                "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAw",
+                "width": 225,
+                "height": 150,
+                "displayWidth": 844,
+                "displayHeight": 352,
+                "ms": 94.80000000004657
+              },
+              {
+                "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAw",
+                "width": 225,
+                "height": 150,
+                "displayWidth": 844,
+                "displayHeight": 352,
+                "ms": 94.80000000004657
+              },
+              {
+                "src": "data:image/webp;base64,UklGRsa6AQBXRUJQVlA4WAoAAAAQAAAAnwEAPwMAQUxQSM8",
+                "width": 416,
+                "height": 832,
+                "displayWidth": 145,
+                "displayHeight": 125,
+                "ms": 406.9000000001397
+              },
+              {
+                "src": "data:image/webp;base64,UklGRnqBAQBXRUJQVlA4WAoAAAAQAAAAnwEAPwMAQUxQSHc",
+                "width": 416,
+                "height": 832,
+                "displayWidth": 150,
+                "displayHeight": 125,
+                "ms": 683
+              },
+              {
+                "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAw",
+                "width": 229,
+                "height": 150,
+                "displayWidth": 94,
+                "displayHeight": 26,
+                "ms": 94.80000000004657
+              },
+              {
+                "src": "data:image/webp;base64,UklGRg5SAABXRUJQVlA4IAJSAADwIAGdASqAAQABPmEokEW",
+                "width": 384,
+                "height": 256,
+                "displayWidth": 94,
+                "displayHeight": 26,
+                "ms": 683
+              },
+              {
+                "src": "data:image/webp;base64,UklGRg5SAABXRUJQVlA4IAJSAADwIAGdASqAAQABPmEokEW",
+                "width": 384,
+                "height": 256,
+                "displayWidth": 94,
+                "displayHeight": 26,
+                "ms": 683
+              },
+              {
+                "src": "data:image/webp;base64,UklGRg5SAABXRUJQVlA4IAJSAADwIAGdASqAAQABPmEokEW",
+                "width": 384,
+                "height": 256,
+                "displayWidth": 94,
+                "displayHeight": 26,
+                "ms": 683.1000000000931
+              },
+              {
+                "src": "data:image/webp;base64,UklGRg5SAABXRUJQVlA4IAJSAADwIAGdASqAAQABPmEokEW",
+                "width": 384,
+                "height": 256,
+                "displayWidth": 94,
+                "displayHeight": 26,
+                "ms": 683.1000000000931
+              }
+            ]
+          },
+          "hostLoad": [
+            2.19,
+            6.65,
+            4.44
+          ]
+        },
+        {
+          "pre": {
+            "fps": 30,
+            "meanMs": 33.333333333333336,
+            "maxMs": 66.70000000000005,
+            "over33": 7,
+            "first800": {
+              "fps": 30,
+              "meanMs": 33.333333333333336,
+              "maxMs": 66.70000000000005,
+              "over33": 7
+            },
+            "deltas": [
+              66.69999999999999,
+              16.600000000000023,
+              16.69999999999999,
+              66.69999999999999,
+              16.600000000000023,
+              16.80000000000001,
+              66.5,
+              16.799999999999955,
+              16.600000000000023,
+              66.70000000000005,
+              16.699999999999932,
+              16.600000000000023,
+              66.70000000000005,
+              16.59999999999991,
+              16.700000000000045,
+              66.60000000000002,
+              16.699999999999932,
+              16.700000000000045,
+              66.70000000000005,
+              16.59999999999991,
+              16.700000000000045
+            ],
+            "mutations": {
+              "added": 0,
+              "removed": 0,
+              "attributes": 0
+            },
+            "maxFx": 0,
+            "domNodes": 5,
+            "quality": null,
+            "backend": null
+          },
+          "game": {
+            "fps": 4.73709142586452,
+            "meanMs": 211.09999999999997,
+            "maxMs": 416.60000000000036,
+            "over33": 8,
+            "first800": {
+              "fps": 2.9269720474169465,
+              "meanMs": 341.6500000000001,
+              "maxMs": 416.60000000000036,
+              "over33": 2
+            },
+            "deltas": [
+              416.60000000000036,
+              266.6999999999998,
+              233.30000000000018,
+              383.2999999999993,
+              183.30000000000018,
+              33.400000000000546,
+              100,
+              100,
+              183.29999999999927
+            ],
+            "mutations": {
+              "added": 0,
+              "removed": 0,
+              "attributes": 0
+            },
+            "maxFx": 0,
+            "domNodes": 171,
+            "quality": null,
+            "backend": {
+              "animation": "native",
+              "particles": "tsParticles",
+              "reduced": false
+            }
+          },
+          "post": {
+            "fps": 34.280817026139125,
+            "meanMs": 29.170833333333334,
+            "maxMs": 66.70000000000005,
+            "over33": 7,
+            "first800": {
+              "fps": 34.280817026139125,
+              "meanMs": 29.170833333333334,
+              "maxMs": 66.70000000000005,
+              "over33": 7
+            },
+            "deltas": [
+              66.70000000000005,
+              16.600000000000023,
+              16.799999999999955,
+              16.600000000000023,
+              50,
+              16.600000000000023,
+              16.799999999999955,
+              16.600000000000023,
+              50,
+              16.699999999999932,
+              16.600000000000023,
+              66.70000000000005,
+              16.699999999999932,
+              16.600000000000023,
+              16.700000000000045,
+              49.999999999999886,
+              16.700000000000045,
+              16.600000000000136,
+              66.69999999999982,
+              16.700000000000045,
+              16.600000000000136,
+              66.69999999999982,
+              16.700000000000045,
+              16.700000000000045
+            ],
+            "mutations": {
+              "added": 0,
+              "removed": 0,
+              "attributes": 0
+            },
+            "maxFx": 0,
+            "domNodes": 5,
+            "quality": null,
+            "backend": null
+          },
+          "normalizedFps": 0.14738740560619296,
+          "navigationMs": 2732,
+          "costs": {
+            "TaskDuration": 0.151,
+            "ScriptDuration": 0.011,
+            "LayoutDuration": 0,
+            "RecalcStyleDuration": 0.011,
+            "LayoutCount": 1,
+            "RecalcStyleCount": 10
+          },
+          "decode": {
+            "decodeMs": 598.1999999999534,
+            "images": [
+              {
+                "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAw",
+                "width": 225,
+                "height": 150,
+                "displayWidth": 844,
+                "displayHeight": 352,
+                "ms": 8.399999999906868
+              },
+              {
+                "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAw",
+                "width": 225,
+                "height": 150,
+                "displayWidth": 844,
+                "displayHeight": 352,
+                "ms": 8.399999999906868
+              },
+              {
+                "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAw",
+                "width": 225,
+                "height": 150,
+                "displayWidth": 844,
+                "displayHeight": 352,
+                "ms": 8.399999999906868
+              },
+              {
+                "src": "data:image/webp;base64,UklGRsa6AQBXRUJQVlA4WAoAAAAQAAAAnwEAPwMAQUxQSM8",
+                "width": 416,
+                "height": 832,
+                "displayWidth": 145,
+                "displayHeight": 125,
+                "ms": 397.19999999995343
+              },
+              {
+                "src": "data:image/webp;base64,UklGRnqBAQBXRUJQVlA4WAoAAAAQAAAAnwEAPwMAQUxQSHc",
+                "width": 416,
+                "height": 832,
+                "displayWidth": 150,
+                "displayHeight": 125,
+                "ms": 596.0999999998603
+              },
+              {
+                "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAw",
+                "width": 229,
+                "height": 150,
+                "displayWidth": 94,
+                "displayHeight": 26,
+                "ms": 8.399999999906868
+              },
+              {
+                "src": "data:image/webp;base64,UklGRg5SAABXRUJQVlA4IAJSAADwIAGdASqAAQABPmEokEW",
+                "width": 384,
+                "height": 256,
+                "displayWidth": 94,
+                "displayHeight": 26,
+                "ms": 596.0999999998603
+              },
+              {
+                "src": "data:image/webp;base64,UklGRg5SAABXRUJQVlA4IAJSAADwIAGdASqAAQABPmEokEW",
+                "width": 384,
+                "height": 256,
+                "displayWidth": 94,
+                "displayHeight": 26,
+                "ms": 596.8999999999069
+              },
+              {
+                "src": "data:image/webp;base64,UklGRg5SAABXRUJQVlA4IAJSAADwIAGdASqAAQABPmEokEW",
+                "width": 384,
+                "height": 256,
+                "displayWidth": 94,
+                "displayHeight": 26,
+                "ms": 597.8000000000466
+              },
+              {
+                "src": "data:image/webp;base64,UklGRg5SAABXRUJQVlA4IAJSAADwIAGdASqAAQABPmEokEW",
+                "width": 384,
+                "height": 256,
+                "displayWidth": 94,
+                "displayHeight": 26,
+                "ms": 598
+              }
+            ]
+          },
+          "hostLoad": [
+            2.08,
+            6.48,
+            4.41
+          ]
+        },
+        {
+          "pre": {
+            "fps": 30,
+            "meanMs": 33.333333333333336,
+            "maxMs": 66.70000000000005,
+            "over33": 7,
+            "first800": {
+              "fps": 30,
+              "meanMs": 33.333333333333336,
+              "maxMs": 66.70000000000005,
+              "over33": 7
+            },
+            "deltas": [
+              66.69999999999999,
+              16.600000000000023,
+              16.69999999999999,
+              66.69999999999999,
+              16.600000000000023,
+              16.69999999999999,
+              66.70000000000005,
+              16.59999999999991,
+              16.700000000000045,
+              66.70000000000005,
+              16.59999999999991,
+              16.700000000000045,
+              66.70000000000005,
+              16.59999999999991,
+              16.700000000000045,
+              66.70000000000005,
+              16.59999999999991,
+              16.700000000000045,
+              66.60000000000002,
+              16.699999999999932,
+              16.700000000000045
+            ],
+            "mutations": {
+              "added": 0,
+              "removed": 0,
+              "attributes": 0
+            },
+            "maxFx": 0,
+            "domNodes": 5,
+            "quality": null,
+            "backend": null
+          },
+          "game": {
+            "fps": 3.0509508796908364,
+            "meanMs": 327.7666666666667,
+            "maxMs": 699.9000000000005,
+            "over33": 6,
+            "first800": {
+              "fps": 2.727024815925826,
+              "meanMs": 366.6999999999998,
+              "maxMs": 366.6999999999998,
+              "over33": 1
+            },
+            "deltas": [
+              366.6999999999998,
+              699.9000000000005,
+              216.59999999999945,
+              300.10000000000036,
+              183.30000000000018,
+              200
+            ],
+            "mutations": {
+              "added": 0,
+              "removed": 0,
+              "attributes": 0
+            },
+            "maxFx": 0,
+            "domNodes": 171,
+            "quality": null,
+            "backend": {
+              "animation": "native",
+              "particles": "tsParticles",
+              "reduced": false
+            }
+          },
+          "post": {
+            "fps": 30.700530281886685,
+            "meanMs": 32.57272727272727,
+            "maxMs": 66.69999999999993,
+            "over33": 7,
+            "first800": {
+              "fps": 30.700530281886685,
+              "meanMs": 32.57272727272727,
+              "maxMs": 66.69999999999993,
+              "over33": 7
+            },
+            "deltas": [
+              16.599999999999966,
+              16.700000000000045,
+              66.69999999999993,
+              16.600000000000023,
+              16.700000000000045,
+              66.69999999999993,
+              16.600000000000023,
+              16.700000000000045,
+              66.60000000000002,
+              16.699999999999932,
+              16.700000000000045,
+              66.60000000000002,
+              16.699999999999932,
+              16.700000000000045,
+              66.69999999999993,
+              16.600000000000023,
+              16.700000000000045,
+              66.69999999999993,
+              16.600000000000136,
+              16.699999999999818,
+              66.60000000000014,
+              16.700000000000045
+            ],
+            "mutations": {
+              "added": 0,
+              "removed": 0,
+              "attributes": 0
+            },
+            "maxFx": 0,
+            "domNodes": 5,
+            "quality": null,
+            "backend": null
+          },
+          "normalizedFps": 0.10052468621023741,
+          "navigationMs": 3387,
+          "costs": {
+            "TaskDuration": 1.044,
+            "ScriptDuration": 0.031,
+            "LayoutDuration": 0.001,
+            "RecalcStyleDuration": 0.159,
+            "LayoutCount": 1,
+            "RecalcStyleCount": 7
+          },
+          "decode": {
+            "decodeMs": 597.7999999998137,
+            "images": [
+              {
+                "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAw",
+                "width": 225,
+                "height": 150,
+                "displayWidth": 844,
+                "displayHeight": 352,
+                "ms": 69.89999999990687
+              },
+              {
+                "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAw",
+                "width": 225,
+                "height": 150,
+                "displayWidth": 844,
+                "displayHeight": 352,
+                "ms": 70
+              },
+              {
+                "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAw",
+                "width": 225,
+                "height": 150,
+                "displayWidth": 844,
+                "displayHeight": 352,
+                "ms": 70
+              },
+              {
+                "src": "data:image/webp;base64,UklGRsa6AQBXRUJQVlA4WAoAAAAQAAAAnwEAPwMAQUxQSM8",
+                "width": 416,
+                "height": 832,
+                "displayWidth": 145,
+                "displayHeight": 125,
+                "ms": 295
+              },
+              {
+                "src": "data:image/webp;base64,UklGRnqBAQBXRUJQVlA4WAoAAAAQAAAAnwEAPwMAQUxQSHc",
+                "width": 416,
+                "height": 832,
+                "displayWidth": 150,
+                "displayHeight": 125,
+                "ms": 593.3999999999069
+              },
+              {
+                "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAw",
+                "width": 229,
+                "height": 150,
+                "displayWidth": 94,
+                "displayHeight": 26,
+                "ms": 70
+              },
+              {
+                "src": "data:image/webp;base64,UklGRg5SAABXRUJQVlA4IAJSAADwIAGdASqAAQABPmEokEW",
+                "width": 384,
+                "height": 256,
+                "displayWidth": 94,
+                "displayHeight": 26,
+                "ms": 597.6999999999534
+              },
+              {
+                "src": "data:image/webp;base64,UklGRg5SAABXRUJQVlA4IAJSAADwIAGdASqAAQABPmEokEW",
+                "width": 384,
+                "height": 256,
+                "displayWidth": 94,
+                "displayHeight": 26,
+                "ms": 597.7999999998137
+              },
+              {
+                "src": "data:image/webp;base64,UklGRg5SAABXRUJQVlA4IAJSAADwIAGdASqAAQABPmEokEW",
+                "width": 384,
+                "height": 256,
+                "displayWidth": 94,
+                "displayHeight": 26,
+                "ms": 597.7999999998137
+              },
+              {
+                "src": "data:image/webp;base64,UklGRg5SAABXRUJQVlA4IAJSAADwIAGdASqAAQABPmEokEW",
+                "width": 384,
+                "height": 256,
+                "displayWidth": 94,
+                "displayHeight": 26,
+                "ms": 597.7999999998137
+              }
+            ]
+          },
+          "hostLoad": [
+            1.84,
+            6.28,
+            4.37
+          ]
+        }
+      ],
+      "medianFps": 3.051,
+      "medianActiveFps": 2.727,
+      "medianControlFps": 30.35,
+      "medianNormalizedFps": 0.147,
+      "medianTaskMs": 226,
+      "medianScriptMs": 11,
+      "medianLayoutMs": 0
+    },
+    {
+      "edition": "v6",
+      "viewport": "844x390",
+      "kind": "idle",
+      "ablation": "particles",
+      "samples": [
+        {
+          "pre": {
+            "fps": 26.512762406577394,
+            "meanMs": 37.71768421052632,
+            "maxMs": 83.30000000000001,
+            "over33": 7,
+            "first800": {
+              "fps": 26.512762406577394,
+              "meanMs": 37.71768421052632,
+              "maxMs": 83.30000000000001,
+              "over33": 7
+            },
+            "deltas": [
+              16.636000000000024,
+              16.69999999999999,
+              83.30000000000001,
+              16.599999999999966,
+              83.30000000000001,
+              16.700000000000045,
+              66.69999999999993,
+              16.700000000000045,
+              16.699999999999932,
+              66.60000000000002,
+              16.700000000000045,
+              16.699999999999932,
+              83.20000000000005,
+              16.700000000000045,
+              66.69999999999993,
+              16.700000000000045,
+              16.699999999999932,
+              66.60000000000002,
+              16.700000000000045
+            ],
+            "mutations": {
+              "added": 0,
+              "removed": 0,
+              "attributes": 0
+            },
+            "maxFx": 0,
+            "domNodes": 5,
+            "quality": null,
+            "backend": null
+          },
+          "game": {
+            "fps": 6.055601431323975,
+            "meanMs": 165.13636363636363,
+            "maxMs": 283.3000000000002,
+            "over33": 11,
+            "first800": {
+              "fps": 6.25,
+              "meanMs": 160,
+              "maxMs": 266.7000000000007,
+              "over33": 5
+            },
+            "deltas": [
+              116.69999999999982,
+              183.30000000000018,
+              116.69999999999982,
+              116.59999999999945,
+              266.7000000000007,
+              99.89999999999964,
+              200,
+              116.69999999999982,
+              116.69999999999982,
+              283.3000000000002,
+              199.90000000000055
+            ],
+            "mutations": {
+              "added": 0,
+              "removed": 0,
+              "attributes": 0
+            },
+            "maxFx": 0,
+            "domNodes": 172,
+            "quality": null,
+            "backend": {
+              "animation": "native",
+              "particles": "tsParticles",
+              "reduced": false
+            }
+          },
+          "post": {
+            "fps": 30.700530281886692,
+            "meanMs": 32.57272727272727,
+            "maxMs": 66.70000000000005,
+            "over33": 7,
+            "first800": {
+              "fps": 30.700530281886692,
+              "meanMs": 32.57272727272727,
+              "maxMs": 66.70000000000005,
+              "over33": 7
+            },
+            "deltas": [
+              16.69999999999999,
+              66.60000000000002,
+              16.599999999999966,
+              16.69999999999999,
+              66.70000000000005,
+              16.599999999999966,
+              16.69999999999999,
+              66.70000000000005,
+              16.699999999999932,
+              16.600000000000023,
+              66.70000000000005,
+              16.699999999999932,
+              16.600000000000023,
+              66.70000000000005,
+              16.600000000000023,
+              16.699999999999932,
+              66.70000000000005,
+              16.699999999999932,
+              16.600000000000023,
+              66.70000000000005,
+              16.600000000000023,
+              16.699999999999932
+            ],
+            "mutations": {
+              "added": 0,
+              "removed": 0,
+              "attributes": 0
+            },
+            "maxFx": 0,
+            "domNodes": 5,
+            "quality": null,
+            "backend": null
+          },
+          "normalizedFps": 0.21168512234727457,
+          "navigationMs": 3711,
+          "costs": {
+            "TaskDuration": 0.047,
+            "ScriptDuration": 0.004,
+            "LayoutDuration": 0,
+            "RecalcStyleDuration": 0.01,
+            "LayoutCount": 0,
+            "RecalcStyleCount": 12
+          },
+          "decode": {
+            "decodeMs": 701.5,
+            "images": [
+              {
+                "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAw",
+                "width": 225,
+                "height": 150,
+                "displayWidth": 844,
+                "displayHeight": 352,
+                "ms": 3.800000000046566
+              },
+              {
+                "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAw",
+                "width": 225,
+                "height": 150,
+                "displayWidth": 844,
+                "displayHeight": 352,
+                "ms": 3.800000000046566
+              },
+              {
+                "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAw",
+                "width": 225,
+                "height": 150,
+                "displayWidth": 844,
+                "displayHeight": 352,
+                "ms": 3.800000000046566
+              },
+              {
+                "src": "data:image/webp;base64,UklGRsa6AQBXRUJQVlA4WAoAAAAQAAAAnwEAPwMAQUxQSM8",
+                "width": 416,
+                "height": 832,
+                "displayWidth": 145,
+                "displayHeight": 125,
+                "ms": 392.39999999990687
+              },
+              {
+                "src": "data:image/webp;base64,UklGRnqBAQBXRUJQVlA4WAoAAAAQAAAAnwEAPwMAQUxQSHc",
+                "width": 416,
+                "height": 832,
+                "displayWidth": 150,
+                "displayHeight": 125,
+                "ms": 691.5999999998603
+              },
+              {
+                "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAw",
+                "width": 229,
+                "height": 150,
+                "displayWidth": 94,
+                "displayHeight": 26,
+                "ms": 3.699999999953434
+              },
+              {
+                "src": "data:image/webp;base64,UklGRg5SAABXRUJQVlA4IAJSAADwIAGdASqAAQABPmEokEW",
+                "width": 384,
+                "height": 256,
+                "displayWidth": 94,
+                "displayHeight": 26,
+                "ms": 701.3999999999069
+              },
+              {
+                "src": "data:image/webp;base64,UklGRg5SAABXRUJQVlA4IAJSAADwIAGdASqAAQABPmEokEW",
+                "width": 384,
+                "height": 256,
+                "displayWidth": 94,
+                "displayHeight": 26,
+                "ms": 701.3999999999069
+              },
+              {
+                "src": "data:image/webp;base64,UklGRg5SAABXRUJQVlA4IAJSAADwIAGdASqAAQABPmEokEW",
+                "width": 384,
+                "height": 256,
+                "displayWidth": 94,
+                "displayHeight": 26,
+                "ms": 701.3999999999069
+              },
+              {
+                "src": "data:image/webp;base64,UklGRg5SAABXRUJQVlA4IAJSAADwIAGdASqAAQABPmEokEW",
+                "width": 384,
+                "height": 256,
+                "displayWidth": 94,
+                "displayHeight": 26,
+                "ms": 701.3999999999069
+              }
+            ]
+          },
+          "hostLoad": [
+            1.55,
+            6.07,
+            4.32
+          ]
+        },
+        {
+          "pre": {
+            "fps": 29.30505163271002,
+            "meanMs": 34.12380952380953,
+            "maxMs": 83.29999999999995,
+            "over33": 7,
+            "first800": {
+              "fps": 29.30505163271002,
+              "meanMs": 34.12380952380953,
+              "maxMs": 83.29999999999995,
+              "over33": 7
+            },
+            "deltas": [
+              16.700000000000017,
+              66.59999999999997,
+              16.600000000000023,
+              16.80000000000001,
+              66.59999999999997,
+              16.600000000000023,
+              16.69999999999999,
+              66.69999999999999,
+              16.700000000000045,
+              16.699999999999932,
+              66.60000000000002,
+              16.600000000000023,
+              83.29999999999995,
+              16.800000000000068,
+              16.600000000000023,
+              66.59999999999991,
+              16.800000000000068,
+              16.600000000000023,
+              66.69999999999993,
+              16.600000000000023,
+              16.700000000000045
+            ],
+            "mutations": {
+              "added": 0,
+              "removed": 0,
+              "attributes": 0
+            },
+            "maxFx": 0,
+            "domNodes": 5,
+            "quality": null,
+            "backend": null
+          },
+          "game": {
+            "fps": 5.7897784093899665,
+            "meanMs": 172.71818181818188,
+            "maxMs": 283.1999999999998,
+            "over33": 11,
+            "first800": {
+              "fps": 6.250781347668454,
+              "meanMs": 159.9800000000001,
+              "maxMs": 233.30000000000018,
+              "over33": 5
+            },
+            "deltas": [
+              233.30000000000018,
+              83.30000000000018,
+              200.10000000000036,
+              116.59999999999945,
+              166.60000000000036,
+              133.39999999999964,
+              183.30000000000018,
+              183.30000000000018,
+              133.39999999999964,
+              183.40000000000055,
+              283.1999999999998
+            ],
+            "mutations": {
+              "added": 0,
+              "removed": 0,
+              "attributes": 0
+            },
+            "maxFx": 0,
+            "domNodes": 172,
+            "quality": null,
+            "backend": {
+              "animation": "native",
+              "particles": "tsParticles",
+              "reduced": false
+            }
+          },
+          "post": {
+            "fps": 35.71428571428572,
+            "meanMs": 27.999999999999996,
+            "maxMs": 66.69999999999993,
+            "over33": 7,
+            "first800": {
+              "fps": 35.71428571428572,
+              "meanMs": 27.999999999999996,
+              "maxMs": 66.69999999999993,
+              "over33": 7
+            },
+            "deltas": [
+              16.599999999999966,
+              16.700000000000045,
+              16.69999999999999,
+              50,
+              16.599999999999966,
+              16.700000000000045,
+              66.59999999999997,
+              16.69999999999999,
+              16.700000000000045,
+              16.699999999999932,
+              50,
+              16.700000000000045,
+              16.600000000000023,
+              16.600000000000023,
+              50.09999999999991,
+              16.600000000000023,
+              16.700000000000045,
+              66.69999999999993,
+              16.600000000000023,
+              16.700000000000045,
+              66.69999999999993,
+              16.600000000000023,
+              16.700000000000045,
+              16.600000000000023,
+              50.09999999999991
+            ],
+            "mutations": {
+              "added": 0,
+              "removed": 0,
+              "attributes": 0
+            },
+            "maxFx": 0,
+            "domNodes": 5,
+            "quality": null,
+            "backend": null
+          },
+          "normalizedFps": 0.17809404542193435,
+          "navigationMs": 1688,
+          "costs": {
+            "TaskDuration": 0.042,
+            "ScriptDuration": 0.005,
+            "LayoutDuration": 0,
+            "RecalcStyleDuration": 0.005,
+            "LayoutCount": 0,
+            "RecalcStyleCount": 12
+          },
+          "decode": {
+            "decodeMs": 425.5,
+            "images": [
+              {
+                "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAw",
+                "width": 225,
+                "height": 150,
+                "displayWidth": 844,
+                "displayHeight": 352,
+                "ms": 3.0999999998603016
+              },
+              {
+                "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAw",
+                "width": 225,
+                "height": 150,
+                "displayWidth": 844,
+                "displayHeight": 352,
+                "ms": 3.199999999953434
+              },
+              {
+                "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAw",
+                "width": 225,
+                "height": 150,
+                "displayWidth": 844,
+                "displayHeight": 352,
+                "ms": 3.2999999998137355
+              },
+              {
+                "src": "data:image/webp;base64,UklGRsa6AQBXRUJQVlA4WAoAAAAQAAAAnwEAPwMAQUxQSM8",
+                "width": 416,
+                "height": 832,
+                "displayWidth": 145,
+                "displayHeight": 125,
+                "ms": 205.89999999990687
+              },
+              {
+                "src": "data:image/webp;base64,UklGRnqBAQBXRUJQVlA4WAoAAAAQAAAAnwEAPwMAQUxQSHc",
+                "width": 416,
+                "height": 832,
+                "displayWidth": 150,
+                "displayHeight": 125,
+                "ms": 403
+              },
+              {
+                "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAw",
+                "width": 229,
+                "height": 150,
+                "displayWidth": 94,
+                "displayHeight": 26,
+                "ms": 3.2999999998137355
+              },
+              {
+                "src": "data:image/webp;base64,UklGRg5SAABXRUJQVlA4IAJSAADwIAGdASqAAQABPmEokEW",
+                "width": 384,
+                "height": 256,
+                "displayWidth": 94,
+                "displayHeight": 26,
+                "ms": 406.39999999990687
+              },
+              {
+                "src": "data:image/webp;base64,UklGRg5SAABXRUJQVlA4IAJSAADwIAGdASqAAQABPmEokEW",
+                "width": 384,
+                "height": 256,
+                "displayWidth": 94,
+                "displayHeight": 26,
+                "ms": 413.5
+              },
+              {
+                "src": "data:image/webp;base64,UklGRg5SAABXRUJQVlA4IAJSAADwIAGdASqAAQABPmEokEW",
+                "width": 384,
+                "height": 256,
+                "displayWidth": 94,
+                "displayHeight": 26,
+                "ms": 424.39999999990687
+              },
+              {
+                "src": "data:image/webp;base64,UklGRg5SAABXRUJQVlA4IAJSAADwIAGdASqAAQABPmEokEW",
+                "width": 384,
+                "height": 256,
+                "displayWidth": 94,
+                "displayHeight": 26,
+                "ms": 425.5
+              }
+            ]
+          },
+          "hostLoad": [
+            1.39,
+            5.89,
+            4.28
+          ]
+        },
+        {
+          "pre": {
+            "fps": 32.09735266617358,
+            "meanMs": 31.155217391304344,
+            "maxMs": 66.70000000000005,
+            "over33": 7,
+            "first800": {
+              "fps": 32.09735266617358,
+              "meanMs": 31.155217391304344,
+              "maxMs": 66.70000000000005,
+              "over33": 7
+            },
+            "deltas": [
+              0,
+              16.569999999999993,
+              16.80000000000001,
+              66.59999999999997,
+              16.700000000000045,
+              16.600000000000023,
+              66.69999999999993,
+              16.600000000000023,
+              16.700000000000045,
+              66.69999999999993,
+              16.700000000000045,
+              16.600000000000023,
+              66.69999999999993,
+              16.700000000000045,
+              16.600000000000023,
+              66.69999999999993,
+              16.600000000000023,
+              16.700000000000045,
+              66.70000000000005,
+              16.699999999999818,
+              16.700000000000045,
+              66.60000000000014,
+              16.59999999999991
+            ],
+            "mutations": {
+              "added": 0,
+              "removed": 0,
+              "attributes": 0
+            },
+            "maxFx": 0,
+            "domNodes": 5,
+            "quality": null,
+            "backend": null
+          },
+          "game": {
+            "fps": 2.086920227474304,
+            "meanMs": 479.1750000000002,
+            "maxMs": 800,
+            "over33": 4,
+            "first800": {
+              "fps": 1.25,
+              "meanMs": 800,
+              "maxMs": 800,
+              "over33": 1
+            },
+            "deltas": [
+              800,
+              400,
+              316.7000000000007,
+              400
+            ],
+            "mutations": {
+              "added": 0,
+              "removed": 0,
+              "attributes": 0
+            },
+            "maxFx": 0,
+            "domNodes": 172,
+            "quality": null,
+            "backend": {
+              "animation": "native",
+              "particles": "tsParticles",
+              "reduced": false
+            }
+          },
+          "post": {
+            "fps": 29.999999999999996,
+            "meanMs": 33.333333333333336,
+            "maxMs": 66.70000000000005,
+            "over33": 7,
+            "first800": {
+              "fps": 29.999999999999996,
+              "meanMs": 33.333333333333336,
+              "maxMs": 66.70000000000005,
+              "over33": 7
+            },
+            "deltas": [
+              16.69999999999999,
+              16.700000000000045,
+              66.60000000000002,
+              16.699999999999932,
+              16.700000000000045,
+              66.60000000000002,
+              16.699999999999932,
+              16.700000000000045,
+              66.60000000000002,
+              16.699999999999932,
+              16.700000000000045,
+              66.60000000000002,
+              16.699999999999932,
+              16.700000000000045,
+              66.60000000000002,
+              16.699999999999932,
+              16.600000000000023,
+              66.70000000000005,
+              16.700000000000045,
+              16.59999999999991,
+              66.70000000000005
+            ],
+            "mutations": {
+              "added": 0,
+              "removed": 0,
+              "attributes": 0
+            },
+            "maxFx": 0,
+            "domNodes": 5,
+            "quality": null,
+            "backend": null
+          },
+          "normalizedFps": 0.06721446689340482,
+          "navigationMs": 4999,
+          "costs": {
+            "TaskDuration": 0.088,
+            "ScriptDuration": 0.003,
+            "LayoutDuration": 0,
+            "RecalcStyleDuration": 0.002,
+            "LayoutCount": 0,
+            "RecalcStyleCount": 5
+          },
+          "decode": {
+            "decodeMs": 723.5,
+            "images": [
+              {
+                "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAw",
+                "width": 225,
+                "height": 150,
+                "displayWidth": 844,
+                "displayHeight": 352,
+                "ms": 1.6999999999534339
+              },
+              {
+                "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAw",
+                "width": 225,
+                "height": 150,
+                "displayWidth": 844,
+                "displayHeight": 352,
+                "ms": 1.8000000000465661
+              },
+              {
+                "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAw",
+                "width": 225,
+                "height": 150,
+                "displayWidth": 844,
+                "displayHeight": 352,
+                "ms": 1.8000000000465661
+              },
+              {
+                "src": "data:image/webp;base64,UklGRsa6AQBXRUJQVlA4WAoAAAAQAAAAnwEAPwMAQUxQSM8",
+                "width": 416,
+                "height": 832,
+                "displayWidth": 145,
+                "displayHeight": 125,
+                "ms": 439.5
+              },
+              {
+                "src": "data:image/webp;base64,UklGRnqBAQBXRUJQVlA4WAoAAAAQAAAAnwEAPwMAQUxQSHc",
+                "width": 416,
+                "height": 832,
+                "displayWidth": 150,
+                "displayHeight": 125,
+                "ms": 708.4000000001397
+              },
+              {
+                "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAw",
+                "width": 229,
+                "height": 150,
+                "displayWidth": 94,
+                "displayHeight": 26,
+                "ms": 1.8000000000465661
+              },
+              {
+                "src": "data:image/webp;base64,UklGRg5SAABXRUJQVlA4IAJSAADwIAGdASqAAQABPmEokEW",
+                "width": 384,
+                "height": 256,
+                "displayWidth": 94,
+                "displayHeight": 26,
+                "ms": 723.3000000000466
+              },
+              {
+                "src": "data:image/webp;base64,UklGRg5SAABXRUJQVlA4IAJSAADwIAGdASqAAQABPmEokEW",
+                "width": 384,
+                "height": 256,
+                "displayWidth": 94,
+                "displayHeight": 26,
+                "ms": 723.3000000000466
+              },
+              {
+                "src": "data:image/webp;base64,UklGRg5SAABXRUJQVlA4IAJSAADwIAGdASqAAQABPmEokEW",
+                "width": 384,
+                "height": 256,
+                "displayWidth": 94,
+                "displayHeight": 26,
+                "ms": 723.3000000000466
+              },
+              {
+                "src": "data:image/webp;base64,UklGRg5SAABXRUJQVlA4IAJSAADwIAGdASqAAQABPmEokEW",
+                "width": 384,
+                "height": 256,
+                "displayWidth": 94,
+                "displayHeight": 26,
+                "ms": 723.3000000000466
+              }
+            ]
+          },
+          "hostLoad": [
+            1.18,
+            5.69,
+            4.23
+          ]
+        }
+      ],
+      "medianFps": 5.79,
+      "medianActiveFps": 6.25,
+      "medianControlFps": 31.049,
+      "medianNormalizedFps": 0.178,
+      "medianTaskMs": 47,
+      "medianScriptMs": 4,
+      "medianLayoutMs": 0
+    },
+    {
+      "edition": "v6",
+      "viewport": "844x390",
+      "kind": "idle",
+      "ablation": "grain",
+      "samples": [
+        {
+          "pre": {
+            "fps": 30.700530281886692,
+            "meanMs": 32.57272727272727,
+            "maxMs": 66.70000000000005,
+            "over33": 7,
+            "first800": {
+              "fps": 30.700530281886692,
+              "meanMs": 32.57272727272727,
+              "maxMs": 66.70000000000005,
+              "over33": 7
+            },
+            "deltas": [
+              16.69999999999999,
+              66.60000000000002,
+              16.69999999999999,
+              16.599999999999966,
+              66.70000000000005,
+              16.69999999999999,
+              16.599999999999966,
+              66.70000000000005,
+              16.699999999999932,
+              16.600000000000023,
+              66.70000000000005,
+              16.699999999999932,
+              16.700000000000045,
+              66.60000000000002,
+              16.699999999999932,
+              16.600000000000023,
+              66.70000000000005,
+              16.600000000000023,
+              16.699999999999932,
+              66.70000000000005,
+              16.600000000000023,
+              16.699999999999932
+            ],
+            "mutations": {
+              "added": 0,
+              "removed": 0,
+              "attributes": 0
+            },
+            "maxFx": 0,
+            "domNodes": 5,
+            "quality": null,
+            "backend": null
+          },
+          "game": {
+            "fps": 3.4711891302191815,
+            "meanMs": 288.08571428571423,
+            "maxMs": 433.3000000000002,
+            "over33": 7,
+            "first800": {
+              "fps": 2.307869836141241,
+              "meanMs": 433.3000000000002,
+              "maxMs": 433.3000000000002,
+              "over33": 1
+            },
+            "deltas": [
+              433.3000000000002,
+              383.2999999999993,
+              216.70000000000073,
+              283.2999999999993,
+              200,
+              283.3000000000002,
+              216.69999999999982
+            ],
+            "mutations": {
+              "added": 0,
+              "removed": 0,
+              "attributes": 0
+            },
+            "maxFx": 0,
+            "domNodes": 172,
+            "quality": null,
+            "backend": {
+              "animation": "native",
+              "particles": "tsParticles",
+              "reduced": false
+            }
+          },
+          "post": {
+            "fps": 25.118615685180014,
+            "meanMs": 39.81111111111111,
+            "maxMs": 133.29999999999995,
+            "over33": 7,
+            "first800": {
+              "fps": 25.118615685180014,
+              "meanMs": 39.81111111111111,
+              "maxMs": 133.29999999999995,
+              "over33": 7
+            },
+            "deltas": [
+              133.29999999999995,
+              66.70000000000005,
+              16.699999999999932,
+              16.700000000000045,
+              66.60000000000002,
+              16.699999999999932,
+              16.600000000000023,
+              66.60000000000002,
+              16.700000000000045,
+              83.29999999999995,
+              16.700000000000045,
+              16.700000000000045,
+              66.59999999999991,
+              16.799999999999955,
+              16.600000000000136,
+              16.59999999999991,
+              50.09999999999991,
+              16.600000000000136
+            ],
+            "mutations": {
+              "added": 0,
+              "removed": 0,
+              "attributes": 0
+            },
+            "maxFx": 0,
+            "domNodes": 5,
+            "quality": null,
+            "backend": null
+          },
+          "normalizedFps": 0.12437270653575327,
+          "navigationMs": 2134,
+          "costs": {
+            "TaskDuration": 0.169,
+            "ScriptDuration": 0.019,
+            "LayoutDuration": 0,
+            "RecalcStyleDuration": 0.003,
+            "LayoutCount": 1,
+            "RecalcStyleCount": 8
+          },
+          "decode": {
+            "decodeMs": 510.39999999990687,
+            "images": [
+              {
+                "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAw",
+                "width": 225,
+                "height": 150,
+                "displayWidth": 844,
+                "displayHeight": 352,
+                "ms": 0.7000000001862645
+              },
+              {
+                "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAw",
+                "width": 225,
+                "height": 150,
+                "displayWidth": 844,
+                "displayHeight": 352,
+                "ms": 0.7000000001862645
+              },
+              {
+                "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAw",
+                "width": 225,
+                "height": 150,
+                "displayWidth": 844,
+                "displayHeight": 352,
+                "ms": 0.7000000001862645
+              },
+              {
+                "src": "data:image/webp;base64,UklGRsa6AQBXRUJQVlA4WAoAAAAQAAAAnwEAPwMAQUxQSM8",
+                "width": 416,
+                "height": 832,
+                "displayWidth": 145,
+                "displayHeight": 125,
+                "ms": 276.80000000004657
+              },
+              {
+                "src": "data:image/webp;base64,UklGRnqBAQBXRUJQVlA4WAoAAAAQAAAAnwEAPwMAQUxQSHc",
+                "width": 416,
+                "height": 832,
+                "displayWidth": 150,
+                "displayHeight": 125,
+                "ms": 499.9000000001397
+              },
+              {
+                "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAw",
+                "width": 229,
+                "height": 150,
+                "displayWidth": 94,
+                "displayHeight": 26,
+                "ms": 0.7000000001862645
+              },
+              {
+                "src": "data:image/webp;base64,UklGRg5SAABXRUJQVlA4IAJSAADwIAGdASqAAQABPmEokEW",
+                "width": 384,
+                "height": 256,
+                "displayWidth": 94,
+                "displayHeight": 26,
+                "ms": 510.20000000018626
+              },
+              {
+                "src": "data:image/webp;base64,UklGRg5SAABXRUJQVlA4IAJSAADwIAGdASqAAQABPmEokEW",
+                "width": 384,
+                "height": 256,
+                "displayWidth": 94,
+                "displayHeight": 26,
+                "ms": 510.30000000004657
+              },
+              {
+                "src": "data:image/webp;base64,UklGRg5SAABXRUJQVlA4IAJSAADwIAGdASqAAQABPmEokEW",
+                "width": 384,
+                "height": 256,
+                "displayWidth": 94,
+                "displayHeight": 26,
+                "ms": 510.30000000004657
+              },
+              {
+                "src": "data:image/webp;base64,UklGRg5SAABXRUJQVlA4IAJSAADwIAGdASqAAQABPmEokEW",
+                "width": 384,
+                "height": 256,
+                "displayWidth": 94,
+                "displayHeight": 26,
+                "ms": 510.30000000004657
+              }
+            ]
+          },
+          "hostLoad": [
+            1,
+            5.51,
+            4.19
+          ]
+        },
+        {
+          "pre": {
+            "fps": 29.333333333333332,
+            "meanMs": 34.09090909090909,
+            "maxMs": 66.80000000000007,
+            "over33": 8,
+            "first800": {
+              "fps": 29.333333333333332,
+              "meanMs": 34.09090909090909,
+              "maxMs": 66.80000000000007,
+              "over33": 8
+            },
+            "deltas": [
+              49.900000000000034,
+              16.69999999999999,
+              16.69999999999999,
+              66.60000000000002,
+              16.69999999999999,
+              16.69999999999999,
+              66.69999999999999,
+              16.600000000000023,
+              16.69999999999999,
+              66.60000000000002,
+              16.799999999999955,
+              16.600000000000023,
+              66.60000000000002,
+              16.699999999999932,
+              16.600000000000023,
+              66.80000000000007,
+              16.59999999999991,
+              16.700000000000045,
+              66.60000000000002,
+              16.699999999999932,
+              16.700000000000045,
+              66.70000000000005
+            ],
+            "mutations": {
+              "added": 0,
+              "removed": 0,
+              "attributes": 0
+            },
+            "maxFx": 0,
+            "domNodes": 5,
+            "quality": null,
+            "backend": null
+          },
+          "game": {
+            "fps": 2.181976871045166,
+            "meanMs": 458.3000000000002,
+            "maxMs": 666.6000000000004,
+            "over33": 4,
+            "first800": {
+              "fps": 2.000400080016001,
+              "meanMs": 499.90000000000055,
+              "maxMs": 499.90000000000055,
+              "over33": 1
+            },
+            "deltas": [
+              499.90000000000055,
+              433.3000000000002,
+              666.6000000000004,
+              233.39999999999964
+            ],
+            "mutations": {
+              "added": 0,
+              "removed": 0,
+              "attributes": 0
+            },
+            "maxFx": 0,
+            "domNodes": 172,
+            "quality": null,
+            "backend": {
+              "animation": "native",
+              "particles": "tsParticles",
+              "reduced": false
+            }
+          },
+          "post": {
+            "fps": 27.393686407513695,
+            "meanMs": 36.50476190476191,
+            "maxMs": 83.29999999999995,
+            "over33": 8,
+            "first800": {
+              "fps": 27.393686407513695,
+              "meanMs": 36.50476190476191,
+              "maxMs": 83.29999999999995,
+              "over33": 8
+            },
+            "deltas": [
+              66.60000000000002,
+              16.699999999999932,
+              16.700000000000045,
+              66.69999999999993,
+              16.600000000000023,
+              16.700000000000045,
+              83.29999999999995,
+              16.700000000000045,
+              66.60000000000002,
+              16.699999999999932,
+              16.600000000000023,
+              66.70000000000005,
+              16.700000000000045,
+              16.59999999999991,
+              66.79999999999995,
+              16.600000000000136,
+              16.59999999999991,
+              66.70000000000005,
+              16.700000000000045,
+              16.699999999999818,
+              66.60000000000014
+            ],
+            "mutations": {
+              "added": 0,
+              "removed": 0,
+              "attributes": 0
+            },
+            "maxFx": 0,
+            "domNodes": 5,
+            "quality": null,
+            "backend": null
+          },
+          "normalizedFps": 0.07692901481563309,
+          "navigationMs": 4524,
+          "costs": {
+            "TaskDuration": 0.1,
+            "ScriptDuration": 0.004,
+            "LayoutDuration": 0.003,
+            "RecalcStyleDuration": 0.006,
+            "LayoutCount": 2,
+            "RecalcStyleCount": 6
+          },
+          "decode": {
+            "decodeMs": 599,
+            "images": [
+              {
+                "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAw",
+                "width": 225,
+                "height": 150,
+                "displayWidth": 844,
+                "displayHeight": 352,
+                "ms": 4
+              },
+              {
+                "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAw",
+                "width": 225,
+                "height": 150,
+                "displayWidth": 844,
+                "displayHeight": 352,
+                "ms": 3.9000000001396984
+              },
+              {
+                "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAw",
+                "width": 225,
+                "height": 150,
+                "displayWidth": 844,
+                "displayHeight": 352,
+                "ms": 4
+              },
+              {
+                "src": "data:image/webp;base64,UklGRsa6AQBXRUJQVlA4WAoAAAAQAAAAnwEAPwMAQUxQSM8",
+                "width": 416,
+                "height": 832,
+                "displayWidth": 145,
+                "displayHeight": 125,
+                "ms": 393.30000000004657
+              },
+              {
+                "src": "data:image/webp;base64,UklGRnqBAQBXRUJQVlA4WAoAAAAQAAAAnwEAPwMAQUxQSHc",
+                "width": 416,
+                "height": 832,
+                "displayWidth": 150,
+                "displayHeight": 125,
+                "ms": 598.5
+              },
+              {
+                "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAw",
+                "width": 229,
+                "height": 150,
+                "displayWidth": 94,
+                "displayHeight": 26,
+                "ms": 4
+              },
+              {
+                "src": "data:image/webp;base64,UklGRg5SAABXRUJQVlA4IAJSAADwIAGdASqAAQABPmEokEW",
+                "width": 384,
+                "height": 256,
+                "displayWidth": 94,
+                "displayHeight": 26,
+                "ms": 598.6000000000931
+              },
+              {
+                "src": "data:image/webp;base64,UklGRg5SAABXRUJQVlA4IAJSAADwIAGdASqAAQABPmEokEW",
+                "width": 384,
+                "height": 256,
+                "displayWidth": 94,
+                "displayHeight": 26,
+                "ms": 598.6000000000931
+              },
+              {
+                "src": "data:image/webp;base64,UklGRg5SAABXRUJQVlA4IAJSAADwIAGdASqAAQABPmEokEW",
+                "width": 384,
+                "height": 256,
+                "displayWidth": 94,
+                "displayHeight": 26,
+                "ms": 598.7000000001863
+              },
+              {
+                "src": "data:image/webp;base64,UklGRg5SAABXRUJQVlA4IAJSAADwIAGdASqAAQABPmEokEW",
+                "width": 384,
+                "height": 256,
+                "displayWidth": 94,
+                "displayHeight": 26,
+                "ms": 598.7000000001863
+              }
+            ]
+          },
+          "hostLoad": [
+            0.85,
+            5.25,
+            4.12
+          ]
+        },
+        {
+          "pre": {
+            "fps": 30,
+            "meanMs": 33.333333333333336,
+            "maxMs": 66.69999999999999,
+            "over33": 7,
+            "first800": {
+              "fps": 30,
+              "meanMs": 33.333333333333336,
+              "maxMs": 66.69999999999999,
+              "over33": 7
+            },
+            "deltas": [
+              16.69999999999999,
+              66.60000000000002,
+              16.599999999999966,
+              16.700000000000045,
+              66.69999999999999,
+              16.69999999999999,
+              16.600000000000023,
+              66.69999999999999,
+              16.599999999999966,
+              16.800000000000068,
+              66.59999999999991,
+              16.600000000000023,
+              16.700000000000045,
+              66.69999999999993,
+              16.600000000000023,
+              16.700000000000045,
+              66.69999999999993,
+              16.600000000000023,
+              16.700000000000045,
+              66.60000000000002,
+              16.799999999999955
+            ],
+            "mutations": {
+              "added": 0,
+              "removed": 0,
+              "attributes": 0
+            },
+            "maxFx": 0,
+            "domNodes": 5,
+            "quality": null,
+            "backend": null
+          },
+          "game": {
+            "fps": 6.055268083232411,
+            "meanMs": 165.14545454545458,
+            "maxMs": 266.6999999999998,
+            "over33": 11,
+            "first800": {
+              "fps": 6.250781347668461,
+              "meanMs": 159.97999999999993,
+              "maxMs": 266.6999999999998,
+              "over33": 5
+            },
+            "deltas": [
+              133.30000000000018,
+              266.6999999999998,
+              116.69999999999982,
+              116.60000000000036,
+              166.59999999999945,
+              116.70000000000073,
+              183.39999999999964,
+              116.60000000000036,
+              183.29999999999927,
+              216.70000000000073,
+              200
+            ],
+            "mutations": {
+              "added": 0,
+              "removed": 0,
+              "attributes": 0
+            },
+            "maxFx": 0,
+            "domNodes": 172,
+            "quality": null,
+            "backend": {
+              "animation": "native",
+              "particles": "tsParticles",
+              "reduced": false
+            }
+          },
+          "post": {
+            "fps": 30,
+            "meanMs": 33.333333333333336,
+            "maxMs": 66.70000000000005,
+            "over33": 7,
+            "first800": {
+              "fps": 30,
+              "meanMs": 33.333333333333336,
+              "maxMs": 66.70000000000005,
+              "over33": 7
+            },
+            "deltas": [
+              66.70000000000005,
+              16.59999999999991,
+              16.700000000000045,
+              66.60000000000002,
+              16.699999999999932,
+              16.700000000000045,
+              66.60000000000002,
+              16.699999999999932,
+              16.700000000000045,
+              66.60000000000002,
+              16.699999999999932,
+              16.700000000000045,
+              66.60000000000002,
+              16.699999999999932,
+              16.700000000000045,
+              66.59999999999991,
+              16.700000000000045,
+              16.600000000000136,
+              66.69999999999982,
+              16.700000000000045,
+              16.700000000000045
+            ],
+            "mutations": {
+              "added": 0,
+              "removed": 0,
+              "attributes": 0
+            },
+            "maxFx": 0,
+            "domNodes": 5,
+            "quality": null,
+            "backend": null
+          },
+          "normalizedFps": 0.20184226944108036,
+          "navigationMs": 3409,
+          "costs": {
+            "TaskDuration": 0.054,
+            "ScriptDuration": 0.005,
+            "LayoutDuration": 0,
+            "RecalcStyleDuration": 0.01,
+            "LayoutCount": 0,
+            "RecalcStyleCount": 12
+          },
+          "decode": {
+            "decodeMs": 897.8999999999069,
+            "images": [
+              {
+                "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAw",
+                "width": 225,
+                "height": 150,
+                "displayWidth": 844,
+                "displayHeight": 352,
+                "ms": 2.300000000046566
+              },
+              {
+                "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAw",
+                "width": 225,
+                "height": 150,
+                "displayWidth": 844,
+                "displayHeight": 352,
+                "ms": 68.60000000009313
+              },
+              {
+                "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAw",
+                "width": 225,
+                "height": 150,
+                "displayWidth": 844,
+                "displayHeight": 352,
+                "ms": 68.5
+              },
+              {
+                "src": "data:image/webp;base64,UklGRsa6AQBXRUJQVlA4WAoAAAAQAAAAnwEAPwMAQUxQSM8",
+                "width": 416,
+                "height": 832,
+                "displayWidth": 145,
+                "displayHeight": 125,
+                "ms": 561
+              },
+              {
+                "src": "data:image/webp;base64,UklGRnqBAQBXRUJQVlA4WAoAAAAQAAAAnwEAPwMAQUxQSHc",
+                "width": 416,
+                "height": 832,
+                "displayWidth": 150,
+                "displayHeight": 125,
+                "ms": 897.5999999998603
+              },
+              {
+                "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAw",
+                "width": 229,
+                "height": 150,
+                "displayWidth": 94,
+                "displayHeight": 26,
+                "ms": 68.5
+              },
+              {
+                "src": "data:image/webp;base64,UklGRg5SAABXRUJQVlA4IAJSAADwIAGdASqAAQABPmEokEW",
+                "width": 384,
+                "height": 256,
+                "displayWidth": 94,
+                "displayHeight": 26,
+                "ms": 897.5999999998603
+              },
+              {
+                "src": "data:image/webp;base64,UklGRg5SAABXRUJQVlA4IAJSAADwIAGdASqAAQABPmEokEW",
+                "width": 384,
+                "height": 256,
+                "displayWidth": 94,
+                "displayHeight": 26,
+                "ms": 897.5999999998603
+              },
+              {
+                "src": "data:image/webp;base64,UklGRg5SAABXRUJQVlA4IAJSAADwIAGdASqAAQABPmEokEW",
+                "width": 384,
+                "height": 256,
+                "displayWidth": 94,
+                "displayHeight": 26,
+                "ms": 897.6999999999534
+              },
+              {
+                "src": "data:image/webp;base64,UklGRg5SAABXRUJQVlA4IAJSAADwIAGdASqAAQABPmEokEW",
+                "width": 384,
+                "height": 256,
+                "displayWidth": 94,
+                "displayHeight": 26,
+                "ms": 897.6999999999534
+              }
+            ]
+          },
+          "hostLoad": [
+            0.72,
+            5.08,
+            4.08
+          ]
+        }
+      ],
+      "medianFps": 3.471,
+      "medianActiveFps": 2.308,
+      "medianControlFps": 28.364,
+      "medianNormalizedFps": 0.124,
+      "medianTaskMs": 100,
+      "medianScriptMs": 5,
+      "medianLayoutMs": 0
+    },
+    {
+      "edition": "v6",
+      "viewport": "844x390",
+      "kind": "idle",
+      "ablation": "filters",
+      "samples": [
+        {
+          "pre": {
+            "fps": 28.571428571428573,
+            "meanMs": 35,
+            "maxMs": 83.30000000000001,
+            "over33": 7,
+            "first800": {
+              "fps": 28.571428571428573,
+              "meanMs": 35,
+              "maxMs": 83.30000000000001,
+              "over33": 7
+            },
+            "deltas": [
+              16.69999999999999,
+              16.599999999999966,
+              66.60000000000002,
+              16.80000000000001,
+              16.599999999999966,
+              66.70000000000005,
+              16.599999999999966,
+              83.30000000000001,
+              16.799999999999955,
+              16.700000000000045,
+              66.5,
+              16.799999999999955,
+              16.600000000000023,
+              66.60000000000002,
+              16.700000000000045,
+              16.699999999999932,
+              66.70000000000005,
+              16.699999999999932,
+              16.600000000000023,
+              66.70000000000005
+            ],
+            "mutations": {
+              "added": 0,
+              "removed": 0,
+              "attributes": 0
+            },
+            "maxFx": 0,
+            "domNodes": 5,
+            "quality": null,
+            "backend": null
+          },
+          "game": {
+            "fps": 6.261087342168422,
+            "meanMs": 159.7166666666667,
+            "maxMs": 316.59999999999945,
+            "over33": 11,
+            "first800": {
+              "fps": 3.3338889814969184,
+              "meanMs": 299.9499999999998,
+              "maxMs": 316.59999999999945,
+              "over33": 2
+            },
+            "deltas": [
+              316.59999999999945,
+              283.3000000000002,
+              216.69999999999982,
+              183.40000000000055,
+              33.29999999999927,
+              100,
+              166.70000000000073,
+              99.89999999999964,
+              116.70000000000073,
+              116.69999999999891,
+              100,
+              183.3000000000011
+            ],
+            "mutations": {
+              "added": 0,
+              "removed": 0,
+              "attributes": 0
+            },
+            "maxFx": 0,
+            "domNodes": 172,
+            "quality": null,
+            "backend": {
+              "animation": "native",
+              "particles": "tsParticles",
+              "reduced": false
+            }
+          },
+          "post": {
+            "fps": 31.428571428571427,
+            "meanMs": 31.818181818181817,
+            "maxMs": 83.40000000000009,
+            "over33": 7,
+            "first800": {
+              "fps": 31.428571428571427,
+              "meanMs": 31.818181818181817,
+              "maxMs": 83.40000000000009,
+              "over33": 7
+            },
+            "deltas": [
+              66.59999999999991,
+              16.700000000000045,
+              16.700000000000045,
+              66.69999999999993,
+              16.600000000000023,
+              16.700000000000045,
+              16.59999999999991,
+              83.40000000000009,
+              16.699999999999932,
+              50,
+              16.600000000000023,
+              16.700000000000045,
+              66.59999999999991,
+              16.700000000000045,
+              16.700000000000045,
+              66.70000000000005,
+              16.59999999999991,
+              16.59999999999991,
+              16.800000000000182,
+              49.899999999999864,
+              16.700000000000045,
+              16.700000000000045
+            ],
+            "mutations": {
+              "added": 0,
+              "removed": 0,
+              "attributes": 0
+            },
+            "maxFx": 0,
+            "domNodes": 5,
+            "quality": null,
+            "backend": null
+          },
+          "normalizedFps": 0.2087029114056141,
+          "navigationMs": 4292,
+          "costs": {
+            "TaskDuration": 0.061,
+            "ScriptDuration": 0.005,
+            "LayoutDuration": 0.001,
+            "RecalcStyleDuration": 0.005,
+            "LayoutCount": 1,
+            "RecalcStyleCount": 13
+          },
+          "decode": {
+            "decodeMs": 698.6000000000931,
+            "images": [
+              {
+                "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAw",
+                "width": 225,
+                "height": 150,
+                "displayWidth": 844,
+                "displayHeight": 352,
+                "ms": 70.39999999990687
+              },
+              {
+                "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAw",
+                "width": 225,
+                "height": 150,
+                "displayWidth": 844,
+                "displayHeight": 352,
+                "ms": 70.39999999990687
+              },
+              {
+                "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAw",
+                "width": 225,
+                "height": 150,
+                "displayWidth": 844,
+                "displayHeight": 352,
+                "ms": 1.2999999998137355
+              },
+              {
+                "src": "data:image/webp;base64,UklGRsa6AQBXRUJQVlA4WAoAAAAQAAAAnwEAPwMAQUxQSM8",
+                "width": 416,
+                "height": 832,
+                "displayWidth": 145,
+                "displayHeight": 125,
+                "ms": 310.9000000001397
+              },
+              {
+                "src": "data:image/webp;base64,UklGRnqBAQBXRUJQVlA4WAoAAAAQAAAAnwEAPwMAQUxQSHc",
+                "width": 416,
+                "height": 832,
+                "displayWidth": 150,
+                "displayHeight": 125,
+                "ms": 538.6000000000931
+              },
+              {
+                "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAw",
+                "width": 229,
+                "height": 150,
+                "displayWidth": 94,
+                "displayHeight": 26,
+                "ms": 1.1999999999534339
+              },
+              {
+                "src": "data:image/webp;base64,UklGRg5SAABXRUJQVlA4IAJSAADwIAGdASqAAQABPmEokEW",
+                "width": 384,
+                "height": 256,
+                "displayWidth": 94,
+                "displayHeight": 26,
+                "ms": 605.3000000000466
+              },
+              {
+                "src": "data:image/webp;base64,UklGRg5SAABXRUJQVlA4IAJSAADwIAGdASqAAQABPmEokEW",
+                "width": 384,
+                "height": 256,
+                "displayWidth": 94,
+                "displayHeight": 26,
+                "ms": 620.9000000001397
+              },
+              {
+                "src": "data:image/webp;base64,UklGRg5SAABXRUJQVlA4IAJSAADwIAGdASqAAQABPmEokEW",
+                "width": 384,
+                "height": 256,
+                "displayWidth": 94,
+                "displayHeight": 26,
+                "ms": 629.3000000000466
+              },
+              {
+                "src": "data:image/webp;base64,UklGRg5SAABXRUJQVlA4IAJSAADwIAGdASqAAQABPmEokEW",
+                "width": 384,
+                "height": 256,
+                "displayWidth": 94,
+                "displayHeight": 26,
+                "ms": 629.3000000000466
+              }
+            ]
+          },
+          "hostLoad": [
+            0.68,
+            4.93,
+            4.04
+          ]
+        },
+        {
+          "pre": {
+            "fps": 30.005455537370434,
+            "meanMs": 33.32727272727272,
+            "maxMs": 66.69999999999993,
+            "over33": 8,
+            "first800": {
+              "fps": 30.005455537370434,
+              "meanMs": 33.32727272727272,
+              "maxMs": 66.69999999999993,
+              "over33": 8
+            },
+            "deltas": [
+              49.89999999999998,
+              16.700000000000045,
+              16.699999999999932,
+              66.60000000000002,
+              16.700000000000045,
+              66.69999999999993,
+              16.700000000000045,
+              16.5,
+              16.799999999999955,
+              66.60000000000002,
+              16.700000000000045,
+              66.59999999999991,
+              16.700000000000045,
+              16.700000000000045,
+              66.59999999999991,
+              16.800000000000068,
+              16.5,
+              66.69999999999993,
+              16.700000000000045,
+              16.700000000000045,
+              16.59999999999991,
+              50
+            ],
+            "mutations": {
+              "added": 0,
+              "removed": 0,
+              "attributes": 0
+            },
+            "maxFx": 0,
+            "domNodes": 5,
+            "quality": null,
+            "backend": null
+          },
+          "game": {
+            "fps": 3.158060950576347,
+            "meanMs": 316.6499999999999,
+            "maxMs": 433.2999999999993,
+            "over33": 6,
+            "first800": {
+              "fps": 2.7909572983533373,
+              "meanMs": 358.2999999999997,
+              "maxMs": 433.2999999999993,
+              "over33": 2
+            },
+            "deltas": [
+              433.2999999999993,
+              283.3000000000002,
+              400,
+              383.3000000000002,
+              200,
+              200
+            ],
+            "mutations": {
+              "added": 0,
+              "removed": 0,
+              "attributes": 0
+            },
+            "maxFx": 0,
+            "domNodes": 172,
+            "quality": null,
+            "backend": {
+              "animation": "native",
+              "particles": "tsParticles",
+              "reduced": false
+            }
+          },
+          "post": {
+            "fps": 25.714285714285715,
+            "meanMs": 38.888888888888886,
+            "maxMs": 116.70000000000005,
+            "over33": 7,
+            "first800": {
+              "fps": 25.714285714285715,
+              "meanMs": 38.888888888888886,
+              "maxMs": 116.70000000000005,
+              "over33": 7
+            },
+            "deltas": [
+              116.70000000000005,
+              16.699999999999932,
+              66.60000000000002,
+              16.600000000000023,
+              16.799999999999955,
+              66.60000000000002,
+              16.700000000000045,
+              16.59999999999991,
+              66.70000000000005,
+              16.700000000000045,
+              16.699999999999932,
+              66.60000000000002,
+              16.700000000000045,
+              16.59999999999991,
+              66.70000000000005,
+              16.700000000000045,
+              16.59999999999991,
+              66.70000000000005
+            ],
+            "mutations": {
+              "added": 0,
+              "removed": 0,
+              "attributes": 0
+            },
+            "maxFx": 0,
+            "domNodes": 5,
+            "quality": null,
+            "backend": null
+          },
+          "normalizedFps": 0.11335519080438948,
+          "navigationMs": 4113,
+          "costs": {
+            "TaskDuration": 0.026,
+            "ScriptDuration": 0.003,
+            "LayoutDuration": 0,
+            "RecalcStyleDuration": 0.003,
+            "LayoutCount": 1,
+            "RecalcStyleCount": 7
+          },
+          "decode": {
+            "decodeMs": 606.3000000000466,
+            "images": [
+              {
+                "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAw",
+                "width": 225,
+                "height": 150,
+                "displayWidth": 844,
+                "displayHeight": 352,
+                "ms": 74.5
+              },
+              {
+                "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAw",
+                "width": 225,
+                "height": 150,
+                "displayWidth": 844,
+                "displayHeight": 352,
+                "ms": 74.30000000004657
+              },
+              {
+                "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAw",
+                "width": 225,
+                "height": 150,
+                "displayWidth": 844,
+                "displayHeight": 352,
+                "ms": 74.30000000004657
+              },
+              {
+                "src": "data:image/webp;base64,UklGRsa6AQBXRUJQVlA4WAoAAAAQAAAAnwEAPwMAQUxQSM8",
+                "width": 416,
+                "height": 832,
+                "displayWidth": 145,
+                "displayHeight": 125,
+                "ms": 387
+              },
+              {
+                "src": "data:image/webp;base64,UklGRnqBAQBXRUJQVlA4WAoAAAAQAAAAnwEAPwMAQUxQSHc",
+                "width": 416,
+                "height": 832,
+                "displayWidth": 150,
+                "displayHeight": 125,
+                "ms": 599.8999999999069
+              },
+              {
+                "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAw",
+                "width": 229,
+                "height": 150,
+                "displayWidth": 94,
+                "displayHeight": 26,
+                "ms": 74.30000000004657
+              },
+              {
+                "src": "data:image/webp;base64,UklGRg5SAABXRUJQVlA4IAJSAADwIAGdASqAAQABPmEokEW",
+                "width": 384,
+                "height": 256,
+                "displayWidth": 94,
+                "displayHeight": 26,
+                "ms": 603
+              },
+              {
+                "src": "data:image/webp;base64,UklGRg5SAABXRUJQVlA4IAJSAADwIAGdASqAAQABPmEokEW",
+                "width": 384,
+                "height": 256,
+                "displayWidth": 94,
+                "displayHeight": 26,
+                "ms": 604.1999999999534
+              },
+              {
+                "src": "data:image/webp;base64,UklGRg5SAABXRUJQVlA4IAJSAADwIAGdASqAAQABPmEokEW",
+                "width": 384,
+                "height": 256,
+                "displayWidth": 94,
+                "displayHeight": 26,
+                "ms": 606.1000000000931
+              },
+              {
+                "src": "data:image/webp;base64,UklGRg5SAABXRUJQVlA4IAJSAADwIAGdASqAAQABPmEokEW",
+                "width": 384,
+                "height": 256,
+                "displayWidth": 94,
+                "displayHeight": 26,
+                "ms": 606.1000000000931
+              }
+            ]
+          },
+          "hostLoad": [
+            0.58,
+            4.76,
+            4
+          ]
+        },
+        {
+          "pre": {
+            "fps": 30.0038613665063,
+            "meanMs": 33.32904347826087,
+            "maxMs": 66.79999999999995,
+            "over33": 8,
+            "first800": {
+              "fps": 30.0038613665063,
+              "meanMs": 33.32904347826087,
+              "maxMs": 66.79999999999995,
+              "over33": 8
+            },
+            "deltas": [
+              66.668,
+              16.69999999999999,
+              16.599999999999994,
+              66.6,
+              16.69999999999999,
+              16.700000000000045,
+              66.69999999999999,
+              16.599999999999966,
+              16.700000000000045,
+              16.599999999999966,
+              50,
+              16.69999999999999,
+              16.600000000000023,
+              66.79999999999995,
+              16.600000000000023,
+              16.700000000000045,
+              66.60000000000002,
+              16.699999999999932,
+              16.700000000000045,
+              66.60000000000002,
+              16.699999999999932,
+              16.700000000000045,
+              66.60000000000002
+            ],
+            "mutations": {
+              "added": 0,
+              "removed": 0,
+              "attributes": 0
+            },
+            "maxFx": 0,
+            "domNodes": 5,
+            "quality": null,
+            "backend": null
+          },
+          "game": {
+            "fps": 1.59303313508921,
+            "meanMs": 627.7333333333332,
+            "maxMs": 1116.6000000000004,
+            "over33": 3,
+            "first800": {
+              "fps": 2.6089225150013062,
+              "meanMs": 383.2999999999997,
+              "maxMs": 699.8999999999996,
+              "over33": 2
+            },
+            "deltas": [
+              66.69999999999982,
+              699.8999999999996,
+              1116.6000000000004
+            ],
+            "mutations": {
+              "added": 0,
+              "removed": 0,
+              "attributes": 0
+            },
+            "maxFx": 0,
+            "domNodes": 172,
+            "quality": null,
+            "backend": {
+              "animation": "native",
+              "particles": "tsParticles",
+              "reduced": false
+            }
+          },
+          "post": {
+            "fps": 12.766500702157538,
+            "meanMs": 78.33000000000001,
+            "maxMs": 283.4,
+            "over33": 6,
+            "first800": {
+              "fps": 12.766500702157538,
+              "meanMs": 78.33000000000001,
+              "maxMs": 283.4,
+              "over33": 6
+            },
+            "deltas": [
+              283.4,
+              116.70000000000005,
+              66.5,
+              16.799999999999955,
+              16.700000000000045,
+              83.20000000000005,
+              16.699999999999818,
+              83.30000000000018,
+              16.699999999999818,
+              83.30000000000018
+            ],
+            "mutations": {
+              "added": 0,
+              "removed": 0,
+              "attributes": 0
+            },
+            "maxFx": 0,
+            "domNodes": 5,
+            "quality": null,
+            "backend": null
+          },
+          "normalizedFps": 0.07449238482160818,
+          "navigationMs": 5685,
+          "costs": {
+            "TaskDuration": 0.176,
+            "ScriptDuration": 0.081,
+            "LayoutDuration": 0,
+            "RecalcStyleDuration": 0.002,
+            "LayoutCount": 1,
+            "RecalcStyleCount": 4
+          },
+          "decode": {
+            "decodeMs": 797.1000000000931,
+            "images": [
+              {
+                "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAw",
+                "width": 225,
+                "height": 150,
+                "displayWidth": 844,
+                "displayHeight": 352,
+                "ms": 1
+              },
+              {
+                "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAw",
+                "width": 225,
+                "height": 150,
+                "displayWidth": 844,
+                "displayHeight": 352,
+                "ms": 1
+              },
+              {
+                "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAw",
+                "width": 225,
+                "height": 150,
+                "displayWidth": 844,
+                "displayHeight": 352,
+                "ms": 1
+              },
+              {
+                "src": "data:image/webp;base64,UklGRsa6AQBXRUJQVlA4WAoAAAAQAAAAnwEAPwMAQUxQSM8",
+                "width": 416,
+                "height": 832,
+                "displayWidth": 145,
+                "displayHeight": 125,
+                "ms": 292.39999999990687
+              },
+              {
+                "src": "data:image/webp;base64,UklGRnqBAQBXRUJQVlA4WAoAAAAQAAAAnwEAPwMAQUxQSHc",
+                "width": 416,
+                "height": 832,
+                "displayWidth": 150,
+                "displayHeight": 125,
+                "ms": 777.8999999999069
+              },
+              {
+                "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAw",
+                "width": 229,
+                "height": 150,
+                "displayWidth": 94,
+                "displayHeight": 26,
+                "ms": 1
+              },
+              {
+                "src": "data:image/webp;base64,UklGRg5SAABXRUJQVlA4IAJSAADwIAGdASqAAQABPmEokEW",
+                "width": 384,
+                "height": 256,
+                "displayWidth": 94,
+                "displayHeight": 26,
+                "ms": 778
+              },
+              {
+                "src": "data:image/webp;base64,UklGRg5SAABXRUJQVlA4IAJSAADwIAGdASqAAQABPmEokEW",
+                "width": 384,
+                "height": 256,
+                "displayWidth": 94,
+                "displayHeight": 26,
+                "ms": 782.3999999999069
+              },
+              {
+                "src": "data:image/webp;base64,UklGRg5SAABXRUJQVlA4IAJSAADwIAGdASqAAQABPmEokEW",
+                "width": 384,
+                "height": 256,
+                "displayWidth": 94,
+                "displayHeight": 26,
+                "ms": 782.5
+              },
+              {
+                "src": "data:image/webp;base64,UklGRg5SAABXRUJQVlA4IAJSAADwIAGdASqAAQABPmEokEW",
+                "width": 384,
+                "height": 256,
+                "displayWidth": 94,
+                "displayHeight": 26,
+                "ms": 784.2000000001863
+              }
+            ]
+          },
+          "hostLoad": [
+            0.45,
+            4.53,
+            3.93
+          ]
+        }
+      ],
+      "medianFps": 3.158,
+      "medianActiveFps": 2.791,
+      "medianControlFps": 27.86,
+      "medianNormalizedFps": 0.113,
+      "medianTaskMs": 61,
+      "medianScriptMs": 5,
+      "medianLayoutMs": 0
+    },
+    {
+      "edition": "v6",
+      "viewport": "844x390",
+      "kind": "idle",
+      "ablation": "promote",
+      "samples": [
+        {
+          "pre": {
+            "fps": 21.819173598799946,
+            "meanMs": 45.83125,
+            "maxMs": 116.70000000000005,
+            "over33": 7,
+            "first800": {
+              "fps": 21.819173598799946,
+              "meanMs": 45.83125,
+              "maxMs": 116.70000000000005,
+              "over33": 7
+            },
+            "deltas": [
+              16.69999999999999,
+              83.30000000000001,
+              16.69999999999999,
+              83.30000000000001,
+              16.69999999999999,
+              83.30000000000007,
+              16.59999999999991,
+              66.70000000000005,
+              16.700000000000045,
+              16.59999999999991,
+              83.40000000000009,
+              16.59999999999991,
+              66.70000000000005,
+              16.600000000000023,
+              16.699999999999932,
+              116.70000000000005
+            ],
+            "mutations": {
+              "added": 0,
+              "removed": 0,
+              "attributes": 0
+            },
+            "maxFx": 0,
+            "domNodes": 5,
+            "quality": null,
+            "backend": null
+          },
+          "game": {
+            "fps": 1.9048526120291438,
+            "meanMs": 524.9750000000001,
+            "maxMs": 983.2000000000007,
+            "over33": 3,
+            "first800": {
+              "fps": 59.88023952095874,
+              "meanMs": 16.699999999999818,
+              "maxMs": 16.699999999999818,
+              "over33": 0
+            },
+            "deltas": [
+              16.699999999999818,
+              983.2000000000007,
+              600.0999999999995,
+              499.90000000000055
+            ],
+            "mutations": {
+              "added": 0,
+              "removed": 0,
+              "attributes": 0
+            },
+            "maxFx": 0,
+            "domNodes": 172,
+            "quality": null,
+            "backend": {
+              "animation": "native",
+              "particles": "tsParticles",
+              "reduced": false
+            }
+          },
+          "post": {
+            "fps": 22.04261572373255,
+            "meanMs": 45.36666666666667,
+            "maxMs": 200.0999999999999,
+            "over33": 7,
+            "first800": {
+              "fps": 27.575020275750198,
+              "meanMs": 36.26470588235295,
+              "maxMs": 83.30000000000007,
+              "over33": 6
+            },
+            "deltas": [
+              66.60000000000002,
+              16.700000000000045,
+              16.699999999999932,
+              83.30000000000007,
+              16.59999999999991,
+              83.30000000000007,
+              16.799999999999955,
+              16.600000000000023,
+              66.60000000000002,
+              16.799999999999955,
+              66.60000000000002,
+              16.600000000000023,
+              16.699999999999932,
+              16.700000000000045,
+              50,
+              16.700000000000045,
+              33.200000000000045,
+              200.0999999999999
+            ],
+            "mutations": {
+              "added": 0,
+              "removed": 0,
+              "attributes": 0
+            },
+            "maxFx": 0,
+            "domNodes": 5,
+            "quality": null,
+            "backend": null
+          },
+          "normalizedFps": 0.08685704078427055,
+          "navigationMs": 3696,
+          "costs": {
+            "TaskDuration": 0.084,
+            "ScriptDuration": 0.015,
+            "LayoutDuration": 0,
+            "RecalcStyleDuration": 0.002,
+            "LayoutCount": 0,
+            "RecalcStyleCount": 5
+          },
+          "decode": {
+            "decodeMs": 523.2000000001863,
+            "images": [
+              {
+                "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAw",
+                "width": 225,
+                "height": 150,
+                "displayWidth": 844,
+                "displayHeight": 352,
+                "ms": 10.100000000093132
+              },
+              {
+                "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAw",
+                "width": 225,
+                "height": 150,
+                "displayWidth": 844,
+                "displayHeight": 352,
+                "ms": 13.100000000093132
+              },
+              {
+                "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAw",
+                "width": 225,
+                "height": 150,
+                "displayWidth": 844,
+                "displayHeight": 352,
+                "ms": 13.100000000093132
+              },
+              {
+                "src": "data:image/webp;base64,UklGRsa6AQBXRUJQVlA4WAoAAAAQAAAAnwEAPwMAQUxQSM8",
+                "width": 416,
+                "height": 832,
+                "displayWidth": 145,
+                "displayHeight": 125,
+                "ms": 299.10000000009313
+              },
+              {
+                "src": "data:image/webp;base64,UklGRnqBAQBXRUJQVlA4WAoAAAAQAAAAnwEAPwMAQUxQSHc",
+                "width": 416,
+                "height": 832,
+                "displayWidth": 150,
+                "displayHeight": 125,
+                "ms": 509
+              },
+              {
+                "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAw",
+                "width": 229,
+                "height": 150,
+                "displayWidth": 94,
+                "displayHeight": 26,
+                "ms": 13.100000000093132
+              },
+              {
+                "src": "data:image/webp;base64,UklGRg5SAABXRUJQVlA4IAJSAADwIAGdASqAAQABPmEokEW",
+                "width": 384,
+                "height": 256,
+                "displayWidth": 94,
+                "displayHeight": 26,
+                "ms": 523.1000000000931
+              },
+              {
+                "src": "data:image/webp;base64,UklGRg5SAABXRUJQVlA4IAJSAADwIAGdASqAAQABPmEokEW",
+                "width": 384,
+                "height": 256,
+                "displayWidth": 94,
+                "displayHeight": 26,
+                "ms": 523.1000000000931
+              },
+              {
+                "src": "data:image/webp;base64,UklGRg5SAABXRUJQVlA4IAJSAADwIAGdASqAAQABPmEokEW",
+                "width": 384,
+                "height": 256,
+                "displayWidth": 94,
+                "displayHeight": 26,
+                "ms": 523.1000000000931
+              },
+              {
+                "src": "data:image/webp;base64,UklGRg5SAABXRUJQVlA4IAJSAADwIAGdASqAAQABPmEokEW",
+                "width": 384,
+                "height": 256,
+                "displayWidth": 94,
+                "displayHeight": 26,
+                "ms": 523.1000000000931
+              }
+            ]
+          },
+          "hostLoad": [
+            0.38,
+            4.38,
+            3.89
+          ]
+        },
+        {
+          "pre": {
+            "fps": 30.700530281886685,
+            "meanMs": 32.57272727272727,
+            "maxMs": 66.70000000000005,
+            "over33": 7,
+            "first800": {
+              "fps": 30.700530281886685,
+              "meanMs": 32.57272727272727,
+              "maxMs": 66.70000000000005,
+              "over33": 7
+            },
+            "deltas": [
+              16.599999999999966,
+              16.600000000000023,
+              66.70000000000005,
+              16.699999999999932,
+              16.700000000000045,
+              66.60000000000002,
+              16.699999999999932,
+              16.600000000000023,
+              66.70000000000005,
+              16.699999999999932,
+              16.700000000000045,
+              66.60000000000002,
+              16.699999999999932,
+              16.600000000000023,
+              16.700000000000045,
+              66.69999999999993,
+              16.600000000000023,
+              66.70000000000005,
+              16.700000000000045,
+              16.59999999999991,
+              66.70000000000005,
+              16.700000000000045
+            ],
+            "mutations": {
+              "added": 0,
+              "removed": 0,
+              "attributes": 0
+            },
+            "maxFx": 0,
+            "domNodes": 5,
+            "quality": null,
+            "backend": null
+          },
+          "game": {
+            "fps": 0.9091322332833308,
+            "meanMs": 1099.9500000000003,
+            "maxMs": 1499.9000000000005,
+            "over33": 2,
+            "first800": {
+              "fps": null,
+              "meanMs": null,
+              "maxMs": null,
+              "over33": 0
+            },
+            "deltas": [
+              1499.9000000000005,
+              700
+            ],
+            "mutations": {
+              "added": 0,
+              "removed": 0,
+              "attributes": 0
+            },
+            "maxFx": 0,
+            "domNodes": 172,
+            "quality": null,
+            "backend": {
+              "animation": "native",
+              "particles": "tsParticles",
+              "reduced": false
+            }
+          },
+          "post": {
+            "fps": 16.745743790120013,
+            "meanMs": 59.71666666666666,
+            "maxMs": 183.30000000000018,
+            "over33": 6,
+            "first800": {
+              "fps": 16.745743790120013,
+              "meanMs": 59.71666666666666,
+              "maxMs": 183.30000000000018,
+              "over33": 6
+            },
+            "deltas": [
+              16.59999999999991,
+              183.30000000000018,
+              100,
+              16.699999999999818,
+              83.30000000000018,
+              16.699999999999818,
+              83.40000000000009,
+              16.59999999999991,
+              83.30000000000018,
+              16.699999999999818,
+              83.30000000000018,
+              16.699999999999818
+            ],
+            "mutations": {
+              "added": 0,
+              "removed": 0,
+              "attributes": 0
+            },
+            "maxFx": 0,
+            "domNodes": 5,
+            "quality": null,
+            "backend": null
+          },
+          "normalizedFps": 0.03832259755122558,
+          "navigationMs": 4388,
+          "costs": {
+            "TaskDuration": 0.205,
+            "ScriptDuration": 0.002,
+            "LayoutDuration": 0,
+            "RecalcStyleDuration": 0.001,
+            "LayoutCount": 1,
+            "RecalcStyleCount": 2
+          },
+          "decode": {
+            "decodeMs": 710.1999999999534,
+            "images": [
+              {
+                "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAw",
+                "width": 225,
+                "height": 150,
+                "displayWidth": 844,
+                "displayHeight": 352,
+                "ms": 30.0999999998603
+              },
+              {
+                "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAw",
+                "width": 225,
+                "height": 150,
+                "displayWidth": 844,
+                "displayHeight": 352,
+                "ms": 30.199999999953434
+              },
+              {
+                "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAw",
+                "width": 225,
+                "height": 150,
+                "displayWidth": 844,
+                "displayHeight": 352,
+                "ms": 30.199999999953434
+              },
+              {
+                "src": "data:image/webp;base64,UklGRsa6AQBXRUJQVlA4WAoAAAAQAAAAnwEAPwMAQUxQSM8",
+                "width": 416,
+                "height": 832,
+                "displayWidth": 145,
+                "displayHeight": 125,
+                "ms": 410.89999999990687
+              },
+              {
+                "src": "data:image/webp;base64,UklGRnqBAQBXRUJQVlA4WAoAAAAQAAAAnwEAPwMAQUxQSHc",
+                "width": 416,
+                "height": 832,
+                "displayWidth": 150,
+                "displayHeight": 125,
+                "ms": 710.0999999998603
+              },
+              {
+                "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAw",
+                "width": 229,
+                "height": 150,
+                "displayWidth": 94,
+                "displayHeight": 26,
+                "ms": 30.199999999953434
+              },
+              {
+                "src": "data:image/webp;base64,UklGRg5SAABXRUJQVlA4IAJSAADwIAGdASqAAQABPmEokEW",
+                "width": 384,
+                "height": 256,
+                "displayWidth": 94,
+                "displayHeight": 26,
+                "ms": 710.0999999998603
+              },
+              {
+                "src": "data:image/webp;base64,UklGRg5SAABXRUJQVlA4IAJSAADwIAGdASqAAQABPmEokEW",
+                "width": 384,
+                "height": 256,
+                "displayWidth": 94,
+                "displayHeight": 26,
+                "ms": 710.0999999998603
+              },
+              {
+                "src": "data:image/webp;base64,UklGRg5SAABXRUJQVlA4IAJSAADwIAGdASqAAQABPmEokEW",
+                "width": 384,
+                "height": 256,
+                "displayWidth": 94,
+                "displayHeight": 26,
+                "ms": 710.0999999998603
+              },
+              {
+                "src": "data:image/webp;base64,UklGRg5SAABXRUJQVlA4IAJSAADwIAGdASqAAQABPmEokEW",
+                "width": 384,
+                "height": 256,
+                "displayWidth": 94,
+                "displayHeight": 26,
+                "ms": 710.0999999998603
+              }
+            ]
+          },
+          "hostLoad": [
+            0.43,
+            4.2,
+            3.84
+          ]
+        },
+        {
+          "pre": {
+            "fps": 26.5103948653551,
+            "meanMs": 37.72105263157895,
+            "maxMs": 83.30000000000007,
+            "over33": 7,
+            "first800": {
+              "fps": 26.5103948653551,
+              "meanMs": 37.72105263157895,
+              "maxMs": 83.30000000000007,
+              "over33": 7
+            },
+            "deltas": [
+              16.700000000000045,
+              16.59999999999991,
+              66.70000000000005,
+              16.700000000000045,
+              16.699999999999932,
+              66.60000000000002,
+              16.600000000000023,
+              16.799999999999955,
+              66.60000000000002,
+              16.600000000000023,
+              16.799999999999955,
+              16.600000000000023,
+              66.70000000000005,
+              16.699999999999932,
+              83.30000000000007,
+              16.700000000000045,
+              83.29999999999995,
+              16.700000000000045,
+              83.29999999999995
+            ],
+            "mutations": {
+              "added": 0,
+              "removed": 0,
+              "attributes": 0
+            },
+            "maxFx": 0,
+            "domNodes": 5,
+            "quality": null,
+            "backend": null
+          },
+          "game": {
+            "fps": 1.804565550843634,
+            "meanMs": 554.1500000000001,
+            "maxMs": 800,
+            "over33": 4,
+            "first800": {
+              "fps": 2.307869836141236,
+              "meanMs": 433.3000000000011,
+              "maxMs": 433.3000000000011,
+              "over33": 1
+            },
+            "deltas": [
+              433.3000000000011,
+              800,
+              466.60000000000036,
+              516.6999999999989
+            ],
+            "mutations": {
+              "added": 0,
+              "removed": 0,
+              "attributes": 0
+            },
+            "maxFx": 0,
+            "domNodes": 172,
+            "quality": null,
+            "backend": {
+              "animation": "native",
+              "particles": "tsParticles",
+              "reduced": false
+            }
+          },
+          "post": {
+            "fps": 13.954786491766676,
+            "meanMs": 71.66,
+            "maxMs": 399.9,
+            "over33": 4,
+            "first800": {
+              "fps": 13.954786491766676,
+              "meanMs": 71.66,
+              "maxMs": 399.9,
+              "over33": 4
+            },
+            "deltas": [
+              399.9,
+              16.700000000000045,
+              66.59999999999991,
+              16.700000000000045,
+              16.700000000000045,
+              66.59999999999991,
+              16.700000000000045,
+              16.700000000000045,
+              83.29999999999995,
+              16.700000000000045
+            ],
+            "mutations": {
+              "added": 0,
+              "removed": 0,
+              "attributes": 0
+            },
+            "maxFx": 0,
+            "domNodes": 5,
+            "quality": null,
+            "backend": null
+          },
+          "normalizedFps": 0.08919102746223252,
+          "navigationMs": 5328,
+          "costs": {
+            "TaskDuration": 0.032,
+            "ScriptDuration": 0.003,
+            "LayoutDuration": 0,
+            "RecalcStyleDuration": 0.002,
+            "LayoutCount": 1,
+            "RecalcStyleCount": 5
+          },
+          "decode": {
+            "decodeMs": 792.7999999998137,
+            "images": [
+              {
+                "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAw",
+                "width": 225,
+                "height": 150,
+                "displayWidth": 844,
+                "displayHeight": 352,
+                "ms": 11
+              },
+              {
+                "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAw",
+                "width": 225,
+                "height": 150,
+                "displayWidth": 844,
+                "displayHeight": 352,
+                "ms": 11.100000000093132
+              },
+              {
+                "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAw",
+                "width": 225,
+                "height": 150,
+                "displayWidth": 844,
+                "displayHeight": 352,
+                "ms": 11.100000000093132
+              },
+              {
+                "src": "data:image/webp;base64,UklGRsa6AQBXRUJQVlA4WAoAAAAQAAAAnwEAPwMAQUxQSM8",
+                "width": 416,
+                "height": 832,
+                "displayWidth": 145,
+                "displayHeight": 125,
+                "ms": 390.4000000001397
+              },
+              {
+                "src": "data:image/webp;base64,UklGRnqBAQBXRUJQVlA4WAoAAAAQAAAAnwEAPwMAQUxQSHc",
+                "width": 416,
+                "height": 832,
+                "displayWidth": 150,
+                "displayHeight": 125,
+                "ms": 687.1000000000931
+              },
+              {
+                "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAw",
+                "width": 229,
+                "height": 150,
+                "displayWidth": 94,
+                "displayHeight": 26,
+                "ms": 11.100000000093132
+              },
+              {
+                "src": "data:image/webp;base64,UklGRg5SAABXRUJQVlA4IAJSAADwIAGdASqAAQABPmEokEW",
+                "width": 384,
+                "height": 256,
+                "displayWidth": 94,
+                "displayHeight": 26,
+                "ms": 791.6999999999534
+              },
+              {
+                "src": "data:image/webp;base64,UklGRg5SAABXRUJQVlA4IAJSAADwIAGdASqAAQABPmEokEW",
+                "width": 384,
+                "height": 256,
+                "displayWidth": 94,
+                "displayHeight": 26,
+                "ms": 792.5
+              },
+              {
+                "src": "data:image/webp;base64,UklGRg5SAABXRUJQVlA4IAJSAADwIAGdASqAAQABPmEokEW",
+                "width": 384,
+                "height": 256,
+                "displayWidth": 94,
+                "displayHeight": 26,
+                "ms": 792.6999999999534
+              },
+              {
+                "src": "data:image/webp;base64,UklGRg5SAABXRUJQVlA4IAJSAADwIAGdASqAAQABPmEokEW",
+                "width": 384,
+                "height": 256,
+                "displayWidth": 94,
+                "displayHeight": 26,
+                "ms": 792.5999999998603
+              }
+            ]
+          },
+          "hostLoad": [
+            3.41,
+            4.69,
+            4
+          ]
+        }
+      ],
+      "medianFps": 1.805,
+      "medianActiveFps": null,
+      "medianControlFps": 21.931,
+      "medianNormalizedFps": 0.087,
+      "medianTaskMs": 84,
+      "medianScriptMs": 3,
+      "medianLayoutMs": 0
+    },
+    {
+      "edition": "v6",
+      "viewport": "844x390",
+      "kind": "idle",
+      "ablation": "idle",
+      "samples": [
+        {
+          "pre": {
+            "fps": 31.42695518516191,
+            "meanMs": 31.819818181818178,
+            "maxMs": 66.80000000000007,
+            "over33": 7,
+            "first800": {
+              "fps": 31.42695518516191,
+              "meanMs": 31.819818181818178,
+              "maxMs": 66.80000000000007,
+              "over33": 7
+            },
+            "deltas": [
+              16.635999999999967,
+              16.69999999999999,
+              66.60000000000002,
+              16.69999999999999,
+              16.69999999999999,
+              66.70000000000005,
+              16.599999999999966,
+              16.69999999999999,
+              66.70000000000005,
+              16.699999999999932,
+              16.600000000000023,
+              66.70000000000005,
+              16.699999999999932,
+              16.5,
+              66.80000000000007,
+              16.600000000000023,
+              16.699999999999932,
+              16.600000000000023,
+              50,
+              16.700000000000045,
+              16.59999999999991,
+              66.80000000000007
+            ],
+            "mutations": {
+              "added": 0,
+              "removed": 0,
+              "attributes": 0
+            },
+            "maxFx": 0,
+            "domNodes": 5,
+            "quality": null,
+            "backend": null
+          },
+          "game": {
+            "fps": 4.73709142586452,
+            "meanMs": 211.09999999999997,
+            "maxMs": 316.59999999999945,
+            "over33": 9,
+            "first800": {
+              "fps": 3.3333333333333335,
+              "meanMs": 300,
+              "maxMs": 300.10000000000036,
+              "over33": 2
+            },
+            "deltas": [
+              300.10000000000036,
+              299.89999999999964,
+              216.69999999999982,
+              183.30000000000018,
+              100,
+              116.69999999999982,
+              166.60000000000036,
+              316.59999999999945,
+              200
+            ],
+            "mutations": {
+              "added": 0,
+              "removed": 0,
+              "attributes": 0
+            },
+            "maxFx": 0,
+            "domNodes": 172,
+            "quality": null,
+            "backend": {
+              "animation": "native",
+              "particles": "tsParticles",
+              "reduced": false
+            }
+          },
+          "post": {
+            "fps": 24.285714285714285,
+            "meanMs": 41.1764705882353,
+            "maxMs": 83.29999999999995,
+            "over33": 7,
+            "first800": {
+              "fps": 24.285714285714285,
+              "meanMs": 41.1764705882353,
+              "maxMs": 83.29999999999995,
+              "over33": 7
+            },
+            "deltas": [
+              16.700000000000045,
+              66.59999999999991,
+              16.800000000000068,
+              16.600000000000023,
+              66.69999999999993,
+              16.700000000000045,
+              16.600000000000023,
+              66.70000000000005,
+              16.59999999999991,
+              16.700000000000045,
+              83.29999999999995,
+              16.700000000000045,
+              83.29999999999995,
+              16.700000000000045,
+              83.29999999999995,
+              16.700000000000045,
+              83.29999999999995
+            ],
+            "mutations": {
+              "added": 0,
+              "removed": 0,
+              "attributes": 0
+            },
+            "maxFx": 0,
+            "domNodes": 5,
+            "quality": null,
+            "backend": null
+          },
+          "normalizedFps": 0.17005436899198792,
+          "navigationMs": 2727,
+          "costs": {
+            "TaskDuration": 0.05,
+            "ScriptDuration": 0.008,
+            "LayoutDuration": 0,
+            "RecalcStyleDuration": 0.003,
+            "LayoutCount": 1,
+            "RecalcStyleCount": 10
+          },
+          "decode": {
+            "decodeMs": 989.4000000001397,
+            "images": [
+              {
+                "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAw",
+                "width": 225,
+                "height": 150,
+                "displayWidth": 844,
+                "displayHeight": 352,
+                "ms": 3.0999999998603016
+              },
+              {
+                "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAw",
+                "width": 225,
+                "height": 150,
+                "displayWidth": 844,
+                "displayHeight": 352,
+                "ms": 3.1000000000931323
+              },
+              {
+                "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAw",
+                "width": 225,
+                "height": 150,
+                "displayWidth": 844,
+                "displayHeight": 352,
+                "ms": 3.1000000000931323
+              },
+              {
+                "src": "data:image/webp;base64,UklGRsa6AQBXRUJQVlA4WAoAAAAQAAAAnwEAPwMAQUxQSM8",
+                "width": 416,
+                "height": 832,
+                "displayWidth": 145,
+                "displayHeight": 125,
+                "ms": 475.80000000004657
+              },
+              {
+                "src": "data:image/webp;base64,UklGRnqBAQBXRUJQVlA4WAoAAAAQAAAAnwEAPwMAQUxQSHc",
+                "width": 416,
+                "height": 832,
+                "displayWidth": 150,
+                "displayHeight": 125,
+                "ms": 976.4000000001397
+              },
+              {
+                "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAw",
+                "width": 229,
+                "height": 150,
+                "displayWidth": 94,
+                "displayHeight": 26,
+                "ms": 3.1000000000931323
+              },
+              {
+                "src": "data:image/webp;base64,UklGRg5SAABXRUJQVlA4IAJSAADwIAGdASqAAQABPmEokEW",
+                "width": 384,
+                "height": 256,
+                "displayWidth": 94,
+                "displayHeight": 26,
+                "ms": 978.3000000000466
+              },
+              {
+                "src": "data:image/webp;base64,UklGRg5SAABXRUJQVlA4IAJSAADwIAGdASqAAQABPmEokEW",
+                "width": 384,
+                "height": 256,
+                "displayWidth": 94,
+                "displayHeight": 26,
+                "ms": 986
+              },
+              {
+                "src": "data:image/webp;base64,UklGRg5SAABXRUJQVlA4IAJSAADwIAGdASqAAQABPmEokEW",
+                "width": 384,
+                "height": 256,
+                "displayWidth": 94,
+                "displayHeight": 26,
+                "ms": 989.2000000001863
+              },
+              {
+                "src": "data:image/webp;base64,UklGRg5SAABXRUJQVlA4IAJSAADwIAGdASqAAQABPmEokEW",
+                "width": 384,
+                "height": 256,
+                "displayWidth": 94,
+                "displayHeight": 26,
+                "ms": 989.2000000001863
+              }
+            ]
+          },
+          "hostLoad": [
+            7.8,
+            5.59,
+            4.3
+          ]
+        },
+        {
+          "pre": {
+            "fps": 22.175841377511087,
+            "meanMs": 45.09411764705882,
+            "maxMs": 83.30000000000007,
+            "over33": 8,
+            "first800": {
+              "fps": 22.175841377511087,
+              "meanMs": 45.09411764705882,
+              "maxMs": 83.30000000000007,
+              "over33": 8
+            },
+            "deltas": [
+              66.59999999999997,
+              16.700000000000045,
+              16.69999999999999,
+              66.69999999999999,
+              16.600000000000023,
+              16.69999999999999,
+              83.30000000000001,
+              16.699999999999932,
+              83.30000000000007,
+              16.699999999999932,
+              83.20000000000005,
+              16.799999999999955,
+              83.30000000000007,
+              16.699999999999932,
+              83.30000000000007,
+              16.600000000000023,
+              66.70000000000005
+            ],
+            "mutations": {
+              "added": 0,
+              "removed": 0,
+              "attributes": 0
+            },
+            "maxFx": 0,
+            "domNodes": 5,
+            "quality": null,
+            "backend": null
+          },
+          "game": {
+            "fps": 4.285918377065573,
+            "meanMs": 233.32222222222228,
+            "maxMs": 400,
+            "over33": 9,
+            "first800": {
+              "fps": 3.243067942273387,
+              "meanMs": 308.35000000000036,
+              "maxMs": 333.3000000000002,
+              "over33": 2
+            },
+            "deltas": [
+              333.3000000000002,
+              283.40000000000055,
+              400,
+              99.89999999999964,
+              116.69999999999982,
+              183.30000000000018,
+              116.60000000000036,
+              200.09999999999945,
+              366.60000000000036
+            ],
+            "mutations": {
+              "added": 0,
+              "removed": 0,
+              "attributes": 0
+            },
+            "maxFx": 0,
+            "domNodes": 172,
+            "quality": null,
+            "backend": {
+              "animation": "native",
+              "particles": "tsParticles",
+              "reduced": false
+            }
+          },
+          "post": {
+            "fps": 10,
+            "meanMs": 100,
+            "maxMs": 283.29999999999995,
+            "over33": 4,
+            "first800": {
+              "fps": 10,
+              "meanMs": 100,
+              "maxMs": 283.29999999999995,
+              "over33": 4
+            },
+            "deltas": [
+              16.59999999999991,
+              283.29999999999995,
+              200.10000000000014,
+              16.59999999999991,
+              83.40000000000009,
+              16.700000000000045,
+              83.29999999999995
+            ],
+            "mutations": {
+              "added": 0,
+              "removed": 0,
+              "attributes": 0
+            },
+            "maxFx": 0,
+            "domNodes": 5,
+            "quality": null,
+            "backend": null
+          },
+          "normalizedFps": 0.2664059862043678,
+          "navigationMs": 3404,
+          "costs": {
+            "TaskDuration": 0.053,
+            "ScriptDuration": 0.005,
+            "LayoutDuration": 0,
+            "RecalcStyleDuration": 0.003,
+            "LayoutCount": 0,
+            "RecalcStyleCount": 10
+          },
+          "decode": {
+            "decodeMs": 388.4000000001397,
+            "images": [
+              {
+                "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAw",
+                "width": 225,
+                "height": 150,
+                "displayWidth": 844,
+                "displayHeight": 352,
+                "ms": 3.300000000046566
+              },
+              {
+                "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAw",
+                "width": 225,
+                "height": 150,
+                "displayWidth": 844,
+                "displayHeight": 352,
+                "ms": 3.199999999953434
+              },
+              {
+                "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAw",
+                "width": 225,
+                "height": 150,
+                "displayWidth": 844,
+                "displayHeight": 352,
+                "ms": 3.199999999953434
+              },
+              {
+                "src": "data:image/webp;base64,UklGRsa6AQBXRUJQVlA4WAoAAAAQAAAAnwEAPwMAQUxQSM8",
+                "width": 416,
+                "height": 832,
+                "displayWidth": 145,
+                "displayHeight": 125,
+                "ms": 193.19999999995343
+              },
+              {
+                "src": "data:image/webp;base64,UklGRnqBAQBXRUJQVlA4WAoAAAAQAAAAnwEAPwMAQUxQSHc",
+                "width": 416,
+                "height": 832,
+                "displayWidth": 150,
+                "displayHeight": 125,
+                "ms": 309.5999999998603
+              },
+              {
+                "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAw",
+                "width": 229,
+                "height": 150,
+                "displayWidth": 94,
+                "displayHeight": 26,
+                "ms": 3.199999999953434
+              },
+              {
+                "src": "data:image/webp;base64,UklGRg5SAABXRUJQVlA4IAJSAADwIAGdASqAAQABPmEokEW",
+                "width": 384,
+                "height": 256,
+                "displayWidth": 94,
+                "displayHeight": 26,
+                "ms": 317.80000000004657
+              },
+              {
+                "src": "data:image/webp;base64,UklGRg5SAABXRUJQVlA4IAJSAADwIAGdASqAAQABPmEokEW",
+                "width": 384,
+                "height": 256,
+                "displayWidth": 94,
+                "displayHeight": 26,
+                "ms": 317.89999999990687
+              },
+              {
+                "src": "data:image/webp;base64,UklGRg5SAABXRUJQVlA4IAJSAADwIAGdASqAAQABPmEokEW",
+                "width": 384,
+                "height": 256,
+                "displayWidth": 94,
+                "displayHeight": 26,
+                "ms": 381.89999999990687
+              },
+              {
+                "src": "data:image/webp;base64,UklGRg5SAABXRUJQVlA4IAJSAADwIAGdASqAAQABPmEokEW",
+                "width": 384,
+                "height": 256,
+                "displayWidth": 94,
+                "displayHeight": 26,
+                "ms": 388.30000000004657
+              }
+            ]
+          },
+          "hostLoad": [
+            12.77,
+            6.79,
+            4.71
+          ]
+        },
+        {
+          "pre": {
+            "fps": 25.714285714285715,
+            "meanMs": 38.888888888888886,
+            "maxMs": 83.29999999999995,
+            "over33": 7,
+            "first800": {
+              "fps": 25.714285714285715,
+              "meanMs": 38.888888888888886,
+              "maxMs": 83.29999999999995,
+              "over33": 7
+            },
+            "deltas": [
+              16.80000000000001,
+              66.5,
+              16.69999999999999,
+              16.69999999999999,
+              66.70000000000005,
+              16.59999999999991,
+              16.700000000000045,
+              83.29999999999995,
+              16.700000000000045,
+              16.700000000000045,
+              66.69999999999993,
+              16.600000000000023,
+              83.29999999999995,
+              16.700000000000045,
+              66.60000000000002,
+              16.699999999999932,
+              16.700000000000045,
+              83.29999999999995
+            ],
+            "mutations": {
+              "added": 0,
+              "removed": 0,
+              "attributes": 0
+            },
+            "maxFx": 0,
+            "domNodes": 5,
+            "quality": null,
+            "backend": null
+          },
+          "game": {
+            "fps": 6.101901759381673,
+            "meanMs": 163.88333333333335,
+            "maxMs": 316.59999999999945,
+            "over33": 11,
+            "first800": {
+              "fps": 3.91287335333246,
+              "meanMs": 255.56666666666692,
+              "maxMs": 300,
+              "over33": 3
+            },
+            "deltas": [
+              300,
+              200,
+              266.7000000000007,
+              316.59999999999945,
+              100,
+              16.699999999999818,
+              99.89999999999964,
+              166.70000000000073,
+              116.60000000000036,
+              116.69999999999891,
+              100,
+              166.70000000000073
+            ],
+            "mutations": {
+              "added": 0,
+              "removed": 0,
+              "attributes": 0
+            },
+            "maxFx": 0,
+            "domNodes": 172,
+            "quality": null,
+            "backend": {
+              "animation": "native",
+              "particles": "tsParticles",
+              "reduced": false
+            }
+          },
+          "post": {
+            "fps": 33.49148758024002,
+            "meanMs": 29.858333333333334,
+            "maxMs": 66.80000000000001,
+            "over33": 7,
+            "first800": {
+              "fps": 33.49148758024002,
+              "meanMs": 29.858333333333334,
+              "maxMs": 66.80000000000001,
+              "over33": 7
+            },
+            "deltas": [
+              16.599999999999966,
+              16.600000000000023,
+              66.80000000000001,
+              16.599999999999966,
+              16.600000000000023,
+              66.70000000000005,
+              16.699999999999932,
+              16.600000000000023,
+              66.70000000000005,
+              16.59999999999991,
+              16.800000000000068,
+              66.60000000000002,
+              16.699999999999932,
+              16.600000000000023,
+              66.70000000000005,
+              16.699999999999932,
+              16.600000000000023,
+              16.700000000000045,
+              50,
+              16.59999999999991,
+              16.800000000000068,
+              16.600000000000023,
+              50,
+              16.700000000000045
+            ],
+            "mutations": {
+              "added": 0,
+              "removed": 0,
+              "attributes": 0
+            },
+            "maxFx": 0,
+            "domNodes": 5,
+            "quality": null,
+            "backend": null
+          },
+          "normalizedFps": 0.20612522799177305,
+          "navigationMs": 3701,
+          "costs": {
+            "TaskDuration": 0.099,
+            "ScriptDuration": 0.006,
+            "LayoutDuration": 0,
+            "RecalcStyleDuration": 0.003,
+            "LayoutCount": 0,
+            "RecalcStyleCount": 13
+          },
+          "decode": {
+            "decodeMs": 806.8000000000466,
+            "images": [
+              {
+                "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAw",
+                "width": 225,
+                "height": 150,
+                "displayWidth": 844,
+                "displayHeight": 352,
+                "ms": 18.699999999953434
+              },
+              {
+                "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAw",
+                "width": 225,
+                "height": 150,
+                "displayWidth": 844,
+                "displayHeight": 352,
+                "ms": 18.699999999953434
+              },
+              {
+                "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAw",
+                "width": 225,
+                "height": 150,
+                "displayWidth": 844,
+                "displayHeight": 352,
+                "ms": 18.699999999953434
+              },
+              {
+                "src": "data:image/webp;base64,UklGRsa6AQBXRUJQVlA4WAoAAAAQAAAAnwEAPwMAQUxQSM8",
+                "width": 416,
+                "height": 832,
+                "displayWidth": 145,
+                "displayHeight": 125,
+                "ms": 413.30000000004657
+              },
+              {
+                "src": "data:image/webp;base64,UklGRnqBAQBXRUJQVlA4WAoAAAAQAAAAnwEAPwMAQUxQSHc",
+                "width": 416,
+                "height": 832,
+                "displayWidth": 150,
+                "displayHeight": 125,
+                "ms": 799.3000000000466
+              },
+              {
+                "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAw",
+                "width": 229,
+                "height": 150,
+                "displayWidth": 94,
+                "displayHeight": 26,
+                "ms": 18.699999999953434
+              },
+              {
+                "src": "data:image/webp;base64,UklGRg5SAABXRUJQVlA4IAJSAADwIAGdASqAAQABPmEokEW",
+                "width": 384,
+                "height": 256,
+                "displayWidth": 94,
+                "displayHeight": 26,
+                "ms": 801.8999999999069
+              },
+              {
+                "src": "data:image/webp;base64,UklGRg5SAABXRUJQVlA4IAJSAADwIAGdASqAAQABPmEokEW",
+                "width": 384,
+                "height": 256,
+                "displayWidth": 94,
+                "displayHeight": 26,
+                "ms": 804.6999999999534
+              },
+              {
+                "src": "data:image/webp;base64,UklGRg5SAABXRUJQVlA4IAJSAADwIAGdASqAAQABPmEokEW",
+                "width": 384,
+                "height": 256,
+                "displayWidth": 94,
+                "displayHeight": 26,
+                "ms": 806.0999999998603
+              },
+              {
+                "src": "data:image/webp;base64,UklGRg5SAABXRUJQVlA4IAJSAADwIAGdASqAAQABPmEokEW",
+                "width": 384,
+                "height": 256,
+                "displayWidth": 94,
+                "displayHeight": 26,
+                "ms": 806.6999999999534
+              }
+            ]
+          },
+          "hostLoad": [
+            15.64,
+            7.6,
+            5
+          ]
+        }
+      ],
+      "medianFps": 4.737,
+      "medianActiveFps": 3.333,
+      "medianControlFps": 27.856,
+      "medianNormalizedFps": 0.206,
+      "medianTaskMs": 53,
+      "medianScriptMs": 6,
+      "medianLayoutMs": 0
+    },
+    {
+      "edition": "v6",
+      "viewport": "844x390",
+      "kind": "hit",
+      "ablation": "normal",
+      "samples": [
+        {
+          "pre": {
+            "fps": 32.85244965004999,
+            "meanMs": 30.43913043478261,
+            "maxMs": 66.70000000000005,
+            "over33": 7,
+            "first800": {
+              "fps": 32.85244965004999,
+              "meanMs": 30.43913043478261,
+              "maxMs": 66.70000000000005,
+              "over33": 7
+            },
+            "deltas": [
+              66.69999999999999,
+              16.69999999999999,
+              16.600000000000023,
+              16.69999999999999,
+              50,
+              16.600000000000023,
+              16.69999999999999,
+              16.69999999999999,
+              50,
+              16.700000000000045,
+              16.699999999999932,
+              66.60000000000002,
+              16.600000000000023,
+              16.699999999999932,
+              66.70000000000005,
+              16.600000000000023,
+              16.699999999999932,
+              66.70000000000005,
+              16.700000000000045,
+              16.59999999999991,
+              66.70000000000005,
+              16.600000000000023,
+              16.799999999999955
+            ],
+            "mutations": {
+              "added": 0,
+              "removed": 0,
+              "attributes": 0
+            },
+            "maxFx": 0,
+            "domNodes": 5,
+            "quality": null,
+            "backend": null
+          },
+          "game": {
+            "fps": 3.6844044423390714,
+            "meanMs": 271.41428571428565,
+            "maxMs": 583.3000000000002,
+            "over33": 7,
+            "first800": {
+              "fps": 2,
+              "meanMs": 500,
+              "maxMs": 500,
+              "over33": 1
+            },
+            "deltas": [
+              500,
+              583.3000000000002,
+              216.59999999999945,
+              183.40000000000055,
+              183.30000000000018,
+              116.59999999999945,
+              116.69999999999982
+            ],
+            "mutations": {
+              "added": 21,
+              "removed": 19,
+              "attributes": 21
+            },
+            "maxFx": 13,
+            "domNodes": 171,
+            "quality": null,
+            "backend": {
+              "animation": "native",
+              "particles": "tsParticles",
+              "reduced": false
+            }
+          },
+          "post": {
+            "fps": 24.28224539351521,
+            "meanMs": 41.182352941176475,
+            "maxMs": 200.10000000000002,
+            "over33": 6,
+            "first800": {
+              "fps": 24.28224539351521,
+              "meanMs": 41.182352941176475,
+              "maxMs": 200.10000000000002,
+              "over33": 6
+            },
+            "deltas": [
+              200.10000000000002,
+              16.700000000000045,
+              16.59999999999991,
+              16.700000000000045,
+              66.60000000000002,
+              16.699999999999932,
+              66.70000000000005,
+              16.700000000000045,
+              16.59999999999991,
+              66.70000000000005,
+              16.700000000000045,
+              16.59999999999991,
+              66.70000000000005,
+              16.700000000000045,
+              16.59999999999991,
+              16.700000000000045,
+              50
+            ],
+            "mutations": {
+              "added": 0,
+              "removed": 0,
+              "attributes": 0
+            },
+            "maxFx": 0,
+            "domNodes": 5,
+            "quality": null,
+            "backend": null
+          },
+          "normalizedFps": 0.1289725775040792,
+          "navigationMs": 1895,
+          "costs": {
+            "TaskDuration": 0.476,
+            "ScriptDuration": 0.116,
+            "LayoutDuration": 0.101,
+            "RecalcStyleDuration": 0.078,
+            "LayoutCount": 8,
+            "RecalcStyleCount": 26
+          },
+          "decode": {
+            "decodeMs": 485.39999999990687,
+            "images": [
+              {
+                "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAw",
+                "width": 225,
+                "height": 150,
+                "displayWidth": 844,
+                "displayHeight": 352,
+                "ms": 0.39999999990686774
+              },
+              {
+                "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAw",
+                "width": 225,
+                "height": 150,
+                "displayWidth": 844,
+                "displayHeight": 352,
+                "ms": 0.30000000004656613
+              },
+              {
+                "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAw",
+                "width": 225,
+                "height": 150,
+                "displayWidth": 844,
+                "displayHeight": 352,
+                "ms": 0.30000000004656613
+              },
+              {
+                "src": "data:image/webp;base64,UklGRsa6AQBXRUJQVlA4WAoAAAAQAAAAnwEAPwMAQUxQSM8",
+                "width": 416,
+                "height": 832,
+                "displayWidth": 145,
+                "displayHeight": 125,
+                "ms": 208.4000000001397
+              },
+              {
+                "src": "data:image/webp;base64,UklGRnqBAQBXRUJQVlA4WAoAAAAQAAAAnwEAPwMAQUxQSHc",
+                "width": 416,
+                "height": 832,
+                "displayWidth": 150,
+                "displayHeight": 125,
+                "ms": 409.60000000009313
+              },
+              {
+                "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAw",
+                "width": 229,
+                "height": 150,
+                "displayWidth": 94,
+                "displayHeight": 26,
+                "ms": 0.4000000001396984
+              },
+              {
+                "src": "data:image/webp;base64,UklGRg5SAABXRUJQVlA4IAJSAADwIAGdASqAAQABPmEokEW",
+                "width": 384,
+                "height": 256,
+                "displayWidth": 94,
+                "displayHeight": 26,
+                "ms": 412.20000000018626
+              },
+              {
+                "src": "data:image/webp;base64,UklGRg5SAABXRUJQVlA4IAJSAADwIAGdASqAAQABPmEokEW",
+                "width": 384,
+                "height": 256,
+                "displayWidth": 94,
+                "displayHeight": 26,
+                "ms": 412.20000000018626
+              },
+              {
+                "src": "data:image/webp;base64,UklGRg5SAABXRUJQVlA4IAJSAADwIAGdASqAAQABPmEokEW",
+                "width": 384,
+                "height": 256,
+                "displayWidth": 94,
+                "displayHeight": 26,
+                "ms": 479.5
+              },
+              {
+                "src": "data:image/webp;base64,UklGRg5SAABXRUJQVlA4IAJSAADwIAGdASqAAQABPmEokEW",
+                "width": 384,
+                "height": 256,
+                "displayWidth": 94,
+                "displayHeight": 26,
+                "ms": 485.19999999995343
+              }
+            ]
+          },
+          "hostLoad": [
+            16.42,
+            8.04,
+            5.17
+          ]
+        },
+        {
+          "pre": {
+            "fps": 32.09600893106336,
+            "meanMs": 31.15652173913043,
+            "maxMs": 83.29999999999995,
+            "over33": 7,
+            "first800": {
+              "fps": 32.09600893106336,
+              "meanMs": 31.15652173913043,
+              "maxMs": 83.29999999999995,
+              "over33": 7
+            },
+            "deltas": [
+              16.69999999999999,
+              16.600000000000023,
+              66.60000000000002,
+              16.69999999999999,
+              16.69999999999999,
+              16.69999999999999,
+              50,
+              16.600000000000023,
+              16.69999999999999,
+              16.600000000000023,
+              50,
+              16.699999999999932,
+              16.700000000000045,
+              16.600000000000023,
+              66.69999999999993,
+              16.700000000000045,
+              66.70000000000005,
+              16.59999999999991,
+              16.600000000000023,
+              66.70000000000005,
+              16.699999999999932,
+              16.700000000000045,
+              83.29999999999995
+            ],
+            "mutations": {
+              "added": 0,
+              "removed": 0,
+              "attributes": 0
+            },
+            "maxFx": 0,
+            "domNodes": 5,
+            "quality": null,
+            "backend": null
+          },
+          "game": {
+            "fps": 2.20203688411781,
+            "meanMs": 454.1249999999998,
+            "maxMs": 916.6000000000004,
+            "over33": 4,
+            "first800": {
+              "fps": 3.334444814938317,
+              "meanMs": 299.89999999999964,
+              "maxMs": 299.89999999999964,
+              "over33": 1
+            },
+            "deltas": [
+              299.89999999999964,
+              916.6000000000004,
+              299.9999999999991,
+              300
+            ],
+            "mutations": {
+              "added": 21,
+              "removed": 19,
+              "attributes": 21
+            },
+            "maxFx": 15,
+            "domNodes": 171,
+            "quality": null,
+            "backend": {
+              "animation": "native",
+              "particles": "tsParticles",
+              "reduced": false
+            }
+          },
+          "post": {
+            "fps": 27.142857142857146,
+            "meanMs": 36.84210526315789,
+            "maxMs": 83.29999999999995,
+            "over33": 7,
+            "first800": {
+              "fps": 27.142857142857146,
+              "meanMs": 36.84210526315789,
+              "maxMs": 83.29999999999995,
+              "over33": 7
+            },
+            "deltas": [
+              16.69999999999999,
+              83.29999999999995,
+              16.700000000000045,
+              83.29999999999995,
+              16.600000000000023,
+              66.80000000000007,
+              16.5,
+              16.699999999999932,
+              66.70000000000005,
+              16.699999999999932,
+              16.600000000000023,
+              16.700000000000045,
+              66.69999999999993,
+              16.600000000000023,
+              66.69999999999993,
+              16.600000000000136,
+              16.700000000000045,
+              66.69999999999982,
+              16.700000000000045
+            ],
+            "mutations": {
+              "added": 0,
+              "removed": 0,
+              "attributes": 0
+            },
+            "maxFx": 0,
+            "domNodes": 5,
+            "quality": null,
+            "backend": null
+          },
+          "normalizedFps": 0.07434432932494099,
+          "navigationMs": 4403,
+          "costs": {
+            "TaskDuration": 0.765,
+            "ScriptDuration": 0.221,
+            "LayoutDuration": 0.01,
+            "RecalcStyleDuration": 0.012,
+            "LayoutCount": 8,
+            "RecalcStyleCount": 25
+          },
+          "decode": {
+            "decodeMs": 508.5999999998603,
+            "images": [
+              {
+                "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAw",
+                "width": 225,
+                "height": 150,
+                "displayWidth": 844,
+                "displayHeight": 352,
+                "ms": 2.5
+              },
+              {
+                "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAw",
+                "width": 225,
+                "height": 150,
+                "displayWidth": 844,
+                "displayHeight": 352,
+                "ms": 2.5999999998603016
+              },
+              {
+                "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAw",
+                "width": 225,
+                "height": 150,
+                "displayWidth": 844,
+                "displayHeight": 352,
+                "ms": 2.5999999998603016
+              },
+              {
+                "src": "data:image/webp;base64,UklGRsa6AQBXRUJQVlA4WAoAAAAQAAAAnwEAPwMAQUxQSM8",
+                "width": 416,
+                "height": 832,
+                "displayWidth": 145,
+                "displayHeight": 125,
+                "ms": 213.80000000004657
+              },
+              {
+                "src": "data:image/webp;base64,UklGRnqBAQBXRUJQVlA4WAoAAAAQAAAAnwEAPwMAQUxQSHc",
+                "width": 416,
+                "height": 832,
+                "displayWidth": 150,
+                "displayHeight": 125,
+                "ms": 413.39999999990687
+              },
+              {
+                "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAw",
+                "width": 229,
+                "height": 150,
+                "displayWidth": 94,
+                "displayHeight": 26,
+                "ms": 2.5999999998603016
+              },
+              {
+                "src": "data:image/webp;base64,UklGRg5SAABXRUJQVlA4IAJSAADwIAGdASqAAQABPmEokEW",
+                "width": 384,
+                "height": 256,
+                "displayWidth": 94,
+                "displayHeight": 26,
+                "ms": 482.5
+              },
+              {
+                "src": "data:image/webp;base64,UklGRg5SAABXRUJQVlA4IAJSAADwIAGdASqAAQABPmEokEW",
+                "width": 384,
+                "height": 256,
+                "displayWidth": 94,
+                "displayHeight": 26,
+                "ms": 497.5999999998603
+              },
+              {
+                "src": "data:image/webp;base64,UklGRg5SAABXRUJQVlA4IAJSAADwIAGdASqAAQABPmEokEW",
+                "width": 384,
+                "height": 256,
+                "displayWidth": 94,
+                "displayHeight": 26,
+                "ms": 504.70000000018626
+              },
+              {
+                "src": "data:image/webp;base64,UklGRg5SAABXRUJQVlA4IAJSAADwIAGdASqAAQABPmEokEW",
+                "width": 384,
+                "height": 256,
+                "displayWidth": 94,
+                "displayHeight": 26,
+                "ms": 504.70000000018626
+              }
+            ]
+          },
+          "hostLoad": [
+            18.31,
+            8.73,
+            5.43
+          ]
+        },
+        {
+          "pre": {
+            "fps": 25.910268648574935,
+            "meanMs": 38.59473684210527,
+            "maxMs": 83.5,
+            "over33": 7,
+            "first800": {
+              "fps": 25.910268648574935,
+              "meanMs": 38.59473684210527,
+              "maxMs": 83.5,
+              "over33": 7
+            },
+            "deltas": [
+              66.70000000000002,
+              16.599999999999966,
+              16.69999999999999,
+              66.60000000000002,
+              16.80000000000001,
+              16.599999999999966,
+              66.70000000000005,
+              16.599999999999966,
+              16.599999999999966,
+              83.5,
+              16.600000000000023,
+              16.700000000000045,
+              66.60000000000002,
+              16.699999999999932,
+              83.30000000000007,
+              16.59999999999991,
+              83.40000000000009,
+              16.59999999999991,
+              33.40000000000009
+            ],
+            "mutations": {
+              "added": 0,
+              "removed": 0,
+              "attributes": 0
+            },
+            "maxFx": 0,
+            "domNodes": 5,
+            "quality": null,
+            "backend": null
+          },
+          "game": {
+            "fps": 1.0084711577248886,
+            "meanMs": 991.6000000000004,
+            "maxMs": 1366.6000000000004,
+            "over33": 2,
+            "first800": {
+              "fps": 1.6217969510217312,
+              "meanMs": 616.6000000000004,
+              "maxMs": 616.6000000000004,
+              "over33": 1
+            },
+            "deltas": [
+              616.6000000000004,
+              1366.6000000000004
+            ],
+            "mutations": {
+              "added": 21,
+              "removed": 19,
+              "attributes": 21
+            },
+            "maxFx": 13,
+            "domNodes": 171,
+            "quality": null,
+            "backend": {
+              "animation": "native",
+              "particles": "tsParticles",
+              "reduced": false
+            }
+          },
+          "post": {
+            "fps": 27.39011347332725,
+            "meanMs": 36.509523809523806,
+            "maxMs": 83.39999999999986,
+            "over33": 8,
+            "first800": {
+              "fps": 27.39011347332725,
+              "meanMs": 36.509523809523806,
+              "maxMs": 83.39999999999986,
+              "over33": 8
+            },
+            "deltas": [
+              66.70000000000005,
+              16.69999999999999,
+              16.599999999999966,
+              66.70000000000005,
+              16.699999999999932,
+              16.600000000000023,
+              66.70000000000005,
+              16.600000000000023,
+              16.699999999999932,
+              66.60000000000002,
+              16.700000000000045,
+              16.699999999999932,
+              66.70000000000005,
+              16.699999999999932,
+              16.600000000000023,
+              66.70000000000005,
+              16.600000000000023,
+              16.699999999999932,
+              66.69999999999993,
+              16.600000000000136,
+              83.39999999999986
+            ],
+            "mutations": {
+              "added": 0,
+              "removed": 0,
+              "attributes": 0
+            },
+            "maxFx": 0,
+            "domNodes": 5,
+            "quality": null,
+            "backend": null
+          },
+          "normalizedFps": 0.037841047946652065,
+          "navigationMs": 2791,
+          "costs": {
+            "TaskDuration": 0.61,
+            "ScriptDuration": 0.2,
+            "LayoutDuration": 0.085,
+            "RecalcStyleDuration": 0.041,
+            "LayoutCount": 7,
+            "RecalcStyleCount": 22
+          },
+          "decode": {
+            "decodeMs": 497.5,
+            "images": [
+              {
+                "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAw",
+                "width": 225,
+                "height": 150,
+                "displayWidth": 844,
+                "displayHeight": 352,
+                "ms": 71.5
+              },
+              {
+                "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAw",
+                "width": 225,
+                "height": 150,
+                "displayWidth": 844,
+                "displayHeight": 352,
+                "ms": 71.4000000001397
+              },
+              {
+                "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAw",
+                "width": 225,
+                "height": 150,
+                "displayWidth": 844,
+                "displayHeight": 352,
+                "ms": 71.4000000001397
+              },
+              {
+                "src": "data:image/webp;base64,UklGRsa6AQBXRUJQVlA4WAoAAAAQAAAAnwEAPwMAQUxQSM8",
+                "width": 416,
+                "height": 832,
+                "displayWidth": 145,
+                "displayHeight": 125,
+                "ms": 296.30000000004657
+              },
+              {
+                "src": "data:image/webp;base64,UklGRnqBAQBXRUJQVlA4WAoAAAAQAAAAnwEAPwMAQUxQSHc",
+                "width": 416,
+                "height": 832,
+                "displayWidth": 150,
+                "displayHeight": 125,
+                "ms": 493.9000000001397
+              },
+              {
+                "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAw",
+                "width": 229,
+                "height": 150,
+                "displayWidth": 94,
+                "displayHeight": 26,
+                "ms": 71.4000000001397
+              },
+              {
+                "src": "data:image/webp;base64,UklGRg5SAABXRUJQVlA4IAJSAADwIAGdASqAAQABPmEokEW",
+                "width": 384,
+                "height": 256,
+                "displayWidth": 94,
+                "displayHeight": 26,
+                "ms": 495.5
+              },
+              {
+                "src": "data:image/webp;base64,UklGRg5SAABXRUJQVlA4IAJSAADwIAGdASqAAQABPmEokEW",
+                "width": 384,
+                "height": 256,
+                "displayWidth": 94,
+                "displayHeight": 26,
+                "ms": 495.5
+              },
+              {
+                "src": "data:image/webp;base64,UklGRg5SAABXRUJQVlA4IAJSAADwIAGdASqAAQABPmEokEW",
+                "width": 384,
+                "height": 256,
+                "displayWidth": 94,
+                "displayHeight": 26,
+                "ms": 497.20000000018626
+              },
+              {
+                "src": "data:image/webp;base64,UklGRg5SAABXRUJQVlA4IAJSAADwIAGdASqAAQABPmEokEW",
+                "width": 384,
+                "height": 256,
+                "displayWidth": 94,
+                "displayHeight": 26,
+                "ms": 497.30000000004657
+              }
+            ]
+          },
+          "hostLoad": [
+            19.46,
+            9.28,
+            5.64
+          ]
+        }
+      ],
+      "medianFps": 2.202,
+      "medianActiveFps": 2,
+      "medianControlFps": 28.567,
+      "medianNormalizedFps": 0.074,
+      "medianTaskMs": 610,
+      "medianScriptMs": 200,
+      "medianLayoutMs": 85
+    },
+    {
+      "edition": "v6",
+      "viewport": "844x390",
+      "kind": "hit",
+      "ablation": "particles",
+      "samples": [
+        {
+          "pre": {
+            "fps": 26.514094334356688,
+            "meanMs": 37.715789473684204,
+            "maxMs": 100,
+            "over33": 7,
+            "first800": {
+              "fps": 26.514094334356688,
+              "meanMs": 37.715789473684204,
+              "maxMs": 100,
+              "over33": 7
+            },
+            "deltas": [
+              16.599999999999966,
+              66.70000000000005,
+              16.599999999999966,
+              16.80000000000001,
+              83.19999999999999,
+              16.69999999999999,
+              100,
+              16.700000000000045,
+              66.69999999999993,
+              16.600000000000023,
+              66.70000000000005,
+              16.699999999999932,
+              16.600000000000023,
+              66.70000000000005,
+              16.600000000000023,
+              16.699999999999932,
+              66.60000000000002,
+              16.700000000000045,
+              16.699999999999932
+            ],
+            "mutations": {
+              "added": 0,
+              "removed": 0,
+              "attributes": 0
+            },
+            "maxFx": 0,
+            "domNodes": 5,
+            "quality": null,
+            "backend": null
+          },
+          "game": {
+            "fps": 3.0252609287551033,
+            "meanMs": 330.5500000000002,
+            "maxMs": 516.7000000000007,
+            "over33": 6,
+            "first800": {
+              "fps": 3.3333333333333335,
+              "meanMs": 300,
+              "maxMs": 300,
+              "over33": 1
+            },
+            "deltas": [
+              300,
+              516.7000000000007,
+              483.2999999999993,
+              300,
+              66.60000000000036,
+              316.7000000000007
+            ],
+            "mutations": {
+              "added": 21,
+              "removed": 19,
+              "attributes": 21
+            },
+            "maxFx": 15,
+            "domNodes": 172,
+            "quality": null,
+            "backend": {
+              "animation": "native",
+              "particles": "tsParticles",
+              "reduced": false
+            }
+          },
+          "post": {
+            "fps": 34.285714285714285,
+            "meanMs": 29.166666666666668,
+            "maxMs": 100.10000000000014,
+            "over33": 5,
+            "first800": {
+              "fps": 34.285714285714285,
+              "meanMs": 29.166666666666668,
+              "maxMs": 100.10000000000014,
+              "over33": 5
+            },
+            "deltas": [
+              16.59999999999991,
+              16.700000000000045,
+              66.70000000000005,
+              16.59999999999991,
+              16.59999999999991,
+              66.70000000000005,
+              16.700000000000045,
+              16.700000000000045,
+              16.59999999999991,
+              16.600000000000136,
+              16.699999999999818,
+              16.700000000000045,
+              16.700000000000045,
+              16.700000000000045,
+              16.700000000000045,
+              33.19999999999982,
+              16.700000000000045,
+              16.700000000000045,
+              16.59999999999991,
+              100.10000000000014,
+              66.70000000000005,
+              16.5,
+              66.79999999999995,
+              16.700000000000045
+            ],
+            "mutations": {
+              "added": 0,
+              "removed": 0,
+              "attributes": 0
+            },
+            "maxFx": 0,
+            "domNodes": 5,
+            "quality": null,
+            "backend": null
+          },
+          "normalizedFps": 0.09951547537458587,
+          "navigationMs": 3406,
+          "costs": {
+            "TaskDuration": 0.617,
+            "ScriptDuration": 0.201,
+            "LayoutDuration": 0.076,
+            "RecalcStyleDuration": 0.091,
+            "LayoutCount": 9,
+            "RecalcStyleCount": 26
+          },
+          "decode": {
+            "decodeMs": 772.8000000000466,
+            "images": [
+              {
+                "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAw",
+                "width": 225,
+                "height": 150,
+                "displayWidth": 844,
+                "displayHeight": 352,
+                "ms": 70.80000000004657
+              },
+              {
+                "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAw",
+                "width": 225,
+                "height": 150,
+                "displayWidth": 844,
+                "displayHeight": 352,
+                "ms": 70.80000000004657
+              },
+              {
+                "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAw",
+                "width": 225,
+                "height": 150,
+                "displayWidth": 844,
+                "displayHeight": 352,
+                "ms": 70.80000000004657
+              },
+              {
+                "src": "data:image/webp;base64,UklGRsa6AQBXRUJQVlA4WAoAAAAQAAAAnwEAPwMAQUxQSM8",
+                "width": 416,
+                "height": 832,
+                "displayWidth": 145,
+                "displayHeight": 125,
+                "ms": 494.19999999995343
+              },
+              {
+                "src": "data:image/webp;base64,UklGRnqBAQBXRUJQVlA4WAoAAAAQAAAAnwEAPwMAQUxQSHc",
+                "width": 416,
+                "height": 832,
+                "displayWidth": 150,
+                "displayHeight": 125,
+                "ms": 699
+              },
+              {
+                "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAw",
+                "width": 229,
+                "height": 150,
+                "displayWidth": 94,
+                "displayHeight": 26,
+                "ms": 70.80000000004657
+              },
+              {
+                "src": "data:image/webp;base64,UklGRg5SAABXRUJQVlA4IAJSAADwIAGdASqAAQABPmEokEW",
+                "width": 384,
+                "height": 256,
+                "displayWidth": 94,
+                "displayHeight": 26,
+                "ms": 699.1000000000931
+              },
+              {
+                "src": "data:image/webp;base64,UklGRg5SAABXRUJQVlA4IAJSAADwIAGdASqAAQABPmEokEW",
+                "width": 384,
+                "height": 256,
+                "displayWidth": 94,
+                "displayHeight": 26,
+                "ms": 765.5
+              },
+              {
+                "src": "data:image/webp;base64,UklGRg5SAABXRUJQVlA4IAJSAADwIAGdASqAAQABPmEokEW",
+                "width": 384,
+                "height": 256,
+                "displayWidth": 94,
+                "displayHeight": 26,
+                "ms": 772.6999999999534
+              },
+              {
+                "src": "data:image/webp;base64,UklGRg5SAABXRUJQVlA4IAJSAADwIAGdASqAAQABPmEokEW",
+                "width": 384,
+                "height": 256,
+                "displayWidth": 94,
+                "displayHeight": 26,
+                "ms": 772.6999999999534
+              }
+            ]
+          },
+          "hostLoad": [
+            20.8,
+            9.9,
+            5.88
+          ]
+        },
+        {
+          "pre": {
+            "fps": 25.714285714285715,
+            "meanMs": 38.888888888888886,
+            "maxMs": 83.29999999999995,
+            "over33": 7,
+            "first800": {
+              "fps": 25.714285714285715,
+              "meanMs": 38.888888888888886,
+              "maxMs": 83.29999999999995,
+              "over33": 7
+            },
+            "deltas": [
+              16.69999999999999,
+              66.70000000000002,
+              16.599999999999966,
+              16.700000000000045,
+              66.69999999999999,
+              16.599999999999966,
+              16.700000000000045,
+              83.29999999999995,
+              16.700000000000045,
+              66.69999999999993,
+              16.600000000000023,
+              16.600000000000023,
+              66.79999999999995,
+              16.600000000000023,
+              16.700000000000045,
+              83.29999999999995,
+              16.700000000000045,
+              83.29999999999995
+            ],
+            "mutations": {
+              "added": 0,
+              "removed": 0,
+              "attributes": 0
+            },
+            "maxFx": 0,
+            "domNodes": 5,
+            "quality": null,
+            "backend": null
+          },
+          "game": {
+            "fps": 0.9836226823390551,
+            "meanMs": 1016.6499999999996,
+            "maxMs": 1116.7000000000007,
+            "over33": 2,
+            "first800": {
+              "fps": null,
+              "meanMs": null,
+              "maxMs": null,
+              "over33": 0
+            },
+            "deltas": [
+              916.5999999999985,
+              1116.7000000000007
+            ],
+            "mutations": {
+              "added": 21,
+              "removed": 19,
+              "attributes": 19
+            },
+            "maxFx": 11,
+            "domNodes": 172,
+            "quality": null,
+            "backend": {
+              "animation": "native",
+              "particles": "tsParticles",
+              "reduced": false
+            }
+          },
+          "post": {
+            "fps": 26.514094334356685,
+            "meanMs": 37.71578947368421,
+            "maxMs": 83.40000000000009,
+            "over33": 7,
+            "first800": {
+              "fps": 26.514094334356685,
+              "meanMs": 37.71578947368421,
+              "maxMs": 83.40000000000009,
+              "over33": 7
+            },
+            "deltas": [
+              66.60000000000002,
+              16.700000000000045,
+              16.699999999999932,
+              16.600000000000023,
+              66.70000000000005,
+              16.699999999999932,
+              66.60000000000002,
+              16.700000000000045,
+              16.59999999999991,
+              16.700000000000045,
+              66.70000000000005,
+              16.59999999999991,
+              83.40000000000009,
+              16.59999999999991,
+              16.700000000000045,
+              83.40000000000009,
+              83.29999999999995,
+              16.59999999999991,
+              16.700000000000045
+            ],
+            "mutations": {
+              "added": 0,
+              "removed": 0,
+              "attributes": 0
+            },
+            "maxFx": 0,
+            "domNodes": 5,
+            "quality": null,
+            "backend": null
+          },
+          "normalizedFps": 0.0376662144766109,
+          "navigationMs": 5527,
+          "costs": {
+            "TaskDuration": 1.178,
+            "ScriptDuration": 0.384,
+            "LayoutDuration": 0.107,
+            "RecalcStyleDuration": 0.164,
+            "LayoutCount": 7,
+            "RecalcStyleCount": 22
+          },
+          "decode": {
+            "decodeMs": 1010.1000000000931,
+            "images": [
+              {
+                "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAw",
+                "width": 225,
+                "height": 150,
+                "displayWidth": 844,
+                "displayHeight": 352,
+                "ms": 16.799999999813735
+              },
+              {
+                "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAw",
+                "width": 225,
+                "height": 150,
+                "displayWidth": 844,
+                "displayHeight": 352,
+                "ms": 16.899999999906868
+              },
+              {
+                "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAw",
+                "width": 225,
+                "height": 150,
+                "displayWidth": 844,
+                "displayHeight": 352,
+                "ms": 16.899999999906868
+              },
+              {
+                "src": "data:image/webp;base64,UklGRsa6AQBXRUJQVlA4WAoAAAAQAAAAnwEAPwMAQUxQSM8",
+                "width": 416,
+                "height": 832,
+                "displayWidth": 145,
+                "displayHeight": 125,
+                "ms": 313.0999999998603
+              },
+              {
+                "src": "data:image/webp;base64,UklGRnqBAQBXRUJQVlA4WAoAAAAQAAAAnwEAPwMAQUxQSHc",
+                "width": 416,
+                "height": 832,
+                "displayWidth": 150,
+                "displayHeight": 125,
+                "ms": 822.0999999998603
+              },
+              {
+                "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAw",
+                "width": 229,
+                "height": 150,
+                "displayWidth": 94,
+                "displayHeight": 26,
+                "ms": 16.899999999906868
+              },
+              {
+                "src": "data:image/webp;base64,UklGRg5SAABXRUJQVlA4IAJSAADwIAGdASqAAQABPmEokEW",
+                "width": 384,
+                "height": 256,
+                "displayWidth": 94,
+                "displayHeight": 26,
+                "ms": 894.7999999998137
+              },
+              {
+                "src": "data:image/webp;base64,UklGRg5SAABXRUJQVlA4IAJSAADwIAGdASqAAQABPmEokEW",
+                "width": 384,
+                "height": 256,
+                "displayWidth": 94,
+                "displayHeight": 26,
+                "ms": 981.6000000000931
+              },
+              {
+                "src": "data:image/webp;base64,UklGRg5SAABXRUJQVlA4IAJSAADwIAGdASqAAQABPmEokEW",
+                "width": 384,
+                "height": 256,
+                "displayWidth": 94,
+                "displayHeight": 26,
+                "ms": 981.6000000000931
+              },
+              {
+                "src": "data:image/webp;base64,UklGRg5SAABXRUJQVlA4IAJSAADwIAGdASqAAQABPmEokEW",
+                "width": 384,
+                "height": 256,
+                "displayWidth": 94,
+                "displayHeight": 26,
+                "ms": 1009.9000000001397
+              }
+            ]
+          },
+          "hostLoad": [
+            21.38,
+            10.56,
+            6.16
+          ]
+        },
+        {
+          "pre": {
+            "fps": 36.81985544797491,
+            "meanMs": 27.159259259259258,
+            "maxMs": 66.70000000000005,
+            "over33": 5,
+            "first800": {
+              "fps": 36.81985544797491,
+              "meanMs": 27.159259259259258,
+              "maxMs": 66.70000000000005,
+              "over33": 5
+            },
+            "deltas": [
+              50,
+              16.69999999999999,
+              16.600000000000023,
+              66.69999999999999,
+              16.69999999999999,
+              16.700000000000045,
+              16.600000000000023,
+              33.299999999999955,
+              33.39999999999998,
+              16.700000000000045,
+              50,
+              16.600000000000023,
+              16.699999999999932,
+              16.700000000000045,
+              16.600000000000023,
+              33.39999999999998,
+              16.600000000000023,
+              16.699999999999932,
+              16.600000000000023,
+              16.700000000000045,
+              33.299999999999955,
+              16.700000000000045,
+              16.59999999999991,
+              66.70000000000005,
+              16.700000000000045,
+              16.699999999999932,
+              66.60000000000002
+            ],
+            "mutations": {
+              "added": 0,
+              "removed": 0,
+              "attributes": 0
+            },
+            "maxFx": 0,
+            "domNodes": 5,
+            "quality": null,
+            "backend": null
+          },
+          "game": {
+            "fps": 1.0435145570280704,
+            "meanMs": 958.3000000000002,
+            "maxMs": 1083.300000000001,
+            "over33": 2,
+            "first800": {
+              "fps": null,
+              "meanMs": null,
+              "maxMs": null,
+              "over33": 0
+            },
+            "deltas": [
+              1083.300000000001,
+              833.2999999999993
+            ],
+            "mutations": {
+              "added": 21,
+              "removed": 19,
+              "attributes": 21
+            },
+            "maxFx": 15,
+            "domNodes": 172,
+            "quality": null,
+            "backend": {
+              "animation": "native",
+              "particles": "tsParticles",
+              "reduced": false
+            }
+          },
+          "post": {
+            "fps": 22.85387801742607,
+            "meanMs": 43.75625000000002,
+            "maxMs": 100,
+            "over33": 7,
+            "first800": {
+              "fps": 22.85387801742607,
+              "meanMs": 43.75625000000002,
+              "maxMs": 100,
+              "over33": 7
+            },
+            "deltas": [
+              100,
+              83.39999999999964,
+              16.700000000000728,
+              16.599999999999454,
+              66.69999999999982,
+              16.600000000000364,
+              83.39999999999964,
+              16.600000000000364,
+              66.69999999999982,
+              16.699999999999818,
+              16.600000000000364,
+              16.699999999999818,
+              83.30000000000018,
+              16.600000000000364,
+              66.79999999999927,
+              16.700000000000728
+            ],
+            "mutations": {
+              "added": 0,
+              "removed": 0,
+              "attributes": 0
+            },
+            "maxFx": 0,
+            "domNodes": 5,
+            "quality": null,
+            "backend": null
+          },
+          "normalizedFps": 0.03497399932696028,
+          "navigationMs": 5876,
+          "costs": {
+            "TaskDuration": 2.09,
+            "ScriptDuration": 0.739,
+            "LayoutDuration": 0.022,
+            "RecalcStyleDuration": 0.129,
+            "LayoutCount": 8,
+            "RecalcStyleCount": 23
+          },
+          "decode": {
+            "decodeMs": 893.1000000000931,
+            "images": [
+              {
+                "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAw",
+                "width": 225,
+                "height": 150,
+                "displayWidth": 844,
+                "displayHeight": 352,
+                "ms": 77.10000000009313
+              },
+              {
+                "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAw",
+                "width": 225,
+                "height": 150,
+                "displayWidth": 844,
+                "displayHeight": 352,
+                "ms": 77
+              },
+              {
+                "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAw",
+                "width": 225,
+                "height": 150,
+                "displayWidth": 844,
+                "displayHeight": 352,
+                "ms": 76.9000000001397
+              },
+              {
+                "src": "data:image/webp;base64,UklGRsa6AQBXRUJQVlA4WAoAAAAQAAAAnwEAPwMAQUxQSM8",
+                "width": 416,
+                "height": 832,
+                "displayWidth": 145,
+                "displayHeight": 125,
+                "ms": 386.4000000001397
+              },
+              {
+                "src": "data:image/webp;base64,UklGRnqBAQBXRUJQVlA4WAoAAAAQAAAAnwEAPwMAQUxQSHc",
+                "width": 416,
+                "height": 832,
+                "displayWidth": 150,
+                "displayHeight": 125,
+                "ms": 791.9000000001397
+              },
+              {
+                "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAw",
+                "width": 229,
+                "height": 150,
+                "displayWidth": 94,
+                "displayHeight": 26,
+                "ms": 76.9000000001397
+              },
+              {
+                "src": "data:image/webp;base64,UklGRg5SAABXRUJQVlA4IAJSAADwIAGdASqAAQABPmEokEW",
+                "width": 384,
+                "height": 256,
+                "displayWidth": 94,
+                "displayHeight": 26,
+                "ms": 795.9000000001397
+              },
+              {
+                "src": "data:image/webp;base64,UklGRg5SAABXRUJQVlA4IAJSAADwIAGdASqAAQABPmEokEW",
+                "width": 384,
+                "height": 256,
+                "displayWidth": 94,
+                "displayHeight": 26,
+                "ms": 875.3000000000466
+              },
+              {
+                "src": "data:image/webp;base64,UklGRg5SAABXRUJQVlA4IAJSAADwIAGdASqAAQABPmEokEW",
+                "width": 384,
+                "height": 256,
+                "displayWidth": 94,
+                "displayHeight": 26,
+                "ms": 875.3000000000466
+              },
+              {
+                "src": "data:image/webp;base64,UklGRg5SAABXRUJQVlA4IAJSAADwIAGdASqAAQABPmEokEW",
+                "width": 384,
+                "height": 256,
+                "displayWidth": 94,
+                "displayHeight": 26,
+                "ms": 892.9000000001397
+              }
+            ]
+          },
+          "hostLoad": [
+            24.37,
+            11.96,
+            6.72
+          ]
+        }
+      ],
+      "medianFps": 1.044,
+      "medianActiveFps": null,
+      "medianControlFps": 29.837,
+      "medianNormalizedFps": 0.038,
+      "medianTaskMs": 1178,
+      "medianScriptMs": 384,
+      "medianLayoutMs": 76
+    }
+  ],
+  "errors": [],
+  "external": [],
+  "browserVersion": "160.0.8195.19",
+  "failure": "page.goto: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"file:///home/hatch/workspace/goals/goal/hidden_files/lanes/v7-perf/versions/v6.html\", waiting until \"load\"\u001b[22m\n\n    at sample (/home/hatch/workspace/goals/goal/hidden_files/lanes/v7-perf/tests/v7-perf.cjs:19:125)\n    at async runCase (/home/hatch/workspace/goals/goal/hidden_files/lanes/v7-perf/tests/v7-perf.cjs:20:130)\n    at async /home/hatch/workspace/goals/goal/hidden_files/lanes/v7-perf/tests/v7-perf.cjs:21:840"
+}
