@@ -1,0 +1,112 @@
+{
+  "version": "9.0.0",
+  "schema": 3,
+  "method": "Read-only package decoding, checkpoint and offline evidence checks, record aggregation and seed-based preview comparison. No run playback.",
+  "package": {
+    "file": "shots/v9-depth/ember-spire-single.html",
+    "bytes": 5875132,
+    "sha256": "4aba06cb036a498e9e68f1a0c7cb1cc9c319cb93410f7b1e40d6f6f7beb53139",
+    "js": {
+      "sourceBytes": 946770,
+      "decodedBytes": 946808,
+      "sha256": "85cd2511a996d432352d261521ed9fcfcbe4b8d647f150c7856fd4d861eb86f3"
+    },
+    "css": {
+      "sourceBytes": 174890,
+      "decodedBytes": 174890,
+      "sha256": "8a35cc1f0739e9b8e934357d2f458b4a0262e0a0972a8dddaee562788d4733a0"
+    },
+    "scripts": 20,
+    "styles": 1,
+    "runtimeBytes": 6898,
+    "backgrounds": 164,
+    "assets": 208,
+    "aliases": 21,
+    "manifest": 229
+  },
+  "offline": {
+    "chromium": "160.0.8195.19",
+    "checkpointHashes": 9,
+    "migrations": 38,
+    "selftests": [
+      {
+        "format": "folder",
+        "passed": 61
+      },
+      {
+        "format": "single",
+        "passed": 61
+      }
+    ],
+    "screenshots": {
+      "shots/v9-depth/folder-boss.png": "bb5b0f26c27999a0b487a07cb5b1f0b08032fc072a211b8295b7610f7d82433d",
+      "shots/v9-depth/folder-choice1.png": "db50c74389d7e6d9e55c94fd4cfded1f4653e02873ed3e80a5542f50f2a57dc5",
+      "shots/v9-depth/folder-choice2.png": "1c13d5923a67a87b87e0f384488b4496b8fb136b60b56f4ce98d67e55ed8ba61",
+      "shots/v9-depth/folder-finale.png": "33604dc6088cfa490e8ffcc5f7cf0ee159ee0df252fead8e82178f707b4efe0d",
+      "shots/v9-depth/single-boss.png": "bb5b0f26c27999a0b487a07cb5b1f0b08032fc072a211b8295b7610f7d82433d",
+      "shots/v9-depth/single-choice1.png": "db50c74389d7e6d9e55c94fd4cfded1f4653e02873ed3e80a5542f50f2a57dc5",
+      "shots/v9-depth/single-choice2.png": "1c13d5923a67a87b87e0f384488b4496b8fb136b60b56f4ce98d67e55ed8ba61",
+      "shots/v9-depth/single-finale.png": "33604dc6088cfa490e8ffcc5f7cf0ee159ee0df252fead8e82178f707b4efe0d"
+    }
+  },
+  "balance": {
+    "runs": 1200,
+    "wins": 403,
+    "clearRate": 33.58,
+    "baseline": {
+      "version": "8.0.0",
+      "runs": 1200,
+      "wins": 416,
+      "clearRate": 34.67
+    },
+    "previews": 7185,
+    "finale": {
+      "runs": 464,
+      "wins": 403,
+      "clearRate": 86.85
+    },
+    "timeouts": 0
+  },
+  "sourceHashes": {
+    "tools/v7-perf-package-runtime.js": "e7b71059f2343e694cf7647456a8c26945e99d4a54c810b4deae1c52482bcefd",
+    "vendor/LICENSES.md": "bba326fc7b156b37dd358355856c1b3389c8436aeab4b4a1dd49da2e9a508180",
+    "vendor/TSPARTICLES-LICENSE": "c5c18dbc27f490f2ef90e0b574b8c40f534e495d2cb8a6f1c4bb1183a9c381a4",
+    "vendor/TONE-LICENSE.md": "391ed5af60b7b5d1f74b31040c5fa645e6e238f3d9b4c971941a262a675bbdcd",
+    "vendor/TONE-BUNDLE-NOTICES.txt": "1134a6b5614278c592b6ba0168868b7080660d76ce883600e7746fa0afe5338e",
+    "index.html": "1307b069cd2069a5f7edb194819a63e749b788fcb8e7109f680cb42596664541",
+    "vendor/gsap.min.js": "986059bbe1f7ee827095feb2b66a53268b0a7c11af727b53f48d003f009ddcd0",
+    "vendor/tsparticles.bundle.min.js": "6c9b0d6912ce0a80d8d41627f85adf3c9b7200485da89be1309f3cb365746291",
+    "vendor/Tone.js": "e290952fa43d9a7a780182a83c6fccf44d79cb7ae2cba102ef1f2b9d98124e22",
+    "js/core.js": "528032781044d3aedae2c2f2dc64fcd843511e30313aa37d05c0c2f5225f04f4",
+    "js/data/cards.js": "e8f916599acd56183c318cfb8461b02bb3775e75fad508717f9a3106b4a809f0",
+    "js/data/characters.js": "71481cc644aab3ebf75f0f46acea93f8f4136e0aedf61625b5a1d69a6e062dc3",
+    "js/data/enemies.js": "0d85d0597877acfd9ef8a06fc8fdf4078120406b0243b5cebfa632a384de1f4d",
+    "js/data/relics.js": "3edd18ce2d7b02bba73670e2c7fb68b5463b035941e57f38d39afae0ca0e0c2a",
+    "js/data/events.js": "534b5208733f8a2c2f3f9166961bf4f9132d3faab15cf6d298f62bec95f21009",
+    "js/cards.js": "fea718860cef79b58cdf16bd460286e8d3f4f4ea02ca9c47fa87c0b1e95a77d2",
+    "js/enemies.js": "fcb5e2e22fec13ca93cc557fb9e0f7893867bb9b619f1b476386f0737ae692ff",
+    "js/map.js": "31773ba88a197256a946c702ef81c5ca7ade69b27849f52cb32ff672927ef589",
+    "js/relics.js": "04aa897e08ec94815b4fa2b6c9974f83e24765f54916740eab9de67ee57e3c67",
+    "js/events.js": "3c0d9e1d6e88c261c4d70522926578fe331ebff2e3d36dc05195f5e18f88403d",
+    "js/combat.js": "b46c878e2b736ffd759358813e3dbdc73f695a286722fb37bb9656b4646da19a",
+    "js/storage.js": "6756cfeca1acb2f57f677443c7832b2a2b0762fe50f74e2bb4f84cbdabce530b",
+    "js/audio.js": "2f21da35b57fa776093f7416a97d406cd89bd0e62d9dba676d5e94536f96ddbe",
+    "js/fx.js": "9e1082b5e6dc33265d056decd149dcaf00b5a257ce476ffd0ad7c6cb4ec16f1b",
+    "js/ui.js": "aea141f867a7c231542b03943af8e31d6da7c83522d0a5c334497be23c2bc33d",
+    "js/autotest.js": "cfc412c0271e3b70ab396dd6d9eda7692ac7729910c49968fe9a986df9ab5104",
+    "css/style.css": "0cb90914d535bbb52e12044d846bc4865addee236b82901a347b539f986b6a0f",
+    "assets/manifest.json": "4a961d4d5e32cf5e8f3efc015f6f49feeb690e2358fe37495936aef1f0babf0c",
+    "build.py": "5d7a7fd69398251e00a13b63736959b76d11cc258ff98b87f55998690f0377a7",
+    "js/ai.js": "bfcb22ba1ed0affd500029e0c08c3b3a10e7779988ed779d1630157b50660ec2",
+    "tests/harness.cjs": "e85469b4f49becae302b4ec35a43449f33bbc99a19d873eedbbdbbebd71c513a"
+  },
+  "inputHashes": {
+    "reports/v9-depth-balance.json": "72efd54e9aad66fb4c5091be5b1a5c80a2b9ca4f470dc56ead67ec931f0dd356",
+    "reports/v9-depth-build.json": "a73accf919486a35e73204cf9a001052bdc4c3b51f777b7d4dc6865b28c46eba",
+    "reports/v9-depth-offline.json": "68a9bf9b114ed761faedd08b75da7f8168aa1e665461908cf216920732bf6e56",
+    "tools/v9-depth-simulate.cjs": "e21c7ba0b6d7604e4034f57d8d5154d725d6f9a72e3b101dc5bacd67c43ce527",
+    "tools/v9-depth-offline.cjs": "1f48c32a48c5298e5b9a16ff0e1bee0cd018d31d961a9d35b26e40075b116fb7",
+    "tools/v9-depth-verify.cjs": "6d613f1c22309ed8ddd4d8e1ea93e1cfda93ccf45e03b5a893e81900b2eb1f6c"
+  },
+  "pass": true
+}

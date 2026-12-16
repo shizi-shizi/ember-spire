@@ -16,6 +16,8 @@
   if(!finite(r.started))r.started=Date.now();r.noDamageBossClears=finite(r.noDamageBossClears)?r.noDamageBossClears:0;if(typeof r.bossDamageTaken==='boolean')r.bossDamageTaken=r.bossDamageTaken;else r.bossDamageTaken=r.phase==='battle'&&!!(r.current&&r.current.type==='boss');r.bossClearRecorded=!!r.bossClearRecorded;
   r.stats=r.stats||{};for(const key of ['damage','burns','turns','battles','kills','poisonKills','empowers','rekindles','recovered'])if(!finite(r.stats[key]))r.stats[key]=0;
   if(r.battle){const b=r.battle;b.powers=b.powers||{};b.status=b.status||{};b.discard=b.discard||[];b.exhaust=b.exhaust||[];b.fx=[];b.log=b.log||[];b.burnsTotal=b.burnsTotal||0;b.previousBurns=b.previousBurns||0;b.attacksThisTurn=b.attacksThisTurn||0;b.burnedUids=Array.isArray(b.burnedUids)?b.burnedUids.filter(uid=>typeof uid==='string'&&b.exhaust.some(c=>c.uid===uid)):[];b.rekindledThisTurn=!!b.rekindledThisTurn;if(![true,false,'flare','rekindle'].includes(b.empower))b.empower=false;b.enemies&&b.enemies.forEach(e=>{e.status=e.status||{};e.ascension=r.difficulty;});}
+  if(r.battle)r.battle.links=E.activeSynergies(r).map(link=>link.id);
+  E.bindBoonEvent(r);
   return r;
  };
  E.validSave=r=>{
@@ -27,6 +29,24 @@
   if(r.phase==='battle'){const b=r.battle;if(!b||!finite(b.energy)||!finite(b.ember)||!finite(b.block)||!finite(b.turn)||!b.status||!b.powers||!Array.isArray(b.enemies)||!b.enemies.length||b.enemies.some(e=>!e||!E.enemies[e.id]||!finite(e.hp)||!finite(e.maxHp)||!finite(e.block)||!finite(e.step)||typeof e.uid!=='string'||!e.intent||!e.status))return false;for(const p of ['hand','draw','discard','exhaust'])if(!Array.isArray(b[p])||b[p].some(c=>!cardValid(c)))return false;}
   if(r.phase==='reward'&&(!r.reward||!Array.isArray(r.reward.cards)||r.reward.cards.some(id=>!E.cards[id])))return false;
   if(r.phase==='event'&&!E.events.some(e=>e.id===r.event))return false;
+  if(r.boons!==undefined&&!Array.isArray(r.boons))return false;
+  const boons=r.boons||[],pending=E.boonEvent(r);
+  const acts=boons.map(id=>E.boonEvents.find(ev=>ev.choices.some(c=>c.id===id))?.act);
+  if(acts.some((act,i)=>!act||act<=acts[i-1])||(acts.length&&r.act!==2))return false;
+  if(pending&&(pending.act!==r.act||r.current.type!=='boss'||acts.includes(r.act)))return false;
+  if(acts.includes(2)!==!!r.current?.finale)return false;
+  if(r.current?.finale){
+   const choice=E.boons[boons[boons.length-1]];
+   if(!['battle','won','lost'].includes(r.phase)||r.current.type!=='elite'||r.current.variant!==choice.variant||r.battle?.enemies?.[0]?.id!==choice.enemy)return false;
+  }
+  if(r.phase==='battle'&&r.battle.enemies.some(e=>{
+   if(e.variant&&!Object.hasOwn(E.eliteModifiers,e.variant))return true;
+   if(e.variant==='briar')return !Number.isInteger(e.briar)||e.briar<0||e.briar>(e.status.thorns||0);
+   if(e.variant==='hourglass')return !Number.isInteger(e.rageAt)||(e.hp>0&&e.rageAt<=r.battle.turn);
+   if(e.variant==='levy')return typeof e.levyPaid!=='boolean';
+   if(e.variant==='fireveil')return !Number.isInteger(e.veil)||e.veil<0||e.veil>2;
+   return false;
+  }))return false;
   if(r.phase==='shop'&&(!r.shop||!Array.isArray(r.shop.cards)||r.shop.cards.some(c=>!E.cards[c.id]||!finite(c.cost))||!Array.isArray(r.shop.relics)||r.shop.relics.some(x=>!E.relics[x.id]||!finite(x.cost))))return false;
   return true;
  };
@@ -51,7 +71,10 @@
   for(const c of r.deck||[]){const d=E.cards[c.id];if(!d)continue;counts[d.neutral?'neutral':d.arch]=(counts[d.neutral?'neutral':d.arch]||0)+1;const item=cards[c.id]||(cards[c.id]={id:c.id,count:0,upgraded:0,tempered:0});item.count++;if(c.up)item.upgraded++;if(c.temper)item.tempered++;for(const tag of d.tags||[])tags[tag]=(tags[tag]||0)+1;}
   const score=c=>{const d=E.cards[c.id];return ({'传说':6,'稀有':4,'普通':2,'初始':0,'废牌':-5}[d.rarity]||0)+c.upgraded+c.tempered+c.count*.1;};
   const keyCards=Object.values(cards).sort((a,b)=>score(b)-score(a)||a.id.localeCompare(b.id)).slice(0,4);
-  const stats=r.stats||{};return {counts,keyCards,relics:(r.relics||[]).filter(id=>E.relics[id]).slice(),tags:Object.keys(tags).sort((a,b)=>tags[b]-tags[a]||a.localeCompare(b)).slice(0,4).map(name=>({name,count:tags[name]})),burns:stats.burns||0,empowers:Math.max(0,(stats.empowers||0)-(stats.rekindles||0)),totalEmpowers:stats.empowers||0,rekindles:stats.rekindles||0,recovered:stats.recovered||0};
+  const stats=r.stats||{},boons=(r.boons||[]).slice(),links=E.activeSynergies(r).map(x=>x.id);
+  const highlights=boons.map(id=>({name:E.boons[id].title,count:1}));
+  const cardTags=Object.keys(tags).sort((a,b)=>tags[b]-tags[a]||a.localeCompare(b)).slice(0,4).map(name=>({name,count:tags[name]}));
+  return {counts,keyCards,boons,links,relics:(r.relics||[]).filter(id=>E.relics[id]).slice(),tags:highlights.concat(cardTags).slice(0,4),burns:stats.burns||0,empowers:Math.max(0,(stats.empowers||0)-(stats.rekindles||0)),totalEmpowers:stats.empowers||0,rekindles:stats.rekindles||0,recovered:stats.recovered||0};
  };
  E.settle=(r,m)=>{
   if(r.settled||!['won','lost'].includes(r.phase))return 0;

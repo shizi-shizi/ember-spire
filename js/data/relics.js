@@ -6,11 +6,46 @@
   ['returnclasp','归薪扣','⌘','每回合首次回收燃牌时，获得3格挡。','普通'],['emberloom','余温梭','♨','每回合燃掉攻击牌后，首次打出焚忆牌时，获得1余烬。','稀有'],['mouldwick','霉芯签','❧','每回合首次回收幽毒牌时，使已中毒的存活敌人额外获得1中毒。','稀有'],
   ['emberglass','照薪琉璃','◇','每回合首次以烬化出牌后，获得3格挡。','稀有'],['ashscribe','灰页书记','▤','每回合燃掉第二张牌时，额外获得1余烬。','普通'],['returnloop','回页铜扣','⌘','每回合首次回收燃牌时，抽1张牌。','稀有'],['greenledger','青账灯芯','❧','每回合首次回收幽毒牌时，回复2生命。','普通'],['emberdebt','借火账印','▧','经过奇遇节点时，获得12金铢。','普通'],['coalreader','读灰小签','♧','燃掉攻击牌时，抽1张牌。','稀有']
  ];
+ data.push(
+  ['phoenixquill','还魂笔','✎','每回合第二燃后，自动回收最近燃掉的1张牌并获得1能量。没有可回收牌时无效。','稀有'],
+  ['venompress','百毒瓮','❧','每回合首次燃掉幽毒牌时，使全敌获得3中毒。若已中毒，改为获得5中毒。','稀有'],
+  ['ironloom','铸誓机','⬡','每回合首次燃掉铁誓牌时，获得6格挡，再以当前格挡的一半（向下取整）对全敌造成伤害。','稀有']
+ );
  E.relics=Object.fromEntries(data.map(([id,name,icon,desc,rarity,shopDiscount,removeDiscount])=>[id,{id,name,icon,desc,rarity,shopDiscount:shopDiscount||0,removeDiscount:removeDiscount||0}]));
+
+ E.relicFamilies={
+  ember:{name:'炉火',members:['emberpin','cinderseal','twinbell','mothwing','emberloom','ashscribe','coalclip','coalreader','phoenixquill']},
+  poison:{name:'青蛊',members:['jadejar','venombead','sporecharm','mouldwick','greenledger','venompress']},
+  guard:{name:'铸铁',members:['thornring','wardknot','mirrorplate','threadring','cindertray','moonpearl','returnclasp','ironloom']}
+ };
+ E.relicSynergies=[
+  {id:'stoke',name:'添薪',needs:{ember:2},desc:'每回合燃牌后首次烈燃，抽1张。'},
+  {id:'culture',name:'养孢',needs:{poison:2},desc:'每回合首次回收时，若其中有幽毒牌，使已中毒的敌人再加2中毒。'},
+  {id:'forge',name:'叠甲',needs:{guard:2},desc:'每回合第二燃获得5格挡。'},
+  {id:'fume',name:'毒烟',needs:{ember:1,poison:1},desc:'每回合第二燃，使已中毒的敌人获得1灼烧。'},
+  {id:'temper',name:'热铸',needs:{ember:1,guard:1},desc:'每回合首次回收时获得3格挡。'},
+  {id:'antidote',name:'药盾',needs:{poison:1,guard:1},desc:'每回合首次燃掉技能时，若有敌人中毒，清除自身1层灼烧。'}
+ ];
+ for(const [id,family] of Object.entries(E.relicFamilies)){
+  const links=E.relicSynergies.filter(link=>link.needs[id]);
+  for(const member of family.members){
+   const relic=E.relics[member];
+   relic.family=id;
+   relic.desc+='【'+family.name+'】'+links.map(link=>link.name).join('、')+'。';
+  }
+ }
+ for(const link of E.relicSynergies){
+  const recipe=Object.entries(link.needs).map(([id,n])=>E.relicFamilies[id].name+'×'+n).join('＋');
+  const members=Object.keys(link.needs).map(id=>E.relicFamilies[id].name+'含'+E.relicFamilies[id].members.map(x=>E.relics[x].name).join('、')+'。').join('');
+  E.cardKeywords['link-'+link.id]={name:link.name,one:recipe+'。'+link.desc,detail:members+'同一联动只生效一次，不同联动可以叠加。'};
+ }
 
  // Hooks compose existing battle primitives; map, rest, and shop events are
  // dispatched by the world layer when those nodes are visited.
  const hooks={
+  phoenixquill:[{event:'burn',when:'secondBurn',effects:[{kind:'autoRecover',n:1}]}],
+  venompress:[{event:'burn',when:'firstVenomFuel',effects:[{kind:'pressPoison',n:3}]}],
+  ironloom:[{event:'burn',when:'firstGuardFuel',effects:[{kind:'castIron',n:6}]}],
   emberpin:[{event:'start',effects:[{kind:'ember',n:1}]}],
   cinderseal:[{event:'burn',when:'firstBurn',effects:[{kind:'ember',n:1}]}],
   bronzeleaf:[{event:'play',when:'thirdCard',effects:[{kind:'draw',n:1}]}],

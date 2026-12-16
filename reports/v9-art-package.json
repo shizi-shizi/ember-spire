@@ -1,0 +1,870 @@
+{
+  "pass": true,
+  "baselineBytes": 5695883,
+  "baselineSha256": "7d2e9198d456d0e6cdccc53ed8b5ad18c3126ca6b195ac39ce10d23d82f88cdd",
+  "bytes": 5683181,
+  "sha256": "82c0eded714a1ab296d054a025012a307be4ca98dc4f141b05e1cb05a236627f",
+  "delta": -12702,
+  "percent": -0.22300317615372367,
+  "encodedArtDelta": {
+    "scenes": 19795,
+    "cards": -51840,
+    "icons": 8200
+  },
+  "packedCssDelta": 10455,
+  "otherDelta": 688,
+  "manifestHashes": 227,
+  "exactUniqueAssets": 206,
+  "aliasesUnchanged": 21,
+  "imagesCompared": 56,
+  "identicalV8Scripts": true,
+  "cssMatchesSource": true,
+  "changes": [
+    {
+      "name": "assets/scenes/event.svg",
+      "added": false,
+      "sha256": "8db003f2512fd17de3cfdd1d71b624378a5e39f6fd15988d46a0bfce7ff6c3db",
+      "delta": 3225
+    },
+    {
+      "name": "assets/scenes/rest.svg",
+      "added": false,
+      "sha256": "334ce54639ee8cf4a7cf7e95719aa8a484ad76e12e45e9dcfc4c1e9229726c52",
+      "delta": 2865
+    },
+    {
+      "name": "assets/scenes/shop.svg",
+      "added": false,
+      "sha256": "b822b4508d6438952e29f50e958e8dbc119a3f8f46bc1e58a32e747d9fde10dd",
+      "delta": 1625
+    },
+    {
+      "name": "assets/cards/v7/acidrain.svg",
+      "added": false,
+      "sha256": "2c8bb268b37fcf140b6e5ef4afcdfd3ddbf518f6c50a3f187684fff10f20ca7d",
+      "delta": -480
+    },
+    {
+      "name": "assets/cards/v7/alloyguard.svg",
+      "added": false,
+      "sha256": "da952fb8345b8c4c068bb9c9e47a5cde22c8f6182864b76e6943bd66a4d8dcca",
+      "delta": -480
+    },
+    {
+      "name": "assets/cards/v7/ashguard.svg",
+      "added": false,
+      "sha256": "4b9dfb03b4f2cac89a4c30e11374509558d96f36260c6cc047785977c593e907",
+      "delta": -480
+    },
+    {
+      "name": "assets/cards/v7/ashledger.svg",
+      "added": false,
+      "sha256": "2fd863eca18496bb1239136fdcce2079cbbdaa1b784279caf01ca04303f10044",
+      "delta": -480
+    },
+    {
+      "name": "assets/cards/v7/ashstorm.svg",
+      "added": false,
+      "sha256": "cf69a0a429bce4b30cb681139ea5a016c8c4f19346ecd03f5c79e677c09b2950",
+      "delta": -480
+    },
+    {
+      "name": "assets/cards/v7/ashwall.svg",
+      "added": false,
+      "sha256": "1cc8421045f0584512a7f9e5203655c6dc870f3d642b24f6c7796b54abeb481b",
+      "delta": -480
+    },
+    {
+      "name": "assets/cards/v7/bastion.svg",
+      "added": false,
+      "sha256": "2530ccdbebee3ccadaba020478592434e584d70879abf084b01b2d4d42db6a60",
+      "delta": -480
+    },
+    {
+      "name": "assets/cards/v7/bell.svg",
+      "added": false,
+      "sha256": "8e52eaf5f30032bddbe1354f4da18ec5f8db9fd87733787cdd5bb53479195ebd",
+      "delta": -480
+    },
+    {
+      "name": "assets/cards/v7/blazeblade.svg",
+      "added": false,
+      "sha256": "c26dd0dcd3a106bb3b64c5f59ab87632161618b5f45d7a156c23d7d28a5e68b5",
+      "delta": -480
+    },
+    {
+      "name": "assets/cards/v7/bloom.svg",
+      "added": false,
+      "sha256": "2d5a8b615261f654856c8a6cb067fd3a21ae9c08b6f520a9512a9a9dc22e950a",
+      "delta": -480
+    },
+    {
+      "name": "assets/cards/v7/bloomguard.svg",
+      "added": false,
+      "sha256": "0196dc64f9dcb7757c967b1f7a050cc89bf308170578c73b7961cb4bd896e27a",
+      "delta": -480
+    },
+    {
+      "name": "assets/cards/v7/borrowedember.svg",
+      "added": false,
+      "sha256": "a35831650e02d5d209cd0d136f9d58bfe2eaef3ab28f6774598948954ba31691",
+      "delta": -480
+    },
+    {
+      "name": "assets/cards/v7/bulwarkmemory.svg",
+      "added": false,
+      "sha256": "d41561284e42c2242e170e693eb0efff0a85ce6c90c52ea9dcd1a15ecad7b0df",
+      "delta": -480
+    },
+    {
+      "name": "assets/cards/v7/burnfolio.svg",
+      "added": false,
+      "sha256": "cb2f79d0b65dc448b62bbd3751bcd8c5fb012418a7a0ba7454f7094ed45d7bdd",
+      "delta": -480
+    },
+    {
+      "name": "assets/cards/v7/burnthread.svg",
+      "added": false,
+      "sha256": "55c74d21b3e829c5c1270ba4b90cfe366174769f2a0e11dec28d534e251173de",
+      "delta": -480
+    },
+    {
+      "name": "assets/cards/v7/chain.svg",
+      "added": false,
+      "sha256": "a30343dc2fe1246c21b8fb2725afdcbac3644dc8b9b54e496d91e2b4b57c14bf",
+      "delta": -480
+    },
+    {
+      "name": "assets/cards/v7/cinder.svg",
+      "added": false,
+      "sha256": "9d385603965878ff5ff6d48ac9ff06c0a23485a4403131d1d997b6c5ece7b0b2",
+      "delta": -480
+    },
+    {
+      "name": "assets/cards/v7/cinderline.svg",
+      "added": false,
+      "sha256": "d295437dbffd9bb5f3430920704dd8dc907e4cdd9b3a87120ee8d789cf5cfde0",
+      "delta": -480
+    },
+    {
+      "name": "assets/cards/v7/cleave.svg",
+      "added": false,
+      "sha256": "fbef84f3c66f86626acf1040448ecc86e16351e80680bcda6ab81edebc30bb78",
+      "delta": -480
+    },
+    {
+      "name": "assets/cards/v7/cloudstep.svg",
+      "added": false,
+      "sha256": "1511d1bf1caa4393e3df5dfb34dd706c11a3571c550c4f7e02b670ef4192a7b7",
+      "delta": -480
+    },
+    {
+      "name": "assets/cards/v7/coil.svg",
+      "added": false,
+      "sha256": "a7529771871880699bc57c1164e2d2d8ca3661ecad6d06e0b1a7b1ff1da170fa",
+      "delta": -480
+    },
+    {
+      "name": "assets/cards/v7/counter.svg",
+      "added": false,
+      "sha256": "60b606a0927e69201391565b11884b2cfccaff23920a509c328a7cec520e8cba",
+      "delta": -480
+    },
+    {
+      "name": "assets/cards/v7/cut.svg",
+      "added": false,
+      "sha256": "935ad0bbfa115ca32fa529a40b673bbdf0cef1e07f82551529e7b2b0d6c2589d",
+      "delta": -480
+    },
+    {
+      "name": "assets/cards/v7/debris.svg",
+      "added": false,
+      "sha256": "070e06fe8b2fea5fb64d96803e8c64f70bb5d05be97d47f44a48b5a7ce4c05b3",
+      "delta": -480
+    },
+    {
+      "name": "assets/cards/v7/decay.svg",
+      "added": false,
+      "sha256": "e247a1639404f8f77935efcc93091cd8b68013523e6f2bc60f0b6153ab04a7c9",
+      "delta": -480
+    },
+    {
+      "name": "assets/cards/v7/dew.svg",
+      "added": false,
+      "sha256": "5e4a64539641df3dd9f401fecb8de6d23e7e28f5c90f78d0676899d36c927a70",
+      "delta": -480
+    },
+    {
+      "name": "assets/cards/v7/discipline.svg",
+      "added": false,
+      "sha256": "b514e7a0528fb7db70d3530b7d2511adbbfb7df32f56e6758d4067b0e01c9cb1",
+      "delta": -480
+    },
+    {
+      "name": "assets/cards/v7/dusk.svg",
+      "added": false,
+      "sha256": "cce024adbaad67213218118dd9878fb292dd75a4c02eb225279e214bbdd25608",
+      "delta": -480
+    },
+    {
+      "name": "assets/cards/v7/earthquake.svg",
+      "added": false,
+      "sha256": "3150fc066082bc2dc73b9fe8f559f09397a724244617432554b3c20db2a317ce",
+      "delta": -480
+    },
+    {
+      "name": "assets/cards/v7/echo.svg",
+      "added": false,
+      "sha256": "37351547f29e1020fc409fa50172d9e3881d9a8180ba770eb74c31057d8463b6",
+      "delta": -480
+    },
+    {
+      "name": "assets/cards/v7/eclipsestrike.svg",
+      "added": false,
+      "sha256": "07b371e9395890edfdcd8f966c9da0d7ad79d7089882eacc42e4136f91fe6401",
+      "delta": -480
+    },
+    {
+      "name": "assets/cards/v7/emberledger.svg",
+      "added": false,
+      "sha256": "e8bcac0e81426dd465bd02d3f37726dde92514d22a0cd44de537685dc2f9908e",
+      "delta": -480
+    },
+    {
+      "name": "assets/cards/v7/fang.svg",
+      "added": false,
+      "sha256": "961681f84e2b2c4ca25bcc5c7ffc2c7f4e7bfcfbc6fd48528f101ad34d657a34",
+      "delta": -480
+    },
+    {
+      "name": "assets/cards/v7/fieldburn.svg",
+      "added": false,
+      "sha256": "c3e199e04b5e71b8ce596c3af205e0a81bb68c13c0001c7ec0a0ea50443fbf5d",
+      "delta": -480
+    },
+    {
+      "name": "assets/cards/v7/fireheart.svg",
+      "added": false,
+      "sha256": "2c69bc21a23210b8cfaa51efd2c118b8e9361f6ba1a105563938382c90aeaecf",
+      "delta": -480
+    },
+    {
+      "name": "assets/cards/v7/firestep.svg",
+      "added": false,
+      "sha256": "8718e3ce88e2c278f32f484cccdbcad41e39897f53610048113a6609ec774061",
+      "delta": -480
+    },
+    {
+      "name": "assets/cards/v7/firstspark.svg",
+      "added": false,
+      "sha256": "1e1db0f7a0f7061e6fa857be7f0bb842701f3fcc724cd002da1eada048b9bc4e",
+      "delta": -480
+    },
+    {
+      "name": "assets/cards/v7/flamewheel.svg",
+      "added": false,
+      "sha256": "007389ec1283de4866db34b8d3fa27c29ce46607a552193940035fe462a3c044",
+      "delta": -480
+    },
+    {
+      "name": "assets/cards/v7/focus.svg",
+      "added": false,
+      "sha256": "0bee246bf2702c484356b0da2c97cabc72149138148a5beb0aae5ef32397fea0",
+      "delta": -480
+    },
+    {
+      "name": "assets/cards/v7/fortify.svg",
+      "added": false,
+      "sha256": "91f64fe4f6647f2922e8ba40f51a2166a3c90821af1b50788989c8a0ec26818f",
+      "delta": -480
+    },
+    {
+      "name": "assets/cards/v7/ghostwalk.svg",
+      "added": false,
+      "sha256": "951fba8847efd9e026fef616198a6147337d6773aa0ed9b490bc348e3cf17a00",
+      "delta": -480
+    },
+    {
+      "name": "assets/cards/v7/greenwall.svg",
+      "added": false,
+      "sha256": "21c1f22035aea3c234ad9e078216307d6208985b4fa60f9d5cb5f3f77ba3ec67",
+      "delta": -480
+    },
+    {
+      "name": "assets/cards/v7/guard.svg",
+      "added": false,
+      "sha256": "388674e367536e482a09072c19cb9465dd6b5bdc04dc4f10984e7a05b00bfe1f",
+      "delta": -480
+    },
+    {
+      "name": "assets/cards/v7/herb.svg",
+      "added": false,
+      "sha256": "d1cb2b4ae41f7f75ff92915880c1b886a3dca65f9d133edc18317445e1faf24c",
+      "delta": -480
+    },
+    {
+      "name": "assets/cards/v7/hive.svg",
+      "added": false,
+      "sha256": "e1f48a7371655f19c1bdded1f14bdfb4dfe4a8cc361acadc1d4586405bd06c3c",
+      "delta": -480
+    },
+    {
+      "name": "assets/cards/v7/incense.svg",
+      "added": false,
+      "sha256": "16e72a186d0905438f7462c8450f4bb0c196add598c86af7a33181fea32cc2f2",
+      "delta": -480
+    },
+    {
+      "name": "assets/cards/v7/inferno.svg",
+      "added": false,
+      "sha256": "7ffa1d9ab282b9bab75d1557a502285a625b81daeea3942b16de38c53ff675c3",
+      "delta": -480
+    },
+    {
+      "name": "assets/cards/v7/ironchain.svg",
+      "added": false,
+      "sha256": "650244600a0cbf503c2a210557ff030aae760500bfa74fa9e2fd90dcaded0678",
+      "delta": -480
+    },
+    {
+      "name": "assets/cards/v7/ironclock.svg",
+      "added": false,
+      "sha256": "0c647f0e8a167aa62421a8fe8d6143bde68a94b10618e917c219a645a15e7fcb",
+      "delta": -480
+    },
+    {
+      "name": "assets/cards/v7/ironstart.svg",
+      "added": false,
+      "sha256": "ac28488a5153dc9dea508cbd01947f6a9779f672e35108e53e9c53480a893b66",
+      "delta": -480
+    },
+    {
+      "name": "assets/cards/v7/ironwind.svg",
+      "added": false,
+      "sha256": "6c747ccf9ca821108b2b636017f2eb8425885b7c49a2404645f1dca8d68bfde9",
+      "delta": -480
+    },
+    {
+      "name": "assets/cards/v7/kindle.svg",
+      "added": false,
+      "sha256": "afd29aa7c947c6323a54e379e29283e2c7d8124cf3c9ae80fdaa2023ae280558",
+      "delta": -480
+    },
+    {
+      "name": "assets/cards/v7/kindlingdraw.svg",
+      "added": false,
+      "sha256": "b3c3567fbcca65a213c2bacdbf341ec6385933902ca6decbb9f9d094f44fc4fb",
+      "delta": -480
+    },
+    {
+      "name": "assets/cards/v7/lantern.svg",
+      "added": false,
+      "sha256": "d6ba7bad5a12417451a9efc500e36df6d72034548484bebc029c5f62745aa15b",
+      "delta": -480
+    },
+    {
+      "name": "assets/cards/v7/lastembers.svg",
+      "added": false,
+      "sha256": "68132ea6591d90ad5db9fd00f7da6ac79eed7e43614f31c9541c17b2066d12f4",
+      "delta": -480
+    },
+    {
+      "name": "assets/cards/v7/lotus.svg",
+      "added": false,
+      "sha256": "3dcd2acdf0ef5e63aec896334110abb357ce656fe4c802acb8b8d4b1808eca78",
+      "delta": -480
+    },
+    {
+      "name": "assets/cards/v7/meteor.svg",
+      "added": false,
+      "sha256": "b0edc3ad0064c318132271424edba7d4fe027a9502eb40a2cd61392a36dce669",
+      "delta": -480
+    },
+    {
+      "name": "assets/cards/v7/mire.svg",
+      "added": false,
+      "sha256": "ee03722e02c3550eafcc2696effdb1efafcc5fa3c835e970695047b8d6deee5d",
+      "delta": -480
+    },
+    {
+      "name": "assets/cards/v7/mirror.svg",
+      "added": false,
+      "sha256": "75d5bcb33d356e7c06dbe712b91845c6d7ab05bd956ef951a7240ff01dc85e25",
+      "delta": -480
+    },
+    {
+      "name": "assets/cards/v7/mist.svg",
+      "added": false,
+      "sha256": "ee75884f60a53e0882cac6df871d9561e8feeca534fe54269aee1841b92aa774",
+      "delta": -480
+    },
+    {
+      "name": "assets/cards/v7/molt.svg",
+      "added": false,
+      "sha256": "cb8235c6f2a889b5dcbb8ffed0ac4a97a4edc48911004b3567381c2cba838833",
+      "delta": -480
+    },
+    {
+      "name": "assets/cards/v7/moss.svg",
+      "added": false,
+      "sha256": "2021e9ba0bf048e19c1ff2eb37e5bbdad5bf07f9cdb39bdf69a056b4e23473e4",
+      "delta": -480
+    },
+    {
+      "name": "assets/cards/v7/needle.svg",
+      "added": false,
+      "sha256": "89c4bdd83b7e861df25261124e8d969901292eb3f8e3ddc09b94e99e1f38f9fd",
+      "delta": -480
+    },
+    {
+      "name": "assets/cards/v7/needlerain.svg",
+      "added": false,
+      "sha256": "bac50f0acb688e853f6d9a9e9aae0aa65f08f5b936082b598e273bded05fb487",
+      "delta": -480
+    },
+    {
+      "name": "assets/cards/v7/needlewall.svg",
+      "added": false,
+      "sha256": "5e4a2d038982933e85f1761e9c4ab618d5d8811547f2bb4a3a014868b7749881",
+      "delta": -480
+    },
+    {
+      "name": "assets/cards/v7/nightdew.svg",
+      "added": false,
+      "sha256": "3d5b5e942daaf23058506ff151bf3a171e9771cb69367229f006fad798e3b606",
+      "delta": -480
+    },
+    {
+      "name": "assets/cards/v7/nightnotes.svg",
+      "added": false,
+      "sha256": "9db411e6305711f71617ba58c02e75a4ca6cfbe5cb02ddac9ea2136aac5d1a3b",
+      "delta": -480
+    },
+    {
+      "name": "assets/cards/v7/oath.svg",
+      "added": false,
+      "sha256": "d339f0fcfe46d1b8b27b973b7fc5dfa13678b6a3296c18c68a73500329581bb0",
+      "delta": -480
+    },
+    {
+      "name": "assets/cards/v7/oathengine.svg",
+      "added": false,
+      "sha256": "2b79297e8ac8729d584968e9e1e2e0091adf03091f734f02acaedf6195ce2e7a",
+      "delta": -480
+    },
+    {
+      "name": "assets/cards/v7/oldscroll.svg",
+      "added": false,
+      "sha256": "fe32d2a258fb0bd92510268a28b156cac6d1f93129ab0cc4360e6bae7bb99087",
+      "delta": -480
+    },
+    {
+      "name": "assets/cards/v7/onebreath.svg",
+      "added": false,
+      "sha256": "d0700ca00a3e3eee8acc035663d51f7726d2782e16798f6825c0025b9415ecd9",
+      "delta": -480
+    },
+    {
+      "name": "assets/cards/v7/parry.svg",
+      "added": false,
+      "sha256": "3e1992ccc6e6b27533b9505e043ed81bc45a87048a00389cfe231ed04823993b",
+      "delta": -480
+    },
+    {
+      "name": "assets/cards/v7/phoenix.svg",
+      "added": false,
+      "sha256": "892c87438f4976bab3cee274ecfb914600e77967ca809078e0915ba03e0e3f2d",
+      "delta": -480
+    },
+    {
+      "name": "assets/cards/v7/poisonpage.svg",
+      "added": false,
+      "sha256": "90f1236308121713fe09e57a0449bda14eb6ceeddb74c513e4cc6108c2c6c95e",
+      "delta": -480
+    },
+    {
+      "name": "assets/cards/v7/pyre.svg",
+      "added": false,
+      "sha256": "b50c675e745115134fe51c91e3c9d8d616539d47fed1b866f8154a104af61517",
+      "delta": -480
+    },
+    {
+      "name": "assets/cards/v7/quietferry.svg",
+      "added": false,
+      "sha256": "fc1691ff18e67735dee881c0404a6e8d6b71e487680c73b3a30e8899e58db466",
+      "delta": -480
+    },
+    {
+      "name": "assets/cards/v7/redletter.svg",
+      "added": false,
+      "sha256": "726bc4f8f33abbb517ff3646312d4b718676b315f8096056f1f2d2bbaf5c5d86",
+      "delta": -480
+    },
+    {
+      "name": "assets/cards/v7/redthread.svg",
+      "added": false,
+      "sha256": "667f7ec0da3463ff65458ecebf6626a8c556eaa7cd1020c0f01bc77203f3857d",
+      "delta": -480
+    },
+    {
+      "name": "assets/cards/v7/resolve.svg",
+      "added": false,
+      "sha256": "1d228343bcf36be0dc535b258c31a2d293c9aa3e9205b2a60a8d209c1742f79c",
+      "delta": -480
+    },
+    {
+      "name": "assets/cards/v7/rivet.svg",
+      "added": false,
+      "sha256": "5909f2e02358a1e540cdf7669d628c8c7b2049cfc7636fd9572e98b5d17ee4a3",
+      "delta": -480
+    },
+    {
+      "name": "assets/cards/v7/rot.svg",
+      "added": false,
+      "sha256": "67db2e04b45af197f3424f4b9cd7196a8aaf2a06c40fcae529a5226c336ce9d3",
+      "delta": -480
+    },
+    {
+      "name": "assets/cards/v7/sacredfire.svg",
+      "added": false,
+      "sha256": "f64a4d63b8fa7e67f1176add39a9a44b7952625185f2b99b5da2c58715468e1d",
+      "delta": -480
+    },
+    {
+      "name": "assets/cards/v7/salvage.svg",
+      "added": false,
+      "sha256": "712a78beb9d90ae788d56d8042fa7f2c2d36096a171675f8d96f74d2c30ad512",
+      "delta": -480
+    },
+    {
+      "name": "assets/cards/v7/scorch.svg",
+      "added": false,
+      "sha256": "94a39beccabeeaaefe6c66276e05501bbef0647fa7174dcb9eb9a1802fa6e225",
+      "delta": -480
+    },
+    {
+      "name": "assets/cards/v7/silk.svg",
+      "added": false,
+      "sha256": "eca9217425a82c56ac28cc58fe2507de715120620d84b5f7fca9155bb23ab822",
+      "delta": -480
+    },
+    {
+      "name": "assets/cards/v7/silkroot.svg",
+      "added": false,
+      "sha256": "1b512006c2f7e26f59076d3850bcb2f29f79f1bad67a777047cdb08f2b149a27",
+      "delta": -480
+    },
+    {
+      "name": "assets/cards/v7/slow.svg",
+      "added": false,
+      "sha256": "a8609a49db94327715c2edef5566ff331ee61efb912c1f4ecb1255d62f235dfb",
+      "delta": -480
+    },
+    {
+      "name": "assets/cards/v7/spark.svg",
+      "added": false,
+      "sha256": "3a430718fb66106a520c65f06976a73d78f7d7f8448a1cfdf2ae6b6a9d1d579a",
+      "delta": -480
+    },
+    {
+      "name": "assets/cards/v7/spore.svg",
+      "added": false,
+      "sha256": "f239a208c6603528fdc745ed78348fe15ed0610f6b668b9c12c7282f747bbbef",
+      "delta": -480
+    },
+    {
+      "name": "assets/cards/v7/stillwater.svg",
+      "added": false,
+      "sha256": "75a934e337d014790f5ea58d248583b0a4fba24524720353bc3536f7e8ece6e5",
+      "delta": -480
+    },
+    {
+      "name": "assets/cards/v7/stingloop.svg",
+      "added": false,
+      "sha256": "6a64d8ee752286c0275a620a2c331e2732c7f50b4e2fa6059f779ed538221372",
+      "delta": -480
+    },
+    {
+      "name": "assets/cards/v7/sunder.svg",
+      "added": false,
+      "sha256": "30b0c692709b0a99739c68f6ad1a46aa67e42565233c7b968d23f2751bc033f1",
+      "delta": -480
+    },
+    {
+      "name": "assets/cards/v7/sunwheel.svg",
+      "added": false,
+      "sha256": "61cbb518138f7a9481cf4dcb2e7e8a46c8a36da1782c2689b6ef9040a7ecee77",
+      "delta": -480
+    },
+    {
+      "name": "assets/cards/v7/tailsting.svg",
+      "added": false,
+      "sha256": "455ee319dbab00de3f1b03ff078cb806146ea3abf51fde8e8c09ab84368d1f90",
+      "delta": -480
+    },
+    {
+      "name": "assets/cards/v7/temperblow.svg",
+      "added": false,
+      "sha256": "c2fc7a1b3855fba2e8973562cb0d09d65d79c3e76735f64970fef7c946372816",
+      "delta": -480
+    },
+    {
+      "name": "assets/cards/v7/thorns.svg",
+      "added": false,
+      "sha256": "47e4a5b7b80a1f95fe455a13fea1931218fe965330bc101d7ba6e14e5da7c27a",
+      "delta": -480
+    },
+    {
+      "name": "assets/cards/v7/tower.svg",
+      "added": false,
+      "sha256": "740df86088708b5e37db1efd37fecfb78953ef36a8b23d93a7c6ec343a0c5a28",
+      "delta": -480
+    },
+    {
+      "name": "assets/cards/v7/toxic.svg",
+      "added": false,
+      "sha256": "44fe33947e66dcbaa4c6487564db9c58fce96af588318dfaa8fa9637dcc53ec8",
+      "delta": -480
+    },
+    {
+      "name": "assets/cards/v7/toxinblade.svg",
+      "added": false,
+      "sha256": "273520077b81d8be5944db11552622abcdabd82969eb11cb20a6a047906afebb",
+      "delta": -480
+    },
+    {
+      "name": "assets/cards/v7/triplewall.svg",
+      "added": false,
+      "sha256": "7cdd84b5f4121c7bcf9e56e2450d6362d4dc8531fc2469809d5914dcf080faf7",
+      "delta": -480
+    },
+    {
+      "name": "assets/cards/v7/twinflame.svg",
+      "added": false,
+      "sha256": "298869284f44b107ea3e2710168f394826e9487e72301b4b4cb2d246b83b2104",
+      "delta": -480
+    },
+    {
+      "name": "assets/cards/v7/unbroken.svg",
+      "added": false,
+      "sha256": "9232f61753fce3c4e7d27ef22eda96138aef62d38220586ec9b0abbab0e6a102",
+      "delta": -480
+    },
+    {
+      "name": "assets/cards/v7/venom.svg",
+      "added": false,
+      "sha256": "660d392b805939570ca879cc314bec65fc3d923bf103562101ad4f2164c847eb",
+      "delta": -480
+    },
+    {
+      "name": "assets/cards/v7/venomheart.svg",
+      "added": false,
+      "sha256": "934c8b89b2a598052b9ca05841c902521caa315368ff812c49925f6a14e28fb4",
+      "delta": -480
+    },
+    {
+      "name": "assets/cards/v7/vow.svg",
+      "added": false,
+      "sha256": "fd995e2171d0bd24b1464275392c7cbda57d1a94f4adcb65fd5296ad14e73e86",
+      "delta": -480
+    },
+    {
+      "name": "assets/cards/v7/warmth.svg",
+      "added": false,
+      "sha256": "b47d5df1e31b745f78d97df785161d5492eb77dec75595dd2b2a271d20b482de",
+      "delta": -480
+    },
+    {
+      "name": "assets/cards/v7/watchlight.svg",
+      "added": false,
+      "sha256": "1bd7a4d6defd9670b0dc807b92faf5d9ff33bc62ad1bcf85695ade7650ed7f98",
+      "delta": -480
+    },
+    {
+      "name": "assets/cards/v7/windbell.svg",
+      "added": false,
+      "sha256": "6c53829eaf28ff57e6d6eaa0593b38b16b34a713f4e464e6805510800c28f022",
+      "delta": -480
+    },
+    {
+      "name": "assets/icons/v7/attack.svg",
+      "added": false,
+      "sha256": "e5cac72b37ae4e21bb1ae3e1d5d9907263a18fd3ed6fdf50d15e5042bf06af18",
+      "delta": 70
+    },
+    {
+      "name": "assets/icons/v7/boss.svg",
+      "added": false,
+      "sha256": "0ccffc90a0f321e828b3c8f90893666b2fa67b1d7dcd17d62e1cbcb52629d46d",
+      "delta": 135
+    },
+    {
+      "name": "assets/icons/v7/buff.svg",
+      "added": false,
+      "sha256": "4ba58442a710b3b78693b14f4b5bc9deff15e63b58f2d6d39617a5ea957200af",
+      "delta": 40
+    },
+    {
+      "name": "assets/icons/v7/burn.svg",
+      "added": false,
+      "sha256": "73707b27d3a4de77f8c59f271d981edad466fcf1164336cfffa180b17e02dcd1",
+      "delta": 35
+    },
+    {
+      "name": "assets/icons/v7/charge.svg",
+      "added": false,
+      "sha256": "3f89cf1cd5f76bc65bca40a49da2b0db2ad79f31035472fb42c63141bb819dbe",
+      "delta": 0
+    },
+    {
+      "name": "assets/icons/v7/chest.svg",
+      "added": false,
+      "sha256": "39d18500b5162ebb767b750adbb1ea0d7de079138533baadf4696f1bd85b401b",
+      "delta": 50
+    },
+    {
+      "name": "assets/icons/v7/debuff.svg",
+      "added": false,
+      "sha256": "de9277f8c657b1d6335efd9806b80eed8744e70d7a73681b99271687d488bd4f",
+      "delta": 50
+    },
+    {
+      "name": "assets/icons/v7/dex.svg",
+      "added": false,
+      "sha256": "b642a421895582e76630e8730c8b0afd0caa24ce44e8501236547cbc3cb4b486",
+      "delta": 20
+    },
+    {
+      "name": "assets/icons/v7/elite.svg",
+      "added": false,
+      "sha256": "4e3e8debe4518e496f0b598e77d5b8669054f402521ca51a81dfeed40da3c63d",
+      "delta": 75
+    },
+    {
+      "name": "assets/icons/v7/ember.svg",
+      "added": false,
+      "sha256": "1ac71ceb35a8c34581c9181215fed935309fd5277e8ef494d27609af6b4d7961",
+      "delta": 40
+    },
+    {
+      "name": "assets/icons/v7/event.svg",
+      "added": false,
+      "sha256": "7b8e83abd47807f682674033391372791a30a3e5a5ca7fcb74bd93a2c425eecf",
+      "delta": 95
+    },
+    {
+      "name": "assets/icons/v7/guard.svg",
+      "added": false,
+      "sha256": "7be3cd357a6419643ebdeeef4cd55a0704fb7e7c4779116ddffce7d99edb9b0c",
+      "delta": 70
+    },
+    {
+      "name": "assets/icons/v7/junk.svg",
+      "added": false,
+      "sha256": "acd38a8f41d5fc30e2466de8004d14247ba30708b6c4a254ffff6f82c0028711",
+      "delta": 70
+    },
+    {
+      "name": "assets/icons/v7/neutral.svg",
+      "added": false,
+      "sha256": "31c4dedd59578949190f9db2f8f21c06a59a6894d44add0ba5cbad7d985121e6",
+      "delta": 50
+    },
+    {
+      "name": "assets/icons/v7/poison.svg",
+      "added": false,
+      "sha256": "ccfe0ac0dc6db93898a7259285b7860baed5b83fc783e2347c237ac366b43fe6",
+      "delta": 55
+    },
+    {
+      "name": "assets/icons/v7/regen.svg",
+      "added": false,
+      "sha256": "d160ff9367c75618e19bf74fd54f3efe200daedd85cb71410eed23da4bb35551",
+      "delta": 25
+    },
+    {
+      "name": "assets/icons/v7/rest.svg",
+      "added": false,
+      "sha256": "86eae29a12fe4f9e623882c056b4db0393ef81dbeaf016917afe695a9953c4c1",
+      "delta": 65
+    },
+    {
+      "name": "assets/icons/v7/retain.svg",
+      "added": false,
+      "sha256": "84b9bbf732b942fb558472582b93485cbc7e2ed7e3646da927a3335865c3eb14",
+      "delta": 30
+    },
+    {
+      "name": "assets/icons/v7/ritual.svg",
+      "added": false,
+      "sha256": "722bb2bac10d8858200c21f488eb71d1eaad3fe828bb3bf6e8c7952b7983ab7c",
+      "delta": 50
+    },
+    {
+      "name": "assets/icons/v7/shop.svg",
+      "added": false,
+      "sha256": "2f33cd59cedf2197cda80574e9a58602be2c0b78c89ac1351fd8d5b20c663967",
+      "delta": 45
+    },
+    {
+      "name": "assets/icons/v7/strength.svg",
+      "added": false,
+      "sha256": "9c4bbca1175070a4afa11271e0c6aa19f587b1176249fef9cf0953d3f46c7b88",
+      "delta": 50
+    },
+    {
+      "name": "assets/icons/v7/summon.svg",
+      "added": false,
+      "sha256": "289459cd675e44dcb8bc2c2aeae66d98f4444e9d84441b5ff89b801030ad3699",
+      "delta": 80
+    },
+    {
+      "name": "assets/icons/v7/thorns.svg",
+      "added": false,
+      "sha256": "5b3b0f087b3f1139d659ad976701de3ab030c381582b0c59431dc3e5011935bc",
+      "delta": 70
+    },
+    {
+      "name": "assets/icons/v7/vulnerable.svg",
+      "added": false,
+      "sha256": "e101dc3f0f2cfc4037352a1bf332e356747fb62146e296a3b43adb21a5dec248",
+      "delta": 145
+    },
+    {
+      "name": "assets/icons/v7/weak.svg",
+      "added": false,
+      "sha256": "739a2c476ad149a91b5c8fc7a9f09fc4453a90405a7895c52dae40938312d2fc",
+      "delta": 55
+    },
+    {
+      "name": "assets/scenes/v9/aureole.svg",
+      "added": true,
+      "sha256": "6748e20695c5955d9b051dfdc719ecee26d52d84011fd21eb0236352db6f49cb",
+      "delta": 4230
+    },
+    {
+      "name": "assets/scenes/v9/pagoda.svg",
+      "added": true,
+      "sha256": "e78a7994bb800c0f1371c66d151f56a35dc3113998f2240678eb82ee9b31ba15",
+      "delta": 2690
+    },
+    {
+      "name": "assets/icons/v9/cash.svg",
+      "added": true,
+      "sha256": "1ff47140cef847443251a2c037ac021e5dd105de988c0be90f612aa659226f11",
+      "delta": 375
+    },
+    {
+      "name": "assets/icons/v9/relics.svg",
+      "added": true,
+      "sha256": "cf00efed82d372d42c5f79882333172bfe5b5340bc013d595308eecd85993d57",
+      "delta": 6355
+    },
+    {
+      "name": "assets/scenes/v9/court.svg",
+      "added": true,
+      "sha256": "f48e8a763e70d9a2882aecc1aa491e34520748d1a44f4c77737db4402bf057c1",
+      "delta": 5160
+    }
+  ]
+}

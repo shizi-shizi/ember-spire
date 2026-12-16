@@ -1,5 +1,14 @@
 # Changelog
 
+## 9.0.0 · v9 — 2026-12-16
+
+- Added two post-boss vow events. Choose one of three benefits and costs each time. The last choice determines the final guardian. Added four modifiers, three rare relics, six relic combinations, and battle and recap details.
+- Updated card illustrations, icons, and scene art. Precomposed the combat backgrounds for both acts. All three vow descriptions fit above the footer at 667×375.
+- Added adaptive music across seven scenes, layered impact effects, and audio transitions. Audio was checked by measurement only. Nobody listened to it.
+- Kept schema 3 and the existing storage keys. Verified 38 migrations from nine releases and tested v8 battle continuation and settings persistence through the controls in both editions.
+- Verified 403 clears in 1,200 fixed-seed runs (33.58%) with zero timeouts. Headless Chromium measured 16.8 ms p95 in each of six idle, effects, and full-redraw samples.
+- Released the 5,875,132-byte [single file](versions/v9.html). Its bytes match the distribution and the independently built migration target. See [verification details](STATUS.md).
+
 ## 8.0.0 · v8 — 2026-12-16
 
 - Merged art/content/fx strictly by owned files from the clean v7 98d299f baseline. Added layered title/character staging, three revised hero portraits, seven static scene SVGs, stronger intent/HP materials, and refined hand frames.

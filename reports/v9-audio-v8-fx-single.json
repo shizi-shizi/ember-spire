@@ -1,0 +1,560 @@
+{
+  "created": "2026-12-16T14:03:18.273Z",
+  "file": "/tmp/ember-spire-v9-audio-single.html",
+  "checks": [
+    {
+      "viewport": "844x390",
+      "name": "first-play rekindle",
+      "pass": true,
+      "visibleTransientBudget": {
+        "maximum": 41,
+        "current": 41
+      },
+      "data": {
+        "ok": true,
+        "text": "回燃 · 旧牌再临",
+        "played": 1,
+        "rekindles": 1,
+        "ring": true,
+        "draw": 2
+      }
+    },
+    {
+      "viewport": "844x390",
+      "name": "flare + impact audio sync",
+      "pass": true,
+      "visibleTransientBudget": {
+        "maximum": 41,
+        "current": 0
+      },
+      "data": {
+        "text": "烈燃 · 余烬加压",
+        "anticipation": true,
+        "flight": true,
+        "deltaMs": -0.39999999990686774,
+        "sounds": [
+          {
+            "t": 4398.600000000093,
+            "kind": "card",
+            "result": true
+          },
+          {
+            "t": 4644.300000000279,
+            "kind": "slash",
+            "options": {
+              "pitch": 1.16,
+              "gain": 0.86
+            },
+            "result": true
+          },
+          {
+            "t": 4734.800000000279,
+            "kind": "hit",
+            "options": {
+              "pitch": 1.12,
+              "gain": 1
+            },
+            "result": true
+          }
+        ],
+        "ducks": [
+          {
+            "t": 4396.600000000093,
+            "level": 0.68,
+            "duration": 540,
+            "result": true
+          },
+          {
+            "t": 4734.800000000279,
+            "level": 0.84,
+            "duration": 460,
+            "result": true
+          }
+        ],
+        "numberDelay": 142
+      }
+    },
+    {
+      "viewport": "844x390",
+      "name": "burn-chain pitch escalation",
+      "pass": true,
+      "visibleTransientBudget": {
+        "maximum": 49,
+        "current": 23
+      },
+      "data": {
+        "steps": [
+          {
+            "level": 1,
+            "text": "燃牌 · 余烬入塔",
+            "flights": 1
+          },
+          {
+            "level": 2,
+            "text": "连燃 ×2",
+            "flights": 2
+          },
+          {
+            "level": 3,
+            "text": "连燃 ×3",
+            "flights": 2
+          }
+        ],
+        "sounds": [
+          {
+            "t": 6535.600000000093,
+            "kind": "fire",
+            "options": {
+              "pitch": 1,
+              "gain": 0.805
+            },
+            "result": true
+          },
+          {
+            "t": 6866.600000000093,
+            "kind": "fire",
+            "options": {
+              "pitch": 1.105,
+              "gain": 0.85
+            },
+            "result": true
+          },
+          {
+            "t": 7358.800000000279,
+            "kind": "fire",
+            "options": {
+              "pitch": 1.21,
+              "gain": 0.895
+            },
+            "result": true
+          }
+        ]
+      }
+    },
+    {
+      "viewport": "844x390",
+      "name": "automatic multi-burn spectacle",
+      "pass": true,
+      "visibleTransientBudget": {
+        "maximum": 77,
+        "current": 77
+      },
+      "data": {
+        "ok": true,
+        "burns": 4,
+        "flights": 4,
+        "chain": "连燃 ×4"
+      }
+    },
+    {
+      "viewport": "844x390",
+      "name": "draw discard and hand reflow",
+      "pass": true,
+      "visibleTransientBudget": {
+        "maximum": 77,
+        "current": 14
+      },
+      "data": {
+        "reflow": 4,
+        "draw": 1,
+        "discard": 5,
+        "discardTiming": [
+          {
+            "duration": 440,
+            "easing": "cubic-bezier(.16,.78,.22,1)",
+            "fill": "forwards",
+            "delay": 0
+          },
+          {
+            "duration": 440,
+            "easing": "cubic-bezier(.16,.78,.22,1)",
+            "fill": "forwards",
+            "delay": 34
+          },
+          {
+            "duration": 440,
+            "easing": "cubic-bezier(.16,.78,.22,1)",
+            "fill": "forwards",
+            "delay": 68
+          },
+          {
+            "duration": 440,
+            "easing": "cubic-bezier(.16,.78,.22,1)",
+            "fill": "forwards",
+            "delay": 102
+          },
+          {
+            "duration": 440,
+            "easing": "cubic-bezier(.16,.78,.22,1)",
+            "fill": "forwards",
+            "delay": 136
+          }
+        ]
+      }
+    },
+    {
+      "viewport": "844x390",
+      "name": "distinct stacked damage language",
+      "pass": true,
+      "visibleTransientBudget": {
+        "maximum": 77,
+        "current": 16
+      },
+      "data": [
+        {
+          "text": "✦ −32",
+          "left": "495.953px",
+          "top": 89.16,
+          "color": "rgb(255, 213, 138)"
+        },
+        {
+          "text": "+3 灼烧",
+          "left": "495.953px",
+          "top": 129.16,
+          "color": "rgb(255, 195, 110)"
+        },
+        {
+          "text": "毒 −5",
+          "left": "495.953px",
+          "top": 169.16,
+          "color": "rgb(184, 214, 156)"
+        }
+      ]
+    },
+    {
+      "viewport": "844x390",
+      "name": "mute and unknown SFX",
+      "pass": true,
+      "visibleTransientBudget": {
+        "maximum": 77,
+        "current": 16
+      },
+      "data": {
+        "silent": false,
+        "duck": false,
+        "unknownSilent": true,
+        "volume": 0.78
+      }
+    },
+    {
+      "viewport": "844x390",
+      "name": "reduced motion settlement",
+      "pass": true,
+      "visibleTransientBudget": {
+        "maximum": 0,
+        "current": 0
+      },
+      "data": {
+        "reduced": true,
+        "tier": "reduced",
+        "ambient": false,
+        "flights": 0,
+        "animations": 0,
+        "labels": 3,
+        "burns": 1
+      }
+    },
+    {
+      "viewport": "667x375",
+      "name": "first-play rekindle",
+      "pass": true,
+      "visibleTransientBudget": {
+        "maximum": 41,
+        "current": 41
+      },
+      "data": {
+        "ok": true,
+        "text": "回燃 · 旧牌再临",
+        "played": 1,
+        "rekindles": 1,
+        "ring": true,
+        "draw": 2
+      }
+    },
+    {
+      "viewport": "667x375",
+      "name": "flare + impact audio sync",
+      "pass": true,
+      "visibleTransientBudget": {
+        "maximum": 41,
+        "current": 5
+      },
+      "data": {
+        "text": "烈燃 · 余烬加压",
+        "anticipation": true,
+        "flight": true,
+        "deltaMs": -0.6000000000931323,
+        "sounds": [
+          {
+            "t": 2600.5,
+            "kind": "card",
+            "result": true
+          },
+          {
+            "t": 2658.7000000001863,
+            "kind": "slash",
+            "options": {
+              "pitch": 1.16,
+              "gain": 0.86
+            },
+            "result": true
+          },
+          {
+            "t": 2783.2000000001863,
+            "kind": "hit",
+            "options": {
+              "pitch": 1.12,
+              "gain": 1
+            },
+            "result": true
+          }
+        ],
+        "ducks": [
+          {
+            "t": 2600.2000000001863,
+            "level": 0.68,
+            "duration": 540,
+            "result": true
+          },
+          {
+            "t": 2783.3000000002794,
+            "level": 0.84,
+            "duration": 460,
+            "result": true
+          }
+        ],
+        "numberDelay": 142
+      }
+    },
+    {
+      "viewport": "667x375",
+      "name": "burn-chain pitch escalation",
+      "pass": true,
+      "visibleTransientBudget": {
+        "maximum": 58,
+        "current": 35
+      },
+      "data": {
+        "steps": [
+          {
+            "level": 1,
+            "text": "燃牌 · 余烬入塔",
+            "flights": 1
+          },
+          {
+            "level": 2,
+            "text": "连燃 ×2",
+            "flights": 2
+          },
+          {
+            "level": 3,
+            "text": "连燃 ×3",
+            "flights": 3
+          }
+        ],
+        "sounds": [
+          {
+            "t": 4283.600000000093,
+            "kind": "fire",
+            "options": {
+              "pitch": 1,
+              "gain": 0.805
+            },
+            "result": true
+          },
+          {
+            "t": 4522.200000000186,
+            "kind": "fire",
+            "options": {
+              "pitch": 1.105,
+              "gain": 0.85
+            },
+            "result": true
+          },
+          {
+            "t": 4782.800000000279,
+            "kind": "fire",
+            "options": {
+              "pitch": 1.21,
+              "gain": 0.895
+            },
+            "result": true
+          }
+        ]
+      }
+    },
+    {
+      "viewport": "667x375",
+      "name": "automatic multi-burn spectacle",
+      "pass": true,
+      "visibleTransientBudget": {
+        "maximum": 77,
+        "current": 77
+      },
+      "data": {
+        "ok": true,
+        "burns": 4,
+        "flights": 4,
+        "chain": "连燃 ×4"
+      }
+    },
+    {
+      "viewport": "667x375",
+      "name": "draw discard and hand reflow",
+      "pass": true,
+      "visibleTransientBudget": {
+        "maximum": 77,
+        "current": 14
+      },
+      "data": {
+        "reflow": 4,
+        "draw": 1,
+        "discard": 5,
+        "discardTiming": [
+          {
+            "duration": 440,
+            "easing": "cubic-bezier(.16,.78,.22,1)",
+            "fill": "forwards",
+            "delay": 0
+          },
+          {
+            "duration": 440,
+            "easing": "cubic-bezier(.16,.78,.22,1)",
+            "fill": "forwards",
+            "delay": 34
+          },
+          {
+            "duration": 440,
+            "easing": "cubic-bezier(.16,.78,.22,1)",
+            "fill": "forwards",
+            "delay": 68
+          },
+          {
+            "duration": 440,
+            "easing": "cubic-bezier(.16,.78,.22,1)",
+            "fill": "forwards",
+            "delay": 102
+          },
+          {
+            "duration": 440,
+            "easing": "cubic-bezier(.16,.78,.22,1)",
+            "fill": "forwards",
+            "delay": 136
+          }
+        ]
+      }
+    },
+    {
+      "viewport": "667x375",
+      "name": "distinct stacked damage language",
+      "pass": true,
+      "visibleTransientBudget": {
+        "maximum": 77,
+        "current": 16
+      },
+      "data": [
+        {
+          "text": "✦ −32",
+          "left": "350.422px",
+          "top": 82.56,
+          "color": "rgb(255, 213, 138)"
+        },
+        {
+          "text": "+3 灼烧",
+          "left": "350.422px",
+          "top": 122.56,
+          "color": "rgb(255, 195, 110)"
+        },
+        {
+          "text": "毒 −5",
+          "left": "350.422px",
+          "top": 162.56,
+          "color": "rgb(184, 214, 156)"
+        }
+      ]
+    },
+    {
+      "viewport": "667x375",
+      "name": "mute and unknown SFX",
+      "pass": true,
+      "visibleTransientBudget": {
+        "maximum": 77,
+        "current": 16
+      },
+      "data": {
+        "silent": false,
+        "duck": false,
+        "unknownSilent": true,
+        "volume": 0.78
+      }
+    },
+    {
+      "viewport": "667x375",
+      "name": "reduced motion settlement",
+      "pass": true,
+      "visibleTransientBudget": {
+        "maximum": 0,
+        "current": 0
+      },
+      "data": {
+        "reduced": true,
+        "tier": "reduced",
+        "ambient": false,
+        "flights": 0,
+        "animations": 0,
+        "labels": 3,
+        "burns": 1
+      }
+    }
+  ],
+  "audio": [
+    {
+      "name": "chain-1",
+      "rms": 0.025376970645569888,
+      "peak": 0.3909934163093567,
+      "peakDb": -8.156611107048876,
+      "clipped": 0
+    },
+    {
+      "name": "chain-3",
+      "rms": 0.028431829187475124,
+      "peak": 0.4092916250228882,
+      "peakDb": -7.759342837051021,
+      "clipped": 0
+    },
+    {
+      "name": "chain-max",
+      "rms": 0.03125720908945148,
+      "peak": 0.43955183029174805,
+      "peakDb": -7.139798144112475,
+      "clipped": 0
+    },
+    {
+      "name": "layered-boss",
+      "rms": 0.17678076512537125,
+      "peak": 0.7895400524139404,
+      "peakDb": -2.0525166772390917,
+      "clipped": 0
+    }
+  ],
+  "errors": [],
+  "external": [],
+  "failed": [],
+  "pass": true,
+  "inputs": [
+    {
+      "file": "js/fx.js",
+      "sha256": "9e1082b5e6dc33265d056decd149dcaf00b5a257ce476ffd0ad7c6cb4ec16f1b"
+    },
+    {
+      "file": "js/audio.js",
+      "sha256": "2f21da35b57fa776093f7416a97d406cd89bd0e62d9dba676d5e94536f96ddbe"
+    },
+    {
+      "file": "tools/v8-fx-verify.cjs",
+      "sha256": "2a022d9f4e44e7a521f5ed41997a6e07337ff67ca5361d68e8f9d3268b21a743"
+    }
+  ],
+  "browserVersion": "160.0.8195.19",
+  "finished": "2026-12-16T14:03:43.796Z"
+}

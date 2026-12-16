@@ -1,8 +1,15 @@
-# 《烬塔》v8 整合接口契约
+# 《烬塔》v9 整合接口契约
+
+## v9 整合补充（2026-12-16）
+
+- 当前产品 `E.VERSION=9.0.0`，`SAVE_VERSION=3`，沿用 `emberspire.*`。126 卡、52 遗物、31 事件（含两次立约）、29 敌人、3 角色、114 项图鉴。下方保留历史版本约定。
+- `E.boonEvent(run)` 识别塔主奖励后的立约。三个 `event` 按钮按顺序选择对应的约，“继续旅程”采用第三项。读档时 `E.bindBoonEvent` 恢复默认选项行为。
+- `E.activeSynergies(run)` 按家族计算联动，战斗显示对应徽记。复盘保留 `boons`、`links` 和 `relics`。沿用 v8 出牌、燃牌和弃牌的调用顺序，重绘后由 `E.fx.afterRender` 同步场景和特效。
+- 两幕战斗使用 `assets/scenes/combat-composite-act{1,2}.webp`。重绘预算及单文件信息见 [STATUS.md](STATUS.md)。
 
 ## v8 整合补充（2026-12-16）
 
-- 当前产品 `E.VERSION=8.0.0`，`SAVE_VERSION=3`，存储 key 继续使用 `emberspire.*`。126 卡、49 遗物、29 事件、29 敌人、3 角色、25 成就、95 项图鉴。以下历史段落仅记录对应版本；当前行为以本段为准。
+- v8 产品 `E.VERSION=8.0.0`，`SAVE_VERSION=3`，存储 key 继续使用 `emberspire.*`。126 卡、49 遗物、29 事件、29 敌人、3 角色、25 成就、95 项图鉴。
 - 所有权：art 仅 css/style.css、三张主角 WebP、assets/scenes/v8/ 七张 SVG、assets/manifest.json、tools/v8-art-source/；content 仅 core、data/cards/relics/events/enemies、cards/relics/enemies/map/storage/ui 及声明的工具/报告；fx 仅 js/fx.js、js/audio.js 与验证工具。index.html、build.py、combat/events/ai/characters 与 v1–v7 检查点保持原字节。逐文件基线/lane/最终哈希见 reports/v8-merge-audit.json。
 - 十二张新卡通过 `.card[data-card-id]` 的 `--card-illustration` 显式复用既有流派 SVG，不能只依赖已隐藏的 `.card-art img`。所有 126 张牌的基础/升级共 252 种形态必须解码；映射见 reports/v8-card-art-mapping.json。四名新敌人的 `portrait` 分别指向 sentry/scribe/archivist/executioner，不请求不存在的新文件。
 - 结算页模板每次输出 `result scene result-victory` 或 `result scene result-defeat`，保证手动重绘仍保留黎明/余火主题。既有 `data-act`、稀有度/升级/选中、实体/意图/HP、选人 action 与成就锁定钩子保留。

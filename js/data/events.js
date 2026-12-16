@@ -5,7 +5,7 @@
  {id:'well',name:'记忆井',text:'井底传来你年少时的笑声。投下去的东西，总会以另一种形式归来。',choices:[{name:'沉下一段记忆',desc:'移除一张初始攻击牌，获得12金铢',effects:[{"kind":"removeCard","id":"cut"},{"kind":"gold","n":12}]},{name:'俯身饮水',desc:'回复10生命，获得1张残忆',effects:[{"kind":"heal","n":10},{"kind":"addCard","id":"debris"}]}]},
  {id:'mural',name:'未完的壁画',text:'有人画了整座塔，却没画出口。你手里的火，可以把这一笔补完。',choices:[{name:'描上最后一笔',desc:'升级随机一张未升级牌',effects:[{"kind":"upgrade","n":1}]},{name:'取走画中金箔',desc:'获得35金铢',effects:[{"kind":"gold","n":35}]}]},
  {id:'merchant',name:'不卖东西的商人',text:'「故事不收钱，听完请留一点真心。」他揭开布帘，里面是你曾遗失的物件。',choices:[{name:'买回旧物',desc:'支付45金铢，获得随机遗物',effects:[{"kind":"relic"}],cost:45},{name:'给他讲一个故事',desc:'失去4生命，最大生命+5',effects:[{"kind":"loseHp","n":4},{"kind":"maxHp","n":5}]}]},
- {id:'garden',name:'灰中花园',text:'被烧过的土里，开着从未见过的青花。它们听见脚步，齐齐转过头来。',choices:[{name:'摘取药花',desc:'获得「寒莲」，失去5生命',effects:[{"kind":"loseHp","n":5},{"kind":"addCard","id":"lotus"}]},{name:'灌溉花根',desc:'回复12生命',effects:[{"kind":"heal","n":12}]}]},
+ {id:'garden',name:'灰中花园',text:'被烧过的土里，开着从未见过的青花。它们听见脚步，齐齐转过头来。',choices:[{name:'摘取药花',desc:'获得「寒莲」，失去5生命',effects:[{"kind":"loseHp","n":5},{"kind":"addCard","id":"lotus"}]},{name:'灌溉花根',desc:'回复20生命',effects:[{"kind":"heal","n":12}]}]},
  {id:'mirror',name:'镜中来客',text:'镜中人没有举灯，却同你一样疲惫。「若是重新来过，你会记得谁？」',choices:[{name:'换一段记忆',desc:'移除随机初始牌，获得随机稀有牌',effects:[{"kind":"removeCard","rarity":"初始","random":true},{"kind":"addCard","rarity":"稀有"}]},{name:'砸碎镜子',desc:'失去6生命，获得45金铢',effects:[{"kind":"loseHp","n":6},{"kind":"gold","n":45}]}]},
  {id:'bell',name:'第三声钟响',text:'钟响两遍，塔影便短了两寸。守钟人将木槌递给你。',choices:[{name:'敲下第三声',desc:'失去8生命，获得遗物「双响铃」',effects:[{"kind":"loseHp","n":8},{"kind":"relic","id":"twinbell"}]},{name:'在钟下默坐',desc:'回复8生命，获得15金铢',effects:[{"kind":"heal","n":8},{"kind":"gold","n":15}]}]},
  {id:'letter',name:'没有收信人的家书',text:'纸上只有一行字：「你若还在路上，就替我看看黎明。」',choices:[{name:'收好家书',desc:'获得「血字家书」并升级它',effects:[{"kind":"addCard","id":"redletter","up":true}]},{name:'将它交给火',desc:'最大生命+4，回复4生命',effects:[{"kind":"maxHp","n":4},{"kind":"heal","n":4}]}]},
@@ -21,15 +21,44 @@
  {id:'paperwake',name:'纸扎送行',text:'一队纸人抬着空轿，沿灰路走向塔心。轿帘里传来你自己的声音。',choices:[{name:'剪去一张旧面孔',desc:'移除1张初始牌，下一战获得2余烬',effects:[{"kind":"removeCard","rarity":"初始","random":true},{"kind":"ember","n":2}]},{name:'把纸钱撒向路边',desc:'获得28金铢，收下1张残忆诅咒',effects:[{"kind":"gold","n":28},{"kind":"curse","n":1}]}]},
  {id:'bridalveil',name:'红纱灯影',text:'红纱后的人影向你行礼。她问：「若不记得誓言，还算不算背叛？」',choices:[{name:'接过她的灯',desc:'失去6生命，获得1张随机稀有牌',effects:[{"kind":"loseHp","n":6},{"kind":"addCard","rarity":"稀有"}]},{name:'替她摘下红纱',desc:'最大生命+5并回复5生命，记忆里多一道裂痕',effects:[{"kind":"maxHp","n":5},{"kind":"heal","n":5},{"kind":"curse","n":1}]}]},
  {id:'wreckbell',name:'沉船铜钟',text:'水下的钟没有声音，钟舌上却缠着一串未寄出的家书。',choices:[{name:'打捞沉钟',desc:'支付30金铢，获得遗物「旧道签」',cost:30,effects:[{"kind":"relic","id":"roadtoken"}]},{name:'拆下铜舌',desc:'获得35金铢，失去5生命',effects:[{"kind":"gold","n":35},{"kind":"loseHp","n":5}]}]},
- {id:'snakemedicine',name:'灯芯蛇药摊',text:'摊主把一滴蛇毒滴进药碗。「毒与药只差一口气，客人自己选。」',choices:[{name:'饮下青色药汤',desc:'回复12生命，获得1张残忆诅咒',effects:[{"kind":"heal","n":12},{"kind":"curse","n":1}]},{name:'换一剂苦药',desc:'失去5生命，获得1张随机稀有牌',effects:[{"kind":"loseHp","n":5},{"kind":"addCard","rarity":"稀有"}]}]},
+ {id:'snakemedicine',name:'灯芯蛇药摊',text:'摊主把一滴蛇毒滴进药碗。「毒与药只差一口气，客人自己选。」',choices:[{name:'饮下青色药汤',desc:'回复20生命，获得1张残忆诅咒',effects:[{"kind":"heal","n":12},{"kind":"curse","n":1}]},{name:'换一剂苦药',desc:'失去5生命，获得1张随机稀有牌',effects:[{"kind":"loseHp","n":5},{"kind":"addCard","rarity":"稀有"}]}]},
  {id:'blankbell',name:'无字钟谱',text:'钟谱上每一道划痕都像一张脸。你数到最后，发现少了一页。',choices:[{name:'把空白页烧成火种',desc:'失去3生命，下一战获得2余烬',effects:[{"kind":"loseHp","n":3},{"kind":"ember","n":2}]},{name:'记下每一道划痕',desc:'升级2张牌，加入1张残忆诅咒',effects:[{"kind":"upgrade","n":2},{"kind":"curse","n":1}]}]},
  {id:'mapfold',name:'折叠的旧地图',text:'地图折痕指向一条不存在的路。展开时，纸背写着：「走过歇脚处，再回来。」',choices:[{name:'沿灰线寻路',desc:'支付25金铢，获得遗物「断路石」',cost:25,effects:[{"kind":"relic","id":"waystone"}]},{name:'照图修补行装',desc:'升级1张牌并回复8生命',effects:[{"kind":"upgrade","n":1},{"kind":"heal","n":8}]}]},
  {id:'emberarchive',name:'余烬藏书室',text:'书架上每本书都写着一场未发生的战斗。最深处那盏灯仍替你留着位置。',choices:[{name:'取走未燃的一页',desc:'获得随机遗物，下一战获得1余烬',effects:[{"kind":"relic"},{"kind":"ember","n":1}]},{name:'读完自己的结局',desc:'回复10生命并升级1张牌，付出一张记忆',effects:[{"kind":"heal","n":10},{"kind":"upgrade","n":1},{"kind":"curse","n":1}]}]},
  {id:'fuelcontract',name:'焚契旧牍',text:'墨迹沿着纸纤维爬回你的指尖。每一笔都记着一张被燃掉的牌，却没有写下归期。',choices:[{name:'以血赎回一页',desc:'失去5生命，获得「灰烬回信」并为下一战储存1余烬',effects:[{"kind":"loseHp","n":5},{"kind":"addCard","id":"ashletter"},{"kind":"ember","n":1}]},{name:'把旧名交给炉火',desc:'移除1张初始牌，升级1张技能牌',effects:[{"kind":"removeCard","rarity":"初始","random":true},{"kind":"upgrade","n":1,"type":"技能"}]}]},
  {id:'ashmarket',name:'灰市换灯',text:'摊上摆着一盏没有灯芯的旧灯。摊主说，火并未熄灭，只是记不得该照亮谁。',choices:[{name:'买下空灯',desc:'支付30金铢，获得遗物「照薪琉璃」',cost:30,effects:[{"kind":"relic","id":"emberglass"}]},{name:'卖掉未寄的信',desc:'获得35金铢，牌组添入1张残忆',effects:[{"kind":"gold","n":35},{"kind":"curse","n":1}]}]},
  {id:'cinderchoir',name:'余灰合唱',text:'灰烬深处传出许多人的名字。它们没有催你留下，只问你愿不愿意带走一段回声。',choices:[{name:'循声取回旧牌',desc:'失去6生命，获得并升级「归炉诀」',effects:[{"kind":"loseHp","n":6},{"kind":"addCard","id":"returnkiln","up":true}]},{name:'坐到最后一声',desc:'回复9生命，升级1张牌，并添入1张残忆',effects:[{"kind":"heal","n":9},{"kind":"upgrade","n":1},{"kind":"curse","n":1}]}]},
- {id:'blueashledger',name:'青灰账页',text:'账页背面沾着一层青色粉末。翻页时，它在你的掌纹里留下一个尚未结清的名字。',choices:[{name:'把毒写成路标',desc:'获得「灰毒留痕」，升级1张攻击牌',effects:[{"kind":"addCard","id":"ashvenom"},{"kind":"upgrade","n":1,"type":"攻击"}]},{name:'洗去账上的名字',desc:'失去4生命，回复12生命并移除1张残忆',effects:[{"kind":"loseHp","n":4},{"kind":"heal","n":12},{"kind":"removeCard","id":"debris","healIfMissing":3}]}]},
+ {id:'blueashledger',name:'青灰账页',text:'账页背面沾着一层青色粉末。翻页时，它在你的掌纹里留下一个尚未结清的名字。',choices:[{name:'把毒写成路标',desc:'获得「灰毒留痕」，升级1张攻击牌',effects:[{"kind":"addCard","id":"ashvenom"},{"kind":"upgrade","n":1,"type":"攻击"}]},{name:'洗去账上的名字',desc:'失去4生命，回复20生命并移除1张残忆',effects:[{"kind":"loseHp","n":4},{"kind":"heal","n":12},{"kind":"removeCard","id":"debris","healIfMissing":3}]}]},
  {id:'kilnreply',name:'炉门回帖',text:'炉门内侧钉着一张新纸，字迹与你多年以前相同：「留下的火，记得回来。」',choices:[{name:'取下铜扣',desc:'支付28金铢，获得遗物「回页铜扣」',cost:28,effects:[{"kind":"relic","id":"returnloop"}]},{name:'把回信写进牌组',desc:'失去4生命，获得「青烟续焰」与1点下战余烬',effects:[{"kind":"loseHp","n":4},{"kind":"addCard","id":"smokepulse"},{"kind":"ember","n":1}]}]}
  ];
 
+ // Reserved events use the normal three-button screen. They are never
+ // eligible at a random node and do not count as visits or consume RNG.
+ E.boonEvents=[
+  {id:'kilnVow',act:1,name:'渡口立约',text:'选一约，效力延续到终战。点「继续旅程」默认立铁誓。',choices:[
+   {id:'wildfire',arch:'ember',name:'焚忆 · 野火',gift:'每回合第二燃抽1张并得1能量',price:'每回收一张牌，自身加2灼烧'},
+   {id:'graft',arch:'poison',name:'幽毒 · 嫁毒',gift:'每回合首燃使全敌加1中毒',price:'每次烈燃后自身加3中毒'},
+   {id:'rampart',arch:'guard',name:'铁誓 · 归垒',gift:'每回合首次回收得8格挡并对全敌造成5伤害',price:'每战首回合少1能量'}
+  ]},
+  {id:'loomVow',act:2,name:'织母的最后一线',text:'再立一约，回复20生命，与所选的守门人决战。胜则出塔，败则灯灭。点「继续旅程」默认立铁誓。',choices:[
+   {id:'torch',arch:'ember',enemy:'thornqueen',variant:'mirror',name:'焚忆 · 飞烬',gift:'每次燃牌对全敌造成5伤害',price:'结束回合时余烬清零'},
+   {id:'distill',arch:'poison',enemy:'ashnotary',variant:'levy',name:'幽毒 · 酿魂',gift:'每次回燃使全敌加12中毒',price:'每次烈燃后自身加3灼烧'},
+   {id:'ironveil',arch:'guard',enemy:'executioner',variant:'briar',name:'铁誓 · 披甲',gift:'每回合首次燃技能得8格挡和2反伤',price:'每回合少1能量'}
+  ]}
+ ];
+ E.boons={};
+ for(const event of E.boonEvents){
+  event.requiresFlag='bossChoiceOnly';
+  for(const c of event.choices){
+   c.title=c.name.split(' · ')[1];
+   if(c.enemy)c.name+=' · 战'+E.enemies[c.enemy].name+'（'+E.eliteModifiers[c.variant].name+'）';
+   c.desc=c.gift+'。代价为'+c.price+'。';
+   c.effects=[]; // Handled atomically by chooseBoon, outside world effects.
+   E.boons[c.id]=c;
+   const key='boon-'+c.id;
+   E.statusNames[key]=c.title;E.statusIcons[key]='契';E.statusHelp[key]=c.desc;
+   E.cardKeywords[key]={name:c.name,one:c.desc,detail:event.act===1?'从第二幕开始生效，持续到守门人决战结束。':'仅在守门人决战生效，可与渡口立约叠加。'};
+  }
+  E.events.push(event);
+ }
 })(window.ES);

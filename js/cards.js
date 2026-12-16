@@ -46,6 +46,20 @@
   original(r);
   if(r.reward){const pool=E.cardPool(r);r.reward.cards=E.weightedCardSample(r,pool,Math.min(3,pool.length));}
  });
+ hookAssignment('applyStatus',original=>function(r,entity,key,n){
+  // Prevent the application itself, including its first-burn relic proc.
+  if(key==='burn'&&entity?.variant==='fireveil'&&entity.veil>0&&n>0){
+   E.log(r,'隔火 · 挡下'+n+'灼烧');
+   r.battle.fx.push({type:'status',target:entity.uid,n:'隔火'});
+   return 0;
+  }
+  return original(r,entity,key,n);
+ });
+ hookAssignment('applyEvent',original=>function(r,index){
+  if(!E.boonEvent(r))return original(r,index);
+  const choice=Number.isInteger(index)&&E.boonEvent(r).choices[index];
+  return !!choice&&E.chooseBoon(r,choice.id);
+ });
  hookAssignment('startBattle',original=>function(r,ids){
   const result=original(r,ids),b=r.battle;if(!b||b.turn!==1)return result;
   const innate=[...b.hand,...b.draw,...b.discard].filter(c=>E.cards[c.id]&&E.cards[c.id].innate);
@@ -53,6 +67,7 @@
   return result;
  });
  hookAssignment('endTurn',original=>function(r){
+  if(r.phase==='battle'&&r.boons?.includes('torch'))r.battle.ember=0;
   const b=r.battle;if(r.phase==='battle'&&b){const kept=b.hand.filter(c=>E.cards[c.id]&&E.cards[c.id].retainCard);if(kept.length){b.hand=b.hand.filter(c=>!(E.cards[c.id]&&E.cards[c.id].retainCard));b.draw.push(...kept.slice().reverse());}}
   return original(r);
  });
@@ -83,6 +98,145 @@
   }catch(error){ok('v5卡牌钩子自检无异常',false,String(error));}
   return {pass:checks.every(c=>c.pass),checks};
  };
+ // Runs both in the offline package (?autotest) and in the DOM-free harness.
+ E.depthSelftest=()=>{
+  const checks=[];
+  const test=(name,fn)=>{
+   try{checks.push({name,pass:!!fn()});}
+   catch(error){checks.push({name,pass:false,detail:String(error)});}
+  };
+  const fight=(variant,relics=[],boons=[],difficulty=0)=>{
+   const r=E.newRun('herbalist',9401,[],difficulty);
+   r.relics=relics;r.boons=boons;
+   r.current={type:'boss',variant};
+   E.startBattle(r,['kiln']);
+   r.battle.hand=[];
+   return r;
+  };
+  const use=(r,id,mode)=>{
+   const c=E.card(r,id),b=r.battle;
+   b.hand.push(c);
+   if(mode==='fuel')return E.burnCard(r,c.uid);
+   b.empower=mode||false;
+   return E.playCard(r,c.uid,b.enemies[0].uid);
+  };
+  const burn=(r,id='cut')=>use(r,id,'fuel');
+  const enemy=r=>r.battle.enemies[0];
+  test('荆衣 · 燃牌解除，次回合重披',()=>{
+   const r=fight('briar'),e=enemy(r);
+   if(e.status.thorns!==2||!burn(r)||e.status.thorns)return false;
+   E.endTurn(r);return e.status.thorns===2;
+  });
+  test('催漏 · 回收推迟暴怒',()=>{
+   const r=fight('hourglass'),e=enemy(r);
+   burn(r);E.recoverBurn(r,1);
+   return e.rageAt===5&&E.eliteModifierHint(r,e).includes('5');
+  });
+  test('纸税 · 第三张添残忆，燃技能免税',()=>{
+   const a=fight('levy'),b=fight('levy');
+   burn(b,'guard');
+   for(const r of [a,b])for(let i=0;i<4;i++)use(r,'spark');
+   return enemy(a).block===3&&enemy(b).block===0&&a.battle.discard.filter(c=>c.id==='debris').length===1;
+  });
+  test('隔火 · 先燃牌再施加灼烧',()=>{
+   const r=fight('fireveil'),e=enemy(r);
+   return !E.applyStatus(r,e,'burn',4)&&burn(r)&&E.applyStatus(r,e,'burn',4)===4;
+  });
+  test('精英与塔主词缀固定种子预告且不消耗路线随机数',()=>{
+   const a=E.newRun('warden',9402,[]),b=E.newRun('warden',9402,[]);
+   const rows=r=>r.map.flat().filter(n=>n.type==='elite'||n.type==='boss').map(n=>[n.id,n.type,n.variant]);
+   const shown=rows(a),same=JSON.stringify(shown)===JSON.stringify(rows(b));
+   const boss=a.map.flat().find(n=>n.type==='boss'),elite=a.map.flat().find(n=>n.type==='elite');
+   a.current=boss;const bossEnemy=E.makeEnemy(a,'kiln',0);a.current=elite;const eliteEnemy=E.makeEnemy(a,'bellkeeper',1);
+   return same&&a.rng===b.rng&&shown.length>0&&shown.every(n=>E.eliteModifiers[n[2]]&&(n[1]!=='boss'||E.eliteModifiers[n[2]].boss))&&bossEnemy.variant===boss.variant&&eliteEnemy.variant===elite.variant;
+  });
+  test('荆衣 · 进阶III加厚，进阶V须燃攻击拆除',()=>{
+   const a=fight('briar'),b=fight('briar',[],[],5),ea=enemy(a),eb=enemy(b);
+   if(ea.briar!==2||eb.briar!==3||!burn(b,'guard')||eb.briar!==3)return false;
+   return burn(b,'cut')&&eb.briar===0&&eb.status.thorns===0;
+  });
+  test('催漏 · 进阶III增力，进阶V缩短倒计时',()=>{
+   const a=fight('hourglass'),b=fight('hourglass',[],[],3),c=fight('hourglass',[],[],5),ea=enemy(a),eb=enemy(b),ec=enemy(c);
+   if(ea.rageAt!==4||eb.rageAt!==4||ec.rageAt!==3)return false;
+   a.battle.turn=4;b.battle.turn=4;c.battle.turn=3;
+   E.onVariantTurn(a);E.onVariantTurn(b);E.onVariantTurn(c);
+   return ea.status.strength===2&&eb.status.strength===3&&ec.status.strength===3&&ec.rageAt===5;
+  });
+  test('纸税 · 进阶III加盾，进阶V提前收税',()=>{
+   const a=fight('levy'),b=fight('levy',[],[],3),c=fight('levy',[],[],5);
+   for(let i=0;i<3;i++){use(a,'spark');use(b,'spark');}
+   use(c,'spark');use(c,'spark');
+   return enemy(a).block===3&&enemy(a).block>0&&enemy(b).block===6&&enemy(c).block===6&&c.battle.played===2&&c.battle.discard.some(card=>card.id==='debris');
+  });
+  test('隔火 · 进阶III延长封火，进阶V需要连燃两张',()=>{
+   const a=fight('fireveil'),b=fight('fireveil',[],[],3),c=fight('fireveil',[],[],5),ea=enemy(a),eb=enemy(b),ec=enemy(c);
+   if(ea.veil!==1||eb.veil!==1||ec.veil!==2)return false;
+   if(!burn(c)||ec.veil!==1||E.applyStatus(c,ec,'burn',4)!==0)return false;
+   return burn(c)&&ec.veil===0&&E.applyStatus(c,ec,'burn',4)===4;
+  });
+  test('还魂笔 · 第二燃自动回收并返能量',()=>{
+   const r=fight(null,['phoenixquill']);
+   burn(r);burn(r,'guard');
+   return r.stats.recovered===1&&r.battle.energy===4&&r.battle.discard[0].id==='guard';
+  });
+  test('百毒瓮 · 已中毒目标加五层，每回合一次',()=>{
+   const r=fight(null,['venompress']);enemy(r).status.poison=1;
+   burn(r,'needle');burn(r,'needle');return enemy(r).status.poison===6;
+  });
+  test('铸誓机 · 格挡一半转伤',()=>{
+   const r=fight(null,['ironloom']),e=enemy(r);r.battle.block=5;
+   burn(r,'guard');return e.hp===e.maxHp-5&&r.battle.block===11;
+  });
+  test('添薪 · 燃后烈燃仅抽一次',()=>{
+   const r=fight(null,['emberpin','emberloom']);r.battle.ember=6;
+   burn(r);use(r,'spark','flare');use(r,'spark','flare');return r.battle.hand.length===1;
+  });
+  test('养孢 · 首次回收幽毒牌',()=>{
+   const r=fight(null,['venombead','sporecharm']);enemy(r).status.poison=1;
+   burn(r,'needle');E.recoverBurn(r,1);return enemy(r).status.poison===3;
+  });
+  test('叠甲 · 第二燃格挡',()=>{
+   const r=fight(null,['thornring','wardknot']);burn(r);burn(r);return r.battle.block===5;
+  });
+  test('毒烟 · 第二燃点燃中毒目标',()=>{
+   const r=fight(null,['emberpin','jadejar']);enemy(r).status.poison=2;
+   burn(r);burn(r);return enemy(r).status.burn===1;
+  });
+  test('热铸 · 每回合仅首次回收得格挡',()=>{
+   const r=fight(null,['emberpin','wardknot']);
+   burn(r);burn(r);E.recoverBurn(r,1);E.recoverBurn(r,1);return r.battle.block===3;
+  });
+  test('药盾 · 首燃技能且有毒敌可消灼烧',()=>{
+   const r=fight(null,['jadejar','wardknot']);enemy(r).status.poison=1;r.battle.status.burn=2;
+   burn(r,'guard');burn(r,'guard');return r.battle.status.burn===1;
+  });
+  test('野火 · 连燃抽牌返能量，回收叠灼烧',()=>{
+   const r=fight(null,[],['wildfire']);burn(r);burn(r);E.recoverBurn(r,2);
+   return r.battle.hand.length===1&&r.battle.energy===4&&r.battle.status.burn===4;
+  });
+  test('嫁毒 · 首燃施毒，烈燃反噬',()=>{
+   const r=fight(null,[],['graft']);burn(r);burn(r);use(r,'spark','flare');
+   return enemy(r).status.poison===1&&r.battle.status.poison===3;
+  });
+  test('归垒 · 首回合扣能量，首次回收攻守兼备',()=>{
+   const r=fight(null,[],['rampart']),e=enemy(r);burn(r);E.recoverBurn(r,1);
+   return r.battle.energy===2&&r.battle.block===8&&e.hp===e.maxHp-5;
+  });
+  test('飞烬 · 燃牌伤敌，余烬不跨回合',()=>{
+   const r=fight(null,[],['torch']),e=enemy(r);burn(r);E.endTurn(r);
+   return e.hp===e.maxHp-5&&r.battle.ember===0;
+  });
+  test('酿魂 · 回燃施毒，烈燃灼身',()=>{
+   const r=fight(null,[],['distill']);r.battle.ember=5;burn(r);
+   use(r,'spark','rekindle');use(r,'spark','flare');
+   return enemy(r).status.poison===12&&r.battle.status.burn===3;
+  });
+  test('披甲 · 降能量，首燃技能提供格挡和反伤',()=>{
+   const r=fight(null,[],['ironveil']);burn(r,'guard');burn(r,'guard');
+   return r.battle.energy===2&&r.battle.block===8&&r.battle.status.thorns===2;
+  });
+  return {pass:checks.every(c=>c.pass),checks};
+ };
  hookAssignment('selftest',original=>function(){
   const result=original(),extra=E.cardEngineSelftest();if(result&&Array.isArray(result.checks)){
    // The inherited checker predates v7. Validate against the combat engine's
@@ -92,7 +246,7 @@
     const actual=[...new Set(Object.values(E.cards).flatMap(c=>c.effects.map(e=>e.kind)))];
     coverage.detail=actual.filter(kind=>!E.combatEffectKinds.includes(kind));coverage.pass=coverage.detail.length===0;
    }
-   result.checks.push(...extra.checks);result.pass=result.checks.every(c=>c.pass);return result;
+   result.checks.push(...extra.checks,...E.depthSelftest().checks);result.pass=result.checks.every(c=>c.pass);return result;
   }return {pass:extra.pass,checks:extra.checks};
  });
 })(window.ES);

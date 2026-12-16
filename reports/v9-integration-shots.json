@@ -1,0 +1,79 @@
+{
+  "created": "2026-12-16T17:15:17.313Z",
+  "browser": "160.0.8195.19",
+  "shots": [
+    {
+      "edition": "v8",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "file": "shots/v9-integration/v8-landscape-844x390.png",
+      "bytes": 398101,
+      "sha256": "96141bd60399d99ad989bf9ad0fe483d75464e79cff4aa7cc91d8217b486088c"
+    },
+    {
+      "edition": "v8",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "file": "shots/v9-integration/v8-landscape-667x375.png",
+      "bytes": 322465,
+      "sha256": "5a342dc592c877e888516ebb142533b775f55df1904650bfe6c536f3906bb8ff"
+    },
+    {
+      "edition": "v8",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "file": "shots/v9-integration/v8-portrait-390x844.png",
+      "bytes": 161717,
+      "sha256": "757b3be94930c8a704da20c66aefc4c3761225aa9d2919502814431194c50aec"
+    },
+    {
+      "edition": "v9",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "file": "shots/v9-integration/v9-landscape-844x390.png",
+      "bytes": 319309,
+      "sha256": "1da0be0d442bbbaee1b276f0507a75f458ec3006ab49a0136a5731d641aa6590"
+    },
+    {
+      "edition": "v9",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "file": "shots/v9-integration/v9-landscape-667x375.png",
+      "bytes": 269950,
+      "sha256": "d23d761313bef6d2dc85fe5b3c9f8d06f233acb54f3cb9f0cce5f7eafd1f04b6"
+    },
+    {
+      "edition": "v9",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "file": "shots/v9-integration/v9-desktop-1440x900.png",
+      "bytes": 747824,
+      "sha256": "382fbbc8ee670c94db822559c6b8198eff536ffcd0ffa6b1fe8fc66282d5a7fb"
+    },
+    {
+      "edition": "v9",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "file": "shots/v9-integration/v9-portrait-390x844.png",
+      "bytes": 161717,
+      "sha256": "757b3be94930c8a704da20c66aefc4c3761225aa9d2919502814431194c50aec"
+    }
+  ],
+  "errors": [],
+  "external": [],
+  "failed": []
+}

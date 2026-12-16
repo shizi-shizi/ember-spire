@@ -4,15 +4,23 @@
  const stored=E.store.get('settings',{}),saved=stored&&typeof stored==='object'?stored:{};
  let muted=!!saved.muted,volume=clamp(Number.isFinite(Number(saved.volume))?Number(saved.volume):.78,0,1);
  let requestedScene='menu',started=false,starting=null,ctx=null,master=null,musicBus=null,sfxBus=null;
- let activeTrack=null,unlockNotified=false,duckTimer=0,duckLevel=1;
+ let sceneQueued=false,activeTrack=null,unlockNotified=false,duckTimer=0,duckLevel=1;
  const unlockListeners=[];
  const sourcesByContext=new WeakMap();
+ // One 120 BPM transport. Shared voices keep their phase across all seven mixes.
+ const BAR=2,FADE=.88,MUSIC_GAIN=1.52,SFX_GAIN=2.8;
+ const stems=['hearth','flute','lute','drums','strings','horn','pulse','chimes'];
  const scenes={
-  menu:{bpm:88,roots:[50,46,41,48],quality:['m','M','M','M'],melody:[0,3,7,10,7,3,null,5],bass:[0,7,12,7],voice:'triangle',pad:680,drum:.62,lead:.72},
-  combat:{bpm:116,roots:[50,48,46,45],quality:['m','M','M','M'],melody:[0,7,10,7,3,5,7,10],bass:[0,0,7,10],voice:'sawtooth',pad:1350,drum:1,lead:.82},
-  elite:{bpm:122,roots:[53,49,44,48],quality:['m','M','M','M'],melody:[0,3,7,10,12,10,7,3],bass:[0,7,0,10],voice:'triangle',pad:980,drum:1.08,lead:.83},
-  boss:{bpm:132,roots:[48,44,41,43],quality:['m','M','m','M'],melody:[0,7,12,10,7,3,5,10],bass:[0,0,7,10],voice:'sawtooth',pad:1180,drum:1.2,lead:.9}
+  menu:   [1,   1,   .12, 0,   0,   0,   0,  .12],
+  map:    [.98, .46, 1,   .12, 0,   0,   0,  .22],
+  battle: [.91, .18, .58, .92, .62, 0,   0,  0],
+  elite:  [.84, .36, .25, 1,   1,   .34, 0,  0],
+  boss:   [.8,  0,   0,   1,   .76, 1,   0,  .12],
+  lowHP:  [.93, .28, 0,   .18, .42, .16, 1,  0],
+  victory:[.95, .48, .36, 0,   0,   .18, 0,  1]
  };
+ const normalizeScene=name=>name==='low-HP'||name==='low-hp'?'lowHP':
+  Object.prototype.hasOwnProperty.call(scenes,name)?name:'battle'; // includes the v8 "combat" spelling
  const semitone=m=>440*Math.pow(2,(m-69)/12);
  function clamp(n,a,b){return Math.max(a,Math.min(b,n));}
  function safeTime(c,t,end){return Number.isFinite(t)&&t>=0&&(!Number.isFinite(end)||t<end);}
@@ -56,72 +64,101 @@
   src.connect(filter);filter.connect(env);env.connect(out);rememberSource(c,src,track);src.start(at);src.stop(at+duration+.015);return src;
  }
  function outputChain(c,level){
-  const gain=c.createGain(),comp=c.createDynamicsCompressor();
-  gain.gain.value=level;comp.threshold.value=-8;comp.knee.value=5;comp.ratio.value=7;comp.attack.value=.004;comp.release.value=.19;
-  gain.connect(comp);comp.connect(c.destination);return gain;
+  const gain=c.createGain(),hp=c.createBiquadFilter(),comp=c.createDynamicsCompressor(),ceiling=c.createWaveShaper();
+  gain.gain.value=level;
+  hp.type='highpass';hp.frequency.value=100;hp.Q.value=-3; // Q in dB for Web Audio highpass
+  comp.threshold.value=-9;comp.knee.value=5;comp.ratio.value=7;comp.attack.value=.003;comp.release.value=.16;
+  // Unity through +/-0.6, soft knee above it, including simultaneous full-volume cues.
+  ceiling.curve=Float32Array.from({length:2049},(_,i)=>{
+   const x=i/1024-1,a=Math.abs(x);
+   return a<=.6?x:Math.sign(x)*(.6+.34*Math.tanh((a-.6)/.34));
+  });
+  gain.connect(hp);hp.connect(comp);comp.connect(ceiling);ceiling.connect(c.destination);return gain;
  }
- function chordNotes(root,quality){return [root+12,root+12+(quality==='m'?3:4),root+19,root+24];}
- function scheduleBar(c,out,score,bar,at,track,end){
-  const barSeconds=240/score.bpm,half=barSeconds/8,beat=barSeconds/4,ix=bar%4,root=score.roots[ix],quality=score.quality[ix];
-  const chord=chordNotes(root,quality);
-  chord.forEach((m,i)=>voice(c,out,at+(i===3?.018:0),barSeconds*.95,{freq:semitone(m),type:i===0?'triangle':'sine',gain:i===0?.047:.032,attack:.22,decay:.24,sustain:.58,release:.28,filter:true,cutoff:score.pad,cutoffEnd:score.pad*.72},track,end));
-  const bassSteps=score.bass;
-  for(let b=0;b<4;b++){
-   const when=at+b*beat,semi=root-12+bassSteps[b];
-   voice(c,out,when,beat*.69,{freq:semitone(semi),type:'sine',gain:.105,attack:.012,decay:.14,sustain:.62,release:.1},track,end);
-   voice(c,out,when,beat*.52,{freq:semitone(semi+12),type:'triangle',gain:.037,attack:.008,decay:.1,sustain:.4,release:.07,filter:true,cutoff:350},track,end);
+ function buses(c,level){
+  const out=outputChain(c,level),music=c.createGain(),fx=c.createGain();
+  music.gain.value=MUSIC_GAIN;fx.gain.value=SFX_GAIN;music.connect(out);fx.connect(out);
+  return {out,music,fx};
+ }
+ function scheduleBar(c,track,bar,at,end){
+  // D minor, two four-bar phrases. The response ends on A major.
+  const i=bar%8,root=[50,46,53,48,50,46,55,45][i],third=[3,4,4,4,3,4,3,4][i];
+  const chord=[0,third,7,12,12+third,19],t=step=>at+step*.25;
+  const note=(stem,step,interval,length,gain,params={})=>voice(c,track.nodes[stem],t(step),length,
+   {freq:semitone(root+interval),gain,...params},track,end);
+  const breath=(stem,step,duration,gain,hz)=>noise(c,track.nodes[stem],t(step),duration,gain,'bandpass',hz,track,end);
+  // Sustained open fifth, bass and a moving inner third carry energy through a fade.
+  [0,7,12+third,24].forEach((p,j)=>note('hearth',0,p,1.99,[.086,.047,.051,.028][j],
+   {type:j===2?'triangle':'sine',attack:.084,decay:.22,sustain:.86,release:.26,detune:j*1.8}));
+  const phrase=[[5,4,3],[4,3,2],[3,2,4],[4,3,2],[5,4,5],[4,5,3],[3,4,2],[4,2,3]][i];
+  [0,3,5].forEach((step,j)=>note('flute',step,chord[phrase[j]]+12,j===1?.39:.61,.077,
+   {attack:.064,decay:.16,sustain:.62,release:.25,filter:true,cutoff:1950,cutoffEnd:1120,detune:-5}));
+  [3,4,5,4,2,3,4,5].forEach((degree,j)=>note('lute',j,chord[degree]+12,.18,j%4?.069:.097,
+   {attack:.005,decay:.13,sustain:.19,release:.24,filter:true,cutoff:3500,cutoffEnd:1100}));
+  for(const step of [0,4]){
+   note('drums',step,0,.16,.17,{type:'sine',freq:206,endFreq:103,attack:.004,decay:.118,sustain:.07,release:.074});
+   breath('drums',step+2,.15,.085,1750);
+   breath('drums',step+1,.06,.03,5800);breath('drums',step+3,.07,.048,4700);
+   // A short answering heartbeat 175 ms behind each primary beat.
+   for(const j of [0,1])note('pulse',step+j*.7,0,.15,j?.115:.18,
+    {type:'sine',freq:j?179:218,endFreq:116,attack:.012,decay:.103,sustain:.14,release:.085});
   }
-  const intensity=score.drum;
-  if(score.bpm<100){
-   noise(c,out,at+beat*1.5,.12,.018*intensity,'highpass',4400,track,end);
-   noise(c,out,at+beat*3.5,.12,.024*intensity,'highpass',3700,track,end);
-   voice(c,out,at+beat*2,.065,{freq:semitone(root+31),endFreq:semitone(root+17),type:'sine',gain:.04,attack:.004,decay:.08,sustain:.12,release:.04},track,end);
-  }else{
-   for(const b of [0,2]){
-    const when=at+b*beat;
-    voice(c,out,when,.15,{freq:132,endFreq:48,type:'sine',gain:.22*intensity,attack:.003,decay:.12,sustain:.05,release:.09},track,end);
-    noise(c,out,when,.028,.045*intensity,'lowpass',720,track,end);
-   }
-   for(const b of [1,3]){
-    const when=at+b*beat;
-    noise(c,out,when,.17,.072*intensity,'bandpass',1750,track,end);
-    voice(c,out,when,.09,{freq:b===1?196:164,type:'triangle',gain:.055*intensity,attack:.003,decay:.08,sustain:.1,release:.05},track,end);
-   }
-   for(const eighth of [1,3,5,7])noise(c,out,at+eighth*half,.045,(eighth===7?.034:.022)*intensity,'highpass',eighth===7?8200:6800,track,end);
-   if(score.bpm>120){voice(c,out,at+half*3,.07,{freq:semitone(root+24),endFreq:semitone(root+18),type:'sine',gain:.035,attack:.003,decay:.06,sustain:.15,release:.035},track,end);}
-  }
-  score.melody.forEach((step,i)=>{
-   if(step===null)return;
-   const when=at+i*half,rootTone=root+24+step+(bar===2&&i===4?12:0),length=(i%4===3?.36:.68)*half;
-   voice(c,out,when,length,{freq:semitone(rootTone),type:score.voice,gain:score.lead*.105,attack:.014,decay:.1,sustain:.34,release:.15,filter:true,cutoff:score.pad*2.7,cutoffEnd:score.pad*1.5,detune:i%2?3:-3},track,end);
-   if(i===0||i===4)voice(c,out,when,length*.72,{freq:semitone(rootTone+12),type:'sine',gain:score.lead*.027,attack:.012,decay:.1,sustain:.22,release:.12},track,end);
+  [0,2,3,5,6,7].forEach((step,j)=>note('strings',step,[7,12,12+third,7,19,12][j],.17,j%3?.065:.094,
+   {type:'sawtooth',attack:.018,decay:.1,sustain:.38,release:.08,filter:true,cutoff:1680,cutoffEnd:530,detune:-6}));
+  [0,3,4].forEach((step,j)=>note('horn',step,[12,19,12+third][j],j===1?.22:.69,.088,
+   {type:'sawtooth',attack:.07,decay:.12,sustain:.64,release:.18,filter:true,cutoff:780,cutoffEnd:1480,detune:7}));
+  [0,1,2,4,6].forEach((step,j)=>{
+   const p=[12,12+third,19,24,31][j];
+   note('chimes',step,p+12,.34,.076,{type:'sine',attack:.008,decay:.22,sustain:.29,release:.53});
+   note('chimes',step,p+24,.16,.029,{type:'sine',attack:.006,decay:.095,sustain:.13,release:.22,detune:7});
   });
  }
- function normalizeScene(name){return scenes[name]?name:name==='menu'||name==='map'?'menu':'combat';}
- function makeTrack(name,fade){
-  const c=ctx,score=scenes[name],node=c.createGain(),now=c.currentTime,track={name,node,sources:new Set(),timer:0,disposed:false};
-  node.gain.setValueAtTime(.0001,now);node.connect(musicBus);node.gain.linearRampToValueAtTime(1,now+fade);
-  const loop=()=>{
-   if(track.disposed||!ctx||ctx.state==='closed')return;
-   const start=Math.max(ctx.currentTime+.035,track.nextStart||ctx.currentTime+.035);
-   for(let bar=0;bar<4;bar++)scheduleBar(ctx,node,score,bar,start+bar*(240/score.bpm),track);
-   const cycle=960/score.bpm;track.nextStart=start+cycle;
-   track.timer=setTimeout(loop,Math.max(300,(cycle-.28)*1000));
-  };
-  loop();return track;
+ function score(c,out,name,fade=0){
+  const nodes={},now=c.currentTime;
+  stems.forEach((stem,i)=>{
+   const node=nodes[stem]=c.createGain();node.connect(out);
+   node.gain.setValueAtTime(fade?0:scenes[name][i],now);
+   if(fade)node.gain.linearRampToValueAtTime(scenes[name][i],now+fade);
+  });
+  return {nodes,name,from:fade?stems.map(()=>0):scenes[name],start:now,until:now+fade,sources:new Set()};
  }
- function disposeTrack(track,at){
-  if(!track||track.disposed)return;track.disposed=true;if(track.timer)clearTimeout(track.timer);
-  const stopAt=Math.max(ctx.currentTime+.02,at||ctx.currentTime+.02);
-  track.sources.forEach(s=>{try{s.stop(stopAt);}catch(e){}});
-  setTimeout(()=>{try{track.node.disconnect();}catch(e){}},Math.max(0,(stopAt-ctx.currentTime)*1000)+60);
+ function crossfade(track,name,at){
+  if(track.name===name)return;
+  const ratio=track.until<=at?1:clamp((at-track.start)/(track.until-track.start),0,1);
+  // Reconstruct the interrupted ramp, including in OfflineAudioContext where
+  // AudioParam.value is still at t=0 when future transitions are scheduled.
+  const from=stems.map((stem,i)=>{
+   const gain=track.nodes[stem].gain,val=track.from[i]+ratio*(scenes[track.name][i]-track.from[i]);
+   gain.cancelScheduledValues(at);
+   if(ratio<1)gain.linearRampToValueAtTime(val,at);else gain.setValueAtTime(val,at);
+   gain.linearRampToValueAtTime(scenes[name][i],at+FADE);
+   return val;
+  });
+  Object.assign(track,{name,from,start:at,until:at+FADE});
  }
  function transitionScene(name,fade){
   requestedScene=normalizeScene(name);if(!started||!ctx||muted)return;
-  if(activeTrack&&activeTrack.name===requestedScene&&!activeTrack.disposed)return;
-  const now=ctx.currentTime,seconds=fade||1.15,old=activeTrack;
-  if(old){old.node.gain.cancelScheduledValues(now);old.node.gain.setValueAtTime(old.node.gain.value,now);old.node.gain.linearRampToValueAtTime(.0001,now+seconds);disposeTrack(old,now+seconds+.035);}
-  activeTrack=makeTrack(requestedScene,seconds);
+  if(activeTrack){crossfade(activeTrack,requestedScene,ctx.currentTime);return;}
+  const track=activeTrack=score(ctx,musicBus,requestedScene,fade||FADE);
+  let next=ctx.currentTime+.035,bar=0;
+  function pump(){
+   if(track!==activeTrack||ctx.state==='closed')return;
+   if(ctx.state==='running'&&next<ctx.currentTime+.45){
+    next=Math.max(next,ctx.currentTime+.01);
+    scheduleBar(ctx,track,bar++,next);next+=BAR;
+   }
+   track.timer=setTimeout(pump,220);
+  }
+  pump();
+ }
+ function stopMusic(){
+  if(activeTrack)clearTimeout(activeTrack.timer);
+  activeTrack=null;
+  // Cancel delayed notes too. A rapid unmute must not reveal an old cue.
+  const stop=ctx.currentTime+.032;
+  for(const source of sourcesByContext.get(ctx)||[])try{source.stop(stop);}catch(e){}
+  clearTimeout(duckTimer);duckTimer=0;duckLevel=1;
+  musicBus.gain.cancelScheduledValues(ctx.currentTime);musicBus.gain.value=MUSIC_GAIN;
  }
  function persist(){
   const current=E.store.get('settings',{}),all=current&&typeof current==='object'?current:{};
@@ -139,27 +176,37 @@
   if(E.UI&&typeof E.UI.toast==='function')E.UI.toast(ok?(muted?'声音已就绪 · 当前静音':'声音已开启'):'此设备暂不支持音频');
  }
  function ensureBuses(){
-  master=outputChain(ctx,volume);musicBus=ctx.createGain();musicBus.gain.value=1.28;musicBus.connect(master);
-  sfxBus=ctx.createGain();sfxBus.gain.value=2.8;sfxBus.connect(master);
+  ({out:master,music:musicBus,fx:sfxBus}=buses(ctx,muted?0:volume));
  }
  function duckMusic(level,duration){
   if(!started||!ctx||!musicBus||muted)return false;
-  const target=clamp(Number(level)||.48,.28,1),life=clamp(Number(duration)||480,120,1800),now=ctx.currentTime;
+  const target=clamp(Number(level)||.48,.78,1),life=clamp(Number(duration)||480,120,1800),now=ctx.currentTime;
   duckLevel=duckTimer?Math.min(duckLevel,target):target;
   musicBus.gain.cancelScheduledValues(now);musicBus.gain.setValueAtTime(musicBus.gain.value,now);
-  musicBus.gain.setTargetAtTime(1.28*duckLevel,now,.024);clearTimeout(duckTimer);
+  musicBus.gain.setTargetAtTime(MUSIC_GAIN*duckLevel,now,.024);clearTimeout(duckTimer);
   duckTimer=setTimeout(()=>{
    if(!ctx||!musicBus||ctx.state==='closed')return;
    const t=ctx.currentTime;musicBus.gain.cancelScheduledValues(t);musicBus.gain.setValueAtTime(musicBus.gain.value,t);
-   musicBus.gain.setTargetAtTime(1.28,t,.2);duckLevel=1;duckTimer=0;
+   musicBus.gain.setTargetAtTime(MUSIC_GAIN,t,.2);duckLevel=1;duckTimer=0;
   },life);
   return true;
  }
 
- const sfxAlias={card:'cardPlay',draw:'cardDraw',click:'uiClick',ui:'uiClick',fire:'fire',burn:'burn',ultimate:'ultimate',turn:'turn',upgrade:'upgrade'};
+ const sfxAlias={card:'cardPlay',draw:'cardDraw',click:'uiClick',ui:'uiClick','shield-break':'shieldBreak',blockBreak:'shieldBreak'};
+ const cents=[0,49,-34,21,-57,36,-17];
+ const varied=new Set(['hit','block','slash','shieldBreak','death','burn','fire','poison','cardPlay','cardDraw','uiClick']);
+ const variations=new WeakMap(),lastCue=new Map();
  function scheduleSfx(c,out,kind,at,track,end,options){
-  kind=sfxAlias[kind]||kind;
-  options=options||{};const pitch=clamp(Number(options.pitch??1),.75,1.6),level=clamp(Number(options.gain??1),0,1.15);
+  kind=sfxAlias[kind]||kind;options=options||{};
+  const level=clamp(Number(options.gain??1),0,1.15);
+  if(!level)return false;
+  let pitch=Number(options.pitch)||1;
+  if(varied.has(kind)){
+   if(!variations.has(c))variations.set(c,new Map());
+   const count=variations.get(c),i=count.get(kind)||0;
+   pitch*=Math.pow(2,cents[i]/1200);count.set(kind,(i+1)%cents.length);
+  }
+  pitch=clamp(pitch,.75,1.6);
   const ping=(freq,offset,dur,gain,type,extras)=>{const opts=Object.assign({freq:freq*pitch,type:type||'sine',gain:gain*level,attack:.006,decay:.05,sustain:.18,release:.07},extras||{});if(extras&&extras.endFreq)opts.endFreq=extras.endFreq*pitch;return voice(c,out,at+offset,dur,opts,track,end);};
   const noiseAt=(offset,dur,peak,filterType,cutoff)=>noise(c,out,at+offset,dur,peak*level,filterType,Math.min(c.sampleRate*.45,cutoff*pitch),track,end);
   switch(kind){
@@ -171,22 +218,37 @@
     noiseAt(0,.22,.15,'bandpass',3600);
     ping(1280,0,.2,.105,'sawtooth',{endFreq:260,attack:.004,decay:.12,sustain:.08,release:.08,filter:true,cutoff:5100,cutoffEnd:500});break;
    case 'hit':
-    noiseAt(0,.12,.15,'lowpass',430);
-    ping(148,0,.16,.22,'sine',{endFreq:55,attack:.003,decay:.1,sustain:.035,release:.07});break;
+    // Short crack, descending body and a quieter octave for small speakers.
+    noiseAt(0,.054,.133,'bandpass',2180);
+    ping(245,0,.118,.177,'sine',{endFreq:123,attack:.003,decay:.085,sustain:.055,release:.065});
+    ping(496,.004,.079,.062,'triangle',{endFreq:224,attack:.003,decay:.046,sustain:.05});break;
    case 'block':
-    ping(510,0,.2,.095,'triangle',{release:.18});ping(765,.028,.28,.072,'sine',{release:.23});ping(1020,.055,.34,.043,'sine',{release:.28});break;
+    noiseAt(0,.054,.084,'bandpass',3400);
+    ping(510,0,.17,.113,'triangle',{attack:.003,release:.13});
+    ping(765,.013,.21,.075,'sine',{release:.18});ping(1020,.032,.26,.042,'sine',{release:.19});break;
+   case 'shieldBreak':
+    noiseAt(0,.188,.162,'bandpass',3750);
+    ping(515,0,.087,.1,'triangle',{endFreq:288,attack:.003});
+    [1810,2495,1367,2920,956].forEach((f,i)=>ping(f,[0,.024,.057,.109,.181][i],.144,.074-i*.008,'sine',
+     {endFreq:f*.9,attack:.003,decay:.067,sustain:.13,release:.134}));break;
+   case 'death':
+    noiseAt(.036,.5,.092,'bandpass',810);
+    [392,293.66,196].forEach((f,i)=>ping(f,i*.102,.42,.101-i*.012,'triangle',
+     {endFreq:f*.64,attack:.023,decay:.22,sustain:.3,release:.32,filter:true,cutoff:1440,cutoffEnd:370}));break;
    case 'burn':
-    noiseAt(0,.34,.15,'lowpass',1150);noiseAt(.035,.24,.07,'highpass',3200);
-    ping(210,0,.31,.12,'sawtooth',{endFreq:74,attack:.015,decay:.17,sustain:.14,release:.12,filter:true,cutoff:1800,cutoffEnd:280});break;
+    noiseAt(0,.34,.15,'bandpass',1150);noiseAt(.035,.24,.054,'highpass',3200);
+    [.084,.16,.218].forEach((t,i)=>noiseAt(t,.054,.085-i*.014,'bandpass',2850+i*590));
+    ping(326,0,.31,.12,'sawtooth',{endFreq:139,attack:.015,decay:.17,sustain:.14,release:.12,filter:true,cutoff:1800,cutoffEnd:380});break;
    case 'poison':
-    [0,.095,.2].forEach((t,i)=>ping(360+i*105,t,.14,.075,'sine',{endFreq:210+i*55,attack:.008,decay:.07,sustain:.24,release:.07,filter:true,cutoff:960,cutoffEnd:420}));break;
+    [0,.092,.211].forEach((t,i)=>ping(380+i*111,t,.115,.083-i*.007,'sine',{endFreq:225+i*53,attack:.008,decay:.067,sustain:.24,release:.079}));
+    ping(790,.128,.061,.04,'sine',{endFreq:1210,attack:.011,decay:.032});break;
    case 'fire':
     noiseAt(0,.28,.105,'bandpass',2400);ping(320,0,.24,.115,'triangle',{endFreq:720,attack:.018,decay:.08,sustain:.25,release:.09});
     ping(1180,.05,.16,.035,'sine',{endFreq:690,attack:.006,decay:.08,sustain:.12,release:.06});break;
    case 'heal':
     [523.25,659.25,783.99,1046.5].forEach((f,i)=>ping(f,i*.085,.23,.09-i*.008,'sine',{release:.21}));break;
    case 'uiClick':
-    noiseAt(0,.022,.085,'highpass',2600);ping(1180,0,.04,.06,'triangle',{attack:.002,decay:.025,sustain:.08,release:.025});break;
+    noiseAt(0,.022,.085,'highpass',2600);ping(1180,0,.04,.069,'triangle',{attack:.002,decay:.025,sustain:.08,release:.025});break;
    case 'reward':
     [523.25,659.25,783.99,1046.5,1318.5].forEach((f,i)=>ping(f,i*.095,.34,.095-i*.009,'sine',{release:.3}));break;
    case 'victory':
@@ -194,18 +256,19 @@
    case 'defeat':
     [[392,0],[311.13,.24],[233.08,.51],[155.56,.82]].forEach(([f,t],i)=>ping(f,t,.5,.12-i*.014,'triangle',{endFreq:f*.985,attack:.035,decay:.18,sustain:.4,release:.35,filter:true,cutoff:1250,cutoffEnd:460}));break;
    case 'ultimate':
-    noiseAt(0,.42,.13,'lowpass',900);ping(92,0,.58,.2,'sine',{endFreq:46,attack:.008,decay:.2,sustain:.16,release:.24});
+    noiseAt(0,.42,.13,'lowpass',900);ping(185,0,.58,.162,'sine',{endFreq:110,attack:.008,decay:.2,sustain:.16,release:.24});
     [392,587.33,783.99,1174.66].forEach((f,i)=>ping(f,.12+i*.08,.38,.082,'sawtooth',{attack:.012,decay:.11,sustain:.22,release:.2,filter:true,cutoff:2400,cutoffEnd:1200}));break;
    case 'turn':
     ping(294,0,.12,.08,'sine');ping(392,.11,.16,.07,'triangle');break;
    case 'upgrade':
     [440,554.37,659.25,880].forEach((f,i)=>ping(f,i*.075,.22,.085,'sine',{release:.19}));break;
-   default:return;
+   default:return false;
   }
+  return true;
  }
  function setMuted(value){
-  muted=!!value;persist();
-  if(master){const now=ctx.currentTime;master.gain.cancelScheduledValues(now);master.gain.setTargetAtTime(muted?0:volume,now,.025);}
+  muted=!!value;persist();lastCue.clear();
+  if(master){const now=ctx.currentTime;master.gain.cancelScheduledValues(now);master.gain.setTargetAtTime(muted?0:volume,now,muted?.005:.025);if(muted)stopMusic();}
   if(started&&!muted&&!activeTrack)transitionScene(requestedScene,1.05);
   emitChange();return muted;
  }
@@ -214,6 +277,8 @@
   volume=clamp(n,0,1);persist();if(master&&!muted)master.gain.setTargetAtTime(volume,ctx.currentTime,.035);emitChange();return volume;
  }
  const audio={
+  get currentScene(){return requestedScene;},
+  get layers(){return activeTrack?Object.fromEntries(stems.map(k=>[k,activeTrack.nodes[k].gain.value])):{};},
   get started(){return started;},
   get muted(){return muted;},set muted(v){setMuted(v);},
   get volume(){return volume;},set volume(v){setVolume(v);},
@@ -232,23 +297,45 @@
    }).catch(()=>{this.backend='silent';starting=null;notifyUnlock(false);return false;});
    return starting;
   },
-  scene(name){requestedScene=normalizeScene(name);try{if(started&&!muted)transitionScene(requestedScene);}catch(e){}return requestedScene;},
-  sfx(kind,options){if(!started||muted||!sfxBus||!kind)return false;try{scheduleSfx(ctx,sfxBus,String(kind),ctx.currentTime+.008,null,undefined,options);}catch(e){return false;}return true;},
+  scene(name){
+   requestedScene=normalizeScene(name);
+   // UI sets a coarse scene before rendering. afterRender refines it in this task.
+   if(started&&!muted&&!sceneQueued){
+    sceneQueued=true;
+    Promise.resolve().then(()=>{sceneQueued=false;try{transitionScene(requestedScene);}catch(e){}});
+   }
+   return requestedScene;
+  },
+  sfx(kind,options){
+   if(!started||muted||!volume||!sfxBus||!kind)return false;
+   try{
+    const key=sfxAlias[kind]||String(kind),now=ctx.currentTime;
+    // Merge same-frame area hits and the UI + FX ultimate pair. Keep real volleys.
+    const gap=key==='ultimate'?.18:key==='uiClick'?.046:.032;
+    if(now-(lastCue.get(key)??-1)<gap)return false;
+    if(!scheduleSfx(ctx,sfxBus,key,now+.005,null,undefined,options))return false;
+    lastCue.set(key,now);return true;
+   }catch(e){return false;}
+  },
   duck(level,duration){try{return duckMusic(level,duration);}catch(e){return false;}},
   toggle(){return setMuted(!muted);},
   setVolume,
   onUnlock(fn){if(typeof fn!=='function')return()=>{};unlockListeners.push(fn);if(unlockNotified){try{fn({ok:this.backend==='native',backend:this.backend,muted,volume});}catch(e){}}return()=>{const i=unlockListeners.indexOf(fn);if(i>=0)unlockListeners.splice(i,1);};},
-  hooks:{cardPlay:'cardPlay',cardDraw:'cardDraw',slash:'slash',hit:'hit',block:'block',burn:'burn',poison:'poison',fire:'fire',heal:'heal',uiClick:'uiClick',reward:'reward',victory:'victory',defeat:'defeat',ultimate:'ultimate',elite:'upgrade',boss:'ultimate'},
+  hooks:{cardPlay:'cardPlay',cardDraw:'cardDraw',slash:'slash',hit:'hit',block:'block',shieldBreak:'shieldBreak',death:'death',burn:'burn',poison:'poison',fire:'fire',heal:'heal',uiClick:'uiClick',reward:'reward',victory:'victory',defeat:'defeat',ultimate:'ultimate',elite:'upgrade',boss:'ultimate'},
   async _renderOffline(options){
    options=options||{};const Offline=window.OfflineAudioContext||window.webkitOfflineAudioContext;
    if(!Offline)throw new Error('OfflineAudioContext unavailable');
    const kind=options.sfx,sceneName=normalizeScene(options.scene||'menu'),seconds=Math.max(.2,Number(options.duration)||(kind?2:12)),rate=48000;
    const c=new Offline(2,Math.ceil(seconds*rate),rate);c.__emberEnd=seconds;
-   const out=outputChain(c,options.volume===undefined?.78:clamp(options.volume,0,1));
-   const music=c.createGain(),fx=c.createGain();music.gain.value=1.28;fx.gain.value=2.8;music.connect(out);fx.connect(out);
-   if(kind)scheduleSfx(c,fx,String(kind),.045,null,seconds,{pitch:options.pitch,gain:options.gain});
-   else if(!Array.isArray(options.events)||options.scene){const score=scenes[sceneName],barSeconds=240/score.bpm,count=Math.ceil((seconds-.045)/barSeconds);const track={sources:new Set()};for(let b=0;b<count;b++)scheduleBar(c,music,score,b,.045+b*barSeconds,track,seconds);}
-   for(const event of Array.isArray(options.events)?options.events:[])scheduleSfx(c,fx,String(event.sfx||''),.045+Math.max(0,Number(event.at)||0),null,seconds,{pitch:event.pitch,gain:event.gain});
+   const {music,fx}=buses(c,options.volume===undefined?.78:clamp(options.volume,0,1));
+   const events=Array.isArray(options.events)?options.events:[];
+   if(options.scene||(!kind&&!Array.isArray(options.events))){
+    const track=score(c,music,sceneName);
+    for(let bar=0;bar*BAR+.045<seconds;bar++)scheduleBar(c,track,bar,.045+bar*BAR,seconds);
+    for(const event of events)if(event.scene)crossfade(track,normalizeScene(event.scene),.045+Math.max(0,Number(event.at)||0));
+   }
+   if(kind)scheduleSfx(c,fx,String(kind),.045,null,seconds,options);
+   for(const event of events)if(event.sfx)scheduleSfx(c,fx,String(event.sfx),.045+Math.max(0,Number(event.at)||0),null,seconds,event);
    return c.startRendering();
   }
  };

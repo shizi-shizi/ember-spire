@@ -1,8 +1,12 @@
 (function(E){'use strict';
   const a = (n,hits) => ({kind:'attack',n,hits:hits||1});
   const g = n => ({kind:'guard',n});
-  // v7 modifiers share existing portraits and intent/status FX. Missing variant means legacy rules.
+  // Bosses draw from the shared subset. Missing boss variant denotes a pre-v9 node.
   E.eliteModifiers = {
+    briar:{id:'briar',boss:true,name:'荆衣',summary:'每回合重披反伤，先燃牌再攻击可拆除。',detail:'回合开始额外获得2反伤，燃一张牌即可剥离这层荆衣，天生反伤保留。中毒和灼烧爆发不触发反伤。进阶III起额外反伤增至3，进阶V须燃攻击牌。'},
+    hourglass:{id:'hourglass',boss:true,name:'催漏',summary:'每隔3回合获得力量，回收燃牌可重置倒计时。',detail:'从第4回合开始，每隔3回合获得2力量。成功回收任意燃牌后，从下回合重新计满3回合。已获得的力量保留。进阶III起每次获得3力量，进阶V间隔缩短至2回合。'},
+    levy:{id:'levy',boss:true,name:'纸税',summary:'第3张牌前先燃技能，否则弃牌堆添残忆。',detail:'每回合打出第3张牌前，若尚未燃掉技能牌，敌人获得3格挡并向弃牌堆塞入1张残忆。每回合只收一次。进阶III起格挡增至6，进阶V改在第2张牌前收税。'},
+    fireveil:{id:'fireveil',boss:true,name:'隔火',summary:'奇数回合免疫新灼烧，先燃牌可破。',detail:'奇数回合不受新的灼烧，燃一张牌可破除当回合的隔火。攻击、虚弱、中毒和燃牌收益照常。进阶III起每3回合的前2回合隔火，进阶V须在同回合燃两张牌。'},
     cinderseal:{id:'cinderseal',name:'封薪',summary:'首次燃牌使下次攻击蓄力；烬化可熄灭。',detail:'每回合首次燃牌，使此精英下次攻击蓄力4。任意烬化牌在结算前清除这项蓄力，原有蓄力保留。进阶V：每回合前两次燃牌均触发，封薪蓄力最多8。'},
     mirror:{id:'mirror',name:'照影',summary:'先普通攻击破镜，再烬化可避开护盾。',detail:'每回合首次烬化牌结算前，此精英获得6格挡。先打出1张未烬化的攻击牌，可使照影本回合失效。进阶V：需要先打出2张未烬化攻击牌。照影每回合最多护盾一次。'},
     tithe:{id:'tithe',name:'索忆',summary:'首次燃掉的牌退回弃牌，精英获得格挡。',detail:'每回合首次燃牌后，那张牌从燃尽区退回弃牌堆，燃牌收益照常触发；此精英获得5格挡。因此可燃掉重要牌保留构筑，但须处理护盾。进阶V：每回合前两次燃牌均触发；已退回的牌不能成为回燃回收目标。'}

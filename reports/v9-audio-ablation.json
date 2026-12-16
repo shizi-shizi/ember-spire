@@ -1,0 +1,982 @@
+{
+  "test": "ablation",
+  "browser": "160.0.8195.19",
+  "created": "2026-12-16T13:55:44.692Z",
+  "method": "Foreground Chromium, file://, touch, DPR 1, live audio. Each idle rAF sample runs 2.5 s. FX and full-render samples run 5.2 s with 550 ms event spacing. CSS is injected only into the measured page. Art-neutralized selector set disables the authored combat background, depth layers, scene grain, battlefield pseudo layers, particles, portrait filters, and portrait motion.",
+  "ablations": {
+    "baseline": "",
+    "noAnimations": "*,*::before,*::after{animation:none!important;transition:none!important}",
+    "noFilters": "*{filter:none!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important}",
+    "noSceneLayers": ".combat-ambient,.scene-layer,.scene:after,.battlefield:before,.battlefield:after{display:none!important}",
+    "noParticles": "#ember-particles,#native-embers{display:none!important}",
+    "artLayersNeutralized": ".combat-ambient,.scene-layer,.scene:after,.battlefield:before,.battlefield:after,#ember-particles,#native-embers{display:none!important}.combat .portrait>img{filter:none!important}.combat .portrait,.combatant{animation:none!important}"
+  },
+  "results": [
+    {
+      "width": 844,
+      "height": 390,
+      "ablation": "baseline",
+      "mode": "idle",
+      "actions": [],
+      "peak": 0,
+      "music": "battle",
+      "unmuted": true,
+      "rafMs": {
+        "n": 147,
+        "mean": 17.119,
+        "p50": 16.7,
+        "p95": 16.7,
+        "p99": 33.3,
+        "max": 33.4
+      },
+      "wallMs": {
+        "n": 147,
+        "mean": 17.18,
+        "p50": 16.6,
+        "p95": 21.6,
+        "p99": 30,
+        "max": 31.2
+      },
+      "handlerMs": null
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "ablation": "baseline",
+      "mode": "fx",
+      "actions": [
+        116.6,
+        666.6,
+        1216.6,
+        1766.5,
+        2333.2,
+        2866.5,
+        3416.5,
+        3966.5,
+        4516.4
+      ],
+      "peak": 29,
+      "music": "battle",
+      "unmuted": true,
+      "rafMs": {
+        "n": 269,
+        "mean": 19.392,
+        "p50": 16.7,
+        "p95": 33.4,
+        "p99": 50,
+        "max": 133.4
+      },
+      "wallMs": {
+        "n": 269,
+        "mean": 19.389,
+        "p50": 18.3,
+        "p95": 31.6,
+        "p99": 38.8,
+        "max": 151.6
+      },
+      "handlerMs": {
+        "n": 9,
+        "mean": 21.478,
+        "p50": 5.8,
+        "p95": 114.4,
+        "p99": 114.4,
+        "max": 114.4
+      }
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "ablation": "baseline",
+      "mode": "render",
+      "actions": [
+        100,
+        650,
+        1200,
+        1750,
+        2316.6,
+        2866.6,
+        3433.2,
+        3966.6,
+        4549.9
+      ],
+      "peak": 29,
+      "music": "battle",
+      "unmuted": true,
+      "rafMs": {
+        "n": 173,
+        "mean": 30.153,
+        "p50": 16.7,
+        "p95": 83.3,
+        "p99": 133.3,
+        "max": 150
+      },
+      "wallMs": {
+        "n": 173,
+        "mean": 30.162,
+        "p50": 21.5,
+        "p95": 78.9,
+        "p99": 125.8,
+        "max": 132.3
+      },
+      "handlerMs": {
+        "n": 9,
+        "mean": 25.567,
+        "p50": 14.7,
+        "p95": 98,
+        "p99": 98,
+        "max": 98
+      }
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "ablation": "noAnimations",
+      "mode": "idle",
+      "actions": [],
+      "peak": 0,
+      "music": "battle",
+      "unmuted": true,
+      "rafMs": {
+        "n": 150,
+        "mean": 16.778,
+        "p50": 16.7,
+        "p95": 16.8,
+        "p99": 16.8,
+        "max": 33.3
+      },
+      "wallMs": {
+        "n": 150,
+        "mean": 16.723,
+        "p50": 16.7,
+        "p95": 16.9,
+        "p99": 18.3,
+        "max": 26.9
+      },
+      "handlerMs": null
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "ablation": "noAnimations",
+      "mode": "fx",
+      "actions": [
+        100,
+        650,
+        1216.6,
+        1766.6,
+        2316.5,
+        2866.5,
+        3416.5,
+        3966.5,
+        4516.5
+      ],
+      "peak": 31,
+      "music": "battle",
+      "unmuted": true,
+      "rafMs": {
+        "n": 293,
+        "mean": 17.804,
+        "p50": 16.7,
+        "p95": 33.3,
+        "p99": 33.5,
+        "max": 66.6
+      },
+      "wallMs": {
+        "n": 293,
+        "mean": 17.804,
+        "p50": 16.7,
+        "p95": 27.7,
+        "p99": 45.3,
+        "max": 56.2
+      },
+      "handlerMs": {
+        "n": 9,
+        "mean": 4.2,
+        "p50": 3.8,
+        "p95": 6.9,
+        "p99": 6.9,
+        "max": 6.9
+      }
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "ablation": "noAnimations",
+      "mode": "render",
+      "actions": [
+        100,
+        650,
+        1216.6,
+        1766.6,
+        2316.5,
+        2866.5,
+        3416.5,
+        3966.5,
+        4516.5
+      ],
+      "peak": 29,
+      "music": "battle",
+      "unmuted": true,
+      "rafMs": {
+        "n": 233,
+        "mean": 22.388,
+        "p50": 16.7,
+        "p95": 66.6,
+        "p99": 100,
+        "max": 149.9
+      },
+      "wallMs": {
+        "n": 233,
+        "mean": 22.388,
+        "p50": 16.7,
+        "p95": 69.1,
+        "p99": 110.8,
+        "max": 138
+      },
+      "handlerMs": {
+        "n": 9,
+        "mean": 12.389,
+        "p50": 9.7,
+        "p95": 33,
+        "p99": 33,
+        "max": 33
+      }
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "ablation": "noFilters",
+      "mode": "idle",
+      "actions": [],
+      "peak": 0,
+      "music": "battle",
+      "unmuted": true,
+      "rafMs": {
+        "n": 150,
+        "mean": 16.667,
+        "p50": 16.7,
+        "p95": 16.7,
+        "p99": 16.8,
+        "max": 16.8
+      },
+      "wallMs": {
+        "n": 150,
+        "mean": 16.63,
+        "p50": 16.5,
+        "p95": 18.2,
+        "p99": 21.3,
+        "max": 22.4
+      },
+      "handlerMs": null
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "ablation": "noFilters",
+      "mode": "fx",
+      "actions": [
+        100,
+        650,
+        1200,
+        1766.6,
+        2316.6,
+        2883.2,
+        3416.6,
+        3966.5,
+        4516.5
+      ],
+      "peak": 31,
+      "music": "battle",
+      "unmuted": true,
+      "rafMs": {
+        "n": 272,
+        "mean": 19.178,
+        "p50": 16.7,
+        "p95": 33.4,
+        "p99": 50.1,
+        "max": 66.7
+      },
+      "wallMs": {
+        "n": 272,
+        "mean": 19.208,
+        "p50": 18.3,
+        "p95": 26.7,
+        "p99": 40.8,
+        "max": 63.6
+      },
+      "handlerMs": {
+        "n": 9,
+        "mean": 4.744,
+        "p50": 4.6,
+        "p95": 8.2,
+        "p99": 8.2,
+        "max": 8.2
+      }
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "ablation": "noFilters",
+      "mode": "render",
+      "actions": [
+        100,
+        650,
+        1200,
+        1766.6,
+        2316.6,
+        2866.6,
+        3449.8,
+        3966.6,
+        4533.1
+      ],
+      "peak": 29,
+      "music": "battle",
+      "unmuted": true,
+      "rafMs": {
+        "n": 159,
+        "mean": 33.122,
+        "p50": 16.7,
+        "p95": 83.4,
+        "p99": 133.3,
+        "max": 183.3
+      },
+      "wallMs": {
+        "n": 159,
+        "mean": 33.135,
+        "p50": 21.6,
+        "p95": 88.4,
+        "p99": 140.5,
+        "max": 179.1
+      },
+      "handlerMs": {
+        "n": 9,
+        "mean": 12.644,
+        "p50": 11,
+        "p95": 23.5,
+        "p99": 23.5,
+        "max": 23.5
+      }
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "ablation": "noSceneLayers",
+      "mode": "idle",
+      "actions": [],
+      "peak": 0,
+      "music": "battle",
+      "unmuted": true,
+      "rafMs": {
+        "n": 151,
+        "mean": 16.667,
+        "p50": 16.7,
+        "p95": 16.7,
+        "p99": 16.8,
+        "max": 16.8
+      },
+      "wallMs": {
+        "n": 151,
+        "mean": 16.666,
+        "p50": 16.7,
+        "p95": 16.9,
+        "p99": 17.1,
+        "max": 17.4
+      },
+      "handlerMs": null
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "ablation": "noSceneLayers",
+      "mode": "fx",
+      "actions": [
+        100,
+        666.6,
+        1216.6,
+        1766.6,
+        2316.6,
+        2866.6,
+        3416.5,
+        3966.5,
+        4516.5
+      ],
+      "peak": 31,
+      "music": "battle",
+      "unmuted": true,
+      "rafMs": {
+        "n": 313,
+        "mean": 16.666,
+        "p50": 16.7,
+        "p95": 16.7,
+        "p99": 16.8,
+        "max": 16.8
+      },
+      "wallMs": {
+        "n": 313,
+        "mean": 16.666,
+        "p50": 16.7,
+        "p95": 17.2,
+        "p99": 20.1,
+        "max": 26
+      },
+      "handlerMs": {
+        "n": 9,
+        "mean": 4.489,
+        "p50": 4,
+        "p95": 7.2,
+        "p99": 7.2,
+        "max": 7.2
+      }
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "ablation": "noSceneLayers",
+      "mode": "render",
+      "actions": [
+        100,
+        650,
+        1200,
+        1750,
+        2316.6,
+        2866.6,
+        3416.5,
+        3966.5,
+        4516.5
+      ],
+      "peak": 30,
+      "music": "battle",
+      "unmuted": true,
+      "rafMs": {
+        "n": 294,
+        "mean": 17.743,
+        "p50": 16.7,
+        "p95": 16.8,
+        "p99": 50,
+        "max": 66.6
+      },
+      "wallMs": {
+        "n": 294,
+        "mean": 17.743,
+        "p50": 16.7,
+        "p95": 26.4,
+        "p99": 49.6,
+        "max": 88.6
+      },
+      "handlerMs": {
+        "n": 9,
+        "mean": 10.011,
+        "p50": 9.1,
+        "p95": 14.9,
+        "p99": 14.9,
+        "max": 14.9
+      }
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "ablation": "noParticles",
+      "mode": "idle",
+      "actions": [],
+      "peak": 0,
+      "music": "battle",
+      "unmuted": true,
+      "rafMs": {
+        "n": 151,
+        "mean": 16.666,
+        "p50": 16.7,
+        "p95": 16.7,
+        "p99": 16.8,
+        "max": 16.8
+      },
+      "wallMs": {
+        "n": 151,
+        "mean": 16.635,
+        "p50": 16.7,
+        "p95": 17.9,
+        "p99": 19.4,
+        "max": 19.5
+      },
+      "handlerMs": null
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "ablation": "noParticles",
+      "mode": "fx",
+      "actions": [
+        100,
+        666.6,
+        1200,
+        1766.5,
+        2316.5,
+        2866.5,
+        3416.5,
+        3966.5,
+        4516.4
+      ],
+      "peak": 29,
+      "music": "battle",
+      "unmuted": true,
+      "rafMs": {
+        "n": 295,
+        "mean": 17.683,
+        "p50": 16.7,
+        "p95": 33.3,
+        "p99": 33.4,
+        "max": 50.1
+      },
+      "wallMs": {
+        "n": 295,
+        "mean": 17.693,
+        "p50": 16.8,
+        "p95": 22,
+        "p99": 34.4,
+        "max": 37.8
+      },
+      "handlerMs": {
+        "n": 9,
+        "mean": 4.522,
+        "p50": 4.2,
+        "p95": 8.6,
+        "p99": 8.6,
+        "max": 8.6
+      }
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "ablation": "noParticles",
+      "mode": "render",
+      "actions": [
+        100,
+        650,
+        1216.6,
+        1766.5,
+        2316.6,
+        2866.5,
+        3416.5,
+        3966.5,
+        4516.4
+      ],
+      "peak": 30,
+      "music": "battle",
+      "unmuted": true,
+      "rafMs": {
+        "n": 264,
+        "mean": 19.759,
+        "p50": 16.7,
+        "p95": 33.4,
+        "p99": 83.3,
+        "max": 100
+      },
+      "wallMs": {
+        "n": 264,
+        "mean": 19.769,
+        "p50": 16.9,
+        "p95": 43.5,
+        "p99": 71.2,
+        "max": 91.1
+      },
+      "handlerMs": {
+        "n": 9,
+        "mean": 9.244,
+        "p50": 9.2,
+        "p95": 11.3,
+        "p99": 11.3,
+        "max": 11.3
+      }
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "ablation": "artLayersNeutralized",
+      "mode": "idle",
+      "actions": [],
+      "peak": 0,
+      "music": "battle",
+      "unmuted": true,
+      "rafMs": {
+        "n": 151,
+        "mean": 16.666,
+        "p50": 16.7,
+        "p95": 16.7,
+        "p99": 16.8,
+        "max": 16.8
+      },
+      "wallMs": {
+        "n": 151,
+        "mean": 16.665,
+        "p50": 16.7,
+        "p95": 16.8,
+        "p99": 17,
+        "max": 17
+      },
+      "handlerMs": null
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "ablation": "artLayersNeutralized",
+      "mode": "fx",
+      "actions": [
+        100,
+        650,
+        1216.6,
+        1766.6,
+        2316.6,
+        2866.6,
+        3416.5,
+        3966.5,
+        4516.5
+      ],
+      "peak": 30,
+      "music": "battle",
+      "unmuted": true,
+      "rafMs": {
+        "n": 312,
+        "mean": 16.72,
+        "p50": 16.7,
+        "p95": 16.7,
+        "p99": 16.8,
+        "max": 33.3
+      },
+      "wallMs": {
+        "n": 312,
+        "mean": 16.72,
+        "p50": 16.7,
+        "p95": 17.2,
+        "p99": 19,
+        "max": 30.3
+      },
+      "handlerMs": {
+        "n": 9,
+        "mean": 4.244,
+        "p50": 4.1,
+        "p95": 6.7,
+        "p99": 6.7,
+        "max": 6.7
+      }
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "ablation": "artLayersNeutralized",
+      "mode": "render",
+      "actions": [
+        100,
+        666.6,
+        1216.6,
+        1766.6,
+        2316.5,
+        2866.5,
+        3416.5,
+        3966.5,
+        4516.5
+      ],
+      "peak": 31,
+      "music": "battle",
+      "unmuted": true,
+      "rafMs": {
+        "n": 313,
+        "mean": 16.666,
+        "p50": 16.7,
+        "p95": 16.8,
+        "p99": 16.8,
+        "max": 16.8
+      },
+      "wallMs": {
+        "n": 313,
+        "mean": 16.666,
+        "p50": 16.7,
+        "p95": 17,
+        "p99": 22.1,
+        "max": 25.1
+      },
+      "handlerMs": {
+        "n": 9,
+        "mean": 9.656,
+        "p50": 9.5,
+        "p95": 12.1,
+        "p99": 12.1,
+        "max": 12.1
+      }
+    },
+    {
+      "width": 667,
+      "height": 375,
+      "ablation": "baseline",
+      "mode": "idle",
+      "actions": [],
+      "peak": 0,
+      "music": "battle",
+      "unmuted": true,
+      "rafMs": {
+        "n": 151,
+        "mean": 16.666,
+        "p50": 16.7,
+        "p95": 16.7,
+        "p99": 16.8,
+        "max": 16.8
+      },
+      "wallMs": {
+        "n": 151,
+        "mean": 16.605,
+        "p50": 16.6,
+        "p95": 16.9,
+        "p99": 20.1,
+        "max": 20.9
+      },
+      "handlerMs": null
+    },
+    {
+      "width": 667,
+      "height": 375,
+      "ablation": "baseline",
+      "mode": "fx",
+      "actions": [
+        100,
+        666.7,
+        1200,
+        1766.6,
+        2316.5,
+        2866.6,
+        3416.5,
+        3966.5,
+        4516.5
+      ],
+      "peak": 31,
+      "music": "battle",
+      "unmuted": true,
+      "rafMs": {
+        "n": 310,
+        "mean": 16.827,
+        "p50": 16.7,
+        "p95": 16.7,
+        "p99": 16.8,
+        "max": 33.4
+      },
+      "wallMs": {
+        "n": 310,
+        "mean": 16.827,
+        "p50": 16.7,
+        "p95": 18.4,
+        "p99": 22.2,
+        "max": 34.9
+      },
+      "handlerMs": {
+        "n": 9,
+        "mean": 4.122,
+        "p50": 4.2,
+        "p95": 6.7,
+        "p99": 6.7,
+        "max": 6.7
+      }
+    },
+    {
+      "width": 667,
+      "height": 375,
+      "ablation": "baseline",
+      "mode": "render",
+      "actions": [
+        100.1,
+        650.1,
+        1200.1,
+        1750.1,
+        2300,
+        2866.7,
+        3416.6,
+        3950,
+        4516.6
+      ],
+      "peak": 29,
+      "music": "battle",
+      "unmuted": true,
+      "rafMs": {
+        "n": 198,
+        "mean": 26.43,
+        "p50": 16.7,
+        "p95": 83.4,
+        "p99": 150,
+        "max": 200
+      },
+      "wallMs": {
+        "n": 198,
+        "mean": 26.431,
+        "p50": 16.7,
+        "p95": 79.6,
+        "p99": 196.2,
+        "max": 196.5
+      },
+      "handlerMs": {
+        "n": 9,
+        "mean": 18.211,
+        "p50": 10.7,
+        "p95": 60.6,
+        "p99": 60.6,
+        "max": 60.6
+      }
+    },
+    {
+      "width": 667,
+      "height": 375,
+      "ablation": "artLayersNeutralized",
+      "mode": "idle",
+      "actions": [],
+      "peak": 0,
+      "music": "battle",
+      "unmuted": true,
+      "rafMs": {
+        "n": 150,
+        "mean": 16.667,
+        "p50": 16.7,
+        "p95": 16.8,
+        "p99": 16.8,
+        "max": 16.8
+      },
+      "wallMs": {
+        "n": 150,
+        "mean": 16.665,
+        "p50": 16.7,
+        "p95": 16.9,
+        "p99": 18.2,
+        "max": 19.9
+      },
+      "handlerMs": null
+    },
+    {
+      "width": 667,
+      "height": 375,
+      "ablation": "artLayersNeutralized",
+      "mode": "fx",
+      "actions": [
+        100,
+        650,
+        1216.6,
+        1766.6,
+        2316.6,
+        2866.6,
+        3416.5,
+        3966.5,
+        4516.5
+      ],
+      "peak": 32,
+      "music": "battle",
+      "unmuted": true,
+      "rafMs": {
+        "n": 313,
+        "mean": 16.666,
+        "p50": 16.7,
+        "p95": 16.7,
+        "p99": 16.8,
+        "max": 16.8
+      },
+      "wallMs": {
+        "n": 313,
+        "mean": 16.666,
+        "p50": 16.7,
+        "p95": 16.9,
+        "p99": 17.8,
+        "max": 22.3
+      },
+      "handlerMs": {
+        "n": 9,
+        "mean": 3.933,
+        "p50": 3.4,
+        "p95": 6.6,
+        "p99": 6.6,
+        "max": 6.6
+      }
+    },
+    {
+      "width": 667,
+      "height": 375,
+      "ablation": "artLayersNeutralized",
+      "mode": "render",
+      "actions": [
+        100,
+        650.1,
+        1200,
+        1750,
+        2316.6,
+        2866.6,
+        3416.6,
+        3966.6,
+        4516.5
+      ],
+      "peak": 31,
+      "music": "battle",
+      "unmuted": true,
+      "rafMs": {
+        "n": 313,
+        "mean": 16.666,
+        "p50": 16.7,
+        "p95": 16.7,
+        "p99": 16.8,
+        "max": 16.8
+      },
+      "wallMs": {
+        "n": 313,
+        "mean": 16.666,
+        "p50": 16.7,
+        "p95": 16.9,
+        "p99": 20,
+        "max": 24.9
+      },
+      "handlerMs": {
+        "n": 9,
+        "mean": 8.867,
+        "p50": 8.3,
+        "p95": 11.1,
+        "p99": 11.1,
+        "max": 11.1
+      }
+    }
+  ],
+  "errors": [],
+  "external": [],
+  "failed": [],
+  "pass": true,
+  "sha256": {
+    "index.html": "1307b069cd2069a5f7edb194819a63e749b788fcb8e7109f680cb42596664541",
+    "js/audio.js": "2f21da35b57fa776093f7416a97d406cd89bd0e62d9dba676d5e94536f96ddbe",
+    "js/fx.js": "9e1082b5e6dc33265d056decd149dcaf00b5a257ce476ffd0ad7c6cb4ec16f1b",
+    "css/style.css": "f6c69f0165aa537c84d507ac47c9a96e53f5c7a677eaebb63ed0338bc7a29555",
+    "tools/v9-audio-ablation.cjs": "b9377a573927dfd345783be8a8b5f5401d506e11271327f28f78172d65fd8434"
+  },
+  "frameBudget": {
+    "targetP95Ms": 17,
+    "integratedBaseline": {
+      "cases": 6,
+      "allWithinP95": false,
+      "p95ByViewport": {
+        "844": {
+          "idle": 16.7,
+          "fx": 33.4,
+          "render": 83.3
+        },
+        "667": {
+          "idle": 16.7,
+          "fx": 16.7,
+          "render": 83.4
+        }
+      }
+    },
+    "artLayersNeutralized": {
+      "cases": 6,
+      "allWithinP95": true,
+      "p95ByViewport": {
+        "844": {
+          "idle": 16.7,
+          "fx": 16.7,
+          "render": 16.8
+        },
+        "667": {
+          "idle": 16.8,
+          "fx": 16.7,
+          "render": 16.7
+        }
+      }
+    }
+  }
+}

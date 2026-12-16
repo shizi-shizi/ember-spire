@@ -1,0 +1,659 @@
+{
+  "test": "shots",
+  "file": "index.html",
+  "browser": "160.0.8195.19",
+  "created": "2026-12-16T10:03:56.339Z",
+  "sha256": {
+    "index.html": "1307b069cd2069a5f7edb194819a63e749b788fcb8e7109f680cb42596664541",
+    "js/audio.js": "2f21da35b57fa776093f7416a97d406cd89bd0e62d9dba676d5e94536f96ddbe",
+    "js/fx.js": "9e1082b5e6dc33265d056decd149dcaf00b5a257ce476ffd0ad7c6cb4ec16f1b",
+    "tools/v9-audio-lab.cjs": "dbf87060fc3edc39604c94acbadd48c8f2bd7e4d213832972af629862931bad1",
+    "tools/v9-audio-shots.cjs": "a3c2691ae2ab8aec7cb4922c52c21d99e8a746356a767947280e7c61691f94a6"
+  },
+  "external": [],
+  "failed": [],
+  "errors": [],
+  "pass": true,
+  "shots": [
+    {
+      "name": "844x390-damage-windup.png",
+      "beat": "142 ms heavy-hit anticipation",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "setup": {
+        "target": "e1",
+        "beat": "142 ms heavy-hit anticipation"
+      },
+      "observed": {
+        "sounds": [
+          {
+            "kind": "slash",
+            "atMs": 1553.5,
+            "pitch": 1.16,
+            "gain": 0.86
+          },
+          {
+            "kind": "hit",
+            "atMs": 1662.4,
+            "pitch": 1.12,
+            "gain": 1
+          }
+        ],
+        "animations": [
+          {
+            "kind": "damage-float v9-beat float-damage big-hit v8-weight v8-critical v8-ember",
+            "atMs": 1507.3,
+            "delayMs": 142,
+            "durationMs": 880
+          },
+          {
+            "kind": "slash",
+            "atMs": 1518.6,
+            "delayMs": 24,
+            "durationMs": 300
+          },
+          {
+            "kind": "impact-anticipation",
+            "atMs": 1519.6,
+            "delayMs": 0,
+            "durationMs": 142
+          },
+          {
+            "kind": "impact-core",
+            "atMs": 1663.3,
+            "delayMs": 0,
+            "durationMs": 60
+          }
+        ],
+        "visibleLabels": [
+          "✦ −31"
+        ],
+        "visibleFX": [
+          "slash",
+          "impact-anticipation",
+          "impact-core",
+          "shockwave",
+          "white-flash",
+          "impact-settle"
+        ],
+        "activeFX": 14,
+        "scene": "battle",
+        "volume": 0.78,
+        "muted": false
+      },
+      "size": 395201,
+      "sha256": "4c2e10e72f8439987195e350f47eaba7a299d94f7ab57a8adc9584356d7fb6b0"
+    },
+    {
+      "name": "844x390-damage-impact.png",
+      "beat": "142 ms contact and weighted-number apex",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "setup": {
+        "target": "e1",
+        "beat": "142 ms contact and weighted-number apex"
+      },
+      "observed": {
+        "sounds": [
+          {
+            "kind": "slash",
+            "atMs": 2143.7,
+            "pitch": 1.16,
+            "gain": 0.86
+          },
+          {
+            "kind": "hit",
+            "atMs": 2230.5,
+            "pitch": 1.12,
+            "gain": 1
+          }
+        ],
+        "animations": [
+          {
+            "kind": "damage-float v9-beat float-damage big-hit v8-weight v8-critical v8-ember",
+            "atMs": 2047.1,
+            "delayMs": 142,
+            "durationMs": 880
+          },
+          {
+            "kind": "slash",
+            "atMs": 2048.6,
+            "delayMs": 24,
+            "durationMs": 300
+          },
+          {
+            "kind": "impact-anticipation",
+            "atMs": 2049.5,
+            "delayMs": 0,
+            "durationMs": 142
+          },
+          {
+            "kind": "impact-core",
+            "atMs": 2233.9,
+            "delayMs": 0,
+            "durationMs": 60
+          }
+        ],
+        "visibleLabels": [
+          "✦ −31"
+        ],
+        "visibleFX": [
+          "slash",
+          "impact-core",
+          "shockwave",
+          "white-flash",
+          "impact-settle"
+        ],
+        "activeFX": 15,
+        "scene": "battle",
+        "volume": 0.78,
+        "muted": false
+      },
+      "size": 395900,
+      "sha256": "642fa5f124a64a341a340e53fa6219c63f130c58323816b7206b6c91e09bae66"
+    },
+    {
+      "name": "844x390-damage-settle.png",
+      "beat": "Contact, rebound and settling number",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "setup": {
+        "target": "e1",
+        "beat": "Contact, rebound and settling number"
+      },
+      "observed": {
+        "sounds": [
+          {
+            "kind": "slash",
+            "atMs": 2752.8,
+            "pitch": 1.16,
+            "gain": 0.86
+          },
+          {
+            "kind": "hit",
+            "atMs": 2859.9,
+            "pitch": 1.12,
+            "gain": 1
+          }
+        ],
+        "animations": [
+          {
+            "kind": "damage-float v9-beat float-damage big-hit v8-weight v8-critical v8-ember",
+            "atMs": 2716.2,
+            "delayMs": 142,
+            "durationMs": 880
+          },
+          {
+            "kind": "slash",
+            "atMs": 2717.1,
+            "delayMs": 24,
+            "durationMs": 300
+          },
+          {
+            "kind": "impact-anticipation",
+            "atMs": 2717.7,
+            "delayMs": 0,
+            "durationMs": 142
+          },
+          {
+            "kind": "impact-core",
+            "atMs": 2860.6,
+            "delayMs": 0,
+            "durationMs": 60
+          }
+        ],
+        "visibleLabels": [
+          "✦ −31"
+        ],
+        "visibleFX": [
+          "slash",
+          "impact-anticipation",
+          "impact-core",
+          "shockwave",
+          "white-flash",
+          "impact-settle"
+        ],
+        "activeFX": 15,
+        "scene": "battle",
+        "volume": 0.78,
+        "muted": false
+      },
+      "size": 396313,
+      "sha256": "01b3529544a6dcbca9e698a0b33bf7051540edf5aa195eeb24403447ac5ddecd"
+    },
+    {
+      "name": "844x390-shield-break.png",
+      "beat": "92 ms complete guard absorption, shatter cue",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "setup": {
+        "source": "e1",
+        "beat": "92 ms complete guard absorption, shatter cue"
+      },
+      "observed": {
+        "sounds": [
+          {
+            "kind": "slash",
+            "atMs": 3295.7,
+            "pitch": 1,
+            "gain": 0.86
+          },
+          {
+            "kind": "block",
+            "atMs": 3366,
+            "pitch": 1,
+            "gain": 1
+          },
+          {
+            "kind": "shieldBreak",
+            "atMs": 3366.4,
+            "pitch": null,
+            "gain": 0.91
+          }
+        ],
+        "animations": [
+          {
+            "kind": "damage-float v9-beat float-damage",
+            "atMs": 3266.8,
+            "delayMs": 92,
+            "durationMs": 720
+          },
+          {
+            "kind": "slash",
+            "atMs": 3273.2,
+            "delayMs": 24,
+            "durationMs": 300
+          },
+          {
+            "kind": "impact-anticipation",
+            "atMs": 3273.8,
+            "delayMs": 0,
+            "durationMs": 92
+          },
+          {
+            "kind": "shield-shatter",
+            "atMs": 3367.3,
+            "delayMs": 0,
+            "durationMs": 390
+          }
+        ],
+        "visibleLabels": [
+          "格挡"
+        ],
+        "visibleFX": [
+          "slash",
+          "shield-shatter"
+        ],
+        "activeFX": 13,
+        "scene": "battle",
+        "volume": 0.78,
+        "muted": false
+      },
+      "size": 391580,
+      "sha256": "73304269af2b21133a852c29cf976cf90d55c5e9ebce5880b6920fad1af93a01"
+    },
+    {
+      "name": "844x390-death.png",
+      "beat": "32 ms death dissolve onset",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "setup": {
+        "target": "e2",
+        "beat": "32 ms death dissolve onset"
+      },
+      "observed": {
+        "sounds": [
+          {
+            "kind": "death",
+            "atMs": 3767.4,
+            "pitch": null,
+            "gain": null
+          }
+        ],
+        "animations": [],
+        "visibleLabels": [],
+        "visibleFX": [
+          "dissolve-silhouette",
+          "dissolve"
+        ],
+        "activeFX": 11,
+        "scene": "battle",
+        "volume": 0.78,
+        "muted": false
+      },
+      "size": 387474,
+      "sha256": "415c5d3872df8d6637677d4ee5a146b3954f5c594d8a18a9d76ab106f28f6e0b"
+    },
+    {
+      "name": "667x375-damage-windup.png",
+      "beat": "142 ms heavy-hit anticipation",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "setup": {
+        "target": "e1",
+        "beat": "142 ms heavy-hit anticipation"
+      },
+      "observed": {
+        "sounds": [
+          {
+            "kind": "slash",
+            "atMs": 1231,
+            "pitch": 1.16,
+            "gain": 0.86
+          },
+          {
+            "kind": "hit",
+            "atMs": 1339.1,
+            "pitch": 1.12,
+            "gain": 1
+          }
+        ],
+        "animations": [
+          {
+            "kind": "damage-float v9-beat float-damage big-hit v8-weight v8-critical v8-ember",
+            "atMs": 1191.7,
+            "delayMs": 142,
+            "durationMs": 880
+          },
+          {
+            "kind": "slash",
+            "atMs": 1196,
+            "delayMs": 24,
+            "durationMs": 300
+          },
+          {
+            "kind": "impact-anticipation",
+            "atMs": 1196.8,
+            "delayMs": 0,
+            "durationMs": 142
+          },
+          {
+            "kind": "impact-core",
+            "atMs": 1340.1,
+            "delayMs": 0,
+            "durationMs": 60
+          }
+        ],
+        "visibleLabels": [
+          "✦ −31"
+        ],
+        "visibleFX": [
+          "slash",
+          "impact-anticipation",
+          "impact-core",
+          "shockwave",
+          "white-flash",
+          "impact-settle"
+        ],
+        "activeFX": 14,
+        "scene": "battle",
+        "volume": 0.78,
+        "muted": false
+      },
+      "size": 318753,
+      "sha256": "017a412b37e658791af87990860e8ffcfe2b169c0949b7d624512af9f441f4b5"
+    },
+    {
+      "name": "667x375-damage-impact.png",
+      "beat": "142 ms contact and weighted-number apex",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "setup": {
+        "target": "e1",
+        "beat": "142 ms contact and weighted-number apex"
+      },
+      "observed": {
+        "sounds": [
+          {
+            "kind": "slash",
+            "atMs": 1648.2,
+            "pitch": 1.16,
+            "gain": 0.86
+          },
+          {
+            "kind": "hit",
+            "atMs": 1755.5,
+            "pitch": 1.12,
+            "gain": 1
+          }
+        ],
+        "animations": [
+          {
+            "kind": "damage-float v9-beat float-damage big-hit v8-weight v8-critical v8-ember",
+            "atMs": 1611.6,
+            "delayMs": 142,
+            "durationMs": 880
+          },
+          {
+            "kind": "slash",
+            "atMs": 1612.8,
+            "delayMs": 24,
+            "durationMs": 300
+          },
+          {
+            "kind": "impact-anticipation",
+            "atMs": 1613.4,
+            "delayMs": 0,
+            "durationMs": 142
+          },
+          {
+            "kind": "impact-core",
+            "atMs": 1770.3,
+            "delayMs": 0,
+            "durationMs": 60
+          }
+        ],
+        "visibleLabels": [
+          "✦ −31"
+        ],
+        "visibleFX": [
+          "slash",
+          "impact-anticipation",
+          "impact-core",
+          "shockwave",
+          "white-flash",
+          "impact-settle"
+        ],
+        "activeFX": 20,
+        "scene": "battle",
+        "volume": 0.78,
+        "muted": false
+      },
+      "size": 322296,
+      "sha256": "262fa0993b5cf5185f9f3114f4ebd78354319cba4b8d02c2f4c09a04b688ebb2"
+    },
+    {
+      "name": "667x375-damage-settle.png",
+      "beat": "Contact, rebound and settling number",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "setup": {
+        "target": "e1",
+        "beat": "Contact, rebound and settling number"
+      },
+      "observed": {
+        "sounds": [
+          {
+            "kind": "slash",
+            "atMs": 2174.1,
+            "pitch": 1.16,
+            "gain": 0.86
+          },
+          {
+            "kind": "hit",
+            "atMs": 2281.1,
+            "pitch": 1.12,
+            "gain": 1
+          }
+        ],
+        "animations": [
+          {
+            "kind": "damage-float v9-beat float-damage big-hit v8-weight v8-critical v8-ember",
+            "atMs": 2137.5,
+            "delayMs": 142,
+            "durationMs": 880
+          },
+          {
+            "kind": "slash",
+            "atMs": 2138.4,
+            "delayMs": 24,
+            "durationMs": 300
+          },
+          {
+            "kind": "impact-anticipation",
+            "atMs": 2139,
+            "delayMs": 0,
+            "durationMs": 142
+          },
+          {
+            "kind": "impact-core",
+            "atMs": 2282,
+            "delayMs": 0,
+            "durationMs": 60
+          }
+        ],
+        "visibleLabels": [
+          "✦ −31"
+        ],
+        "visibleFX": [
+          "slash",
+          "impact-anticipation",
+          "impact-core",
+          "shockwave",
+          "white-flash",
+          "impact-settle"
+        ],
+        "activeFX": 19,
+        "scene": "battle",
+        "volume": 0.78,
+        "muted": false
+      },
+      "size": 323462,
+      "sha256": "002458ad778d3ade7b0e17283d6484cab6e56e623a463b0c2b16a757c411da92"
+    },
+    {
+      "name": "667x375-shield-break.png",
+      "beat": "92 ms complete guard absorption, shatter cue",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "setup": {
+        "source": "e1",
+        "beat": "92 ms complete guard absorption, shatter cue"
+      },
+      "observed": {
+        "sounds": [
+          {
+            "kind": "slash",
+            "atMs": 2669.8,
+            "pitch": 1,
+            "gain": 0.86
+          },
+          {
+            "kind": "block",
+            "atMs": 2770.4,
+            "pitch": 1,
+            "gain": 1
+          },
+          {
+            "kind": "shieldBreak",
+            "atMs": 2770.9,
+            "pitch": null,
+            "gain": 0.91
+          }
+        ],
+        "animations": [
+          {
+            "kind": "damage-float v9-beat float-damage",
+            "atMs": 2641.5,
+            "delayMs": 92,
+            "durationMs": 720
+          },
+          {
+            "kind": "slash",
+            "atMs": 2643.6,
+            "delayMs": 24,
+            "durationMs": 300
+          },
+          {
+            "kind": "impact-anticipation",
+            "atMs": 2644.1,
+            "delayMs": 0,
+            "durationMs": 92
+          },
+          {
+            "kind": "shield-shatter",
+            "atMs": 2771.7,
+            "delayMs": 0,
+            "durationMs": 390
+          }
+        ],
+        "visibleLabels": [
+          "格挡"
+        ],
+        "visibleFX": [
+          "slash",
+          "impact-anticipation",
+          "shield-shatter"
+        ],
+        "activeFX": 13,
+        "scene": "battle",
+        "volume": 0.78,
+        "muted": false
+      },
+      "size": 318855,
+      "sha256": "335499c2189211b9f89f076345b74e18e376f20eb09d3908e8d4b082b3960f21"
+    },
+    {
+      "name": "667x375-death.png",
+      "beat": "32 ms death dissolve onset",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "setup": {
+        "target": "e2",
+        "beat": "32 ms death dissolve onset"
+      },
+      "observed": {
+        "sounds": [
+          {
+            "kind": "death",
+            "atMs": 3070,
+            "pitch": null,
+            "gain": null
+          }
+        ],
+        "animations": [],
+        "visibleLabels": [],
+        "visibleFX": [
+          "dissolve-silhouette",
+          "dissolve"
+        ],
+        "activeFX": 17,
+        "scene": "battle",
+        "volume": 0.78,
+        "muted": false
+      },
+      "size": 316229,
+      "sha256": "e6404c5038f25c92724238d358cfd8c353a6c1747caf1c8ad7f943fbde69dc49"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "format": "lossless-deflate-base85",
+  "output": "/tmp/ember-spire-v9-audio-single.html",
+  "bytes": 5699553,
+  "sha256": "a20b3113e9178b15e8535c85d9ffe2339fbc08fdb638e7ae8f4a454ec3858922",
+  "uniqueAssets": 201,
+  "aliases": 21,
+  "assetBytes": 4237444,
+  "sourceJsBytes": 921412,
+  "sourceCssBytes": 137984,
+  "imageTransform": "none; embedded asset bytes match originals exactly",
+  "portraitWidth": null,
+  "encodedAssetBytes": 5297180,
+  "sourceJsPackedBytes": 323339,
+  "sourceCssPackedBytes": 42098,
+  "runtimeBytes": 6898,
+  "baselineBytes": 5695883,
+  "deltaBytes": 3670,
+  "deltaPct": 0.0644
+}

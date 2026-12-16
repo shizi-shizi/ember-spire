@@ -1,0 +1,170 @@
+{
+  "version": "9.0.0",
+  "schema": 3,
+  "node": "v24.22.1",
+  "method": "Targeted in-memory fixtures. Boss tests jump to floor 12 and force victories to exercise reward, vow, guardian and settlement transitions.",
+  "passed": 29,
+  "total": 29,
+  "pass": true,
+  "checks": [
+    {
+      "name": "v9 data, choice costs, glossary and rare relic availability",
+      "pass": true
+    },
+    {
+      "name": "Random events exclude both vows even after exhausting the available pool",
+      "pass": true
+    },
+    {
+      "name": "Both acts, ascensions 0–5 and unsigned seed boundaries preserve route RNG",
+      "pass": true
+    },
+    {
+      "name": "Empress summons have no affix and do not inherit phase-two bonuses",
+      "pass": true
+    },
+    {
+      "name": "Briar strips only the bonus, preserves native thorns and resets once",
+      "pass": true
+    },
+    {
+      "name": "Only successful recoveries postpone hourglass, including nested recovery",
+      "pass": true
+    },
+    {
+      "name": "Levy ignores invalid targets, resolves before damage, then stays paid through reload",
+      "pass": true
+    },
+    {
+      "name": "Fireveil cycle and first successful burn application after loading",
+      "pass": true
+    },
+    {
+      "name": "Tithe returns both cards on V, leaving no fuel for quill or rekindle",
+      "pass": true
+    },
+    {
+      "name": "Empower clears only cinderseal charge and mirror checks two prior attacks on V",
+      "pass": true
+    },
+    {
+      "name": "All 27 family thresholds, duplicate IDs and cross-family stacking",
+      "pass": true
+    },
+    {
+      "name": "Six links and three rares stack, retain turn limits on reload and reset next turn",
+      "pass": true
+    },
+    {
+      "name": "Neutral fuel does not count as guard, and a later recovery cannot activate culture",
+      "pass": true
+    },
+    {
+      "name": "Weekly vows and guardian reload — wildfire + torch",
+      "pass": true
+    },
+    {
+      "name": "Weekly vows and guardian reload — wildfire + distill",
+      "pass": true
+    },
+    {
+      "name": "Weekly vows and guardian reload — wildfire + ironveil",
+      "pass": true
+    },
+    {
+      "name": "Weekly vows and guardian reload — graft + torch",
+      "pass": true
+    },
+    {
+      "name": "Weekly vows and guardian reload — graft + distill",
+      "pass": true
+    },
+    {
+      "name": "Weekly vows and guardian reload — graft + ironveil",
+      "pass": true
+    },
+    {
+      "name": "Weekly vows and guardian reload — rampart + torch",
+      "pass": true
+    },
+    {
+      "name": "Weekly vows and guardian reload — rampart + distill",
+      "pass": true
+    },
+    {
+      "name": "Weekly vows and guardian reload — rampart + ironveil",
+      "pass": true
+    },
+    {
+      "name": "Reloaded footer selects the stated guard choice once at each vow",
+      "pass": true
+    },
+    {
+      "name": "Legacy boss reward skips vows, newly rolled second act accepts a single final vow",
+      "pass": true
+    },
+    {
+      "name": "Weekly UTC year boundary, shared previews and stable weekly seed",
+      "pass": true
+    },
+    {
+      "name": "Weekly guardian loss, win and early loss keep the original week and best progress",
+      "pass": true
+    },
+    {
+      "name": "Weekly records keep the latest twelve distinct weeks in descending order",
+      "pass": true
+    },
+    {
+      "name": "Invalid affix state cannot resume and clears the corrupt slot",
+      "pass": true
+    },
+    {
+      "name": "Invalid challenge metadata and inconsistent vows or guardians cannot resume",
+      "pass": true
+    }
+  ],
+  "rejected": [
+    "briar.briar=4",
+    "briar.briar=-1",
+    "hourglass.rageAt=1",
+    "levy.levyPaid=0",
+    "fireveil.veil=3",
+    "fireveil.veil=0.5",
+    "levy.variant=unknown",
+    "challenge type",
+    "malformed week",
+    "seed mismatch",
+    "unsupported schema",
+    "wrong event act",
+    "non-boss event",
+    "premature boon",
+    "invalid list",
+    "unknown boon",
+    "duplicate act",
+    "early final choice",
+    "missing final choice",
+    "reversed choices",
+    "missing finale",
+    "wrong guardian",
+    "wrong finale node affix"
+  ],
+  "inputHashes": {
+    "tools/v9-depth-engine.cjs": "cbd4ff74be073273b7f56f453047481d8cd50fd65f766bc6b7bf7571d0ef5aac",
+    "tests/harness.cjs": "e85469b4f49becae302b4ec35a43449f33bbc99a19d873eedbbdbbebd71c513a",
+    "js/core.js": "528032781044d3aedae2c2f2dc64fcd843511e30313aa37d05c0c2f5225f04f4",
+    "js/data/cards.js": "e8f916599acd56183c318cfb8461b02bb3775e75fad508717f9a3106b4a809f0",
+    "js/data/characters.js": "71481cc644aab3ebf75f0f46acea93f8f4136e0aedf61625b5a1d69a6e062dc3",
+    "js/data/enemies.js": "0d85d0597877acfd9ef8a06fc8fdf4078120406b0243b5cebfa632a384de1f4d",
+    "js/data/relics.js": "3edd18ce2d7b02bba73670e2c7fb68b5463b035941e57f38d39afae0ca0e0c2a",
+    "js/data/events.js": "534b5208733f8a2c2f3f9166961bf4f9132d3faab15cf6d298f62bec95f21009",
+    "js/cards.js": "fea718860cef79b58cdf16bd460286e8d3f4f4ea02ca9c47fa87c0b1e95a77d2",
+    "js/enemies.js": "fcb5e2e22fec13ca93cc557fb9e0f7893867bb9b619f1b476386f0737ae692ff",
+    "js/map.js": "31773ba88a197256a946c702ef81c5ca7ade69b27849f52cb32ff672927ef589",
+    "js/relics.js": "04aa897e08ec94815b4fa2b6c9974f83e24765f54916740eab9de67ee57e3c67",
+    "js/events.js": "3c0d9e1d6e88c261c4d70522926578fe331ebff2e3d36dc05195f5e18f88403d",
+    "js/combat.js": "b46c878e2b736ffd759358813e3dbdc73f695a286722fb37bb9656b4646da19a",
+    "js/storage.js": "6756cfeca1acb2f57f677443c7832b2a2b0762fe50f74e2bb4f84cbdabce530b",
+    "js/autotest.js": "cfc412c0271e3b70ab396dd6d9eda7692ac7729910c49968fe9a986df9ab5104"
+  }
+}
