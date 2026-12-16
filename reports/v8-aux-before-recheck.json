@@ -1,0 +1,79 @@
+{
+  "phase": "aux",
+  "created": "2026-12-16T06:38:23.700115+00:00",
+  "results": [
+    {
+      "command": [
+        "node",
+        "tests/audio-measure.cjs",
+        "index.html",
+        "v8-folder"
+      ],
+      "exitCode": 0,
+      "seconds": 10.836,
+      "log": "reports/v8-aux-1.log",
+      "logSha256": "b2778da9af0d790c6cb843d260e7e209646a60428651a1fc7ffbdf647d118dd6"
+    },
+    {
+      "command": [
+        "node",
+        "tests/audio-measure.cjs",
+        "dist/ember-spire-single.html",
+        "v8-single"
+      ],
+      "exitCode": 0,
+      "seconds": 14.27,
+      "log": "reports/v8-aux-2.log",
+      "logSha256": "b2778da9af0d790c6cb843d260e7e209646a60428651a1fc7ffbdf647d118dd6"
+    },
+    {
+      "command": [
+        "node",
+        "tools/v8-merge-regression.cjs",
+        "tests/rapid-touch.cjs",
+        "index.html"
+      ],
+      "exitCode": 0,
+      "seconds": 10.673,
+      "log": "reports/v8-aux-3.log",
+      "logSha256": "a34469bb0d9263c374fc4c4d56ee79a5f467b1656ffed6089a2f92cb717d098e"
+    },
+    {
+      "command": [
+        "node",
+        "tools/v8-merge-regression.cjs",
+        "tests/rapid-touch.cjs",
+        "dist/ember-spire-single.html"
+      ],
+      "exitCode": 0,
+      "seconds": 9.399,
+      "log": "reports/v8-aux-4.log",
+      "logSha256": "260d2b3311ae00a72ffbe4e7e9498997900b89c05703d9e7b506f7949fe32a2a"
+    },
+    {
+      "command": [
+        "node",
+        "tools/v8-merge-regression.cjs",
+        "tests/robustness.cjs",
+        "dist/ember-spire-single.html"
+      ],
+      "exitCode": 1,
+      "seconds": 13.103,
+      "log": "reports/v8-aux-6.log",
+      "logSha256": "a966744c31dbe596ece2c615d9861f7d9898330e188addb584616eafde2642c9"
+    },
+    {
+      "command": [
+        "node",
+        "tools/v8-merge-regression.cjs",
+        "tests/robustness.cjs",
+        "index.html"
+      ],
+      "exitCode": 0,
+      "seconds": 14.563,
+      "log": "reports/v8-aux-5.log",
+      "logSha256": "00929290e33f1d97c5d0a3683aa98fe0cdc3f9d9d597ffef1192b3584e908cc2"
+    }
+  ],
+  "pass": false
+}

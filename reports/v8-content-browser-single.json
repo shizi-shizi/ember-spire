@@ -1,0 +1,113 @@
+{
+  "target": "dist/ember-spire-single.html",
+  "viewports": [
+    {
+      "width": 844,
+      "height": 390
+    },
+    {
+      "width": 667,
+      "height": 375
+    }
+  ],
+  "checks": [
+    {
+      "name": "844x390 weekly challenge displays fixed seed and local-only description",
+      "pass": true
+    },
+    {
+      "name": "844x390 weekly seed is deterministic for the displayed UTC week",
+      "pass": true
+    },
+    {
+      "name": "844x390 weekly challenge starts a normal reachable map with challenge metadata",
+      "pass": true
+    },
+    {
+      "name": "844x390 all 12 new card faces decode through archetype fallback and data-card-id",
+      "pass": true
+    },
+    {
+      "name": "844x390 new enemy has a full in-game codex",
+      "pass": true
+    },
+    {
+      "name": "844x390 scripted browser path reaches a new event through a generated reachable map node",
+      "pass": true
+    },
+    {
+      "name": "844x390 new event choice applies real effects and returns to map",
+      "pass": true
+    },
+    {
+      "name": "844x390 weekly local record updates with attempt and best floor",
+      "pass": true
+    },
+    {
+      "name": "844x390 weekly record survives reload on this device",
+      "pass": true
+    },
+    {
+      "name": "844x390 no horizontal overflow in retention UI",
+      "pass": true
+    },
+    {
+      "name": "667x375 weekly challenge displays fixed seed and local-only description",
+      "pass": true
+    },
+    {
+      "name": "667x375 weekly seed is deterministic for the displayed UTC week",
+      "pass": true
+    },
+    {
+      "name": "667x375 weekly challenge starts a normal reachable map with challenge metadata",
+      "pass": true
+    },
+    {
+      "name": "667x375 all 12 new card faces decode through archetype fallback and data-card-id",
+      "pass": true
+    },
+    {
+      "name": "667x375 new enemy has a full in-game codex",
+      "pass": true
+    },
+    {
+      "name": "667x375 scripted browser path reaches a new event through a generated reachable map node",
+      "pass": true
+    },
+    {
+      "name": "667x375 new event choice applies real effects and returns to map",
+      "pass": true
+    },
+    {
+      "name": "667x375 weekly local record updates with attempt and best floor",
+      "pass": true
+    },
+    {
+      "name": "667x375 weekly record survives reload on this device",
+      "pass": true
+    },
+    {
+      "name": "667x375 no horizontal overflow in retention UI",
+      "pass": true
+    },
+    {
+      "name": "fullscreen five-fix code paths remain present",
+      "pass": true
+    }
+  ],
+  "screenshots": [
+    "shots/v8-content/single-weekly-844x390.png",
+    "shots/v8-content/single-cards-844x390.png",
+    "shots/v8-content/single-event-844x390.png",
+    "shots/v8-content/single-weekly-record-844x390.png",
+    "shots/v8-content/single-weekly-667x375.png",
+    "shots/v8-content/single-cards-667x375.png",
+    "shots/v8-content/single-event-667x375.png",
+    "shots/v8-content/single-weekly-record-667x375.png"
+  ],
+  "errors": [],
+  "external": [],
+  "failed": [],
+  "pass": true
+}

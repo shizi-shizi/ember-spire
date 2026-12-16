@@ -1,0 +1,46 @@
+{
+  "version": "8.0.0",
+  "pass": true,
+  "checks": [
+    {
+      "name": "烈燃 retains the v1-v6 two ember double-output contract",
+      "pass": true
+    },
+    {
+      "name": "回燃 spends two, uses normal output, recovers newest fuel and draws once",
+      "pass": true
+    },
+    {
+      "name": "failed target or cost checks never spend ember, recover, or consume branch",
+      "pass": true
+    },
+    {
+      "name": "recovery empty/power exhaustion cannot create a card or trigger a recovery relic",
+      "pass": true
+    },
+    {
+      "name": "burn, recovery and second burn retain one physical card per UID",
+      "pass": true
+    },
+    {
+      "name": "schema 2 saves preserve chosen branch, provenance, per-turn cap and RNG",
+      "pass": true
+    },
+    {
+      "name": "legacy missing provenance is empty, legacy empower remains valid, bad saves fallback",
+      "pass": true
+    },
+    {
+      "name": "settlement stores bounded build recap once and loads history without recap",
+      "pass": true
+    },
+    {
+      "name": "seed maps and battle operations deterministic with variants and recovery",
+      "pass": true
+    },
+    {
+      "name": "all 14 inherited v5 integration groups including events, ascension and rewards",
+      "pass": true
+    }
+  ]
+}

@@ -1,0 +1,311 @@
+{
+  "schema": 1,
+  "created": "2026-12-16T06:27:01.636Z",
+  "edition": "single",
+  "file": "/home/hatch/workspace/goals/goal/files/roguelike/dist/ember-spire-single.html",
+  "viewports": [
+    "844x390",
+    "667x375"
+  ],
+  "scenarios": [
+    "hit",
+    "burn-chain",
+    "kill"
+  ],
+  "screenshots": [
+    "shots/v8-fx/single/844x390-hit-01.png",
+    "shots/v8-fx/single/844x390-hit-02.png",
+    "shots/v8-fx/single/844x390-hit-03.png",
+    "shots/v8-fx/single/844x390-hit-04.png",
+    "shots/v8-fx/single/844x390-hit-strip.png",
+    "shots/v8-fx/single/844x390-burn-chain-01.png",
+    "shots/v8-fx/single/844x390-burn-chain-02.png",
+    "shots/v8-fx/single/844x390-burn-chain-03.png",
+    "shots/v8-fx/single/844x390-burn-chain-strip.png",
+    "shots/v8-fx/single/844x390-kill-01.png",
+    "shots/v8-fx/single/844x390-kill-02.png",
+    "shots/v8-fx/single/844x390-kill-03.png",
+    "shots/v8-fx/single/844x390-kill-04.png",
+    "shots/v8-fx/single/844x390-kill-strip.png",
+    "shots/v8-fx/single/667x375-hit-01.png",
+    "shots/v8-fx/single/667x375-hit-02.png",
+    "shots/v8-fx/single/667x375-hit-03.png",
+    "shots/v8-fx/single/667x375-hit-04.png",
+    "shots/v8-fx/single/667x375-hit-strip.png",
+    "shots/v8-fx/single/667x375-burn-chain-01.png",
+    "shots/v8-fx/single/667x375-burn-chain-02.png",
+    "shots/v8-fx/single/667x375-burn-chain-03.png",
+    "shots/v8-fx/single/667x375-burn-chain-strip.png",
+    "shots/v8-fx/single/667x375-kill-01.png",
+    "shots/v8-fx/single/667x375-kill-02.png",
+    "shots/v8-fx/single/667x375-kill-03.png",
+    "shots/v8-fx/single/667x375-kill-04.png",
+    "shots/v8-fx/single/667x375-kill-strip.png"
+  ],
+  "checks": [
+    {
+      "viewport": "844x390",
+      "scenario": "hit",
+      "attack": {
+        "uid": "c8",
+        "target": "e1",
+        "hp": 859,
+        "phase": "battle",
+        "card": "借火",
+        "visualState": {
+          "number": 1,
+          "anticipation": 1,
+          "flight": 1,
+          "transients": 16
+        }
+      },
+      "visualState": {
+        "number": 1,
+        "anticipation": 1,
+        "flight": 1,
+        "transients": 16
+      },
+      "strip": "shots/v8-fx/single/844x390-hit-strip.png"
+    },
+    {
+      "viewport": "844x390",
+      "scenario": "burn-chain",
+      "steps": [
+        {
+          "count": 1,
+          "ember": 2,
+          "card": "c8",
+          "chainText": "燃牌 · 余烬入塔",
+          "metric": 1,
+          "visibleBeforeCapture": true,
+          "opacitySamples": [
+            0,
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "count": 2,
+          "ember": 3,
+          "card": "c5",
+          "chainText": "连燃 ×2",
+          "metric": 2,
+          "visibleBeforeCapture": true,
+          "opacitySamples": [
+            0,
+            0,
+            0,
+            0,
+            0.509297
+          ]
+        },
+        {
+          "count": 3,
+          "ember": 4,
+          "card": "c1",
+          "chainText": "连燃 ×3",
+          "metric": 3,
+          "visibleBeforeCapture": true,
+          "opacitySamples": [
+            0,
+            0,
+            0,
+            0,
+            0.998285
+          ]
+        }
+      ],
+      "visualState": {
+        "callouts": [],
+        "cards": 0,
+        "transients": 0
+      },
+      "strip": "shots/v8-fx/single/844x390-burn-chain-strip.png"
+    },
+    {
+      "viewport": "844x390",
+      "scenario": "kill",
+      "attack": {
+        "uid": "c8",
+        "target": "e1",
+        "hp": 0,
+        "phase": "battle",
+        "card": "借火",
+        "visualState": {
+          "number": 0,
+          "anticipation": 1,
+          "flight": 1,
+          "transients": 24
+        }
+      },
+      "visualState": {
+        "phase": "battle",
+        "dead": true,
+        "wave": 1,
+        "ghosts": 2,
+        "deadClass": true,
+        "transients": 39
+      },
+      "strip": "shots/v8-fx/single/844x390-kill-strip.png"
+    },
+    {
+      "viewport": "667x375",
+      "scenario": "hit",
+      "attack": {
+        "uid": "c8",
+        "target": "e1",
+        "hp": 859,
+        "phase": "battle",
+        "card": "借火",
+        "visualState": {
+          "number": 1,
+          "anticipation": 1,
+          "flight": 1,
+          "transients": 16
+        }
+      },
+      "visualState": {
+        "number": 1,
+        "anticipation": 1,
+        "flight": 1,
+        "transients": 16
+      },
+      "strip": "shots/v8-fx/single/667x375-hit-strip.png"
+    },
+    {
+      "viewport": "667x375",
+      "scenario": "burn-chain",
+      "steps": [
+        {
+          "count": 1,
+          "ember": 2,
+          "card": "c8",
+          "chainText": "燃牌 · 余烬入塔",
+          "metric": 1,
+          "visibleBeforeCapture": true,
+          "opacitySamples": [
+            0,
+            0,
+            0,
+            0,
+            0.995658
+          ]
+        },
+        {
+          "count": 2,
+          "ember": 3,
+          "card": "c5",
+          "chainText": "连燃 ×2",
+          "metric": 2,
+          "visibleBeforeCapture": true,
+          "opacitySamples": [
+            0,
+            0,
+            0,
+            0,
+            0.512782
+          ]
+        },
+        {
+          "count": 3,
+          "ember": 4,
+          "card": "c1",
+          "chainText": "连燃 ×3",
+          "metric": 3,
+          "visibleBeforeCapture": true,
+          "opacitySamples": [
+            0,
+            0,
+            0,
+            0,
+            0.513503
+          ]
+        }
+      ],
+      "visualState": {
+        "callouts": [
+          "连燃 ×3"
+        ],
+        "cards": 1,
+        "transients": 21
+      },
+      "strip": "shots/v8-fx/single/667x375-burn-chain-strip.png"
+    },
+    {
+      "viewport": "667x375",
+      "scenario": "kill",
+      "attack": {
+        "uid": "c8",
+        "target": "e1",
+        "hp": 0,
+        "phase": "battle",
+        "card": "借火",
+        "visualState": {
+          "number": 0,
+          "anticipation": 1,
+          "flight": 1,
+          "transients": 24
+        }
+      },
+      "visualState": {
+        "phase": "battle",
+        "dead": true,
+        "wave": 1,
+        "ghosts": 2,
+        "deadClass": true,
+        "transients": 39
+      },
+      "strip": "shots/v8-fx/single/667x375-kill-strip.png"
+    },
+    {
+      "viewport": "844x390",
+      "scenario": "reward-shop-pick",
+      "picks": {
+        "reward": {
+          "exists": true,
+          "count": 1,
+          "ring": 1
+        },
+        "shop": {
+          "exists": true,
+          "count": 1,
+          "ring": 2
+        }
+      }
+    },
+    {
+      "viewport": "667x375",
+      "scenario": "reward-shop-pick",
+      "picks": {
+        "reward": {
+          "exists": true,
+          "count": 1,
+          "ring": 1
+        },
+        "shop": {
+          "exists": true,
+          "count": 1,
+          "ring": 2
+        }
+      }
+    },
+    {
+      "scenario": "reduced-motion",
+      "state": {
+        "reduced": true,
+        "tier": "reduced",
+        "ambient": false,
+        "visibleText": true,
+        "transients": 0
+      }
+    }
+  ],
+  "errors": [],
+  "external": [],
+  "failed": [],
+  "pass": true,
+  "browserVersion": "160.0.8195.19",
+  "finished": "2026-12-16T06:27:33.146Z"
+}

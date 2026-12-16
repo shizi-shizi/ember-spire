@@ -1,0 +1,103 @@
+{
+  "phase": "unit",
+  "created": "2026-12-16T06:47:42.290642+00:00",
+  "results": [
+    {
+      "command": [
+        "node",
+        "tests/engine.test.cjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.501,
+      "log": "reports/v8-unit-1.log",
+      "logSha256": "0981d58a5e86be4ab311da9b1b522535417c820bbb1db385ef4ce8ca3fd436a5"
+    },
+    {
+      "command": [
+        "node",
+        "tools/v8-merge-regression.cjs",
+        "tests/assets.test.cjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.632,
+      "log": "reports/v8-unit-2.log",
+      "logSha256": "e23991f03059cf77ca1497f7d29bb2205124478936c8d58f92552488d1cf3bfe"
+    },
+    {
+      "command": [
+        "node",
+        "tools/v8-merge-regression.cjs",
+        "tests/v7-depth-integration.cjs"
+      ],
+      "exitCode": 0,
+      "seconds": 1.354,
+      "log": "reports/v8-unit-3.log",
+      "logSha256": "7f36352246e7395f5073f22bbc60a5cdcb23eb281ebff2cae3376f48910c8ad7"
+    },
+    {
+      "command": [
+        "node",
+        "tools/v8-merge-regression.cjs",
+        "tests/v7-depth-cards.cjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.621,
+      "log": "reports/v8-unit-4.log",
+      "logSha256": "1afb9fb931fcbe754c747e0956464744c6c7b6f40add288ce4aa60f7f351239c"
+    },
+    {
+      "command": [
+        "node",
+        "tools/v8-merge-regression.cjs",
+        "tests/v7-depth-world.cjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.478,
+      "log": "reports/v8-unit-5.log",
+      "logSha256": "00f511d7c394ad7ef6e17f3f7f539cddfa636103bc3c7c9d1981dee2cb429bf5"
+    },
+    {
+      "command": [
+        "node",
+        "tools/v8-merge-regression.cjs",
+        "tests/v7-depth-ai.cjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.601,
+      "log": "reports/v8-unit-6.log",
+      "logSha256": "eabbda1acb6685bb1621ab8c9cd8955fad8d48d4f1501b2a93728a96f05d8b59"
+    },
+    {
+      "command": [
+        "node",
+        "tools/v8-merge-regression.cjs",
+        "tests/v7-perf-fx.cjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.618,
+      "log": "reports/v8-unit-7.log",
+      "logSha256": "468b61790501690ef7284b0f050c1b827c6f35b0fefcd77d57d6f1c0dce655bd"
+    },
+    {
+      "command": [
+        "node",
+        "tools/v8-content-engine.cjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.795,
+      "log": "reports/v8-unit-8.log",
+      "logSha256": "1fa7472eded6ce3d9f338751ce109dc27de4edf0d67b18fc276419b92bd46251"
+    },
+    {
+      "command": [
+        "node",
+        "tools/v8-merge-retention.cjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.625,
+      "log": "reports/v8-unit-9.log",
+      "logSha256": "f909e0e45e116608404e59edcdc05032e442aab13f9aa834e6bb718eadd78c3d"
+    }
+  ],
+  "pass": true
+}

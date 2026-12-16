@@ -1,0 +1,20 @@
+{
+  "pass": true,
+  "counts": {
+    "cards": 126,
+    "relics": 49,
+    "events": 29,
+    "enemies": 29
+  },
+  "newCards": 12,
+  "newRelics": 6,
+  "newEvents": 5,
+  "newEnemies": 4,
+  "migrations": [
+    1,
+    2,
+    3
+  ],
+  "weeklySeed": 1673439572,
+  "engineChecks": 39
+}

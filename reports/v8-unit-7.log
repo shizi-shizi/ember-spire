@@ -1,0 +1,8 @@
+PASS sustained low FPS requires three complete windows per step
+PASS recovery is six good windows per tier and does not jump tiers
+PASS intermediate FPS breaks low/recovery streaks and invalid values are ignored
+PASS visibility change discards partial windows and hidden samples
+PASS quality state is read-only and uses no save/settings storage
+PASS ambient particle count never exceeds the tier cap while stepping down
+PASS reduced motion schedules no ambient/quality RAF and refuses adaptation
+PASS v6 transient shapes, keyframes, timing and particle counts remain byte-identical

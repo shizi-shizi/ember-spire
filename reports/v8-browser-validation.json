@@ -1,0 +1,139 @@
+{
+  "phase": "browser",
+  "created": "2026-12-16T06:04:30.482990+00:00",
+  "results": [
+    {
+      "command": [
+        "node",
+        "tools/v8-merge-acceptance.cjs",
+        "index.html",
+        "v8-folder"
+      ],
+      "exitCode": 0,
+      "seconds": 355.498,
+      "log": "reports/v8-browser-1.log",
+      "logSha256": "99260aaaa163a7a7e9ff8fe4def669b44ef4bebff1cda15d39163959822f9448"
+    },
+    {
+      "command": [
+        "node",
+        "tools/v8-merge-acceptance.cjs",
+        "dist/ember-spire-single.html",
+        "v8-single"
+      ],
+      "exitCode": 0,
+      "seconds": 386.922,
+      "log": "reports/v8-browser-2.log",
+      "logSha256": "40a605bf2423d93dd894774172692f6929869301346362a421560980ca97ff43"
+    },
+    {
+      "command": [
+        "node",
+        "tools/v8-content-browser.cjs",
+        "index.html"
+      ],
+      "exitCode": 0,
+      "seconds": 20.506,
+      "log": "reports/v8-browser-3.log",
+      "logSha256": "b5f43d8e6a5464c509aed409729a0b934c9bae2a889ab6270fce6fdaa701c1b9"
+    },
+    {
+      "command": [
+        "node",
+        "tools/v8-content-browser.cjs",
+        "dist/ember-spire-single.html"
+      ],
+      "exitCode": 0,
+      "seconds": 23.092,
+      "log": "reports/v8-browser-4.log",
+      "logSha256": "b5f43d8e6a5464c509aed409729a0b934c9bae2a889ab6270fce6fdaa701c1b9"
+    },
+    {
+      "command": [
+        "node",
+        "tools/v8-merge-regression.cjs",
+        "tools/v8-content-fullscreen.cjs",
+        "index.html",
+        "dist/ember-spire-single.html"
+      ],
+      "exitCode": 0,
+      "seconds": 28.971,
+      "log": "reports/v8-browser-5.log",
+      "logSha256": "e26219f22267b11050de9def74c082744062acdf5644a66763f39b80e09982da"
+    },
+    {
+      "command": [
+        "node",
+        "tools/v8-merge-legacy.cjs",
+        "index.html",
+        "dist/ember-spire-single.html"
+      ],
+      "exitCode": 0,
+      "seconds": 110.427,
+      "log": "reports/v8-browser-6.log",
+      "logSha256": "d718ea7bcd53dcdfdb451282305b19966fbd880f14a8952115bd19931fe1d8c0"
+    },
+    {
+      "command": [
+        "node",
+        "tools/v8-fx-browser.cjs",
+        "--file=index.html",
+        "--edition=folder",
+        "--out=reports/v8-fx-browser-folder.json"
+      ],
+      "exitCode": 0,
+      "seconds": 48.199,
+      "log": "reports/v8-browser-7.log",
+      "logSha256": "315a1dfb79959bd69e0de8de549cc2a2541b1e75f793d46ddbfc55bcc3d29f16"
+    },
+    {
+      "command": [
+        "node",
+        "tools/v8-fx-verify.cjs",
+        "--file=index.html",
+        "--out=reports/v8-fx-verify-folder.json"
+      ],
+      "exitCode": 0,
+      "seconds": 34.606,
+      "log": "reports/v8-browser-9.log",
+      "logSha256": "a45fb9f241e593e1d2c9a9811c0cdecc435dbb39c651bde03c976cca65550e33"
+    },
+    {
+      "command": [
+        "node",
+        "tools/v8-fx-verify.cjs",
+        "--file=dist/ember-spire-single.html",
+        "--out=reports/v8-fx-verify-single.json"
+      ],
+      "exitCode": 0,
+      "seconds": 39.504,
+      "log": "reports/v8-browser-10.log",
+      "logSha256": "a45fb9f241e593e1d2c9a9811c0cdecc435dbb39c651bde03c976cca65550e33"
+    },
+    {
+      "command": [
+        "node",
+        "tools/v8-fx-smoke.cjs",
+        "dist/ember-spire-single.html"
+      ],
+      "exitCode": 0,
+      "seconds": 28.086,
+      "log": "reports/v8-browser-11.log",
+      "logSha256": "5cfb62c21e00560026de88771ca2f95a56d845a3460399ea4eb2a4a788d9e4d7"
+    },
+    {
+      "command": [
+        "node",
+        "tools/v8-fx-browser.cjs",
+        "--file=dist/ember-spire-single.html",
+        "--edition=single",
+        "--out=reports/v8-fx-browser-single.json"
+      ],
+      "exitCode": 0,
+      "seconds": 32.089,
+      "log": "reports/v8-browser-8.log",
+      "logSha256": "ed183c3c92fa8d1285f0867f63624e1983dda33997be17294eb8e602fd1facb8"
+    }
+  ],
+  "pass": true
+}

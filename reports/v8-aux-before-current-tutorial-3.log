@@ -1,0 +1,3 @@
+Error: rapid double tap failures: [{"screen":"elite","action":"tutorialStep","occurrence":0,"error":"button disappeared during fixture setup"},{"screen":"elite","action":"tutorialSkip","occurrence":0,"error":"button disappeared during fixture setup"},{"screen":"boss-phase","action":"tutorialStep","occurrence":0,"error":"button disappeared during fixture setup"},{"screen":"boss-phase","action":"tutorialSkip","occurrence":0,"error":"button disappeared during fixture setup"}]
+    at assert (/home/hatch/workspace/goals/goal/files/roguelike/tests/rapid-touch.cjs:3:48)
+    at /home/hatch/workspace/goals/goal/files/roguelike/tests/rapid-touch.cjs:59:2

@@ -32,6 +32,10 @@
     thornqueen:{id:'thornqueen',name:'荆冠女史',hp:100,act:2,elite:true,thorns:3,pattern:[{kind:'debuff',n:5,status:'poison'},g(18),a(7,3)]},
     serpent:{id:'serpent',name:'灯芯蛇',hp:105,act:2,elite:true,pattern:[{kind:'debuff',n:2,status:'burn'},{kind:'debuff',n:3,status:'poison'},a(7,3),g(16),a(17)]},
     empress:{id:'empress',name:'忘川织母',hp:235,act:2,boss:true,pattern:[{kind:'summon',n:1,id:'wisp'},a(8,3),{kind:'debuff',n:2,status:'vulnerable'},{kind:'debuff',n:2,status:'burn'},a(23),g(24)],phaseText:'二相：攻击增强、灼烧加深；召唤预告改为蓄力8。'},
-    wisp:{id:'wisp',name:'失忆灯灵',hp:16,act:2,pattern:[a(5),{kind:'debuff',n:1,status:'weak'},a(7)]}
+    wisp:{id:'wisp',name:'失忆灯灵',hp:16,act:2,pattern:[a(5),{kind:'debuff',n:1,status:'weak'},a(7)]},
+    ashcarrier:{id:'ashcarrier',name:'负薪行者',hp:36,act:1,portrait:'sentry',family:'焚契',summary:'先塞残忆与架盾，再为重击蓄力。',detail:'负薪行者按「塞入1张残忆 → 获得8格挡 → 蓄力4 → 攻击12 → 连击5×2」循环。残忆会在抽到后造成2点生命代价；蓄力会加到下一次攻击。先处理蓄力，或趁它塞牌前尽快压低生命。',pattern:[{kind:'junk',n:1},g(8),{kind:'charge',n:4},a(12),a(5,2)]},
+    emberdebtor:{id:'emberdebtor',name:'借火账吏',hp:49,act:2,portrait:'scribe',family:'焚契',summary:'用灼烧逼迫你停手，随后以蓄力重击追债。',detail:'借火账吏按「施加2灼烧 → 蓄力5 → 攻击16 → 塞入2张残忆 → 获得14格挡 → 连击8×2」循环。灼烧会在你的回合结束时先削格挡、再伤生命；蓄力只强化下一次攻击。',pattern:[{kind:'debuff',n:2,status:'burn'},{kind:'charge',n:5},a(16),{kind:'junk',n:2},g(14),a(8,2)]},
+    cinderwrit:{id:'cinderwrit',name:'封炉契官',hp:84,act:1,elite:true,portrait:'archivist',family:'焚契精英',summary:'以残忆拖慢牌序，再蓄力施展重击。',detail:'封炉契官按「获得14格挡 → 塞入1张残忆 → 蓄力7 → 攻击20 → 施加2灼烧 → 连击7×2」循环。它的蓄力不会因玩家燃牌而增加；灼烧会在你的回合结束时结算。精英奖励与遗物仍按普通路线规则发放。',pattern:[g(14),{kind:'junk',n:1},{kind:'charge',n:7},a(20),{kind:'debuff',n:2,status:'burn'},a(7,2)]},
+    ashnotary:{id:'ashnotary',name:'灰约书吏',hp:116,act:2,elite:true,portrait:'executioner',family:'焚契精英',summary:'先以中毒和残忆扰乱循环，再蓄力压下三段追债。',detail:'灰约书吏按「施加3中毒 → 蓄力8 → 攻击25 → 获得18格挡 → 塞入2张残忆 → 连击9×3」循环。中毒在你的回合开始时无视格挡结算并衰减；蓄力会强化下一次攻击。可先用净化减轻中毒，再用格挡准备三段攻击。',pattern:[{kind:'debuff',n:3,status:'poison'},{kind:'charge',n:8},a(25),g(18),{kind:'junk',n:2},a(9,3)]}
   };
 })(window.ES);

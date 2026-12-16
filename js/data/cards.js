@@ -137,6 +137,21 @@
  v7('ashcadence','灰垒鸣节',1,'技能','guard','稀有',[f('blockPerBurn',1,.5),f('chainEmber',1,1)],{tags:['燃牌','连燃','余烬','格挡'],art:'guard-mirror'});
  v7('smokeseed','烟中留种',1,'技能','poison','普通',[f('poison',3,2),f('chainEmber',1,1)],{tags:['中毒','连燃','余烬'],art:'poison-lotus'});
  v7('charredmap','焦痕路引',1,'技能','guard','普通',[f('block',3,2),f('empowerDraw',1,1)],{neutral:true,faction:'colorless',archetypeTag:'无色',displayArch:'colorless',tags:['无色','烬读','抽牌'],art:'guard-knot'});
+
+ // v8 燃后续行：把燃牌换来的余烬、回收的旧牌与下一轮节奏接成循环。
+ const v8=(id,name,cost,type,arch,rarity,effects,meta)=>add(id,name,cost,type,arch,rarity,effects,Object.assign({v8Card:true,rewardWeight:1.35},meta||{}));
+ v8('coalstep','踏灰成阵',1,'攻击','ember','普通',[f('damagePerBurn',2,1),f('burn',2,1)],{tags:['燃牌','灼烧','攻击']});
+ v8('ashletter','灰烬回信',0,'技能','ember','普通',[f('block',2,2),f('recoverBurn',1,0)],{tags:['回收','格挡','低费']});
+ v8('lamplight','灯下留白',1,'技能','ember','普通',[f('ember',1,1),f('empowerDraw',1,1)],{tags:['余烬','烬读','抽牌']});
+ v8('returnkiln','归炉诀',2,'技能','ember','稀有',[f('recoverBurn',2,1),f('blockPerBurn',1,1)],{tags:['回收','燃牌','格挡']});
+ v8('embertide','余烬潮生',2,'攻击','ember','稀有',[f('damageEmber',5,3,{factor:1.5}),f('burn',2,1)],{tags:['余烬','灼烧','攻击']});
+ v8('smokepulse','青烟续焰',1,'技能','poison','普通',[f('poison',2,1,{all:true}),f('chainEmber',1,1)],{tags:['中毒','连燃','余烬']});
+ v8('venomember','蛊灯回脉',1,'技能','poison','普通',[f('heal',3,2),f('ember',1,1)],{tags:['回复','余烬']});
+ v8('ashvenom','灰毒留痕',1,'攻击','poison','稀有',[f('damagePoison',5,2),f('recoverBurn',1,0)],{tags:['中毒','回收','攻击']});
+ v8('emberguard','焚痕成垒',1,'技能','guard','普通',[f('blockPerBurn',2,1),f('recoverBurn',1,0)],{tags:['燃牌','回收','格挡']});
+ v8('fuelcounter','余烬回锋',1,'攻击','guard','普通',[f('damage',4,2),f('blockPerBurn',2,1)],{tags:['燃牌','格挡','攻击']});
+ v8('ashpledge','灰誓拾薪',1,'技能','guard','稀有',[f('block',5,3),f('recoverBurn',1,0),f('ember',1,1)],{tags:['回收','余烬','格挡']});
+ v8('lastwick','末页灯芯',1,'技能','guard','稀有',[f('block',3,2),f('empowerDraw',1,1)],{neutral:true,faction:'colorless',archetypeTag:'无色',displayArch:'colorless',tags:['无色','烬读','抽牌','格挡']});
  const effectTags={ember:'余烬',damageEmber:'余烬',emberturn:'余烬',burn:'灼烧',burnstrike:'燃牌',afterglow:'燃牌',blockPerBurn:'燃牌',poison:'中毒',poisonDouble:'中毒',venom:'中毒',toxicstrike:'中毒',damagePoison:'中毒',blockPerPoison:'中毒',block:'格挡',retain:'保留格挡',retaliate:'反伤',thorns:'反伤',dex:'敏捷',draw:'抽牌',drawturn:'抽牌',vulnerable:'易伤'};
  Object.values(E.cards).forEach(c=>{
   c.archetypeTag=c.archetypeTag||(c.arch==='ember'?'焚忆':c.arch==='poison'?'幽毒':'铁誓');

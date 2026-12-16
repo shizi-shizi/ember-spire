@@ -1,0 +1,839 @@
+{
+  "version": "8.0.0",
+  "method": "Deterministic same-scene v7/v8 comparison; file://; reduced motion; 844x390 and 667x375. Data-act checked after changing acts and rendering again. All base/upgraded card backgrounds decoded.",
+  "editions": [
+    {
+      "edition": "v7",
+      "file": "versions/v7.html",
+      "viewport": "1440x900",
+      "checks": [
+        {
+          "type": "menu",
+          "noOverflow": true,
+          "hand": [],
+          "actions": []
+        },
+        {
+          "type": "map",
+          "noOverflow": true,
+          "hand": [],
+          "actions": []
+        },
+        {
+          "type": "battle",
+          "noOverflow": true,
+          "hand": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "actions": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "type": "shop",
+          "noOverflow": true,
+          "hand": [],
+          "actions": []
+        }
+      ]
+    },
+    {
+      "edition": "v7",
+      "file": "versions/v7.html",
+      "viewport": "844x390",
+      "checks": [
+        {
+          "type": "menu",
+          "noOverflow": true,
+          "hand": [],
+          "actions": []
+        },
+        {
+          "type": "map",
+          "noOverflow": true,
+          "hand": [],
+          "actions": []
+        },
+        {
+          "type": "battle",
+          "noOverflow": true,
+          "hand": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "actions": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "type": "shop",
+          "noOverflow": true,
+          "hand": [],
+          "actions": []
+        }
+      ]
+    },
+    {
+      "edition": "v7",
+      "file": "versions/v7.html",
+      "viewport": "667x375",
+      "checks": [
+        {
+          "type": "menu",
+          "noOverflow": true,
+          "hand": [],
+          "actions": []
+        },
+        {
+          "type": "map",
+          "noOverflow": true,
+          "hand": [],
+          "actions": []
+        },
+        {
+          "type": "battle",
+          "noOverflow": true,
+          "hand": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "actions": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "type": "shop",
+          "noOverflow": true,
+          "hand": [],
+          "actions": []
+        }
+      ]
+    },
+    {
+      "edition": "folder",
+      "file": "index.html",
+      "viewport": "1440x900",
+      "checks": [
+        {
+          "type": "menu",
+          "noOverflow": true,
+          "hand": [],
+          "actions": []
+        },
+        {
+          "type": "map",
+          "noOverflow": true,
+          "hand": [],
+          "actions": []
+        },
+        {
+          "type": "battle",
+          "noOverflow": true,
+          "hand": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "actions": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "type": "shop",
+          "noOverflow": true,
+          "hand": [],
+          "actions": []
+        }
+      ],
+      "nodes": [
+        {
+          "type": "shop",
+          "first": {
+            "act": "1",
+            "background": "url(\"file:///home/hatch/workspace/goals/goal/files/roguelike/assets/scenes/v7/node-act1.svg\"), radial-gradient(at 30% 67%, rgb(59, 62, 45), rgb(17, 29, 32) 74%)"
+          },
+          "second": {
+            "act": "2",
+            "background": "url(\"file:///home/hatch/workspace/goals/goal/files/roguelike/assets/scenes/v7/node-act2.svg\"), radial-gradient(at 30% 67%, rgb(52, 67, 60), rgb(16, 27, 35) 74%)"
+          },
+          "pass": true
+        },
+        {
+          "type": "event",
+          "first": {
+            "act": "1",
+            "background": "url(\"file:///home/hatch/workspace/goals/goal/files/roguelike/assets/scenes/v7/node-act1.svg\"), radial-gradient(at 30% 67%, rgb(59, 62, 45), rgb(17, 29, 32) 74%)"
+          },
+          "second": {
+            "act": "2",
+            "background": "url(\"file:///home/hatch/workspace/goals/goal/files/roguelike/assets/scenes/v7/node-act2.svg\"), radial-gradient(at 30% 67%, rgb(52, 67, 60), rgb(16, 27, 35) 74%)"
+          },
+          "pass": true
+        },
+        {
+          "type": "rest",
+          "first": {
+            "act": "1",
+            "background": "url(\"file:///home/hatch/workspace/goals/goal/files/roguelike/assets/scenes/v7/node-act1.svg\"), radial-gradient(at 30% 67%, rgb(59, 62, 45), rgb(17, 29, 32) 74%)"
+          },
+          "second": {
+            "act": "2",
+            "background": "url(\"file:///home/hatch/workspace/goals/goal/files/roguelike/assets/scenes/v7/node-act2.svg\"), radial-gradient(at 30% 67%, rgb(52, 67, 60), rgb(16, 27, 35) 74%)"
+          },
+          "pass": true
+        },
+        {
+          "type": "chest",
+          "first": {
+            "act": "1",
+            "background": "url(\"file:///home/hatch/workspace/goals/goal/files/roguelike/assets/scenes/v7/node-act1.svg\"), radial-gradient(at 30% 67%, rgb(59, 62, 45), rgb(17, 29, 32) 74%)"
+          },
+          "second": {
+            "act": "2",
+            "background": "url(\"file:///home/hatch/workspace/goals/goal/files/roguelike/assets/scenes/v7/node-act2.svg\"), radial-gradient(at 30% 67%, rgb(52, 67, 60), rgb(16, 27, 35) 74%)"
+          },
+          "pass": true
+        }
+      ],
+      "cardMappings": {
+        "forms": 252,
+        "originalUniqueArt": 108,
+        "reusedArt": 18,
+        "allDecoded": true,
+        "stableIds": true
+      },
+      "resultRerender": {
+        "won": true,
+        "lost": true
+      },
+      "lockedAchievements": {
+        "count": 20,
+        "minimumOpacity": 0.74
+      }
+    },
+    {
+      "edition": "folder",
+      "file": "index.html",
+      "viewport": "844x390",
+      "checks": [
+        {
+          "type": "menu",
+          "noOverflow": true,
+          "hand": [],
+          "actions": []
+        },
+        {
+          "type": "map",
+          "noOverflow": true,
+          "hand": [],
+          "actions": []
+        },
+        {
+          "type": "battle",
+          "noOverflow": true,
+          "hand": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "actions": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "type": "shop",
+          "noOverflow": true,
+          "hand": [],
+          "actions": []
+        }
+      ],
+      "nodes": [
+        {
+          "type": "shop",
+          "first": {
+            "act": "1",
+            "background": "url(\"file:///home/hatch/workspace/goals/goal/files/roguelike/assets/scenes/v7/node-act1.svg\"), radial-gradient(at 30% 67%, rgb(59, 62, 45), rgb(17, 29, 32) 74%)"
+          },
+          "second": {
+            "act": "2",
+            "background": "url(\"file:///home/hatch/workspace/goals/goal/files/roguelike/assets/scenes/v7/node-act2.svg\"), radial-gradient(at 30% 67%, rgb(52, 67, 60), rgb(16, 27, 35) 74%)"
+          },
+          "pass": true
+        },
+        {
+          "type": "event",
+          "first": {
+            "act": "1",
+            "background": "url(\"file:///home/hatch/workspace/goals/goal/files/roguelike/assets/scenes/v7/node-act1.svg\"), radial-gradient(at 30% 67%, rgb(59, 62, 45), rgb(17, 29, 32) 74%)"
+          },
+          "second": {
+            "act": "2",
+            "background": "url(\"file:///home/hatch/workspace/goals/goal/files/roguelike/assets/scenes/v7/node-act2.svg\"), radial-gradient(at 30% 67%, rgb(52, 67, 60), rgb(16, 27, 35) 74%)"
+          },
+          "pass": true
+        },
+        {
+          "type": "rest",
+          "first": {
+            "act": "1",
+            "background": "url(\"file:///home/hatch/workspace/goals/goal/files/roguelike/assets/scenes/v7/node-act1.svg\"), radial-gradient(at 30% 67%, rgb(59, 62, 45), rgb(17, 29, 32) 74%)"
+          },
+          "second": {
+            "act": "2",
+            "background": "url(\"file:///home/hatch/workspace/goals/goal/files/roguelike/assets/scenes/v7/node-act2.svg\"), radial-gradient(at 30% 67%, rgb(52, 67, 60), rgb(16, 27, 35) 74%)"
+          },
+          "pass": true
+        },
+        {
+          "type": "chest",
+          "first": {
+            "act": "1",
+            "background": "url(\"file:///home/hatch/workspace/goals/goal/files/roguelike/assets/scenes/v7/node-act1.svg\"), radial-gradient(at 30% 67%, rgb(59, 62, 45), rgb(17, 29, 32) 74%)"
+          },
+          "second": {
+            "act": "2",
+            "background": "url(\"file:///home/hatch/workspace/goals/goal/files/roguelike/assets/scenes/v7/node-act2.svg\"), radial-gradient(at 30% 67%, rgb(52, 67, 60), rgb(16, 27, 35) 74%)"
+          },
+          "pass": true
+        }
+      ],
+      "cardMappings": {
+        "forms": 252,
+        "originalUniqueArt": 108,
+        "reusedArt": 18,
+        "allDecoded": true,
+        "stableIds": true
+      },
+      "resultRerender": {
+        "won": true,
+        "lost": true
+      },
+      "lockedAchievements": {
+        "count": 20,
+        "minimumOpacity": 0.74
+      }
+    },
+    {
+      "edition": "folder",
+      "file": "index.html",
+      "viewport": "667x375",
+      "checks": [
+        {
+          "type": "menu",
+          "noOverflow": true,
+          "hand": [],
+          "actions": []
+        },
+        {
+          "type": "map",
+          "noOverflow": true,
+          "hand": [],
+          "actions": []
+        },
+        {
+          "type": "battle",
+          "noOverflow": true,
+          "hand": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "actions": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "type": "shop",
+          "noOverflow": true,
+          "hand": [],
+          "actions": []
+        }
+      ],
+      "nodes": [
+        {
+          "type": "shop",
+          "first": {
+            "act": "1",
+            "background": "url(\"file:///home/hatch/workspace/goals/goal/files/roguelike/assets/scenes/v7/node-act1.svg\"), radial-gradient(at 30% 67%, rgb(59, 62, 45), rgb(17, 29, 32) 74%)"
+          },
+          "second": {
+            "act": "2",
+            "background": "url(\"file:///home/hatch/workspace/goals/goal/files/roguelike/assets/scenes/v7/node-act2.svg\"), radial-gradient(at 30% 67%, rgb(52, 67, 60), rgb(16, 27, 35) 74%)"
+          },
+          "pass": true
+        },
+        {
+          "type": "event",
+          "first": {
+            "act": "1",
+            "background": "url(\"file:///home/hatch/workspace/goals/goal/files/roguelike/assets/scenes/v7/node-act1.svg\"), radial-gradient(at 30% 67%, rgb(59, 62, 45), rgb(17, 29, 32) 74%)"
+          },
+          "second": {
+            "act": "2",
+            "background": "url(\"file:///home/hatch/workspace/goals/goal/files/roguelike/assets/scenes/v7/node-act2.svg\"), radial-gradient(at 30% 67%, rgb(52, 67, 60), rgb(16, 27, 35) 74%)"
+          },
+          "pass": true
+        },
+        {
+          "type": "rest",
+          "first": {
+            "act": "1",
+            "background": "url(\"file:///home/hatch/workspace/goals/goal/files/roguelike/assets/scenes/v7/node-act1.svg\"), radial-gradient(at 30% 67%, rgb(59, 62, 45), rgb(17, 29, 32) 74%)"
+          },
+          "second": {
+            "act": "2",
+            "background": "url(\"file:///home/hatch/workspace/goals/goal/files/roguelike/assets/scenes/v7/node-act2.svg\"), radial-gradient(at 30% 67%, rgb(52, 67, 60), rgb(16, 27, 35) 74%)"
+          },
+          "pass": true
+        },
+        {
+          "type": "chest",
+          "first": {
+            "act": "1",
+            "background": "url(\"file:///home/hatch/workspace/goals/goal/files/roguelike/assets/scenes/v7/node-act1.svg\"), radial-gradient(at 30% 67%, rgb(59, 62, 45), rgb(17, 29, 32) 74%)"
+          },
+          "second": {
+            "act": "2",
+            "background": "url(\"file:///home/hatch/workspace/goals/goal/files/roguelike/assets/scenes/v7/node-act2.svg\"), radial-gradient(at 30% 67%, rgb(52, 67, 60), rgb(16, 27, 35) 74%)"
+          },
+          "pass": true
+        }
+      ],
+      "cardMappings": {
+        "forms": 252,
+        "originalUniqueArt": 108,
+        "reusedArt": 18,
+        "allDecoded": true,
+        "stableIds": true
+      },
+      "resultRerender": {
+        "won": true,
+        "lost": true
+      },
+      "lockedAchievements": {
+        "count": 20,
+        "minimumOpacity": 0.74
+      }
+    },
+    {
+      "edition": "single",
+      "file": "dist/ember-spire-single.html",
+      "viewport": "1440x900",
+      "checks": [
+        {
+          "type": "menu",
+          "noOverflow": true,
+          "hand": [],
+          "actions": []
+        },
+        {
+          "type": "map",
+          "noOverflow": true,
+          "hand": [],
+          "actions": []
+        },
+        {
+          "type": "battle",
+          "noOverflow": true,
+          "hand": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "actions": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "type": "shop",
+          "noOverflow": true,
+          "hand": [],
+          "actions": []
+        }
+      ],
+      "nodes": [
+        {
+          "type": "shop",
+          "first": {
+            "act": "1",
+            "background": "url(\"blob:null/70289532-c23e-42f6-b85e-8d6562701f48\"), radial-gradient(at 30% 67%, rgb(59, 62, 45), rgb(17, 29, 32) 74%)"
+          },
+          "second": {
+            "act": "2",
+            "background": "url(\"blob:null/053c854f-3f15-4089-b45c-fa219044abcd\"), radial-gradient(at 30% 67%, rgb(52, 67, 60), rgb(16, 27, 35) 74%)"
+          },
+          "pass": true
+        },
+        {
+          "type": "event",
+          "first": {
+            "act": "1",
+            "background": "url(\"blob:null/70289532-c23e-42f6-b85e-8d6562701f48\"), radial-gradient(at 30% 67%, rgb(59, 62, 45), rgb(17, 29, 32) 74%)"
+          },
+          "second": {
+            "act": "2",
+            "background": "url(\"blob:null/053c854f-3f15-4089-b45c-fa219044abcd\"), radial-gradient(at 30% 67%, rgb(52, 67, 60), rgb(16, 27, 35) 74%)"
+          },
+          "pass": true
+        },
+        {
+          "type": "rest",
+          "first": {
+            "act": "1",
+            "background": "url(\"blob:null/70289532-c23e-42f6-b85e-8d6562701f48\"), radial-gradient(at 30% 67%, rgb(59, 62, 45), rgb(17, 29, 32) 74%)"
+          },
+          "second": {
+            "act": "2",
+            "background": "url(\"blob:null/053c854f-3f15-4089-b45c-fa219044abcd\"), radial-gradient(at 30% 67%, rgb(52, 67, 60), rgb(16, 27, 35) 74%)"
+          },
+          "pass": true
+        },
+        {
+          "type": "chest",
+          "first": {
+            "act": "1",
+            "background": "url(\"blob:null/70289532-c23e-42f6-b85e-8d6562701f48\"), radial-gradient(at 30% 67%, rgb(59, 62, 45), rgb(17, 29, 32) 74%)"
+          },
+          "second": {
+            "act": "2",
+            "background": "url(\"blob:null/053c854f-3f15-4089-b45c-fa219044abcd\"), radial-gradient(at 30% 67%, rgb(52, 67, 60), rgb(16, 27, 35) 74%)"
+          },
+          "pass": true
+        }
+      ],
+      "cardMappings": {
+        "forms": 252,
+        "originalUniqueArt": 108,
+        "reusedArt": 18,
+        "allDecoded": true,
+        "stableIds": true
+      },
+      "resultRerender": {
+        "won": true,
+        "lost": true
+      },
+      "lockedAchievements": {
+        "count": 20,
+        "minimumOpacity": 0.74
+      }
+    },
+    {
+      "edition": "single",
+      "file": "dist/ember-spire-single.html",
+      "viewport": "844x390",
+      "checks": [
+        {
+          "type": "menu",
+          "noOverflow": true,
+          "hand": [],
+          "actions": []
+        },
+        {
+          "type": "map",
+          "noOverflow": true,
+          "hand": [],
+          "actions": []
+        },
+        {
+          "type": "battle",
+          "noOverflow": true,
+          "hand": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "actions": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "type": "shop",
+          "noOverflow": true,
+          "hand": [],
+          "actions": []
+        }
+      ],
+      "nodes": [
+        {
+          "type": "shop",
+          "first": {
+            "act": "1",
+            "background": "url(\"blob:null/25433b39-f914-4665-a964-00567fc13269\"), radial-gradient(at 30% 67%, rgb(59, 62, 45), rgb(17, 29, 32) 74%)"
+          },
+          "second": {
+            "act": "2",
+            "background": "url(\"blob:null/d628758a-a14f-42d9-8b52-a2a285c5a7a4\"), radial-gradient(at 30% 67%, rgb(52, 67, 60), rgb(16, 27, 35) 74%)"
+          },
+          "pass": true
+        },
+        {
+          "type": "event",
+          "first": {
+            "act": "1",
+            "background": "url(\"blob:null/25433b39-f914-4665-a964-00567fc13269\"), radial-gradient(at 30% 67%, rgb(59, 62, 45), rgb(17, 29, 32) 74%)"
+          },
+          "second": {
+            "act": "2",
+            "background": "url(\"blob:null/d628758a-a14f-42d9-8b52-a2a285c5a7a4\"), radial-gradient(at 30% 67%, rgb(52, 67, 60), rgb(16, 27, 35) 74%)"
+          },
+          "pass": true
+        },
+        {
+          "type": "rest",
+          "first": {
+            "act": "1",
+            "background": "url(\"blob:null/25433b39-f914-4665-a964-00567fc13269\"), radial-gradient(at 30% 67%, rgb(59, 62, 45), rgb(17, 29, 32) 74%)"
+          },
+          "second": {
+            "act": "2",
+            "background": "url(\"blob:null/d628758a-a14f-42d9-8b52-a2a285c5a7a4\"), radial-gradient(at 30% 67%, rgb(52, 67, 60), rgb(16, 27, 35) 74%)"
+          },
+          "pass": true
+        },
+        {
+          "type": "chest",
+          "first": {
+            "act": "1",
+            "background": "url(\"blob:null/25433b39-f914-4665-a964-00567fc13269\"), radial-gradient(at 30% 67%, rgb(59, 62, 45), rgb(17, 29, 32) 74%)"
+          },
+          "second": {
+            "act": "2",
+            "background": "url(\"blob:null/d628758a-a14f-42d9-8b52-a2a285c5a7a4\"), radial-gradient(at 30% 67%, rgb(52, 67, 60), rgb(16, 27, 35) 74%)"
+          },
+          "pass": true
+        }
+      ],
+      "cardMappings": {
+        "forms": 252,
+        "originalUniqueArt": 108,
+        "reusedArt": 18,
+        "allDecoded": true,
+        "stableIds": true
+      },
+      "resultRerender": {
+        "won": true,
+        "lost": true
+      },
+      "lockedAchievements": {
+        "count": 20,
+        "minimumOpacity": 0.74
+      }
+    },
+    {
+      "edition": "single",
+      "file": "dist/ember-spire-single.html",
+      "viewport": "667x375",
+      "checks": [
+        {
+          "type": "menu",
+          "noOverflow": true,
+          "hand": [],
+          "actions": []
+        },
+        {
+          "type": "map",
+          "noOverflow": true,
+          "hand": [],
+          "actions": []
+        },
+        {
+          "type": "battle",
+          "noOverflow": true,
+          "hand": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "actions": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "type": "shop",
+          "noOverflow": true,
+          "hand": [],
+          "actions": []
+        }
+      ],
+      "nodes": [
+        {
+          "type": "shop",
+          "first": {
+            "act": "1",
+            "background": "url(\"blob:null/747358a7-5a82-4169-88ae-2064114fae7c\"), radial-gradient(at 30% 67%, rgb(59, 62, 45), rgb(17, 29, 32) 74%)"
+          },
+          "second": {
+            "act": "2",
+            "background": "url(\"blob:null/91cbdb28-3203-4d40-b874-3d6ffbd47d27\"), radial-gradient(at 30% 67%, rgb(52, 67, 60), rgb(16, 27, 35) 74%)"
+          },
+          "pass": true
+        },
+        {
+          "type": "event",
+          "first": {
+            "act": "1",
+            "background": "url(\"blob:null/747358a7-5a82-4169-88ae-2064114fae7c\"), radial-gradient(at 30% 67%, rgb(59, 62, 45), rgb(17, 29, 32) 74%)"
+          },
+          "second": {
+            "act": "2",
+            "background": "url(\"blob:null/91cbdb28-3203-4d40-b874-3d6ffbd47d27\"), radial-gradient(at 30% 67%, rgb(52, 67, 60), rgb(16, 27, 35) 74%)"
+          },
+          "pass": true
+        },
+        {
+          "type": "rest",
+          "first": {
+            "act": "1",
+            "background": "url(\"blob:null/747358a7-5a82-4169-88ae-2064114fae7c\"), radial-gradient(at 30% 67%, rgb(59, 62, 45), rgb(17, 29, 32) 74%)"
+          },
+          "second": {
+            "act": "2",
+            "background": "url(\"blob:null/91cbdb28-3203-4d40-b874-3d6ffbd47d27\"), radial-gradient(at 30% 67%, rgb(52, 67, 60), rgb(16, 27, 35) 74%)"
+          },
+          "pass": true
+        },
+        {
+          "type": "chest",
+          "first": {
+            "act": "1",
+            "background": "url(\"blob:null/747358a7-5a82-4169-88ae-2064114fae7c\"), radial-gradient(at 30% 67%, rgb(59, 62, 45), rgb(17, 29, 32) 74%)"
+          },
+          "second": {
+            "act": "2",
+            "background": "url(\"blob:null/91cbdb28-3203-4d40-b874-3d6ffbd47d27\"), radial-gradient(at 30% 67%, rgb(52, 67, 60), rgb(16, 27, 35) 74%)"
+          },
+          "pass": true
+        }
+      ],
+      "cardMappings": {
+        "forms": 252,
+        "originalUniqueArt": 108,
+        "reusedArt": 18,
+        "allDecoded": true,
+        "stableIds": true
+      },
+      "resultRerender": {
+        "won": true,
+        "lost": true
+      },
+      "lockedAchievements": {
+        "count": 20,
+        "minimumOpacity": 0.74
+      }
+    }
+  ],
+  "screenshots": [
+    "shots/v8-merge/v7-1440x900-menu.png",
+    "shots/v8-merge/v7-1440x900-map.png",
+    "shots/v8-merge/v7-1440x900-battle.png",
+    "shots/v8-merge/v7-1440x900-shop.png",
+    "shots/v8-merge/v7-844x390-menu.png",
+    "shots/v8-merge/v7-844x390-map.png",
+    "shots/v8-merge/v7-844x390-battle.png",
+    "shots/v8-merge/v7-844x390-shop.png",
+    "shots/v8-merge/v7-667x375-menu.png",
+    "shots/v8-merge/v7-667x375-map.png",
+    "shots/v8-merge/v7-667x375-battle.png",
+    "shots/v8-merge/v7-667x375-shop.png",
+    "shots/v8-merge/folder-1440x900-menu.png",
+    "shots/v8-merge/folder-1440x900-map.png",
+    "shots/v8-merge/folder-1440x900-battle.png",
+    "shots/v8-merge/folder-1440x900-shop.png",
+    "shots/v8-merge/folder-1440x900-shop-act2.png",
+    "shots/v8-merge/folder-1440x900-event-act2.png",
+    "shots/v8-merge/folder-844x390-menu.png",
+    "shots/v8-merge/folder-844x390-map.png",
+    "shots/v8-merge/folder-844x390-battle.png",
+    "shots/v8-merge/folder-844x390-shop.png",
+    "shots/v8-merge/folder-844x390-shop-act2.png",
+    "shots/v8-merge/folder-844x390-event-act2.png",
+    "shots/v8-merge/folder-667x375-menu.png",
+    "shots/v8-merge/folder-667x375-map.png",
+    "shots/v8-merge/folder-667x375-battle.png",
+    "shots/v8-merge/folder-667x375-shop.png",
+    "shots/v8-merge/folder-667x375-shop-act2.png",
+    "shots/v8-merge/folder-667x375-event-act2.png",
+    "shots/v8-merge/single-1440x900-menu.png",
+    "shots/v8-merge/single-1440x900-map.png",
+    "shots/v8-merge/single-1440x900-battle.png",
+    "shots/v8-merge/single-1440x900-shop.png",
+    "shots/v8-merge/single-1440x900-shop-act2.png",
+    "shots/v8-merge/single-1440x900-event-act2.png",
+    "shots/v8-merge/single-844x390-menu.png",
+    "shots/v8-merge/single-844x390-map.png",
+    "shots/v8-merge/single-844x390-battle.png",
+    "shots/v8-merge/single-844x390-shop.png",
+    "shots/v8-merge/single-844x390-shop-act2.png",
+    "shots/v8-merge/single-844x390-event-act2.png",
+    "shots/v8-merge/single-667x375-menu.png",
+    "shots/v8-merge/single-667x375-map.png",
+    "shots/v8-merge/single-667x375-battle.png",
+    "shots/v8-merge/single-667x375-shop.png",
+    "shots/v8-merge/single-667x375-shop-act2.png",
+    "shots/v8-merge/single-667x375-event-act2.png"
+  ],
+  "errors": [],
+  "external": [],
+  "failed": [],
+  "internalBlobAborts": [],
+  "pass": true,
+  "comparison": "shots/v8-merge/v7-v8-comparison.png"
+}

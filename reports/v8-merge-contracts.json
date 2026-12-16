@@ -1,0 +1,2214 @@
+{
+  "created": "2026-12-16T06:49:48.953Z",
+  "checks": [
+    {
+      "name": "folder-1440x900 exact product/schema",
+      "pass": true
+    },
+    {
+      "name": "folder-1440x900 visible five-card group 0",
+      "pass": true,
+      "detail": [
+        {
+          "id": "coalstep",
+          "art": "url(\"../assets/cards/ember-lantern.svg\")",
+          "background": "linear-gradient(0deg, rgb(11, 23, 24) 0%, rgba(13, 27, 27, 0.85) 20%, rgba(14, 25, 25, 0.333) 40%, rgba(0, 0, 0, 0) 63%), url(\"file:///home/hatch/workspace/goals/goal/files/roguelike/assets/cards/ember-lantern.svg\"), none",
+          "box": {
+            "x": 309.2071838378906,
+            "y": 703.4908447265625,
+            "width": 153.69415283203125,
+            "height": 196.27734375,
+            "top": 703.4908447265625,
+            "right": 462.9013366699219,
+            "bottom": 899.7681884765625,
+            "left": 309.2071838378906
+          }
+        },
+        {
+          "id": "ashletter",
+          "art": "url(\"../assets/cards/ember-seal.svg\")",
+          "background": "linear-gradient(0deg, rgb(11, 23, 24) 0%, rgba(13, 27, 27, 0.85) 20%, rgba(14, 25, 25, 0.333) 40%, rgba(0, 0, 0, 0) 63%), url(\"file:///home/hatch/workspace/goals/goal/files/roguelike/assets/cards/ember-seal.svg\"), none",
+          "box": {
+            "x": 467.0772399902344,
+            "y": 702.1800537109375,
+            "width": 148.89810180664062,
+            "height": 192.7047119140625,
+            "top": 702.1800537109375,
+            "right": 615.975341796875,
+            "bottom": 894.884765625,
+            "left": 467.0772399902344
+          }
+        },
+        {
+          "id": "lamplight",
+          "art": "url(\"../assets/cards/ember-lantern.svg\")",
+          "background": "linear-gradient(0deg, rgb(11, 23, 24) 0%, rgba(13, 27, 27, 0.85) 20%, rgba(14, 25, 25, 0.333) 40%, rgba(0, 0, 0, 0) 63%), url(\"file:///home/hatch/workspace/goals/goal/files/roguelike/assets/cards/ember-lantern.svg\"), none",
+          "box": {
+            "x": 625,
+            "y": 703,
+            "width": 144,
+            "height": 189,
+            "top": 703,
+            "right": 769,
+            "bottom": 892,
+            "left": 625
+          }
+        },
+        {
+          "id": "returnkiln",
+          "art": "url(\"../assets/cards/ember-seal.svg\")",
+          "background": "linear-gradient(0deg, rgb(11, 23, 24) 0%, rgba(13, 27, 27, 0.85) 20%, rgba(14, 25, 25, 0.333) 40%, rgba(0, 0, 0, 0) 63%), url(\"file:///home/hatch/workspace/goals/goal/files/roguelike/assets/cards/ember-seal.svg\"), none",
+          "box": {
+            "x": 778.024658203125,
+            "y": 702.1800537109375,
+            "width": 148.89813232421875,
+            "height": 192.7047119140625,
+            "top": 702.1800537109375,
+            "right": 926.9227905273438,
+            "bottom": 894.884765625,
+            "left": 778.024658203125
+          }
+        },
+        {
+          "id": "embertide",
+          "art": "url(\"../assets/cards/ember-lantern.svg\")",
+          "background": "linear-gradient(0deg, rgb(11, 23, 24) 0%, rgba(13, 27, 27, 0.85) 20%, rgba(14, 25, 25, 0.333) 40%, rgba(0, 0, 0, 0) 63%), url(\"file:///home/hatch/workspace/goals/goal/files/roguelike/assets/cards/ember-lantern.svg\"), none",
+          "box": {
+            "x": 931.0986938476562,
+            "y": 703.4908447265625,
+            "width": 153.69415283203125,
+            "height": 196.27734375,
+            "top": 703.4908447265625,
+            "right": 1084.7928466796875,
+            "bottom": 899.7681884765625,
+            "left": 931.0986938476562
+          }
+        }
+      ]
+    },
+    {
+      "name": "folder-1440x900 visible five-card group 1",
+      "pass": true,
+      "detail": [
+        {
+          "id": "smokepulse",
+          "art": "url(\"../assets/cards/poison-lotus.svg\")",
+          "background": "linear-gradient(0deg, rgb(11, 23, 24) 0%, rgba(13, 27, 27, 0.85) 20%, rgba(14, 25, 25, 0.333) 40%, rgba(0, 0, 0, 0) 63%), url(\"file:///home/hatch/workspace/goals/goal/files/roguelike/assets/cards/poison-lotus.svg\"), none",
+          "box": {
+            "x": 309.2071838378906,
+            "y": 703.4908447265625,
+            "width": 153.69415283203125,
+            "height": 196.27734375,
+            "top": 703.4908447265625,
+            "right": 462.9013366699219,
+            "bottom": 899.7681884765625,
+            "left": 309.2071838378906
+          }
+        },
+        {
+          "id": "venomember",
+          "art": "url(\"../assets/cards/poison-moth.svg\")",
+          "background": "linear-gradient(0deg, rgb(11, 23, 24) 0%, rgba(13, 27, 27, 0.85) 20%, rgba(14, 25, 25, 0.333) 40%, rgba(0, 0, 0, 0) 63%), url(\"file:///home/hatch/workspace/goals/goal/files/roguelike/assets/cards/poison-moth.svg\"), none",
+          "box": {
+            "x": 467.0772399902344,
+            "y": 702.1800537109375,
+            "width": 148.89810180664062,
+            "height": 192.7047119140625,
+            "top": 702.1800537109375,
+            "right": 615.975341796875,
+            "bottom": 894.884765625,
+            "left": 467.0772399902344
+          }
+        },
+        {
+          "id": "ashvenom",
+          "art": "url(\"../assets/cards/poison-moth.svg\")",
+          "background": "linear-gradient(0deg, rgb(11, 23, 24) 0%, rgba(13, 27, 27, 0.85) 20%, rgba(14, 25, 25, 0.333) 40%, rgba(0, 0, 0, 0) 63%), url(\"file:///home/hatch/workspace/goals/goal/files/roguelike/assets/cards/poison-moth.svg\"), none",
+          "box": {
+            "x": 625,
+            "y": 703,
+            "width": 144,
+            "height": 189,
+            "top": 703,
+            "right": 769,
+            "bottom": 892,
+            "left": 625
+          }
+        },
+        {
+          "id": "emberguard",
+          "art": "url(\"../assets/cards/guard-knot.svg\")",
+          "background": "linear-gradient(0deg, rgb(11, 23, 24) 0%, rgba(13, 27, 27, 0.85) 20%, rgba(14, 25, 25, 0.333) 40%, rgba(0, 0, 0, 0) 63%), url(\"file:///home/hatch/workspace/goals/goal/files/roguelike/assets/cards/guard-knot.svg\"), none",
+          "box": {
+            "x": 778.024658203125,
+            "y": 702.1800537109375,
+            "width": 148.89813232421875,
+            "height": 192.7047119140625,
+            "top": 702.1800537109375,
+            "right": 926.9227905273438,
+            "bottom": 894.884765625,
+            "left": 778.024658203125
+          }
+        },
+        {
+          "id": "fuelcounter",
+          "art": "url(\"../assets/cards/guard-mirror.svg\")",
+          "background": "linear-gradient(0deg, rgb(11, 23, 24) 0%, rgba(13, 27, 27, 0.85) 20%, rgba(14, 25, 25, 0.333) 40%, rgba(0, 0, 0, 0) 63%), url(\"file:///home/hatch/workspace/goals/goal/files/roguelike/assets/cards/guard-mirror.svg\"), none",
+          "box": {
+            "x": 931.0986938476562,
+            "y": 703.4908447265625,
+            "width": 153.69415283203125,
+            "height": 196.27734375,
+            "top": 703.4908447265625,
+            "right": 1084.7928466796875,
+            "bottom": 899.7681884765625,
+            "left": 931.0986938476562
+          }
+        }
+      ]
+    },
+    {
+      "name": "folder-1440x900 visible five-card group 2",
+      "pass": true,
+      "detail": [
+        {
+          "id": "ashpledge",
+          "art": "url(\"../assets/cards/guard-knot.svg\")",
+          "background": "linear-gradient(0deg, rgb(11, 23, 24) 0%, rgba(13, 27, 27, 0.85) 20%, rgba(14, 25, 25, 0.333) 40%, rgba(0, 0, 0, 0) 63%), url(\"file:///home/hatch/workspace/goals/goal/files/roguelike/assets/cards/guard-knot.svg\"), none",
+          "box": {
+            "x": 309.2071838378906,
+            "y": 703.4908447265625,
+            "width": 153.69415283203125,
+            "height": 196.27734375,
+            "top": 703.4908447265625,
+            "right": 462.9013366699219,
+            "bottom": 899.7681884765625,
+            "left": 309.2071838378906
+          }
+        },
+        {
+          "id": "lastwick",
+          "art": "url(\"../assets/cards/guard-knot.svg\")",
+          "background": "linear-gradient(0deg, rgb(11, 23, 24) 0%, rgba(13, 27, 27, 0.85) 20%, rgba(14, 25, 25, 0.333) 40%, rgba(0, 0, 0, 0) 63%), url(\"file:///home/hatch/workspace/goals/goal/files/roguelike/assets/cards/guard-knot.svg\"), none",
+          "box": {
+            "x": 467.0772399902344,
+            "y": 702.1800537109375,
+            "width": 148.89810180664062,
+            "height": 192.7047119140625,
+            "top": 702.1800537109375,
+            "right": 615.975341796875,
+            "bottom": 894.884765625,
+            "left": 467.0772399902344
+          }
+        },
+        {
+          "id": "cut",
+          "art": "url('../assets/cards/v7/cut.svg')",
+          "background": "linear-gradient(0deg, rgb(11, 23, 24) 0%, rgba(13, 27, 27, 0.85) 20%, rgba(14, 25, 25, 0.333) 40%, rgba(0, 0, 0, 0) 63%), url(\"file:///home/hatch/workspace/goals/goal/files/roguelike/assets/cards/v7/cut.svg\"), none",
+          "box": {
+            "x": 625,
+            "y": 703,
+            "width": 144,
+            "height": 189,
+            "top": 703,
+            "right": 769,
+            "bottom": 892,
+            "left": 625
+          }
+        },
+        {
+          "id": "guard",
+          "art": "url('../assets/cards/v7/guard.svg')",
+          "background": "linear-gradient(0deg, rgb(11, 23, 24) 0%, rgba(13, 27, 27, 0.85) 20%, rgba(14, 25, 25, 0.333) 40%, rgba(0, 0, 0, 0) 63%), url(\"file:///home/hatch/workspace/goals/goal/files/roguelike/assets/cards/v7/guard.svg\"), none",
+          "box": {
+            "x": 778.024658203125,
+            "y": 702.1800537109375,
+            "width": 148.89813232421875,
+            "height": 192.7047119140625,
+            "top": 702.1800537109375,
+            "right": 926.9227905273438,
+            "bottom": 894.884765625,
+            "left": 778.024658203125
+          }
+        },
+        {
+          "id": "needle",
+          "art": "url('../assets/cards/v7/needle.svg')",
+          "background": "linear-gradient(0deg, rgb(11, 23, 24) 0%, rgba(13, 27, 27, 0.85) 20%, rgba(14, 25, 25, 0.333) 40%, rgba(0, 0, 0, 0) 63%), url(\"file:///home/hatch/workspace/goals/goal/files/roguelike/assets/cards/v7/needle.svg\"), none",
+          "box": {
+            "x": 931.0986938476562,
+            "y": 703.4908447265625,
+            "width": 153.69415283203125,
+            "height": 196.27734375,
+            "top": 703.4908447265625,
+            "right": 1084.7928466796875,
+            "bottom": 899.7681884765625,
+            "left": 931.0986938476562
+          }
+        }
+      ]
+    },
+    {
+      "name": "folder-1440x900 event fuelcontract",
+      "pass": true
+    },
+    {
+      "name": "folder-1440x900 event ashmarket",
+      "pass": true
+    },
+    {
+      "name": "folder-1440x900 event cinderchoir",
+      "pass": true
+    },
+    {
+      "name": "folder-1440x900 event blueashledger",
+      "pass": true
+    },
+    {
+      "name": "folder-1440x900 event kilnreply",
+      "pass": true
+    },
+    {
+      "name": "folder-1440x900 weekly layout",
+      "pass": true
+    },
+    {
+      "name": "folder-1440x900 weekly saved journey warden",
+      "pass": true,
+      "detail": {
+        "char": "warden",
+        "seed": 1673439572,
+        "route": "[[{\"id\":\"1-0-0\",\"row\":0,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-0-1\",\"row\":0,\"lane\":1,\"type\":\"fight\",\"done\":false},{\"id\":\"1-0-2\",\"row\":0,\"lane\":2,\"type\":\"fight\",\"done\":false}],[{\"id\":\"1-1-0\",\"row\":1,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-1-1\",\"row\":1,\"lane\":1,\"type\":\"event\",\"done\":false},{\"id\":\"1-1-2\",\"row\":1,\"lane\":2,\"type\":\"chest\",\"done\":false}],[{\"id\":\"1-2-0\",\"row\":2,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-2-1\",\"row\":2,\"lane\":1,\"type\":\"rest\",\"done\":false},{\"id\":\"1-2-2\",\"row\":2,\"lane\":2,\"type\":\"event\",\"done\":false}],[{\"id\":\"1-3-0\",\"row\":3,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-3-1\",\"row\":3,\"lane\":1,\"type\":\"elite\",\"done\":false,\"variant\":\"tithe\"},{\"id\":\"1-3-2\",\"row\":3,\"lane\":2,\"type\":\"fight\",\"done\":false}],[{\"id\":\"1-4-0\",\"row\":4,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-4-1\",\"row\":4,\"lane\":1,\"type\":\"fight\",\"done\":false},{\"id\":\"1-4-2\",\"row\":4,\"lane\":2,\"type\":\"fight\",\"done\":false}],[{\"id\":\"1-5-0\",\"row\":5,\"lane\":0,\"type\":\"event\",\"done\":false},{\"id\":\"1-5-1\",\"row\":5,\"lane\":1,\"type\":\"rest\",\"done\":false},{\"id\":\"1-5-2\",\"row\":5,\"lane\":2,\"type\":\"fight\",\"done\":false}],[{\"id\":\"1-6-0\",\"row\":6,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-6-1\",\"row\":6,\"lane\":1,\"type\":\"fight\",\"done\":false},{\"id\":\"1-6-2\",\"row\":6,\"lane\":2,\"type\":\"fight\",\"done\":false}],[{\"id\":\"1-7-0\",\"row\":7,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-7-1\",\"row\":7,\"lane\":1,\"type\":\"fight\",\"done\":false},{\"id\":\"1-7-2\",\"row\":7,\"lane\":2,\"type\":\"elite\",\"done\":false,\"variant\":\"cinderseal\"}],[{\"id\":\"1-8-0\",\"row\":8,\"lane\":0,\"type\":\"event\",\"done\":false},{\"id\":\"1-8-1\",\"row\":8,\"lane\":1,\"type\":\"shop\",\"done\":false},{\"id\":\"1-8-2\",\"row\":8,\"lane\":2,\"type\":\"fight\",\"done\":false}],[{\"id\":\"1-9-0\",\"row\":9,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-9-1\",\"row\":9,\"lane\":1,\"type\":\"event\",\"done\":false},{\"id\":\"1-9-2\",\"row\":9,\"lane\":2,\"type\":\"fight\",\"done\":false}],[{\"id\":\"1-10-0\",\"row\":10,\"lane\":0,\"type\":\"rest\",\"done\":false},{\"id\":\"1-10-1\",\"row\":10,\"lane\":1,\"type\":\"rest\",\"done\":false},{\"id\":\"1-10-2\",\"row\":10,\"lane\":2,\"type\":\"rest\",\"done\":false}],[{\"id\":\"1-11-0\",\"row\":11,\"lane\":0,\"type\":\"boss\",\"done\":false}]]",
+        "saved": true
+      }
+    },
+    {
+      "name": "folder-1440x900 weekly saved journey herbalist",
+      "pass": true,
+      "detail": {
+        "char": "herbalist",
+        "seed": 1673439572,
+        "route": "[[{\"id\":\"1-0-0\",\"row\":0,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-0-1\",\"row\":0,\"lane\":1,\"type\":\"fight\",\"done\":false},{\"id\":\"1-0-2\",\"row\":0,\"lane\":2,\"type\":\"fight\",\"done\":false}],[{\"id\":\"1-1-0\",\"row\":1,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-1-1\",\"row\":1,\"lane\":1,\"type\":\"event\",\"done\":false},{\"id\":\"1-1-2\",\"row\":1,\"lane\":2,\"type\":\"chest\",\"done\":false}],[{\"id\":\"1-2-0\",\"row\":2,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-2-1\",\"row\":2,\"lane\":1,\"type\":\"rest\",\"done\":false},{\"id\":\"1-2-2\",\"row\":2,\"lane\":2,\"type\":\"event\",\"done\":false}],[{\"id\":\"1-3-0\",\"row\":3,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-3-1\",\"row\":3,\"lane\":1,\"type\":\"elite\",\"done\":false,\"variant\":\"tithe\"},{\"id\":\"1-3-2\",\"row\":3,\"lane\":2,\"type\":\"fight\",\"done\":false}],[{\"id\":\"1-4-0\",\"row\":4,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-4-1\",\"row\":4,\"lane\":1,\"type\":\"fight\",\"done\":false},{\"id\":\"1-4-2\",\"row\":4,\"lane\":2,\"type\":\"fight\",\"done\":false}],[{\"id\":\"1-5-0\",\"row\":5,\"lane\":0,\"type\":\"event\",\"done\":false},{\"id\":\"1-5-1\",\"row\":5,\"lane\":1,\"type\":\"rest\",\"done\":false},{\"id\":\"1-5-2\",\"row\":5,\"lane\":2,\"type\":\"fight\",\"done\":false}],[{\"id\":\"1-6-0\",\"row\":6,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-6-1\",\"row\":6,\"lane\":1,\"type\":\"fight\",\"done\":false},{\"id\":\"1-6-2\",\"row\":6,\"lane\":2,\"type\":\"fight\",\"done\":false}],[{\"id\":\"1-7-0\",\"row\":7,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-7-1\",\"row\":7,\"lane\":1,\"type\":\"fight\",\"done\":false},{\"id\":\"1-7-2\",\"row\":7,\"lane\":2,\"type\":\"elite\",\"done\":false,\"variant\":\"cinderseal\"}],[{\"id\":\"1-8-0\",\"row\":8,\"lane\":0,\"type\":\"event\",\"done\":false},{\"id\":\"1-8-1\",\"row\":8,\"lane\":1,\"type\":\"shop\",\"done\":false},{\"id\":\"1-8-2\",\"row\":8,\"lane\":2,\"type\":\"fight\",\"done\":false}],[{\"id\":\"1-9-0\",\"row\":9,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-9-1\",\"row\":9,\"lane\":1,\"type\":\"event\",\"done\":false},{\"id\":\"1-9-2\",\"row\":9,\"lane\":2,\"type\":\"fight\",\"done\":false}],[{\"id\":\"1-10-0\",\"row\":10,\"lane\":0,\"type\":\"rest\",\"done\":false},{\"id\":\"1-10-1\",\"row\":10,\"lane\":1,\"type\":\"rest\",\"done\":false},{\"id\":\"1-10-2\",\"row\":10,\"lane\":2,\"type\":\"rest\",\"done\":false}],[{\"id\":\"1-11-0\",\"row\":11,\"lane\":0,\"type\":\"boss\",\"done\":false}]]",
+        "saved": true
+      }
+    },
+    {
+      "name": "folder-1440x900 weekly saved journey lamplighter",
+      "pass": true,
+      "detail": {
+        "char": "lamplighter",
+        "seed": 1673439572,
+        "route": "[[{\"id\":\"1-0-0\",\"row\":0,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-0-1\",\"row\":0,\"lane\":1,\"type\":\"fight\",\"done\":false},{\"id\":\"1-0-2\",\"row\":0,\"lane\":2,\"type\":\"fight\",\"done\":false}],[{\"id\":\"1-1-0\",\"row\":1,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-1-1\",\"row\":1,\"lane\":1,\"type\":\"event\",\"done\":false},{\"id\":\"1-1-2\",\"row\":1,\"lane\":2,\"type\":\"chest\",\"done\":false}],[{\"id\":\"1-2-0\",\"row\":2,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-2-1\",\"row\":2,\"lane\":1,\"type\":\"rest\",\"done\":false},{\"id\":\"1-2-2\",\"row\":2,\"lane\":2,\"type\":\"event\",\"done\":false}],[{\"id\":\"1-3-0\",\"row\":3,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-3-1\",\"row\":3,\"lane\":1,\"type\":\"elite\",\"done\":false,\"variant\":\"tithe\"},{\"id\":\"1-3-2\",\"row\":3,\"lane\":2,\"type\":\"fight\",\"done\":false}],[{\"id\":\"1-4-0\",\"row\":4,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-4-1\",\"row\":4,\"lane\":1,\"type\":\"fight\",\"done\":false},{\"id\":\"1-4-2\",\"row\":4,\"lane\":2,\"type\":\"fight\",\"done\":false}],[{\"id\":\"1-5-0\",\"row\":5,\"lane\":0,\"type\":\"event\",\"done\":false},{\"id\":\"1-5-1\",\"row\":5,\"lane\":1,\"type\":\"rest\",\"done\":false},{\"id\":\"1-5-2\",\"row\":5,\"lane\":2,\"type\":\"fight\",\"done\":false}],[{\"id\":\"1-6-0\",\"row\":6,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-6-1\",\"row\":6,\"lane\":1,\"type\":\"fight\",\"done\":false},{\"id\":\"1-6-2\",\"row\":6,\"lane\":2,\"type\":\"fight\",\"done\":false}],[{\"id\":\"1-7-0\",\"row\":7,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-7-1\",\"row\":7,\"lane\":1,\"type\":\"fight\",\"done\":false},{\"id\":\"1-7-2\",\"row\":7,\"lane\":2,\"type\":\"elite\",\"done\":false,\"variant\":\"cinderseal\"}],[{\"id\":\"1-8-0\",\"row\":8,\"lane\":0,\"type\":\"event\",\"done\":false},{\"id\":\"1-8-1\",\"row\":8,\"lane\":1,\"type\":\"shop\",\"done\":false},{\"id\":\"1-8-2\",\"row\":8,\"lane\":2,\"type\":\"fight\",\"done\":false}],[{\"id\":\"1-9-0\",\"row\":9,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-9-1\",\"row\":9,\"lane\":1,\"type\":\"event\",\"done\":false},{\"id\":\"1-9-2\",\"row\":9,\"lane\":2,\"type\":\"fight\",\"done\":false}],[{\"id\":\"1-10-0\",\"row\":10,\"lane\":0,\"type\":\"rest\",\"done\":false},{\"id\":\"1-10-1\",\"row\":10,\"lane\":1,\"type\":\"rest\",\"done\":false},{\"id\":\"1-10-2\",\"row\":10,\"lane\":2,\"type\":\"rest\",\"done\":false}],[{\"id\":\"1-11-0\",\"row\":11,\"lane\":0,\"type\":\"boss\",\"done\":false}]]",
+        "saved": true
+      }
+    },
+    {
+      "name": "folder-1440x900 all unlocked characters share the weekly route",
+      "pass": true
+    },
+    {
+      "name": "folder-1440x900 FX before-render order and queue consumption",
+      "pass": true,
+      "detail": [
+        {
+          "name": "cardPlay",
+          "oldDOM": true,
+          "turn": 1
+        },
+        {
+          "name": "afterRender",
+          "before": 1,
+          "after": 0,
+          "handMatches": true
+        },
+        {
+          "name": "burn",
+          "oldDOM": true,
+          "turn": 1
+        },
+        {
+          "name": "afterRender",
+          "before": 2,
+          "after": 0,
+          "handMatches": true
+        },
+        {
+          "name": "discard",
+          "oldDOM": true,
+          "turn": 1
+        },
+        {
+          "name": "afterRender",
+          "before": 6,
+          "after": 0,
+          "handMatches": true
+        }
+      ]
+    },
+    {
+      "name": "folder-1440x900 audio optional API",
+      "pass": true
+    },
+    {
+      "name": "folder-1440x900 fullscreen control",
+      "pass": true
+    },
+    {
+      "name": "folder-844x390 exact product/schema",
+      "pass": true
+    },
+    {
+      "name": "folder-844x390 visible five-card group 0",
+      "pass": true,
+      "detail": [
+        {
+          "id": "coalstep",
+          "art": "url(\"../assets/cards/ember-lantern.svg\")",
+          "background": "linear-gradient(0deg, rgb(11, 23, 24) 0%, rgba(13, 27, 27, 0.85) 20%, rgba(14, 25, 25, 0.333) 40%, rgba(0, 0, 0, 0) 63%), url(\"file:///home/hatch/workspace/goals/goal/files/roguelike/assets/cards/ember-lantern.svg\"), none",
+          "box": {
+            "x": 100.76265716552734,
+            "y": 272.40447998046875,
+            "width": 110.66539764404297,
+            "height": 116.3431396484375,
+            "top": 272.40447998046875,
+            "right": 211.4280548095703,
+            "bottom": 388.74761962890625,
+            "left": 100.76265716552734
+          }
+        },
+        {
+          "id": "ashletter",
+          "art": "url(\"../assets/cards/ember-seal.svg\")",
+          "background": "linear-gradient(0deg, rgb(11, 23, 24) 0%, rgba(13, 27, 27, 0.85) 20%, rgba(14, 25, 25, 0.333) 40%, rgba(0, 0, 0, 0) 63%), url(\"file:///home/hatch/workspace/goals/goal/files/roguelike/assets/cards/ember-seal.svg\"), none",
+          "box": {
+            "x": 217.6123504638672,
+            "y": 270.66375732421875,
+            "width": 107.86964416503906,
+            "height": 113.71054077148438,
+            "top": 270.66375732421875,
+            "right": 325.48199462890625,
+            "bottom": 384.3742980957031,
+            "left": 217.6123504638672
+          }
+        },
+        {
+          "id": "lamplight",
+          "art": "url(\"../assets/cards/ember-lantern.svg\")",
+          "background": "linear-gradient(0deg, rgb(11, 23, 24) 0%, rgba(13, 27, 27, 0.85) 20%, rgba(14, 25, 25, 0.333) 40%, rgba(0, 0, 0, 0) 63%), url(\"file:///home/hatch/workspace/goals/goal/files/roguelike/assets/cards/ember-lantern.svg\"), none",
+          "box": {
+            "x": 334.5,
+            "y": 271,
+            "width": 105,
+            "height": 111,
+            "top": 271,
+            "right": 439.5,
+            "bottom": 382,
+            "left": 334.5
+          }
+        },
+        {
+          "id": "returnkiln",
+          "art": "url(\"../assets/cards/ember-seal.svg\")",
+          "background": "linear-gradient(0deg, rgb(11, 23, 24) 0%, rgba(13, 27, 27, 0.85) 20%, rgba(14, 25, 25, 0.333) 40%, rgba(0, 0, 0, 0) 63%), url(\"file:///home/hatch/workspace/goals/goal/files/roguelike/assets/cards/ember-seal.svg\"), none",
+          "box": {
+            "x": 448.51800537109375,
+            "y": 270.66375732421875,
+            "width": 107.86968994140625,
+            "height": 113.71054077148438,
+            "top": 270.66375732421875,
+            "right": 556.3876953125,
+            "bottom": 384.3742980957031,
+            "left": 448.51800537109375
+          }
+        },
+        {
+          "id": "embertide",
+          "art": "url(\"../assets/cards/ember-lantern.svg\")",
+          "background": "linear-gradient(0deg, rgb(11, 23, 24) 0%, rgba(13, 27, 27, 0.85) 20%, rgba(14, 25, 25, 0.333) 40%, rgba(0, 0, 0, 0) 63%), url(\"file:///home/hatch/workspace/goals/goal/files/roguelike/assets/cards/ember-lantern.svg\"), none",
+          "box": {
+            "x": 562.5719604492188,
+            "y": 272.40447998046875,
+            "width": 110.6654052734375,
+            "height": 116.3431396484375,
+            "top": 272.40447998046875,
+            "right": 673.2373657226562,
+            "bottom": 388.74761962890625,
+            "left": 562.5719604492188
+          }
+        }
+      ]
+    },
+    {
+      "name": "folder-844x390 visible five-card group 1",
+      "pass": true,
+      "detail": [
+        {
+          "id": "smokepulse",
+          "art": "url(\"../assets/cards/poison-lotus.svg\")",
+          "background": "linear-gradient(0deg, rgb(11, 23, 24) 0%, rgba(13, 27, 27, 0.85) 20%, rgba(14, 25, 25, 0.333) 40%, rgba(0, 0, 0, 0) 63%), url(\"file:///home/hatch/workspace/goals/goal/files/roguelike/assets/cards/poison-lotus.svg\"), none",
+          "box": {
+            "x": 100.76265716552734,
+            "y": 272.40447998046875,
+            "width": 110.66539764404297,
+            "height": 116.3431396484375,
+            "top": 272.40447998046875,
+            "right": 211.4280548095703,
+            "bottom": 388.74761962890625,
+            "left": 100.76265716552734
+          }
+        },
+        {
+          "id": "venomember",
+          "art": "url(\"../assets/cards/poison-moth.svg\")",
+          "background": "linear-gradient(0deg, rgb(11, 23, 24) 0%, rgba(13, 27, 27, 0.85) 20%, rgba(14, 25, 25, 0.333) 40%, rgba(0, 0, 0, 0) 63%), url(\"file:///home/hatch/workspace/goals/goal/files/roguelike/assets/cards/poison-moth.svg\"), none",
+          "box": {
+            "x": 217.6123504638672,
+            "y": 270.66375732421875,
+            "width": 107.86964416503906,
+            "height": 113.71054077148438,
+            "top": 270.66375732421875,
+            "right": 325.48199462890625,
+            "bottom": 384.3742980957031,
+            "left": 217.6123504638672
+          }
+        },
+        {
+          "id": "ashvenom",
+          "art": "url(\"../assets/cards/poison-moth.svg\")",
+          "background": "linear-gradient(0deg, rgb(11, 23, 24) 0%, rgba(13, 27, 27, 0.85) 20%, rgba(14, 25, 25, 0.333) 40%, rgba(0, 0, 0, 0) 63%), url(\"file:///home/hatch/workspace/goals/goal/files/roguelike/assets/cards/poison-moth.svg\"), none",
+          "box": {
+            "x": 334.5,
+            "y": 271,
+            "width": 105,
+            "height": 111,
+            "top": 271,
+            "right": 439.5,
+            "bottom": 382,
+            "left": 334.5
+          }
+        },
+        {
+          "id": "emberguard",
+          "art": "url(\"../assets/cards/guard-knot.svg\")",
+          "background": "linear-gradient(0deg, rgb(11, 23, 24) 0%, rgba(13, 27, 27, 0.85) 20%, rgba(14, 25, 25, 0.333) 40%, rgba(0, 0, 0, 0) 63%), url(\"file:///home/hatch/workspace/goals/goal/files/roguelike/assets/cards/guard-knot.svg\"), none",
+          "box": {
+            "x": 448.51800537109375,
+            "y": 270.66375732421875,
+            "width": 107.86968994140625,
+            "height": 113.71054077148438,
+            "top": 270.66375732421875,
+            "right": 556.3876953125,
+            "bottom": 384.3742980957031,
+            "left": 448.51800537109375
+          }
+        },
+        {
+          "id": "fuelcounter",
+          "art": "url(\"../assets/cards/guard-mirror.svg\")",
+          "background": "linear-gradient(0deg, rgb(11, 23, 24) 0%, rgba(13, 27, 27, 0.85) 20%, rgba(14, 25, 25, 0.333) 40%, rgba(0, 0, 0, 0) 63%), url(\"file:///home/hatch/workspace/goals/goal/files/roguelike/assets/cards/guard-mirror.svg\"), none",
+          "box": {
+            "x": 562.5719604492188,
+            "y": 272.40447998046875,
+            "width": 110.6654052734375,
+            "height": 116.3431396484375,
+            "top": 272.40447998046875,
+            "right": 673.2373657226562,
+            "bottom": 388.74761962890625,
+            "left": 562.5719604492188
+          }
+        }
+      ]
+    },
+    {
+      "name": "folder-844x390 visible five-card group 2",
+      "pass": true,
+      "detail": [
+        {
+          "id": "ashpledge",
+          "art": "url(\"../assets/cards/guard-knot.svg\")",
+          "background": "linear-gradient(0deg, rgb(11, 23, 24) 0%, rgba(13, 27, 27, 0.85) 20%, rgba(14, 25, 25, 0.333) 40%, rgba(0, 0, 0, 0) 63%), url(\"file:///home/hatch/workspace/goals/goal/files/roguelike/assets/cards/guard-knot.svg\"), none",
+          "box": {
+            "x": 100.76265716552734,
+            "y": 272.40447998046875,
+            "width": 110.66539764404297,
+            "height": 116.3431396484375,
+            "top": 272.40447998046875,
+            "right": 211.4280548095703,
+            "bottom": 388.74761962890625,
+            "left": 100.76265716552734
+          }
+        },
+        {
+          "id": "lastwick",
+          "art": "url(\"../assets/cards/guard-knot.svg\")",
+          "background": "linear-gradient(0deg, rgb(11, 23, 24) 0%, rgba(13, 27, 27, 0.85) 20%, rgba(14, 25, 25, 0.333) 40%, rgba(0, 0, 0, 0) 63%), url(\"file:///home/hatch/workspace/goals/goal/files/roguelike/assets/cards/guard-knot.svg\"), none",
+          "box": {
+            "x": 217.6123504638672,
+            "y": 270.66375732421875,
+            "width": 107.86964416503906,
+            "height": 113.71054077148438,
+            "top": 270.66375732421875,
+            "right": 325.48199462890625,
+            "bottom": 384.3742980957031,
+            "left": 217.6123504638672
+          }
+        },
+        {
+          "id": "cut",
+          "art": "url('../assets/cards/v7/cut.svg')",
+          "background": "linear-gradient(0deg, rgb(11, 23, 24) 0%, rgba(13, 27, 27, 0.85) 20%, rgba(14, 25, 25, 0.333) 40%, rgba(0, 0, 0, 0) 63%), url(\"file:///home/hatch/workspace/goals/goal/files/roguelike/assets/cards/v7/cut.svg\"), none",
+          "box": {
+            "x": 334.5,
+            "y": 271,
+            "width": 105,
+            "height": 111,
+            "top": 271,
+            "right": 439.5,
+            "bottom": 382,
+            "left": 334.5
+          }
+        },
+        {
+          "id": "guard",
+          "art": "url('../assets/cards/v7/guard.svg')",
+          "background": "linear-gradient(0deg, rgb(11, 23, 24) 0%, rgba(13, 27, 27, 0.85) 20%, rgba(14, 25, 25, 0.333) 40%, rgba(0, 0, 0, 0) 63%), url(\"file:///home/hatch/workspace/goals/goal/files/roguelike/assets/cards/v7/guard.svg\"), none",
+          "box": {
+            "x": 448.51800537109375,
+            "y": 270.66375732421875,
+            "width": 107.86968994140625,
+            "height": 113.71054077148438,
+            "top": 270.66375732421875,
+            "right": 556.3876953125,
+            "bottom": 384.3742980957031,
+            "left": 448.51800537109375
+          }
+        },
+        {
+          "id": "needle",
+          "art": "url('../assets/cards/v7/needle.svg')",
+          "background": "linear-gradient(0deg, rgb(11, 23, 24) 0%, rgba(13, 27, 27, 0.85) 20%, rgba(14, 25, 25, 0.333) 40%, rgba(0, 0, 0, 0) 63%), url(\"file:///home/hatch/workspace/goals/goal/files/roguelike/assets/cards/v7/needle.svg\"), none",
+          "box": {
+            "x": 562.5719604492188,
+            "y": 272.40447998046875,
+            "width": 110.6654052734375,
+            "height": 116.3431396484375,
+            "top": 272.40447998046875,
+            "right": 673.2373657226562,
+            "bottom": 388.74761962890625,
+            "left": 562.5719604492188
+          }
+        }
+      ]
+    },
+    {
+      "name": "folder-844x390 event fuelcontract",
+      "pass": true
+    },
+    {
+      "name": "folder-844x390 event ashmarket",
+      "pass": true
+    },
+    {
+      "name": "folder-844x390 event cinderchoir",
+      "pass": true
+    },
+    {
+      "name": "folder-844x390 event blueashledger",
+      "pass": true
+    },
+    {
+      "name": "folder-844x390 event kilnreply",
+      "pass": true
+    },
+    {
+      "name": "folder-844x390 weekly layout",
+      "pass": true
+    },
+    {
+      "name": "folder-844x390 weekly saved journey warden",
+      "pass": true,
+      "detail": {
+        "char": "warden",
+        "seed": 1673439572,
+        "route": "[[{\"id\":\"1-0-0\",\"row\":0,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-0-1\",\"row\":0,\"lane\":1,\"type\":\"fight\",\"done\":false},{\"id\":\"1-0-2\",\"row\":0,\"lane\":2,\"type\":\"fight\",\"done\":false}],[{\"id\":\"1-1-0\",\"row\":1,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-1-1\",\"row\":1,\"lane\":1,\"type\":\"event\",\"done\":false},{\"id\":\"1-1-2\",\"row\":1,\"lane\":2,\"type\":\"chest\",\"done\":false}],[{\"id\":\"1-2-0\",\"row\":2,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-2-1\",\"row\":2,\"lane\":1,\"type\":\"rest\",\"done\":false},{\"id\":\"1-2-2\",\"row\":2,\"lane\":2,\"type\":\"event\",\"done\":false}],[{\"id\":\"1-3-0\",\"row\":3,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-3-1\",\"row\":3,\"lane\":1,\"type\":\"elite\",\"done\":false,\"variant\":\"tithe\"},{\"id\":\"1-3-2\",\"row\":3,\"lane\":2,\"type\":\"fight\",\"done\":false}],[{\"id\":\"1-4-0\",\"row\":4,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-4-1\",\"row\":4,\"lane\":1,\"type\":\"fight\",\"done\":false},{\"id\":\"1-4-2\",\"row\":4,\"lane\":2,\"type\":\"fight\",\"done\":false}],[{\"id\":\"1-5-0\",\"row\":5,\"lane\":0,\"type\":\"event\",\"done\":false},{\"id\":\"1-5-1\",\"row\":5,\"lane\":1,\"type\":\"rest\",\"done\":false},{\"id\":\"1-5-2\",\"row\":5,\"lane\":2,\"type\":\"fight\",\"done\":false}],[{\"id\":\"1-6-0\",\"row\":6,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-6-1\",\"row\":6,\"lane\":1,\"type\":\"fight\",\"done\":false},{\"id\":\"1-6-2\",\"row\":6,\"lane\":2,\"type\":\"fight\",\"done\":false}],[{\"id\":\"1-7-0\",\"row\":7,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-7-1\",\"row\":7,\"lane\":1,\"type\":\"fight\",\"done\":false},{\"id\":\"1-7-2\",\"row\":7,\"lane\":2,\"type\":\"elite\",\"done\":false,\"variant\":\"cinderseal\"}],[{\"id\":\"1-8-0\",\"row\":8,\"lane\":0,\"type\":\"event\",\"done\":false},{\"id\":\"1-8-1\",\"row\":8,\"lane\":1,\"type\":\"shop\",\"done\":false},{\"id\":\"1-8-2\",\"row\":8,\"lane\":2,\"type\":\"fight\",\"done\":false}],[{\"id\":\"1-9-0\",\"row\":9,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-9-1\",\"row\":9,\"lane\":1,\"type\":\"event\",\"done\":false},{\"id\":\"1-9-2\",\"row\":9,\"lane\":2,\"type\":\"fight\",\"done\":false}],[{\"id\":\"1-10-0\",\"row\":10,\"lane\":0,\"type\":\"rest\",\"done\":false},{\"id\":\"1-10-1\",\"row\":10,\"lane\":1,\"type\":\"rest\",\"done\":false},{\"id\":\"1-10-2\",\"row\":10,\"lane\":2,\"type\":\"rest\",\"done\":false}],[{\"id\":\"1-11-0\",\"row\":11,\"lane\":0,\"type\":\"boss\",\"done\":false}]]",
+        "saved": true
+      }
+    },
+    {
+      "name": "folder-844x390 weekly saved journey herbalist",
+      "pass": true,
+      "detail": {
+        "char": "herbalist",
+        "seed": 1673439572,
+        "route": "[[{\"id\":\"1-0-0\",\"row\":0,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-0-1\",\"row\":0,\"lane\":1,\"type\":\"fight\",\"done\":false},{\"id\":\"1-0-2\",\"row\":0,\"lane\":2,\"type\":\"fight\",\"done\":false}],[{\"id\":\"1-1-0\",\"row\":1,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-1-1\",\"row\":1,\"lane\":1,\"type\":\"event\",\"done\":false},{\"id\":\"1-1-2\",\"row\":1,\"lane\":2,\"type\":\"chest\",\"done\":false}],[{\"id\":\"1-2-0\",\"row\":2,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-2-1\",\"row\":2,\"lane\":1,\"type\":\"rest\",\"done\":false},{\"id\":\"1-2-2\",\"row\":2,\"lane\":2,\"type\":\"event\",\"done\":false}],[{\"id\":\"1-3-0\",\"row\":3,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-3-1\",\"row\":3,\"lane\":1,\"type\":\"elite\",\"done\":false,\"variant\":\"tithe\"},{\"id\":\"1-3-2\",\"row\":3,\"lane\":2,\"type\":\"fight\",\"done\":false}],[{\"id\":\"1-4-0\",\"row\":4,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-4-1\",\"row\":4,\"lane\":1,\"type\":\"fight\",\"done\":false},{\"id\":\"1-4-2\",\"row\":4,\"lane\":2,\"type\":\"fight\",\"done\":false}],[{\"id\":\"1-5-0\",\"row\":5,\"lane\":0,\"type\":\"event\",\"done\":false},{\"id\":\"1-5-1\",\"row\":5,\"lane\":1,\"type\":\"rest\",\"done\":false},{\"id\":\"1-5-2\",\"row\":5,\"lane\":2,\"type\":\"fight\",\"done\":false}],[{\"id\":\"1-6-0\",\"row\":6,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-6-1\",\"row\":6,\"lane\":1,\"type\":\"fight\",\"done\":false},{\"id\":\"1-6-2\",\"row\":6,\"lane\":2,\"type\":\"fight\",\"done\":false}],[{\"id\":\"1-7-0\",\"row\":7,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-7-1\",\"row\":7,\"lane\":1,\"type\":\"fight\",\"done\":false},{\"id\":\"1-7-2\",\"row\":7,\"lane\":2,\"type\":\"elite\",\"done\":false,\"variant\":\"cinderseal\"}],[{\"id\":\"1-8-0\",\"row\":8,\"lane\":0,\"type\":\"event\",\"done\":false},{\"id\":\"1-8-1\",\"row\":8,\"lane\":1,\"type\":\"shop\",\"done\":false},{\"id\":\"1-8-2\",\"row\":8,\"lane\":2,\"type\":\"fight\",\"done\":false}],[{\"id\":\"1-9-0\",\"row\":9,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-9-1\",\"row\":9,\"lane\":1,\"type\":\"event\",\"done\":false},{\"id\":\"1-9-2\",\"row\":9,\"lane\":2,\"type\":\"fight\",\"done\":false}],[{\"id\":\"1-10-0\",\"row\":10,\"lane\":0,\"type\":\"rest\",\"done\":false},{\"id\":\"1-10-1\",\"row\":10,\"lane\":1,\"type\":\"rest\",\"done\":false},{\"id\":\"1-10-2\",\"row\":10,\"lane\":2,\"type\":\"rest\",\"done\":false}],[{\"id\":\"1-11-0\",\"row\":11,\"lane\":0,\"type\":\"boss\",\"done\":false}]]",
+        "saved": true
+      }
+    },
+    {
+      "name": "folder-844x390 weekly saved journey lamplighter",
+      "pass": true,
+      "detail": {
+        "char": "lamplighter",
+        "seed": 1673439572,
+        "route": "[[{\"id\":\"1-0-0\",\"row\":0,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-0-1\",\"row\":0,\"lane\":1,\"type\":\"fight\",\"done\":false},{\"id\":\"1-0-2\",\"row\":0,\"lane\":2,\"type\":\"fight\",\"done\":false}],[{\"id\":\"1-1-0\",\"row\":1,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-1-1\",\"row\":1,\"lane\":1,\"type\":\"event\",\"done\":false},{\"id\":\"1-1-2\",\"row\":1,\"lane\":2,\"type\":\"chest\",\"done\":false}],[{\"id\":\"1-2-0\",\"row\":2,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-2-1\",\"row\":2,\"lane\":1,\"type\":\"rest\",\"done\":false},{\"id\":\"1-2-2\",\"row\":2,\"lane\":2,\"type\":\"event\",\"done\":false}],[{\"id\":\"1-3-0\",\"row\":3,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-3-1\",\"row\":3,\"lane\":1,\"type\":\"elite\",\"done\":false,\"variant\":\"tithe\"},{\"id\":\"1-3-2\",\"row\":3,\"lane\":2,\"type\":\"fight\",\"done\":false}],[{\"id\":\"1-4-0\",\"row\":4,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-4-1\",\"row\":4,\"lane\":1,\"type\":\"fight\",\"done\":false},{\"id\":\"1-4-2\",\"row\":4,\"lane\":2,\"type\":\"fight\",\"done\":false}],[{\"id\":\"1-5-0\",\"row\":5,\"lane\":0,\"type\":\"event\",\"done\":false},{\"id\":\"1-5-1\",\"row\":5,\"lane\":1,\"type\":\"rest\",\"done\":false},{\"id\":\"1-5-2\",\"row\":5,\"lane\":2,\"type\":\"fight\",\"done\":false}],[{\"id\":\"1-6-0\",\"row\":6,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-6-1\",\"row\":6,\"lane\":1,\"type\":\"fight\",\"done\":false},{\"id\":\"1-6-2\",\"row\":6,\"lane\":2,\"type\":\"fight\",\"done\":false}],[{\"id\":\"1-7-0\",\"row\":7,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-7-1\",\"row\":7,\"lane\":1,\"type\":\"fight\",\"done\":false},{\"id\":\"1-7-2\",\"row\":7,\"lane\":2,\"type\":\"elite\",\"done\":false,\"variant\":\"cinderseal\"}],[{\"id\":\"1-8-0\",\"row\":8,\"lane\":0,\"type\":\"event\",\"done\":false},{\"id\":\"1-8-1\",\"row\":8,\"lane\":1,\"type\":\"shop\",\"done\":false},{\"id\":\"1-8-2\",\"row\":8,\"lane\":2,\"type\":\"fight\",\"done\":false}],[{\"id\":\"1-9-0\",\"row\":9,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-9-1\",\"row\":9,\"lane\":1,\"type\":\"event\",\"done\":false},{\"id\":\"1-9-2\",\"row\":9,\"lane\":2,\"type\":\"fight\",\"done\":false}],[{\"id\":\"1-10-0\",\"row\":10,\"lane\":0,\"type\":\"rest\",\"done\":false},{\"id\":\"1-10-1\",\"row\":10,\"lane\":1,\"type\":\"rest\",\"done\":false},{\"id\":\"1-10-2\",\"row\":10,\"lane\":2,\"type\":\"rest\",\"done\":false}],[{\"id\":\"1-11-0\",\"row\":11,\"lane\":0,\"type\":\"boss\",\"done\":false}]]",
+        "saved": true
+      }
+    },
+    {
+      "name": "folder-844x390 all unlocked characters share the weekly route",
+      "pass": true
+    },
+    {
+      "name": "folder-844x390 FX before-render order and queue consumption",
+      "pass": true,
+      "detail": [
+        {
+          "name": "cardPlay",
+          "oldDOM": true,
+          "turn": 1
+        },
+        {
+          "name": "afterRender",
+          "before": 1,
+          "after": 0,
+          "handMatches": true
+        },
+        {
+          "name": "burn",
+          "oldDOM": true,
+          "turn": 1
+        },
+        {
+          "name": "afterRender",
+          "before": 2,
+          "after": 0,
+          "handMatches": true
+        },
+        {
+          "name": "discard",
+          "oldDOM": true,
+          "turn": 1
+        },
+        {
+          "name": "afterRender",
+          "before": 6,
+          "after": 0,
+          "handMatches": true
+        }
+      ]
+    },
+    {
+      "name": "folder-844x390 audio optional API",
+      "pass": true
+    },
+    {
+      "name": "folder-844x390 fullscreen control",
+      "pass": true
+    },
+    {
+      "name": "folder-667x375 exact product/schema",
+      "pass": true
+    },
+    {
+      "name": "folder-667x375 visible five-card group 0",
+      "pass": true,
+      "detail": [
+        {
+          "id": "coalstep",
+          "art": "url(\"../assets/cards/ember-lantern.svg\")",
+          "background": "linear-gradient(0deg, rgb(11, 23, 24) 0%, rgba(13, 27, 27, 0.85) 20%, rgba(14, 25, 25, 0.333) 40%, rgba(0, 0, 0, 0) 63%), url(\"file:///home/hatch/workspace/goals/goal/files/roguelike/assets/cards/ember-lantern.svg\"), none",
+          "box": {
+            "x": 55.75374984741211,
+            "y": 257.7446594238281,
+            "width": 97.68319702148438,
+            "height": 115.66281127929688,
+            "top": 257.7446594238281,
+            "right": 153.43694686889648,
+            "bottom": 373.407470703125,
+            "left": 55.75374984741211
+          }
+        },
+        {
+          "id": "ashletter",
+          "art": "url(\"../assets/cards/ember-seal.svg\")",
+          "background": "linear-gradient(0deg, rgb(11, 23, 24) 0%, rgba(13, 27, 27, 0.85) 20%, rgba(14, 25, 25, 0.333) 40%, rgba(0, 0, 0, 0) 63%), url(\"file:///home/hatch/workspace/goals/goal/files/roguelike/assets/cards/ember-seal.svg\"), none",
+          "box": {
+            "x": 156.61012268066406,
+            "y": 255.83389282226562,
+            "width": 94.87411499023438,
+            "height": 113.3702392578125,
+            "top": 255.83389282226562,
+            "right": 251.48423767089844,
+            "bottom": 369.2041320800781,
+            "left": 156.61012268066406
+          }
+        },
+        {
+          "id": "lamplight",
+          "art": "url(\"../assets/cards/ember-lantern.svg\")",
+          "background": "linear-gradient(0deg, rgb(11, 23, 24) 0%, rgba(13, 27, 27, 0.85) 20%, rgba(14, 25, 25, 0.333) 40%, rgba(0, 0, 0, 0) 63%), url(\"file:///home/hatch/workspace/goals/goal/files/roguelike/assets/cards/ember-lantern.svg\"), none",
+          "box": {
+            "x": 257.5,
+            "y": 256,
+            "width": 92,
+            "height": 111,
+            "top": 256,
+            "right": 349.5,
+            "bottom": 367,
+            "left": 257.5
+          }
+        },
+        {
+          "id": "returnkiln",
+          "art": "url(\"../assets/cards/ember-seal.svg\")",
+          "background": "linear-gradient(0deg, rgb(11, 23, 24) 0%, rgba(13, 27, 27, 0.85) 20%, rgba(14, 25, 25, 0.333) 40%, rgba(0, 0, 0, 0) 63%), url(\"file:///home/hatch/workspace/goals/goal/files/roguelike/assets/cards/ember-seal.svg\"), none",
+          "box": {
+            "x": 355.5157775878906,
+            "y": 255.83389282226562,
+            "width": 94.87411499023438,
+            "height": 113.3702392578125,
+            "top": 255.83389282226562,
+            "right": 450.389892578125,
+            "bottom": 369.2041320800781,
+            "left": 355.5157775878906
+          }
+        },
+        {
+          "id": "embertide",
+          "art": "url(\"../assets/cards/ember-lantern.svg\")",
+          "background": "linear-gradient(0deg, rgb(11, 23, 24) 0%, rgba(13, 27, 27, 0.85) 20%, rgba(14, 25, 25, 0.333) 40%, rgba(0, 0, 0, 0) 63%), url(\"file:///home/hatch/workspace/goals/goal/files/roguelike/assets/cards/ember-lantern.svg\"), none",
+          "box": {
+            "x": 453.56304931640625,
+            "y": 257.7446594238281,
+            "width": 97.68316650390625,
+            "height": 115.66281127929688,
+            "top": 257.7446594238281,
+            "right": 551.2462158203125,
+            "bottom": 373.407470703125,
+            "left": 453.56304931640625
+          }
+        }
+      ]
+    },
+    {
+      "name": "folder-667x375 visible five-card group 1",
+      "pass": true,
+      "detail": [
+        {
+          "id": "smokepulse",
+          "art": "url(\"../assets/cards/poison-lotus.svg\")",
+          "background": "linear-gradient(0deg, rgb(11, 23, 24) 0%, rgba(13, 27, 27, 0.85) 20%, rgba(14, 25, 25, 0.333) 40%, rgba(0, 0, 0, 0) 63%), url(\"file:///home/hatch/workspace/goals/goal/files/roguelike/assets/cards/poison-lotus.svg\"), none",
+          "box": {
+            "x": 55.75374984741211,
+            "y": 257.7446594238281,
+            "width": 97.68319702148438,
+            "height": 115.66281127929688,
+            "top": 257.7446594238281,
+            "right": 153.43694686889648,
+            "bottom": 373.407470703125,
+            "left": 55.75374984741211
+          }
+        },
+        {
+          "id": "venomember",
+          "art": "url(\"../assets/cards/poison-moth.svg\")",
+          "background": "linear-gradient(0deg, rgb(11, 23, 24) 0%, rgba(13, 27, 27, 0.85) 20%, rgba(14, 25, 25, 0.333) 40%, rgba(0, 0, 0, 0) 63%), url(\"file:///home/hatch/workspace/goals/goal/files/roguelike/assets/cards/poison-moth.svg\"), none",
+          "box": {
+            "x": 156.61012268066406,
+            "y": 255.83389282226562,
+            "width": 94.87411499023438,
+            "height": 113.3702392578125,
+            "top": 255.83389282226562,
+            "right": 251.48423767089844,
+            "bottom": 369.2041320800781,
+            "left": 156.61012268066406
+          }
+        },
+        {
+          "id": "ashvenom",
+          "art": "url(\"../assets/cards/poison-moth.svg\")",
+          "background": "linear-gradient(0deg, rgb(11, 23, 24) 0%, rgba(13, 27, 27, 0.85) 20%, rgba(14, 25, 25, 0.333) 40%, rgba(0, 0, 0, 0) 63%), url(\"file:///home/hatch/workspace/goals/goal/files/roguelike/assets/cards/poison-moth.svg\"), none",
+          "box": {
+            "x": 257.5,
+            "y": 256,
+            "width": 92,
+            "height": 111,
+            "top": 256,
+            "right": 349.5,
+            "bottom": 367,
+            "left": 257.5
+          }
+        },
+        {
+          "id": "emberguard",
+          "art": "url(\"../assets/cards/guard-knot.svg\")",
+          "background": "linear-gradient(0deg, rgb(11, 23, 24) 0%, rgba(13, 27, 27, 0.85) 20%, rgba(14, 25, 25, 0.333) 40%, rgba(0, 0, 0, 0) 63%), url(\"file:///home/hatch/workspace/goals/goal/files/roguelike/assets/cards/guard-knot.svg\"), none",
+          "box": {
+            "x": 355.5157775878906,
+            "y": 255.83389282226562,
+            "width": 94.87411499023438,
+            "height": 113.3702392578125,
+            "top": 255.83389282226562,
+            "right": 450.389892578125,
+            "bottom": 369.2041320800781,
+            "left": 355.5157775878906
+          }
+        },
+        {
+          "id": "fuelcounter",
+          "art": "url(\"../assets/cards/guard-mirror.svg\")",
+          "background": "linear-gradient(0deg, rgb(11, 23, 24) 0%, rgba(13, 27, 27, 0.85) 20%, rgba(14, 25, 25, 0.333) 40%, rgba(0, 0, 0, 0) 63%), url(\"file:///home/hatch/workspace/goals/goal/files/roguelike/assets/cards/guard-mirror.svg\"), none",
+          "box": {
+            "x": 453.56304931640625,
+            "y": 257.7446594238281,
+            "width": 97.68316650390625,
+            "height": 115.66281127929688,
+            "top": 257.7446594238281,
+            "right": 551.2462158203125,
+            "bottom": 373.407470703125,
+            "left": 453.56304931640625
+          }
+        }
+      ]
+    },
+    {
+      "name": "folder-667x375 visible five-card group 2",
+      "pass": true,
+      "detail": [
+        {
+          "id": "ashpledge",
+          "art": "url(\"../assets/cards/guard-knot.svg\")",
+          "background": "linear-gradient(0deg, rgb(11, 23, 24) 0%, rgba(13, 27, 27, 0.85) 20%, rgba(14, 25, 25, 0.333) 40%, rgba(0, 0, 0, 0) 63%), url(\"file:///home/hatch/workspace/goals/goal/files/roguelike/assets/cards/guard-knot.svg\"), none",
+          "box": {
+            "x": 55.75374984741211,
+            "y": 257.7446594238281,
+            "width": 97.68319702148438,
+            "height": 115.66281127929688,
+            "top": 257.7446594238281,
+            "right": 153.43694686889648,
+            "bottom": 373.407470703125,
+            "left": 55.75374984741211
+          }
+        },
+        {
+          "id": "lastwick",
+          "art": "url(\"../assets/cards/guard-knot.svg\")",
+          "background": "linear-gradient(0deg, rgb(11, 23, 24) 0%, rgba(13, 27, 27, 0.85) 20%, rgba(14, 25, 25, 0.333) 40%, rgba(0, 0, 0, 0) 63%), url(\"file:///home/hatch/workspace/goals/goal/files/roguelike/assets/cards/guard-knot.svg\"), none",
+          "box": {
+            "x": 156.61012268066406,
+            "y": 255.83389282226562,
+            "width": 94.87411499023438,
+            "height": 113.3702392578125,
+            "top": 255.83389282226562,
+            "right": 251.48423767089844,
+            "bottom": 369.2041320800781,
+            "left": 156.61012268066406
+          }
+        },
+        {
+          "id": "cut",
+          "art": "url('../assets/cards/v7/cut.svg')",
+          "background": "linear-gradient(0deg, rgb(11, 23, 24) 0%, rgba(13, 27, 27, 0.85) 20%, rgba(14, 25, 25, 0.333) 40%, rgba(0, 0, 0, 0) 63%), url(\"file:///home/hatch/workspace/goals/goal/files/roguelike/assets/cards/v7/cut.svg\"), none",
+          "box": {
+            "x": 257.5,
+            "y": 256,
+            "width": 92,
+            "height": 111,
+            "top": 256,
+            "right": 349.5,
+            "bottom": 367,
+            "left": 257.5
+          }
+        },
+        {
+          "id": "guard",
+          "art": "url('../assets/cards/v7/guard.svg')",
+          "background": "linear-gradient(0deg, rgb(11, 23, 24) 0%, rgba(13, 27, 27, 0.85) 20%, rgba(14, 25, 25, 0.333) 40%, rgba(0, 0, 0, 0) 63%), url(\"file:///home/hatch/workspace/goals/goal/files/roguelike/assets/cards/v7/guard.svg\"), none",
+          "box": {
+            "x": 355.5157775878906,
+            "y": 255.83389282226562,
+            "width": 94.87411499023438,
+            "height": 113.3702392578125,
+            "top": 255.83389282226562,
+            "right": 450.389892578125,
+            "bottom": 369.2041320800781,
+            "left": 355.5157775878906
+          }
+        },
+        {
+          "id": "needle",
+          "art": "url('../assets/cards/v7/needle.svg')",
+          "background": "linear-gradient(0deg, rgb(11, 23, 24) 0%, rgba(13, 27, 27, 0.85) 20%, rgba(14, 25, 25, 0.333) 40%, rgba(0, 0, 0, 0) 63%), url(\"file:///home/hatch/workspace/goals/goal/files/roguelike/assets/cards/v7/needle.svg\"), none",
+          "box": {
+            "x": 453.56304931640625,
+            "y": 257.7446594238281,
+            "width": 97.68316650390625,
+            "height": 115.66281127929688,
+            "top": 257.7446594238281,
+            "right": 551.2462158203125,
+            "bottom": 373.407470703125,
+            "left": 453.56304931640625
+          }
+        }
+      ]
+    },
+    {
+      "name": "folder-667x375 event fuelcontract",
+      "pass": true
+    },
+    {
+      "name": "folder-667x375 event ashmarket",
+      "pass": true
+    },
+    {
+      "name": "folder-667x375 event cinderchoir",
+      "pass": true
+    },
+    {
+      "name": "folder-667x375 event blueashledger",
+      "pass": true
+    },
+    {
+      "name": "folder-667x375 event kilnreply",
+      "pass": true
+    },
+    {
+      "name": "folder-667x375 weekly layout",
+      "pass": true
+    },
+    {
+      "name": "folder-667x375 weekly saved journey warden",
+      "pass": true,
+      "detail": {
+        "char": "warden",
+        "seed": 1673439572,
+        "route": "[[{\"id\":\"1-0-0\",\"row\":0,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-0-1\",\"row\":0,\"lane\":1,\"type\":\"fight\",\"done\":false},{\"id\":\"1-0-2\",\"row\":0,\"lane\":2,\"type\":\"fight\",\"done\":false}],[{\"id\":\"1-1-0\",\"row\":1,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-1-1\",\"row\":1,\"lane\":1,\"type\":\"event\",\"done\":false},{\"id\":\"1-1-2\",\"row\":1,\"lane\":2,\"type\":\"chest\",\"done\":false}],[{\"id\":\"1-2-0\",\"row\":2,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-2-1\",\"row\":2,\"lane\":1,\"type\":\"rest\",\"done\":false},{\"id\":\"1-2-2\",\"row\":2,\"lane\":2,\"type\":\"event\",\"done\":false}],[{\"id\":\"1-3-0\",\"row\":3,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-3-1\",\"row\":3,\"lane\":1,\"type\":\"elite\",\"done\":false,\"variant\":\"tithe\"},{\"id\":\"1-3-2\",\"row\":3,\"lane\":2,\"type\":\"fight\",\"done\":false}],[{\"id\":\"1-4-0\",\"row\":4,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-4-1\",\"row\":4,\"lane\":1,\"type\":\"fight\",\"done\":false},{\"id\":\"1-4-2\",\"row\":4,\"lane\":2,\"type\":\"fight\",\"done\":false}],[{\"id\":\"1-5-0\",\"row\":5,\"lane\":0,\"type\":\"event\",\"done\":false},{\"id\":\"1-5-1\",\"row\":5,\"lane\":1,\"type\":\"rest\",\"done\":false},{\"id\":\"1-5-2\",\"row\":5,\"lane\":2,\"type\":\"fight\",\"done\":false}],[{\"id\":\"1-6-0\",\"row\":6,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-6-1\",\"row\":6,\"lane\":1,\"type\":\"fight\",\"done\":false},{\"id\":\"1-6-2\",\"row\":6,\"lane\":2,\"type\":\"fight\",\"done\":false}],[{\"id\":\"1-7-0\",\"row\":7,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-7-1\",\"row\":7,\"lane\":1,\"type\":\"fight\",\"done\":false},{\"id\":\"1-7-2\",\"row\":7,\"lane\":2,\"type\":\"elite\",\"done\":false,\"variant\":\"cinderseal\"}],[{\"id\":\"1-8-0\",\"row\":8,\"lane\":0,\"type\":\"event\",\"done\":false},{\"id\":\"1-8-1\",\"row\":8,\"lane\":1,\"type\":\"shop\",\"done\":false},{\"id\":\"1-8-2\",\"row\":8,\"lane\":2,\"type\":\"fight\",\"done\":false}],[{\"id\":\"1-9-0\",\"row\":9,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-9-1\",\"row\":9,\"lane\":1,\"type\":\"event\",\"done\":false},{\"id\":\"1-9-2\",\"row\":9,\"lane\":2,\"type\":\"fight\",\"done\":false}],[{\"id\":\"1-10-0\",\"row\":10,\"lane\":0,\"type\":\"rest\",\"done\":false},{\"id\":\"1-10-1\",\"row\":10,\"lane\":1,\"type\":\"rest\",\"done\":false},{\"id\":\"1-10-2\",\"row\":10,\"lane\":2,\"type\":\"rest\",\"done\":false}],[{\"id\":\"1-11-0\",\"row\":11,\"lane\":0,\"type\":\"boss\",\"done\":false}]]",
+        "saved": true
+      }
+    },
+    {
+      "name": "folder-667x375 weekly saved journey herbalist",
+      "pass": true,
+      "detail": {
+        "char": "herbalist",
+        "seed": 1673439572,
+        "route": "[[{\"id\":\"1-0-0\",\"row\":0,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-0-1\",\"row\":0,\"lane\":1,\"type\":\"fight\",\"done\":false},{\"id\":\"1-0-2\",\"row\":0,\"lane\":2,\"type\":\"fight\",\"done\":false}],[{\"id\":\"1-1-0\",\"row\":1,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-1-1\",\"row\":1,\"lane\":1,\"type\":\"event\",\"done\":false},{\"id\":\"1-1-2\",\"row\":1,\"lane\":2,\"type\":\"chest\",\"done\":false}],[{\"id\":\"1-2-0\",\"row\":2,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-2-1\",\"row\":2,\"lane\":1,\"type\":\"rest\",\"done\":false},{\"id\":\"1-2-2\",\"row\":2,\"lane\":2,\"type\":\"event\",\"done\":false}],[{\"id\":\"1-3-0\",\"row\":3,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-3-1\",\"row\":3,\"lane\":1,\"type\":\"elite\",\"done\":false,\"variant\":\"tithe\"},{\"id\":\"1-3-2\",\"row\":3,\"lane\":2,\"type\":\"fight\",\"done\":false}],[{\"id\":\"1-4-0\",\"row\":4,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-4-1\",\"row\":4,\"lane\":1,\"type\":\"fight\",\"done\":false},{\"id\":\"1-4-2\",\"row\":4,\"lane\":2,\"type\":\"fight\",\"done\":false}],[{\"id\":\"1-5-0\",\"row\":5,\"lane\":0,\"type\":\"event\",\"done\":false},{\"id\":\"1-5-1\",\"row\":5,\"lane\":1,\"type\":\"rest\",\"done\":false},{\"id\":\"1-5-2\",\"row\":5,\"lane\":2,\"type\":\"fight\",\"done\":false}],[{\"id\":\"1-6-0\",\"row\":6,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-6-1\",\"row\":6,\"lane\":1,\"type\":\"fight\",\"done\":false},{\"id\":\"1-6-2\",\"row\":6,\"lane\":2,\"type\":\"fight\",\"done\":false}],[{\"id\":\"1-7-0\",\"row\":7,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-7-1\",\"row\":7,\"lane\":1,\"type\":\"fight\",\"done\":false},{\"id\":\"1-7-2\",\"row\":7,\"lane\":2,\"type\":\"elite\",\"done\":false,\"variant\":\"cinderseal\"}],[{\"id\":\"1-8-0\",\"row\":8,\"lane\":0,\"type\":\"event\",\"done\":false},{\"id\":\"1-8-1\",\"row\":8,\"lane\":1,\"type\":\"shop\",\"done\":false},{\"id\":\"1-8-2\",\"row\":8,\"lane\":2,\"type\":\"fight\",\"done\":false}],[{\"id\":\"1-9-0\",\"row\":9,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-9-1\",\"row\":9,\"lane\":1,\"type\":\"event\",\"done\":false},{\"id\":\"1-9-2\",\"row\":9,\"lane\":2,\"type\":\"fight\",\"done\":false}],[{\"id\":\"1-10-0\",\"row\":10,\"lane\":0,\"type\":\"rest\",\"done\":false},{\"id\":\"1-10-1\",\"row\":10,\"lane\":1,\"type\":\"rest\",\"done\":false},{\"id\":\"1-10-2\",\"row\":10,\"lane\":2,\"type\":\"rest\",\"done\":false}],[{\"id\":\"1-11-0\",\"row\":11,\"lane\":0,\"type\":\"boss\",\"done\":false}]]",
+        "saved": true
+      }
+    },
+    {
+      "name": "folder-667x375 weekly saved journey lamplighter",
+      "pass": true,
+      "detail": {
+        "char": "lamplighter",
+        "seed": 1673439572,
+        "route": "[[{\"id\":\"1-0-0\",\"row\":0,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-0-1\",\"row\":0,\"lane\":1,\"type\":\"fight\",\"done\":false},{\"id\":\"1-0-2\",\"row\":0,\"lane\":2,\"type\":\"fight\",\"done\":false}],[{\"id\":\"1-1-0\",\"row\":1,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-1-1\",\"row\":1,\"lane\":1,\"type\":\"event\",\"done\":false},{\"id\":\"1-1-2\",\"row\":1,\"lane\":2,\"type\":\"chest\",\"done\":false}],[{\"id\":\"1-2-0\",\"row\":2,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-2-1\",\"row\":2,\"lane\":1,\"type\":\"rest\",\"done\":false},{\"id\":\"1-2-2\",\"row\":2,\"lane\":2,\"type\":\"event\",\"done\":false}],[{\"id\":\"1-3-0\",\"row\":3,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-3-1\",\"row\":3,\"lane\":1,\"type\":\"elite\",\"done\":false,\"variant\":\"tithe\"},{\"id\":\"1-3-2\",\"row\":3,\"lane\":2,\"type\":\"fight\",\"done\":false}],[{\"id\":\"1-4-0\",\"row\":4,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-4-1\",\"row\":4,\"lane\":1,\"type\":\"fight\",\"done\":false},{\"id\":\"1-4-2\",\"row\":4,\"lane\":2,\"type\":\"fight\",\"done\":false}],[{\"id\":\"1-5-0\",\"row\":5,\"lane\":0,\"type\":\"event\",\"done\":false},{\"id\":\"1-5-1\",\"row\":5,\"lane\":1,\"type\":\"rest\",\"done\":false},{\"id\":\"1-5-2\",\"row\":5,\"lane\":2,\"type\":\"fight\",\"done\":false}],[{\"id\":\"1-6-0\",\"row\":6,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-6-1\",\"row\":6,\"lane\":1,\"type\":\"fight\",\"done\":false},{\"id\":\"1-6-2\",\"row\":6,\"lane\":2,\"type\":\"fight\",\"done\":false}],[{\"id\":\"1-7-0\",\"row\":7,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-7-1\",\"row\":7,\"lane\":1,\"type\":\"fight\",\"done\":false},{\"id\":\"1-7-2\",\"row\":7,\"lane\":2,\"type\":\"elite\",\"done\":false,\"variant\":\"cinderseal\"}],[{\"id\":\"1-8-0\",\"row\":8,\"lane\":0,\"type\":\"event\",\"done\":false},{\"id\":\"1-8-1\",\"row\":8,\"lane\":1,\"type\":\"shop\",\"done\":false},{\"id\":\"1-8-2\",\"row\":8,\"lane\":2,\"type\":\"fight\",\"done\":false}],[{\"id\":\"1-9-0\",\"row\":9,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-9-1\",\"row\":9,\"lane\":1,\"type\":\"event\",\"done\":false},{\"id\":\"1-9-2\",\"row\":9,\"lane\":2,\"type\":\"fight\",\"done\":false}],[{\"id\":\"1-10-0\",\"row\":10,\"lane\":0,\"type\":\"rest\",\"done\":false},{\"id\":\"1-10-1\",\"row\":10,\"lane\":1,\"type\":\"rest\",\"done\":false},{\"id\":\"1-10-2\",\"row\":10,\"lane\":2,\"type\":\"rest\",\"done\":false}],[{\"id\":\"1-11-0\",\"row\":11,\"lane\":0,\"type\":\"boss\",\"done\":false}]]",
+        "saved": true
+      }
+    },
+    {
+      "name": "folder-667x375 all unlocked characters share the weekly route",
+      "pass": true
+    },
+    {
+      "name": "folder-667x375 FX before-render order and queue consumption",
+      "pass": true,
+      "detail": [
+        {
+          "name": "cardPlay",
+          "oldDOM": true,
+          "turn": 1
+        },
+        {
+          "name": "afterRender",
+          "before": 1,
+          "after": 0,
+          "handMatches": true
+        },
+        {
+          "name": "burn",
+          "oldDOM": true,
+          "turn": 1
+        },
+        {
+          "name": "afterRender",
+          "before": 2,
+          "after": 0,
+          "handMatches": true
+        },
+        {
+          "name": "discard",
+          "oldDOM": true,
+          "turn": 1
+        },
+        {
+          "name": "afterRender",
+          "before": 6,
+          "after": 0,
+          "handMatches": true
+        }
+      ]
+    },
+    {
+      "name": "folder-667x375 audio optional API",
+      "pass": true
+    },
+    {
+      "name": "folder-667x375 fullscreen control",
+      "pass": true
+    },
+    {
+      "name": "folder-667x375 portrait guard",
+      "pass": true
+    },
+    {
+      "name": "single-1440x900 exact product/schema",
+      "pass": true
+    },
+    {
+      "name": "single-1440x900 visible five-card group 0",
+      "pass": true,
+      "detail": [
+        {
+          "id": "coalstep",
+          "art": "url(\"blob:null/5ba1d146-db8f-4b66-ace7-8b8aae2f8237\")",
+          "background": "linear-gradient(0deg, rgb(11, 23, 24) 0%, rgba(13, 27, 27, 0.85) 20%, rgba(14, 25, 25, 0.333) 40%, rgba(0, 0, 0, 0) 63%), url(\"blob:null/5ba1d146-db8f-4b66-ace7-8b8aae2f8237\"), none",
+          "box": {
+            "x": 309.2071838378906,
+            "y": 703.4908447265625,
+            "width": 153.69415283203125,
+            "height": 196.27734375,
+            "top": 703.4908447265625,
+            "right": 462.9013366699219,
+            "bottom": 899.7681884765625,
+            "left": 309.2071838378906
+          }
+        },
+        {
+          "id": "ashletter",
+          "art": "url(\"blob:null/ce98c444-4327-43a4-971c-a895cca1f619\")",
+          "background": "linear-gradient(0deg, rgb(11, 23, 24) 0%, rgba(13, 27, 27, 0.85) 20%, rgba(14, 25, 25, 0.333) 40%, rgba(0, 0, 0, 0) 63%), url(\"blob:null/ce98c444-4327-43a4-971c-a895cca1f619\"), none",
+          "box": {
+            "x": 467.0772399902344,
+            "y": 702.1800537109375,
+            "width": 148.89810180664062,
+            "height": 192.7047119140625,
+            "top": 702.1800537109375,
+            "right": 615.975341796875,
+            "bottom": 894.884765625,
+            "left": 467.0772399902344
+          }
+        },
+        {
+          "id": "lamplight",
+          "art": "url(\"blob:null/5ba1d146-db8f-4b66-ace7-8b8aae2f8237\")",
+          "background": "linear-gradient(0deg, rgb(11, 23, 24) 0%, rgba(13, 27, 27, 0.85) 20%, rgba(14, 25, 25, 0.333) 40%, rgba(0, 0, 0, 0) 63%), url(\"blob:null/5ba1d146-db8f-4b66-ace7-8b8aae2f8237\"), none",
+          "box": {
+            "x": 625,
+            "y": 703,
+            "width": 144,
+            "height": 189,
+            "top": 703,
+            "right": 769,
+            "bottom": 892,
+            "left": 625
+          }
+        },
+        {
+          "id": "returnkiln",
+          "art": "url(\"blob:null/ce98c444-4327-43a4-971c-a895cca1f619\")",
+          "background": "linear-gradient(0deg, rgb(11, 23, 24) 0%, rgba(13, 27, 27, 0.85) 20%, rgba(14, 25, 25, 0.333) 40%, rgba(0, 0, 0, 0) 63%), url(\"blob:null/ce98c444-4327-43a4-971c-a895cca1f619\"), none",
+          "box": {
+            "x": 778.024658203125,
+            "y": 702.1800537109375,
+            "width": 148.89813232421875,
+            "height": 192.7047119140625,
+            "top": 702.1800537109375,
+            "right": 926.9227905273438,
+            "bottom": 894.884765625,
+            "left": 778.024658203125
+          }
+        },
+        {
+          "id": "embertide",
+          "art": "url(\"blob:null/5ba1d146-db8f-4b66-ace7-8b8aae2f8237\")",
+          "background": "linear-gradient(0deg, rgb(11, 23, 24) 0%, rgba(13, 27, 27, 0.85) 20%, rgba(14, 25, 25, 0.333) 40%, rgba(0, 0, 0, 0) 63%), url(\"blob:null/5ba1d146-db8f-4b66-ace7-8b8aae2f8237\"), none",
+          "box": {
+            "x": 931.0986938476562,
+            "y": 703.4908447265625,
+            "width": 153.69415283203125,
+            "height": 196.27734375,
+            "top": 703.4908447265625,
+            "right": 1084.7928466796875,
+            "bottom": 899.7681884765625,
+            "left": 931.0986938476562
+          }
+        }
+      ]
+    },
+    {
+      "name": "single-1440x900 visible five-card group 1",
+      "pass": true,
+      "detail": [
+        {
+          "id": "smokepulse",
+          "art": "url(\"blob:null/338dc183-0326-497c-9870-fcfc219d456c\")",
+          "background": "linear-gradient(0deg, rgb(11, 23, 24) 0%, rgba(13, 27, 27, 0.85) 20%, rgba(14, 25, 25, 0.333) 40%, rgba(0, 0, 0, 0) 63%), url(\"blob:null/338dc183-0326-497c-9870-fcfc219d456c\"), none",
+          "box": {
+            "x": 309.2071838378906,
+            "y": 703.4908447265625,
+            "width": 153.69415283203125,
+            "height": 196.27734375,
+            "top": 703.4908447265625,
+            "right": 462.9013366699219,
+            "bottom": 899.7681884765625,
+            "left": 309.2071838378906
+          }
+        },
+        {
+          "id": "venomember",
+          "art": "url(\"blob:null/97498465-6af8-4a83-9cda-3d1e044b2fbc\")",
+          "background": "linear-gradient(0deg, rgb(11, 23, 24) 0%, rgba(13, 27, 27, 0.85) 20%, rgba(14, 25, 25, 0.333) 40%, rgba(0, 0, 0, 0) 63%), url(\"blob:null/97498465-6af8-4a83-9cda-3d1e044b2fbc\"), none",
+          "box": {
+            "x": 467.0772399902344,
+            "y": 702.1800537109375,
+            "width": 148.89810180664062,
+            "height": 192.7047119140625,
+            "top": 702.1800537109375,
+            "right": 615.975341796875,
+            "bottom": 894.884765625,
+            "left": 467.0772399902344
+          }
+        },
+        {
+          "id": "ashvenom",
+          "art": "url(\"blob:null/97498465-6af8-4a83-9cda-3d1e044b2fbc\")",
+          "background": "linear-gradient(0deg, rgb(11, 23, 24) 0%, rgba(13, 27, 27, 0.85) 20%, rgba(14, 25, 25, 0.333) 40%, rgba(0, 0, 0, 0) 63%), url(\"blob:null/97498465-6af8-4a83-9cda-3d1e044b2fbc\"), none",
+          "box": {
+            "x": 625,
+            "y": 703,
+            "width": 144,
+            "height": 189,
+            "top": 703,
+            "right": 769,
+            "bottom": 892,
+            "left": 625
+          }
+        },
+        {
+          "id": "emberguard",
+          "art": "url(\"blob:null/69eafcde-5a69-4072-a2c4-90dda0b341db\")",
+          "background": "linear-gradient(0deg, rgb(11, 23, 24) 0%, rgba(13, 27, 27, 0.85) 20%, rgba(14, 25, 25, 0.333) 40%, rgba(0, 0, 0, 0) 63%), url(\"blob:null/69eafcde-5a69-4072-a2c4-90dda0b341db\"), none",
+          "box": {
+            "x": 778.024658203125,
+            "y": 702.1800537109375,
+            "width": 148.89813232421875,
+            "height": 192.7047119140625,
+            "top": 702.1800537109375,
+            "right": 926.9227905273438,
+            "bottom": 894.884765625,
+            "left": 778.024658203125
+          }
+        },
+        {
+          "id": "fuelcounter",
+          "art": "url(\"blob:null/9605b5c9-3cc8-4aae-a36e-cf503dee6a95\")",
+          "background": "linear-gradient(0deg, rgb(11, 23, 24) 0%, rgba(13, 27, 27, 0.85) 20%, rgba(14, 25, 25, 0.333) 40%, rgba(0, 0, 0, 0) 63%), url(\"blob:null/9605b5c9-3cc8-4aae-a36e-cf503dee6a95\"), none",
+          "box": {
+            "x": 931.0986938476562,
+            "y": 703.4908447265625,
+            "width": 153.69415283203125,
+            "height": 196.27734375,
+            "top": 703.4908447265625,
+            "right": 1084.7928466796875,
+            "bottom": 899.7681884765625,
+            "left": 931.0986938476562
+          }
+        }
+      ]
+    },
+    {
+      "name": "single-1440x900 visible five-card group 2",
+      "pass": true,
+      "detail": [
+        {
+          "id": "ashpledge",
+          "art": "url(\"blob:null/69eafcde-5a69-4072-a2c4-90dda0b341db\")",
+          "background": "linear-gradient(0deg, rgb(11, 23, 24) 0%, rgba(13, 27, 27, 0.85) 20%, rgba(14, 25, 25, 0.333) 40%, rgba(0, 0, 0, 0) 63%), url(\"blob:null/69eafcde-5a69-4072-a2c4-90dda0b341db\"), none",
+          "box": {
+            "x": 309.2071838378906,
+            "y": 703.4908447265625,
+            "width": 153.69415283203125,
+            "height": 196.27734375,
+            "top": 703.4908447265625,
+            "right": 462.9013366699219,
+            "bottom": 899.7681884765625,
+            "left": 309.2071838378906
+          }
+        },
+        {
+          "id": "lastwick",
+          "art": "url(\"blob:null/69eafcde-5a69-4072-a2c4-90dda0b341db\")",
+          "background": "linear-gradient(0deg, rgb(11, 23, 24) 0%, rgba(13, 27, 27, 0.85) 20%, rgba(14, 25, 25, 0.333) 40%, rgba(0, 0, 0, 0) 63%), url(\"blob:null/69eafcde-5a69-4072-a2c4-90dda0b341db\"), none",
+          "box": {
+            "x": 467.0772399902344,
+            "y": 702.1800537109375,
+            "width": 148.89810180664062,
+            "height": 192.7047119140625,
+            "top": 702.1800537109375,
+            "right": 615.975341796875,
+            "bottom": 894.884765625,
+            "left": 467.0772399902344
+          }
+        },
+        {
+          "id": "cut",
+          "art": "url(\"blob:null/f5e83da6-78d2-415f-a180-11b7c3f50eb5\")",
+          "background": "linear-gradient(0deg, rgb(11, 23, 24) 0%, rgba(13, 27, 27, 0.85) 20%, rgba(14, 25, 25, 0.333) 40%, rgba(0, 0, 0, 0) 63%), url(\"blob:null/f5e83da6-78d2-415f-a180-11b7c3f50eb5\"), none",
+          "box": {
+            "x": 625,
+            "y": 703,
+            "width": 144,
+            "height": 189,
+            "top": 703,
+            "right": 769,
+            "bottom": 892,
+            "left": 625
+          }
+        },
+        {
+          "id": "guard",
+          "art": "url(\"blob:null/9b3e76d0-c1dc-4b77-a8cf-91c8241cd65b\")",
+          "background": "linear-gradient(0deg, rgb(11, 23, 24) 0%, rgba(13, 27, 27, 0.85) 20%, rgba(14, 25, 25, 0.333) 40%, rgba(0, 0, 0, 0) 63%), url(\"blob:null/9b3e76d0-c1dc-4b77-a8cf-91c8241cd65b\"), none",
+          "box": {
+            "x": 778.024658203125,
+            "y": 702.1800537109375,
+            "width": 148.89813232421875,
+            "height": 192.7047119140625,
+            "top": 702.1800537109375,
+            "right": 926.9227905273438,
+            "bottom": 894.884765625,
+            "left": 778.024658203125
+          }
+        },
+        {
+          "id": "needle",
+          "art": "url(\"blob:null/4f241d1e-f86f-4cb7-a038-46c29a5520de\")",
+          "background": "linear-gradient(0deg, rgb(11, 23, 24) 0%, rgba(13, 27, 27, 0.85) 20%, rgba(14, 25, 25, 0.333) 40%, rgba(0, 0, 0, 0) 63%), url(\"blob:null/4f241d1e-f86f-4cb7-a038-46c29a5520de\"), none",
+          "box": {
+            "x": 931.0986938476562,
+            "y": 703.4908447265625,
+            "width": 153.69415283203125,
+            "height": 196.27734375,
+            "top": 703.4908447265625,
+            "right": 1084.7928466796875,
+            "bottom": 899.7681884765625,
+            "left": 931.0986938476562
+          }
+        }
+      ]
+    },
+    {
+      "name": "single-1440x900 event fuelcontract",
+      "pass": true
+    },
+    {
+      "name": "single-1440x900 event ashmarket",
+      "pass": true
+    },
+    {
+      "name": "single-1440x900 event cinderchoir",
+      "pass": true
+    },
+    {
+      "name": "single-1440x900 event blueashledger",
+      "pass": true
+    },
+    {
+      "name": "single-1440x900 event kilnreply",
+      "pass": true
+    },
+    {
+      "name": "single-1440x900 weekly layout",
+      "pass": true
+    },
+    {
+      "name": "single-1440x900 weekly saved journey warden",
+      "pass": true,
+      "detail": {
+        "char": "warden",
+        "seed": 1673439572,
+        "route": "[[{\"id\":\"1-0-0\",\"row\":0,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-0-1\",\"row\":0,\"lane\":1,\"type\":\"fight\",\"done\":false},{\"id\":\"1-0-2\",\"row\":0,\"lane\":2,\"type\":\"fight\",\"done\":false}],[{\"id\":\"1-1-0\",\"row\":1,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-1-1\",\"row\":1,\"lane\":1,\"type\":\"event\",\"done\":false},{\"id\":\"1-1-2\",\"row\":1,\"lane\":2,\"type\":\"chest\",\"done\":false}],[{\"id\":\"1-2-0\",\"row\":2,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-2-1\",\"row\":2,\"lane\":1,\"type\":\"rest\",\"done\":false},{\"id\":\"1-2-2\",\"row\":2,\"lane\":2,\"type\":\"event\",\"done\":false}],[{\"id\":\"1-3-0\",\"row\":3,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-3-1\",\"row\":3,\"lane\":1,\"type\":\"elite\",\"done\":false,\"variant\":\"tithe\"},{\"id\":\"1-3-2\",\"row\":3,\"lane\":2,\"type\":\"fight\",\"done\":false}],[{\"id\":\"1-4-0\",\"row\":4,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-4-1\",\"row\":4,\"lane\":1,\"type\":\"fight\",\"done\":false},{\"id\":\"1-4-2\",\"row\":4,\"lane\":2,\"type\":\"fight\",\"done\":false}],[{\"id\":\"1-5-0\",\"row\":5,\"lane\":0,\"type\":\"event\",\"done\":false},{\"id\":\"1-5-1\",\"row\":5,\"lane\":1,\"type\":\"rest\",\"done\":false},{\"id\":\"1-5-2\",\"row\":5,\"lane\":2,\"type\":\"fight\",\"done\":false}],[{\"id\":\"1-6-0\",\"row\":6,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-6-1\",\"row\":6,\"lane\":1,\"type\":\"fight\",\"done\":false},{\"id\":\"1-6-2\",\"row\":6,\"lane\":2,\"type\":\"fight\",\"done\":false}],[{\"id\":\"1-7-0\",\"row\":7,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-7-1\",\"row\":7,\"lane\":1,\"type\":\"fight\",\"done\":false},{\"id\":\"1-7-2\",\"row\":7,\"lane\":2,\"type\":\"elite\",\"done\":false,\"variant\":\"cinderseal\"}],[{\"id\":\"1-8-0\",\"row\":8,\"lane\":0,\"type\":\"event\",\"done\":false},{\"id\":\"1-8-1\",\"row\":8,\"lane\":1,\"type\":\"shop\",\"done\":false},{\"id\":\"1-8-2\",\"row\":8,\"lane\":2,\"type\":\"fight\",\"done\":false}],[{\"id\":\"1-9-0\",\"row\":9,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-9-1\",\"row\":9,\"lane\":1,\"type\":\"event\",\"done\":false},{\"id\":\"1-9-2\",\"row\":9,\"lane\":2,\"type\":\"fight\",\"done\":false}],[{\"id\":\"1-10-0\",\"row\":10,\"lane\":0,\"type\":\"rest\",\"done\":false},{\"id\":\"1-10-1\",\"row\":10,\"lane\":1,\"type\":\"rest\",\"done\":false},{\"id\":\"1-10-2\",\"row\":10,\"lane\":2,\"type\":\"rest\",\"done\":false}],[{\"id\":\"1-11-0\",\"row\":11,\"lane\":0,\"type\":\"boss\",\"done\":false}]]",
+        "saved": true
+      }
+    },
+    {
+      "name": "single-1440x900 weekly saved journey herbalist",
+      "pass": true,
+      "detail": {
+        "char": "herbalist",
+        "seed": 1673439572,
+        "route": "[[{\"id\":\"1-0-0\",\"row\":0,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-0-1\",\"row\":0,\"lane\":1,\"type\":\"fight\",\"done\":false},{\"id\":\"1-0-2\",\"row\":0,\"lane\":2,\"type\":\"fight\",\"done\":false}],[{\"id\":\"1-1-0\",\"row\":1,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-1-1\",\"row\":1,\"lane\":1,\"type\":\"event\",\"done\":false},{\"id\":\"1-1-2\",\"row\":1,\"lane\":2,\"type\":\"chest\",\"done\":false}],[{\"id\":\"1-2-0\",\"row\":2,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-2-1\",\"row\":2,\"lane\":1,\"type\":\"rest\",\"done\":false},{\"id\":\"1-2-2\",\"row\":2,\"lane\":2,\"type\":\"event\",\"done\":false}],[{\"id\":\"1-3-0\",\"row\":3,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-3-1\",\"row\":3,\"lane\":1,\"type\":\"elite\",\"done\":false,\"variant\":\"tithe\"},{\"id\":\"1-3-2\",\"row\":3,\"lane\":2,\"type\":\"fight\",\"done\":false}],[{\"id\":\"1-4-0\",\"row\":4,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-4-1\",\"row\":4,\"lane\":1,\"type\":\"fight\",\"done\":false},{\"id\":\"1-4-2\",\"row\":4,\"lane\":2,\"type\":\"fight\",\"done\":false}],[{\"id\":\"1-5-0\",\"row\":5,\"lane\":0,\"type\":\"event\",\"done\":false},{\"id\":\"1-5-1\",\"row\":5,\"lane\":1,\"type\":\"rest\",\"done\":false},{\"id\":\"1-5-2\",\"row\":5,\"lane\":2,\"type\":\"fight\",\"done\":false}],[{\"id\":\"1-6-0\",\"row\":6,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-6-1\",\"row\":6,\"lane\":1,\"type\":\"fight\",\"done\":false},{\"id\":\"1-6-2\",\"row\":6,\"lane\":2,\"type\":\"fight\",\"done\":false}],[{\"id\":\"1-7-0\",\"row\":7,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-7-1\",\"row\":7,\"lane\":1,\"type\":\"fight\",\"done\":false},{\"id\":\"1-7-2\",\"row\":7,\"lane\":2,\"type\":\"elite\",\"done\":false,\"variant\":\"cinderseal\"}],[{\"id\":\"1-8-0\",\"row\":8,\"lane\":0,\"type\":\"event\",\"done\":false},{\"id\":\"1-8-1\",\"row\":8,\"lane\":1,\"type\":\"shop\",\"done\":false},{\"id\":\"1-8-2\",\"row\":8,\"lane\":2,\"type\":\"fight\",\"done\":false}],[{\"id\":\"1-9-0\",\"row\":9,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-9-1\",\"row\":9,\"lane\":1,\"type\":\"event\",\"done\":false},{\"id\":\"1-9-2\",\"row\":9,\"lane\":2,\"type\":\"fight\",\"done\":false}],[{\"id\":\"1-10-0\",\"row\":10,\"lane\":0,\"type\":\"rest\",\"done\":false},{\"id\":\"1-10-1\",\"row\":10,\"lane\":1,\"type\":\"rest\",\"done\":false},{\"id\":\"1-10-2\",\"row\":10,\"lane\":2,\"type\":\"rest\",\"done\":false}],[{\"id\":\"1-11-0\",\"row\":11,\"lane\":0,\"type\":\"boss\",\"done\":false}]]",
+        "saved": true
+      }
+    },
+    {
+      "name": "single-1440x900 weekly saved journey lamplighter",
+      "pass": true,
+      "detail": {
+        "char": "lamplighter",
+        "seed": 1673439572,
+        "route": "[[{\"id\":\"1-0-0\",\"row\":0,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-0-1\",\"row\":0,\"lane\":1,\"type\":\"fight\",\"done\":false},{\"id\":\"1-0-2\",\"row\":0,\"lane\":2,\"type\":\"fight\",\"done\":false}],[{\"id\":\"1-1-0\",\"row\":1,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-1-1\",\"row\":1,\"lane\":1,\"type\":\"event\",\"done\":false},{\"id\":\"1-1-2\",\"row\":1,\"lane\":2,\"type\":\"chest\",\"done\":false}],[{\"id\":\"1-2-0\",\"row\":2,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-2-1\",\"row\":2,\"lane\":1,\"type\":\"rest\",\"done\":false},{\"id\":\"1-2-2\",\"row\":2,\"lane\":2,\"type\":\"event\",\"done\":false}],[{\"id\":\"1-3-0\",\"row\":3,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-3-1\",\"row\":3,\"lane\":1,\"type\":\"elite\",\"done\":false,\"variant\":\"tithe\"},{\"id\":\"1-3-2\",\"row\":3,\"lane\":2,\"type\":\"fight\",\"done\":false}],[{\"id\":\"1-4-0\",\"row\":4,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-4-1\",\"row\":4,\"lane\":1,\"type\":\"fight\",\"done\":false},{\"id\":\"1-4-2\",\"row\":4,\"lane\":2,\"type\":\"fight\",\"done\":false}],[{\"id\":\"1-5-0\",\"row\":5,\"lane\":0,\"type\":\"event\",\"done\":false},{\"id\":\"1-5-1\",\"row\":5,\"lane\":1,\"type\":\"rest\",\"done\":false},{\"id\":\"1-5-2\",\"row\":5,\"lane\":2,\"type\":\"fight\",\"done\":false}],[{\"id\":\"1-6-0\",\"row\":6,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-6-1\",\"row\":6,\"lane\":1,\"type\":\"fight\",\"done\":false},{\"id\":\"1-6-2\",\"row\":6,\"lane\":2,\"type\":\"fight\",\"done\":false}],[{\"id\":\"1-7-0\",\"row\":7,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-7-1\",\"row\":7,\"lane\":1,\"type\":\"fight\",\"done\":false},{\"id\":\"1-7-2\",\"row\":7,\"lane\":2,\"type\":\"elite\",\"done\":false,\"variant\":\"cinderseal\"}],[{\"id\":\"1-8-0\",\"row\":8,\"lane\":0,\"type\":\"event\",\"done\":false},{\"id\":\"1-8-1\",\"row\":8,\"lane\":1,\"type\":\"shop\",\"done\":false},{\"id\":\"1-8-2\",\"row\":8,\"lane\":2,\"type\":\"fight\",\"done\":false}],[{\"id\":\"1-9-0\",\"row\":9,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-9-1\",\"row\":9,\"lane\":1,\"type\":\"event\",\"done\":false},{\"id\":\"1-9-2\",\"row\":9,\"lane\":2,\"type\":\"fight\",\"done\":false}],[{\"id\":\"1-10-0\",\"row\":10,\"lane\":0,\"type\":\"rest\",\"done\":false},{\"id\":\"1-10-1\",\"row\":10,\"lane\":1,\"type\":\"rest\",\"done\":false},{\"id\":\"1-10-2\",\"row\":10,\"lane\":2,\"type\":\"rest\",\"done\":false}],[{\"id\":\"1-11-0\",\"row\":11,\"lane\":0,\"type\":\"boss\",\"done\":false}]]",
+        "saved": true
+      }
+    },
+    {
+      "name": "single-1440x900 all unlocked characters share the weekly route",
+      "pass": true
+    },
+    {
+      "name": "single-1440x900 FX before-render order and queue consumption",
+      "pass": true,
+      "detail": [
+        {
+          "name": "cardPlay",
+          "oldDOM": true,
+          "turn": 1
+        },
+        {
+          "name": "afterRender",
+          "before": 1,
+          "after": 0,
+          "handMatches": true
+        },
+        {
+          "name": "burn",
+          "oldDOM": true,
+          "turn": 1
+        },
+        {
+          "name": "afterRender",
+          "before": 2,
+          "after": 0,
+          "handMatches": true
+        },
+        {
+          "name": "discard",
+          "oldDOM": true,
+          "turn": 1
+        },
+        {
+          "name": "afterRender",
+          "before": 6,
+          "after": 0,
+          "handMatches": true
+        }
+      ]
+    },
+    {
+      "name": "single-1440x900 audio optional API",
+      "pass": true
+    },
+    {
+      "name": "single-1440x900 fullscreen control",
+      "pass": true
+    },
+    {
+      "name": "single-844x390 exact product/schema",
+      "pass": true
+    },
+    {
+      "name": "single-844x390 visible five-card group 0",
+      "pass": true,
+      "detail": [
+        {
+          "id": "coalstep",
+          "art": "url(\"blob:null/413738d5-8dc4-46f3-9dad-dab3374aca0b\")",
+          "background": "linear-gradient(0deg, rgb(11, 23, 24) 0%, rgba(13, 27, 27, 0.85) 20%, rgba(14, 25, 25, 0.333) 40%, rgba(0, 0, 0, 0) 63%), url(\"blob:null/413738d5-8dc4-46f3-9dad-dab3374aca0b\"), none",
+          "box": {
+            "x": 100.76265716552734,
+            "y": 272.40447998046875,
+            "width": 110.66539764404297,
+            "height": 116.3431396484375,
+            "top": 272.40447998046875,
+            "right": 211.4280548095703,
+            "bottom": 388.74761962890625,
+            "left": 100.76265716552734
+          }
+        },
+        {
+          "id": "ashletter",
+          "art": "url(\"blob:null/4cea1619-80d7-4d9a-9d28-aceed27cf24a\")",
+          "background": "linear-gradient(0deg, rgb(11, 23, 24) 0%, rgba(13, 27, 27, 0.85) 20%, rgba(14, 25, 25, 0.333) 40%, rgba(0, 0, 0, 0) 63%), url(\"blob:null/4cea1619-80d7-4d9a-9d28-aceed27cf24a\"), none",
+          "box": {
+            "x": 217.6123504638672,
+            "y": 270.66375732421875,
+            "width": 107.86964416503906,
+            "height": 113.71054077148438,
+            "top": 270.66375732421875,
+            "right": 325.48199462890625,
+            "bottom": 384.3742980957031,
+            "left": 217.6123504638672
+          }
+        },
+        {
+          "id": "lamplight",
+          "art": "url(\"blob:null/413738d5-8dc4-46f3-9dad-dab3374aca0b\")",
+          "background": "linear-gradient(0deg, rgb(11, 23, 24) 0%, rgba(13, 27, 27, 0.85) 20%, rgba(14, 25, 25, 0.333) 40%, rgba(0, 0, 0, 0) 63%), url(\"blob:null/413738d5-8dc4-46f3-9dad-dab3374aca0b\"), none",
+          "box": {
+            "x": 334.5,
+            "y": 271,
+            "width": 105,
+            "height": 111,
+            "top": 271,
+            "right": 439.5,
+            "bottom": 382,
+            "left": 334.5
+          }
+        },
+        {
+          "id": "returnkiln",
+          "art": "url(\"blob:null/4cea1619-80d7-4d9a-9d28-aceed27cf24a\")",
+          "background": "linear-gradient(0deg, rgb(11, 23, 24) 0%, rgba(13, 27, 27, 0.85) 20%, rgba(14, 25, 25, 0.333) 40%, rgba(0, 0, 0, 0) 63%), url(\"blob:null/4cea1619-80d7-4d9a-9d28-aceed27cf24a\"), none",
+          "box": {
+            "x": 448.51800537109375,
+            "y": 270.66375732421875,
+            "width": 107.86968994140625,
+            "height": 113.71054077148438,
+            "top": 270.66375732421875,
+            "right": 556.3876953125,
+            "bottom": 384.3742980957031,
+            "left": 448.51800537109375
+          }
+        },
+        {
+          "id": "embertide",
+          "art": "url(\"blob:null/413738d5-8dc4-46f3-9dad-dab3374aca0b\")",
+          "background": "linear-gradient(0deg, rgb(11, 23, 24) 0%, rgba(13, 27, 27, 0.85) 20%, rgba(14, 25, 25, 0.333) 40%, rgba(0, 0, 0, 0) 63%), url(\"blob:null/413738d5-8dc4-46f3-9dad-dab3374aca0b\"), none",
+          "box": {
+            "x": 562.5719604492188,
+            "y": 272.40447998046875,
+            "width": 110.6654052734375,
+            "height": 116.3431396484375,
+            "top": 272.40447998046875,
+            "right": 673.2373657226562,
+            "bottom": 388.74761962890625,
+            "left": 562.5719604492188
+          }
+        }
+      ]
+    },
+    {
+      "name": "single-844x390 visible five-card group 1",
+      "pass": true,
+      "detail": [
+        {
+          "id": "smokepulse",
+          "art": "url(\"blob:null/b4ebc58e-f6cd-4ebb-9282-ea0996c73250\")",
+          "background": "linear-gradient(0deg, rgb(11, 23, 24) 0%, rgba(13, 27, 27, 0.85) 20%, rgba(14, 25, 25, 0.333) 40%, rgba(0, 0, 0, 0) 63%), url(\"blob:null/b4ebc58e-f6cd-4ebb-9282-ea0996c73250\"), none",
+          "box": {
+            "x": 100.76265716552734,
+            "y": 272.40447998046875,
+            "width": 110.66539764404297,
+            "height": 116.3431396484375,
+            "top": 272.40447998046875,
+            "right": 211.4280548095703,
+            "bottom": 388.74761962890625,
+            "left": 100.76265716552734
+          }
+        },
+        {
+          "id": "venomember",
+          "art": "url(\"blob:null/fd5b2c76-aa72-4cb6-8f64-7c21a074f7b2\")",
+          "background": "linear-gradient(0deg, rgb(11, 23, 24) 0%, rgba(13, 27, 27, 0.85) 20%, rgba(14, 25, 25, 0.333) 40%, rgba(0, 0, 0, 0) 63%), url(\"blob:null/fd5b2c76-aa72-4cb6-8f64-7c21a074f7b2\"), none",
+          "box": {
+            "x": 217.6123504638672,
+            "y": 270.66375732421875,
+            "width": 107.86964416503906,
+            "height": 113.71054077148438,
+            "top": 270.66375732421875,
+            "right": 325.48199462890625,
+            "bottom": 384.3742980957031,
+            "left": 217.6123504638672
+          }
+        },
+        {
+          "id": "ashvenom",
+          "art": "url(\"blob:null/fd5b2c76-aa72-4cb6-8f64-7c21a074f7b2\")",
+          "background": "linear-gradient(0deg, rgb(11, 23, 24) 0%, rgba(13, 27, 27, 0.85) 20%, rgba(14, 25, 25, 0.333) 40%, rgba(0, 0, 0, 0) 63%), url(\"blob:null/fd5b2c76-aa72-4cb6-8f64-7c21a074f7b2\"), none",
+          "box": {
+            "x": 334.5,
+            "y": 271,
+            "width": 105,
+            "height": 111,
+            "top": 271,
+            "right": 439.5,
+            "bottom": 382,
+            "left": 334.5
+          }
+        },
+        {
+          "id": "emberguard",
+          "art": "url(\"blob:null/527eac76-028a-48a5-8557-dbfa9f5d9b8a\")",
+          "background": "linear-gradient(0deg, rgb(11, 23, 24) 0%, rgba(13, 27, 27, 0.85) 20%, rgba(14, 25, 25, 0.333) 40%, rgba(0, 0, 0, 0) 63%), url(\"blob:null/527eac76-028a-48a5-8557-dbfa9f5d9b8a\"), none",
+          "box": {
+            "x": 448.51800537109375,
+            "y": 270.66375732421875,
+            "width": 107.86968994140625,
+            "height": 113.71054077148438,
+            "top": 270.66375732421875,
+            "right": 556.3876953125,
+            "bottom": 384.3742980957031,
+            "left": 448.51800537109375
+          }
+        },
+        {
+          "id": "fuelcounter",
+          "art": "url(\"blob:null/18ad030d-1705-42e8-a79b-426a322c9823\")",
+          "background": "linear-gradient(0deg, rgb(11, 23, 24) 0%, rgba(13, 27, 27, 0.85) 20%, rgba(14, 25, 25, 0.333) 40%, rgba(0, 0, 0, 0) 63%), url(\"blob:null/18ad030d-1705-42e8-a79b-426a322c9823\"), none",
+          "box": {
+            "x": 562.5719604492188,
+            "y": 272.40447998046875,
+            "width": 110.6654052734375,
+            "height": 116.3431396484375,
+            "top": 272.40447998046875,
+            "right": 673.2373657226562,
+            "bottom": 388.74761962890625,
+            "left": 562.5719604492188
+          }
+        }
+      ]
+    },
+    {
+      "name": "single-844x390 visible five-card group 2",
+      "pass": true,
+      "detail": [
+        {
+          "id": "ashpledge",
+          "art": "url(\"blob:null/527eac76-028a-48a5-8557-dbfa9f5d9b8a\")",
+          "background": "linear-gradient(0deg, rgb(11, 23, 24) 0%, rgba(13, 27, 27, 0.85) 20%, rgba(14, 25, 25, 0.333) 40%, rgba(0, 0, 0, 0) 63%), url(\"blob:null/527eac76-028a-48a5-8557-dbfa9f5d9b8a\"), none",
+          "box": {
+            "x": 100.76265716552734,
+            "y": 272.40447998046875,
+            "width": 110.66539764404297,
+            "height": 116.3431396484375,
+            "top": 272.40447998046875,
+            "right": 211.4280548095703,
+            "bottom": 388.74761962890625,
+            "left": 100.76265716552734
+          }
+        },
+        {
+          "id": "lastwick",
+          "art": "url(\"blob:null/527eac76-028a-48a5-8557-dbfa9f5d9b8a\")",
+          "background": "linear-gradient(0deg, rgb(11, 23, 24) 0%, rgba(13, 27, 27, 0.85) 20%, rgba(14, 25, 25, 0.333) 40%, rgba(0, 0, 0, 0) 63%), url(\"blob:null/527eac76-028a-48a5-8557-dbfa9f5d9b8a\"), none",
+          "box": {
+            "x": 217.6123504638672,
+            "y": 270.66375732421875,
+            "width": 107.86964416503906,
+            "height": 113.71054077148438,
+            "top": 270.66375732421875,
+            "right": 325.48199462890625,
+            "bottom": 384.3742980957031,
+            "left": 217.6123504638672
+          }
+        },
+        {
+          "id": "cut",
+          "art": "url(\"blob:null/d6db2f54-ca49-494c-9bbf-d5a8f875391b\")",
+          "background": "linear-gradient(0deg, rgb(11, 23, 24) 0%, rgba(13, 27, 27, 0.85) 20%, rgba(14, 25, 25, 0.333) 40%, rgba(0, 0, 0, 0) 63%), url(\"blob:null/d6db2f54-ca49-494c-9bbf-d5a8f875391b\"), none",
+          "box": {
+            "x": 334.5,
+            "y": 271,
+            "width": 105,
+            "height": 111,
+            "top": 271,
+            "right": 439.5,
+            "bottom": 382,
+            "left": 334.5
+          }
+        },
+        {
+          "id": "guard",
+          "art": "url(\"blob:null/90e9b88b-022a-4f47-bcde-1e69bfecc448\")",
+          "background": "linear-gradient(0deg, rgb(11, 23, 24) 0%, rgba(13, 27, 27, 0.85) 20%, rgba(14, 25, 25, 0.333) 40%, rgba(0, 0, 0, 0) 63%), url(\"blob:null/90e9b88b-022a-4f47-bcde-1e69bfecc448\"), none",
+          "box": {
+            "x": 448.51800537109375,
+            "y": 270.66375732421875,
+            "width": 107.86968994140625,
+            "height": 113.71054077148438,
+            "top": 270.66375732421875,
+            "right": 556.3876953125,
+            "bottom": 384.3742980957031,
+            "left": 448.51800537109375
+          }
+        },
+        {
+          "id": "needle",
+          "art": "url(\"blob:null/7efdaa0c-a1af-4fb8-be9a-a10904643711\")",
+          "background": "linear-gradient(0deg, rgb(11, 23, 24) 0%, rgba(13, 27, 27, 0.85) 20%, rgba(14, 25, 25, 0.333) 40%, rgba(0, 0, 0, 0) 63%), url(\"blob:null/7efdaa0c-a1af-4fb8-be9a-a10904643711\"), none",
+          "box": {
+            "x": 562.5719604492188,
+            "y": 272.40447998046875,
+            "width": 110.6654052734375,
+            "height": 116.3431396484375,
+            "top": 272.40447998046875,
+            "right": 673.2373657226562,
+            "bottom": 388.74761962890625,
+            "left": 562.5719604492188
+          }
+        }
+      ]
+    },
+    {
+      "name": "single-844x390 event fuelcontract",
+      "pass": true
+    },
+    {
+      "name": "single-844x390 event ashmarket",
+      "pass": true
+    },
+    {
+      "name": "single-844x390 event cinderchoir",
+      "pass": true
+    },
+    {
+      "name": "single-844x390 event blueashledger",
+      "pass": true
+    },
+    {
+      "name": "single-844x390 event kilnreply",
+      "pass": true
+    },
+    {
+      "name": "single-844x390 weekly layout",
+      "pass": true
+    },
+    {
+      "name": "single-844x390 weekly saved journey warden",
+      "pass": true,
+      "detail": {
+        "char": "warden",
+        "seed": 1673439572,
+        "route": "[[{\"id\":\"1-0-0\",\"row\":0,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-0-1\",\"row\":0,\"lane\":1,\"type\":\"fight\",\"done\":false},{\"id\":\"1-0-2\",\"row\":0,\"lane\":2,\"type\":\"fight\",\"done\":false}],[{\"id\":\"1-1-0\",\"row\":1,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-1-1\",\"row\":1,\"lane\":1,\"type\":\"event\",\"done\":false},{\"id\":\"1-1-2\",\"row\":1,\"lane\":2,\"type\":\"chest\",\"done\":false}],[{\"id\":\"1-2-0\",\"row\":2,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-2-1\",\"row\":2,\"lane\":1,\"type\":\"rest\",\"done\":false},{\"id\":\"1-2-2\",\"row\":2,\"lane\":2,\"type\":\"event\",\"done\":false}],[{\"id\":\"1-3-0\",\"row\":3,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-3-1\",\"row\":3,\"lane\":1,\"type\":\"elite\",\"done\":false,\"variant\":\"tithe\"},{\"id\":\"1-3-2\",\"row\":3,\"lane\":2,\"type\":\"fight\",\"done\":false}],[{\"id\":\"1-4-0\",\"row\":4,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-4-1\",\"row\":4,\"lane\":1,\"type\":\"fight\",\"done\":false},{\"id\":\"1-4-2\",\"row\":4,\"lane\":2,\"type\":\"fight\",\"done\":false}],[{\"id\":\"1-5-0\",\"row\":5,\"lane\":0,\"type\":\"event\",\"done\":false},{\"id\":\"1-5-1\",\"row\":5,\"lane\":1,\"type\":\"rest\",\"done\":false},{\"id\":\"1-5-2\",\"row\":5,\"lane\":2,\"type\":\"fight\",\"done\":false}],[{\"id\":\"1-6-0\",\"row\":6,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-6-1\",\"row\":6,\"lane\":1,\"type\":\"fight\",\"done\":false},{\"id\":\"1-6-2\",\"row\":6,\"lane\":2,\"type\":\"fight\",\"done\":false}],[{\"id\":\"1-7-0\",\"row\":7,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-7-1\",\"row\":7,\"lane\":1,\"type\":\"fight\",\"done\":false},{\"id\":\"1-7-2\",\"row\":7,\"lane\":2,\"type\":\"elite\",\"done\":false,\"variant\":\"cinderseal\"}],[{\"id\":\"1-8-0\",\"row\":8,\"lane\":0,\"type\":\"event\",\"done\":false},{\"id\":\"1-8-1\",\"row\":8,\"lane\":1,\"type\":\"shop\",\"done\":false},{\"id\":\"1-8-2\",\"row\":8,\"lane\":2,\"type\":\"fight\",\"done\":false}],[{\"id\":\"1-9-0\",\"row\":9,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-9-1\",\"row\":9,\"lane\":1,\"type\":\"event\",\"done\":false},{\"id\":\"1-9-2\",\"row\":9,\"lane\":2,\"type\":\"fight\",\"done\":false}],[{\"id\":\"1-10-0\",\"row\":10,\"lane\":0,\"type\":\"rest\",\"done\":false},{\"id\":\"1-10-1\",\"row\":10,\"lane\":1,\"type\":\"rest\",\"done\":false},{\"id\":\"1-10-2\",\"row\":10,\"lane\":2,\"type\":\"rest\",\"done\":false}],[{\"id\":\"1-11-0\",\"row\":11,\"lane\":0,\"type\":\"boss\",\"done\":false}]]",
+        "saved": true
+      }
+    },
+    {
+      "name": "single-844x390 weekly saved journey herbalist",
+      "pass": true,
+      "detail": {
+        "char": "herbalist",
+        "seed": 1673439572,
+        "route": "[[{\"id\":\"1-0-0\",\"row\":0,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-0-1\",\"row\":0,\"lane\":1,\"type\":\"fight\",\"done\":false},{\"id\":\"1-0-2\",\"row\":0,\"lane\":2,\"type\":\"fight\",\"done\":false}],[{\"id\":\"1-1-0\",\"row\":1,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-1-1\",\"row\":1,\"lane\":1,\"type\":\"event\",\"done\":false},{\"id\":\"1-1-2\",\"row\":1,\"lane\":2,\"type\":\"chest\",\"done\":false}],[{\"id\":\"1-2-0\",\"row\":2,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-2-1\",\"row\":2,\"lane\":1,\"type\":\"rest\",\"done\":false},{\"id\":\"1-2-2\",\"row\":2,\"lane\":2,\"type\":\"event\",\"done\":false}],[{\"id\":\"1-3-0\",\"row\":3,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-3-1\",\"row\":3,\"lane\":1,\"type\":\"elite\",\"done\":false,\"variant\":\"tithe\"},{\"id\":\"1-3-2\",\"row\":3,\"lane\":2,\"type\":\"fight\",\"done\":false}],[{\"id\":\"1-4-0\",\"row\":4,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-4-1\",\"row\":4,\"lane\":1,\"type\":\"fight\",\"done\":false},{\"id\":\"1-4-2\",\"row\":4,\"lane\":2,\"type\":\"fight\",\"done\":false}],[{\"id\":\"1-5-0\",\"row\":5,\"lane\":0,\"type\":\"event\",\"done\":false},{\"id\":\"1-5-1\",\"row\":5,\"lane\":1,\"type\":\"rest\",\"done\":false},{\"id\":\"1-5-2\",\"row\":5,\"lane\":2,\"type\":\"fight\",\"done\":false}],[{\"id\":\"1-6-0\",\"row\":6,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-6-1\",\"row\":6,\"lane\":1,\"type\":\"fight\",\"done\":false},{\"id\":\"1-6-2\",\"row\":6,\"lane\":2,\"type\":\"fight\",\"done\":false}],[{\"id\":\"1-7-0\",\"row\":7,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-7-1\",\"row\":7,\"lane\":1,\"type\":\"fight\",\"done\":false},{\"id\":\"1-7-2\",\"row\":7,\"lane\":2,\"type\":\"elite\",\"done\":false,\"variant\":\"cinderseal\"}],[{\"id\":\"1-8-0\",\"row\":8,\"lane\":0,\"type\":\"event\",\"done\":false},{\"id\":\"1-8-1\",\"row\":8,\"lane\":1,\"type\":\"shop\",\"done\":false},{\"id\":\"1-8-2\",\"row\":8,\"lane\":2,\"type\":\"fight\",\"done\":false}],[{\"id\":\"1-9-0\",\"row\":9,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-9-1\",\"row\":9,\"lane\":1,\"type\":\"event\",\"done\":false},{\"id\":\"1-9-2\",\"row\":9,\"lane\":2,\"type\":\"fight\",\"done\":false}],[{\"id\":\"1-10-0\",\"row\":10,\"lane\":0,\"type\":\"rest\",\"done\":false},{\"id\":\"1-10-1\",\"row\":10,\"lane\":1,\"type\":\"rest\",\"done\":false},{\"id\":\"1-10-2\",\"row\":10,\"lane\":2,\"type\":\"rest\",\"done\":false}],[{\"id\":\"1-11-0\",\"row\":11,\"lane\":0,\"type\":\"boss\",\"done\":false}]]",
+        "saved": true
+      }
+    },
+    {
+      "name": "single-844x390 weekly saved journey lamplighter",
+      "pass": true,
+      "detail": {
+        "char": "lamplighter",
+        "seed": 1673439572,
+        "route": "[[{\"id\":\"1-0-0\",\"row\":0,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-0-1\",\"row\":0,\"lane\":1,\"type\":\"fight\",\"done\":false},{\"id\":\"1-0-2\",\"row\":0,\"lane\":2,\"type\":\"fight\",\"done\":false}],[{\"id\":\"1-1-0\",\"row\":1,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-1-1\",\"row\":1,\"lane\":1,\"type\":\"event\",\"done\":false},{\"id\":\"1-1-2\",\"row\":1,\"lane\":2,\"type\":\"chest\",\"done\":false}],[{\"id\":\"1-2-0\",\"row\":2,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-2-1\",\"row\":2,\"lane\":1,\"type\":\"rest\",\"done\":false},{\"id\":\"1-2-2\",\"row\":2,\"lane\":2,\"type\":\"event\",\"done\":false}],[{\"id\":\"1-3-0\",\"row\":3,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-3-1\",\"row\":3,\"lane\":1,\"type\":\"elite\",\"done\":false,\"variant\":\"tithe\"},{\"id\":\"1-3-2\",\"row\":3,\"lane\":2,\"type\":\"fight\",\"done\":false}],[{\"id\":\"1-4-0\",\"row\":4,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-4-1\",\"row\":4,\"lane\":1,\"type\":\"fight\",\"done\":false},{\"id\":\"1-4-2\",\"row\":4,\"lane\":2,\"type\":\"fight\",\"done\":false}],[{\"id\":\"1-5-0\",\"row\":5,\"lane\":0,\"type\":\"event\",\"done\":false},{\"id\":\"1-5-1\",\"row\":5,\"lane\":1,\"type\":\"rest\",\"done\":false},{\"id\":\"1-5-2\",\"row\":5,\"lane\":2,\"type\":\"fight\",\"done\":false}],[{\"id\":\"1-6-0\",\"row\":6,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-6-1\",\"row\":6,\"lane\":1,\"type\":\"fight\",\"done\":false},{\"id\":\"1-6-2\",\"row\":6,\"lane\":2,\"type\":\"fight\",\"done\":false}],[{\"id\":\"1-7-0\",\"row\":7,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-7-1\",\"row\":7,\"lane\":1,\"type\":\"fight\",\"done\":false},{\"id\":\"1-7-2\",\"row\":7,\"lane\":2,\"type\":\"elite\",\"done\":false,\"variant\":\"cinderseal\"}],[{\"id\":\"1-8-0\",\"row\":8,\"lane\":0,\"type\":\"event\",\"done\":false},{\"id\":\"1-8-1\",\"row\":8,\"lane\":1,\"type\":\"shop\",\"done\":false},{\"id\":\"1-8-2\",\"row\":8,\"lane\":2,\"type\":\"fight\",\"done\":false}],[{\"id\":\"1-9-0\",\"row\":9,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-9-1\",\"row\":9,\"lane\":1,\"type\":\"event\",\"done\":false},{\"id\":\"1-9-2\",\"row\":9,\"lane\":2,\"type\":\"fight\",\"done\":false}],[{\"id\":\"1-10-0\",\"row\":10,\"lane\":0,\"type\":\"rest\",\"done\":false},{\"id\":\"1-10-1\",\"row\":10,\"lane\":1,\"type\":\"rest\",\"done\":false},{\"id\":\"1-10-2\",\"row\":10,\"lane\":2,\"type\":\"rest\",\"done\":false}],[{\"id\":\"1-11-0\",\"row\":11,\"lane\":0,\"type\":\"boss\",\"done\":false}]]",
+        "saved": true
+      }
+    },
+    {
+      "name": "single-844x390 all unlocked characters share the weekly route",
+      "pass": true
+    },
+    {
+      "name": "single-844x390 FX before-render order and queue consumption",
+      "pass": true,
+      "detail": [
+        {
+          "name": "cardPlay",
+          "oldDOM": true,
+          "turn": 1
+        },
+        {
+          "name": "afterRender",
+          "before": 1,
+          "after": 0,
+          "handMatches": true
+        },
+        {
+          "name": "burn",
+          "oldDOM": true,
+          "turn": 1
+        },
+        {
+          "name": "afterRender",
+          "before": 2,
+          "after": 0,
+          "handMatches": true
+        },
+        {
+          "name": "discard",
+          "oldDOM": true,
+          "turn": 1
+        },
+        {
+          "name": "afterRender",
+          "before": 6,
+          "after": 0,
+          "handMatches": true
+        }
+      ]
+    },
+    {
+      "name": "single-844x390 audio optional API",
+      "pass": true
+    },
+    {
+      "name": "single-844x390 fullscreen control",
+      "pass": true
+    },
+    {
+      "name": "single-667x375 exact product/schema",
+      "pass": true
+    },
+    {
+      "name": "single-667x375 visible five-card group 0",
+      "pass": true,
+      "detail": [
+        {
+          "id": "coalstep",
+          "art": "url(\"blob:null/81bda705-be8e-4da5-b4e9-f6b944a2898e\")",
+          "background": "linear-gradient(0deg, rgb(11, 23, 24) 0%, rgba(13, 27, 27, 0.85) 20%, rgba(14, 25, 25, 0.333) 40%, rgba(0, 0, 0, 0) 63%), url(\"blob:null/81bda705-be8e-4da5-b4e9-f6b944a2898e\"), none",
+          "box": {
+            "x": 55.75374984741211,
+            "y": 257.7446594238281,
+            "width": 97.68319702148438,
+            "height": 115.66281127929688,
+            "top": 257.7446594238281,
+            "right": 153.43694686889648,
+            "bottom": 373.407470703125,
+            "left": 55.75374984741211
+          }
+        },
+        {
+          "id": "ashletter",
+          "art": "url(\"blob:null/444720fe-ac0a-4421-af9d-3d60894c7389\")",
+          "background": "linear-gradient(0deg, rgb(11, 23, 24) 0%, rgba(13, 27, 27, 0.85) 20%, rgba(14, 25, 25, 0.333) 40%, rgba(0, 0, 0, 0) 63%), url(\"blob:null/444720fe-ac0a-4421-af9d-3d60894c7389\"), none",
+          "box": {
+            "x": 156.61012268066406,
+            "y": 255.83389282226562,
+            "width": 94.87411499023438,
+            "height": 113.3702392578125,
+            "top": 255.83389282226562,
+            "right": 251.48423767089844,
+            "bottom": 369.2041320800781,
+            "left": 156.61012268066406
+          }
+        },
+        {
+          "id": "lamplight",
+          "art": "url(\"blob:null/81bda705-be8e-4da5-b4e9-f6b944a2898e\")",
+          "background": "linear-gradient(0deg, rgb(11, 23, 24) 0%, rgba(13, 27, 27, 0.85) 20%, rgba(14, 25, 25, 0.333) 40%, rgba(0, 0, 0, 0) 63%), url(\"blob:null/81bda705-be8e-4da5-b4e9-f6b944a2898e\"), none",
+          "box": {
+            "x": 257.5,
+            "y": 256,
+            "width": 92,
+            "height": 111,
+            "top": 256,
+            "right": 349.5,
+            "bottom": 367,
+            "left": 257.5
+          }
+        },
+        {
+          "id": "returnkiln",
+          "art": "url(\"blob:null/444720fe-ac0a-4421-af9d-3d60894c7389\")",
+          "background": "linear-gradient(0deg, rgb(11, 23, 24) 0%, rgba(13, 27, 27, 0.85) 20%, rgba(14, 25, 25, 0.333) 40%, rgba(0, 0, 0, 0) 63%), url(\"blob:null/444720fe-ac0a-4421-af9d-3d60894c7389\"), none",
+          "box": {
+            "x": 355.5157775878906,
+            "y": 255.83389282226562,
+            "width": 94.87411499023438,
+            "height": 113.3702392578125,
+            "top": 255.83389282226562,
+            "right": 450.389892578125,
+            "bottom": 369.2041320800781,
+            "left": 355.5157775878906
+          }
+        },
+        {
+          "id": "embertide",
+          "art": "url(\"blob:null/81bda705-be8e-4da5-b4e9-f6b944a2898e\")",
+          "background": "linear-gradient(0deg, rgb(11, 23, 24) 0%, rgba(13, 27, 27, 0.85) 20%, rgba(14, 25, 25, 0.333) 40%, rgba(0, 0, 0, 0) 63%), url(\"blob:null/81bda705-be8e-4da5-b4e9-f6b944a2898e\"), none",
+          "box": {
+            "x": 453.56304931640625,
+            "y": 257.7446594238281,
+            "width": 97.68316650390625,
+            "height": 115.66281127929688,
+            "top": 257.7446594238281,
+            "right": 551.2462158203125,
+            "bottom": 373.407470703125,
+            "left": 453.56304931640625
+          }
+        }
+      ]
+    },
+    {
+      "name": "single-667x375 visible five-card group 1",
+      "pass": true,
+      "detail": [
+        {
+          "id": "smokepulse",
+          "art": "url(\"blob:null/c9785e35-2e73-437d-a638-bf5e7bc8dec1\")",
+          "background": "linear-gradient(0deg, rgb(11, 23, 24) 0%, rgba(13, 27, 27, 0.85) 20%, rgba(14, 25, 25, 0.333) 40%, rgba(0, 0, 0, 0) 63%), url(\"blob:null/c9785e35-2e73-437d-a638-bf5e7bc8dec1\"), none",
+          "box": {
+            "x": 55.75374984741211,
+            "y": 257.7446594238281,
+            "width": 97.68319702148438,
+            "height": 115.66281127929688,
+            "top": 257.7446594238281,
+            "right": 153.43694686889648,
+            "bottom": 373.407470703125,
+            "left": 55.75374984741211
+          }
+        },
+        {
+          "id": "venomember",
+          "art": "url(\"blob:null/bc9b5c51-d3d1-45aa-864d-fba8e84a0493\")",
+          "background": "linear-gradient(0deg, rgb(11, 23, 24) 0%, rgba(13, 27, 27, 0.85) 20%, rgba(14, 25, 25, 0.333) 40%, rgba(0, 0, 0, 0) 63%), url(\"blob:null/bc9b5c51-d3d1-45aa-864d-fba8e84a0493\"), none",
+          "box": {
+            "x": 156.61012268066406,
+            "y": 255.83389282226562,
+            "width": 94.87411499023438,
+            "height": 113.3702392578125,
+            "top": 255.83389282226562,
+            "right": 251.48423767089844,
+            "bottom": 369.2041320800781,
+            "left": 156.61012268066406
+          }
+        },
+        {
+          "id": "ashvenom",
+          "art": "url(\"blob:null/bc9b5c51-d3d1-45aa-864d-fba8e84a0493\")",
+          "background": "linear-gradient(0deg, rgb(11, 23, 24) 0%, rgba(13, 27, 27, 0.85) 20%, rgba(14, 25, 25, 0.333) 40%, rgba(0, 0, 0, 0) 63%), url(\"blob:null/bc9b5c51-d3d1-45aa-864d-fba8e84a0493\"), none",
+          "box": {
+            "x": 257.5,
+            "y": 256,
+            "width": 92,
+            "height": 111,
+            "top": 256,
+            "right": 349.5,
+            "bottom": 367,
+            "left": 257.5
+          }
+        },
+        {
+          "id": "emberguard",
+          "art": "url(\"blob:null/79f09e1a-1768-441b-8d02-1e8e6c335f2f\")",
+          "background": "linear-gradient(0deg, rgb(11, 23, 24) 0%, rgba(13, 27, 27, 0.85) 20%, rgba(14, 25, 25, 0.333) 40%, rgba(0, 0, 0, 0) 63%), url(\"blob:null/79f09e1a-1768-441b-8d02-1e8e6c335f2f\"), none",
+          "box": {
+            "x": 355.5157775878906,
+            "y": 255.83389282226562,
+            "width": 94.87411499023438,
+            "height": 113.3702392578125,
+            "top": 255.83389282226562,
+            "right": 450.389892578125,
+            "bottom": 369.2041320800781,
+            "left": 355.5157775878906
+          }
+        },
+        {
+          "id": "fuelcounter",
+          "art": "url(\"blob:null/0c125aa1-4625-4287-b7cb-ff056f44a605\")",
+          "background": "linear-gradient(0deg, rgb(11, 23, 24) 0%, rgba(13, 27, 27, 0.85) 20%, rgba(14, 25, 25, 0.333) 40%, rgba(0, 0, 0, 0) 63%), url(\"blob:null/0c125aa1-4625-4287-b7cb-ff056f44a605\"), none",
+          "box": {
+            "x": 453.56304931640625,
+            "y": 257.7446594238281,
+            "width": 97.68316650390625,
+            "height": 115.66281127929688,
+            "top": 257.7446594238281,
+            "right": 551.2462158203125,
+            "bottom": 373.407470703125,
+            "left": 453.56304931640625
+          }
+        }
+      ]
+    },
+    {
+      "name": "single-667x375 visible five-card group 2",
+      "pass": true,
+      "detail": [
+        {
+          "id": "ashpledge",
+          "art": "url(\"blob:null/79f09e1a-1768-441b-8d02-1e8e6c335f2f\")",
+          "background": "linear-gradient(0deg, rgb(11, 23, 24) 0%, rgba(13, 27, 27, 0.85) 20%, rgba(14, 25, 25, 0.333) 40%, rgba(0, 0, 0, 0) 63%), url(\"blob:null/79f09e1a-1768-441b-8d02-1e8e6c335f2f\"), none",
+          "box": {
+            "x": 55.75374984741211,
+            "y": 257.7446594238281,
+            "width": 97.68319702148438,
+            "height": 115.66281127929688,
+            "top": 257.7446594238281,
+            "right": 153.43694686889648,
+            "bottom": 373.407470703125,
+            "left": 55.75374984741211
+          }
+        },
+        {
+          "id": "lastwick",
+          "art": "url(\"blob:null/79f09e1a-1768-441b-8d02-1e8e6c335f2f\")",
+          "background": "linear-gradient(0deg, rgb(11, 23, 24) 0%, rgba(13, 27, 27, 0.85) 20%, rgba(14, 25, 25, 0.333) 40%, rgba(0, 0, 0, 0) 63%), url(\"blob:null/79f09e1a-1768-441b-8d02-1e8e6c335f2f\"), none",
+          "box": {
+            "x": 156.61012268066406,
+            "y": 255.83389282226562,
+            "width": 94.87411499023438,
+            "height": 113.3702392578125,
+            "top": 255.83389282226562,
+            "right": 251.48423767089844,
+            "bottom": 369.2041320800781,
+            "left": 156.61012268066406
+          }
+        },
+        {
+          "id": "cut",
+          "art": "url(\"blob:null/27ff1a1e-c0be-4a5a-aac2-3ca0a64de67c\")",
+          "background": "linear-gradient(0deg, rgb(11, 23, 24) 0%, rgba(13, 27, 27, 0.85) 20%, rgba(14, 25, 25, 0.333) 40%, rgba(0, 0, 0, 0) 63%), url(\"blob:null/27ff1a1e-c0be-4a5a-aac2-3ca0a64de67c\"), none",
+          "box": {
+            "x": 257.5,
+            "y": 256,
+            "width": 92,
+            "height": 111,
+            "top": 256,
+            "right": 349.5,
+            "bottom": 367,
+            "left": 257.5
+          }
+        },
+        {
+          "id": "guard",
+          "art": "url(\"blob:null/6f51fec6-c0e2-4f3e-a189-9ba7faa68c82\")",
+          "background": "linear-gradient(0deg, rgb(11, 23, 24) 0%, rgba(13, 27, 27, 0.85) 20%, rgba(14, 25, 25, 0.333) 40%, rgba(0, 0, 0, 0) 63%), url(\"blob:null/6f51fec6-c0e2-4f3e-a189-9ba7faa68c82\"), none",
+          "box": {
+            "x": 355.5157775878906,
+            "y": 255.83389282226562,
+            "width": 94.87411499023438,
+            "height": 113.3702392578125,
+            "top": 255.83389282226562,
+            "right": 450.389892578125,
+            "bottom": 369.2041320800781,
+            "left": 355.5157775878906
+          }
+        },
+        {
+          "id": "needle",
+          "art": "url(\"blob:null/6d275e4e-d8ea-4b83-b82e-fa92e2778f38\")",
+          "background": "linear-gradient(0deg, rgb(11, 23, 24) 0%, rgba(13, 27, 27, 0.85) 20%, rgba(14, 25, 25, 0.333) 40%, rgba(0, 0, 0, 0) 63%), url(\"blob:null/6d275e4e-d8ea-4b83-b82e-fa92e2778f38\"), none",
+          "box": {
+            "x": 453.56304931640625,
+            "y": 257.7446594238281,
+            "width": 97.68316650390625,
+            "height": 115.66281127929688,
+            "top": 257.7446594238281,
+            "right": 551.2462158203125,
+            "bottom": 373.407470703125,
+            "left": 453.56304931640625
+          }
+        }
+      ]
+    },
+    {
+      "name": "single-667x375 event fuelcontract",
+      "pass": true
+    },
+    {
+      "name": "single-667x375 event ashmarket",
+      "pass": true
+    },
+    {
+      "name": "single-667x375 event cinderchoir",
+      "pass": true
+    },
+    {
+      "name": "single-667x375 event blueashledger",
+      "pass": true
+    },
+    {
+      "name": "single-667x375 event kilnreply",
+      "pass": true
+    },
+    {
+      "name": "single-667x375 weekly layout",
+      "pass": true
+    },
+    {
+      "name": "single-667x375 weekly saved journey warden",
+      "pass": true,
+      "detail": {
+        "char": "warden",
+        "seed": 1673439572,
+        "route": "[[{\"id\":\"1-0-0\",\"row\":0,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-0-1\",\"row\":0,\"lane\":1,\"type\":\"fight\",\"done\":false},{\"id\":\"1-0-2\",\"row\":0,\"lane\":2,\"type\":\"fight\",\"done\":false}],[{\"id\":\"1-1-0\",\"row\":1,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-1-1\",\"row\":1,\"lane\":1,\"type\":\"event\",\"done\":false},{\"id\":\"1-1-2\",\"row\":1,\"lane\":2,\"type\":\"chest\",\"done\":false}],[{\"id\":\"1-2-0\",\"row\":2,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-2-1\",\"row\":2,\"lane\":1,\"type\":\"rest\",\"done\":false},{\"id\":\"1-2-2\",\"row\":2,\"lane\":2,\"type\":\"event\",\"done\":false}],[{\"id\":\"1-3-0\",\"row\":3,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-3-1\",\"row\":3,\"lane\":1,\"type\":\"elite\",\"done\":false,\"variant\":\"tithe\"},{\"id\":\"1-3-2\",\"row\":3,\"lane\":2,\"type\":\"fight\",\"done\":false}],[{\"id\":\"1-4-0\",\"row\":4,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-4-1\",\"row\":4,\"lane\":1,\"type\":\"fight\",\"done\":false},{\"id\":\"1-4-2\",\"row\":4,\"lane\":2,\"type\":\"fight\",\"done\":false}],[{\"id\":\"1-5-0\",\"row\":5,\"lane\":0,\"type\":\"event\",\"done\":false},{\"id\":\"1-5-1\",\"row\":5,\"lane\":1,\"type\":\"rest\",\"done\":false},{\"id\":\"1-5-2\",\"row\":5,\"lane\":2,\"type\":\"fight\",\"done\":false}],[{\"id\":\"1-6-0\",\"row\":6,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-6-1\",\"row\":6,\"lane\":1,\"type\":\"fight\",\"done\":false},{\"id\":\"1-6-2\",\"row\":6,\"lane\":2,\"type\":\"fight\",\"done\":false}],[{\"id\":\"1-7-0\",\"row\":7,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-7-1\",\"row\":7,\"lane\":1,\"type\":\"fight\",\"done\":false},{\"id\":\"1-7-2\",\"row\":7,\"lane\":2,\"type\":\"elite\",\"done\":false,\"variant\":\"cinderseal\"}],[{\"id\":\"1-8-0\",\"row\":8,\"lane\":0,\"type\":\"event\",\"done\":false},{\"id\":\"1-8-1\",\"row\":8,\"lane\":1,\"type\":\"shop\",\"done\":false},{\"id\":\"1-8-2\",\"row\":8,\"lane\":2,\"type\":\"fight\",\"done\":false}],[{\"id\":\"1-9-0\",\"row\":9,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-9-1\",\"row\":9,\"lane\":1,\"type\":\"event\",\"done\":false},{\"id\":\"1-9-2\",\"row\":9,\"lane\":2,\"type\":\"fight\",\"done\":false}],[{\"id\":\"1-10-0\",\"row\":10,\"lane\":0,\"type\":\"rest\",\"done\":false},{\"id\":\"1-10-1\",\"row\":10,\"lane\":1,\"type\":\"rest\",\"done\":false},{\"id\":\"1-10-2\",\"row\":10,\"lane\":2,\"type\":\"rest\",\"done\":false}],[{\"id\":\"1-11-0\",\"row\":11,\"lane\":0,\"type\":\"boss\",\"done\":false}]]",
+        "saved": true
+      }
+    },
+    {
+      "name": "single-667x375 weekly saved journey herbalist",
+      "pass": true,
+      "detail": {
+        "char": "herbalist",
+        "seed": 1673439572,
+        "route": "[[{\"id\":\"1-0-0\",\"row\":0,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-0-1\",\"row\":0,\"lane\":1,\"type\":\"fight\",\"done\":false},{\"id\":\"1-0-2\",\"row\":0,\"lane\":2,\"type\":\"fight\",\"done\":false}],[{\"id\":\"1-1-0\",\"row\":1,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-1-1\",\"row\":1,\"lane\":1,\"type\":\"event\",\"done\":false},{\"id\":\"1-1-2\",\"row\":1,\"lane\":2,\"type\":\"chest\",\"done\":false}],[{\"id\":\"1-2-0\",\"row\":2,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-2-1\",\"row\":2,\"lane\":1,\"type\":\"rest\",\"done\":false},{\"id\":\"1-2-2\",\"row\":2,\"lane\":2,\"type\":\"event\",\"done\":false}],[{\"id\":\"1-3-0\",\"row\":3,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-3-1\",\"row\":3,\"lane\":1,\"type\":\"elite\",\"done\":false,\"variant\":\"tithe\"},{\"id\":\"1-3-2\",\"row\":3,\"lane\":2,\"type\":\"fight\",\"done\":false}],[{\"id\":\"1-4-0\",\"row\":4,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-4-1\",\"row\":4,\"lane\":1,\"type\":\"fight\",\"done\":false},{\"id\":\"1-4-2\",\"row\":4,\"lane\":2,\"type\":\"fight\",\"done\":false}],[{\"id\":\"1-5-0\",\"row\":5,\"lane\":0,\"type\":\"event\",\"done\":false},{\"id\":\"1-5-1\",\"row\":5,\"lane\":1,\"type\":\"rest\",\"done\":false},{\"id\":\"1-5-2\",\"row\":5,\"lane\":2,\"type\":\"fight\",\"done\":false}],[{\"id\":\"1-6-0\",\"row\":6,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-6-1\",\"row\":6,\"lane\":1,\"type\":\"fight\",\"done\":false},{\"id\":\"1-6-2\",\"row\":6,\"lane\":2,\"type\":\"fight\",\"done\":false}],[{\"id\":\"1-7-0\",\"row\":7,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-7-1\",\"row\":7,\"lane\":1,\"type\":\"fight\",\"done\":false},{\"id\":\"1-7-2\",\"row\":7,\"lane\":2,\"type\":\"elite\",\"done\":false,\"variant\":\"cinderseal\"}],[{\"id\":\"1-8-0\",\"row\":8,\"lane\":0,\"type\":\"event\",\"done\":false},{\"id\":\"1-8-1\",\"row\":8,\"lane\":1,\"type\":\"shop\",\"done\":false},{\"id\":\"1-8-2\",\"row\":8,\"lane\":2,\"type\":\"fight\",\"done\":false}],[{\"id\":\"1-9-0\",\"row\":9,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-9-1\",\"row\":9,\"lane\":1,\"type\":\"event\",\"done\":false},{\"id\":\"1-9-2\",\"row\":9,\"lane\":2,\"type\":\"fight\",\"done\":false}],[{\"id\":\"1-10-0\",\"row\":10,\"lane\":0,\"type\":\"rest\",\"done\":false},{\"id\":\"1-10-1\",\"row\":10,\"lane\":1,\"type\":\"rest\",\"done\":false},{\"id\":\"1-10-2\",\"row\":10,\"lane\":2,\"type\":\"rest\",\"done\":false}],[{\"id\":\"1-11-0\",\"row\":11,\"lane\":0,\"type\":\"boss\",\"done\":false}]]",
+        "saved": true
+      }
+    },
+    {
+      "name": "single-667x375 weekly saved journey lamplighter",
+      "pass": true,
+      "detail": {
+        "char": "lamplighter",
+        "seed": 1673439572,
+        "route": "[[{\"id\":\"1-0-0\",\"row\":0,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-0-1\",\"row\":0,\"lane\":1,\"type\":\"fight\",\"done\":false},{\"id\":\"1-0-2\",\"row\":0,\"lane\":2,\"type\":\"fight\",\"done\":false}],[{\"id\":\"1-1-0\",\"row\":1,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-1-1\",\"row\":1,\"lane\":1,\"type\":\"event\",\"done\":false},{\"id\":\"1-1-2\",\"row\":1,\"lane\":2,\"type\":\"chest\",\"done\":false}],[{\"id\":\"1-2-0\",\"row\":2,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-2-1\",\"row\":2,\"lane\":1,\"type\":\"rest\",\"done\":false},{\"id\":\"1-2-2\",\"row\":2,\"lane\":2,\"type\":\"event\",\"done\":false}],[{\"id\":\"1-3-0\",\"row\":3,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-3-1\",\"row\":3,\"lane\":1,\"type\":\"elite\",\"done\":false,\"variant\":\"tithe\"},{\"id\":\"1-3-2\",\"row\":3,\"lane\":2,\"type\":\"fight\",\"done\":false}],[{\"id\":\"1-4-0\",\"row\":4,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-4-1\",\"row\":4,\"lane\":1,\"type\":\"fight\",\"done\":false},{\"id\":\"1-4-2\",\"row\":4,\"lane\":2,\"type\":\"fight\",\"done\":false}],[{\"id\":\"1-5-0\",\"row\":5,\"lane\":0,\"type\":\"event\",\"done\":false},{\"id\":\"1-5-1\",\"row\":5,\"lane\":1,\"type\":\"rest\",\"done\":false},{\"id\":\"1-5-2\",\"row\":5,\"lane\":2,\"type\":\"fight\",\"done\":false}],[{\"id\":\"1-6-0\",\"row\":6,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-6-1\",\"row\":6,\"lane\":1,\"type\":\"fight\",\"done\":false},{\"id\":\"1-6-2\",\"row\":6,\"lane\":2,\"type\":\"fight\",\"done\":false}],[{\"id\":\"1-7-0\",\"row\":7,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-7-1\",\"row\":7,\"lane\":1,\"type\":\"fight\",\"done\":false},{\"id\":\"1-7-2\",\"row\":7,\"lane\":2,\"type\":\"elite\",\"done\":false,\"variant\":\"cinderseal\"}],[{\"id\":\"1-8-0\",\"row\":8,\"lane\":0,\"type\":\"event\",\"done\":false},{\"id\":\"1-8-1\",\"row\":8,\"lane\":1,\"type\":\"shop\",\"done\":false},{\"id\":\"1-8-2\",\"row\":8,\"lane\":2,\"type\":\"fight\",\"done\":false}],[{\"id\":\"1-9-0\",\"row\":9,\"lane\":0,\"type\":\"fight\",\"done\":false},{\"id\":\"1-9-1\",\"row\":9,\"lane\":1,\"type\":\"event\",\"done\":false},{\"id\":\"1-9-2\",\"row\":9,\"lane\":2,\"type\":\"fight\",\"done\":false}],[{\"id\":\"1-10-0\",\"row\":10,\"lane\":0,\"type\":\"rest\",\"done\":false},{\"id\":\"1-10-1\",\"row\":10,\"lane\":1,\"type\":\"rest\",\"done\":false},{\"id\":\"1-10-2\",\"row\":10,\"lane\":2,\"type\":\"rest\",\"done\":false}],[{\"id\":\"1-11-0\",\"row\":11,\"lane\":0,\"type\":\"boss\",\"done\":false}]]",
+        "saved": true
+      }
+    },
+    {
+      "name": "single-667x375 all unlocked characters share the weekly route",
+      "pass": true
+    },
+    {
+      "name": "single-667x375 FX before-render order and queue consumption",
+      "pass": true,
+      "detail": [
+        {
+          "name": "cardPlay",
+          "oldDOM": true,
+          "turn": 1
+        },
+        {
+          "name": "afterRender",
+          "before": 1,
+          "after": 0,
+          "handMatches": true
+        },
+        {
+          "name": "burn",
+          "oldDOM": true,
+          "turn": 1
+        },
+        {
+          "name": "afterRender",
+          "before": 2,
+          "after": 0,
+          "handMatches": true
+        },
+        {
+          "name": "discard",
+          "oldDOM": true,
+          "turn": 1
+        },
+        {
+          "name": "afterRender",
+          "before": 6,
+          "after": 0,
+          "handMatches": true
+        }
+      ]
+    },
+    {
+      "name": "single-667x375 audio optional API",
+      "pass": true
+    },
+    {
+      "name": "single-667x375 fullscreen control",
+      "pass": true
+    },
+    {
+      "name": "single-667x375 portrait guard",
+      "pass": true
+    },
+    {
+      "name": "zero browser errors/external requests/failed resources",
+      "pass": true,
+      "detail": {
+        "errors": [],
+        "external": [],
+        "failed": []
+      }
+    }
+  ],
+  "screenshots": [
+    "shots/v8-contracts/folder-1440x900-cards-1.png",
+    "shots/v8-contracts/folder-1440x900-cards-2.png",
+    "shots/v8-contracts/folder-1440x900-cards-3.png",
+    "shots/v8-contracts/folder-1440x900-herbalist.png",
+    "shots/v8-contracts/folder-1440x900-lamplighter.png",
+    "shots/v8-contracts/folder-1440x900-event-fuelcontract.png",
+    "shots/v8-contracts/folder-1440x900-event-ashmarket.png",
+    "shots/v8-contracts/folder-1440x900-event-cinderchoir.png",
+    "shots/v8-contracts/folder-1440x900-event-blueashledger.png",
+    "shots/v8-contracts/folder-1440x900-event-kilnreply.png",
+    "shots/v8-contracts/folder-1440x900-weekly.png",
+    "shots/v8-contracts/folder-1440x900-fullscreen-button.png",
+    "shots/v8-contracts/folder-844x390-cards-1.png",
+    "shots/v8-contracts/folder-844x390-cards-2.png",
+    "shots/v8-contracts/folder-844x390-cards-3.png",
+    "shots/v8-contracts/folder-844x390-herbalist.png",
+    "shots/v8-contracts/folder-844x390-lamplighter.png",
+    "shots/v8-contracts/folder-844x390-event-fuelcontract.png",
+    "shots/v8-contracts/folder-844x390-event-ashmarket.png",
+    "shots/v8-contracts/folder-844x390-event-cinderchoir.png",
+    "shots/v8-contracts/folder-844x390-event-blueashledger.png",
+    "shots/v8-contracts/folder-844x390-event-kilnreply.png",
+    "shots/v8-contracts/folder-844x390-weekly.png",
+    "shots/v8-contracts/folder-844x390-fullscreen-button.png",
+    "shots/v8-contracts/folder-667x375-cards-1.png",
+    "shots/v8-contracts/folder-667x375-cards-2.png",
+    "shots/v8-contracts/folder-667x375-cards-3.png",
+    "shots/v8-contracts/folder-667x375-herbalist.png",
+    "shots/v8-contracts/folder-667x375-lamplighter.png",
+    "shots/v8-contracts/folder-667x375-event-fuelcontract.png",
+    "shots/v8-contracts/folder-667x375-event-ashmarket.png",
+    "shots/v8-contracts/folder-667x375-event-cinderchoir.png",
+    "shots/v8-contracts/folder-667x375-event-blueashledger.png",
+    "shots/v8-contracts/folder-667x375-event-kilnreply.png",
+    "shots/v8-contracts/folder-667x375-weekly.png",
+    "shots/v8-contracts/folder-667x375-fullscreen-button.png",
+    "shots/v8-contracts/folder-portrait-guide.png",
+    "shots/v8-contracts/single-1440x900-cards-1.png",
+    "shots/v8-contracts/single-1440x900-cards-2.png",
+    "shots/v8-contracts/single-1440x900-cards-3.png",
+    "shots/v8-contracts/single-1440x900-herbalist.png",
+    "shots/v8-contracts/single-1440x900-lamplighter.png",
+    "shots/v8-contracts/single-1440x900-event-fuelcontract.png",
+    "shots/v8-contracts/single-1440x900-event-ashmarket.png",
+    "shots/v8-contracts/single-1440x900-event-cinderchoir.png",
+    "shots/v8-contracts/single-1440x900-event-blueashledger.png",
+    "shots/v8-contracts/single-1440x900-event-kilnreply.png",
+    "shots/v8-contracts/single-1440x900-weekly.png",
+    "shots/v8-contracts/single-1440x900-fullscreen-button.png",
+    "shots/v8-contracts/single-844x390-cards-1.png",
+    "shots/v8-contracts/single-844x390-cards-2.png",
+    "shots/v8-contracts/single-844x390-cards-3.png",
+    "shots/v8-contracts/single-844x390-herbalist.png",
+    "shots/v8-contracts/single-844x390-lamplighter.png",
+    "shots/v8-contracts/single-844x390-event-fuelcontract.png",
+    "shots/v8-contracts/single-844x390-event-ashmarket.png",
+    "shots/v8-contracts/single-844x390-event-cinderchoir.png",
+    "shots/v8-contracts/single-844x390-event-blueashledger.png",
+    "shots/v8-contracts/single-844x390-event-kilnreply.png",
+    "shots/v8-contracts/single-844x390-weekly.png",
+    "shots/v8-contracts/single-844x390-fullscreen-button.png",
+    "shots/v8-contracts/single-667x375-cards-1.png",
+    "shots/v8-contracts/single-667x375-cards-2.png",
+    "shots/v8-contracts/single-667x375-cards-3.png",
+    "shots/v8-contracts/single-667x375-herbalist.png",
+    "shots/v8-contracts/single-667x375-lamplighter.png",
+    "shots/v8-contracts/single-667x375-event-fuelcontract.png",
+    "shots/v8-contracts/single-667x375-event-ashmarket.png",
+    "shots/v8-contracts/single-667x375-event-cinderchoir.png",
+    "shots/v8-contracts/single-667x375-event-blueashledger.png",
+    "shots/v8-contracts/single-667x375-event-kilnreply.png",
+    "shots/v8-contracts/single-667x375-weekly.png",
+    "shots/v8-contracts/single-667x375-fullscreen-button.png",
+    "shots/v8-contracts/single-portrait-guide.png"
+  ],
+  "errors": [],
+  "external": [],
+  "failed": [],
+  "pass": true
+}

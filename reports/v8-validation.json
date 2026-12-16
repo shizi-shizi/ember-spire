@@ -1,0 +1,81 @@
+{
+  "version": "8.0.0",
+  "schema": 3,
+  "status": "FINAL: ready",
+  "closeoutDate": "2026-12-16",
+  "resume": "EMBER-SPIRE-V8-MERGE-RESUME-R4",
+  "method": "Retain the final passing r3 reports; verify their exit codes and log hashes, visually review existing screenshots, compare release bytes and decoded package sources, and close documentation.",
+  "validationSuitesRerun": false,
+  "rebuildRequired": false,
+  "rollback": false,
+  "commitOrPush": false,
+  "gates": [
+    {"name": "syntax", "report": "reports/v8-syntax-validation.json", "commands": 78, "verifiedLogHashes": 78, "pass": true},
+    {"name": "unit", "report": "reports/v8-unit-validation.json", "commands": 9, "verifiedLogHashes": 9, "engineChecks": 39, "pass": true},
+    {"name": "balance", "report": "reports/v8-balance-validation.json", "commands": 1, "verifiedLogHashes": 1, "pass": true},
+    {"name": "browser", "report": "reports/v8-browser-validation.json", "commands": 11, "verifiedLogHashes": 11, "pass": true},
+    {"name": "visual", "report": "reports/v8-visual-validation.json", "commands": 4, "verifiedLogHashes": 4, "contractChecks": 105, "pass": true},
+    {"name": "aux", "report": "reports/v8-aux-validation.json", "commands": 6, "verifiedLogHashes": 6, "pass": true},
+    {"name": "build", "report": "reports/v8-build-validation.json", "commands": 2, "verifiedLogHashes": 2, "pass": true}
+  ],
+  "content": {"cards": 126, "relics": 49, "events": 29, "enemies": 29},
+  "balance": {
+    "report": "reports/v8-balance.json",
+    "runs": 1200,
+    "wins": 416,
+    "clearRatePercent": 34.67,
+    "acceptanceBandPercent": [25, 45],
+    "firstThreeSurvivalPercent": 100,
+    "timeouts": 0,
+    "limitation": "Deterministic greedy simulation at ordinary difficulty; not a human win-rate estimate."
+  },
+  "screenshots": {
+    "pass": true,
+    "review": "Visual review of originals and uniformly scaled contact sheets; no browser checks rerun or original screenshots changed.",
+    "documentationImages": [
+      "docs/screenshots/v8-menu-844x390.webp",
+      "docs/screenshots/v8-battle-667x375.webp",
+      "docs/screenshots/v8-weekly-844x390.webp"
+    ],
+    "acceptanceReports": ["reports/v8-folder-acceptance.json", "reports/v8-single-acceptance.json"],
+    "acceptanceImagesPerEdition": 73,
+    "acceptanceImagesReviewedInContactSheets": 146,
+    "viewports": ["1440x900", "844x390", "667x375"],
+    "beforeAfter": [
+      "shots/v8-review/compare-1440x900.png",
+      "shots/v8-review/compare-844x390.png",
+      "shots/v8-review/compare-667x375.png"
+    ],
+    "additionalReviewedImages": [
+      "shots/v8-review/rotation-fullscreen.png",
+      "shots/v8-review/weekly-controls-667x375.png",
+      "shots/v8-review/results-phones.png",
+      "shots/v8-review/three-characters-844.png",
+      "shots/v8-review/new-cards-667x375.png",
+      "shots/v8-review/new-events-667x375.png",
+      "shots/v8-review/fx-phones.png",
+      "shots/v8-single-victory.png"
+    ],
+    "contactSheetSourceHashes": "shots/v8-review/sources.json",
+    "contactSheetSourceHashesMatch": true,
+    "finding": "No blocking missing art, overlap or control clipping observed. Long card descriptions retain the existing ellipsis/detail design; scrollable lists show their visible viewport. Portrait guide is centered. Input guards are evidenced by existing automated acceptance, not static images."
+  },
+  "release": {
+    "files": ["dist/ember-spire-single.html", "versions/v8.html"],
+    "bytesEach": 5695883,
+    "sha256": "7d2e9198d456d0e6cdccc53ed8b5ad18c3126ca6b195ac39ce10d23d82f88cdd",
+    "byteIdentical": true,
+    "matchesFinalBuildReport": true,
+    "decodedJsCssAndRuntimeMatchCurrentSources": true,
+    "uniqueAssetsMatchCurrentSources": 201,
+    "aliases": 21,
+    "manifestResources": 222,
+    "imageTransform": "none",
+    "buildReport": "reports/v8-build.json",
+    "integrityReport": "reports/v8-perf-package-integrity.json"
+  },
+  "documentation": {"readmeV8Present": true, "changelogV8Present": true, "status": "STATUS.md", "pass": true},
+  "preservation": {"baseline": "98d299f", "entryBuildAndHistoricalFilesCompared": 10, "allUnchanged": true},
+  "performanceLimitation": "Shared-VM measurements do not establish physical phone FPS.",
+  "pass": true
+}

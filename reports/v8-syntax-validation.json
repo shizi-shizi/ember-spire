@@ -1,0 +1,865 @@
+{
+  "phase": "syntax",
+  "created": "2026-12-16T06:47:42.322648+00:00",
+  "results": [
+    {
+      "command": [
+        "node",
+        "--check",
+        "js/ai.js"
+      ],
+      "exitCode": 0,
+      "seconds": 0.293,
+      "log": "reports/v8-syntax-1.log",
+      "logSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "js/audio.js"
+      ],
+      "exitCode": 0,
+      "seconds": 0.185,
+      "log": "reports/v8-syntax-2.log",
+      "logSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "js/autotest.js"
+      ],
+      "exitCode": 0,
+      "seconds": 0.198,
+      "log": "reports/v8-syntax-3.log",
+      "logSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "js/cards.js"
+      ],
+      "exitCode": 0,
+      "seconds": 0.297,
+      "log": "reports/v8-syntax-4.log",
+      "logSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "js/combat.js"
+      ],
+      "exitCode": 0,
+      "seconds": 0.306,
+      "log": "reports/v8-syntax-5.log",
+      "logSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "js/core.js"
+      ],
+      "exitCode": 0,
+      "seconds": 0.485,
+      "log": "reports/v8-syntax-6.log",
+      "logSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "js/data/cards.js"
+      ],
+      "exitCode": 0,
+      "seconds": 0.343,
+      "log": "reports/v8-syntax-7.log",
+      "logSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "js/data/characters.js"
+      ],
+      "exitCode": 0,
+      "seconds": 0.279,
+      "log": "reports/v8-syntax-8.log",
+      "logSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "js/data/enemies.js"
+      ],
+      "exitCode": 0,
+      "seconds": 0.518,
+      "log": "reports/v8-syntax-9.log",
+      "logSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "js/data/events.js"
+      ],
+      "exitCode": 0,
+      "seconds": 0.385,
+      "log": "reports/v8-syntax-10.log",
+      "logSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "js/data/relics.js"
+      ],
+      "exitCode": 0,
+      "seconds": 0.284,
+      "log": "reports/v8-syntax-11.log",
+      "logSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "js/enemies.js"
+      ],
+      "exitCode": 0,
+      "seconds": 0.288,
+      "log": "reports/v8-syntax-12.log",
+      "logSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "js/events.js"
+      ],
+      "exitCode": 0,
+      "seconds": 0.5,
+      "log": "reports/v8-syntax-13.log",
+      "logSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "js/fx.js"
+      ],
+      "exitCode": 0,
+      "seconds": 0.383,
+      "log": "reports/v8-syntax-14.log",
+      "logSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "js/map.js"
+      ],
+      "exitCode": 0,
+      "seconds": 0.486,
+      "log": "reports/v8-syntax-15.log",
+      "logSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "js/relics.js"
+      ],
+      "exitCode": 0,
+      "seconds": 0.242,
+      "log": "reports/v8-syntax-16.log",
+      "logSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "js/storage.js"
+      ],
+      "exitCode": 0,
+      "seconds": 0.373,
+      "log": "reports/v8-syntax-17.log",
+      "logSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "js/ui.js"
+      ],
+      "exitCode": 0,
+      "seconds": 0.281,
+      "log": "reports/v8-syntax-18.log",
+      "logSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "tests/assets.test.cjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.404,
+      "log": "reports/v8-syntax-19.log",
+      "logSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "tests/audio-measure.cjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.418,
+      "log": "reports/v8-syntax-20.log",
+      "logSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "tests/browser.cjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.207,
+      "log": "reports/v8-syntax-21.log",
+      "logSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "tests/engine.test.cjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.195,
+      "log": "reports/v8-syntax-22.log",
+      "logSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "tests/harness.cjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.292,
+      "log": "reports/v8-syntax-23.log",
+      "logSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "tests/rapid-touch.cjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.197,
+      "log": "reports/v8-syntax-24.log",
+      "logSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "tests/robustness.cjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.184,
+      "log": "reports/v8-syntax-25.log",
+      "logSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "tests/round3-screenshots.cjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.187,
+      "log": "reports/v8-syntax-26.log",
+      "logSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "tests/simulate-v5.cjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.141,
+      "log": "reports/v8-syntax-27.log",
+      "logSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "tests/simulate.cjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.173,
+      "log": "reports/v8-syntax-28.log",
+      "logSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "tests/v4-acceptance.cjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.131,
+      "log": "reports/v8-syntax-29.log",
+      "logSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "tests/v5-acceptance.cjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.172,
+      "log": "reports/v8-syntax-30.log",
+      "logSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "tests/v5-integration.cjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.117,
+      "log": "reports/v8-syntax-31.log",
+      "logSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "tests/v5-performance.cjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.192,
+      "log": "reports/v8-syntax-32.log",
+      "logSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "tests/v6-acceptance.cjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.29,
+      "log": "reports/v8-syntax-33.log",
+      "logSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "tests/v6-performance.cjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.19,
+      "log": "reports/v8-syntax-34.log",
+      "logSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "tests/v7-acceptance.cjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.131,
+      "log": "reports/v8-syntax-35.log",
+      "logSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "tests/v7-depth-ai.cjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.164,
+      "log": "reports/v8-syntax-36.log",
+      "logSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "tests/v7-depth-browser.cjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.139,
+      "log": "reports/v8-syntax-37.log",
+      "logSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "tests/v7-depth-cards.cjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.181,
+      "log": "reports/v8-syntax-38.log",
+      "logSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "tests/v7-depth-fullscreen.cjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.166,
+      "log": "reports/v8-syntax-39.log",
+      "logSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "tests/v7-depth-integration.cjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.127,
+      "log": "reports/v8-syntax-40.log",
+      "logSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "tests/v7-depth-legacy.cjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.178,
+      "log": "reports/v8-syntax-41.log",
+      "logSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "tests/v7-depth-simulate.cjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.192,
+      "log": "reports/v8-syntax-42.log",
+      "logSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "tests/v7-depth-world.cjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.234,
+      "log": "reports/v8-syntax-43.log",
+      "logSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "tests/v7-merge-hooks.cjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.135,
+      "log": "reports/v8-syntax-44.log",
+      "logSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "tests/v7-perf-fx.cjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.27,
+      "log": "reports/v8-syntax-45.log",
+      "logSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "tests/v7-perf-smoke.cjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.206,
+      "log": "reports/v8-syntax-46.log",
+      "logSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "tests/v7-perf.cjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.143,
+      "log": "reports/v8-syntax-47.log",
+      "logSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "tools/v6-evidence.cjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.193,
+      "log": "reports/v8-syntax-48.log",
+      "logSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "tools/v6-fx-evidence.cjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.107,
+      "log": "reports/v8-syntax-49.log",
+      "logSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "tools/v7-art-evidence.cjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.164,
+      "log": "reports/v8-syntax-50.log",
+      "logSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "tools/v7-art-performance.cjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.177,
+      "log": "reports/v8-syntax-51.log",
+      "logSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "tools/v7-card-art.cjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.233,
+      "log": "reports/v8-syntax-52.log",
+      "logSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "tools/v7-card-contact.cjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.199,
+      "log": "reports/v8-syntax-53.log",
+      "logSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "tools/v7-perf-io.cjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.173,
+      "log": "reports/v8-syntax-54.log",
+      "logSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "tools/v7-perf-package-check.cjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.135,
+      "log": "reports/v8-syntax-55.log",
+      "logSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "tools/v7-perf-package-proof.cjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.168,
+      "log": "reports/v8-syntax-56.log",
+      "logSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "tools/v7-perf-package-runtime.js"
+      ],
+      "exitCode": 0,
+      "seconds": 0.111,
+      "log": "reports/v8-syntax-57.log",
+      "logSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "tools/v7-perf-portrait-proof.cjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.117,
+      "log": "reports/v8-syntax-58.log",
+      "logSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "tools/v7-perf-trace.cjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.154,
+      "log": "reports/v8-syntax-59.log",
+      "logSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "tools/v7-perf-visual.cjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.121,
+      "log": "reports/v8-syntax-60.log",
+      "logSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "tools/v8-content-browser.cjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.178,
+      "log": "reports/v8-syntax-61.log",
+      "logSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "tools/v8-content-engine.cjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.202,
+      "log": "reports/v8-syntax-62.log",
+      "logSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "tools/v8-content-fullscreen.cjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.209,
+      "log": "reports/v8-syntax-63.log",
+      "logSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "tools/v8-content-legacy.cjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.119,
+      "log": "reports/v8-syntax-64.log",
+      "logSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "tools/v8-content-simulate.cjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.161,
+      "log": "reports/v8-syntax-65.log",
+      "logSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "tools/v8-fx-browser.cjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.122,
+      "log": "reports/v8-syntax-66.log",
+      "logSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "tools/v8-fx-perf.cjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.124,
+      "log": "reports/v8-syntax-67.log",
+      "logSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "tools/v8-fx-smoke.cjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.167,
+      "log": "reports/v8-syntax-68.log",
+      "logSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "tools/v8-fx-verify.cjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.127,
+      "log": "reports/v8-syntax-69.log",
+      "logSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "tools/v8-merge-acceptance.cjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.158,
+      "log": "reports/v8-syntax-70.log",
+      "logSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "tools/v8-merge-contracts.cjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.191,
+      "log": "reports/v8-syntax-71.log",
+      "logSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "tools/v8-merge-hooks.cjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.192,
+      "log": "reports/v8-syntax-72.log",
+      "logSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "tools/v8-merge-legacy.cjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.121,
+      "log": "reports/v8-syntax-73.log",
+      "logSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "tools/v8-merge-regression.cjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.116,
+      "log": "reports/v8-syntax-74.log",
+      "logSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "tools/v8-merge-retention.cjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.117,
+      "log": "reports/v8-syntax-75.log",
+      "logSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "vendor/Tone.js"
+      ],
+      "exitCode": 0,
+      "seconds": 0.192,
+      "log": "reports/v8-syntax-76.log",
+      "logSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "vendor/gsap.min.js"
+      ],
+      "exitCode": 0,
+      "seconds": 0.2,
+      "log": "reports/v8-syntax-77.log",
+      "logSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "vendor/tsparticles.bundle.min.js"
+      ],
+      "exitCode": 0,
+      "seconds": 0.142,
+      "log": "reports/v8-syntax-78.log",
+      "logSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "pass": true
+}

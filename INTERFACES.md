@@ -1,4 +1,20 @@
-# 《烬塔》v7 整合接口契约
+# 《烬塔》v8 整合接口契约
+
+## v8 整合补充（2026-12-16）
+
+- 当前产品 `E.VERSION=8.0.0`，`SAVE_VERSION=3`，存储 key 继续使用 `emberspire.*`。126 卡、49 遗物、29 事件、29 敌人、3 角色、25 成就、95 项图鉴。以下历史段落仅记录对应版本；当前行为以本段为准。
+- 所有权：art 仅 css/style.css、三张主角 WebP、assets/scenes/v8/ 七张 SVG、assets/manifest.json、tools/v8-art-source/；content 仅 core、data/cards/relics/events/enemies、cards/relics/enemies/map/storage/ui 及声明的工具/报告；fx 仅 js/fx.js、js/audio.js 与验证工具。index.html、build.py、combat/events/ai/characters 与 v1–v7 检查点保持原字节。逐文件基线/lane/最终哈希见 reports/v8-merge-audit.json。
+- 十二张新卡通过 `.card[data-card-id]` 的 `--card-illustration` 显式复用既有流派 SVG，不能只依赖已隐藏的 `.card-art img`。所有 126 张牌的基础/升级共 252 种形态必须解码；映射见 reports/v8-card-art-mapping.json。四名新敌人的 `portrait` 分别指向 sentry/scribe/archivist/executioner，不请求不存在的新文件。
+- 结算页模板每次输出 `result scene result-victory` 或 `result scene result-defeat`，保证手动重绘仍保留黎明/余火主题。既有 `data-act`、稀有度/升级/选中、实体/意图/HP、选人 action 与成就锁定钩子保留。
+- **精确 FX 顺序：** 成功 `E.playCard(run,uid,target)` 后，先在旧手牌 DOM 上调用 `E.fx.cardPlay(uid,target)`，再重绘；成功 `E.burnCard` 后同样先 `E.fx.burn(uid)` 再重绘；结束回合先 `E.fx.discard(battle.hand.map(c=>c.uid))`，再 `E.endTurn` 和重绘。点击、出牌按钮与拖放路径均遵守此顺序。重绘完成后 `E.fx.afterRender(run)` 消费并清空 `battle.fx[]`。
+- 保留 `.hand .card[data-card]`、`.ember-count`、`.resources .pile-btn`、`[data-entity] .portrait img`、`.battlefield` 和 reward/shop 选择器。保留 effectTier、burnedUids、burnsThisTurn 与可选 stats.rekindles；攻击事件保留 attack/source/tier，状态事件保留 apply/status。FX 类型仍为 damage/block/poison/burn/heal/ember/status/death/ultimate/draw/discard，不新增类型。FX 不修改规则、RNG 或存档。
+- `audio.sfx(kind)` 向后兼容；可选 `audio.sfx(kind,{pitch,gain})` 和 `audio.duck(level,duration)` 支持连燃升调与临时降低 BGM 后恢复。未知音效静默，静音不发声。可信输入 audio.start、解锁事件、音量/静音持久化不变。`_renderOffline({scene,sfx,events,duration,volume,pitch,gain})` 仅用于离线验证。
+- 临时特效上限仍为 96；环境 full/balanced/economy 分档保留。reduced-motion 关闭常驻循环、瞬态飞牌/震动/慢放，保留规则、状态文字与声音。v8 新瞬态节奏按 FX lane 实现；旧 transient guard 保留，不宣称 v8 与 v6 像素一致。
+- 本周挑战：`E.weekKey(date?)` 使用 UTC 周一日期；`E.weeklySeed(weekKey)` 为固定种子；`E.newRun(char,seed,unlocks,0,{type:'weekly',weekKey})` 写入 `run.challenge={type,weekKey,seed}`。`weekly` / `weeklyStart:<character>` action 提供入口。本机 meta.weeklyRecords 按周降序保留 12 条，包含 attempts/wins/bestAct/bestFloor/latestResult/latestCharacter；幂等 settle 写入旅程原周，重载或换周不改旧旅程种子。
+- schema 1/2 迁移为 3；旧档 challenge 默认 null，v7 燃牌来源记录继续保留，v1–v6 旧移除牌不补发可回收标记。真实检查点地图/战斗档在文件夹和 dist 两版加载并继续操作。
+- 保留全屏五项修复与竖屏 inert 暂停。单文件为原 build.py 的无损 DEFLATE/base85：222 路径、201 个唯一资产、21 个兼容别名。版本检查点 versions/v8.html 与 dist 字节一致，v1–v7 不可覆写。本轮不 commit/push。
+
+以下保留历版接口记录。
 
 ## v7 整合补充（2026-12-16）
 

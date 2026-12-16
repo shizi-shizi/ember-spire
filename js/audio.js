@@ -4,7 +4,7 @@
  const stored=E.store.get('settings',{}),saved=stored&&typeof stored==='object'?stored:{};
  let muted=!!saved.muted,volume=clamp(Number.isFinite(Number(saved.volume))?Number(saved.volume):.78,0,1);
  let requestedScene='menu',started=false,starting=null,ctx=null,master=null,musicBus=null,sfxBus=null;
- let activeTrack=null,unlockNotified=false;
+ let activeTrack=null,unlockNotified=false,duckTimer=0,duckLevel=1;
  const unlockListeners=[];
  const sourcesByContext=new WeakMap();
  const scenes={
@@ -142,36 +142,51 @@
   master=outputChain(ctx,volume);musicBus=ctx.createGain();musicBus.gain.value=1.28;musicBus.connect(master);
   sfxBus=ctx.createGain();sfxBus.gain.value=2.8;sfxBus.connect(master);
  }
+ function duckMusic(level,duration){
+  if(!started||!ctx||!musicBus||muted)return false;
+  const target=clamp(Number(level)||.48,.28,1),life=clamp(Number(duration)||480,120,1800),now=ctx.currentTime;
+  duckLevel=duckTimer?Math.min(duckLevel,target):target;
+  musicBus.gain.cancelScheduledValues(now);musicBus.gain.setValueAtTime(musicBus.gain.value,now);
+  musicBus.gain.setTargetAtTime(1.28*duckLevel,now,.024);clearTimeout(duckTimer);
+  duckTimer=setTimeout(()=>{
+   if(!ctx||!musicBus||ctx.state==='closed')return;
+   const t=ctx.currentTime;musicBus.gain.cancelScheduledValues(t);musicBus.gain.setValueAtTime(musicBus.gain.value,t);
+   musicBus.gain.setTargetAtTime(1.28,t,.2);duckLevel=1;duckTimer=0;
+  },life);
+  return true;
+ }
 
  const sfxAlias={card:'cardPlay',draw:'cardDraw',click:'uiClick',ui:'uiClick',fire:'fire',burn:'burn',ultimate:'ultimate',turn:'turn',upgrade:'upgrade'};
- function scheduleSfx(c,out,kind,at,track,end){
+ function scheduleSfx(c,out,kind,at,track,end,options){
   kind=sfxAlias[kind]||kind;
-  const ping=(freq,offset,dur,gain,type,extras)=>voice(c,out,at+offset,dur,Object.assign({freq,type:type||'sine',gain,attack:.006,decay:.05,sustain:.18,release:.07},extras||{}),track,end);
+  options=options||{};const pitch=clamp(Number(options.pitch??1),.75,1.6),level=clamp(Number(options.gain??1),0,1.15);
+  const ping=(freq,offset,dur,gain,type,extras)=>{const opts=Object.assign({freq:freq*pitch,type:type||'sine',gain:gain*level,attack:.006,decay:.05,sustain:.18,release:.07},extras||{});if(extras&&extras.endFreq)opts.endFreq=extras.endFreq*pitch;return voice(c,out,at+offset,dur,opts,track,end);};
+  const noiseAt=(offset,dur,peak,filterType,cutoff)=>noise(c,out,at+offset,dur,peak*level,filterType,Math.min(c.sampleRate*.45,cutoff*pitch),track,end);
   switch(kind){
    case 'cardPlay':
-    ping(660,0,.085,.14,'triangle');ping(990,.065,.12,.095,'sine');noise(c,out,at,.045,.023,'highpass',2800,track,end);break;
+    ping(660,0,.085,.14,'triangle');ping(990,.065,.12,.095,'sine');noiseAt(0,.045,.023,'highpass',2800);break;
    case 'cardDraw':
-    noise(c,out,at,.19,.075,'bandpass',1250,track,end);ping(540,.105,.11,.075,'sine');break;
+    noiseAt(0,.19,.075,'bandpass',1250);ping(540,.105,.11,.075,'sine');break;
    case 'slash':
-    noise(c,out,at,.22,.15,'bandpass',3600,track,end);
+    noiseAt(0,.22,.15,'bandpass',3600);
     ping(1280,0,.2,.105,'sawtooth',{endFreq:260,attack:.004,decay:.12,sustain:.08,release:.08,filter:true,cutoff:5100,cutoffEnd:500});break;
    case 'hit':
-    noise(c,out,at,.12,.15,'lowpass',430,track,end);
+    noiseAt(0,.12,.15,'lowpass',430);
     ping(148,0,.16,.22,'sine',{endFreq:55,attack:.003,decay:.1,sustain:.035,release:.07});break;
    case 'block':
     ping(510,0,.2,.095,'triangle',{release:.18});ping(765,.028,.28,.072,'sine',{release:.23});ping(1020,.055,.34,.043,'sine',{release:.28});break;
    case 'burn':
-    noise(c,out,at,.34,.15,'lowpass',1150,track,end);noise(c,out,at+.035,.24,.07,'highpass',3200,track,end);
+    noiseAt(0,.34,.15,'lowpass',1150);noiseAt(.035,.24,.07,'highpass',3200);
     ping(210,0,.31,.12,'sawtooth',{endFreq:74,attack:.015,decay:.17,sustain:.14,release:.12,filter:true,cutoff:1800,cutoffEnd:280});break;
    case 'poison':
     [0,.095,.2].forEach((t,i)=>ping(360+i*105,t,.14,.075,'sine',{endFreq:210+i*55,attack:.008,decay:.07,sustain:.24,release:.07,filter:true,cutoff:960,cutoffEnd:420}));break;
    case 'fire':
-    noise(c,out,at,.28,.105,'bandpass',2400,track,end);ping(320,0,.24,.115,'triangle',{endFreq:720,attack:.018,decay:.08,sustain:.25,release:.09});
+    noiseAt(0,.28,.105,'bandpass',2400);ping(320,0,.24,.115,'triangle',{endFreq:720,attack:.018,decay:.08,sustain:.25,release:.09});
     ping(1180,.05,.16,.035,'sine',{endFreq:690,attack:.006,decay:.08,sustain:.12,release:.06});break;
    case 'heal':
     [523.25,659.25,783.99,1046.5].forEach((f,i)=>ping(f,i*.085,.23,.09-i*.008,'sine',{release:.21}));break;
    case 'uiClick':
-    noise(c,out,at,.022,.085,'highpass',2600,track,end);ping(1180,0,.04,.06,'triangle',{attack:.002,decay:.025,sustain:.08,release:.025});break;
+    noiseAt(0,.022,.085,'highpass',2600);ping(1180,0,.04,.06,'triangle',{attack:.002,decay:.025,sustain:.08,release:.025});break;
    case 'reward':
     [523.25,659.25,783.99,1046.5,1318.5].forEach((f,i)=>ping(f,i*.095,.34,.095-i*.009,'sine',{release:.3}));break;
    case 'victory':
@@ -179,7 +194,7 @@
    case 'defeat':
     [[392,0],[311.13,.24],[233.08,.51],[155.56,.82]].forEach(([f,t],i)=>ping(f,t,.5,.12-i*.014,'triangle',{endFreq:f*.985,attack:.035,decay:.18,sustain:.4,release:.35,filter:true,cutoff:1250,cutoffEnd:460}));break;
    case 'ultimate':
-    noise(c,out,at,.42,.13,'lowpass',900,track,end);ping(92,0,.58,.2,'sine',{endFreq:46,attack:.008,decay:.2,sustain:.16,release:.24});
+    noiseAt(0,.42,.13,'lowpass',900);ping(92,0,.58,.2,'sine',{endFreq:46,attack:.008,decay:.2,sustain:.16,release:.24});
     [392,587.33,783.99,1174.66].forEach((f,i)=>ping(f,.12+i*.08,.38,.082,'sawtooth',{attack:.012,decay:.11,sustain:.22,release:.2,filter:true,cutoff:2400,cutoffEnd:1200}));break;
    case 'turn':
     ping(294,0,.12,.08,'sine');ping(392,.11,.16,.07,'triangle');break;
@@ -218,7 +233,8 @@
    return starting;
   },
   scene(name){requestedScene=normalizeScene(name);try{if(started&&!muted)transitionScene(requestedScene);}catch(e){}return requestedScene;},
-  sfx(kind){if(!started||muted||!sfxBus||!kind)return false;try{scheduleSfx(ctx,sfxBus,String(kind),ctx.currentTime+.008,null);}catch(e){return false;}return true;},
+  sfx(kind,options){if(!started||muted||!sfxBus||!kind)return false;try{scheduleSfx(ctx,sfxBus,String(kind),ctx.currentTime+.008,null,undefined,options);}catch(e){return false;}return true;},
+  duck(level,duration){try{return duckMusic(level,duration);}catch(e){return false;}},
   toggle(){return setMuted(!muted);},
   setVolume,
   onUnlock(fn){if(typeof fn!=='function')return()=>{};unlockListeners.push(fn);if(unlockNotified){try{fn({ok:this.backend==='native',backend:this.backend,muted,volume});}catch(e){}}return()=>{const i=unlockListeners.indexOf(fn);if(i>=0)unlockListeners.splice(i,1);};},
@@ -230,8 +246,9 @@
    const c=new Offline(2,Math.ceil(seconds*rate),rate);c.__emberEnd=seconds;
    const out=outputChain(c,options.volume===undefined?.78:clamp(options.volume,0,1));
    const music=c.createGain(),fx=c.createGain();music.gain.value=1.28;fx.gain.value=2.8;music.connect(out);fx.connect(out);
-   if(kind)scheduleSfx(c,fx,String(kind),.045,null,seconds);
-   else{const score=scenes[sceneName],barSeconds=240/score.bpm,count=Math.ceil((seconds-.045)/barSeconds);const track={sources:new Set()};for(let b=0;b<count;b++)scheduleBar(c,music,score,b,.045+b*barSeconds,track,seconds);}
+   if(kind)scheduleSfx(c,fx,String(kind),.045,null,seconds,{pitch:options.pitch,gain:options.gain});
+   else if(!Array.isArray(options.events)||options.scene){const score=scenes[sceneName],barSeconds=240/score.bpm,count=Math.ceil((seconds-.045)/barSeconds);const track={sources:new Set()};for(let b=0;b<count;b++)scheduleBar(c,music,score,b,.045+b*barSeconds,track,seconds);}
+   for(const event of Array.isArray(options.events)?options.events:[])scheduleSfx(c,fx,String(event.sfx||''),.045+Math.max(0,Number(event.at)||0),null,seconds,{pitch:event.pitch,gain:event.gain});
    return c.startRendering();
   }
  };

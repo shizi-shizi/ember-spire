@@ -2,12 +2,13 @@
  'use strict';
  const phases=['map','battle','reward','rest','shop','event','chest','interlude','won','lost'];
  const finite=v=>typeof v==='number'&&Number.isFinite(v);
- const emptyMeta=()=>({shards:25,unlocks:[],runs:0,wins:0,achievements:[],history:[],unlockedAscension:0,selectedAscension:0,ascensionClears:[],characterClears:{},totalBurns:0,totalDamage:0,totalKills:0,poisonKills:0,noDamageBossClears:0,maxRelics:0,maxTempered:0,maxAct:1,longestWinningTurns:0,seededRuns:0});
+ const emptyMeta=()=>({shards:25,unlocks:[],runs:0,wins:0,achievements:[],history:[],weeklyRecords:[],unlockedAscension:0,selectedAscension:0,ascensionClears:[],characterClears:{},totalBurns:0,totalDamage:0,totalKills:0,poisonKills:0,noDamageBossClears:0,maxRelics:0,maxTempered:0,maxAct:1,longestWinningTurns:0,seededRuns:0});
  E.store={get:(k,fallback)=>{try{const x=JSON.parse(localStorage.getItem('emberspire.'+k));return x===null?fallback:x;}catch(e){return fallback;}},set:(k,v)=>{try{localStorage.setItem('emberspire.'+k,JSON.stringify(v));return true;}catch(e){return false;}}};
  const cardValid=c=>c&&typeof c.uid==='string'&&!!E.cards[c.id]&&typeof c.up==='boolean';
  E.migrateSave=r=>{
-  if(!r||typeof r!=='object'||![1,2].includes(r.saveVersion||r.version))return null;
-  if(r.version===1){if(r.phase==='event'&&!E.events.some(e=>e.id===r.event))r.phase='map';if(r.phase==='shop'&&!r.shop)r.phase='map';r.version=2;r.eventsSeen=[];r.removals=0;r.deathCause='';r.difficulty=0;r.unlocks=Array.isArray(r.unlocks)?r.unlocks:[];}
+  if(!r||typeof r!=='object')return null;const sourceVersion=r.saveVersion||r.version;if(![1,2,3].includes(sourceVersion))return null;
+  if(sourceVersion===1){if(r.phase==='event'&&!E.events.some(e=>e.id===r.event))r.phase='map';if(r.phase==='shop'&&!r.shop)r.phase='map';r.eventsSeen=[];r.removals=0;r.deathCause='';r.difficulty=0;r.unlocks=Array.isArray(r.unlocks)?r.unlocks:[];}
+  if(sourceVersion<=2&&!r.challenge)r.challenge=null;
   r.saveVersion=E.SAVE_VERSION;r.version=E.SAVE_VERSION;
   if(!Array.isArray(r.eventsSeen))r.eventsSeen=[];if(!finite(r.removals))r.removals=0;if(!Array.isArray(r.unlocks))r.unlocks=[];
   r.difficulty=Math.max(0,Math.min(5,Math.floor(Number(r.difficulty)||0)));
@@ -19,6 +20,7 @@
  };
  E.validSave=r=>{
   if(!r||!E.characters[r.char]||!phases.includes(r.phase)||![1,2].includes(r.act)||!finite(r.hp)||!finite(r.maxHp)||r.maxHp<1||r.hp<0||r.hp>r.maxHp||!finite(r.gold)||r.gold<0||!finite(r.rng)||!finite(r.serial)||!finite(r.floor)||!finite(r.lane))return false;
+  if(r.challenge!==undefined&&r.challenge!==null&&(!r.challenge||r.challenge.type!=='weekly'||typeof r.challenge.weekKey!=='string'||!/^\d{4}-\d{2}-\d{2}$/.test(r.challenge.weekKey)||r.challenge.seed!==(r.seed>>>0)))return false;
   if(!Array.isArray(r.deck)||r.deck.some(c=>!cardValid(c))||!Array.isArray(r.relics)||r.relics.some(id=>!E.relics[id])||!Array.isArray(r.map)||!r.map.length||r.map.some(row=>!Array.isArray(row)||!row.length||row.some(n=>!n||!finite(n.row)||!finite(n.lane)||typeof n.id!=='string'||!['fight','elite','boss','rest','shop','event','chest'].includes(n.type))))return false;
   if(!r.stats||['damage','burns','turns','battles','kills','poisonKills'].some(k=>!finite(r.stats[k])))return false;
   if(r.phase!=='map'&&r.phase!=='interlude'&&!['won','lost'].includes(r.phase)&&(!r.current||!r.current.type))return false;
@@ -40,6 +42,7 @@
   m.ascensionClears=Array.isArray(m.ascensionClears)?Array.from(new Set(m.ascensionClears.filter(x=>Number.isInteger(x)&&x>=1&&x<=5))):[];
   m.unlockedAscension=Math.max(0,Math.min(5,Math.floor(Number(m.unlockedAscension)||0)));m.selectedAscension=Math.max(0,Math.min(m.unlockedAscension,Math.floor(Number(m.selectedAscension)||0)));
   m.characterClears=m.characterClears&&typeof m.characterClears==='object'&&!Array.isArray(m.characterClears)?m.characterClears:{};for(const id of Object.keys(E.characters))m.characterClears[id]=finite(m.characterClears[id])&&m.characterClears[id]>=0?m.characterClears[id]:0;
+  m.weeklyRecords=Array.isArray(m.weeklyRecords)?m.weeklyRecords.filter(x=>x&&typeof x.weekKey==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(x.weekKey)&&finite(x.seed)&&finite(x.attempts)&&finite(x.wins)).map(x=>({weekKey:x.weekKey,seed:x.seed>>>0,attempts:Math.max(0,Math.floor(x.attempts)),wins:Math.max(0,Math.floor(x.wins)),bestAct:Math.max(1,Math.min(2,Math.floor(Number(x.bestAct)||1))),bestFloor:Math.max(0,Math.min(12,Math.floor(Number(x.bestFloor)||0))),latestResult:['won','lost'].includes(x.latestResult)?x.latestResult:'',latestCharacter:E.characters[x.latestCharacter]?x.latestCharacter:''})).sort((a,b)=>b.weekKey.localeCompare(a.weekKey)).slice(0,12):[];
   return m;
  };
  // Recaps are optional additions to schema 2; previous history entries stay readable.
@@ -59,6 +62,8 @@
   const entry={char:r.char,character:E.characters[r.char].name,archetype,act:r.act,floor:r.floor+1,result:r.phase,time:durationSec,seed:r.seed>>>0,difficulty:r.difficulty||0,when:Date.now(),recap:E.buildRecap(r)};
   m.shards+=n;m.runs++;m.totalBurns+=r.stats.burns||0;m.totalDamage+=r.stats.damage||0;m.totalKills+=r.stats.kills||0;m.poisonKills+=r.stats.poisonKills||0;m.noDamageBossClears+=r.noDamageBossClears||0;m.maxRelics=Math.max(m.maxRelics,r.relics.length);m.maxTempered=Math.max(m.maxTempered,r.deck.filter(c=>c.temper).length);m.maxAct=Math.max(m.maxAct,r.act);m.seededRuns++;
   if(r.phase==='won'){m.wins++;m.characterClears[r.char]=(m.characterClears[r.char]||0)+1;m.longestWinningTurns=Math.max(m.longestWinningTurns,r.stats.turns||0);m.unlockedAscension=Math.max(m.unlockedAscension,Math.min(5,(r.difficulty||0)+1));if(r.difficulty>0&&!m.ascensionClears.includes(r.difficulty))m.ascensionClears.push(r.difficulty);}
-  m.history.unshift(entry);m.history=m.history.slice(0,20);r.settlementGain=n;r.settled=true;E.store.set('meta',m);E.save(r);return n;
+  m.history.unshift(entry);m.history=m.history.slice(0,20);
+  if(r.challenge&&r.challenge.type==='weekly'&&typeof r.challenge.weekKey==='string'){let weekly=m.weeklyRecords.find(x=>x.weekKey===r.challenge.weekKey);if(!weekly){weekly={weekKey:r.challenge.weekKey,seed:r.seed>>>0,attempts:0,wins:0,bestAct:1,bestFloor:0,latestResult:'',latestCharacter:''};m.weeklyRecords.unshift(weekly);}weekly.attempts++;if(r.phase==='won')weekly.wins++;const progress=(r.act-1)*12+Math.max(0,r.floor+1),best=(weekly.bestAct-1)*12+weekly.bestFloor;if(progress>best){weekly.bestAct=r.act;weekly.bestFloor=Math.max(0,r.floor+1);}weekly.latestResult=r.phase;weekly.latestCharacter=r.char;m.weeklyRecords=m.weeklyRecords.sort((a,b)=>b.weekKey.localeCompare(a.weekKey)).slice(0,12);}
+  r.settlementGain=n;r.settled=true;E.store.set('meta',m);E.save(r);return n;
  };
 })(window.ES);

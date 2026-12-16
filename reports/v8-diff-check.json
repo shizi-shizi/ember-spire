@@ -1,0 +1,11 @@
+{
+  "pass": true,
+  "exitCode": 0,
+  "output": "",
+  "pythonSyntaxFiles": [
+    "build.py",
+    "tools/v8-merge-audit.py",
+    "tools/v8-merge-contact.py",
+    "tools/v8-merge-run.py"
+  ]
+}

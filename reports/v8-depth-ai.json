@@ -1,0 +1,26 @@
+{
+  "version": "8.0.0",
+  "pass": true,
+  "checks": [
+    {
+      "name": "greedy policy actually fuels then recovers, activating Warden economy",
+      "pass": true
+    },
+    {
+      "name": "greedy policy prepares two fuel cards before the chain payoff",
+      "pass": true
+    },
+    {
+      "name": "policy keeps the last offense in a thin cycle",
+      "pass": true
+    },
+    {
+      "name": "mirror sequencing reads actual variant counters before empowering an attack",
+      "pass": true
+    },
+    {
+      "name": "recovery setup and card UID zones remain deterministic",
+      "pass": true
+    }
+  ]
+}

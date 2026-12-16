@@ -34,18 +34,17 @@
    poisonedEnemy:()=>active&&b.enemies.some(e=>e.hp>0&&e.status.poison>0),
    temperedCard:()=>active&&event==='play'&&!!(card&&card.temper),
    firstTemperedBattle:()=>active&&event==='play'&&!!(card&&card.temper)&&!b.hundredfoldUsed,
+   empoweredPlay:()=>active&&event==='play'&&!!context.mode&&b.empoweredPlayTurn!==b.turn,
    emberLow:()=>active&&b.ember<2,
    eventNode:()=>context.node&&context.node.type==='event',
    eliteNode:()=>context.node&&context.node.type==='elite'
   };
+  const eligible=Object.fromEntries(Object.entries(conditions).map(([name,test])=>[name,!!test()])),consumed=new Set();
   for(const id of r.relics){
    const relic=E.relics[id];if(!relic)continue;
    for(const hook of relic.hooks){
-    if(hook.event!==event||hook.when&&(!conditions[hook.when]||!conditions[hook.when]()))continue;
-    if(hook.when==='firstTemperedBattle'&&active)b.hundredfoldUsed=true;
-    if(hook.when==='firstRecovery')b.returnclaspTurn=b.turn;
-    if(hook.when==='attackFuelToEmber')b.emberloomTurn=b.turn;
-    if(hook.when==='firstPoisonRecovery')b.mouldwickTurn=b.turn;
+    if(hook.event!==event||hook.when&&!eligible[hook.when])continue;
+    if(hook.when)consumed.add(hook.when);
     for(const eff of hook.effects){
      if(eff.kind==='poisonExisting'){if(active)b.enemies.filter(e=>e.hp>0&&e.status.poison>0).forEach(e=>E.applyStatus(r,e,'poison',eff.n));}
      else if(eff.kind==='draw'){if(active)E.draw(r,eff.n);}
@@ -58,6 +57,7 @@
     }
    }
   }
+  if(active){if(consumed.has('firstTemperedBattle'))b.hundredfoldUsed=true;if(consumed.has('firstRecovery'))b.returnclaspTurn=b.turn;if(consumed.has('attackFuelToEmber'))b.emberloomTurn=b.turn;if(consumed.has('firstPoisonRecovery'))b.mouldwickTurn=b.turn;if(consumed.has('empoweredPlay'))b.empoweredPlayTurn=b.turn;}
   if(event==='play'&&active&&card&&card.type==='技能')b.firstSkill=true;
   if(event==='start'&&active&&r.reserveEmber){b.ember=Math.min(12,b.ember+r.reserveEmber);r.reserveEmber=0;}
  };

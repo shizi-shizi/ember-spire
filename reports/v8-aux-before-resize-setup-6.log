@@ -1,0 +1,5 @@
+page.setViewportSize: Protocol error (Browser.setWindowBounds): To resize minimized/maximized/fullscreen window, restore it to normal state first.
+    at /home/hatch/workspace/goals/goal/files/roguelike/tests/robustness.cjs:46:14 {
+  log: [],
+  name: 'Error'
+}

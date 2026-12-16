@@ -1,0 +1,17 @@
+{
+  "method": "CSS data-card-id mapping to existing archetype SVG; original content definitions unchanged",
+  "mapping": {
+    "coalstep": "ember-lantern",
+    "ashletter": "ember-seal",
+    "lamplight": "ember-lantern",
+    "returnkiln": "ember-seal",
+    "embertide": "ember-lantern",
+    "smokepulse": "poison-lotus",
+    "venomember": "poison-moth",
+    "ashvenom": "poison-moth",
+    "emberguard": "guard-knot",
+    "fuelcounter": "guard-mirror",
+    "ashpledge": "guard-knot",
+    "lastwick": "guard-knot"
+  }
+}

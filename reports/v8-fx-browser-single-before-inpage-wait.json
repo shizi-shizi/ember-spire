@@ -1,0 +1,155 @@
+{
+  "schema": 1,
+  "created": "2026-12-16T06:20:45.105Z",
+  "edition": "single",
+  "file": "/home/hatch/workspace/goals/goal/files/roguelike/dist/ember-spire-single.html",
+  "viewports": [
+    "844x390",
+    "667x375"
+  ],
+  "scenarios": [
+    "hit",
+    "burn-chain",
+    "kill"
+  ],
+  "screenshots": [
+    "shots/v8-fx/single/844x390-hit-01.png",
+    "shots/v8-fx/single/844x390-hit-02.png",
+    "shots/v8-fx/single/844x390-hit-03.png",
+    "shots/v8-fx/single/844x390-hit-04.png",
+    "shots/v8-fx/single/844x390-hit-strip.png",
+    "shots/v8-fx/single/844x390-burn-chain-01.png",
+    "shots/v8-fx/single/844x390-burn-chain-02.png",
+    "shots/v8-fx/single/844x390-burn-chain-03.png",
+    "shots/v8-fx/single/844x390-burn-chain-strip.png",
+    "shots/v8-fx/single/844x390-kill-01.png",
+    "shots/v8-fx/single/844x390-kill-02.png",
+    "shots/v8-fx/single/844x390-kill-03.png",
+    "shots/v8-fx/single/844x390-kill-04.png",
+    "shots/v8-fx/single/844x390-kill-strip.png",
+    "shots/v8-fx/single/667x375-hit-01.png",
+    "shots/v8-fx/single/667x375-hit-02.png",
+    "shots/v8-fx/single/667x375-hit-03.png",
+    "shots/v8-fx/single/667x375-hit-04.png",
+    "shots/v8-fx/single/667x375-hit-strip.png"
+  ],
+  "checks": [
+    {
+      "viewport": "844x390",
+      "scenario": "hit",
+      "attack": {
+        "uid": "c8",
+        "target": "e1",
+        "hp": 859,
+        "phase": "battle",
+        "card": "借火",
+        "visualState": {
+          "number": 1,
+          "anticipation": 1,
+          "flight": 1,
+          "transients": 16
+        }
+      },
+      "visualState": {
+        "number": 1,
+        "anticipation": 1,
+        "flight": 1,
+        "transients": 16
+      },
+      "strip": "shots/v8-fx/single/844x390-hit-strip.png"
+    },
+    {
+      "viewport": "844x390",
+      "scenario": "burn-chain",
+      "steps": [
+        {
+          "count": 1,
+          "ember": 2,
+          "card": "c8",
+          "chainText": "燃牌 · 余烬入塔",
+          "metric": 1,
+          "visibleAtCapture": true
+        },
+        {
+          "count": 2,
+          "ember": 3,
+          "card": "c5",
+          "chainText": "连燃 ×2",
+          "metric": 2,
+          "visibleAtCapture": true
+        },
+        {
+          "count": 3,
+          "ember": 4,
+          "card": "c1",
+          "chainText": "连燃 ×3",
+          "metric": 3,
+          "visibleAtCapture": true
+        }
+      ],
+      "visualState": {
+        "callouts": [],
+        "cards": 0,
+        "transients": 0
+      },
+      "strip": "shots/v8-fx/single/844x390-burn-chain-strip.png"
+    },
+    {
+      "viewport": "844x390",
+      "scenario": "kill",
+      "attack": {
+        "uid": "c8",
+        "target": "e1",
+        "hp": 0,
+        "phase": "battle",
+        "card": "借火",
+        "visualState": {
+          "number": 0,
+          "anticipation": 1,
+          "flight": 1,
+          "transients": 24
+        }
+      },
+      "visualState": {
+        "phase": "battle",
+        "dead": true,
+        "wave": 1,
+        "ghosts": 2,
+        "deadClass": true,
+        "transients": 37
+      },
+      "strip": "shots/v8-fx/single/844x390-kill-strip.png"
+    },
+    {
+      "viewport": "667x375",
+      "scenario": "hit",
+      "attack": {
+        "uid": "c8",
+        "target": "e1",
+        "hp": 859,
+        "phase": "battle",
+        "card": "借火",
+        "visualState": {
+          "number": 1,
+          "anticipation": 1,
+          "flight": 1,
+          "transients": 16
+        }
+      },
+      "visualState": {
+        "number": 1,
+        "anticipation": 1,
+        "flight": 1,
+        "transients": 16
+      },
+      "strip": "shots/v8-fx/single/667x375-hit-strip.png"
+    }
+  ],
+  "errors": [],
+  "external": [],
+  "failed": [],
+  "pass": false,
+  "browserVersion": "160.0.8195.19",
+  "failure": "page.waitForFunction: Timeout 9000ms exceeded.\n    at main (/home/hatch/workspace/goals/goal/files/roguelike/tools/v8-fx-browser.cjs:56:76)",
+  "finished": "2026-12-16T06:21:30.903Z"
+}

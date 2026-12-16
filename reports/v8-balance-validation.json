@@ -1,0 +1,18 @@
+{
+  "phase": "balance",
+  "created": "2026-12-16T06:01:15.594803+00:00",
+  "results": [
+    {
+      "command": [
+        "node",
+        "tools/v8-content-simulate.cjs",
+        "1200"
+      ],
+      "exitCode": 0,
+      "seconds": 58.61,
+      "log": "reports/v8-balance-1.log",
+      "logSha256": "f421a0d4f9997fe187212c12f8cdb416ae2d72021a77777af09c4223e1c16ff7"
+    }
+  ],
+  "pass": true
+}

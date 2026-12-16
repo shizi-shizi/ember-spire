@@ -1,0 +1,27 @@
+node:assert:152
+  throw new AssertionError(obj);
+  ^
+
+AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+63 !== 53
+
+    at /home/hatch/workspace/goals/goal/files/roguelike/tests/v5-integration.cjs:10:449
+    at check (/home/hatch/workspace/goals/goal/files/roguelike/tests/v5-integration.cjs:3:41)
+    at Object.<anonymous> (/home/hatch/workspace/goals/goal/files/roguelike/tests/v5-integration.cjs:10:1)
+    at Module._compile (node:internal/modules/cjs/loader:1929:14)
+    at /home/hatch/workspace/goals/goal/files/roguelike/tests/v7-depth-integration.cjs:17:510
+    at check (/home/hatch/workspace/goals/goal/files/roguelike/tests/v7-depth-integration.cjs:3:41)
+    at Object.<anonymous> (/home/hatch/workspace/goals/goal/files/roguelike/tests/v7-depth-integration.cjs:17:1)
+    at Module._compile (node:internal/modules/cjs/loader:1929:14)
+    at Object.<anonymous> (/home/hatch/workspace/goals/goal/files/roguelike/tools/v8-merge-regression.cjs:15:131)
+    at Module._compile (node:internal/modules/cjs/loader:1929:14) {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: 63,
+  expected: 53,
+  operator: 'strictEqual',
+  diff: 'simple'
+}
+
+Node.js v24.22.1

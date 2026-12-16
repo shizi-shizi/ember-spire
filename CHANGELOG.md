@@ -1,5 +1,14 @@
 # Changelog
 
+## 8.0.0 · v8 — 2026-12-16
+
+- Merged art/content/fx strictly by owned files from the clean v7 98d299f baseline. Added layered title/character staging, three revised hero portraits, seven static scene SVGs, stronger intent/HP materials, and refined hand frames.
+- Added 12 cards, six relics, five events, and four enemies: totals are 126 cards, 49 relics, 29 events, and 29 enemies. Explicit data-card-id mappings give all new cards visible existing archetype art; new enemies reuse declared portraits.
+- Added 本周燃痕: UTC Monday fixed seeds, unlocked-character selection, ordinary difficulty, local attempts/wins/best progress, and the latest 12 weekly records. Schema 3 migrates real v1–v7 saves and preserves v7 recovery provenance.
+- Integrated tiered anticipation/impact/recoil, weighted numbers, burn-chain feedback, draw/play/discard flow, optional audio pitch/gain, and BGM ducking. Preserved pre-render card/burn/discard hooks and post-render FX queue consumption; repeated result renders retain victory/defeat classes.
+- Re-ran 1,200 fixed-seed greedy runs: 416 clears (34.67%), zero timeouts. Built a lossless 5,695,883-byte single file, 237 bytes smaller than v7; versions/v8.html matches dist exactly.
+- Retained v1–v7 checkpoints, index.html, and build.py unchanged. Integrated browser, legacy-save, offline, fullscreen, visual, and audio evidence is indexed in STATUS.md and reports/v8-validation.json. No commit/push.
+
 ## 7.0.0 · v7 — 2026-12-16
 
 - Merged art/depth/perf by file ownership. Added 108 original card illustrations, layered act scenery, 25 icons, rarity/archetype shapes, clearer numerals, and unified map/shop/meta panels. Stable card IDs cover all 114 cards; six depth additions reuse their declared existing illustrations.

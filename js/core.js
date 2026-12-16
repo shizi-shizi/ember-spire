@@ -1,6 +1,6 @@
 (function () {
   'use strict';
-  const E = window.ES = { VERSION: '7.0.0', SAVE_VERSION: 2, ACT_ROWS: 12 };
+  const E = window.ES = { VERSION: '8.0.0', SAVE_VERSION: 3, ACT_ROWS: 12 };
   E.ASCENSION_MODIFIERS = [
     '普通难度；精英节点预告封薪、照影或索忆变化。',
     '敌人生命提高10%。',
@@ -12,6 +12,8 @@
   E.balance={hp:[1,1.5],attack:[1,1.3],bossHp:1.5,bossAttack:1.28};
   E.clamp = (v, a, b) => Math.max(a, Math.min(b, v));
   E.rand = r => { r.rng = (Math.imul(r.rng, 1664525) + 1013904223) >>> 0; return r.rng / 4294967296; };
+  E.weekKey = (date=new Date()) => { const d=new Date(date);d.setUTCHours(0,0,0,0);d.setUTCDate(d.getUTCDate()-((d.getUTCDay()+6)%7));return d.toISOString().slice(0,10); };
+  E.weeklySeed = key => { const text='ember-spire-weekly:'+String(key);let hash=2166136261;for(let i=0;i<text.length;i++){hash^=text.charCodeAt(i);hash=Math.imul(hash,16777619);}return hash>>>0; };
   E.pick = (r, a) => a[Math.floor(E.rand(r) * a.length)];
   E.shuffle = (r, a) => { const b = a.slice(); for (let i = b.length - 1; i > 0; i--) { const j = Math.floor(E.rand(r) * (i + 1)); [b[i], b[j]] = [b[j], b[i]]; } return b; };
   E.uid = r => 'c' + (++r.serial);

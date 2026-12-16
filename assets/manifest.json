@@ -1,5 +1,5 @@
 {
-  "version": "7.0.0",
+  "version": "8.0.0",
   "styleContract": "docs/style-contract.md",
   "externalAssets": false,
   "assets": [
@@ -588,14 +588,15 @@
       "version": "6.0.0",
       "author": "Ember Spire project, AI-assisted original generation",
       "license": "original-project-art",
-      "sha256": "9a775cefefbbc0ad7de9b5fca3ffd4ec317edbb2e64ed2b22670994d79f151e2",
+      "sha256": "a31215b447c29289bd5d2f9deea6869e8b0f7039058c7f6053cfcc35206a4bc4",
       "source": "media-generation-hero-suheng-v2-0-9e63d3ea-8574-44e4-908b-fd89aa067070.webp",
       "technique": "U2-Net foreground matte; softened alpha edge and edge color decontamination; alpha WebP",
       "bytes": 103354,
       "dimensions": [
         416,
         832
-      ]
+      ],
+      "presentationRevision": "8.0.0"
     },
     {
       "id": "portraits-ai.kiln",
@@ -716,14 +717,15 @@
       "version": "6.0.0",
       "author": "Ember Spire project, AI-assisted original generation",
       "license": "original-project-art",
-      "sha256": "0e8d453d7a7493198110a0e7ca38aef7888b3126a289448911d38a2ff512f8a4",
+      "sha256": "7ac90f875f1cdc4709754c0e1eedc9c95ab3febc70836306ff978da36b10f694",
       "source": "media-generation-hero-shenjin-v2-0-81e34e33-8242-403e-9504-da63bdc15d9f.webp",
       "technique": "U2-Net foreground matte; softened alpha edge and edge color decontamination; alpha WebP",
       "bytes": 113358,
       "dimensions": [
         416,
         832
-      ]
+      ],
+      "presentationRevision": "8.0.0"
     },
     {
       "id": "portraits-ai.widow",
@@ -789,14 +791,15 @@
       "version": "6.0.0",
       "author": "Ember Spire project, AI-assisted original generation",
       "license": "supervisor-approved-ai-generated",
-      "sha256": "0209e8578d21fbc1fc40120a7ade88e96b052c7d5517eb6cb710d8c3a84714ca",
+      "sha256": "008dea4424096e5f044f894551ee001796ad965d44cda6f39f8c04e5e9f3cdc0",
       "source": "media-generation-hero-azhu-v2-0-7cdea049-5cbb-4dce-a53f-cacd2001495c.webp",
       "technique": "U2-Net foreground matte; softened alpha edge and edge color decontamination; alpha WebP",
       "bytes": 140172,
       "dimensions": [
         416,
         832
-      ]
+      ],
+      "presentationRevision": "8.0.0"
     },
     {
       "id": "portraits-ai.bat",
@@ -2153,6 +2156,69 @@
       "author": "Ember Spire project",
       "license": "original-project-art",
       "sha256": "cbeba3fc6d48443ee726cede52f96790f1718bdb7c53ad01fc810592cbdb4098"
+    },
+    {
+      "id": "scenes.v8.result-dawn",
+      "path": "assets/scenes/v8/result-dawn.svg",
+      "purpose": "original static v8 presentation: result-dawn",
+      "version": "8.0.0",
+      "author": "Ember Spire project",
+      "license": "original-project-art",
+      "sha256": "83b442e389e8839b709496080186ab8a7a09e9f73fb7f3ff9443e8883fcf87d5"
+    },
+    {
+      "id": "scenes.v8.result-ember",
+      "path": "assets/scenes/v8/result-ember.svg",
+      "purpose": "original static v8 presentation: result-ember",
+      "version": "8.0.0",
+      "author": "Ember Spire project",
+      "license": "original-project-art",
+      "sha256": "e2deebdf88de96767272f7d16a880b4ba6cab03d43bda68d2a494d09e1badf49"
+    },
+    {
+      "id": "scenes.v8.sigil-herbalist",
+      "path": "assets/scenes/v8/sigil-herbalist.svg",
+      "purpose": "original static v8 presentation: sigil-herbalist",
+      "version": "8.0.0",
+      "author": "Ember Spire project",
+      "license": "original-project-art",
+      "sha256": "1203fcb4cc2721560d58d4e5bccfa209bb64a53e7b6b7a7b60019b4e2942272c"
+    },
+    {
+      "id": "scenes.v8.sigil-lamplighter",
+      "path": "assets/scenes/v8/sigil-lamplighter.svg",
+      "purpose": "original static v8 presentation: sigil-lamplighter",
+      "version": "8.0.0",
+      "author": "Ember Spire project",
+      "license": "original-project-art",
+      "sha256": "7870d79b77ac14f3aafde4ad9c7ce29b8c692f8d8f18ee259597b988013e229d"
+    },
+    {
+      "id": "scenes.v8.sigil-warden",
+      "path": "assets/scenes/v8/sigil-warden.svg",
+      "purpose": "original static v8 presentation: sigil-warden",
+      "version": "8.0.0",
+      "author": "Ember Spire project",
+      "license": "original-project-art",
+      "sha256": "28154ede3bdd689661db95c862d683004849e67c681436d9cb43c78dd74c8d8c"
+    },
+    {
+      "id": "scenes.v8.sovereign-halo",
+      "path": "assets/scenes/v8/sovereign-halo.svg",
+      "purpose": "original static v8 presentation: sovereign-halo",
+      "version": "8.0.0",
+      "author": "Ember Spire project",
+      "license": "original-project-art",
+      "sha256": "360d3a778a69a304a8ce7b79f53621a53a6c9691711ee1db51ca12ace91dc403"
+    },
+    {
+      "id": "scenes.v8.title-crown",
+      "path": "assets/scenes/v8/title-crown.svg",
+      "purpose": "original static v8 presentation: title-crown",
+      "version": "8.0.0",
+      "author": "Ember Spire project",
+      "license": "original-project-art",
+      "sha256": "930fa32b6f59401b7a98df2975c7e5b02d84f1b0165ffe4feba4d1a50dfaf034"
     }
   ],
   "assetCount": 215,
@@ -2447,5 +2513,5 @@
       "sha256": "16dec10c7b538d3d38f186880119629d827f2e8343ad4305961ac1c1a7657dee"
     }
   ],
-  "artRevision": "7.0.0"
+  "artRevision": "8.0.0"
 }

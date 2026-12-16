@@ -1,0 +1,136 @@
+Simulated 200/1200
+Simulated 400/1200
+Simulated 600/1200
+Simulated 800/1200
+Simulated 1000/1200
+Simulated 1200/1200
+{
+  "version": "8.0.0",
+  "baseline": {
+    "version": "7.0.0",
+    "runs": 1200,
+    "wins": 439,
+    "clearRate": 36.58
+  },
+  "policy": "Deterministic v7 greedy policy run against v8 content using its existing per-effect weights; ordinary difficulty, no meta stat bonuses. This is not a human win rate.",
+  "seedSequence": "(i*7919+12345) >>> 0; characters[i%3], archetypes[floor(i/3)%3]",
+  "runs": 1200,
+  "wins": 416,
+  "clearRate": 34.67,
+  "firstThreeSurvival": 100,
+  "meanTurns": 49.67,
+  "meanBattles": 11.29,
+  "archetypes": {
+    "ember": {
+      "runs": 402,
+      "wins": 114,
+      "clearRate": 28.36
+    },
+    "poison": {
+      "runs": 399,
+      "wins": 170,
+      "clearRate": 42.61
+    },
+    "guard": {
+      "runs": 399,
+      "wins": 132,
+      "clearRate": 33.08
+    }
+  },
+  "characters": {
+    "warden": {
+      "runs": 400,
+      "wins": 116,
+      "clearRate": 29
+    },
+    "herbalist": {
+      "runs": 400,
+      "wins": 159,
+      "clearRate": 39.75
+    },
+    "lamplighter": {
+      "runs": 400,
+      "wins": 141,
+      "clearRate": 35.25
+    }
+  },
+  "crossBreakdown": {
+    "warden": {
+      "ember": {
+        "runs": 134,
+        "wins": 35,
+        "clearRate": 26.12
+      },
+      "poison": {
+        "runs": 133,
+        "wins": 49,
+        "clearRate": 36.84
+      },
+      "guard": {
+        "runs": 133,
+        "wins": 32,
+        "clearRate": 24.06
+      }
+    },
+    "herbalist": {
+      "ember": {
+        "runs": 134,
+        "wins": 50,
+        "clearRate": 37.31
+      },
+      "poison": {
+        "runs": 133,
+        "wins": 60,
+        "clearRate": 45.11
+      },
+      "guard": {
+        "runs": 133,
+        "wins": 49,
+        "clearRate": 36.84
+      }
+    },
+    "lamplighter": {
+      "ember": {
+        "runs": 134,
+        "wins": 29,
+        "clearRate": 21.64
+      },
+      "poison": {
+        "runs": 133,
+        "wins": 61,
+        "clearRate": 45.86
+      },
+      "guard": {
+        "runs": 133,
+        "wins": 51,
+        "clearRate": 38.35
+      }
+    }
+  },
+  "variantEncounters": {
+    "cinderseal": 535,
+    "mirror": 484,
+    "tithe": 522
+  },
+  "deaths": {
+    "忘川织母": 684,
+    "失忆灯灵": 69,
+    "纸人军": 12,
+    "红线傀": 6,
+    "折影客": 3,
+    "借火账吏": 2,
+    "记忆代价": 2,
+    "沉香兽": 2,
+    "灼烧爆发": 2,
+    "沉香兽 · 反伤": 1,
+    "沉船翁": 1
+  },
+  "timeouts": 0,
+  "meanEmpowers": 12.24,
+  "meanRekindles": 2.48,
+  "meanRecovered": 9.41,
+  "checks": {
+    "withinClearRateTarget": true,
+    "zeroTimeouts": true
+  }
+}

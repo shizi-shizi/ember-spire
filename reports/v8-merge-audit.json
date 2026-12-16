@@ -1,0 +1,705 @@
+{
+  "version": "8.0.0",
+  "created": "2026-12-16T06:33:17.617992+00:00",
+  "baseline": {
+    "commit": "98d299f95064281a5a8e56ac4bb96357f69bab13",
+    "productVersion": "7.0.0",
+    "workingTreeInitiallyClean": true,
+    "verifiedBeforeFirstSync": true
+  },
+  "policy": "Sync only explicit owned files; no lane shots, STATUS, temp, dist or versions copied. Main produces its own release and evidence.",
+  "preflight": [
+    {
+      "path": "/home/hatch/workspace/goals/goal/hidden_files/lanes/v8-art/STATUS-V8-ART.md",
+      "sha256": "a796c897c4d052ad4120be53fed7eede557178d5f3a867965058f775e2e014d3",
+      "readFullyBeforeMerge": true
+    },
+    {
+      "path": "/home/hatch/workspace/goals/goal/hidden_files/lanes/v8-content/STATUS-V8-CONTENT.md",
+      "sha256": "41985f27354dfe85b4542c77e3a27afebe9b2512df0e16dd8d12684b16d775c1",
+      "readFullyBeforeMerge": true
+    },
+    {
+      "path": "/home/hatch/workspace/goals/goal/hidden_files/lanes/v8-fx/STATUS-V8-FX.md",
+      "sha256": "c0a501f5fed264e6a77280862f85cecd194ed07a3ec6ad71a7446590f850edbd",
+      "readFullyBeforeMerge": true
+    },
+    {
+      "path": "/home/hatch/workspace/goals/goal/hidden_files/work/ART-RESEARCH-v6.md",
+      "preMergeSha256": "4d319f5f509bca949a296bd7a43671af0ed6b42ecd24d531731b7f45fb4627d7",
+      "readFullyBeforeMerge": true
+    },
+    {
+      "path": "/home/hatch/workspace/goals/goal/files/roguelike/STATUS.md",
+      "preMergeSha256": "feb07970f50a435a79d2c6f790a32e97717420b28af98c93a4ecdc9b23d9ebfb",
+      "readFullyBeforeMerge": true
+    },
+    {
+      "path": "/home/hatch/workspace/goals/goal/files/roguelike/INTERFACES.md",
+      "preMergeSha256": "d3077b5905cfe58d1c25ab187604f2c6a88570d9462896753250ac32a4d517c4",
+      "readFullyBeforeMerge": true
+    }
+  ],
+  "ownedFiles": [
+    {
+      "lane": "v8-art",
+      "path": "assets/manifest.json",
+      "source": "/home/hatch/workspace/goals/goal/hidden_files/lanes/v8-art/assets/manifest.json",
+      "baselineSha256": "da7cbe8687c6ffdd3e84f2356d65a3da8dcf3e01e41de31c3498691a71cb8029",
+      "laneSha256": "d4c69491bc10f687a700832fe88dbae2ff37031332ff2d14ad1a547bcba6ed25",
+      "finalSha256": "d4c69491bc10f687a700832fe88dbae2ff37031332ff2d14ad1a547bcba6ed25",
+      "finalBytes": 97802,
+      "identicalToLane": true,
+      "integrationChange": null,
+      "expected": true
+    },
+    {
+      "lane": "v8-art",
+      "path": "assets/portraits-ai/herbalist.webp",
+      "source": "/home/hatch/workspace/goals/goal/hidden_files/lanes/v8-art/assets/portraits-ai/herbalist.webp",
+      "baselineSha256": "9a775cefefbbc0ad7de9b5fca3ffd4ec317edbb2e64ed2b22670994d79f151e2",
+      "laneSha256": "a31215b447c29289bd5d2f9deea6869e8b0f7039058c7f6053cfcc35206a4bc4",
+      "finalSha256": "a31215b447c29289bd5d2f9deea6869e8b0f7039058c7f6053cfcc35206a4bc4",
+      "finalBytes": 109476,
+      "identicalToLane": true,
+      "integrationChange": null,
+      "expected": true
+    },
+    {
+      "lane": "v8-art",
+      "path": "assets/portraits-ai/lamplighter.webp",
+      "source": "/home/hatch/workspace/goals/goal/hidden_files/lanes/v8-art/assets/portraits-ai/lamplighter.webp",
+      "baselineSha256": "0209e8578d21fbc1fc40120a7ade88e96b052c7d5517eb6cb710d8c3a84714ca",
+      "laneSha256": "008dea4424096e5f044f894551ee001796ad965d44cda6f39f8c04e5e9f3cdc0",
+      "finalSha256": "008dea4424096e5f044f894551ee001796ad965d44cda6f39f8c04e5e9f3cdc0",
+      "finalBytes": 117674,
+      "identicalToLane": true,
+      "integrationChange": null,
+      "expected": true
+    },
+    {
+      "lane": "v8-art",
+      "path": "assets/portraits-ai/warden.webp",
+      "source": "/home/hatch/workspace/goals/goal/hidden_files/lanes/v8-art/assets/portraits-ai/warden.webp",
+      "baselineSha256": "0e8d453d7a7493198110a0e7ca38aef7888b3126a289448911d38a2ff512f8a4",
+      "laneSha256": "7ac90f875f1cdc4709754c0e1eedc9c95ab3febc70836306ff978da36b10f694",
+      "finalSha256": "7ac90f875f1cdc4709754c0e1eedc9c95ab3febc70836306ff978da36b10f694",
+      "finalBytes": 104976,
+      "identicalToLane": true,
+      "integrationChange": null,
+      "expected": true
+    },
+    {
+      "lane": "v8-art",
+      "path": "assets/scenes/v8/result-dawn.svg",
+      "source": "/home/hatch/workspace/goals/goal/hidden_files/lanes/v8-art/assets/scenes/v8/result-dawn.svg",
+      "baselineSha256": null,
+      "laneSha256": "83b442e389e8839b709496080186ab8a7a09e9f73fb7f3ff9443e8883fcf87d5",
+      "finalSha256": "83b442e389e8839b709496080186ab8a7a09e9f73fb7f3ff9443e8883fcf87d5",
+      "finalBytes": 2157,
+      "identicalToLane": true,
+      "integrationChange": null,
+      "expected": true
+    },
+    {
+      "lane": "v8-art",
+      "path": "assets/scenes/v8/result-ember.svg",
+      "source": "/home/hatch/workspace/goals/goal/hidden_files/lanes/v8-art/assets/scenes/v8/result-ember.svg",
+      "baselineSha256": null,
+      "laneSha256": "e2deebdf88de96767272f7d16a880b4ba6cab03d43bda68d2a494d09e1badf49",
+      "finalSha256": "e2deebdf88de96767272f7d16a880b4ba6cab03d43bda68d2a494d09e1badf49",
+      "finalBytes": 2102,
+      "identicalToLane": true,
+      "integrationChange": null,
+      "expected": true
+    },
+    {
+      "lane": "v8-art",
+      "path": "assets/scenes/v8/sigil-herbalist.svg",
+      "source": "/home/hatch/workspace/goals/goal/hidden_files/lanes/v8-art/assets/scenes/v8/sigil-herbalist.svg",
+      "baselineSha256": null,
+      "laneSha256": "1203fcb4cc2721560d58d4e5bccfa209bb64a53e7b6b7a7b60019b4e2942272c",
+      "finalSha256": "1203fcb4cc2721560d58d4e5bccfa209bb64a53e7b6b7a7b60019b4e2942272c",
+      "finalBytes": 466,
+      "identicalToLane": true,
+      "integrationChange": null,
+      "expected": true
+    },
+    {
+      "lane": "v8-art",
+      "path": "assets/scenes/v8/sigil-lamplighter.svg",
+      "source": "/home/hatch/workspace/goals/goal/hidden_files/lanes/v8-art/assets/scenes/v8/sigil-lamplighter.svg",
+      "baselineSha256": null,
+      "laneSha256": "7870d79b77ac14f3aafde4ad9c7ce29b8c692f8d8f18ee259597b988013e229d",
+      "finalSha256": "7870d79b77ac14f3aafde4ad9c7ce29b8c692f8d8f18ee259597b988013e229d",
+      "finalBytes": 400,
+      "identicalToLane": true,
+      "integrationChange": null,
+      "expected": true
+    },
+    {
+      "lane": "v8-art",
+      "path": "assets/scenes/v8/sigil-warden.svg",
+      "source": "/home/hatch/workspace/goals/goal/hidden_files/lanes/v8-art/assets/scenes/v8/sigil-warden.svg",
+      "baselineSha256": null,
+      "laneSha256": "28154ede3bdd689661db95c862d683004849e67c681436d9cb43c78dd74c8d8c",
+      "finalSha256": "28154ede3bdd689661db95c862d683004849e67c681436d9cb43c78dd74c8d8c",
+      "finalBytes": 357,
+      "identicalToLane": true,
+      "integrationChange": null,
+      "expected": true
+    },
+    {
+      "lane": "v8-art",
+      "path": "assets/scenes/v8/sovereign-halo.svg",
+      "source": "/home/hatch/workspace/goals/goal/hidden_files/lanes/v8-art/assets/scenes/v8/sovereign-halo.svg",
+      "baselineSha256": null,
+      "laneSha256": "360d3a778a69a304a8ce7b79f53621a53a6c9691711ee1db51ca12ace91dc403",
+      "finalSha256": "360d3a778a69a304a8ce7b79f53621a53a6c9691711ee1db51ca12ace91dc403",
+      "finalBytes": 1916,
+      "identicalToLane": true,
+      "integrationChange": null,
+      "expected": true
+    },
+    {
+      "lane": "v8-art",
+      "path": "assets/scenes/v8/title-crown.svg",
+      "source": "/home/hatch/workspace/goals/goal/hidden_files/lanes/v8-art/assets/scenes/v8/title-crown.svg",
+      "baselineSha256": null,
+      "laneSha256": "930fa32b6f59401b7a98df2975c7e5b02d84f1b0165ffe4feba4d1a50dfaf034",
+      "finalSha256": "930fa32b6f59401b7a98df2975c7e5b02d84f1b0165ffe4feba4d1a50dfaf034",
+      "finalBytes": 900,
+      "identicalToLane": true,
+      "integrationChange": null,
+      "expected": true
+    },
+    {
+      "lane": "v8-art",
+      "path": "css/style.css",
+      "source": "/home/hatch/workspace/goals/goal/hidden_files/lanes/v8-art/css/style.css",
+      "baselineSha256": "1f254d9b37382e53eb0751bb8ff4b9fba1a6f7d46f1ad9dcdd717f1f2b3931a7",
+      "laneSha256": "eefe0df16f3f6b3f52897c3c0f03e88dc70c95eb8d8aed7a706e6743cddbc103",
+      "finalSha256": "f6c69f0165aa537c84d507ac47c9a96e53f5c7a677eaebb63ed0338bc7a29555",
+      "finalBytes": 139497,
+      "identicalToLane": false,
+      "integrationChange": "Twelve data-card-id mappings to the existing archetype SVG card art; preserve art lane styling.",
+      "expected": true
+    },
+    {
+      "lane": "v8-art",
+      "path": "tools/v8-art-source/herbalist.webp",
+      "source": "/home/hatch/workspace/goals/goal/hidden_files/lanes/v8-art/tools/v8-art-source/herbalist.webp",
+      "baselineSha256": null,
+      "laneSha256": "9a775cefefbbc0ad7de9b5fca3ffd4ec317edbb2e64ed2b22670994d79f151e2",
+      "finalSha256": "9a775cefefbbc0ad7de9b5fca3ffd4ec317edbb2e64ed2b22670994d79f151e2",
+      "finalBytes": 103354,
+      "identicalToLane": true,
+      "integrationChange": null,
+      "expected": true
+    },
+    {
+      "lane": "v8-art",
+      "path": "tools/v8-art-source/lamplighter.webp",
+      "source": "/home/hatch/workspace/goals/goal/hidden_files/lanes/v8-art/tools/v8-art-source/lamplighter.webp",
+      "baselineSha256": null,
+      "laneSha256": "0209e8578d21fbc1fc40120a7ade88e96b052c7d5517eb6cb710d8c3a84714ca",
+      "finalSha256": "0209e8578d21fbc1fc40120a7ade88e96b052c7d5517eb6cb710d8c3a84714ca",
+      "finalBytes": 140172,
+      "identicalToLane": true,
+      "integrationChange": null,
+      "expected": true
+    },
+    {
+      "lane": "v8-art",
+      "path": "tools/v8-art-source/warden.webp",
+      "source": "/home/hatch/workspace/goals/goal/hidden_files/lanes/v8-art/tools/v8-art-source/warden.webp",
+      "baselineSha256": null,
+      "laneSha256": "0e8d453d7a7493198110a0e7ca38aef7888b3126a289448911d38a2ff512f8a4",
+      "finalSha256": "0e8d453d7a7493198110a0e7ca38aef7888b3126a289448911d38a2ff512f8a4",
+      "finalBytes": 113358,
+      "identicalToLane": true,
+      "integrationChange": null,
+      "expected": true
+    },
+    {
+      "lane": "v8-content",
+      "path": "js/cards.js",
+      "source": "/home/hatch/workspace/goals/goal/hidden_files/lanes/v8-content/js/cards.js",
+      "baselineSha256": "eab92272f9a9c0c5fd74625f29d88bc5eb72ba0d8f5d997792a372e95723e64e",
+      "laneSha256": "6e56f1559047cc5b84a6016d1c488d979123b2761486a53d3e3c22f32088f101",
+      "finalSha256": "6e56f1559047cc5b84a6016d1c488d979123b2761486a53d3e3c22f32088f101",
+      "finalBytes": 12176,
+      "identicalToLane": true,
+      "integrationChange": null,
+      "expected": true
+    },
+    {
+      "lane": "v8-content",
+      "path": "js/core.js",
+      "source": "/home/hatch/workspace/goals/goal/hidden_files/lanes/v8-content/js/core.js",
+      "baselineSha256": "7dce22489696b254ee80f99eb0111193f331fa9b892b6ad884666e591c768645",
+      "laneSha256": "9daa27d05edd729e4af74d2a1e5755efd761beea04c322ce12c6b3a289c0202f",
+      "finalSha256": "9daa27d05edd729e4af74d2a1e5755efd761beea04c322ce12c6b3a289c0202f",
+      "finalBytes": 3036,
+      "identicalToLane": true,
+      "integrationChange": null,
+      "expected": true
+    },
+    {
+      "lane": "v8-content",
+      "path": "js/data/cards.js",
+      "source": "/home/hatch/workspace/goals/goal/hidden_files/lanes/v8-content/js/data/cards.js",
+      "baselineSha256": "24c7980b54ebfb852407085ef1ee38035c88f5e5a579af0e3324c2dbdd3f9c2d",
+      "laneSha256": "e8f916599acd56183c318cfb8461b02bb3775e75fad508717f9a3106b4a809f0",
+      "finalSha256": "e8f916599acd56183c318cfb8461b02bb3775e75fad508717f9a3106b4a809f0",
+      "finalBytes": 18692,
+      "identicalToLane": true,
+      "integrationChange": null,
+      "expected": true
+    },
+    {
+      "lane": "v8-content",
+      "path": "js/data/enemies.js",
+      "source": "/home/hatch/workspace/goals/goal/hidden_files/lanes/v8-content/js/data/enemies.js",
+      "baselineSha256": "29360b4098e969c4be202fa84f3554d380cedb4da8f780a624ab95324882f84c",
+      "laneSha256": "2820b2f09b8ca67011759a5215ef923ca49a2df08fe69084dc7623ad6252a195",
+      "finalSha256": "2820b2f09b8ca67011759a5215ef923ca49a2df08fe69084dc7623ad6252a195",
+      "finalBytes": 6713,
+      "identicalToLane": true,
+      "integrationChange": null,
+      "expected": true
+    },
+    {
+      "lane": "v8-content",
+      "path": "js/data/events.js",
+      "source": "/home/hatch/workspace/goals/goal/hidden_files/lanes/v8-content/js/data/events.js",
+      "baselineSha256": "3a97967075dca2775461aab7b5dee81ddb05cd55da1e95c77e0599052325e43b",
+      "laneSha256": "1805ecd802ed5f10152dcb0e9fea9f22be54210ed15b1bf10c4b8ac691068297",
+      "finalSha256": "1805ecd802ed5f10152dcb0e9fea9f22be54210ed15b1bf10c4b8ac691068297",
+      "finalBytes": 12840,
+      "identicalToLane": true,
+      "integrationChange": null,
+      "expected": true
+    },
+    {
+      "lane": "v8-content",
+      "path": "js/data/relics.js",
+      "source": "/home/hatch/workspace/goals/goal/hidden_files/lanes/v8-content/js/data/relics.js",
+      "baselineSha256": "808fc47512142332166d7601fa94ebe83fda488cdfd8d05748d2cf4ef1bb29a1",
+      "laneSha256": "73d057a710db73fb4e7ea3ecbafa83cb4060f1b502df21dfbc37238fd2a93083",
+      "finalSha256": "73d057a710db73fb4e7ea3ecbafa83cb4060f1b502df21dfbc37238fd2a93083",
+      "finalBytes": 8291,
+      "identicalToLane": true,
+      "integrationChange": null,
+      "expected": true
+    },
+    {
+      "lane": "v8-content",
+      "path": "js/enemies.js",
+      "source": "/home/hatch/workspace/goals/goal/hidden_files/lanes/v8-content/js/enemies.js",
+      "baselineSha256": "fcb5e2e22fec13ca93cc557fb9e0f7893867bb9b619f1b476386f0737ae692ff",
+      "laneSha256": "fcb5e2e22fec13ca93cc557fb9e0f7893867bb9b619f1b476386f0737ae692ff",
+      "finalSha256": "fcb5e2e22fec13ca93cc557fb9e0f7893867bb9b619f1b476386f0737ae692ff",
+      "finalBytes": 4399,
+      "identicalToLane": true,
+      "integrationChange": null,
+      "expected": true
+    },
+    {
+      "lane": "v8-content",
+      "path": "js/map.js",
+      "source": "/home/hatch/workspace/goals/goal/hidden_files/lanes/v8-content/js/map.js",
+      "baselineSha256": "73cc41580b6c15f70a25425de9a8ae05e4f71b5ac9cd0a3b613d2e5ecaa29d9c",
+      "laneSha256": "ef9576785d4a9d1e6cf6efabe26ad7fc1ed5cc79a7bf6f7e1442e46a41002f4f",
+      "finalSha256": "ef9576785d4a9d1e6cf6efabe26ad7fc1ed5cc79a7bf6f7e1442e46a41002f4f",
+      "finalBytes": 5875,
+      "identicalToLane": true,
+      "integrationChange": null,
+      "expected": true
+    },
+    {
+      "lane": "v8-content",
+      "path": "js/relics.js",
+      "source": "/home/hatch/workspace/goals/goal/hidden_files/lanes/v8-content/js/relics.js",
+      "baselineSha256": "321bae62c920ce2f41583c6afb4bf583133911e92256ffa2f1cde9b3db8da9b0",
+      "laneSha256": "437b853f25d9d9a98b74b2742e31241b6284e8ed51099f5991d4cdcb57580db2",
+      "finalSha256": "437b853f25d9d9a98b74b2742e31241b6284e8ed51099f5991d4cdcb57580db2",
+      "finalBytes": 4251,
+      "identicalToLane": true,
+      "integrationChange": null,
+      "expected": true
+    },
+    {
+      "lane": "v8-content",
+      "path": "js/storage.js",
+      "source": "/home/hatch/workspace/goals/goal/hidden_files/lanes/v8-content/js/storage.js",
+      "baselineSha256": "31f9e039ab83af7a0d74b40bf4b613887b62adc7c00c85b479786d691995f8cf",
+      "laneSha256": "05c429d2adaf3a5b8bc4e0f7cbcccad3fd9b54db28cb85758d61a2dec13b3d0a",
+      "finalSha256": "05c429d2adaf3a5b8bc4e0f7cbcccad3fd9b54db28cb85758d61a2dec13b3d0a",
+      "finalBytes": 10812,
+      "identicalToLane": true,
+      "integrationChange": null,
+      "expected": true
+    },
+    {
+      "lane": "v8-content",
+      "path": "js/ui.js",
+      "source": "/home/hatch/workspace/goals/goal/hidden_files/lanes/v8-content/js/ui.js",
+      "baselineSha256": "fd85f80880868a3d50c09e438691810d82c390cb3957975c6bd90a30cb82ac1b",
+      "laneSha256": "9fd84cb2aec2e679d88d41c55fb83f0f1e8bdaf9e8f765659651220960e7a255",
+      "finalSha256": "96799e633e4b9c268acc9858232700f852ca26621e8f26930e20a9858920732b",
+      "finalBytes": 77916,
+      "identicalToLane": false,
+      "integrationChange": "Keep result-victory/result-defeat classes through repeat renders; preserve content mechanics and existing FX hook order.",
+      "expected": true
+    },
+    {
+      "lane": "v8-content",
+      "path": "reports/v8-content-balance.json",
+      "source": "/home/hatch/workspace/goals/goal/hidden_files/lanes/v8-content/reports/v8-content-balance.json",
+      "baselineSha256": null,
+      "laneSha256": "9fc5318147edb0de8fc2fda4851d70b7ea13058417fe50aaac84a0a0eed8cbbc",
+      "finalSha256": "9fc5318147edb0de8fc2fda4851d70b7ea13058417fe50aaac84a0a0eed8cbbc",
+      "finalBytes": 498443,
+      "identicalToLane": true,
+      "integrationChange": "Explicitly allowed content source report; final reruns replace lane evidence with integrated evidence.",
+      "expected": true
+    },
+    {
+      "lane": "v8-content",
+      "path": "reports/v8-content-browser-single.json",
+      "source": "/home/hatch/workspace/goals/goal/hidden_files/lanes/v8-content/reports/v8-content-browser-single.json",
+      "baselineSha256": null,
+      "laneSha256": "8276cd6703e706546abe0c8f42895e429d6318f1290368410b340723cac75508",
+      "finalSha256": "4f3b92b9ef4247a361dc323b523154405f4b7714e296bfab871b4d798e20a295",
+      "finalBytes": 3079,
+      "identicalToLane": false,
+      "integrationChange": "Explicitly allowed content source report; final reruns replace lane evidence with integrated evidence.",
+      "expected": true
+    },
+    {
+      "lane": "v8-content",
+      "path": "reports/v8-content-browser.json",
+      "source": "/home/hatch/workspace/goals/goal/hidden_files/lanes/v8-content/reports/v8-content-browser.json",
+      "baselineSha256": null,
+      "laneSha256": "14374a0b1be4d8c4ce505c55331aae763f9822792e6e24e3c36c0a128e5ae20a",
+      "finalSha256": "14374a0b1be4d8c4ce505c55331aae763f9822792e6e24e3c36c0a128e5ae20a",
+      "finalBytes": 3005,
+      "identicalToLane": true,
+      "integrationChange": "Explicitly allowed content source report; final reruns replace lane evidence with integrated evidence.",
+      "expected": true
+    },
+    {
+      "lane": "v8-content",
+      "path": "reports/v8-content-build.json",
+      "source": "/home/hatch/workspace/goals/goal/hidden_files/lanes/v8-content/reports/v8-content-build.json",
+      "baselineSha256": null,
+      "laneSha256": "f28e5225cea0737cb6f1df6926b0e7a6bfc9e27d908c7591c2d3ee115ecc5cbb",
+      "finalSha256": "f28e5225cea0737cb6f1df6926b0e7a6bfc9e27d908c7591c2d3ee115ecc5cbb",
+      "finalBytes": 530,
+      "identicalToLane": true,
+      "integrationChange": "Explicitly allowed content source report; final reruns replace lane evidence with integrated evidence.",
+      "expected": true
+    },
+    {
+      "lane": "v8-content",
+      "path": "reports/v8-content-fullscreen.json",
+      "source": "/home/hatch/workspace/goals/goal/hidden_files/lanes/v8-content/reports/v8-content-fullscreen.json",
+      "baselineSha256": null,
+      "laneSha256": "0bb0b6f550de58c1612ee719ba1f1c3253dbf2df889bc58a7d35ef6569aae845",
+      "finalSha256": "419a11acf558a5fd8b79c91e45a200567a804074420d65e55ae9002dbe87e84b",
+      "finalBytes": 6725,
+      "identicalToLane": false,
+      "integrationChange": "Explicitly allowed content source report; final reruns replace lane evidence with integrated evidence.",
+      "expected": true
+    },
+    {
+      "lane": "v8-content",
+      "path": "reports/v8-content-legacy.json",
+      "source": "/home/hatch/workspace/goals/goal/hidden_files/lanes/v8-content/reports/v8-content-legacy.json",
+      "baselineSha256": null,
+      "laneSha256": "53aa17966be87c5610ad2fbc9bb464fac2143be86bcfd9c14a4cb9f3e3db338d",
+      "finalSha256": "53aa17966be87c5610ad2fbc9bb464fac2143be86bcfd9c14a4cb9f3e3db338d",
+      "finalBytes": 4226,
+      "identicalToLane": true,
+      "integrationChange": "Explicitly allowed content source report; final reruns replace lane evidence with integrated evidence.",
+      "expected": true
+    },
+    {
+      "lane": "v8-content",
+      "path": "tools/v8-content-browser.cjs",
+      "source": "/home/hatch/workspace/goals/goal/hidden_files/lanes/v8-content/tools/v8-content-browser.cjs",
+      "baselineSha256": null,
+      "laneSha256": "82e453c77b8932372e0ca4779b412d0efd7e789d3d222b3bea001c4d8130b4af",
+      "finalSha256": "82e453c77b8932372e0ca4779b412d0efd7e789d3d222b3bea001c4d8130b4af",
+      "finalBytes": 9143,
+      "identicalToLane": true,
+      "integrationChange": null,
+      "expected": true
+    },
+    {
+      "lane": "v8-content",
+      "path": "tools/v8-content-engine.cjs",
+      "source": "/home/hatch/workspace/goals/goal/hidden_files/lanes/v8-content/tools/v8-content-engine.cjs",
+      "baselineSha256": null,
+      "laneSha256": "8ffdb2f7e0fe2a428530343f7305fc7d5f5c2d9f4f47db12ea5bc588cafe435d",
+      "finalSha256": "8ffdb2f7e0fe2a428530343f7305fc7d5f5c2d9f4f47db12ea5bc588cafe435d",
+      "finalBytes": 6588,
+      "identicalToLane": true,
+      "integrationChange": null,
+      "expected": true
+    },
+    {
+      "lane": "v8-content",
+      "path": "tools/v8-content-fullscreen.cjs",
+      "source": "/home/hatch/workspace/goals/goal/hidden_files/lanes/v8-content/tools/v8-content-fullscreen.cjs",
+      "baselineSha256": null,
+      "laneSha256": "0133222110c0145565ae03e359fc2479b47caaa73787e02d9e4d990c60b94b3c",
+      "finalSha256": "0133222110c0145565ae03e359fc2479b47caaa73787e02d9e4d990c60b94b3c",
+      "finalBytes": 11071,
+      "identicalToLane": true,
+      "integrationChange": null,
+      "expected": true
+    },
+    {
+      "lane": "v8-content",
+      "path": "tools/v8-content-legacy.cjs",
+      "source": "/home/hatch/workspace/goals/goal/hidden_files/lanes/v8-content/tools/v8-content-legacy.cjs",
+      "baselineSha256": null,
+      "laneSha256": "686ab05f4e5e5246edc7ce313fa6a29646ec77ac98104ac36f3f45230871e9de",
+      "finalSha256": "686ab05f4e5e5246edc7ce313fa6a29646ec77ac98104ac36f3f45230871e9de",
+      "finalBytes": 4982,
+      "identicalToLane": true,
+      "integrationChange": null,
+      "expected": true
+    },
+    {
+      "lane": "v8-content",
+      "path": "tools/v8-content-simulate.cjs",
+      "source": "/home/hatch/workspace/goals/goal/hidden_files/lanes/v8-content/tools/v8-content-simulate.cjs",
+      "baselineSha256": null,
+      "laneSha256": "7c2959a91656c0c0a1bdbc78339ebabc2236c9a5da5f58d8a9f48941ba8a47c2",
+      "finalSha256": "7c2959a91656c0c0a1bdbc78339ebabc2236c9a5da5f58d8a9f48941ba8a47c2",
+      "finalBytes": 4072,
+      "identicalToLane": true,
+      "integrationChange": null,
+      "expected": true
+    },
+    {
+      "lane": "v8-fx",
+      "path": "js/audio.js",
+      "source": "/home/hatch/workspace/goals/goal/hidden_files/lanes/v8-fx/js/audio.js",
+      "baselineSha256": "6cd48bbff74375f295e1f9ce73ee0c7ce538d6ba0917ed99603992bbc763394b",
+      "laneSha256": "2d32035a95dea0d34bcc0fd1e46e3c5b84def1d21a300f5444babe6e98378a3e",
+      "finalSha256": "2d32035a95dea0d34bcc0fd1e46e3c5b84def1d21a300f5444babe6e98378a3e",
+      "finalBytes": 18538,
+      "identicalToLane": true,
+      "integrationChange": null,
+      "expected": true
+    },
+    {
+      "lane": "v8-fx",
+      "path": "js/fx.js",
+      "source": "/home/hatch/workspace/goals/goal/hidden_files/lanes/v8-fx/js/fx.js",
+      "baselineSha256": "b7a9b6fac0e55ffd815c82f9589942abea2f4e97a34b59ea40e59c4f834b9e23",
+      "laneSha256": "0a06abb883de84e76875e53ce76d53a19b65c87681c98795996aafd0acb9425a",
+      "finalSha256": "0a06abb883de84e76875e53ce76d53a19b65c87681c98795996aafd0acb9425a",
+      "finalBytes": 75881,
+      "identicalToLane": true,
+      "integrationChange": null,
+      "expected": true
+    },
+    {
+      "lane": "v8-fx",
+      "path": "tools/v8-fx-browser.cjs",
+      "source": "/home/hatch/workspace/goals/goal/hidden_files/lanes/v8-fx/tools/v8-fx-browser.cjs",
+      "baselineSha256": null,
+      "laneSha256": "d5be7a027a6c0b71466badd7e7abf50447ee7a6975f7d074a5636e34c9c47d44",
+      "finalSha256": "8850a08004dac130af047dfb010b02c69f747b4c23c8b091a98734e295ccff12",
+      "finalBytes": 11784,
+      "identicalToLane": false,
+      "integrationChange": "Observe actual callout opacity > 0.5 within the burn action before host screenshot scheduling; production animation and timing unchanged. Initial timeout retained.",
+      "expected": true
+    },
+    {
+      "lane": "v8-fx",
+      "path": "tools/v8-fx-perf.cjs",
+      "source": "/home/hatch/workspace/goals/goal/hidden_files/lanes/v8-fx/tools/v8-fx-perf.cjs",
+      "baselineSha256": null,
+      "laneSha256": "a0ac1783be691ee0fbf453323e78dde47bfa14aeb548791b704101ab937e21b2",
+      "finalSha256": "a0ac1783be691ee0fbf453323e78dde47bfa14aeb548791b704101ab937e21b2",
+      "finalBytes": 1617,
+      "identicalToLane": true,
+      "integrationChange": null,
+      "expected": true
+    },
+    {
+      "lane": "v8-fx",
+      "path": "tools/v8-fx-smoke.cjs",
+      "source": "/home/hatch/workspace/goals/goal/hidden_files/lanes/v8-fx/tools/v8-fx-smoke.cjs",
+      "baselineSha256": null,
+      "laneSha256": "47c6f2ea6f47e6fc5224aab2be7cdb0566108757799733f7ae09675f38c30834",
+      "finalSha256": "47c6f2ea6f47e6fc5224aab2be7cdb0566108757799733f7ae09675f38c30834",
+      "finalBytes": 981,
+      "identicalToLane": true,
+      "integrationChange": null,
+      "expected": true
+    },
+    {
+      "lane": "v8-fx",
+      "path": "tools/v8-fx-verify.cjs",
+      "source": "/home/hatch/workspace/goals/goal/hidden_files/lanes/v8-fx/tools/v8-fx-verify.cjs",
+      "baselineSha256": null,
+      "laneSha256": "2a022d9f4e44e7a521f5ed41997a6e07337ff67ca5361d68e8f9d3268b21a743",
+      "finalSha256": "2a022d9f4e44e7a521f5ed41997a6e07337ff67ca5361d68e8f9d3268b21a743",
+      "finalBytes": 11917,
+      "identicalToLane": true,
+      "integrationChange": null,
+      "expected": true
+    }
+  ],
+  "protected": [
+    {
+      "path": "versions/v1.html",
+      "baselineSha256": "d1283182de0ce1ad8d46e1e2825b8daa1e54b5228d62146355488978d896dbda",
+      "finalSha256": "d1283182de0ce1ad8d46e1e2825b8daa1e54b5228d62146355488978d896dbda",
+      "bytes": 86208,
+      "unchanged": true
+    },
+    {
+      "path": "versions/v2.1.html",
+      "baselineSha256": "d620160905296bec7acd3f2d625c1b1414a510fe212085cbc5047f2a8a2fcbad",
+      "finalSha256": "d620160905296bec7acd3f2d625c1b1414a510fe212085cbc5047f2a8a2fcbad",
+      "bytes": 823899,
+      "unchanged": true
+    },
+    {
+      "path": "versions/v2.html",
+      "baselineSha256": "c3af6cfef971d8564b5c29be259f48e17b18fc3acb4f6db44ba6369e9e338ef1",
+      "finalSha256": "c3af6cfef971d8564b5c29be259f48e17b18fc3acb4f6db44ba6369e9e338ef1",
+      "bytes": 823442,
+      "unchanged": true
+    },
+    {
+      "path": "versions/v3.html",
+      "baselineSha256": "744a03c786b176621f125ffa79af22dbcd182b03e030597534c89024b23dc851",
+      "finalSha256": "744a03c786b176621f125ffa79af22dbcd182b03e030597534c89024b23dc851",
+      "bytes": 841930,
+      "unchanged": true
+    },
+    {
+      "path": "versions/v4.html",
+      "baselineSha256": "cacc0f8e02dc74e2672892eca1f99378c12e14eb65e37d90412a28f94e917277",
+      "finalSha256": "cacc0f8e02dc74e2672892eca1f99378c12e14eb65e37d90412a28f94e917277",
+      "bytes": 3782584,
+      "unchanged": true
+    },
+    {
+      "path": "versions/v5.html",
+      "baselineSha256": "19abaf06e68b52b36faffa30c1ab96798b51c1f73019583769ec2dfdb3b0bfb6",
+      "finalSha256": "19abaf06e68b52b36faffa30c1ab96798b51c1f73019583769ec2dfdb3b0bfb6",
+      "bytes": 4604799,
+      "unchanged": true
+    },
+    {
+      "path": "versions/v6.html",
+      "baselineSha256": "c32e833619ac40cd5aa9ae7f97cadaedd4fb1f9d999564e8b3013bcbac4a97e6",
+      "finalSha256": "c32e833619ac40cd5aa9ae7f97cadaedd4fb1f9d999564e8b3013bcbac4a97e6",
+      "bytes": 6302637,
+      "unchanged": true
+    },
+    {
+      "path": "versions/v7.html",
+      "baselineSha256": "61938fb6213fe7d40e7415a151d25f6289655b976564787c93e4b840f59a89b5",
+      "finalSha256": "61938fb6213fe7d40e7415a151d25f6289655b976564787c93e4b840f59a89b5",
+      "bytes": 5696120,
+      "unchanged": true
+    },
+    {
+      "path": "index.html",
+      "baselineSha256": "1307b069cd2069a5f7edb194819a63e749b788fcb8e7109f680cb42596664541",
+      "finalSha256": "1307b069cd2069a5f7edb194819a63e749b788fcb8e7109f680cb42596664541",
+      "bytes": 1428,
+      "unchanged": true
+    },
+    {
+      "path": "build.py",
+      "baselineSha256": "5d7a7fd69398251e00a13b63736959b76d11cc258ff98b87f55998690f0377a7",
+      "finalSha256": "5d7a7fd69398251e00a13b63736959b76d11cc258ff98b87f55998690f0377a7",
+      "bytes": 8905,
+      "unchanged": true
+    },
+    {
+      "path": "js/combat.js",
+      "baselineSha256": "b46c878e2b736ffd759358813e3dbdc73f695a286722fb37bb9656b4646da19a",
+      "finalSha256": "b46c878e2b736ffd759358813e3dbdc73f695a286722fb37bb9656b4646da19a",
+      "bytes": 14373,
+      "unchanged": true
+    },
+    {
+      "path": "js/events.js",
+      "baselineSha256": "3c0d9e1d6e88c261c4d70522926578fe331ebff2e3d36dc05195f5e18f88403d",
+      "finalSha256": "3c0d9e1d6e88c261c4d70522926578fe331ebff2e3d36dc05195f5e18f88403d",
+      "bytes": 3106,
+      "unchanged": true
+    },
+    {
+      "path": "js/ai.js",
+      "baselineSha256": "bfcb22ba1ed0affd500029e0c08c3b3a10e7779988ed779d1630157b50660ec2",
+      "finalSha256": "bfcb22ba1ed0affd500029e0c08c3b3a10e7779988ed779d1630157b50660ec2",
+      "bytes": 9452,
+      "unchanged": true
+    },
+    {
+      "path": "js/data/characters.js",
+      "baselineSha256": "71481cc644aab3ebf75f0f46acea93f8f4136e0aedf61625b5a1d69a6e062dc3",
+      "finalSha256": "71481cc644aab3ebf75f0f46acea93f8f4136e0aedf61625b5a1d69a6e062dc3",
+      "bytes": 2040,
+      "unchanged": true
+    },
+    {
+      "path": "tests/harness.cjs",
+      "baselineSha256": "e85469b4f49becae302b4ec35a43449f33bbc99a19d873eedbbdbbebd71c513a",
+      "finalSha256": "e85469b4f49becae302b4ec35a43449f33bbc99a19d873eedbbdbbebd71c513a",
+      "bytes": 2236,
+      "unchanged": true
+    }
+  ],
+  "trackedChanges": [
+    "CHANGELOG.md",
+    "INTERFACES.md",
+    "README.md",
+    "STATUS.md",
+    "assets/manifest.json",
+    "assets/portraits-ai/herbalist.webp",
+    "assets/portraits-ai/lamplighter.webp",
+    "assets/portraits-ai/warden.webp",
+    "css/style.css",
+    "dist/ember-spire-single.html",
+    "js/audio.js",
+    "js/cards.js",
+    "js/core.js",
+    "js/data/cards.js",
+    "js/data/enemies.js",
+    "js/data/events.js",
+    "js/data/relics.js",
+    "js/fx.js",
+    "js/map.js",
+    "js/relics.js",
+    "js/storage.js",
+    "js/ui.js"
+  ],
+  "unexpectedTrackedChanges": [],
+  "release": {
+    "path": "dist/ember-spire-single.html",
+    "checkpoint": "versions/v8.html",
+    "bytes": 5695883,
+    "sha256": "7d2e9198d456d0e6cdccc53ed8b5ad18c3126ca6b195ac39ce10d23d82f88cdd",
+    "byteIdentical": true,
+    "v7Bytes": 5696120,
+    "deltaBytes": -237,
+    "deltaPercent": -0.004161
+  },
+  "noCommitOrPush": true,
+  "pass": true
+}

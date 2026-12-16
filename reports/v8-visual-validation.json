@@ -1,0 +1,53 @@
+{
+  "phase": "visual",
+  "created": "2026-12-16T06:30:19.391758+00:00",
+  "results": [
+    {
+      "command": [
+        "node",
+        "tools/v8-merge-hooks.cjs"
+      ],
+      "exitCode": 0,
+      "seconds": 79.757,
+      "log": "reports/v8-visual-2.log",
+      "logSha256": "e360b8e94a8649be2dc50e965a3f4cef89af052c1e8a5753e038dfc84baa0d7b"
+    },
+    {
+      "command": [
+        "node",
+        "tools/v8-merge-regression.cjs",
+        "tests/v7-depth-browser.cjs",
+        "index.html",
+        "folder"
+      ],
+      "exitCode": 0,
+      "seconds": 12.641,
+      "log": "reports/v8-visual-3.log",
+      "logSha256": "7595d1d870c1dae16187d9771deaa152d424335c8e0631a4985e422d7823e573"
+    },
+    {
+      "command": [
+        "node",
+        "tools/v8-merge-regression.cjs",
+        "tests/v7-depth-browser.cjs",
+        "dist/ember-spire-single.html",
+        "single"
+      ],
+      "exitCode": 0,
+      "seconds": 11.597,
+      "log": "reports/v8-visual-4.log",
+      "logSha256": "7595d1d870c1dae16187d9771deaa152d424335c8e0631a4985e422d7823e573"
+    },
+    {
+      "command": [
+        "node",
+        "tools/v8-merge-contracts.cjs"
+      ],
+      "exitCode": 0,
+      "seconds": 55.062,
+      "log": "reports/v8-visual-1.log",
+      "logSha256": "8d16d5c5a43c8566176f1708d159c5d53fee450ae6f9ac39452190260f0a463c"
+    }
+  ],
+  "pass": true
+}

@@ -1,0 +1,103 @@
+{
+  "target": "dist/ember-spire-single.html",
+  "viewport": {
+    "width": 844,
+    "height": 390
+  },
+  "checks": [
+    {
+      "name": "six-step tutorial starts",
+      "pass": true
+    },
+    {
+      "name": "tutorial burn teaches 2 ember branch",
+      "pass": true
+    },
+    {
+      "name": "both branch choices visible",
+      "pass": true
+    },
+    {
+      "name": "tutorial advances after chosen branch play",
+      "pass": true
+    },
+    {
+      "name": "six-step tutorial completes",
+      "pass": true
+    },
+    {
+      "name": "rekindle enabled after actual burns",
+      "pass": true
+    },
+    {
+      "name": "rekindle spends2, normal block, latest burnt card restored",
+      "pass": true
+    },
+    {
+      "name": "rekindle disabled after once-per-turn use",
+      "pass": true
+    },
+    {
+      "name": "flare still doubles after rekindle",
+      "pass": true
+    },
+    {
+      "name": "map visibly previews elite modifier",
+      "pass": true
+    },
+    {
+      "name": "modifier survives actual map encounter",
+      "pass": true
+    },
+    {
+      "name": "elite codex has complete rule text",
+      "pass": true
+    },
+    {
+      "name": "run recap persisted compatibly in schema2 history",
+      "pass": true
+    },
+    {
+      "name": "recap shows key cards and decision breakdown",
+      "pass": true
+    },
+    {
+      "name": "recap visibly includes persisted synergy tags",
+      "pass": true
+    },
+    {
+      "name": "seed replay entry preserves character difficulty seed",
+      "pass": true
+    },
+    {
+      "name": "legacy history without recap remains readable",
+      "pass": true
+    },
+    {
+      "name": "no document horizontal overflow",
+      "pass": true
+    },
+    {
+      "name": "offline with zero page errors, external requests or failed resources",
+      "pass": true
+    }
+  ],
+  "screenshots": [
+    "shots/v8-depth/single-tutorial-branches.png",
+    "shots/v8-depth/single-burn-branch-decision.png",
+    "shots/v8-depth/single-rekindle-recovered.png",
+    "shots/v8-depth/single-rekindle-once-per-turn.png",
+    "shots/v8-depth/single-elite-map-preview.png",
+    "shots/v8-depth/single-elite-behaviour.png",
+    "shots/v8-depth/single-elite-codex.png",
+    "shots/v8-depth/single-run-summary.png",
+    "shots/v8-depth/single-build-recap.png",
+    "shots/v8-depth/single-history-recap.png",
+    "shots/v8-depth/single-seed-replay-entry.png"
+  ],
+  "errors": [],
+  "external": [],
+  "failed": [],
+  "internalBlobAborts": [],
+  "pass": true
+}

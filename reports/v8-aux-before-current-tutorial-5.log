@@ -1,0 +1,3 @@
+Error: first battle did not teach burn immediately
+    at assert (/home/hatch/workspace/goals/goal/files/roguelike/tests/robustness.cjs:3:48)
+    at /home/hatch/workspace/goals/goal/files/roguelike/tests/robustness.cjs:28:2

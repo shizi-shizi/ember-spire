@@ -2,64 +2,50 @@
 
 An original offline Chinese deckbuilding roguelike about a tower powered by burned memories. Choose a route through two acts, build around three card traditions, and decide which memories to keep, burn, or recover.
 
-**v7 · 7.0.0** merges the art, depth, and performance lanes: 108 original card illustrations, act scenery, six new cards and three relics for burn/recovery builds, elite modifiers, run recaps, fullscreen controls, and a lossless offline package.
+**v8 · 8.0.0** merges the art, content, and FX/audio lanes: a deeper battle stage, three character treatments, a layered title scene, clearer card frames, 12 new burn/recovery cards, six relics, five events, four enemies, and the local weekly challenge 本周燃痕.
 
-![v7 landscape menu](docs/screenshots/v7-menu-844x390.webp)
+![v8 landscape menu](docs/screenshots/v8-menu-844x390.webp)
 
-![v7 compact battle](docs/screenshots/v7-battle-667x375.webp)
+![v8 compact battle](docs/screenshots/v8-battle-667x375.webp)
 
-![v7 burn branch choice](docs/screenshots/v7-branches-844x390.webp)
+![v8 weekly challenge](docs/screenshots/v8-weekly-844x390.webp)
 
 ## Play
 
-Open `index.html` or the portable `dist/ember-spire-single.html`. The release checkpoint is `versions/v7.html`. Both editions run from `file://`, work offline, and save in the browser. No server, account, or install is needed.
+Open `index.html` or `dist/ember-spire-single.html`. The release checkpoint is `versions/v8.html`, byte-identical to dist. Both editions work from `file://`, run offline, and save in the browser. No server, account, or install is needed.
 
-A run crosses two acts of 12 floors. There are **114 cards, three characters, 25 enemies, 43 relics, 24 events, 25 achievements, and 88 glossary entries**. Ascension I–V unlocks progressively. The latest 20 records retain seeds and optional build recaps.
+A run crosses two acts of 12 floors. There are **126 cards, three characters, 29 enemies, 49 relics, 29 events, 25 achievements, and 95 glossary entries**. Ascension I–V unlocks progressively; the latest 20 run records retain seeds and build recaps.
 
-## Controls
+## Controls and weekly play
 
-- Play in landscape. Portrait shows “请横屏游玩” and pauses input. **⛶** enters/exits fullscreen. Automatic fullscreen retries on subsequent gestures after rejection; the settings switch acts immediately. Landscape locking is attempted when supported.
-- Tap/click a card and an enemy, or press **出牌**. Dragging a card onto an enemy also attacks. Tap again, hold, hover, or right-click to inspect rules and upgrades.
-- **燃牌** gains one ember and removes the selected card from the battle cycle. Burned cards return after battle; recovery can retrieve cards actually burned during the current battle.
-- At two ember, **烬化** offers **烈燃** (double damage/block/burn/poison) or **回燃** (normal effects, recover the latest burned card, draw one; once per turn). Six ember pays for an ultimate. Shen Jin refunds two ember on the first successful recovery each turn.
-- Elite nodes preview **封薪 / 照影 / 索忆**. Tap the modifier for its rules. Shops/events keep **继续旅程** at the bottom; rest offers healing, upgrading, or tempering.
-- The first battle teaches six steps; settings can replay it. Tap keywords, intents, statuses, and relics for explanations. Results/history offer build recaps and seed replay through character selection. Azhu unlocks for 30 ash crystals.
-- Desktop: **Space** ends the turn, **Enter** activates a focused card/enemy, **Esc** closes details. The first gesture unlocks sound; settings persist volume/mute.
+- Play in landscape. Portrait shows “请横屏游玩” and pauses input. **⛶** enters/exits fullscreen; automatic fullscreen retries after rejection and its settings switch acts immediately.
+- Tap a card and an enemy, or press **出牌**. Drag a card onto an enemy to attack. Tap again, hold, hover, or right-click to inspect rules and upgrades. Desktop: **Space** ends the turn; **Esc** closes details.
+- **燃牌** gains ember and removes a selected card from the battle cycle. Burned cards return after battle; recovery retrieves cards actually burned in this battle.
+- At two ember, **烬化** offers **烈燃** (double damage/block/burn/poison) or **回燃** (normal effects, recover the latest burned card, draw one; once per turn). Six ember pays for an ultimate. Shen Jin refunds two ember on the first recovery each turn.
+- Elite nodes preview **封薪 / 照影 / 索忆**. Shops/events keep **继续旅程** accessible; rest offers healing, upgrades, or tempering. Results/history offer build recaps and seed replay.
+- **本周燃痕挑战** uses a fixed seed that changes each Monday at 00:00 UTC. Choose any unlocked character at ordinary difficulty and retry the week. Attempts, wins, best progress, and the latest result stay on this device for the latest 12 weeks. A saved challenge keeps its original week through reload or a week rollover.
+- The first battle teaches six steps; settings can replay it. Keywords, intents, statuses, and relics open explanations. The first gesture unlocks sound; volume/mute persist.
 
 ## Build and verify
 
-```sh
-python3 build.py --report reports/v7-build.json
-node tests/engine.test.cjs
-node tests/assets.test.cjs
-node tests/v7-depth-integration.cjs
-node tests/v7-depth-cards.cjs
-node tests/v7-depth-world.cjs
-node tests/v7-depth-ai.cjs
-node tests/v7-depth-simulate.cjs 1200
-node tests/v7-perf-fx.cjs
-node tools/v7-perf-package-check.cjs
-```
+    python3 tools/v8-merge-run.py build
+    python3 tools/v8-merge-run.py syntax
+    python3 tools/v8-merge-run.py unit
+    python3 tools/v8-merge-run.py balance
+    python3 tools/v8-merge-run.py browser
+    python3 tools/v8-merge-run.py visual
+    python3 tools/v8-merge-run.py aux
+    python3 tools/v8-merge-audit.py
 
-Browser checks use local Playwright in `.tools/node_modules/playwright`:
+Browser checks use the local `.tools/node_modules/playwright` installation. Inherited v7 tests run through explicit v8 count/schema and current six-step tutorial adapters; their gameplay assertions remain intact. The engine has 39 self-checks. Real map and battle saves from v1, v2, v2.1, v3, v4, v5, v6, and v7 migrate to schema 3; storage keys remain compatible.
 
-```sh
-node tests/v7-acceptance.cjs index.html v7-folder
-node tests/v7-acceptance.cjs dist/ember-spire-single.html v7-single
-node tests/v7-depth-browser.cjs index.html folder
-node tests/v7-depth-browser.cjs dist/ember-spire-single.html single
-node tests/v7-depth-fullscreen.cjs index.html dist/ember-spire-single.html
-node tests/v7-depth-legacy.cjs index.html dist/ember-spire-single.html
-node tests/v7-perf-smoke.cjs
-node tests/v7-merge-hooks.cjs
-node tests/v7-perf.cjs --file=dist/ember-spire-single.html --out=reports/v7-performance.json
-```
+The original build.py losslessly compresses source with DEFLATE/base85 and shares Blob URLs. All **222 manifest resources** retain their original art bytes: 189 SVG + 33 WebP, including 28 unique portraits. Four new enemy IDs reuse declared portraits. All 126 card IDs map to visible artwork; the 12 v8 additions reuse existing archetype SVGs. No image is re-encoded by the build. Historical v1–v7 checkpoints, index.html, and build.py remain unchanged.
 
-The build losslessly compresses source text with DEFLATE/base85 and shares Blob URLs for assets. All **215 manifest resources** retain original bytes: 182 SVG + 33 WebP, including 28 portraits. Six new cards reuse declared existing art. No art is resized or re-encoded. Historical v1–v6 checkpoints remain byte-identical.
+The integrated single file is **5,695,883 bytes**, **237 bytes smaller (0.0042%) than v7’s 5,696,120 bytes**. It contains 201 unique assets and 21 compatibility aliases. This is the merged release size, rather than any lane’s independent package size.
 
-The merged single file is **5,696,120 bytes**, **9.62% smaller than v6**. Art lane alone was 7,389,972 bytes; perf lane alone was 5,160,584 bytes. The merged figure includes both new art and mechanics.
+The fixed-seed greedy simulation clears **416 / 1,200 runs (34.67%)**, with zero timeouts. Archetypes: ember 28.36%, poison 42.61%, guard 33.08%; characters: Shen Jin 29.00%, Su Heng 39.75%, Azhu 35.25%. The overall 25–45% acceptance band applies to this scripted policy; it does not estimate human win rates. Shared-VM browser measurements do not establish physical phone FPS.
 
-The fixed-seed greedy simulation clears **439 / 1,200 runs (36.58%)**, zero timeouts. Archetypes: ember 30.85%, poison 43.11%, guard 35.84%; characters: Shen Jin 28.75%, Su Heng 42.00%, Azhu 39.00%. These are simulator results. Shared-VM browser performance does not establish physical phone FPS. Evidence and limits are in [STATUS.md](STATUS.md) and `reports/v7-*.json`.
+Evidence, screenshot review, and limits are in [STATUS.md](STATUS.md), [the merge audit](reports/v8-merge-audit.json), and [the validation index](reports/v8-validation.json). No commit or push is part of this merge.
 
 ## Credits and licenses
 
@@ -71,4 +57,4 @@ No project-wide reuse license has been assigned. Rules, writing, original SVG ar
 | tsParticles | 4.6.0 | MIT | Local particle library with compositor fallback |
 | Tone.js | 15.1.22 | MIT | Legacy compatibility bundle; native Web Audio handles audio |
 
-Runtime files and notices are bundled locally; see [`vendor/LICENSES.md`](vendor/LICENSES.md). No runtime library was added for v7.
+Runtime files and notices are bundled locally; see [`vendor/LICENSES.md`](vendor/LICENSES.md). No runtime library was added for v8.

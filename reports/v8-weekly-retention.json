@@ -1,0 +1,18 @@
+{
+  "version": "8.0.0",
+  "pass": true,
+  "checks": [
+    {
+      "name": "UTC Monday changes exactly at the week boundary",
+      "pass": true
+    },
+    {
+      "name": "15 settled weeks retain the latest 12, with independent wins and idempotent settlement",
+      "pass": true
+    },
+    {
+      "name": "an unfinished old-week challenge restores and settles into its original week",
+      "pass": true
+    }
+  ]
+}

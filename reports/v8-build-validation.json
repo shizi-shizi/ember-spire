@@ -1,0 +1,30 @@
+{
+  "phase": "build",
+  "created": "2026-12-16T07:45:14.199024+00:00",
+  "results": [
+    {
+      "command": [
+        "python3",
+        "build.py",
+        "--report",
+        "reports/v8-build.json"
+      ],
+      "exitCode": 0,
+      "seconds": 3.023,
+      "log": "reports/v8-build-1.log",
+      "logSha256": "481a17401fc98bd4df67f5a5f5fda6b4541fbd9743022f90e0690ded3a59b73f"
+    },
+    {
+      "command": [
+        "node",
+        "tools/v8-merge-regression.cjs",
+        "tools/v7-perf-package-check.cjs"
+      ],
+      "exitCode": 0,
+      "seconds": 1.289,
+      "log": "reports/v8-build-2.log",
+      "logSha256": "2ff1f8c15fdf4c71c62017b9ee798f933cfd4dcbef8f5349e497f926703b2130"
+    }
+  ],
+  "pass": true
+}

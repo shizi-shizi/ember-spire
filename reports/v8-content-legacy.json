@@ -1,0 +1,218 @@
+{
+  "sources": [
+    {
+      "source": "v1",
+      "product": "1.0",
+      "seed": 770001,
+      "mapRows": 7,
+      "battleEnemy": "scribe",
+      "burned": "c6"
+    },
+    {
+      "source": "v2",
+      "product": "2.0.0",
+      "seed": 770002,
+      "mapRows": 12,
+      "battleEnemy": "candle",
+      "burned": "c3"
+    },
+    {
+      "source": "v2.1",
+      "product": "2.1.0",
+      "seed": 770003,
+      "mapRows": 12,
+      "battleEnemy": "moth",
+      "burned": "c2"
+    },
+    {
+      "source": "v3",
+      "product": "2.2.0",
+      "seed": 770004,
+      "mapRows": 12,
+      "battleEnemy": "wolf",
+      "burned": "c1"
+    },
+    {
+      "source": "v4",
+      "product": "4.0.0",
+      "seed": 770005,
+      "mapRows": 12,
+      "battleEnemy": "bandit",
+      "burned": "c1"
+    },
+    {
+      "source": "v5",
+      "product": "5.0.0",
+      "seed": 770006,
+      "mapRows": 12,
+      "battleEnemy": "scribe",
+      "burned": "c10"
+    },
+    {
+      "source": "v6",
+      "product": "6.0.0",
+      "seed": 770007,
+      "mapRows": 12,
+      "battleEnemy": "bandit",
+      "burned": "c9"
+    },
+    {
+      "source": "v7",
+      "product": "7.0.0",
+      "seed": 770008,
+      "mapRows": 12,
+      "battleEnemy": "sentry",
+      "burned": "c4"
+    }
+  ],
+  "targets": [
+    {
+      "source": "v1",
+      "phase": "map",
+      "schema": 3,
+      "valid": true,
+      "continued": true,
+      "seedPreserved": true,
+      "rngPreserved": true
+    },
+    {
+      "source": "v1",
+      "phase": "battle",
+      "schema": 3,
+      "valid": true,
+      "continued": true,
+      "seedPreserved": true,
+      "rngPreserved": true
+    },
+    {
+      "source": "v2",
+      "phase": "map",
+      "schema": 3,
+      "valid": true,
+      "continued": true,
+      "seedPreserved": true,
+      "rngPreserved": true
+    },
+    {
+      "source": "v2",
+      "phase": "battle",
+      "schema": 3,
+      "valid": true,
+      "continued": true,
+      "seedPreserved": true,
+      "rngPreserved": true
+    },
+    {
+      "source": "v2.1",
+      "phase": "map",
+      "schema": 3,
+      "valid": true,
+      "continued": true,
+      "seedPreserved": true,
+      "rngPreserved": true
+    },
+    {
+      "source": "v2.1",
+      "phase": "battle",
+      "schema": 3,
+      "valid": true,
+      "continued": true,
+      "seedPreserved": true,
+      "rngPreserved": true
+    },
+    {
+      "source": "v3",
+      "phase": "map",
+      "schema": 3,
+      "valid": true,
+      "continued": true,
+      "seedPreserved": true,
+      "rngPreserved": true
+    },
+    {
+      "source": "v3",
+      "phase": "battle",
+      "schema": 3,
+      "valid": true,
+      "continued": true,
+      "seedPreserved": true,
+      "rngPreserved": true
+    },
+    {
+      "source": "v4",
+      "phase": "map",
+      "schema": 3,
+      "valid": true,
+      "continued": true,
+      "seedPreserved": true,
+      "rngPreserved": true
+    },
+    {
+      "source": "v4",
+      "phase": "battle",
+      "schema": 3,
+      "valid": true,
+      "continued": true,
+      "seedPreserved": true,
+      "rngPreserved": true
+    },
+    {
+      "source": "v5",
+      "phase": "map",
+      "schema": 3,
+      "valid": true,
+      "continued": true,
+      "seedPreserved": true,
+      "rngPreserved": true
+    },
+    {
+      "source": "v5",
+      "phase": "battle",
+      "schema": 3,
+      "valid": true,
+      "continued": true,
+      "seedPreserved": true,
+      "rngPreserved": true
+    },
+    {
+      "source": "v6",
+      "phase": "map",
+      "schema": 3,
+      "valid": true,
+      "continued": true,
+      "seedPreserved": true,
+      "rngPreserved": true
+    },
+    {
+      "source": "v6",
+      "phase": "battle",
+      "schema": 3,
+      "valid": true,
+      "continued": true,
+      "seedPreserved": true,
+      "rngPreserved": true
+    },
+    {
+      "source": "v7",
+      "phase": "map",
+      "schema": 3,
+      "valid": true,
+      "continued": true,
+      "seedPreserved": true,
+      "rngPreserved": true
+    },
+    {
+      "source": "v7",
+      "phase": "battle",
+      "schema": 3,
+      "valid": true,
+      "continued": true,
+      "seedPreserved": true,
+      "rngPreserved": true
+    }
+  ],
+  "errors": [],
+  "external": [],
+  "failed": [],
+  "pass": true
+}

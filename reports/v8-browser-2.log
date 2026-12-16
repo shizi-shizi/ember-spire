@@ -1,0 +1,4 @@
+PASS v8-single viewport desktop
+PASS v8-single viewport 844x390
+PASS v8-single viewport 667x375
+PASS v8-single: full UI flow, 6-step tutorial, three viewports, elite/dual Boss/phase2, FX/SFX, portrait input lock, two-act victory, old/bad saves, native fallbacks; 73 screenshots; zero errors/external requests.

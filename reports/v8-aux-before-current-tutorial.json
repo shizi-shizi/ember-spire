@@ -1,0 +1,77 @@
+{
+  "phase": "aux",
+  "created": "2026-12-16T06:34:10.365988+00:00",
+  "results": [
+    {
+      "command": [
+        "node",
+        "tests/audio-measure.cjs",
+        "index.html",
+        "v8-folder"
+      ],
+      "exitCode": 0,
+      "seconds": 5.733,
+      "log": "reports/v8-aux-1.log",
+      "logSha256": "b2778da9af0d790c6cb843d260e7e209646a60428651a1fc7ffbdf647d118dd6"
+    },
+    {
+      "command": [
+        "node",
+        "tests/audio-measure.cjs",
+        "dist/ember-spire-single.html",
+        "v8-single"
+      ],
+      "exitCode": 0,
+      "seconds": 6.954,
+      "log": "reports/v8-aux-2.log",
+      "logSha256": "b2778da9af0d790c6cb843d260e7e209646a60428651a1fc7ffbdf647d118dd6"
+    },
+    {
+      "command": [
+        "node",
+        "tests/rapid-touch.cjs",
+        "index.html"
+      ],
+      "exitCode": 1,
+      "seconds": 6.274,
+      "log": "reports/v8-aux-3.log",
+      "logSha256": "9ebb35f6f389e26a2ce200ab773d13abe0c5629197f9ed573e825a82fcfba2cd"
+    },
+    {
+      "command": [
+        "node",
+        "tests/rapid-touch.cjs",
+        "dist/ember-spire-single.html"
+      ],
+      "exitCode": 1,
+      "seconds": 8.095,
+      "log": "reports/v8-aux-4.log",
+      "logSha256": "09f33fe1fbe3070fbf110b39fe912f390e0d104b2ebd249824c116422134a0a5"
+    },
+    {
+      "command": [
+        "node",
+        "tools/v8-merge-regression.cjs",
+        "tests/robustness.cjs",
+        "index.html"
+      ],
+      "exitCode": 1,
+      "seconds": 6.455,
+      "log": "reports/v8-aux-5.log",
+      "logSha256": "3569c34e4864d02f52ae46ab8ccc1fda82a3bf66cf1d817ce1e9253c281005c7"
+    },
+    {
+      "command": [
+        "node",
+        "tools/v8-merge-regression.cjs",
+        "tests/robustness.cjs",
+        "dist/ember-spire-single.html"
+      ],
+      "exitCode": 1,
+      "seconds": 6.846,
+      "log": "reports/v8-aux-6.log",
+      "logSha256": "3569c34e4864d02f52ae46ab8ccc1fda82a3bf66cf1d817ce1e9253c281005c7"
+    }
+  ],
+  "pass": false
+}

@@ -1,0 +1,39 @@
+{
+  "created": "2026-12-16T06:47:47.010Z",
+  "method": "Node vm fake document; deterministic governor windows plus exact v6 transient-function guards; no browser FPS/screenshot claim",
+  "pass": true,
+  "tests": [
+    {
+      "name": "sustained low FPS requires three complete windows per step",
+      "pass": true
+    },
+    {
+      "name": "recovery is six good windows per tier and does not jump tiers",
+      "pass": true
+    },
+    {
+      "name": "intermediate FPS breaks low/recovery streaks and invalid values are ignored",
+      "pass": true
+    },
+    {
+      "name": "visibility change discards partial windows and hidden samples",
+      "pass": true
+    },
+    {
+      "name": "quality state is read-only and uses no save/settings storage",
+      "pass": true
+    },
+    {
+      "name": "ambient particle count never exceeds the tier cap while stepping down",
+      "pass": true
+    },
+    {
+      "name": "reduced motion schedules no ambient/quality RAF and refuses adaptation",
+      "pass": true
+    },
+    {
+      "name": "v6 transient shapes, keyframes, timing and particle counts remain byte-identical",
+      "pass": true
+    }
+  ]
+}
