@@ -26,4 +26,4 @@
 ## FX 帧预算与发布
 
 - FX 帧预算已通过可归因空闲窗口的单 Chromium 串行复测：844×390 与 667×375 的 idle/fx/chain/render rAF p95 分别为16.8/16.8/16.8/16.8 ms与16.7/16.7/16.7/16.7 ms，全部≤17 ms；无页面错误、外部请求或失败请求。复测前后 load、CPU pressure 与进程竞争证据见[FX性能报告](reports/v12-integration-fx-performance.json)。844×390 的 wall-clock p95 诊断值为16.9、18.8、21.6、17.1 ms，保留用于解释调度抖动。
-- Pages HTTP 状态、release commit 和 push 将在性能验收后记录。
+- Release commit `49625c1`（`Release EMBER SPIRE 12.0.0`）已推送到 `origin/main`。GitHub Pages `https://shizi-shizi.github.io/ember-spire/` 于 2026-12-17T17:59:05Z 返回 HTTP 200。
