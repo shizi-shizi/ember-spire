@@ -1,0 +1,281 @@
+{
+  "test": "v11-art integrated combat",
+  "browser": "160.0.8195.19",
+  "created": "2026-12-17T01:02:06.960Z",
+  "measurementScope": "Headless Chromium in this host environment; not physical mobile-device measurement. Serial after screenshot work has finished.",
+  "method": "Foreground Chromium, file://, touch, DPR 1, live audio. Each idle rAF sample runs 2.5 s. FX and full-render samples run 5.2 s with 550 ms event spacing. Uses the shipped stylesheet and scene composites without overrides.",
+  "ablations": {
+    "optimized": ""
+  },
+  "results": [
+    {
+      "width": 844,
+      "height": 390,
+      "ablation": "optimized",
+      "mode": "idle",
+      "actions": [],
+      "peak": 0,
+      "music": "battle",
+      "unmuted": true,
+      "rafMs": {
+        "n": 56,
+        "mean": 45.83,
+        "p50": 33.3,
+        "p95": 83.4,
+        "p99": 100,
+        "max": 100
+      },
+      "wallMs": {
+        "n": 56,
+        "mean": 44.809,
+        "p50": 22,
+        "p95": 91,
+        "p99": 101.2,
+        "max": 101.2
+      },
+      "handlerMs": null
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "ablation": "optimized",
+      "mode": "fx",
+      "actions": [
+        100.1,
+        1216.7,
+        1616.7,
+        1800,
+        2316.7,
+        2916.7,
+        3416.6,
+        4016.6,
+        4599.9
+      ],
+      "peak": 36,
+      "music": "battle",
+      "unmuted": true,
+      "rafMs": {
+        "n": 41,
+        "mean": 127.232,
+        "p50": 99.9,
+        "p95": 233.3,
+        "p99": 1116.6,
+        "max": 1116.6
+      },
+      "wallMs": {
+        "n": 41,
+        "mean": 127.398,
+        "p50": 98.7,
+        "p95": 262,
+        "p99": 1189.8,
+        "max": 1189.8
+      },
+      "handlerMs": {
+        "n": 9,
+        "mean": 161.067,
+        "p50": 86.2,
+        "p95": 926.9,
+        "p99": 926.9,
+        "max": 926.9
+      }
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "ablation": "optimized",
+      "mode": "render",
+      "actions": [
+        100,
+        866.6,
+        1200,
+        1783.2,
+        2366.6,
+        3216.6,
+        3666.5,
+        4266.5,
+        4883.2
+      ],
+      "peak": 32,
+      "music": "battle",
+      "unmuted": true,
+      "rafMs": {
+        "n": 18,
+        "mean": 299.061,
+        "p50": 283.3,
+        "p95": 583.4,
+        "p99": 583.4,
+        "max": 583.4
+      },
+      "wallMs": {
+        "n": 18,
+        "mean": 299.044,
+        "p50": 294.1,
+        "p95": 596.3,
+        "p99": 596.3,
+        "max": 596.3
+      },
+      "handlerMs": {
+        "n": 9,
+        "mean": 170.6,
+        "p50": 111.9,
+        "p95": 313.8,
+        "p99": 313.8,
+        "max": 313.8
+      }
+    },
+    {
+      "width": 667,
+      "height": 375,
+      "ablation": "optimized",
+      "mode": "idle",
+      "actions": [],
+      "peak": 0,
+      "music": "battle",
+      "unmuted": true,
+      "rafMs": {
+        "n": 65,
+        "mean": 39.486,
+        "p50": 16.7,
+        "p95": 83.3,
+        "p99": 100,
+        "max": 100
+      },
+      "wallMs": {
+        "n": 65,
+        "mean": 39.634,
+        "p50": 18.1,
+        "p95": 85.8,
+        "p99": 99.9,
+        "max": 99.9
+      },
+      "handlerMs": null
+    },
+    {
+      "width": 667,
+      "height": 375,
+      "ablation": "optimized",
+      "mode": "fx",
+      "actions": [
+        200,
+        716.6,
+        1216.7,
+        1799.9,
+        2316.6,
+        2900,
+        3416.6,
+        4016.5,
+        4516.5
+      ],
+      "peak": 33,
+      "music": "battle",
+      "unmuted": true,
+      "rafMs": {
+        "n": 91,
+        "mean": 58.241,
+        "p50": 66.7,
+        "p95": 100.1,
+        "p99": 166.7,
+        "max": 166.7
+      },
+      "wallMs": {
+        "n": 91,
+        "mean": 58.373,
+        "p50": 78.8,
+        "p95": 101.9,
+        "p99": 177.5,
+        "max": 177.5
+      },
+      "handlerMs": {
+        "n": 9,
+        "mean": 8.656,
+        "p50": 8.1,
+        "p95": 14.5,
+        "p99": 14.5,
+        "max": 14.5
+      }
+    },
+    {
+      "width": 667,
+      "height": 375,
+      "ablation": "optimized",
+      "mode": "render",
+      "actions": [
+        100,
+        666.6,
+        1266.7,
+        1766.7,
+        2366.6,
+        2899.9,
+        3483.3,
+        3966.6,
+        4583.2
+      ],
+      "peak": 27,
+      "music": "battle",
+      "unmuted": true,
+      "rafMs": {
+        "n": 64,
+        "mean": 82.55,
+        "p50": 83.3,
+        "p95": 200,
+        "p99": 316.6,
+        "max": 316.6
+      },
+      "wallMs": {
+        "n": 64,
+        "mean": 82.453,
+        "p50": 80.1,
+        "p95": 204,
+        "p99": 306.6,
+        "max": 306.6
+      },
+      "handlerMs": {
+        "n": 9,
+        "mean": 63,
+        "p50": 88.2,
+        "p95": 99.1,
+        "p99": 99.1,
+        "max": 99.1
+      }
+    }
+  ],
+  "errors": [],
+  "external": [],
+  "failed": [],
+  "frameBudget": {
+    "targetP95Ms": 17,
+    "optimized": {
+      "cases": 6,
+      "allWithinP95": false,
+      "p95ByViewport": {
+        "667": {
+          "idle": 83.3,
+          "fx": 100.1,
+          "render": 200
+        },
+        "844": {
+          "idle": 83.4,
+          "fx": 233.3,
+          "render": 583.4
+        }
+      }
+    }
+  },
+  "pass": false,
+  "sha256": {
+    "index.html": "1307b069cd2069a5f7edb194819a63e749b788fcb8e7109f680cb42596664541",
+    "js/audio.js": "0f429682995f625dab1b3ce95e7e7015b7c0b0cac6b3b6fd600666b6064cccd7",
+    "js/fx.js": "a38ee9f2b9172581657f70ba97b33c8d64a7237c2f0d47a22c638cf5974280ee",
+    "css/style.css": "584f898373a27292af630e741b0c52c2739e46e437b7484f937784f12edccc86",
+    "js/ui.js": "3992cecc1e8e52f51cb545aefe7cec904deee83b5098069d76e9f204c6500768",
+    "assets/scenes/combat-composite-act1.webp": "0afc3ce5bf8c20b2f57996489bca585b2261a83623506a050e8da46a2c989a44",
+    "assets/scenes/combat-composite-act2.webp": "a9a5bf7f25aaf80571a6914f56eb0a8aa1862f4efb3f403e93f634e1d5482c6d",
+    "tools/v11-art-verify-perf.cjs": "fd4f7909cf746eed661ef0e7b23b6f7bea66e7c83cb7299fe06e3680b8e39161"
+  },
+  "target": "index.html",
+  "interpretation": "The ≤17ms target was not met. Blank-page control also exceeded 17ms (p95 66.7ms), and byte-identical v10 baseline exceeded it in all six cases. This environment cannot establish compliance or a reliable regression ratio; no claim of physical-device performance.",
+  "comparisonReports": [
+    "reports/v11-art-verify-perf-control.json",
+    "reports/v11-art-verify-performance-baseline.json"
+  ]
+}

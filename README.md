@@ -2,9 +2,9 @@
 
 An original offline Chinese deckbuilding roguelike about a tower powered by burned memories. Choose a route through two acts, build around three card traditions, and decide which memories to keep, burn, or recover.
 
-**v10 · 10.0.0** adds ember-conversion cards that turn stored ember into immediate attack or block, plus the Kiln Ledger event and Kiln Marshal elite. Ember Sieve returns ember after the first conversion each turn. Adaptive audio now covers seven scenes with tiered hit sounds, and reduced dynamics can be enabled in settings.
+**v11 · 11.0.0** adds three ember-loop cards, the Retort Seal relic, the Uncooled Kiln Mark event, and the Cinder Winder enemy. The game now has 131 cards, 54 relics, 33 events, and 31 enemies. New synthesized cues mark block cracks, ember conversion, combo hits, and boss phase shifts.
 
-[Play in your browser](https://shizi-shizi.github.io/ember-spire/) · [Open the v10 single file](https://shizi-shizi.github.io/ember-spire/versions/v10.html)
+[Play in your browser](https://shizi-shizi.github.io/ember-spire/) · [Open the v11 single file](https://shizi-shizi.github.io/ember-spire/versions/v11.html)
 
 ![Combat in the first act, with enemy intents and five playable cards](docs/screenshots/v9-battle-844x390.webp)
 
@@ -12,9 +12,9 @@ An original offline Chinese deckbuilding roguelike about a tower powered by burn
 
 ## Play
 
-For offline play, open `index.html` with the project folders beside it, or save and open just [versions/v10.html](versions/v10.html). The latter is byte-identical to `dist/ember-spire-single.html`. Saves and preferences stay in your browser. For an existing save, use the same browser profile and site or local file location. Browser storage for `file://` URLs varies by browser.
+For offline play, open `index.html` with the project folders beside it, or save and open just [versions/v11.html](versions/v11.html). The latter is byte-identical to `dist/ember-spire-single.html`. Saves and preferences stay in your browser. For an existing save, use the same browser profile and site or local file location. Browser storage for `file://` URLs varies by browser.
 
-Each act has 12 floors. The game includes **128 cards, three characters, 30 enemies, 53 relics, and 32 events**. Ascension I–V unlocks progressively. The latest 20 runs retain seeds and build recaps.
+Each act has 12 floors. The game includes **131 cards, three characters, 31 enemies, 54 relics, and 33 events**. Ascension I–V unlocks progressively. The latest 20 runs retain seeds and build recaps.
 
 ## Controls and weekly play
 
@@ -34,20 +34,19 @@ Run from the project root with Python 3 and Node.js. The build uses lossless DEF
 
     node tests/engine.test.cjs
     node tests/assets.test.cjs
-    python3 build.py --report reports/v10-integration-build.json
-    cmp dist/ember-spire-single.html versions/v10.html
+    python3 build.py --output dist/ember-spire-single.html
+    python3 build.py --output versions/v11.html
+    cmp dist/ember-spire-single.html versions/v11.html
 
 The browser checks use Playwright with Chromium installed under the local test environment. Set it up once with `npm install --prefix .tools playwright` and `.tools/node_modules/.bin/playwright install chromium`.
 
-    node tools/v10-depth-engine.cjs
-    node tools/v10-depth-offline.cjs
-    node tools/v10-fx-offline.cjs
-    node tools/v10-audio-offline.cjs
-    node tools/v10-integration-check.cjs
+    node tools/v11-depth-engine.cjs
+    node tools/v11-depth-simulate.cjs 1200
+    node tools/v11-depth-offline.cjs
 
-The integration report records 83 JavaScript/tool syntax files, 29 test files, 68/68 engine checks, 229 manifest assets, and 44 folder and single-file legacy-save cases. The release is **4,719,022 bytes** with 208 unique resources and 21 aliases. Folder and single-file offline checks recorded zero errors, failed cases, and external requests.
+The release verification covers 122 JavaScript/CJS syntax files, 16 Python files, 70 engine checks, 11 card checks, 28 depth checks, 229 manifest assets, and 50 folder and single-file legacy-save cases. The single file is **4,713,697 bytes** with 208 unique resources and 21 aliases. Folder and single-file offline checks recorded zero errors, failed requests, and external HTTP requests.
 
-The [fixed-seed simulation](reports/v10-depth-balance.json) cleared **373 of 1,200 runs (31.08%)** with zero timeouts. The 25–45% target applies to the scripted policy. [Frame measurements](reports/v10-fx-performance.json) in headless Chromium recorded 16.7–16.8 ms p95 at 667×375 and 844×390 for idle, effects, and full redraw. Audio measurement covered 48 kHz stereo, seven scenes, 18 sound effects, four hit tiers, and 42 transitions. Nobody listened to the audio. See [STATUS.md](STATUS.md) for the test conditions and evidence.
+The [fixed-seed simulation](reports/v11-depth-balance.json) cleared **339 of 1,200 runs (28.25%)** with zero timeouts. The 25–45% target applies to the scripted policy. [FX frame measurements](reports/v11-fx-performance.json) in headless Chromium recorded 16.7–16.8 ms p95 at 667×375 and 844×390 during idle, FX, combo, and full-render samples. Audio measurement covered 48 kHz stereo, seven scenes, 22 sound effects, four hit tiers, and 42 transitions. Nobody listened to the audio. The frame figures are from the test host, not a physical phone. See [STATUS.md](STATUS.md) for evidence.
 
 ## Credits and licenses
 
@@ -59,4 +58,4 @@ No project-wide reuse license has been assigned. Rules, writing, original SVG ar
 | tsParticles | 4.6.0 | MIT | Local particle library with compositor fallback |
 | Tone.js | 15.1.22 | MIT | Legacy library for compatibility with native Web Audio playback |
 
-Runtime files and notices are bundled locally. See [`vendor/LICENSES.md`](vendor/LICENSES.md). No runtime library was added for v10.
+Runtime files and notices are bundled locally. See [`vendor/LICENSES.md`](vendor/LICENSES.md). No runtime library was added for v11.

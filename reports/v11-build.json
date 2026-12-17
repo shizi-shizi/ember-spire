@@ -1,0 +1,17 @@
+{
+  "format": "lossless-deflate-base85",
+  "output": "versions/v11.html",
+  "bytes": 4713697,
+  "sha256": "f6a560fafa589f7fcfbe8788713a0854a296075e9d83870c1a883492c23afe74",
+  "uniqueAssets": 208,
+  "aliases": 21,
+  "assetBytes": 3410862,
+  "sourceJsBytes": 985059,
+  "sourceCssBytes": 199666,
+  "imageTransform": "none; embedded asset bytes match originals exactly",
+  "portraitWidth": null,
+  "encodedAssetBytes": 4263940,
+  "sourceJsPackedBytes": 346734,
+  "sourceCssPackedBytes": 65108,
+  "runtimeBytes": 6898
+}

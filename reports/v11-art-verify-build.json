@@ -1,0 +1,17 @@
+{
+  "format": "lossless-deflate-base85",
+  "output": "dist/ember-spire-single.html",
+  "bytes": 4707102,
+  "sha256": "cdb86fbbce4308552bb9f2bfbb9f326ad67af961a79d466e4e30e339686a70fe",
+  "uniqueAssets": 208,
+  "aliases": 21,
+  "assetBytes": 3410862,
+  "sourceJsBytes": 964814,
+  "sourceCssBytes": 199666,
+  "imageTransform": "none; embedded asset bytes match originals exactly",
+  "portraitWidth": null,
+  "encodedAssetBytes": 4263940,
+  "sourceJsPackedBytes": 340139,
+  "sourceCssPackedBytes": 65108,
+  "runtimeBytes": 6898
+}

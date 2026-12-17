@@ -1,0 +1,209 @@
+{
+  "baselineProtectedFiles": {
+    "index.html": {
+      "bytes": 1428,
+      "sha256": "1307b069cd2069a5f7edb194819a63e749b788fcb8e7109f680cb42596664541"
+    },
+    "build.py": {
+      "bytes": 8905,
+      "sha256": "5d7a7fd69398251e00a13b63736959b76d11cc258ff98b87f55998690f0377a7"
+    },
+    "js/ai.js": {
+      "bytes": 10068,
+      "sha256": "abb8933171e93fda2a8327227594d8889a272dbb2e1fbaacfa0f748607813a61"
+    },
+    "js/audio.js": {
+      "bytes": 25593,
+      "sha256": "0f429682995f625dab1b3ce95e7e7015b7c0b0cac6b3b6fd600666b6064cccd7"
+    },
+    "js/autotest.js": {
+      "bytes": 7694,
+      "sha256": "bdcb86f01b847ef6449d9c9d8e21ca87f3d090316abcb1eb5caf82284c8a6ad2"
+    },
+    "js/cards.js": {
+      "bytes": 22510,
+      "sha256": "4d24645bb4e566a590a578d7f3b2b8f6d7dfd38414d29547a181b4c2a8a181e7"
+    },
+    "js/combat.js": {
+      "bytes": 14936,
+      "sha256": "78282a71fa83faf6a886720ff29545c3e9f6bd9aacefbcc9537093b42c0f7488"
+    },
+    "js/core.js": {
+      "bytes": 3105,
+      "sha256": "5ee592c0475f07c29b35a8363f9eb859da672db2ed351f25d28705b3b114fb57"
+    },
+    "js/enemies.js": {
+      "bytes": 4399,
+      "sha256": "fcb5e2e22fec13ca93cc557fb9e0f7893867bb9b619f1b476386f0737ae692ff"
+    },
+    "js/events.js": {
+      "bytes": 3106,
+      "sha256": "3c0d9e1d6e88c261c4d70522926578fe331ebff2e3d36dc05195f5e18f88403d"
+    },
+    "js/fx.js": {
+      "bytes": 85938,
+      "sha256": "a38ee9f2b9172581657f70ba97b33c8d64a7237c2f0d47a22c638cf5974280ee"
+    },
+    "js/map.js": {
+      "bytes": 10441,
+      "sha256": "31773ba88a197256a946c702ef81c5ca7ade69b27849f52cb32ff672927ef589"
+    },
+    "js/relics.js": {
+      "bytes": 8103,
+      "sha256": "08fa379af872203ecc57bcab093bbbc42d7a774b9bb05b0b0b40309ba38eaa95"
+    },
+    "js/storage.js": {
+      "bytes": 12311,
+      "sha256": "6756cfeca1acb2f57f677443c7832b2a2b0762fe50f74e2bb4f84cbdabce530b"
+    },
+    "js/ui.js": {
+      "bytes": 79924,
+      "sha256": "3992cecc1e8e52f51cb545aefe7cec904deee83b5098069d76e9f204c6500768"
+    },
+    "js/data/cards.js": {
+      "bytes": 19738,
+      "sha256": "b1356fad6699842fe0ce2ccb9681417ff43c44f2e409602e7ae7cd8503b400cb"
+    },
+    "js/data/characters.js": {
+      "bytes": 2040,
+      "sha256": "71481cc644aab3ebf75f0f46acea93f8f4136e0aedf61625b5a1d69a6e062dc3"
+    },
+    "js/data/enemies.js": {
+      "bytes": 8615,
+      "sha256": "51161adc228e04358a6308e92bc7f39ee5a40912b48faeab91bc20f6c4d23210"
+    },
+    "js/data/events.js": {
+      "bytes": 15587,
+      "sha256": "fefefbf90785a7530a8e029f989bc4c04a1a73b90aae630b3bf7ac1dd1e59873"
+    },
+    "js/data/relics.js": {
+      "bytes": 11143,
+      "sha256": "50b7800ba611df1be2e03fa9315b12324f3a1a08ec60139ae110312cadab26f8"
+    },
+    "tests/assets.test.cjs": {
+      "bytes": 2064,
+      "sha256": "5cfeb744710f80f57ead36d722673e3bfd1b96aaef892b2e34942ceb14cae421"
+    },
+    "tests/audio-measure.cjs": {
+      "bytes": 5419,
+      "sha256": "656b7041e48e70dc6ec9a10d2e381ee7119b3961ca6546f7ea6a9157c27e9822"
+    },
+    "tests/browser.cjs": {
+      "bytes": 10638,
+      "sha256": "4673c87df6bdc8e9b42c16e6f5f34b9e3be8ae620caefdcb42268f4f06e79b27"
+    },
+    "tests/engine.test.cjs": {
+      "bytes": 137,
+      "sha256": "5cba9af5123a04f65ca103e882d1a48c593d211186805495865a0701214c2cfb"
+    },
+    "tests/harness.cjs": {
+      "bytes": 2236,
+      "sha256": "e85469b4f49becae302b4ec35a43449f33bbc99a19d873eedbbdbbebd71c513a"
+    },
+    "tests/rapid-touch.cjs": {
+      "bytes": 5336,
+      "sha256": "36c89c794025de1a13d8c83d626618c77e4d16b7ed750eabbaa411310488b13e"
+    },
+    "tests/robustness.cjs": {
+      "bytes": 5593,
+      "sha256": "45fda7c80b7896496f3a88329a23296a5f29c8cf325cff92d4b78d03fa77c543"
+    },
+    "tests/round3-screenshots.cjs": {
+      "bytes": 4768,
+      "sha256": "6df7f301a49f477d51a507ad40bbe9d6c1dc7f07944ba495c1e7d90b4af49bef"
+    },
+    "tests/simulate-v5.cjs": {
+      "bytes": 2903,
+      "sha256": "d6df7a2224d68dee873cccc1edf69140a8a7b8540e49b139fbf0d315ec14110d"
+    },
+    "tests/simulate.cjs": {
+      "bytes": 2913,
+      "sha256": "7ef94ae93608af999eff211c47fedfeb1366d09da73c46ee144a5064b3218906"
+    },
+    "tests/v4-acceptance.cjs": {
+      "bytes": 20144,
+      "sha256": "432861282f176b55ee23d9004851d638b6aee34685c34f23a49b9d0791c49fe4"
+    },
+    "tests/v5-acceptance.cjs": {
+      "bytes": 25259,
+      "sha256": "d3ff3052249ec71715bdf3bcf4a0a089d5feef5a802b2e99d5e7cec21b0f8660"
+    },
+    "tests/v5-integration.cjs": {
+      "bytes": 7174,
+      "sha256": "cb97fbd5d1596a63e251c2134a17c6b392da5beebf064bd56ba22ed0fdac3ac2"
+    },
+    "tests/v5-performance.cjs": {
+      "bytes": 3446,
+      "sha256": "d1bf2c9a466302c444e113a7dab915c070853d59987fe250829b1ff65c7ef817"
+    },
+    "tests/v6-acceptance.cjs": {
+      "bytes": 25603,
+      "sha256": "bf98a2e03930d225c175e49aed8eeee715691c104bd422dac5fcbb7742e22e54"
+    },
+    "tests/v6-performance.cjs": {
+      "bytes": 3446,
+      "sha256": "c9bf20e96613fc23e4ef58a3ba95c3766af09c49b644e6a21530cf7f3115c166"
+    },
+    "tests/v7-acceptance.cjs": {
+      "bytes": 2256,
+      "sha256": "c058e816e802e4bfdb34b8425737a60c04e539c1ec22524706aba6e47e29a1a4"
+    },
+    "tests/v7-depth-ai.cjs": {
+      "bytes": 2999,
+      "sha256": "371aaf85d25b47cb018fdb3357fcab538402ef6ae7f22e8441554b54b6e284a0"
+    },
+    "tests/v7-depth-browser.cjs": {
+      "bytes": 9558,
+      "sha256": "391a5bcd6422f390974479759735e39729dfdc30e4398ea3c9c1a42d97ca408a"
+    },
+    "tests/v7-depth-cards.cjs": {
+      "bytes": 6452,
+      "sha256": "e66bfcf0ec996b46dc49428732ff750f9f5f1b6e3a0828a97756644483ead1f2"
+    },
+    "tests/v7-depth-fullscreen.cjs": {
+      "bytes": 10987,
+      "sha256": "2d8411d5718002aa7f93008aec57b75a5a6da9ce8f12faa27a339e007bdb86b6"
+    },
+    "tests/v7-depth-integration.cjs": {
+      "bytes": 6778,
+      "sha256": "5060a4b70896476ed4a667811d9189e75ee9c4545bbf7a9c4d05799396ec1cf7"
+    },
+    "tests/v7-depth-legacy.cjs": {
+      "bytes": 7495,
+      "sha256": "890bb1dcb66f29280828098c2e7d276f3fe4024347e40941154f4e33830f033e"
+    },
+    "tests/v7-depth-simulate.cjs": {
+      "bytes": 4568,
+      "sha256": "06cb278001c84c4bacd174459ce354c850b56cf65262f669bb09473b3d1938a1"
+    },
+    "tests/v7-depth-world.cjs": {
+      "bytes": 4602,
+      "sha256": "bbc47120eb1af6b16a47149394f7be46394cfd56e5ffd49c287f7b652a77dd83"
+    },
+    "tests/v7-merge-hooks.cjs": {
+      "bytes": 7944,
+      "sha256": "3ead4bf47b8c53f89f0da5d049e4f06d5c75af91fae47f1de189f8522573a17a"
+    },
+    "tests/v7-perf-fx.cjs": {
+      "bytes": 7236,
+      "sha256": "b976e243249601d5fc90a13845033f7a59dcfe8242061815399f3bfdeb87184a"
+    },
+    "tests/v7-perf-smoke.cjs": {
+      "bytes": 5826,
+      "sha256": "79b50c4bea5b43e49c9e5bf90226608ca777e875f8d9929c84f08f42d236a9db"
+    },
+    "tests/v7-perf.cjs": {
+      "bytes": 12047,
+      "sha256": "3c13bdf2498deeb0af97aea4f42dea67f36894881bc7cb638ae1d25df5710fa1"
+    }
+  },
+  "scope": "Only this v11-art lane; gameplay, fx/audio, schema, index, builder, tests and version checkpoints unchanged",
+  "verifiedAt": "2026-12-17T01:19:31.840073+00:00",
+  "finalProtectedFilesUnchanged": true,
+  "productChanges": [
+    "css/style.css",
+    "assets/scenes/combat-composite-act2.webp",
+    "assets/manifest.json",
+    "assets/ART-V11.md"
+  ]
+}

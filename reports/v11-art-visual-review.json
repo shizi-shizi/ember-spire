@@ -1,0 +1,841 @@
+{
+  "created": "2026-12-17T01:19:31.840073+00:00",
+  "reviewer": "root visual inspection",
+  "pass": true,
+  "scope": "Visual review only; overall performance gate remains false",
+  "method": "Root inspected every scene via before/after contact sheets, with additional native-resolution checks for compact combat, act2/Boss and portrait rotation. No claim of physical-device testing.",
+  "pairs": [
+    {
+      "scene": "menu",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "before": "shots/v11-art/before/menu-667.png",
+      "after": "shots/v11-art/after/menu-667.png",
+      "beforeSha256": "6fc193a763bda173d50704afa22167ab4884ec5d69ca7e6bdd32d022e49f6f0d",
+      "afterSha256": "c1e5ce95c3df84827c9f19438f9302aaa7a4d647b8d9cc3f220bac2b1280e67c",
+      "review": "reviewed on contact sheet; key frames additionally inspected at native resolution"
+    },
+    {
+      "scene": "combat",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "before": "shots/v11-art/before/combat-667.png",
+      "after": "shots/v11-art/after/combat-667.png",
+      "beforeSha256": "af3b6e2f916de918a6f9d67a92b88d744fd395a172066765729724d0bbc8c634",
+      "afterSha256": "1cb8417ab85f4175a75105d4dc1be0ead77a098d05e24b024b751152af321922",
+      "review": "reviewed on contact sheet; key frames additionally inspected at native resolution"
+    },
+    {
+      "scene": "hand",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "before": "shots/v11-art/before/hand-667.png",
+      "after": "shots/v11-art/after/hand-667.png",
+      "beforeSha256": "b5f83eaf4f885938c8a8fb7d2105d4c1c5576e6e35863cf8e77027fe25b74e8a",
+      "afterSha256": "62b76e6f8565501053b48f5d9a1322cc9b38239807f49bb83373d3f145a4c28d",
+      "review": "reviewed on contact sheet; key frames additionally inspected at native resolution"
+    },
+    {
+      "scene": "hand2",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "before": "shots/v11-art/before/hand2-667.png",
+      "after": "shots/v11-art/after/hand2-667.png",
+      "beforeSha256": "dbbf20be226bfad13fe58b39c2807c8f9de172b51a374fcec3f305e159315c7e",
+      "afterSha256": "875483426fe1b9bf836a29a55cc0e9ecfe23cb31affee3a6fef141fbdace7cfd",
+      "review": "reviewed on contact sheet; key frames additionally inspected at native resolution"
+    },
+    {
+      "scene": "elite-entry",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "before": "shots/v11-art/before/elite-entry-667.png",
+      "after": "shots/v11-art/after/elite-entry-667.png",
+      "beforeSha256": "752ef6b8925fce47354f61a4d77fe3ae6379b029e680f8b56787502cc21cb709",
+      "afterSha256": "78026002ddc8dea1ffd95b19a56bafcaf2b2a69bd8c9aabb63432f26ac7d823e",
+      "review": "reviewed on contact sheet; key frames additionally inspected at native resolution"
+    },
+    {
+      "scene": "elite",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "before": "shots/v11-art/before/elite-667.png",
+      "after": "shots/v11-art/after/elite-667.png",
+      "beforeSha256": "e7574cf537cf02f1a955c66e8dfef4095a87e876715ec35acccfdfd98d7b2618",
+      "afterSha256": "ddec278b2b236c962fd386b3c1a17f767ddce6ffdbe17e3a0f03a82bc1a9b7ea",
+      "review": "reviewed on contact sheet; key frames additionally inspected at native resolution"
+    },
+    {
+      "scene": "boss-entry",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "before": "shots/v11-art/before/boss-entry-667.png",
+      "after": "shots/v11-art/after/boss-entry-667.png",
+      "beforeSha256": "d223e4cbc673caab3087139050818680687afa497e50ac74d245aef2fa70f757",
+      "afterSha256": "cc9e534ec8a72ae2fdbd004c68b3396ed28764dde4456737e73dcd8ba3aa70dc",
+      "review": "reviewed on contact sheet; key frames additionally inspected at native resolution"
+    },
+    {
+      "scene": "boss",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "before": "shots/v11-art/before/boss-667.png",
+      "after": "shots/v11-art/after/boss-667.png",
+      "beforeSha256": "b292ed2f4434fc90f67c74d781fbbada4e8c65ef2335d1672b76ed944efaf4a9",
+      "afterSha256": "4a506dd4cacea493c8f29e2efeed0902e280899d9363e7d9d4af3f25bd98935b",
+      "review": "reviewed on contact sheet; key frames additionally inspected at native resolution"
+    },
+    {
+      "scene": "boss2-entry",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "before": "shots/v11-art/before/boss2-entry-667.png",
+      "after": "shots/v11-art/after/boss2-entry-667.png",
+      "beforeSha256": "d79114ee7de00f8674473639b769f83a6c4bf493ea7d80724a00f2ace2309401",
+      "afterSha256": "ebfe4cada719cc5cf7ba6d04c192f50aebf33ddf56a0d3f3fc7debd86753d1be",
+      "review": "reviewed on contact sheet; key frames additionally inspected at native resolution"
+    },
+    {
+      "scene": "boss2",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "before": "shots/v11-art/before/boss2-667.png",
+      "after": "shots/v11-art/after/boss2-667.png",
+      "beforeSha256": "66245cccc077f6d107cdfbfb7e0ffbb13cb173f5f156729d3b7225106851e659",
+      "afterSha256": "cab7d723a91936e7f78b1e34d2e80a995c5dc18a292051f40111c62c84453ad8",
+      "review": "reviewed on contact sheet; key frames additionally inspected at native resolution"
+    },
+    {
+      "scene": "reward",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "before": "shots/v11-art/before/reward-667.png",
+      "after": "shots/v11-art/after/reward-667.png",
+      "beforeSha256": "6771a8c48092fa1eab69f1539fd237fc43cac66498216856ff989f591f7af6ba",
+      "afterSha256": "16b2cad1bccb8120847c43634e034eb8cbda941d59290cadded7bd6373ebec70",
+      "review": "reviewed on contact sheet; key frames additionally inspected at native resolution"
+    },
+    {
+      "scene": "shop",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "before": "shots/v11-art/before/shop-667.png",
+      "after": "shots/v11-art/after/shop-667.png",
+      "beforeSha256": "35ddfae75a2bb0131579bd2b8cef05d0dc784d7b1ec13dfe8de83e3fc926a018",
+      "afterSha256": "25c150ed05844a72adfa063f3627e53d163a0fa6fa0cbe44537af83aa9d7e788",
+      "review": "reviewed on contact sheet; key frames additionally inspected at native resolution"
+    },
+    {
+      "scene": "event",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "before": "shots/v11-art/before/event-667.png",
+      "after": "shots/v11-art/after/event-667.png",
+      "beforeSha256": "df5b0acd51bf3587a9d642fba7cf476357b1b596f153fc7be560602e3ab3eb1c",
+      "afterSha256": "5204a1e2f95b56c5e6040073656d59b7fd5620f463c1733cd3ab1af1de926000",
+      "review": "reviewed on contact sheet; key frames additionally inspected at native resolution"
+    },
+    {
+      "scene": "map",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "before": "shots/v11-art/before/map-667.png",
+      "after": "shots/v11-art/after/map-667.png",
+      "beforeSha256": "7700b9ef5c23a21675ef2a80c83052e05305a054c5362e0cd2ec737cce8afff6",
+      "afterSha256": "f65f368c007b7004205770bd222bacf87981a14e95ee2b4f10c575798063c3b1",
+      "review": "reviewed on contact sheet; key frames additionally inspected at native resolution"
+    },
+    {
+      "scene": "map2",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "before": "shots/v11-art/before/map2-667.png",
+      "after": "shots/v11-art/after/map2-667.png",
+      "beforeSha256": "b8227161b22358f0d5cb31d8f73cbdae9665ef531f93a0ffc336b9ae647646af",
+      "afterSha256": "7b18924bce82ccfcb1b2c1c13f4bd534ad7846bc3a7c671ad5562e3464b47872",
+      "review": "reviewed on contact sheet; key frames additionally inspected at native resolution"
+    },
+    {
+      "scene": "event2",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "before": "shots/v11-art/before/event2-667.png",
+      "after": "shots/v11-art/after/event2-667.png",
+      "beforeSha256": "99b3ebefe937cd6949ec16670cf1203decdf4e8db703e7166247c3c4be0c8510",
+      "afterSha256": "93128d9fb7e2be39c35e5feb80d56eb4175b552a24489eb6152aa59f9b63bc5a",
+      "review": "reviewed on contact sheet; key frames additionally inspected at native resolution"
+    },
+    {
+      "scene": "rest",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "before": "shots/v11-art/before/rest-667.png",
+      "after": "shots/v11-art/after/rest-667.png",
+      "beforeSha256": "51d0ee0878cb2c505d1abb6a01d6c03327121394f4ec737a92f90c60b223d073",
+      "afterSha256": "b59daa16cd39717fc29cdeeff51b8b2773fc3b4787066be907b4512a6fe06d3a",
+      "review": "reviewed on contact sheet; key frames additionally inspected at native resolution"
+    },
+    {
+      "scene": "codex",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "before": "shots/v11-art/before/codex-667.png",
+      "after": "shots/v11-art/after/codex-667.png",
+      "beforeSha256": "06137d0d644673b76a9ca96940940fcff5c249a65b163842d66d4e771e7a6d1a",
+      "afterSha256": "ee5b5a119db76125ab50a250fc291381ead5acdf1c81bd3e13240fd700d577b3",
+      "review": "reviewed on contact sheet; key frames additionally inspected at native resolution"
+    },
+    {
+      "scene": "detail",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "before": "shots/v11-art/before/detail-667.png",
+      "after": "shots/v11-art/after/detail-667.png",
+      "beforeSha256": "1625ac89a6e92fe563fe210aa1fc2ed487fafd36b0e71f10dddf55a79eddcabf",
+      "afterSha256": "303447c9a6d3a45e4a13599dd765e4b010ea7798f2c6c8669e0bba4eb453dfdd",
+      "review": "reviewed on contact sheet; key frames additionally inspected at native resolution"
+    },
+    {
+      "scene": "won",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "before": "shots/v11-art/before/won-667.png",
+      "after": "shots/v11-art/after/won-667.png",
+      "beforeSha256": "70a819325cc23027ed516c8215379182596ab71fa7b22f1fc961b1212f847435",
+      "afterSha256": "3862654167e4f2fe319984e50942718be5a54ed319d8a1fd0c1e82bb6decc359",
+      "review": "reviewed on contact sheet; key frames additionally inspected at native resolution"
+    },
+    {
+      "scene": "lost",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "before": "shots/v11-art/before/lost-667.png",
+      "after": "shots/v11-art/after/lost-667.png",
+      "beforeSha256": "57b42ce7085657a811c1bbfe8fdfc36fd40b513b6c7d575f73cd2c43ad63d511",
+      "afterSha256": "6257f6be82a47cc3e1e4649debf8128b1e1c46fd26fea631964b7a9fda69a6dc",
+      "review": "reviewed on contact sheet; key frames additionally inspected at native resolution"
+    },
+    {
+      "scene": "menu",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "before": "shots/v11-art/before/menu-844.png",
+      "after": "shots/v11-art/after/menu-844.png",
+      "beforeSha256": "d0e9b1ad9d80b45a4f1bd4007df9dfd1d03e13a64a9a2851e6d1b44f11ecc69a",
+      "afterSha256": "5db58fd8a58c5751d52efadf9222142e0ecab29c6df068f8ce45d380347b7408",
+      "review": "reviewed on contact sheet; key frames additionally inspected at native resolution"
+    },
+    {
+      "scene": "combat",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "before": "shots/v11-art/before/combat-844.png",
+      "after": "shots/v11-art/after/combat-844.png",
+      "beforeSha256": "34939b481a18d65e97902fa12b739ea60fb08047275e0f62c423e6b78b96a5b3",
+      "afterSha256": "fd3c6f4cd2913f8d2117076345ba23def4dbfe902b5beef5321d1b765500a676",
+      "review": "reviewed on contact sheet; key frames additionally inspected at native resolution"
+    },
+    {
+      "scene": "hand",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "before": "shots/v11-art/before/hand-844.png",
+      "after": "shots/v11-art/after/hand-844.png",
+      "beforeSha256": "a72e68a54ac192bc055aaf874171e58f69cc9f9323c39729cea8d91100e00af7",
+      "afterSha256": "55fc0150e061aeea258490de475db5c86a37a2d434ae0f6788f962a9ba85981e",
+      "review": "reviewed on contact sheet; key frames additionally inspected at native resolution"
+    },
+    {
+      "scene": "hand2",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "before": "shots/v11-art/before/hand2-844.png",
+      "after": "shots/v11-art/after/hand2-844.png",
+      "beforeSha256": "e58094d38655e5e006086f11054edc538cbea5d6f44216a1cb0a064503569cc6",
+      "afterSha256": "034e92a2312ceee2ab55ea744d39c334f79d799e1e673085fada9834bb4f207f",
+      "review": "reviewed on contact sheet; key frames additionally inspected at native resolution"
+    },
+    {
+      "scene": "elite-entry",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "before": "shots/v11-art/before/elite-entry-844.png",
+      "after": "shots/v11-art/after/elite-entry-844.png",
+      "beforeSha256": "97207b96bb9af98d66a074a0df03d3cabab4adc680cd7c3fbf848f8ae14306ba",
+      "afterSha256": "338f7efeac0b5cdee9bdb18f4151029e503057c492a5c04fcf0aa53320396edd",
+      "review": "reviewed on contact sheet; key frames additionally inspected at native resolution"
+    },
+    {
+      "scene": "elite",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "before": "shots/v11-art/before/elite-844.png",
+      "after": "shots/v11-art/after/elite-844.png",
+      "beforeSha256": "1a905a688986b25821488e21f12e65d397718594eb810bec8b8dbfdc7e723ff0",
+      "afterSha256": "f71d16338eabacbdf4d8e6ad10f58958be782380e34120d45da1484f7d95416d",
+      "review": "reviewed on contact sheet; key frames additionally inspected at native resolution"
+    },
+    {
+      "scene": "boss-entry",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "before": "shots/v11-art/before/boss-entry-844.png",
+      "after": "shots/v11-art/after/boss-entry-844.png",
+      "beforeSha256": "5e322a2487d1a500aa81dc6279361d423e48cb2bf4c9c892d3154143d5b45017",
+      "afterSha256": "45f8753e02733a63224e7bd2c69ce6454ab07deef3cc75f7d181b32bd72e7901",
+      "review": "reviewed on contact sheet; key frames additionally inspected at native resolution"
+    },
+    {
+      "scene": "boss",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "before": "shots/v11-art/before/boss-844.png",
+      "after": "shots/v11-art/after/boss-844.png",
+      "beforeSha256": "3db7b4b16194b93ddea766e6c440a8cdb4cdf5c1641135d6a0af9f3afb4b94eb",
+      "afterSha256": "63d123f257da3a6b0e3e0c2f66a9da90acdf27387d9e9ed8fffef8fa6f47939d",
+      "review": "reviewed on contact sheet; key frames additionally inspected at native resolution"
+    },
+    {
+      "scene": "boss2-entry",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "before": "shots/v11-art/before/boss2-entry-844.png",
+      "after": "shots/v11-art/after/boss2-entry-844.png",
+      "beforeSha256": "f6c433523f84b2e00c8bfbbfc9006687591821035bf9c4876668dd45a94e51cd",
+      "afterSha256": "1e340e2ccd178f2645881ab4cd83784c25e4fdc5e692f920ed55fda7d775ff69",
+      "review": "reviewed on contact sheet; key frames additionally inspected at native resolution"
+    },
+    {
+      "scene": "boss2",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "before": "shots/v11-art/before/boss2-844.png",
+      "after": "shots/v11-art/after/boss2-844.png",
+      "beforeSha256": "d68c1cb47b158b05079786ffa9eacde7a614e976598110ec09640d859d5ace20",
+      "afterSha256": "ae8b4333e1788b8d9a45575b215b73ab80157ccfc42fa24f4de8a153efd83470",
+      "review": "reviewed on contact sheet; key frames additionally inspected at native resolution"
+    },
+    {
+      "scene": "reward",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "before": "shots/v11-art/before/reward-844.png",
+      "after": "shots/v11-art/after/reward-844.png",
+      "beforeSha256": "fe857b55b79ef89e00df52d3fb409a3186303ee79cd2c7af6f369f683f5c06f7",
+      "afterSha256": "4231cba92d068d66f69aa3b1eec79a2a22306ae81607539dba6027400c720a30",
+      "review": "reviewed on contact sheet; key frames additionally inspected at native resolution"
+    },
+    {
+      "scene": "shop",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "before": "shots/v11-art/before/shop-844.png",
+      "after": "shots/v11-art/after/shop-844.png",
+      "beforeSha256": "e1b44986a409729bede65e6e684feee106f6aeac2901eb3fa92b57b779ed3deb",
+      "afterSha256": "c26e4342d3b194e82c7331b5b3574fa5f2fde5ab3378de2994b77e3fa9c4c5d0",
+      "review": "reviewed on contact sheet; key frames additionally inspected at native resolution"
+    },
+    {
+      "scene": "event",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "before": "shots/v11-art/before/event-844.png",
+      "after": "shots/v11-art/after/event-844.png",
+      "beforeSha256": "16ead5eee121114ebb695ce275dd699b801f1c431ab20ae7c26316d465537386",
+      "afterSha256": "bb3e57e685fe0a36c8ffbdc1fc1dc6ba429650c1b5351cc22462c26f6cbcbc29",
+      "review": "reviewed on contact sheet; key frames additionally inspected at native resolution"
+    },
+    {
+      "scene": "map",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "before": "shots/v11-art/before/map-844.png",
+      "after": "shots/v11-art/after/map-844.png",
+      "beforeSha256": "14c4a3f534c2753ffe1f03179824fb688f79ebdacf3270e6d1f8b914cae25cf0",
+      "afterSha256": "6c6e4c9dc7491e3904d71f1abadba00b77987c364afc38613056afba22624ad5",
+      "review": "reviewed on contact sheet; key frames additionally inspected at native resolution"
+    },
+    {
+      "scene": "map2",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "before": "shots/v11-art/before/map2-844.png",
+      "after": "shots/v11-art/after/map2-844.png",
+      "beforeSha256": "c7533cb04c393561a34dc37be53e599d4e19835f381b5348a4ba52b7b481a46c",
+      "afterSha256": "f01f651f5f722b68b4267160882313bb16f3486d5fa5645d191821b009aed55c",
+      "review": "reviewed on contact sheet; key frames additionally inspected at native resolution"
+    },
+    {
+      "scene": "event2",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "before": "shots/v11-art/before/event2-844.png",
+      "after": "shots/v11-art/after/event2-844.png",
+      "beforeSha256": "9d86a364a29c7a1a158422fc333afb3c7db05d07364a4824ccbf1d59781653ec",
+      "afterSha256": "3de23a774dc23e85ded61b3e6c695ec88f327b920ac6e45559dfc6111fb68987",
+      "review": "reviewed on contact sheet; key frames additionally inspected at native resolution"
+    },
+    {
+      "scene": "rest",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "before": "shots/v11-art/before/rest-844.png",
+      "after": "shots/v11-art/after/rest-844.png",
+      "beforeSha256": "24734bd731c0dc5022b4908c98ef032f7e784bc9b2b3b1dd4fb39ea26e60e64d",
+      "afterSha256": "37caa47ae01af85f3a3c4ad82d87fd58a5214523ce54142ef3e9680d74796e89",
+      "review": "reviewed on contact sheet; key frames additionally inspected at native resolution"
+    },
+    {
+      "scene": "codex",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "before": "shots/v11-art/before/codex-844.png",
+      "after": "shots/v11-art/after/codex-844.png",
+      "beforeSha256": "b66ac87a9b7bb7453bb1286be8a7ab9f76bedbdf9367e2adce1be3e85d6e3605",
+      "afterSha256": "7ced3c10b245a73bcab646d19c3d0753718822756580dceccf75538e75dfc7f3",
+      "review": "reviewed on contact sheet; key frames additionally inspected at native resolution"
+    },
+    {
+      "scene": "detail",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "before": "shots/v11-art/before/detail-844.png",
+      "after": "shots/v11-art/after/detail-844.png",
+      "beforeSha256": "5821f2f98e046e55fac24de50050d3cddc6071fedc3dc5728fe88f5dfb00314a",
+      "afterSha256": "5b734592a4838c4be0696745963a7e043cb25da1db26e09d7196fdf3b9ea8ab7",
+      "review": "reviewed on contact sheet; key frames additionally inspected at native resolution"
+    },
+    {
+      "scene": "won",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "before": "shots/v11-art/before/won-844.png",
+      "after": "shots/v11-art/after/won-844.png",
+      "beforeSha256": "a240d53b01128d36a5bfb9b8ee238d7980e3ffc5868ba7436a858aeb699c72c8",
+      "afterSha256": "f45e02bf304a26784d3a817e1a73802765a029ab1d232544fdfd36b3466684f6",
+      "review": "reviewed on contact sheet; key frames additionally inspected at native resolution"
+    },
+    {
+      "scene": "lost",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "before": "shots/v11-art/before/lost-844.png",
+      "after": "shots/v11-art/after/lost-844.png",
+      "beforeSha256": "81d8bee8ead1a8cf1ab6d275715b2a025c2f05724b8cd240be125f3333316d5b",
+      "afterSha256": "e3cdd53a928559e9e17ab6446e06a12bcb8e16630f4fbdc388423843901709de",
+      "review": "reviewed on contact sheet; key frames additionally inspected at native resolution"
+    },
+    {
+      "scene": "combat",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "before": "shots/v11-art/before/combat-390.png",
+      "after": "shots/v11-art/after/combat-390.png",
+      "beforeSha256": "4b18664baf9a14d4d5edf8148a924fe4bc49d36186f7421d033f34d694868f16",
+      "afterSha256": "4d3bae928c2bf4aaf0da175f243642643b0bd8e95fcdfb3b84da8ae72b74c36c",
+      "review": "reviewed on contact sheet; key frames additionally inspected at native resolution"
+    },
+    {
+      "scene": "menu",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "before": "shots/v11-art/before/menu-1440.png",
+      "after": "shots/v11-art/after/menu-1440.png",
+      "beforeSha256": "4702f85337187ecc449fff2671c38a31cbf25dd6996531b9c2cb84a4adadbc78",
+      "afterSha256": "3a18b4302da1dcfdf7aa4235db082d576d4ecd5d967eab130054240637ae2f5f",
+      "review": "reviewed on contact sheet; key frames additionally inspected at native resolution"
+    },
+    {
+      "scene": "combat",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "before": "shots/v11-art/before/combat-1440.png",
+      "after": "shots/v11-art/after/combat-1440.png",
+      "beforeSha256": "4a05d5a14feef6801a4ccb504e7cbd2327a5d785784c9bde0717756cfa1bc7f5",
+      "afterSha256": "331ee82fd00a7c2e2185801ffbb03df9ca3a97fb170ec0f2c6ee21345571a7b5",
+      "review": "reviewed on contact sheet; key frames additionally inspected at native resolution"
+    },
+    {
+      "scene": "hand",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "before": "shots/v11-art/before/hand-1440.png",
+      "after": "shots/v11-art/after/hand-1440.png",
+      "beforeSha256": "dd8eeec7722d5fb89fc8887b45079f147c8ad0347bb172d6f75bba313b24afbd",
+      "afterSha256": "49c02fb3aaac17c804a8c5966a18064ecc89c02c05930c2ab22c5d8cbb442b45",
+      "review": "reviewed on contact sheet; key frames additionally inspected at native resolution"
+    },
+    {
+      "scene": "hand2",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "before": "shots/v11-art/before/hand2-1440.png",
+      "after": "shots/v11-art/after/hand2-1440.png",
+      "beforeSha256": "f437ea876520812cb77e67af2be68741fc4e0edef42c4010916bbe2d79d59623",
+      "afterSha256": "27db1bb0a95c7ed6154c260286259dd1bb760a078e3183b5a002694e7a4f075e",
+      "review": "reviewed on contact sheet; key frames additionally inspected at native resolution"
+    },
+    {
+      "scene": "elite-entry",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "before": "shots/v11-art/before/elite-entry-1440.png",
+      "after": "shots/v11-art/after/elite-entry-1440.png",
+      "beforeSha256": "cfee7c3aa6939623ae3bab4a906e56375e0c7a2c80b342268595adf7c3a09696",
+      "afterSha256": "ed3a75cf3cd70d79030d650ddb14bb201d3d4fc51cb80fdd9998ab166e74a81c",
+      "review": "reviewed on contact sheet; key frames additionally inspected at native resolution"
+    },
+    {
+      "scene": "elite",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "before": "shots/v11-art/before/elite-1440.png",
+      "after": "shots/v11-art/after/elite-1440.png",
+      "beforeSha256": "91198dc7876593a3d1c465fdb4908eb4fbe46374fcc10e3c7f78edbc6bc4bd30",
+      "afterSha256": "1f6d2a61f48a3efe61dc7f621a095c21e6370e2b71eab16168a5813cec2e19ee",
+      "review": "reviewed on contact sheet; key frames additionally inspected at native resolution"
+    },
+    {
+      "scene": "boss-entry",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "before": "shots/v11-art/before/boss-entry-1440.png",
+      "after": "shots/v11-art/after/boss-entry-1440.png",
+      "beforeSha256": "5d085528769a35733bd6b5f761c4c1b45d635987f7a23ea7e0a616c3e086a92c",
+      "afterSha256": "45e17296c39de1f029f915dfae948b846ab379c1bf8e6e2683082278d143c7e9",
+      "review": "reviewed on contact sheet; key frames additionally inspected at native resolution"
+    },
+    {
+      "scene": "boss",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "before": "shots/v11-art/before/boss-1440.png",
+      "after": "shots/v11-art/after/boss-1440.png",
+      "beforeSha256": "8ed404cc6072cce72345a2e02a8236cf1ee5fea65df11badcb8c5a72f1775699",
+      "afterSha256": "4289d254f56d279650aecdc10430a2f215c619f5d0c4bff8bcf714343ea82fbf",
+      "review": "reviewed on contact sheet; key frames additionally inspected at native resolution"
+    },
+    {
+      "scene": "boss2-entry",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "before": "shots/v11-art/before/boss2-entry-1440.png",
+      "after": "shots/v11-art/after/boss2-entry-1440.png",
+      "beforeSha256": "49a8b23703fdd8681bc206811ef105e4632f43ca2ef862241a97eaf261546d4f",
+      "afterSha256": "db35155f59136b3584709c2bb27ecf5c0c1a9fa9ece9e25d56bcca7deecd7c5f",
+      "review": "reviewed on contact sheet; key frames additionally inspected at native resolution"
+    },
+    {
+      "scene": "boss2",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "before": "shots/v11-art/before/boss2-1440.png",
+      "after": "shots/v11-art/after/boss2-1440.png",
+      "beforeSha256": "944aa65f14ecd087a41b198ea57a571d8ef66be3d591e333f762bc5c0040044f",
+      "afterSha256": "f43aaf78a820316a46c4a28ebb44dd71f0cee1bbc0ebd257afb6d9de32c9cc34",
+      "review": "reviewed on contact sheet; key frames additionally inspected at native resolution"
+    },
+    {
+      "scene": "reward",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "before": "shots/v11-art/before/reward-1440.png",
+      "after": "shots/v11-art/after/reward-1440.png",
+      "beforeSha256": "d8bd21b4ffd3a530659d23cb8f27bdff5f42b12c1830d097dc26dff099e21aa1",
+      "afterSha256": "8a4e36c4eaa8b9b11f131b0e56922da77895bfc00d30e7f14b68965dee643b0a",
+      "review": "reviewed on contact sheet; key frames additionally inspected at native resolution"
+    },
+    {
+      "scene": "shop",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "before": "shots/v11-art/before/shop-1440.png",
+      "after": "shots/v11-art/after/shop-1440.png",
+      "beforeSha256": "5a95e4167cc1f9c0ff068550ede734bee30c71008fdf18bd06abd7d67f83149a",
+      "afterSha256": "247b8d5333736cb69196b10c550d5bc626d9b17aab0c0baa998f364842c0f8a7",
+      "review": "reviewed on contact sheet; key frames additionally inspected at native resolution"
+    },
+    {
+      "scene": "event",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "before": "shots/v11-art/before/event-1440.png",
+      "after": "shots/v11-art/after/event-1440.png",
+      "beforeSha256": "05f9128a52c8412955d1301a565df2286f4da2f61327a3cb51e3213e53a1b26f",
+      "afterSha256": "77aa65f4815f204259e1e959814974100449cca080db597b7d3fab5970567bd1",
+      "review": "reviewed on contact sheet; key frames additionally inspected at native resolution"
+    },
+    {
+      "scene": "map",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "before": "shots/v11-art/before/map-1440.png",
+      "after": "shots/v11-art/after/map-1440.png",
+      "beforeSha256": "83aa04cc5d63bb0c3709f32c1886f1c0e1ab887862ccaf0ceba5ce56bbd247d0",
+      "afterSha256": "285e5e0a94e3c321cd62ab772ad8f5705845035ef837c00f2d5616fcf65261d3",
+      "review": "reviewed on contact sheet; key frames additionally inspected at native resolution"
+    },
+    {
+      "scene": "map2",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "before": "shots/v11-art/before/map2-1440.png",
+      "after": "shots/v11-art/after/map2-1440.png",
+      "beforeSha256": "d450c6f20885fca60a60452d60728963f6216c2a9cc914463195213d320f37ab",
+      "afterSha256": "35d487f4c6c744c55e2118068c35cd419033fcf3d4751901c01071e5f69091c2",
+      "review": "reviewed on contact sheet; key frames additionally inspected at native resolution"
+    },
+    {
+      "scene": "event2",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "before": "shots/v11-art/before/event2-1440.png",
+      "after": "shots/v11-art/after/event2-1440.png",
+      "beforeSha256": "e7718d801690038fc433f17ff49efd05b67edf7c2d05e959b380754a4ab47e71",
+      "afterSha256": "7d94f6d0a894fe6a38d3a368b1884c726a5b779399e847f18a639da65299f197",
+      "review": "reviewed on contact sheet; key frames additionally inspected at native resolution"
+    },
+    {
+      "scene": "rest",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "before": "shots/v11-art/before/rest-1440.png",
+      "after": "shots/v11-art/after/rest-1440.png",
+      "beforeSha256": "5e29218f6b27380c19cb9672d8e06bfc2c8a4128fe7f61caef27a4a5b0ae5709",
+      "afterSha256": "35856a11ca5af34c2e404d6e0a7a041c170f18559e099814209b9df33e7545e7",
+      "review": "reviewed on contact sheet; key frames additionally inspected at native resolution"
+    },
+    {
+      "scene": "codex",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "before": "shots/v11-art/before/codex-1440.png",
+      "after": "shots/v11-art/after/codex-1440.png",
+      "beforeSha256": "7c6117fbfbd8e9c11781e7420c6d69a41e27e08aa2179eca603eaa8631b36704",
+      "afterSha256": "1a001837f84882dbc0d8da34bbe42e6926d6fbc67e4fc3b794a8dd47e933985a",
+      "review": "reviewed on contact sheet; key frames additionally inspected at native resolution"
+    },
+    {
+      "scene": "detail",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "before": "shots/v11-art/before/detail-1440.png",
+      "after": "shots/v11-art/after/detail-1440.png",
+      "beforeSha256": "670dcfa7d19f3edb53b799e8df88774a42b9a702f1179ebe06bca392989d76fc",
+      "afterSha256": "10e1fbeaf3a644e4d4638a8da95351a3812213d001c2daff2af2096dcf286d82",
+      "review": "reviewed on contact sheet; key frames additionally inspected at native resolution"
+    },
+    {
+      "scene": "won",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "before": "shots/v11-art/before/won-1440.png",
+      "after": "shots/v11-art/after/won-1440.png",
+      "beforeSha256": "1921f004d6ee319cad5709e74c6b0276a8abc7745c441d317cf156a132ba5709",
+      "afterSha256": "1b7eb3afd406064d8cb4808268d787c9cc31271843c7f3b9da4c8473026b28f9",
+      "review": "reviewed on contact sheet; key frames additionally inspected at native resolution"
+    },
+    {
+      "scene": "lost",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "before": "shots/v11-art/before/lost-1440.png",
+      "after": "shots/v11-art/after/lost-1440.png",
+      "beforeSha256": "f939256c13d4022d5d70f89a208dfcaf5295b8ba3f1237031527a0cd9481ec91",
+      "afterSha256": "804d851e633d3a990536486cbdd8584cf166420b9e0dbb164376945b43a20fcc",
+      "review": "reviewed on contact sheet; key frames additionally inspected at native resolution"
+    }
+  ],
+  "issues": [
+    {
+      "id": 1,
+      "problem": "Boss/精英与普通战曝光与舞台相近",
+      "change": "静态聚光、仪式后景、朱砂标题刻线；桌面剪影略增大",
+      "evidence": "after/boss2-1440.png",
+      "result": "舞台焦点更明确；沿用FX入场时序"
+    },
+    {
+      "id": 2,
+      "problem": "第二幕远中近景缺少明确落点",
+      "change": "远庭冷雾、中桥暖灯、近台阶与破损栏杆",
+      "evidence": "assets/act2-before-after.jpg",
+      "result": "近地面层级与空气透视更清楚"
+    },
+    {
+      "id": 3,
+      "problem": "立绘脚底与水平血条产生贴纸感",
+      "change": "接触暗核、低位地雾和同源暖冷光域",
+      "evidence": "after/hand2-667.png",
+      "result": "贴纸感减轻；保留原立绘避免重复编码"
+    },
+    {
+      "id": 4,
+      "problem": "卡图与近黑文字区割裂",
+      "change": "满幅图层、平缓深青灰文字遮罩、旧金属镶边",
+      "evidence": "after/hand-667.png",
+      "result": "图文过渡更连贯，紧凑横屏仍沿用长规则省略"
+    },
+    {
+      "id": 5,
+      "problem": "跨场景稀有卡框亮度不一致",
+      "change": "普通冷灰/稀有青玉/传说暖金，升级朱砂底边",
+      "evidence": "after/reward-667.png",
+      "result": "颜色和圆/菱形/冠形识别一致"
+    },
+    {
+      "id": 6,
+      "problem": "非战斗页面重复双金框抢层级",
+      "change": "弱化次级边框，共享油纸与深青灰金属",
+      "evidence": "after/codex-667.png",
+      "result": "外框、标题、条目形成主次"
+    },
+    {
+      "id": 7,
+      "problem": "主次操作与统计面板层级不清",
+      "change": "继续/领取主操作暖金、次操作青灰、购买朱砂，结算统计同材质",
+      "evidence": "after/shop-667.png",
+      "result": "主要操作与关键数字更容易定位"
+    }
+  ],
+  "checklist": {
+    "unifiedPalette": true,
+    "backgroundDepth": true,
+    "portraitGroundingImproved": true,
+    "sceneGradeMaterialConsistency": true,
+    "rarityLanguage": true,
+    "existingFXTimingPreserved": true,
+    "mobileHierarchyAndRotation": true
+  },
+  "remaining": [
+    "rAF p95≤17ms not met; see reports/v11-art-verify-final.json",
+    "Long rules still use the pre-existing compact-card truncation; no gameplay text or layout schema was changed."
+  ]
+}

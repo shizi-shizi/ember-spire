@@ -1,0 +1,18 @@
+{
+  "step": "single-file build",
+  "buildCommand": "python3 build.py",
+  "outputs": [
+    {
+      "file": "versions/v11.html",
+      "bytes": 4713697,
+      "sha256": "f6a560fafa589f7fcfbe8788713a0854a296075e9d83870c1a883492c23afe74"
+    },
+    {
+      "file": "dist/ember-spire-single.html",
+      "bytes": 4713697,
+      "sha256": "f6a560fafa589f7fcfbe8788713a0854a296075e9d83870c1a883492c23afe74"
+    }
+  ],
+  "byteIdentical": true,
+  "pass": true
+}

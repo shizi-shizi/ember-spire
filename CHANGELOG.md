@@ -1,5 +1,12 @@
 # Changelog
 
+## 11.0.0 · v11 — 2026-12-17
+
+- Added three ember loop cards, the Retort Seal relic, the Uncooled Kiln Mark event, and the Cinder Winder enemy. The release contains 131 cards, 54 relics, 33 events, and 31 enemies while retaining save schema 3.
+- Refined the Act II combat scene and shared interface materials. Added synthesized cues for block cracks, ember conversion, combo hits, and boss phase shifts.
+- Verified 70 engine checks, 11 card checks, 28 depth checks, 229 manifest assets, 50 legacy-save migration and continuation cases across folder and single-file editions, and zero external requests or timeouts.
+- The fixed-seed greedy simulation cleared 339 of 1,200 games (28.25%) with zero timeouts. Released a 4,713,697-byte single file; `versions/v11.html` matches `dist/ember-spire-single.html` byte for byte. Audio was measured automatically. Nobody listened to it. Evidence is indexed in [STATUS.md](STATUS.md).
+
 ## 10.0.0 · v10 — 2026-12-16
 
 - Added ember conversion cards and the Ember Sieve relic, plus the Kiln Ledger event and Kiln Marshal elite. The release contains 128 cards, 53 relics, 32 events, and 30 enemies while retaining save schema 3.

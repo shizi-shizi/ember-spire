@@ -1,0 +1,91 @@
+{
+  "limitation": "Historical versions/ checkpoints are absent in this lane. Uses the supplied .tools/v7-unpacked.html and a byte-identical rebuilt v10 baseline, plus synthetic v1/v2 schema-field removal fixtures derived from those real saves. Does not claim v1-v6/v8-v9 migration reruns.",
+  "sources": [
+    {
+      "synthetic": false,
+      "source": "v7",
+      "product": "7.0.0",
+      "seed": 770001,
+      "rows": 12,
+      "sha256": "fcaa112cf59973e29ef6dae5dd43dc967692fb9e3746ede8a3d0cb212deebd26",
+      "schema": 2
+    },
+    {
+      "synthetic": false,
+      "source": "v10",
+      "product": "10.0.0",
+      "seed": 770002,
+      "rows": 12,
+      "sha256": "39730bedae3855c46b3324841c0f62f506c27a36224986fe7d4716503b5093b3",
+      "schema": 3
+    },
+    {
+      "synthetic": true,
+      "source": "schema1",
+      "product": "10.0.0",
+      "seed": 770003,
+      "rows": 12,
+      "sha256": "39730bedae3855c46b3324841c0f62f506c27a36224986fe7d4716503b5093b3",
+      "schema": 1
+    },
+    {
+      "synthetic": true,
+      "source": "schema2",
+      "product": "10.0.0",
+      "seed": 770004,
+      "rows": 12,
+      "sha256": "39730bedae3855c46b3324841c0f62f506c27a36224986fe7d4716503b5093b3",
+      "schema": 2
+    }
+  ],
+  "targets": [],
+  "browser": [],
+  "newContentBrowser": [
+    {
+      "format": "single",
+      "captures": [
+        {
+          "name": "card-emberstrike",
+          "path": "shots/v11-art/verify/single-card-emberstrike.png",
+          "width": 844,
+          "height": 390,
+          "sha256": "7acbbb6af5c65d9bf51d09285fc519952b688c3757aa06a9083d23756d3f959a"
+        },
+        {
+          "name": "card-cinderward",
+          "path": "shots/v11-art/verify/single-card-cinderward.png",
+          "width": 844,
+          "height": 390,
+          "sha256": "4dca97b23a0428143a182ffe686f59039121f101173abbba8727a591d64081b9"
+        },
+        {
+          "name": "relic-embersieve",
+          "path": "shots/v11-art/verify/single-relic-embersieve.png",
+          "width": 844,
+          "height": 390,
+          "sha256": "732033c82afb994243d2bbc0f51ebaa84407651183a3153e0a241f180fb69537"
+        },
+        {
+          "name": "enemy-kilnmarshal",
+          "path": "shots/v11-art/verify/single-enemy-kilnmarshal.png",
+          "width": 844,
+          "height": 390,
+          "sha256": "776ae8cdf7ece540f7c18aa8998391634c6b0df4b8214303375ff4a33c640227"
+        },
+        {
+          "name": "event-kilnledger",
+          "path": "shots/v11-art/verify/single-event-kilnledger.png",
+          "width": 844,
+          "height": 390,
+          "sha256": "3b83288992889226050599517378241a690291a0c6ff0ce041f1bf6c48a3138e"
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "external": [],
+  "failed": [],
+  "pass": false,
+  "chromium": "160.0.8195.19",
+  "error": "browser.newContext: Target page, context or browser has been closed\n    at async open (/home/hatch/workspace/goals/goal/hidden_files/work/lanes/v11-art/tools/v11-art-verify-offline.cjs:14:16)\n    at async main (/home/hatch/workspace/goals/goal/hidden_files/work/lanes/v11-art/tools/v11-art-verify-offline.cjs:207:15)"
+}

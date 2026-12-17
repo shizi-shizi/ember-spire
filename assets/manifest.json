@@ -2745,17 +2745,17 @@
     {
       "id": "scenes.combat-composite-act2",
       "path": "assets/scenes/combat-composite-act2.webp",
-      "purpose": "v10 scene",
-      "version": "10.0.0",
-      "author": "Ember Spire project, AI-assisted original generation",
+      "purpose": "v11 act 2 depth-composited battle scene",
+      "version": "11.0.0-art",
+      "author": "Ember Spire project; retained project plate and original procedural masonry",
       "license": "original-project-art",
-      "bytes": 53124,
+      "bytes": 41216,
       "dimensions": [
         1600,
         642
       ],
-      "sha256": "63f79cea49381250abd2cff72a52d03a2d2dcf2ba134cc6d0b71cc412546a2da",
-      "technique": " | v10 clean plate, depth blur, lamp grade, river mist and grain",
+      "sha256": "a9a5bf7f25aaf80571a6914f56eb0a8aa1862f4efb3f403e93f634e1d5482c6d",
+      "technique": "Original deterministic Python/Pillow/NumPy compositing: three depth haze planes, diffuse court, lamp-key bridge, perspective stone treads and near balustrades; no new external assets",
       "sourceSHA256": "069b54a9d40d79128db5b5386ef25f5b8420a701c8cab4bf474096934be3e533",
       "source": "assets/scenes/act2-art5.webp"
     }
@@ -3270,22 +3270,22 @@
     {
       "id": "scenes.combat-composite-act2",
       "path": "assets/scenes/combat-composite-act2.webp",
-      "purpose": "v10 scene",
-      "version": "10.0.0",
-      "author": "Ember Spire project, AI-assisted original generation",
+      "purpose": "v11 act 2 depth-composited battle scene",
+      "version": "11.0.0-art",
+      "author": "Ember Spire project; retained project plate and original procedural masonry",
       "license": "original-project-art",
-      "bytes": 53124,
+      "bytes": 41216,
       "dimensions": [
         1600,
         642
       ],
-      "sha256": "63f79cea49381250abd2cff72a52d03a2d2dcf2ba134cc6d0b71cc412546a2da",
-      "technique": " | v10 clean plate, depth blur, lamp grade, river mist and grain",
+      "sha256": "a9a5bf7f25aaf80571a6914f56eb0a8aa1862f4efb3f403e93f634e1d5482c6d",
+      "technique": "Original deterministic Python/Pillow/NumPy compositing: three depth haze planes, diffuse court, lamp-key bridge, perspective stone treads and near balustrades; no new external assets",
       "sourceSHA256": "069b54a9d40d79128db5b5386ef25f5b8420a701c8cab4bf474096934be3e533",
       "source": "assets/scenes/act2-art5.webp"
     }
   ],
-  "artRevision": "10.0.0",
+  "artRevision": "11.0.0-art-r3",
   "embeddedArt": [
     {
       "id": "v10.fibre",

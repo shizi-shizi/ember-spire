@@ -1,4 +1,12 @@
-# 《烬塔》v10 整合接口契约
+# 《烬塔》v11 整合接口契约
+
+## v11 整合补充（2026-12-17）
+
+- 产品为 `E.VERSION=11.0.0`、`SAVE_VERSION=3`，继续使用 `emberspire.*`。内容为131卡、54遗物、33事件、31敌人和3角色；schema 3 与既有存储键保持兼容。
+- 三张新牌 `kilnscript`、`ashrake`、`kilnveil` 使用 `v11Card` 与 `kilnLoop` 关键词。`kilnscript` 打出后，本回合首次燃牌后再以余烬转化牌消耗余烬时，额外获得3格挡并抽1张牌；`retortseal` 通过 `afterFuelConversion` 遗物钩子处理再次燃牌。事件 `afterfire` 与敌人 `cinderwinder` 沿用既有 `choices/cost/effects`、`pattern` 和图鉴接口。
+- FX 保持既有事件队列、DOM 钩子与调用顺序。`E.audio.hooks` 增加 `blockCrack`、`transmute`、`combo`、`phaseShift` 合成音效；FX 调用先检查音频和 hook 可用性并保护异常。没有新增运行时音频文件或外部依赖。
+- 美术更新 `css/style.css` 与现有路径 `assets/scenes/combat-composite-act2.webp`；沿用 manifest、DOM 结构和资源解析接口，不新增运行时资源请求。
+- 构建产物为 `versions/v11.html` 与 `dist/ember-spire-single.html`，必须逐字节一致。v1–v10（含v2.1）旧档在两种版本中迁移至 schema 3 并能继续游玩。
 
 ## v10 整合补充（2026-12-17）
 

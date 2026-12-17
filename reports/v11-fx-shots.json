@@ -1,0 +1,340 @@
+{
+  "test": "v11-fx combat feel snapshots",
+  "created": "2026-12-17T03:03:04.795Z",
+  "browser": "160.0.8195.19",
+  "viewports": [
+    {
+      "width": 844,
+      "height": 390,
+      "shots": [
+        {
+          "name": "burn-chain",
+          "file": "shots/v11-fx/844x390-burn-chain.png",
+          "bytes": 347139,
+          "sha256": "619b01cfa948a733224b2f3dabe90a32b90eb4d79b00f9efa72ebb70917ecf77",
+          "details": {
+            "burned": 3,
+            "arrivalGapMs": 112
+          },
+          "visibleFx": [
+            "status-aura",
+            "burn-chain",
+            "lantern-pulse"
+          ],
+          "callouts": [
+            "连燃 ×3"
+          ]
+        },
+        {
+          "name": "ember-conversion",
+          "file": "shots/v11-fx/844x390-ember-conversion.png",
+          "bytes": 372893,
+          "sha256": "09d26f3d591836598d1741ed3e9a28a8a57ba13a190345f6eb8261d8ac767d82",
+          "details": {
+            "card": "firstspark",
+            "mode": "flare"
+          },
+          "visibleFx": [
+            "flare-impact",
+            "shockwave",
+            "impact-settle"
+          ],
+          "callouts": [
+            "烈燃 · 余烬加压"
+          ]
+        },
+        {
+          "name": "three-hit-rhythm",
+          "file": "shots/v11-fx/844x390-three-hit-rhythm.png",
+          "bytes": 412246,
+          "sha256": "572ec1481095f306120e47bd383e099c189967235a840033d687b0a75b1c843f",
+          "details": {
+            "hits": 3,
+            "spacingMs": 92
+          },
+          "visibleFx": [
+            "shockwave",
+            "impact-settle"
+          ],
+          "callouts": []
+        },
+        {
+          "name": "block-break",
+          "file": "shots/v11-fx/844x390-block-break.png",
+          "bytes": 415967,
+          "sha256": "286cfca4cb37f11d536331b0491ecfe123c3ee5dc4c24790b49ee3936e57b01e",
+          "details": {
+            "guardBefore": 8,
+            "broken": true
+          },
+          "visibleFx": [
+            "shield-shatter",
+            "shockwave",
+            "impact-settle"
+          ],
+          "callouts": []
+        },
+        {
+          "name": "status-stack",
+          "file": "shots/v11-fx/844x390-status-stack.png",
+          "bytes": 412963,
+          "sha256": "fb8aa087bab80ced479411870843beaf77ab91cb4587b16684b9fafc9f1bb710",
+          "details": {
+            "status": "poison",
+            "before": 1,
+            "after": 5,
+            "delta": 4
+          },
+          "visibleFx": [
+            "status-aura",
+            "status-stack",
+            "toxic-haze",
+            "toxic-ring",
+            "lantern-pulse",
+            "status"
+          ],
+          "callouts": []
+        },
+        {
+          "name": "intent-change",
+          "file": "shots/v11-fx/844x390-intent-change.png",
+          "bytes": 410532,
+          "sha256": "26522ab32a16d72aefb20230c8788b01da0e81c90fc15fcee705e9fb7f9669b5",
+          "details": {
+            "intent": "charge",
+            "turn": 1
+          },
+          "visibleFx": [
+            "intent-change"
+          ],
+          "callouts": []
+        },
+        {
+          "name": "boss-phase",
+          "file": "shots/v11-fx/844x390-boss-phase.png",
+          "bytes": 455762,
+          "sha256": "9a944ad9ea1d81dc9a639363a8c1407d0ec74de4608e5aff49cac585fbbd64c7",
+          "details": {
+            "enemy": "e1",
+            "phase": 2
+          },
+          "visibleFx": [
+            "boss-wave"
+          ],
+          "callouts": []
+        },
+        {
+          "name": "target-lock",
+          "file": "shots/v11-fx/844x390-target-lock.png",
+          "bytes": 407382,
+          "sha256": "686cd229194a9d04dfb139b4e8e8b0fed0216fe64b3edbc1d9f49060b179d8f7",
+          "details": {
+            "card": "drag proxy",
+            "target": "锁定"
+          },
+          "visibleFx": [
+            "card-drag",
+            "target-lock"
+          ],
+          "callouts": []
+        },
+        {
+          "name": "victory-result",
+          "file": "shots/v11-fx/844x390-victory-result.png",
+          "bytes": 381193,
+          "sha256": "b429781695ae5542a0236133faab8cf3cc7d5686bd7f162672df3ad3f146a188",
+          "details": {
+            "phase": "won"
+          },
+          "visibleFx": [],
+          "callouts": []
+        }
+      ],
+      "quality": {
+        "tier": "balanced",
+        "ambientFps": 30,
+        "particleScale": 0.45,
+        "reason": "initial",
+        "ambientTarget": 8,
+        "ambientParticles": 8
+      },
+      "backend": {
+        "animation": "native",
+        "particles": "compositor",
+        "reduced": false
+      }
+    },
+    {
+      "width": 667,
+      "height": 375,
+      "shots": [
+        {
+          "name": "burn-chain",
+          "file": "shots/v11-fx/667x375-burn-chain.png",
+          "bytes": 280610,
+          "sha256": "0729b80eb07014a0066cbf7ebeb688f3444ca47dd250eedbf6f90b0cd078b13e",
+          "details": {
+            "burned": 3,
+            "arrivalGapMs": 112
+          },
+          "visibleFx": [
+            "status-aura",
+            "burn-chain",
+            "burn-chain",
+            "burn-chain",
+            "lantern-pulse"
+          ],
+          "callouts": [
+            "连燃 ×3"
+          ]
+        },
+        {
+          "name": "ember-conversion",
+          "file": "shots/v11-fx/667x375-ember-conversion.png",
+          "bytes": 292919,
+          "sha256": "9936e7cf92eff7be3080e0b7ebad2705dfa474872d04dfa50dd5f527590eeb4b",
+          "details": {
+            "card": "firstspark",
+            "mode": "flare"
+          },
+          "visibleFx": [
+            "slash",
+            "impact-anticipation",
+            "flare-impact",
+            "lantern-pulse"
+          ],
+          "callouts": [
+            "烈燃 · 余烬加压"
+          ]
+        },
+        {
+          "name": "three-hit-rhythm",
+          "file": "shots/v11-fx/667x375-three-hit-rhythm.png",
+          "bytes": 331708,
+          "sha256": "5614a017ee947bad2d3cc11051e026cc2cfc05e461cd8bd8882ea459af61de2d",
+          "details": {
+            "hits": 3,
+            "spacingMs": 92
+          },
+          "visibleFx": [
+            "impact-settle"
+          ],
+          "callouts": []
+        },
+        {
+          "name": "block-break",
+          "file": "shots/v11-fx/667x375-block-break.png",
+          "bytes": 331303,
+          "sha256": "41b86711b758de2b8992f573b269cf4d498d77e960a8c41be69d42f09c6d5259",
+          "details": {
+            "guardBefore": 8,
+            "broken": true
+          },
+          "visibleFx": [
+            "slash",
+            "shield-shatter",
+            "shockwave",
+            "impact-settle"
+          ],
+          "callouts": []
+        },
+        {
+          "name": "status-stack",
+          "file": "shots/v11-fx/667x375-status-stack.png",
+          "bytes": 330599,
+          "sha256": "9f11c86df1f1517cbc95c839761fb749110ea0d1cd4da256b5708f73470c16a0",
+          "details": {
+            "status": "poison",
+            "before": 1,
+            "after": 5,
+            "delta": 4
+          },
+          "visibleFx": [
+            "status-aura",
+            "status-stack",
+            "toxic-haze",
+            "toxic-ring",
+            "lantern-pulse",
+            "status"
+          ],
+          "callouts": []
+        },
+        {
+          "name": "intent-change",
+          "file": "shots/v11-fx/667x375-intent-change.png",
+          "bytes": 327636,
+          "sha256": "b0f7a39fce74fa5f1ad27dd73a21ee45be48bb445c72352b90ea3136a24b41fa",
+          "details": {
+            "intent": "charge",
+            "turn": 1
+          },
+          "visibleFx": [
+            "intent-change"
+          ],
+          "callouts": []
+        },
+        {
+          "name": "boss-phase",
+          "file": "shots/v11-fx/667x375-boss-phase.png",
+          "bytes": 361736,
+          "sha256": "36a6cd7b1fbcc3d912cf08ef77ecac145ef4a9ed3869aa138138d3e6ebd3f8a3",
+          "details": {
+            "enemy": "e1",
+            "phase": 2
+          },
+          "visibleFx": [
+            "boss-wave"
+          ],
+          "callouts": []
+        },
+        {
+          "name": "target-lock",
+          "file": "shots/v11-fx/667x375-target-lock.png",
+          "bytes": 327197,
+          "sha256": "5f38ad466f1b521ffd751d38f6efa5b4e44448bd8c1db5feeefdced201e47a18",
+          "details": {
+            "card": "drag proxy",
+            "target": "锁定"
+          },
+          "visibleFx": [
+            "card-drag",
+            "target-lock"
+          ],
+          "callouts": []
+        },
+        {
+          "name": "victory-result",
+          "file": "shots/v11-fx/667x375-victory-result.png",
+          "bytes": 289624,
+          "sha256": "bb052fa0145783f2c1a45a1cd6a2f0c4038e9e0510e87f365bfef9e18ffe2ac2",
+          "details": {
+            "phase": "won"
+          },
+          "visibleFx": [],
+          "callouts": []
+        }
+      ],
+      "quality": {
+        "tier": "balanced",
+        "ambientFps": 30,
+        "particleScale": 0.45,
+        "reason": "initial",
+        "ambientTarget": 8,
+        "ambientParticles": 8
+      },
+      "backend": {
+        "animation": "native",
+        "particles": "compositor",
+        "reduced": false
+      }
+    }
+  ],
+  "errors": [],
+  "external": [],
+  "failed": [],
+  "pass": true,
+  "sha256": {
+    "js/fx.js": "133c4ec07aaaeeccc81138c64d841ee5a57815a378bfce119c26bb20dce21cf7",
+    "script": "3a65f6a7c3573a329fb59ddf128a9293be1dc8c78c3d587c7afc812f3140f903"
+  }
+}

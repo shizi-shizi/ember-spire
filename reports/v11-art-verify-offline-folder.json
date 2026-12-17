@@ -1,0 +1,513 @@
+{
+  "limitation": "Historical versions/ checkpoints are absent in this lane. Uses the supplied .tools/v7-unpacked.html and a byte-identical rebuilt v10 baseline, plus synthetic v1/v2 schema-field removal fixtures derived from those real saves. Does not claim v1-v6/v8-v9 migration reruns.",
+  "sources": [
+    {
+      "synthetic": false,
+      "source": "v7",
+      "product": "7.0.0",
+      "seed": 770001,
+      "rows": 12,
+      "sha256": "fcaa112cf59973e29ef6dae5dd43dc967692fb9e3746ede8a3d0cb212deebd26",
+      "schema": 2
+    },
+    {
+      "synthetic": false,
+      "source": "v10",
+      "product": "10.0.0",
+      "seed": 770002,
+      "rows": 12,
+      "sha256": "39730bedae3855c46b3324841c0f62f506c27a36224986fe7d4716503b5093b3",
+      "schema": 3
+    },
+    {
+      "synthetic": true,
+      "source": "schema1",
+      "product": "10.0.0",
+      "seed": 770003,
+      "rows": 12,
+      "sha256": "39730bedae3855c46b3324841c0f62f506c27a36224986fe7d4716503b5093b3",
+      "schema": 1
+    },
+    {
+      "synthetic": true,
+      "source": "schema2",
+      "product": "10.0.0",
+      "seed": 770004,
+      "rows": 12,
+      "sha256": "39730bedae3855c46b3324841c0f62f506c27a36224986fe7d4716503b5093b3",
+      "schema": 2
+    }
+  ],
+  "targets": [
+    {
+      "format": "folder",
+      "source": "v7",
+      "fixture": "map",
+      "schema": 3,
+      "phase": "map",
+      "seedPreserved": true,
+      "rngPreserved": true,
+      "weeklyPreserved": true,
+      "continued": true,
+      "valid": true
+    },
+    {
+      "format": "folder",
+      "source": "v7",
+      "fixture": "battle",
+      "schema": 3,
+      "phase": "battle",
+      "seedPreserved": true,
+      "rngPreserved": true,
+      "weeklyPreserved": true,
+      "keptFuel": true,
+      "recoverable": true,
+      "continued": true,
+      "valid": true
+    },
+    {
+      "format": "folder",
+      "source": "v10",
+      "fixture": "map",
+      "schema": 3,
+      "phase": "map",
+      "seedPreserved": true,
+      "rngPreserved": true,
+      "weeklyPreserved": true,
+      "continued": true,
+      "valid": true
+    },
+    {
+      "format": "folder",
+      "source": "v10",
+      "fixture": "battle",
+      "schema": 3,
+      "phase": "battle",
+      "seedPreserved": true,
+      "rngPreserved": true,
+      "weeklyPreserved": true,
+      "keptFuel": true,
+      "recoverable": true,
+      "continued": true,
+      "valid": true
+    },
+    {
+      "format": "folder",
+      "source": "v10",
+      "fixture": "weekly",
+      "schema": 3,
+      "phase": "battle",
+      "seedPreserved": true,
+      "rngPreserved": true,
+      "weeklyPreserved": true,
+      "sameWeeklySeed": true,
+      "bossVariantPreserved": true,
+      "continued": true,
+      "valid": true
+    },
+    {
+      "format": "folder",
+      "source": "schema1",
+      "fixture": "map",
+      "schema": 3,
+      "phase": "map",
+      "seedPreserved": true,
+      "rngPreserved": true,
+      "weeklyPreserved": true,
+      "continued": true,
+      "valid": true
+    },
+    {
+      "format": "folder",
+      "source": "schema1",
+      "fixture": "battle",
+      "schema": 3,
+      "phase": "battle",
+      "seedPreserved": true,
+      "rngPreserved": true,
+      "weeklyPreserved": true,
+      "keptFuel": true,
+      "recoverable": false,
+      "continued": true,
+      "valid": true
+    },
+    {
+      "format": "folder",
+      "source": "schema2",
+      "fixture": "map",
+      "schema": 3,
+      "phase": "map",
+      "seedPreserved": true,
+      "rngPreserved": true,
+      "weeklyPreserved": true,
+      "continued": true,
+      "valid": true
+    },
+    {
+      "format": "folder",
+      "source": "schema2",
+      "fixture": "battle",
+      "schema": 3,
+      "phase": "battle",
+      "seedPreserved": true,
+      "rngPreserved": true,
+      "weeklyPreserved": true,
+      "keptFuel": true,
+      "recoverable": false,
+      "continued": true,
+      "valid": true
+    }
+  ],
+  "browser": [
+    {
+      "format": "folder",
+      "steps": [
+        "boss",
+        "choice1",
+        "choice2",
+        "finale"
+      ],
+      "selftest": [
+        {
+          "name": "确定性地图",
+          "pass": true
+        },
+        {
+          "name": "双幕路线各12层",
+          "pass": true
+        },
+        {
+          "name": "首层可达",
+          "pass": true
+        },
+        {
+          "name": "内容下限",
+          "pass": true
+        },
+        {
+          "name": "角色初始牌组",
+          "pass": true
+        },
+        {
+          "name": "三条构筑均有多套独立牌图",
+          "pass": true,
+          "detail": {
+            "ember": [
+              "ember-seal",
+              "ember-lantern"
+            ],
+            "poison": [
+              "poison-lotus",
+              "poison-moth"
+            ],
+            "guard": [
+              "guard-mirror",
+              "guard-knot"
+            ]
+          }
+        },
+        {
+          "name": "每张牌效果文案存在",
+          "pass": true,
+          "detail": []
+        },
+        {
+          "name": "青玉蛊仅强化每场战斗的首次施毒",
+          "pass": true
+        },
+        {
+          "name": "灼烧在敌人行动后爆发并先削格挡",
+          "pass": true
+        },
+        {
+          "name": "中毒在敌人行动前无视格挡且只衰减一层",
+          "pass": true
+        },
+        {
+          "name": "玩家受到灼烧后有完整回合应对",
+          "pass": true
+        },
+        {
+          "name": "玩家格挡可抵消回合末灼烧",
+          "pass": true
+        },
+        {
+          "name": "三流派分支淬炼会生成不同效果",
+          "pass": true
+        },
+        {
+          "name": "灼烧和中毒牌面规则有明确区分",
+          "pass": true
+        },
+        {
+          "name": "卡牌效果均由规则原语覆盖",
+          "pass": true,
+          "detail": []
+        },
+        {
+          "name": "战斗抽5张牌",
+          "pass": true
+        },
+        {
+          "name": "燃牌生成余烬并移出循环",
+          "pass": true
+        },
+        {
+          "name": "多段伤害结算",
+          "pass": true
+        },
+        {
+          "name": "敌方中毒结算",
+          "pass": true
+        },
+        {
+          "name": "地图战斗/奖励闭环",
+          "pass": true
+        },
+        {
+          "name": "事件数据可选",
+          "pass": true
+        },
+        {
+          "name": "事件效果返回地图",
+          "pass": true
+        },
+        {
+          "name": "商店库存与删牌",
+          "pass": true
+        },
+        {
+          "name": "第一幕Boss转入幕间",
+          "pass": true
+        },
+        {
+          "name": "第二幕Boss可结算胜利",
+          "pass": true
+        },
+        {
+          "name": "存档读写",
+          "pass": true
+        },
+        {
+          "name": "v2局内存档可恢复",
+          "pass": true
+        },
+        {
+          "name": "v1局内存档迁移",
+          "pass": true
+        },
+        {
+          "name": "损坏存档安全回退",
+          "pass": true
+        },
+        {
+          "name": "v5牌池数量与流派分布",
+          "pass": true,
+          "detail": {
+            "ember": 9,
+            "poison": 9,
+            "guard": 9,
+            "neutral": 10
+          }
+        },
+        {
+          "name": "每张v5牌升级改变效果数值",
+          "pass": true,
+          "detail": []
+        },
+        {
+          "name": "新牌含先天、留手与燃牌词条数据",
+          "pass": true
+        },
+        {
+          "name": "v10余烬转化牌与升级登记",
+          "pass": true
+        },
+        {
+          "name": "加权奖励无重复且新牌权重生效",
+          "pass": true
+        },
+        {
+          "name": "先天牌进入战斗起手",
+          "pass": true
+        },
+        {
+          "name": "留手牌保留至下一回合",
+          "pass": true
+        },
+        {
+          "name": "焚尽牌逐张触发燃牌并打出本牌",
+          "pass": true,
+          "detail": {
+            "burns": 4,
+            "exhaust": 4
+          }
+        },
+        {
+          "name": "焚牌触发致死被动时先完成焚尽牌结算",
+          "pass": true
+        },
+        {
+          "name": "荆衣 · 燃牌解除，次回合重披",
+          "pass": true
+        },
+        {
+          "name": "催漏 · 回收推迟暴怒",
+          "pass": true
+        },
+        {
+          "name": "纸税 · 第三张添残忆，燃技能免税",
+          "pass": true
+        },
+        {
+          "name": "隔火 · 先燃牌再施加灼烧",
+          "pass": true
+        },
+        {
+          "name": "精英与塔主词缀固定种子预告且不消耗路线随机数",
+          "pass": true
+        },
+        {
+          "name": "荆衣 · 进阶III加厚，进阶V须燃攻击拆除",
+          "pass": true
+        },
+        {
+          "name": "催漏 · 进阶III增力，进阶V缩短倒计时",
+          "pass": true
+        },
+        {
+          "name": "纸税 · 进阶III加盾，进阶V提前收税",
+          "pass": true
+        },
+        {
+          "name": "隔火 · 进阶III延长封火，进阶V需要连燃两张",
+          "pass": true
+        },
+        {
+          "name": "还魂笔 · 第二燃自动回收并返能量",
+          "pass": true
+        },
+        {
+          "name": "百毒瓮 · 已中毒目标加五层，每回合一次",
+          "pass": true
+        },
+        {
+          "name": "铸誓机 · 格挡一半转伤",
+          "pass": true
+        },
+        {
+          "name": "添薪 · 燃后烈燃仅抽一次",
+          "pass": true
+        },
+        {
+          "name": "养孢 · 首次回收幽毒牌",
+          "pass": true
+        },
+        {
+          "name": "叠甲 · 第二燃格挡",
+          "pass": true
+        },
+        {
+          "name": "毒烟 · 第二燃点燃中毒目标",
+          "pass": true
+        },
+        {
+          "name": "热铸 · 每回合仅首次回收得格挡",
+          "pass": true
+        },
+        {
+          "name": "药盾 · 首燃技能且有毒敌可消灼烧",
+          "pass": true
+        },
+        {
+          "name": "野火 · 连燃抽牌返能量，回收叠灼烧",
+          "pass": true
+        },
+        {
+          "name": "嫁毒 · 首燃施毒，烈燃反噬",
+          "pass": true
+        },
+        {
+          "name": "归垒 · 首回合扣能量，首次回收攻守兼备",
+          "pass": true
+        },
+        {
+          "name": "飞烬 · 燃牌伤敌，余烬不跨回合",
+          "pass": true
+        },
+        {
+          "name": "酿魂 · 回燃施毒，烈燃灼身",
+          "pass": true
+        },
+        {
+          "name": "披甲 · 降能量，首燃技能提供格挡和反伤",
+          "pass": true
+        },
+        {
+          "name": "余烬转化 · 烈燃加倍输出，消耗上限不变",
+          "pass": true
+        },
+        {
+          "name": "余烬回环 · 首次转化返烬且每回合重置",
+          "pass": true
+        },
+        {
+          "name": "窑心账页 · 卡牌与遗物锻造选项均可结算",
+          "pass": true
+        },
+        {
+          "name": "守炉监 · 灼烧后蓄力的精英轮转可结算",
+          "pass": true
+        }
+      ],
+      "won": true
+    }
+  ],
+  "newContentBrowser": [
+    {
+      "format": "folder",
+      "captures": [
+        {
+          "name": "card-emberstrike",
+          "path": "shots/v11-art/verify/folder-card-emberstrike.png",
+          "width": 844,
+          "height": 390,
+          "sha256": "7acbbb6af5c65d9bf51d09285fc519952b688c3757aa06a9083d23756d3f959a"
+        },
+        {
+          "name": "card-cinderward",
+          "path": "shots/v11-art/verify/folder-card-cinderward.png",
+          "width": 844,
+          "height": 390,
+          "sha256": "4dca97b23a0428143a182ffe686f59039121f101173abbba8727a591d64081b9"
+        },
+        {
+          "name": "relic-embersieve",
+          "path": "shots/v11-art/verify/folder-relic-embersieve.png",
+          "width": 844,
+          "height": 390,
+          "sha256": "732033c82afb994243d2bbc0f51ebaa84407651183a3153e0a241f180fb69537"
+        },
+        {
+          "name": "enemy-kilnmarshal",
+          "path": "shots/v11-art/verify/folder-enemy-kilnmarshal.png",
+          "width": 844,
+          "height": 390,
+          "sha256": "776ae8cdf7ece540f7c18aa8998391634c6b0df4b8214303375ff4a33c640227"
+        },
+        {
+          "name": "event-kilnledger",
+          "path": "shots/v11-art/verify/folder-event-kilnledger.png",
+          "width": 844,
+          "height": 390,
+          "sha256": "3b83288992889226050599517378241a690291a0c6ff0ce041f1bf6c48a3138e"
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "external": [],
+  "failed": [],
+  "pass": true,
+  "chromium": "160.0.8195.19"
+}

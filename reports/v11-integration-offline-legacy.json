@@ -1,0 +1,162 @@
+{
+  "report": "v11 folder/single offline and legacy-save integration",
+  "sourceReport": "reports/v11-depth-offline.json",
+  "offline": true,
+  "versions": [
+    "v1",
+    "v2",
+    "v2.1",
+    "v3",
+    "v4",
+    "v5",
+    "v6",
+    "v7",
+    "v8",
+    "v9",
+    "v10"
+  ],
+  "formats": [
+    "folder",
+    "single"
+  ],
+  "migrationCaseCount": 50,
+  "coverage": [
+    {
+      "version": "v1",
+      "format": "folder",
+      "cases": 2,
+      "allValidAndContinued": true
+    },
+    {
+      "version": "v1",
+      "format": "single",
+      "cases": 2,
+      "allValidAndContinued": true
+    },
+    {
+      "version": "v2",
+      "format": "folder",
+      "cases": 2,
+      "allValidAndContinued": true
+    },
+    {
+      "version": "v2",
+      "format": "single",
+      "cases": 2,
+      "allValidAndContinued": true
+    },
+    {
+      "version": "v2.1",
+      "format": "folder",
+      "cases": 2,
+      "allValidAndContinued": true
+    },
+    {
+      "version": "v2.1",
+      "format": "single",
+      "cases": 2,
+      "allValidAndContinued": true
+    },
+    {
+      "version": "v3",
+      "format": "folder",
+      "cases": 2,
+      "allValidAndContinued": true
+    },
+    {
+      "version": "v3",
+      "format": "single",
+      "cases": 2,
+      "allValidAndContinued": true
+    },
+    {
+      "version": "v4",
+      "format": "folder",
+      "cases": 2,
+      "allValidAndContinued": true
+    },
+    {
+      "version": "v4",
+      "format": "single",
+      "cases": 2,
+      "allValidAndContinued": true
+    },
+    {
+      "version": "v5",
+      "format": "folder",
+      "cases": 2,
+      "allValidAndContinued": true
+    },
+    {
+      "version": "v5",
+      "format": "single",
+      "cases": 2,
+      "allValidAndContinued": true
+    },
+    {
+      "version": "v6",
+      "format": "folder",
+      "cases": 2,
+      "allValidAndContinued": true
+    },
+    {
+      "version": "v6",
+      "format": "single",
+      "cases": 2,
+      "allValidAndContinued": true
+    },
+    {
+      "version": "v7",
+      "format": "folder",
+      "cases": 2,
+      "allValidAndContinued": true
+    },
+    {
+      "version": "v7",
+      "format": "single",
+      "cases": 2,
+      "allValidAndContinued": true
+    },
+    {
+      "version": "v8",
+      "format": "folder",
+      "cases": 3,
+      "allValidAndContinued": true
+    },
+    {
+      "version": "v8",
+      "format": "single",
+      "cases": 3,
+      "allValidAndContinued": true
+    },
+    {
+      "version": "v9",
+      "format": "folder",
+      "cases": 3,
+      "allValidAndContinued": true
+    },
+    {
+      "version": "v9",
+      "format": "single",
+      "cases": 3,
+      "allValidAndContinued": true
+    },
+    {
+      "version": "v10",
+      "format": "folder",
+      "cases": 3,
+      "allValidAndContinued": true
+    },
+    {
+      "version": "v10",
+      "format": "single",
+      "cases": 3,
+      "allValidAndContinued": true
+    }
+  ],
+  "pageErrors": 0,
+  "externalHttpRequests": 0,
+  "failedRequests": 0,
+  "browserFlowsPassed": true,
+  "pass": true
+}

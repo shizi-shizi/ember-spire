@@ -1,0 +1,398 @@
+{
+  "created": "2026-12-17T06:36:45.874Z",
+  "test": "v10 vs v11 integration visual review",
+  "browser": "160.0.8195.19",
+  "editions": [
+    {
+      "edition": "v10",
+      "source": "versions/v10.html",
+      "shots": [
+        {
+          "file": "shots/v11-integrate/v10-landscape-667x375.png",
+          "viewport": {
+            "width": 667,
+            "height": 375
+          },
+          "bytes": 326304,
+          "sha256": "2354305446a50fbca0a10543a77bc59ac6521680161ececfc3a4ac9864ab4abd",
+          "state": {
+            "viewport": {
+              "width": 667,
+              "height": 375
+            },
+            "rotatePrompt": false,
+            "appInert": false,
+            "combat": true,
+            "bodyScroll": {
+              "width": 667,
+              "height": 375
+            }
+          }
+        },
+        {
+          "file": "shots/v11-integrate/v10-landscape-844x390.png",
+          "viewport": {
+            "width": 844,
+            "height": 390
+          },
+          "bytes": 406494,
+          "sha256": "05958adae85bf0b753ddf1d8017adb971f54bc75c71a7a2656b4d44a7fd3baef",
+          "state": {
+            "viewport": {
+              "width": 844,
+              "height": 390
+            },
+            "rotatePrompt": false,
+            "appInert": false,
+            "combat": true,
+            "bodyScroll": {
+              "width": 844,
+              "height": 390
+            }
+          }
+        },
+        {
+          "file": "shots/v11-integrate/v10-desktop-1440x900.png",
+          "viewport": {
+            "width": 1440,
+            "height": 900
+          },
+          "bytes": 1297668,
+          "sha256": "27adff98a30b1c7d9a450ab283de79fd2197cfaa8686876bb1397dfe0dc684a3",
+          "state": {
+            "viewport": {
+              "width": 1440,
+              "height": 900
+            },
+            "rotatePrompt": false,
+            "appInert": false,
+            "combat": true,
+            "bodyScroll": {
+              "width": 1440,
+              "height": 900
+            }
+          }
+        },
+        {
+          "file": "shots/v11-integrate/v10-portrait-390x844.png",
+          "viewport": {
+            "width": 390,
+            "height": 844
+          },
+          "bytes": 392460,
+          "sha256": "4b18664baf9a14d4d5edf8148a924fe4bc49d36186f7421d033f34d694868f16",
+          "state": {
+            "viewport": {
+              "width": 390,
+              "height": 844
+            },
+            "rotatePrompt": true,
+            "appInert": true,
+            "combat": true,
+            "bodyScroll": {
+              "width": 390,
+              "height": 844
+            }
+          }
+        },
+        {
+          "file": "shots/v11-integrate/v10-landscape-restored-from-portrait-844x390.png",
+          "viewport": {
+            "width": 844,
+            "height": 390
+          },
+          "bytes": 407606,
+          "sha256": "d6a2c675be5819360ce7232e849caad995af8a05ee7c83efff326b656266d78e",
+          "state": {
+            "viewport": {
+              "width": 844,
+              "height": 390
+            },
+            "rotatePrompt": false,
+            "appInert": false,
+            "combat": true
+          },
+          "kind": "rotation-resume"
+        }
+      ],
+      "viewports": [
+        {
+          "label": "landscape-667x375",
+          "viewport": {
+            "width": 667,
+            "height": 375
+          },
+          "rotatePrompt": false,
+          "appInert": false,
+          "combat": true,
+          "bodyScroll": {
+            "width": 667,
+            "height": 375
+          }
+        },
+        {
+          "label": "landscape-844x390",
+          "viewport": {
+            "width": 844,
+            "height": 390
+          },
+          "rotatePrompt": false,
+          "appInert": false,
+          "combat": true,
+          "bodyScroll": {
+            "width": 844,
+            "height": 390
+          }
+        },
+        {
+          "label": "desktop-1440x900",
+          "viewport": {
+            "width": 1440,
+            "height": 900
+          },
+          "rotatePrompt": false,
+          "appInert": false,
+          "combat": true,
+          "bodyScroll": {
+            "width": 1440,
+            "height": 900
+          }
+        },
+        {
+          "label": "portrait-390x844",
+          "viewport": {
+            "width": 390,
+            "height": 844
+          },
+          "rotatePrompt": true,
+          "appInert": true,
+          "combat": true,
+          "bodyScroll": {
+            "width": 390,
+            "height": 844
+          }
+        }
+      ]
+    },
+    {
+      "edition": "v11",
+      "source": "index.html",
+      "shots": [
+        {
+          "file": "shots/v11-integrate/v11-landscape-667x375.png",
+          "viewport": {
+            "width": 667,
+            "height": 375
+          },
+          "bytes": 325317,
+          "sha256": "79256eab598e5ad526b68c0bfce85ff822ef8133952b8e7642ed63b23f7deb74",
+          "state": {
+            "viewport": {
+              "width": 667,
+              "height": 375
+            },
+            "rotatePrompt": false,
+            "appInert": false,
+            "combat": true,
+            "bodyScroll": {
+              "width": 667,
+              "height": 375
+            }
+          }
+        },
+        {
+          "file": "shots/v11-integrate/v11-landscape-844x390.png",
+          "viewport": {
+            "width": 844,
+            "height": 390
+          },
+          "bytes": 406854,
+          "sha256": "a30a8feb5d7e0596a04333e464e04c45f1d2411a75dfe61e97ec52cf4e29b2b4",
+          "state": {
+            "viewport": {
+              "width": 844,
+              "height": 390
+            },
+            "rotatePrompt": false,
+            "appInert": false,
+            "combat": true,
+            "bodyScroll": {
+              "width": 844,
+              "height": 390
+            }
+          }
+        },
+        {
+          "file": "shots/v11-integrate/v11-desktop-1440x900.png",
+          "viewport": {
+            "width": 1440,
+            "height": 900
+          },
+          "bytes": 1293568,
+          "sha256": "5ee5f12df2d29da5283b47e2745585cd4da2cb56f3a2f7cd5731aca2b0af63df",
+          "state": {
+            "viewport": {
+              "width": 1440,
+              "height": 900
+            },
+            "rotatePrompt": false,
+            "appInert": false,
+            "combat": true,
+            "bodyScroll": {
+              "width": 1440,
+              "height": 900
+            }
+          }
+        },
+        {
+          "file": "shots/v11-integrate/v11-portrait-390x844.png",
+          "viewport": {
+            "width": 390,
+            "height": 844
+          },
+          "bytes": 387065,
+          "sha256": "4d3bae928c2bf4aaf0da175f243642643b0bd8e95fcdfb3b84da8ae72b74c36c",
+          "state": {
+            "viewport": {
+              "width": 390,
+              "height": 844
+            },
+            "rotatePrompt": true,
+            "appInert": true,
+            "combat": true,
+            "bodyScroll": {
+              "width": 390,
+              "height": 844
+            }
+          }
+        },
+        {
+          "file": "shots/v11-integrate/v11-landscape-restored-from-portrait-844x390.png",
+          "viewport": {
+            "width": 844,
+            "height": 390
+          },
+          "bytes": 408232,
+          "sha256": "2fb559ca147e17009c984b1b383b6c86054dc4a6ad77170615cb92a731ad36bd",
+          "state": {
+            "viewport": {
+              "width": 844,
+              "height": 390
+            },
+            "rotatePrompt": false,
+            "appInert": false,
+            "combat": true
+          },
+          "kind": "rotation-resume"
+        }
+      ],
+      "viewports": [
+        {
+          "label": "landscape-667x375",
+          "viewport": {
+            "width": 667,
+            "height": 375
+          },
+          "rotatePrompt": false,
+          "appInert": false,
+          "combat": true,
+          "bodyScroll": {
+            "width": 667,
+            "height": 375
+          }
+        },
+        {
+          "label": "landscape-844x390",
+          "viewport": {
+            "width": 844,
+            "height": 390
+          },
+          "rotatePrompt": false,
+          "appInert": false,
+          "combat": true,
+          "bodyScroll": {
+            "width": 844,
+            "height": 390
+          }
+        },
+        {
+          "label": "desktop-1440x900",
+          "viewport": {
+            "width": 1440,
+            "height": 900
+          },
+          "rotatePrompt": false,
+          "appInert": false,
+          "combat": true,
+          "bodyScroll": {
+            "width": 1440,
+            "height": 900
+          }
+        },
+        {
+          "label": "portrait-390x844",
+          "viewport": {
+            "width": 390,
+            "height": 844
+          },
+          "rotatePrompt": true,
+          "appInert": true,
+          "combat": true,
+          "bodyScroll": {
+            "width": 390,
+            "height": 844
+          }
+        }
+      ]
+    }
+  ],
+  "external": [],
+  "failed": [],
+  "errors": [],
+  "rotation": {
+    "v10": {
+      "portrait": {
+        "prompt": true,
+        "appInert": true,
+        "combat": true
+      },
+      "landscapeResume": {
+        "viewport": {
+          "width": 844,
+          "height": 390
+        },
+        "rotatePrompt": false,
+        "appInert": false,
+        "combat": true
+      }
+    },
+    "v11": {
+      "portrait": {
+        "prompt": true,
+        "appInert": true,
+        "combat": true
+      },
+      "landscapeResume": {
+        "viewport": {
+          "width": 844,
+          "height": 390
+        },
+        "rotatePrompt": false,
+        "appInert": false,
+        "combat": true
+      }
+    }
+  },
+  "visualReview": {
+    "status": "pass",
+    "method": "Manually inspected v10/v11 side-by-side image pairs at all four target viewports and checked DOM scene bounds/scroll dimensions.",
+    "findings": [
+      "No visible card, control, enemy, or scene overlap; key content remains inside the viewport at 667x375, 844x390, and 1440x900.",
+      "Portrait 390x844 shows the centered rotate-to-landscape prompt over the scene; gameplay is inert while portrait.",
+      "Resizing the same portrait session to 844x390 hides the prompt, restores the app, and keeps the combat scene active.",
+      "Document scroll dimensions match the viewport at each requested size; no page overflow detected.",
+      "v10 and v11 layouts remain coherent in the side-by-side comparison; v11 combat scene and hand remain fully visible."
+    ]
+  },
+  "pass": true
+}

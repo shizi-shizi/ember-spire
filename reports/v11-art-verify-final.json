@@ -1,0 +1,2525 @@
+{
+  "created": "2026-12-17T01:04:53.561922+00:00",
+  "reports": {
+    "core": {
+      "created": "2026-12-17T01:04:26.385673+00:00",
+      "syntax": [
+        {
+          "path": "js/ai.js",
+          "pass": true
+        },
+        {
+          "path": "js/audio.js",
+          "pass": true
+        },
+        {
+          "path": "js/autotest.js",
+          "pass": true
+        },
+        {
+          "path": "js/cards.js",
+          "pass": true
+        },
+        {
+          "path": "js/combat.js",
+          "pass": true
+        },
+        {
+          "path": "js/core.js",
+          "pass": true
+        },
+        {
+          "path": "js/data/cards.js",
+          "pass": true
+        },
+        {
+          "path": "js/data/characters.js",
+          "pass": true
+        },
+        {
+          "path": "js/data/enemies.js",
+          "pass": true
+        },
+        {
+          "path": "js/data/events.js",
+          "pass": true
+        },
+        {
+          "path": "js/data/relics.js",
+          "pass": true
+        },
+        {
+          "path": "js/enemies.js",
+          "pass": true
+        },
+        {
+          "path": "js/events.js",
+          "pass": true
+        },
+        {
+          "path": "js/fx.js",
+          "pass": true
+        },
+        {
+          "path": "js/map.js",
+          "pass": true
+        },
+        {
+          "path": "js/relics.js",
+          "pass": true
+        },
+        {
+          "path": "js/storage.js",
+          "pass": true
+        },
+        {
+          "path": "js/ui.js",
+          "pass": true
+        },
+        {
+          "path": "tools/v10-art-shots.cjs",
+          "pass": true
+        },
+        {
+          "path": "tools/v10-audio-lab.cjs",
+          "pass": true
+        },
+        {
+          "path": "tools/v10-audio-measure.cjs",
+          "pass": true
+        },
+        {
+          "path": "tools/v10-audio-offline.cjs",
+          "pass": true
+        },
+        {
+          "path": "tools/v10-audio-shots.cjs",
+          "pass": true
+        },
+        {
+          "path": "tools/v10-audio-states.cjs",
+          "pass": true
+        },
+        {
+          "path": "tools/v10-depth-engine.cjs",
+          "pass": true
+        },
+        {
+          "path": "tools/v10-depth-offline.cjs",
+          "pass": true
+        },
+        {
+          "path": "tools/v10-depth-seeds.cjs",
+          "pass": true
+        },
+        {
+          "path": "tools/v10-depth-simulate.cjs",
+          "pass": true
+        },
+        {
+          "path": "tools/v10-fx-browser.cjs",
+          "pass": true
+        },
+        {
+          "path": "tools/v10-fx-offline.cjs",
+          "pass": true
+        },
+        {
+          "path": "tools/v10-fx-perf-baseline.cjs",
+          "pass": true
+        },
+        {
+          "path": "tools/v10-fx-perf.cjs",
+          "pass": true
+        },
+        {
+          "path": "tools/v10-fx-settings.cjs",
+          "pass": true
+        },
+        {
+          "path": "tools/v10-fx-shots.cjs",
+          "pass": true
+        },
+        {
+          "path": "tools/v10-integration-check.cjs",
+          "pass": true
+        },
+        {
+          "path": "tools/v11-art-css-preview.cjs",
+          "pass": true
+        },
+        {
+          "path": "tools/v11-art-shots.cjs",
+          "pass": true
+        },
+        {
+          "path": "tools/v11-art-verify-browser.cjs",
+          "pass": true
+        },
+        {
+          "path": "tools/v11-art-verify-offline.cjs",
+          "pass": true
+        },
+        {
+          "path": "tools/v11-art-verify-perf-control.cjs",
+          "pass": true
+        },
+        {
+          "path": "tools/v11-art-verify-perf.cjs",
+          "pass": true
+        },
+        {
+          "path": "tools/v6-evidence.cjs",
+          "pass": true
+        },
+        {
+          "path": "tools/v6-fx-evidence.cjs",
+          "pass": true
+        },
+        {
+          "path": "tools/v7-art-evidence.cjs",
+          "pass": true
+        },
+        {
+          "path": "tools/v7-art-performance.cjs",
+          "pass": true
+        },
+        {
+          "path": "tools/v7-card-art.cjs",
+          "pass": true
+        },
+        {
+          "path": "tools/v7-card-contact.cjs",
+          "pass": true
+        },
+        {
+          "path": "tools/v7-perf-io.cjs",
+          "pass": true
+        },
+        {
+          "path": "tools/v7-perf-package-check.cjs",
+          "pass": true
+        },
+        {
+          "path": "tools/v7-perf-package-proof.cjs",
+          "pass": true
+        },
+        {
+          "path": "tools/v7-perf-package-runtime.js",
+          "pass": true
+        },
+        {
+          "path": "tools/v7-perf-portrait-proof.cjs",
+          "pass": true
+        },
+        {
+          "path": "tools/v7-perf-trace.cjs",
+          "pass": true
+        },
+        {
+          "path": "tools/v7-perf-visual.cjs",
+          "pass": true
+        },
+        {
+          "path": "tools/v8-content-browser.cjs",
+          "pass": true
+        },
+        {
+          "path": "tools/v8-content-engine.cjs",
+          "pass": true
+        },
+        {
+          "path": "tools/v8-content-fullscreen.cjs",
+          "pass": true
+        },
+        {
+          "path": "tools/v8-content-legacy.cjs",
+          "pass": true
+        },
+        {
+          "path": "tools/v8-content-simulate.cjs",
+          "pass": true
+        },
+        {
+          "path": "tools/v8-fx-browser.cjs",
+          "pass": true
+        },
+        {
+          "path": "tools/v8-fx-perf.cjs",
+          "pass": true
+        },
+        {
+          "path": "tools/v8-fx-smoke.cjs",
+          "pass": true
+        },
+        {
+          "path": "tools/v8-fx-verify.cjs",
+          "pass": true
+        },
+        {
+          "path": "tools/v8-merge-acceptance.cjs",
+          "pass": true
+        },
+        {
+          "path": "tools/v8-merge-contracts.cjs",
+          "pass": true
+        },
+        {
+          "path": "tools/v8-merge-hooks.cjs",
+          "pass": true
+        },
+        {
+          "path": "tools/v8-merge-legacy.cjs",
+          "pass": true
+        },
+        {
+          "path": "tools/v8-merge-regression.cjs",
+          "pass": true
+        },
+        {
+          "path": "tools/v8-merge-retention.cjs",
+          "pass": true
+        },
+        {
+          "path": "tools/v9-art-check.cjs",
+          "pass": true
+        },
+        {
+          "path": "tools/v9-art-package.cjs",
+          "pass": true
+        },
+        {
+          "path": "tools/v9-art.cjs",
+          "pass": true
+        },
+        {
+          "path": "tools/v9-audio-ablation.cjs",
+          "pass": true
+        },
+        {
+          "path": "tools/v9-audio-frames.cjs",
+          "pass": true
+        },
+        {
+          "path": "tools/v9-audio-lab.cjs",
+          "pass": true
+        },
+        {
+          "path": "tools/v9-audio-measure.cjs",
+          "pass": true
+        },
+        {
+          "path": "tools/v9-audio-shots.cjs",
+          "pass": true
+        },
+        {
+          "path": "tools/v9-audio-states.cjs",
+          "pass": true
+        },
+        {
+          "path": "tools/v9-capture-scene-composites.cjs",
+          "pass": true
+        },
+        {
+          "path": "tools/v9-controls.cjs",
+          "pass": true
+        },
+        {
+          "path": "tools/v9-depth-engine.cjs",
+          "pass": true
+        },
+        {
+          "path": "tools/v9-depth-offline.cjs",
+          "pass": true
+        },
+        {
+          "path": "tools/v9-depth-simulate.cjs",
+          "pass": true
+        },
+        {
+          "path": "tools/v9-depth-verify.cjs",
+          "pass": true
+        },
+        {
+          "path": "tools/v9-integration-shots.cjs",
+          "pass": true
+        },
+        {
+          "path": "tools/v9-perf-composite-experiment.cjs",
+          "pass": true
+        },
+        {
+          "path": "tools/v9-perf-iterations.cjs",
+          "pass": true
+        },
+        {
+          "path": "tools/v9-perf-probe-run.cjs",
+          "pass": true
+        },
+        {
+          "path": "tools/v9-perf-probe.cjs",
+          "pass": true
+        },
+        {
+          "path": "tests/assets.test.cjs",
+          "pass": true
+        },
+        {
+          "path": "tests/audio-measure.cjs",
+          "pass": true
+        },
+        {
+          "path": "tests/browser.cjs",
+          "pass": true
+        },
+        {
+          "path": "tests/engine.test.cjs",
+          "pass": true
+        },
+        {
+          "path": "tests/harness.cjs",
+          "pass": true
+        },
+        {
+          "path": "tests/rapid-touch.cjs",
+          "pass": true
+        },
+        {
+          "path": "tests/robustness.cjs",
+          "pass": true
+        },
+        {
+          "path": "tests/round3-screenshots.cjs",
+          "pass": true
+        },
+        {
+          "path": "tests/simulate-v5.cjs",
+          "pass": true
+        },
+        {
+          "path": "tests/simulate.cjs",
+          "pass": true
+        },
+        {
+          "path": "tests/v4-acceptance.cjs",
+          "pass": true
+        },
+        {
+          "path": "tests/v5-acceptance.cjs",
+          "pass": true
+        },
+        {
+          "path": "tests/v5-integration.cjs",
+          "pass": true
+        },
+        {
+          "path": "tests/v5-performance.cjs",
+          "pass": true
+        },
+        {
+          "path": "tests/v6-acceptance.cjs",
+          "pass": true
+        },
+        {
+          "path": "tests/v6-performance.cjs",
+          "pass": true
+        },
+        {
+          "path": "tests/v7-acceptance.cjs",
+          "pass": true
+        },
+        {
+          "path": "tests/v7-depth-ai.cjs",
+          "pass": true
+        },
+        {
+          "path": "tests/v7-depth-browser.cjs",
+          "pass": true
+        },
+        {
+          "path": "tests/v7-depth-cards.cjs",
+          "pass": true
+        },
+        {
+          "path": "tests/v7-depth-fullscreen.cjs",
+          "pass": true
+        },
+        {
+          "path": "tests/v7-depth-integration.cjs",
+          "pass": true
+        },
+        {
+          "path": "tests/v7-depth-legacy.cjs",
+          "pass": true
+        },
+        {
+          "path": "tests/v7-depth-simulate.cjs",
+          "pass": true
+        },
+        {
+          "path": "tests/v7-depth-world.cjs",
+          "pass": true
+        },
+        {
+          "path": "tests/v7-merge-hooks.cjs",
+          "pass": true
+        },
+        {
+          "path": "tests/v7-perf-fx.cjs",
+          "pass": true
+        },
+        {
+          "path": "tests/v7-perf-smoke.cjs",
+          "pass": true
+        },
+        {
+          "path": "tests/v7-perf.cjs",
+          "pass": true
+        }
+      ],
+      "pythonSyntax": [
+        {
+          "path": "build.py",
+          "pass": true
+        },
+        {
+          "path": "tools/v11-art-shots-sheets.py",
+          "pass": true
+        },
+        {
+          "path": "tools/v11-art-assets.py",
+          "pass": true
+        },
+        {
+          "path": "tools/v11-art-verify-core.py",
+          "pass": true
+        },
+        {
+          "path": "tools/v11-art-shots-summary.py",
+          "pass": true
+        },
+        {
+          "path": "tools/v11-art-verify-final.py",
+          "pass": true
+        }
+      ],
+      "tests": [
+        {
+          "path": "tests/engine.test.cjs",
+          "pass": true,
+          "output": {
+            "version": "10.0.0",
+            "pass": true,
+            "checks": [
+              {
+                "name": "确定性地图",
+                "pass": true
+              },
+              {
+                "name": "双幕路线各12层",
+                "pass": true
+              },
+              {
+                "name": "首层可达",
+                "pass": true
+              },
+              {
+                "name": "内容下限",
+                "pass": true
+              },
+              {
+                "name": "角色初始牌组",
+                "pass": true
+              },
+              {
+                "name": "三条构筑均有多套独立牌图",
+                "pass": true,
+                "detail": {
+                  "ember": [
+                    "ember-seal",
+                    "ember-lantern"
+                  ],
+                  "poison": [
+                    "poison-lotus",
+                    "poison-moth"
+                  ],
+                  "guard": [
+                    "guard-mirror",
+                    "guard-knot"
+                  ]
+                }
+              },
+              {
+                "name": "每张牌效果文案存在",
+                "pass": true,
+                "detail": []
+              },
+              {
+                "name": "青玉蛊仅强化每场战斗的首次施毒",
+                "pass": true
+              },
+              {
+                "name": "灼烧在敌人行动后爆发并先削格挡",
+                "pass": true
+              },
+              {
+                "name": "中毒在敌人行动前无视格挡且只衰减一层",
+                "pass": true
+              },
+              {
+                "name": "玩家受到灼烧后有完整回合应对",
+                "pass": true
+              },
+              {
+                "name": "玩家格挡可抵消回合末灼烧",
+                "pass": true
+              },
+              {
+                "name": "三流派分支淬炼会生成不同效果",
+                "pass": true
+              },
+              {
+                "name": "灼烧和中毒牌面规则有明确区分",
+                "pass": true
+              },
+              {
+                "name": "卡牌效果均由规则原语覆盖",
+                "pass": true,
+                "detail": []
+              },
+              {
+                "name": "战斗抽5张牌",
+                "pass": true
+              },
+              {
+                "name": "燃牌生成余烬并移出循环",
+                "pass": true
+              },
+              {
+                "name": "多段伤害结算",
+                "pass": true
+              },
+              {
+                "name": "敌方中毒结算",
+                "pass": true
+              },
+              {
+                "name": "地图战斗/奖励闭环",
+                "pass": true
+              },
+              {
+                "name": "事件数据可选",
+                "pass": true
+              },
+              {
+                "name": "事件效果返回地图",
+                "pass": true
+              },
+              {
+                "name": "商店库存与删牌",
+                "pass": true
+              },
+              {
+                "name": "第一幕Boss转入幕间",
+                "pass": true
+              },
+              {
+                "name": "第二幕Boss可结算胜利",
+                "pass": true
+              },
+              {
+                "name": "存档读写",
+                "pass": true
+              },
+              {
+                "name": "v2局内存档可恢复",
+                "pass": true
+              },
+              {
+                "name": "v1局内存档迁移",
+                "pass": true
+              },
+              {
+                "name": "损坏存档安全回退",
+                "pass": true
+              },
+              {
+                "name": "v5牌池数量与流派分布",
+                "pass": true,
+                "detail": {
+                  "ember": 9,
+                  "poison": 9,
+                  "guard": 9,
+                  "neutral": 10
+                }
+              },
+              {
+                "name": "每张v5牌升级改变效果数值",
+                "pass": true,
+                "detail": []
+              },
+              {
+                "name": "新牌含先天、留手与燃牌词条数据",
+                "pass": true
+              },
+              {
+                "name": "v10余烬转化牌与升级登记",
+                "pass": true
+              },
+              {
+                "name": "加权奖励无重复且新牌权重生效",
+                "pass": true
+              },
+              {
+                "name": "先天牌进入战斗起手",
+                "pass": true
+              },
+              {
+                "name": "留手牌保留至下一回合",
+                "pass": true
+              },
+              {
+                "name": "焚尽牌逐张触发燃牌并打出本牌",
+                "pass": true,
+                "detail": {
+                  "burns": 4,
+                  "exhaust": 4
+                }
+              },
+              {
+                "name": "焚牌触发致死被动时先完成焚尽牌结算",
+                "pass": true
+              },
+              {
+                "name": "荆衣 · 燃牌解除，次回合重披",
+                "pass": true
+              },
+              {
+                "name": "催漏 · 回收推迟暴怒",
+                "pass": true
+              },
+              {
+                "name": "纸税 · 第三张添残忆，燃技能免税",
+                "pass": true
+              },
+              {
+                "name": "隔火 · 先燃牌再施加灼烧",
+                "pass": true
+              },
+              {
+                "name": "精英与塔主词缀固定种子预告且不消耗路线随机数",
+                "pass": true
+              },
+              {
+                "name": "荆衣 · 进阶III加厚，进阶V须燃攻击拆除",
+                "pass": true
+              },
+              {
+                "name": "催漏 · 进阶III增力，进阶V缩短倒计时",
+                "pass": true
+              },
+              {
+                "name": "纸税 · 进阶III加盾，进阶V提前收税",
+                "pass": true
+              },
+              {
+                "name": "隔火 · 进阶III延长封火，进阶V需要连燃两张",
+                "pass": true
+              },
+              {
+                "name": "还魂笔 · 第二燃自动回收并返能量",
+                "pass": true
+              },
+              {
+                "name": "百毒瓮 · 已中毒目标加五层，每回合一次",
+                "pass": true
+              },
+              {
+                "name": "铸誓机 · 格挡一半转伤",
+                "pass": true
+              },
+              {
+                "name": "添薪 · 燃后烈燃仅抽一次",
+                "pass": true
+              },
+              {
+                "name": "养孢 · 首次回收幽毒牌",
+                "pass": true
+              },
+              {
+                "name": "叠甲 · 第二燃格挡",
+                "pass": true
+              },
+              {
+                "name": "毒烟 · 第二燃点燃中毒目标",
+                "pass": true
+              },
+              {
+                "name": "热铸 · 每回合仅首次回收得格挡",
+                "pass": true
+              },
+              {
+                "name": "药盾 · 首燃技能且有毒敌可消灼烧",
+                "pass": true
+              },
+              {
+                "name": "野火 · 连燃抽牌返能量，回收叠灼烧",
+                "pass": true
+              },
+              {
+                "name": "嫁毒 · 首燃施毒，烈燃反噬",
+                "pass": true
+              },
+              {
+                "name": "归垒 · 首回合扣能量，首次回收攻守兼备",
+                "pass": true
+              },
+              {
+                "name": "飞烬 · 燃牌伤敌，余烬不跨回合",
+                "pass": true
+              },
+              {
+                "name": "酿魂 · 回燃施毒，烈燃灼身",
+                "pass": true
+              },
+              {
+                "name": "披甲 · 降能量，首燃技能提供格挡和反伤",
+                "pass": true
+              },
+              {
+                "name": "余烬转化 · 烈燃加倍输出，消耗上限不变",
+                "pass": true
+              },
+              {
+                "name": "余烬回环 · 首次转化返烬且每回合重置",
+                "pass": true
+              },
+              {
+                "name": "窑心账页 · 卡牌与遗物锻造选项均可结算",
+                "pass": true
+              },
+              {
+                "name": "守炉监 · 灼烧后蓄力的精英轮转可结算",
+                "pass": true
+              },
+              {
+                "name": "阿烛每回合首次燃牌获得额外余烬",
+                "pass": true
+              },
+              {
+                "name": "阿烛绝式灼烧虚弱与格挡结算",
+                "pass": true
+              }
+            ]
+          },
+          "stderr": ""
+        },
+        {
+          "path": "tests/assets.test.cjs",
+          "pass": true,
+          "output": "PASS 229 manifest hashes: 194 SVG + 35 WebP; nested references local; all 28 portraits and card art registered.\n",
+          "stderr": ""
+        }
+      ],
+      "ownership": [
+        {
+          "path": "index.html",
+          "sha256": "1307b069cd2069a5f7edb194819a63e749b788fcb8e7109f680cb42596664541",
+          "pass": true
+        },
+        {
+          "path": "build.py",
+          "sha256": "5d7a7fd69398251e00a13b63736959b76d11cc258ff98b87f55998690f0377a7",
+          "pass": true
+        },
+        {
+          "path": "js/ai.js",
+          "sha256": "abb8933171e93fda2a8327227594d8889a272dbb2e1fbaacfa0f748607813a61",
+          "pass": true
+        },
+        {
+          "path": "js/audio.js",
+          "sha256": "0f429682995f625dab1b3ce95e7e7015b7c0b0cac6b3b6fd600666b6064cccd7",
+          "pass": true
+        },
+        {
+          "path": "js/autotest.js",
+          "sha256": "bdcb86f01b847ef6449d9c9d8e21ca87f3d090316abcb1eb5caf82284c8a6ad2",
+          "pass": true
+        },
+        {
+          "path": "js/cards.js",
+          "sha256": "4d24645bb4e566a590a578d7f3b2b8f6d7dfd38414d29547a181b4c2a8a181e7",
+          "pass": true
+        },
+        {
+          "path": "js/combat.js",
+          "sha256": "78282a71fa83faf6a886720ff29545c3e9f6bd9aacefbcc9537093b42c0f7488",
+          "pass": true
+        },
+        {
+          "path": "js/core.js",
+          "sha256": "5ee592c0475f07c29b35a8363f9eb859da672db2ed351f25d28705b3b114fb57",
+          "pass": true
+        },
+        {
+          "path": "js/enemies.js",
+          "sha256": "fcb5e2e22fec13ca93cc557fb9e0f7893867bb9b619f1b476386f0737ae692ff",
+          "pass": true
+        },
+        {
+          "path": "js/events.js",
+          "sha256": "3c0d9e1d6e88c261c4d70522926578fe331ebff2e3d36dc05195f5e18f88403d",
+          "pass": true
+        },
+        {
+          "path": "js/fx.js",
+          "sha256": "a38ee9f2b9172581657f70ba97b33c8d64a7237c2f0d47a22c638cf5974280ee",
+          "pass": true
+        },
+        {
+          "path": "js/map.js",
+          "sha256": "31773ba88a197256a946c702ef81c5ca7ade69b27849f52cb32ff672927ef589",
+          "pass": true
+        },
+        {
+          "path": "js/relics.js",
+          "sha256": "08fa379af872203ecc57bcab093bbbc42d7a774b9bb05b0b0b40309ba38eaa95",
+          "pass": true
+        },
+        {
+          "path": "js/storage.js",
+          "sha256": "6756cfeca1acb2f57f677443c7832b2a2b0762fe50f74e2bb4f84cbdabce530b",
+          "pass": true
+        },
+        {
+          "path": "js/ui.js",
+          "sha256": "3992cecc1e8e52f51cb545aefe7cec904deee83b5098069d76e9f204c6500768",
+          "pass": true
+        },
+        {
+          "path": "js/data/cards.js",
+          "sha256": "b1356fad6699842fe0ce2ccb9681417ff43c44f2e409602e7ae7cd8503b400cb",
+          "pass": true
+        },
+        {
+          "path": "js/data/characters.js",
+          "sha256": "71481cc644aab3ebf75f0f46acea93f8f4136e0aedf61625b5a1d69a6e062dc3",
+          "pass": true
+        },
+        {
+          "path": "js/data/enemies.js",
+          "sha256": "51161adc228e04358a6308e92bc7f39ee5a40912b48faeab91bc20f6c4d23210",
+          "pass": true
+        },
+        {
+          "path": "js/data/events.js",
+          "sha256": "fefefbf90785a7530a8e029f989bc4c04a1a73b90aae630b3bf7ac1dd1e59873",
+          "pass": true
+        },
+        {
+          "path": "js/data/relics.js",
+          "sha256": "50b7800ba611df1be2e03fa9315b12324f3a1a08ec60139ae110312cadab26f8",
+          "pass": true
+        },
+        {
+          "path": "tests/assets.test.cjs",
+          "sha256": "5cfeb744710f80f57ead36d722673e3bfd1b96aaef892b2e34942ceb14cae421",
+          "pass": true
+        },
+        {
+          "path": "tests/audio-measure.cjs",
+          "sha256": "656b7041e48e70dc6ec9a10d2e381ee7119b3961ca6546f7ea6a9157c27e9822",
+          "pass": true
+        },
+        {
+          "path": "tests/browser.cjs",
+          "sha256": "4673c87df6bdc8e9b42c16e6f5f34b9e3be8ae620caefdcb42268f4f06e79b27",
+          "pass": true
+        },
+        {
+          "path": "tests/engine.test.cjs",
+          "sha256": "5cba9af5123a04f65ca103e882d1a48c593d211186805495865a0701214c2cfb",
+          "pass": true
+        },
+        {
+          "path": "tests/harness.cjs",
+          "sha256": "e85469b4f49becae302b4ec35a43449f33bbc99a19d873eedbbdbbebd71c513a",
+          "pass": true
+        },
+        {
+          "path": "tests/rapid-touch.cjs",
+          "sha256": "36c89c794025de1a13d8c83d626618c77e4d16b7ed750eabbaa411310488b13e",
+          "pass": true
+        },
+        {
+          "path": "tests/robustness.cjs",
+          "sha256": "45fda7c80b7896496f3a88329a23296a5f29c8cf325cff92d4b78d03fa77c543",
+          "pass": true
+        },
+        {
+          "path": "tests/round3-screenshots.cjs",
+          "sha256": "6df7f301a49f477d51a507ad40bbe9d6c1dc7f07944ba495c1e7d90b4af49bef",
+          "pass": true
+        },
+        {
+          "path": "tests/simulate-v5.cjs",
+          "sha256": "d6df7a2224d68dee873cccc1edf69140a8a7b8540e49b139fbf0d315ec14110d",
+          "pass": true
+        },
+        {
+          "path": "tests/simulate.cjs",
+          "sha256": "7ef94ae93608af999eff211c47fedfeb1366d09da73c46ee144a5064b3218906",
+          "pass": true
+        },
+        {
+          "path": "tests/v4-acceptance.cjs",
+          "sha256": "432861282f176b55ee23d9004851d638b6aee34685c34f23a49b9d0791c49fe4",
+          "pass": true
+        },
+        {
+          "path": "tests/v5-acceptance.cjs",
+          "sha256": "d3ff3052249ec71715bdf3bcf4a0a089d5feef5a802b2e99d5e7cec21b0f8660",
+          "pass": true
+        },
+        {
+          "path": "tests/v5-integration.cjs",
+          "sha256": "cb97fbd5d1596a63e251c2134a17c6b392da5beebf064bd56ba22ed0fdac3ac2",
+          "pass": true
+        },
+        {
+          "path": "tests/v5-performance.cjs",
+          "sha256": "d1bf2c9a466302c444e113a7dab915c070853d59987fe250829b1ff65c7ef817",
+          "pass": true
+        },
+        {
+          "path": "tests/v6-acceptance.cjs",
+          "sha256": "bf98a2e03930d225c175e49aed8eeee715691c104bd422dac5fcbb7742e22e54",
+          "pass": true
+        },
+        {
+          "path": "tests/v6-performance.cjs",
+          "sha256": "c9bf20e96613fc23e4ef58a3ba95c3766af09c49b644e6a21530cf7f3115c166",
+          "pass": true
+        },
+        {
+          "path": "tests/v7-acceptance.cjs",
+          "sha256": "c058e816e802e4bfdb34b8425737a60c04e539c1ec22524706aba6e47e29a1a4",
+          "pass": true
+        },
+        {
+          "path": "tests/v7-depth-ai.cjs",
+          "sha256": "371aaf85d25b47cb018fdb3357fcab538402ef6ae7f22e8441554b54b6e284a0",
+          "pass": true
+        },
+        {
+          "path": "tests/v7-depth-browser.cjs",
+          "sha256": "391a5bcd6422f390974479759735e39729dfdc30e4398ea3c9c1a42d97ca408a",
+          "pass": true
+        },
+        {
+          "path": "tests/v7-depth-cards.cjs",
+          "sha256": "e66bfcf0ec996b46dc49428732ff750f9f5f1b6e3a0828a97756644483ead1f2",
+          "pass": true
+        },
+        {
+          "path": "tests/v7-depth-fullscreen.cjs",
+          "sha256": "2d8411d5718002aa7f93008aec57b75a5a6da9ce8f12faa27a339e007bdb86b6",
+          "pass": true
+        },
+        {
+          "path": "tests/v7-depth-integration.cjs",
+          "sha256": "5060a4b70896476ed4a667811d9189e75ee9c4545bbf7a9c4d05799396ec1cf7",
+          "pass": true
+        },
+        {
+          "path": "tests/v7-depth-legacy.cjs",
+          "sha256": "890bb1dcb66f29280828098c2e7d276f3fe4024347e40941154f4e33830f033e",
+          "pass": true
+        },
+        {
+          "path": "tests/v7-depth-simulate.cjs",
+          "sha256": "06cb278001c84c4bacd174459ce354c850b56cf65262f669bb09473b3d1938a1",
+          "pass": true
+        },
+        {
+          "path": "tests/v7-depth-world.cjs",
+          "sha256": "bbc47120eb1af6b16a47149394f7be46394cfd56e5ffd49c287f7b652a77dd83",
+          "pass": true
+        },
+        {
+          "path": "tests/v7-merge-hooks.cjs",
+          "sha256": "3ead4bf47b8c53f89f0da5d049e4f06d5c75af91fae47f1de189f8522573a17a",
+          "pass": true
+        },
+        {
+          "path": "tests/v7-perf-fx.cjs",
+          "sha256": "b976e243249601d5fc90a13845033f7a59dcfe8242061815399f3bfdeb87184a",
+          "pass": true
+        },
+        {
+          "path": "tests/v7-perf-smoke.cjs",
+          "sha256": "79b50c4bea5b43e49c9e5bf90226608ca777e875f8d9929c84f08f42d236a9db",
+          "pass": true
+        },
+        {
+          "path": "tests/v7-perf.cjs",
+          "sha256": "3c13bdf2498deeb0af97aea4f42dea67f36894881bc7cb638ae1d25df5710fa1",
+          "pass": true
+        }
+      ],
+      "pass": true
+    },
+    "build": {
+      "format": "lossless-deflate-base85",
+      "output": "dist/ember-spire-single.html",
+      "bytes": 4707102,
+      "sha256": "cdb86fbbce4308552bb9f2bfbb9f326ad67af961a79d466e4e30e339686a70fe",
+      "uniqueAssets": 208,
+      "aliases": 21,
+      "assetBytes": 3410862,
+      "sourceJsBytes": 964814,
+      "sourceCssBytes": 199666,
+      "imageTransform": "none; embedded asset bytes match originals exactly",
+      "portraitWidth": null,
+      "encodedAssetBytes": 4263940,
+      "sourceJsPackedBytes": 340139,
+      "sourceCssPackedBytes": 65108,
+      "runtimeBytes": 6898
+    },
+    "browser": {
+      "test": "v11-art UI/audio/orientation/offline",
+      "cases": [
+        {
+          "file": "index.html",
+          "initial": {
+            "version": "10.0.0",
+            "scene": "menu",
+            "saveVersion": 3
+          },
+          "scenes": {
+            "map": "map",
+            "battle": "battle",
+            "elite": "elite",
+            "boss": "boss",
+            "lowHp": "lowHP"
+          },
+          "persisted": {
+            "reducedDynamics": true,
+            "stored": true
+          },
+          "settingsAfterReload": true,
+          "settingsScreenshot": "shots/v11-art/verify/settings-844x390.png",
+          "hitTier": {
+            "kind": "hit",
+            "options": {
+              "tier": 2,
+              "pitch": 0.96,
+              "gain": 1
+            }
+          },
+          "portrait": {
+            "prompt": true,
+            "inert": true
+          },
+          "landscape": {
+            "prompt": false,
+            "inert": false,
+            "combat": true
+          }
+        },
+        {
+          "file": "dist/ember-spire-single.html",
+          "initial": {
+            "version": "10.0.0",
+            "scene": "menu",
+            "saveVersion": 3
+          },
+          "scenes": {
+            "map": "map",
+            "battle": "battle",
+            "elite": "elite",
+            "boss": "boss",
+            "lowHp": "lowHP"
+          },
+          "persisted": {
+            "reducedDynamics": true,
+            "stored": true
+          },
+          "settingsAfterReload": true,
+          "settingsScreenshot": null,
+          "hitTier": {
+            "kind": "hit",
+            "options": {
+              "tier": 2,
+              "pitch": 0.96,
+              "gain": 1
+            }
+          },
+          "portrait": {
+            "prompt": true,
+            "inert": true
+          },
+          "landscape": {
+            "prompt": false,
+            "inert": false,
+            "combat": true
+          }
+        }
+      ],
+      "errors": [],
+      "external": [],
+      "failed": [],
+      "pass": true,
+      "browser": "160.0.8195.19"
+    },
+    "offline": {
+      "limitation": "Historical versions/ checkpoints are absent in this lane. Uses the supplied .tools/v7-unpacked.html and a byte-identical rebuilt v10 baseline, plus synthetic v1/v2 schema-field removal fixtures derived from those real saves. Does not claim v1-v6/v8-v9 migration reruns.",
+      "sources": [
+        {
+          "synthetic": false,
+          "source": "v7",
+          "product": "7.0.0",
+          "seed": 770001,
+          "rows": 12,
+          "sha256": "fcaa112cf59973e29ef6dae5dd43dc967692fb9e3746ede8a3d0cb212deebd26",
+          "schema": 2
+        },
+        {
+          "synthetic": false,
+          "source": "v10",
+          "product": "10.0.0",
+          "seed": 770002,
+          "rows": 12,
+          "sha256": "39730bedae3855c46b3324841c0f62f506c27a36224986fe7d4716503b5093b3",
+          "schema": 3
+        },
+        {
+          "synthetic": true,
+          "source": "schema1",
+          "product": "10.0.0",
+          "seed": 770003,
+          "rows": 12,
+          "sha256": "39730bedae3855c46b3324841c0f62f506c27a36224986fe7d4716503b5093b3",
+          "schema": 1
+        },
+        {
+          "synthetic": true,
+          "source": "schema2",
+          "product": "10.0.0",
+          "seed": 770004,
+          "rows": 12,
+          "sha256": "39730bedae3855c46b3324841c0f62f506c27a36224986fe7d4716503b5093b3",
+          "schema": 2
+        }
+      ],
+      "targets": [
+        {
+          "format": "folder",
+          "source": "v7",
+          "fixture": "map",
+          "schema": 3,
+          "phase": "map",
+          "seedPreserved": true,
+          "rngPreserved": true,
+          "weeklyPreserved": true,
+          "continued": true,
+          "valid": true
+        },
+        {
+          "format": "folder",
+          "source": "v7",
+          "fixture": "battle",
+          "schema": 3,
+          "phase": "battle",
+          "seedPreserved": true,
+          "rngPreserved": true,
+          "weeklyPreserved": true,
+          "keptFuel": true,
+          "recoverable": true,
+          "continued": true,
+          "valid": true
+        },
+        {
+          "format": "folder",
+          "source": "v10",
+          "fixture": "map",
+          "schema": 3,
+          "phase": "map",
+          "seedPreserved": true,
+          "rngPreserved": true,
+          "weeklyPreserved": true,
+          "continued": true,
+          "valid": true
+        },
+        {
+          "format": "folder",
+          "source": "v10",
+          "fixture": "battle",
+          "schema": 3,
+          "phase": "battle",
+          "seedPreserved": true,
+          "rngPreserved": true,
+          "weeklyPreserved": true,
+          "keptFuel": true,
+          "recoverable": true,
+          "continued": true,
+          "valid": true
+        },
+        {
+          "format": "folder",
+          "source": "v10",
+          "fixture": "weekly",
+          "schema": 3,
+          "phase": "battle",
+          "seedPreserved": true,
+          "rngPreserved": true,
+          "weeklyPreserved": true,
+          "sameWeeklySeed": true,
+          "bossVariantPreserved": true,
+          "continued": true,
+          "valid": true
+        },
+        {
+          "format": "folder",
+          "source": "schema1",
+          "fixture": "map",
+          "schema": 3,
+          "phase": "map",
+          "seedPreserved": true,
+          "rngPreserved": true,
+          "weeklyPreserved": true,
+          "continued": true,
+          "valid": true
+        },
+        {
+          "format": "folder",
+          "source": "schema1",
+          "fixture": "battle",
+          "schema": 3,
+          "phase": "battle",
+          "seedPreserved": true,
+          "rngPreserved": true,
+          "weeklyPreserved": true,
+          "keptFuel": true,
+          "recoverable": false,
+          "continued": true,
+          "valid": true
+        },
+        {
+          "format": "folder",
+          "source": "schema2",
+          "fixture": "map",
+          "schema": 3,
+          "phase": "map",
+          "seedPreserved": true,
+          "rngPreserved": true,
+          "weeklyPreserved": true,
+          "continued": true,
+          "valid": true
+        },
+        {
+          "format": "folder",
+          "source": "schema2",
+          "fixture": "battle",
+          "schema": 3,
+          "phase": "battle",
+          "seedPreserved": true,
+          "rngPreserved": true,
+          "weeklyPreserved": true,
+          "keptFuel": true,
+          "recoverable": false,
+          "continued": true,
+          "valid": true
+        },
+        {
+          "format": "single",
+          "source": "v7",
+          "fixture": "map",
+          "schema": 3,
+          "phase": "map",
+          "seedPreserved": true,
+          "rngPreserved": true,
+          "weeklyPreserved": true,
+          "continued": true,
+          "valid": true
+        },
+        {
+          "format": "single",
+          "source": "v7",
+          "fixture": "battle",
+          "schema": 3,
+          "phase": "battle",
+          "seedPreserved": true,
+          "rngPreserved": true,
+          "weeklyPreserved": true,
+          "keptFuel": true,
+          "recoverable": true,
+          "continued": true,
+          "valid": true
+        },
+        {
+          "format": "single",
+          "source": "v10",
+          "fixture": "map",
+          "schema": 3,
+          "phase": "map",
+          "seedPreserved": true,
+          "rngPreserved": true,
+          "weeklyPreserved": true,
+          "continued": true,
+          "valid": true
+        },
+        {
+          "format": "single",
+          "source": "v10",
+          "fixture": "battle",
+          "schema": 3,
+          "phase": "battle",
+          "seedPreserved": true,
+          "rngPreserved": true,
+          "weeklyPreserved": true,
+          "keptFuel": true,
+          "recoverable": true,
+          "continued": true,
+          "valid": true
+        },
+        {
+          "format": "single",
+          "source": "v10",
+          "fixture": "weekly",
+          "schema": 3,
+          "phase": "battle",
+          "seedPreserved": true,
+          "rngPreserved": true,
+          "weeklyPreserved": true,
+          "sameWeeklySeed": true,
+          "bossVariantPreserved": true,
+          "continued": true,
+          "valid": true
+        },
+        {
+          "format": "single",
+          "source": "schema1",
+          "fixture": "map",
+          "schema": 3,
+          "phase": "map",
+          "seedPreserved": true,
+          "rngPreserved": true,
+          "weeklyPreserved": true,
+          "continued": true,
+          "valid": true
+        },
+        {
+          "format": "single",
+          "source": "schema1",
+          "fixture": "battle",
+          "schema": 3,
+          "phase": "battle",
+          "seedPreserved": true,
+          "rngPreserved": true,
+          "weeklyPreserved": true,
+          "keptFuel": true,
+          "recoverable": false,
+          "continued": true,
+          "valid": true
+        },
+        {
+          "format": "single",
+          "source": "schema2",
+          "fixture": "map",
+          "schema": 3,
+          "phase": "map",
+          "seedPreserved": true,
+          "rngPreserved": true,
+          "weeklyPreserved": true,
+          "continued": true,
+          "valid": true
+        },
+        {
+          "format": "single",
+          "source": "schema2",
+          "fixture": "battle",
+          "schema": 3,
+          "phase": "battle",
+          "seedPreserved": true,
+          "rngPreserved": true,
+          "weeklyPreserved": true,
+          "keptFuel": true,
+          "recoverable": false,
+          "continued": true,
+          "valid": true
+        }
+      ],
+      "browser": [
+        {
+          "format": "folder",
+          "steps": [
+            "boss",
+            "choice1",
+            "choice2",
+            "finale"
+          ],
+          "selftest": [
+            {
+              "name": "确定性地图",
+              "pass": true
+            },
+            {
+              "name": "双幕路线各12层",
+              "pass": true
+            },
+            {
+              "name": "首层可达",
+              "pass": true
+            },
+            {
+              "name": "内容下限",
+              "pass": true
+            },
+            {
+              "name": "角色初始牌组",
+              "pass": true
+            },
+            {
+              "name": "三条构筑均有多套独立牌图",
+              "pass": true,
+              "detail": {
+                "ember": [
+                  "ember-seal",
+                  "ember-lantern"
+                ],
+                "poison": [
+                  "poison-lotus",
+                  "poison-moth"
+                ],
+                "guard": [
+                  "guard-mirror",
+                  "guard-knot"
+                ]
+              }
+            },
+            {
+              "name": "每张牌效果文案存在",
+              "pass": true,
+              "detail": []
+            },
+            {
+              "name": "青玉蛊仅强化每场战斗的首次施毒",
+              "pass": true
+            },
+            {
+              "name": "灼烧在敌人行动后爆发并先削格挡",
+              "pass": true
+            },
+            {
+              "name": "中毒在敌人行动前无视格挡且只衰减一层",
+              "pass": true
+            },
+            {
+              "name": "玩家受到灼烧后有完整回合应对",
+              "pass": true
+            },
+            {
+              "name": "玩家格挡可抵消回合末灼烧",
+              "pass": true
+            },
+            {
+              "name": "三流派分支淬炼会生成不同效果",
+              "pass": true
+            },
+            {
+              "name": "灼烧和中毒牌面规则有明确区分",
+              "pass": true
+            },
+            {
+              "name": "卡牌效果均由规则原语覆盖",
+              "pass": true,
+              "detail": []
+            },
+            {
+              "name": "战斗抽5张牌",
+              "pass": true
+            },
+            {
+              "name": "燃牌生成余烬并移出循环",
+              "pass": true
+            },
+            {
+              "name": "多段伤害结算",
+              "pass": true
+            },
+            {
+              "name": "敌方中毒结算",
+              "pass": true
+            },
+            {
+              "name": "地图战斗/奖励闭环",
+              "pass": true
+            },
+            {
+              "name": "事件数据可选",
+              "pass": true
+            },
+            {
+              "name": "事件效果返回地图",
+              "pass": true
+            },
+            {
+              "name": "商店库存与删牌",
+              "pass": true
+            },
+            {
+              "name": "第一幕Boss转入幕间",
+              "pass": true
+            },
+            {
+              "name": "第二幕Boss可结算胜利",
+              "pass": true
+            },
+            {
+              "name": "存档读写",
+              "pass": true
+            },
+            {
+              "name": "v2局内存档可恢复",
+              "pass": true
+            },
+            {
+              "name": "v1局内存档迁移",
+              "pass": true
+            },
+            {
+              "name": "损坏存档安全回退",
+              "pass": true
+            },
+            {
+              "name": "v5牌池数量与流派分布",
+              "pass": true,
+              "detail": {
+                "ember": 9,
+                "poison": 9,
+                "guard": 9,
+                "neutral": 10
+              }
+            },
+            {
+              "name": "每张v5牌升级改变效果数值",
+              "pass": true,
+              "detail": []
+            },
+            {
+              "name": "新牌含先天、留手与燃牌词条数据",
+              "pass": true
+            },
+            {
+              "name": "v10余烬转化牌与升级登记",
+              "pass": true
+            },
+            {
+              "name": "加权奖励无重复且新牌权重生效",
+              "pass": true
+            },
+            {
+              "name": "先天牌进入战斗起手",
+              "pass": true
+            },
+            {
+              "name": "留手牌保留至下一回合",
+              "pass": true
+            },
+            {
+              "name": "焚尽牌逐张触发燃牌并打出本牌",
+              "pass": true,
+              "detail": {
+                "burns": 4,
+                "exhaust": 4
+              }
+            },
+            {
+              "name": "焚牌触发致死被动时先完成焚尽牌结算",
+              "pass": true
+            },
+            {
+              "name": "荆衣 · 燃牌解除，次回合重披",
+              "pass": true
+            },
+            {
+              "name": "催漏 · 回收推迟暴怒",
+              "pass": true
+            },
+            {
+              "name": "纸税 · 第三张添残忆，燃技能免税",
+              "pass": true
+            },
+            {
+              "name": "隔火 · 先燃牌再施加灼烧",
+              "pass": true
+            },
+            {
+              "name": "精英与塔主词缀固定种子预告且不消耗路线随机数",
+              "pass": true
+            },
+            {
+              "name": "荆衣 · 进阶III加厚，进阶V须燃攻击拆除",
+              "pass": true
+            },
+            {
+              "name": "催漏 · 进阶III增力，进阶V缩短倒计时",
+              "pass": true
+            },
+            {
+              "name": "纸税 · 进阶III加盾，进阶V提前收税",
+              "pass": true
+            },
+            {
+              "name": "隔火 · 进阶III延长封火，进阶V需要连燃两张",
+              "pass": true
+            },
+            {
+              "name": "还魂笔 · 第二燃自动回收并返能量",
+              "pass": true
+            },
+            {
+              "name": "百毒瓮 · 已中毒目标加五层，每回合一次",
+              "pass": true
+            },
+            {
+              "name": "铸誓机 · 格挡一半转伤",
+              "pass": true
+            },
+            {
+              "name": "添薪 · 燃后烈燃仅抽一次",
+              "pass": true
+            },
+            {
+              "name": "养孢 · 首次回收幽毒牌",
+              "pass": true
+            },
+            {
+              "name": "叠甲 · 第二燃格挡",
+              "pass": true
+            },
+            {
+              "name": "毒烟 · 第二燃点燃中毒目标",
+              "pass": true
+            },
+            {
+              "name": "热铸 · 每回合仅首次回收得格挡",
+              "pass": true
+            },
+            {
+              "name": "药盾 · 首燃技能且有毒敌可消灼烧",
+              "pass": true
+            },
+            {
+              "name": "野火 · 连燃抽牌返能量，回收叠灼烧",
+              "pass": true
+            },
+            {
+              "name": "嫁毒 · 首燃施毒，烈燃反噬",
+              "pass": true
+            },
+            {
+              "name": "归垒 · 首回合扣能量，首次回收攻守兼备",
+              "pass": true
+            },
+            {
+              "name": "飞烬 · 燃牌伤敌，余烬不跨回合",
+              "pass": true
+            },
+            {
+              "name": "酿魂 · 回燃施毒，烈燃灼身",
+              "pass": true
+            },
+            {
+              "name": "披甲 · 降能量，首燃技能提供格挡和反伤",
+              "pass": true
+            },
+            {
+              "name": "余烬转化 · 烈燃加倍输出，消耗上限不变",
+              "pass": true
+            },
+            {
+              "name": "余烬回环 · 首次转化返烬且每回合重置",
+              "pass": true
+            },
+            {
+              "name": "窑心账页 · 卡牌与遗物锻造选项均可结算",
+              "pass": true
+            },
+            {
+              "name": "守炉监 · 灼烧后蓄力的精英轮转可结算",
+              "pass": true
+            }
+          ],
+          "won": true
+        },
+        {
+          "format": "single",
+          "steps": [
+            "boss",
+            "choice1",
+            "choice2",
+            "finale"
+          ],
+          "selftest": [
+            {
+              "name": "确定性地图",
+              "pass": true
+            },
+            {
+              "name": "双幕路线各12层",
+              "pass": true
+            },
+            {
+              "name": "首层可达",
+              "pass": true
+            },
+            {
+              "name": "内容下限",
+              "pass": true
+            },
+            {
+              "name": "角色初始牌组",
+              "pass": true
+            },
+            {
+              "name": "三条构筑均有多套独立牌图",
+              "pass": true,
+              "detail": {
+                "ember": [
+                  "ember-seal",
+                  "ember-lantern"
+                ],
+                "poison": [
+                  "poison-lotus",
+                  "poison-moth"
+                ],
+                "guard": [
+                  "guard-mirror",
+                  "guard-knot"
+                ]
+              }
+            },
+            {
+              "name": "每张牌效果文案存在",
+              "pass": true,
+              "detail": []
+            },
+            {
+              "name": "青玉蛊仅强化每场战斗的首次施毒",
+              "pass": true
+            },
+            {
+              "name": "灼烧在敌人行动后爆发并先削格挡",
+              "pass": true
+            },
+            {
+              "name": "中毒在敌人行动前无视格挡且只衰减一层",
+              "pass": true
+            },
+            {
+              "name": "玩家受到灼烧后有完整回合应对",
+              "pass": true
+            },
+            {
+              "name": "玩家格挡可抵消回合末灼烧",
+              "pass": true
+            },
+            {
+              "name": "三流派分支淬炼会生成不同效果",
+              "pass": true
+            },
+            {
+              "name": "灼烧和中毒牌面规则有明确区分",
+              "pass": true
+            },
+            {
+              "name": "卡牌效果均由规则原语覆盖",
+              "pass": true,
+              "detail": []
+            },
+            {
+              "name": "战斗抽5张牌",
+              "pass": true
+            },
+            {
+              "name": "燃牌生成余烬并移出循环",
+              "pass": true
+            },
+            {
+              "name": "多段伤害结算",
+              "pass": true
+            },
+            {
+              "name": "敌方中毒结算",
+              "pass": true
+            },
+            {
+              "name": "地图战斗/奖励闭环",
+              "pass": true
+            },
+            {
+              "name": "事件数据可选",
+              "pass": true
+            },
+            {
+              "name": "事件效果返回地图",
+              "pass": true
+            },
+            {
+              "name": "商店库存与删牌",
+              "pass": true
+            },
+            {
+              "name": "第一幕Boss转入幕间",
+              "pass": true
+            },
+            {
+              "name": "第二幕Boss可结算胜利",
+              "pass": true
+            },
+            {
+              "name": "存档读写",
+              "pass": true
+            },
+            {
+              "name": "v2局内存档可恢复",
+              "pass": true
+            },
+            {
+              "name": "v1局内存档迁移",
+              "pass": true
+            },
+            {
+              "name": "损坏存档安全回退",
+              "pass": true
+            },
+            {
+              "name": "v5牌池数量与流派分布",
+              "pass": true,
+              "detail": {
+                "ember": 9,
+                "poison": 9,
+                "guard": 9,
+                "neutral": 10
+              }
+            },
+            {
+              "name": "每张v5牌升级改变效果数值",
+              "pass": true,
+              "detail": []
+            },
+            {
+              "name": "新牌含先天、留手与燃牌词条数据",
+              "pass": true
+            },
+            {
+              "name": "v10余烬转化牌与升级登记",
+              "pass": true
+            },
+            {
+              "name": "加权奖励无重复且新牌权重生效",
+              "pass": true
+            },
+            {
+              "name": "先天牌进入战斗起手",
+              "pass": true
+            },
+            {
+              "name": "留手牌保留至下一回合",
+              "pass": true
+            },
+            {
+              "name": "焚尽牌逐张触发燃牌并打出本牌",
+              "pass": true,
+              "detail": {
+                "burns": 4,
+                "exhaust": 4
+              }
+            },
+            {
+              "name": "焚牌触发致死被动时先完成焚尽牌结算",
+              "pass": true
+            },
+            {
+              "name": "荆衣 · 燃牌解除，次回合重披",
+              "pass": true
+            },
+            {
+              "name": "催漏 · 回收推迟暴怒",
+              "pass": true
+            },
+            {
+              "name": "纸税 · 第三张添残忆，燃技能免税",
+              "pass": true
+            },
+            {
+              "name": "隔火 · 先燃牌再施加灼烧",
+              "pass": true
+            },
+            {
+              "name": "精英与塔主词缀固定种子预告且不消耗路线随机数",
+              "pass": true
+            },
+            {
+              "name": "荆衣 · 进阶III加厚，进阶V须燃攻击拆除",
+              "pass": true
+            },
+            {
+              "name": "催漏 · 进阶III增力，进阶V缩短倒计时",
+              "pass": true
+            },
+            {
+              "name": "纸税 · 进阶III加盾，进阶V提前收税",
+              "pass": true
+            },
+            {
+              "name": "隔火 · 进阶III延长封火，进阶V需要连燃两张",
+              "pass": true
+            },
+            {
+              "name": "还魂笔 · 第二燃自动回收并返能量",
+              "pass": true
+            },
+            {
+              "name": "百毒瓮 · 已中毒目标加五层，每回合一次",
+              "pass": true
+            },
+            {
+              "name": "铸誓机 · 格挡一半转伤",
+              "pass": true
+            },
+            {
+              "name": "添薪 · 燃后烈燃仅抽一次",
+              "pass": true
+            },
+            {
+              "name": "养孢 · 首次回收幽毒牌",
+              "pass": true
+            },
+            {
+              "name": "叠甲 · 第二燃格挡",
+              "pass": true
+            },
+            {
+              "name": "毒烟 · 第二燃点燃中毒目标",
+              "pass": true
+            },
+            {
+              "name": "热铸 · 每回合仅首次回收得格挡",
+              "pass": true
+            },
+            {
+              "name": "药盾 · 首燃技能且有毒敌可消灼烧",
+              "pass": true
+            },
+            {
+              "name": "野火 · 连燃抽牌返能量，回收叠灼烧",
+              "pass": true
+            },
+            {
+              "name": "嫁毒 · 首燃施毒，烈燃反噬",
+              "pass": true
+            },
+            {
+              "name": "归垒 · 首回合扣能量，首次回收攻守兼备",
+              "pass": true
+            },
+            {
+              "name": "飞烬 · 燃牌伤敌，余烬不跨回合",
+              "pass": true
+            },
+            {
+              "name": "酿魂 · 回燃施毒，烈燃灼身",
+              "pass": true
+            },
+            {
+              "name": "披甲 · 降能量，首燃技能提供格挡和反伤",
+              "pass": true
+            },
+            {
+              "name": "余烬转化 · 烈燃加倍输出，消耗上限不变",
+              "pass": true
+            },
+            {
+              "name": "余烬回环 · 首次转化返烬且每回合重置",
+              "pass": true
+            },
+            {
+              "name": "窑心账页 · 卡牌与遗物锻造选项均可结算",
+              "pass": true
+            },
+            {
+              "name": "守炉监 · 灼烧后蓄力的精英轮转可结算",
+              "pass": true
+            }
+          ],
+          "won": true
+        }
+      ],
+      "newContentBrowser": [
+        {
+          "format": "folder",
+          "captures": [
+            {
+              "name": "card-emberstrike",
+              "path": "shots/v11-art/verify/folder-card-emberstrike.png",
+              "width": 844,
+              "height": 390,
+              "sha256": "7acbbb6af5c65d9bf51d09285fc519952b688c3757aa06a9083d23756d3f959a"
+            },
+            {
+              "name": "card-cinderward",
+              "path": "shots/v11-art/verify/folder-card-cinderward.png",
+              "width": 844,
+              "height": 390,
+              "sha256": "4dca97b23a0428143a182ffe686f59039121f101173abbba8727a591d64081b9"
+            },
+            {
+              "name": "relic-embersieve",
+              "path": "shots/v11-art/verify/folder-relic-embersieve.png",
+              "width": 844,
+              "height": 390,
+              "sha256": "732033c82afb994243d2bbc0f51ebaa84407651183a3153e0a241f180fb69537"
+            },
+            {
+              "name": "enemy-kilnmarshal",
+              "path": "shots/v11-art/verify/folder-enemy-kilnmarshal.png",
+              "width": 844,
+              "height": 390,
+              "sha256": "776ae8cdf7ece540f7c18aa8998391634c6b0df4b8214303375ff4a33c640227"
+            },
+            {
+              "name": "event-kilnledger",
+              "path": "shots/v11-art/verify/folder-event-kilnledger.png",
+              "width": 844,
+              "height": 390,
+              "sha256": "3b83288992889226050599517378241a690291a0c6ff0ce041f1bf6c48a3138e"
+            }
+          ]
+        },
+        {
+          "format": "single",
+          "captures": [
+            {
+              "name": "card-emberstrike",
+              "path": "shots/v11-art/verify/single-card-emberstrike.png",
+              "width": 844,
+              "height": 390,
+              "sha256": "7acbbb6af5c65d9bf51d09285fc519952b688c3757aa06a9083d23756d3f959a"
+            },
+            {
+              "name": "card-cinderward",
+              "path": "shots/v11-art/verify/single-card-cinderward.png",
+              "width": 844,
+              "height": 390,
+              "sha256": "4dca97b23a0428143a182ffe686f59039121f101173abbba8727a591d64081b9"
+            },
+            {
+              "name": "relic-embersieve",
+              "path": "shots/v11-art/verify/single-relic-embersieve.png",
+              "width": 844,
+              "height": 390,
+              "sha256": "732033c82afb994243d2bbc0f51ebaa84407651183a3153e0a241f180fb69537"
+            },
+            {
+              "name": "enemy-kilnmarshal",
+              "path": "shots/v11-art/verify/single-enemy-kilnmarshal.png",
+              "width": 844,
+              "height": 390,
+              "sha256": "776ae8cdf7ece540f7c18aa8998391634c6b0df4b8214303375ff4a33c640227"
+            },
+            {
+              "name": "event-kilnledger",
+              "path": "shots/v11-art/verify/single-event-kilnledger.png",
+              "width": 844,
+              "height": 390,
+              "sha256": "3b83288992889226050599517378241a690291a0c6ff0ce041f1bf6c48a3138e"
+            }
+          ]
+        }
+      ],
+      "errors": [],
+      "external": [],
+      "failed": [],
+      "pass": true,
+      "chromium": "160.0.8195.19",
+      "execution": "Folder and single run serially. The final single run restarts Chromium between fixture creation, content review, save migrations, and full flow to bound browser lifetime. Initial interrupted attempts are preserved; their root cause was not established.",
+      "attemptReports": [
+        "reports/v11-art-verify-offline-attempt1.json",
+        "reports/v11-art-verify-offline-attempt2.json",
+        "reports/v11-art-verify-offline-single-attempt1.json"
+      ]
+    },
+    "performance": {
+      "test": "v11-art integrated combat",
+      "browser": "160.0.8195.19",
+      "created": "2026-12-17T01:02:06.960Z",
+      "measurementScope": "Headless Chromium in this host environment; not physical mobile-device measurement. Serial after screenshot work has finished.",
+      "method": "Foreground Chromium, file://, touch, DPR 1, live audio. Each idle rAF sample runs 2.5 s. FX and full-render samples run 5.2 s with 550 ms event spacing. Uses the shipped stylesheet and scene composites without overrides.",
+      "ablations": {
+        "optimized": ""
+      },
+      "results": [
+        {
+          "width": 844,
+          "height": 390,
+          "ablation": "optimized",
+          "mode": "idle",
+          "actions": [],
+          "peak": 0,
+          "music": "battle",
+          "unmuted": true,
+          "rafMs": {
+            "n": 56,
+            "mean": 45.83,
+            "p50": 33.3,
+            "p95": 83.4,
+            "p99": 100,
+            "max": 100
+          },
+          "wallMs": {
+            "n": 56,
+            "mean": 44.809,
+            "p50": 22,
+            "p95": 91,
+            "p99": 101.2,
+            "max": 101.2
+          },
+          "handlerMs": null
+        },
+        {
+          "width": 844,
+          "height": 390,
+          "ablation": "optimized",
+          "mode": "fx",
+          "actions": [
+            100.1,
+            1216.7,
+            1616.7,
+            1800,
+            2316.7,
+            2916.7,
+            3416.6,
+            4016.6,
+            4599.9
+          ],
+          "peak": 36,
+          "music": "battle",
+          "unmuted": true,
+          "rafMs": {
+            "n": 41,
+            "mean": 127.232,
+            "p50": 99.9,
+            "p95": 233.3,
+            "p99": 1116.6,
+            "max": 1116.6
+          },
+          "wallMs": {
+            "n": 41,
+            "mean": 127.398,
+            "p50": 98.7,
+            "p95": 262,
+            "p99": 1189.8,
+            "max": 1189.8
+          },
+          "handlerMs": {
+            "n": 9,
+            "mean": 161.067,
+            "p50": 86.2,
+            "p95": 926.9,
+            "p99": 926.9,
+            "max": 926.9
+          }
+        },
+        {
+          "width": 844,
+          "height": 390,
+          "ablation": "optimized",
+          "mode": "render",
+          "actions": [
+            100,
+            866.6,
+            1200,
+            1783.2,
+            2366.6,
+            3216.6,
+            3666.5,
+            4266.5,
+            4883.2
+          ],
+          "peak": 32,
+          "music": "battle",
+          "unmuted": true,
+          "rafMs": {
+            "n": 18,
+            "mean": 299.061,
+            "p50": 283.3,
+            "p95": 583.4,
+            "p99": 583.4,
+            "max": 583.4
+          },
+          "wallMs": {
+            "n": 18,
+            "mean": 299.044,
+            "p50": 294.1,
+            "p95": 596.3,
+            "p99": 596.3,
+            "max": 596.3
+          },
+          "handlerMs": {
+            "n": 9,
+            "mean": 170.6,
+            "p50": 111.9,
+            "p95": 313.8,
+            "p99": 313.8,
+            "max": 313.8
+          }
+        },
+        {
+          "width": 667,
+          "height": 375,
+          "ablation": "optimized",
+          "mode": "idle",
+          "actions": [],
+          "peak": 0,
+          "music": "battle",
+          "unmuted": true,
+          "rafMs": {
+            "n": 65,
+            "mean": 39.486,
+            "p50": 16.7,
+            "p95": 83.3,
+            "p99": 100,
+            "max": 100
+          },
+          "wallMs": {
+            "n": 65,
+            "mean": 39.634,
+            "p50": 18.1,
+            "p95": 85.8,
+            "p99": 99.9,
+            "max": 99.9
+          },
+          "handlerMs": null
+        },
+        {
+          "width": 667,
+          "height": 375,
+          "ablation": "optimized",
+          "mode": "fx",
+          "actions": [
+            200,
+            716.6,
+            1216.7,
+            1799.9,
+            2316.6,
+            2900,
+            3416.6,
+            4016.5,
+            4516.5
+          ],
+          "peak": 33,
+          "music": "battle",
+          "unmuted": true,
+          "rafMs": {
+            "n": 91,
+            "mean": 58.241,
+            "p50": 66.7,
+            "p95": 100.1,
+            "p99": 166.7,
+            "max": 166.7
+          },
+          "wallMs": {
+            "n": 91,
+            "mean": 58.373,
+            "p50": 78.8,
+            "p95": 101.9,
+            "p99": 177.5,
+            "max": 177.5
+          },
+          "handlerMs": {
+            "n": 9,
+            "mean": 8.656,
+            "p50": 8.1,
+            "p95": 14.5,
+            "p99": 14.5,
+            "max": 14.5
+          }
+        },
+        {
+          "width": 667,
+          "height": 375,
+          "ablation": "optimized",
+          "mode": "render",
+          "actions": [
+            100,
+            666.6,
+            1266.7,
+            1766.7,
+            2366.6,
+            2899.9,
+            3483.3,
+            3966.6,
+            4583.2
+          ],
+          "peak": 27,
+          "music": "battle",
+          "unmuted": true,
+          "rafMs": {
+            "n": 64,
+            "mean": 82.55,
+            "p50": 83.3,
+            "p95": 200,
+            "p99": 316.6,
+            "max": 316.6
+          },
+          "wallMs": {
+            "n": 64,
+            "mean": 82.453,
+            "p50": 80.1,
+            "p95": 204,
+            "p99": 306.6,
+            "max": 306.6
+          },
+          "handlerMs": {
+            "n": 9,
+            "mean": 63,
+            "p50": 88.2,
+            "p95": 99.1,
+            "p99": 99.1,
+            "max": 99.1
+          }
+        }
+      ],
+      "errors": [],
+      "external": [],
+      "failed": [],
+      "frameBudget": {
+        "targetP95Ms": 17,
+        "optimized": {
+          "cases": 6,
+          "allWithinP95": false,
+          "p95ByViewport": {
+            "667": {
+              "idle": 83.3,
+              "fx": 100.1,
+              "render": 200
+            },
+            "844": {
+              "idle": 83.4,
+              "fx": 233.3,
+              "render": 583.4
+            }
+          }
+        }
+      },
+      "pass": false,
+      "sha256": {
+        "index.html": "1307b069cd2069a5f7edb194819a63e749b788fcb8e7109f680cb42596664541",
+        "js/audio.js": "0f429682995f625dab1b3ce95e7e7015b7c0b0cac6b3b6fd600666b6064cccd7",
+        "js/fx.js": "a38ee9f2b9172581657f70ba97b33c8d64a7237c2f0d47a22c638cf5974280ee",
+        "css/style.css": "584f898373a27292af630e741b0c52c2739e46e437b7484f937784f12edccc86",
+        "js/ui.js": "3992cecc1e8e52f51cb545aefe7cec904deee83b5098069d76e9f204c6500768",
+        "assets/scenes/combat-composite-act1.webp": "0afc3ce5bf8c20b2f57996489bca585b2261a83623506a050e8da46a2c989a44",
+        "assets/scenes/combat-composite-act2.webp": "a9a5bf7f25aaf80571a6914f56eb0a8aa1862f4efb3f403e93f634e1d5482c6d",
+        "tools/v11-art-verify-perf.cjs": "fd4f7909cf746eed661ef0e7b23b6f7bea66e7c83cb7299fe06e3680b8e39161"
+      },
+      "target": "index.html",
+      "interpretation": "The ≤17ms target was not met. Blank-page control also exceeded 17ms (p95 66.7ms), and byte-identical v10 baseline exceeded it in all six cases. This environment cannot establish compliance or a reliable regression ratio; no claim of physical-device performance.",
+      "comparisonReports": [
+        "reports/v11-art-verify-perf-control.json",
+        "reports/v11-art-verify-performance-baseline.json"
+      ]
+    }
+  },
+  "summary": {
+    "syntaxFiles": 118,
+    "protectedFiles": 49,
+    "engineChecks": 68,
+    "assets": "PASS 229 manifest hashes: 194 SVG + 35 WebP; nested references local; all 28 portraits and card art registered.",
+    "bytes": 4707102,
+    "baselineBytes": 4719022,
+    "deltaBytes": -11920,
+    "migrationSources": [
+      {
+        "source": "v7",
+        "synthetic": false,
+        "schema": 2
+      },
+      {
+        "source": "v10",
+        "synthetic": false,
+        "schema": 3
+      },
+      {
+        "source": "schema1",
+        "synthetic": true,
+        "schema": 1
+      },
+      {
+        "source": "schema2",
+        "synthetic": true,
+        "schema": 2
+      }
+    ],
+    "migrationCases": 18,
+    "migrationLimitation": "Historical versions/ checkpoints are absent in this lane. Uses the supplied .tools/v7-unpacked.html and a byte-identical rebuilt v10 baseline, plus synthetic v1/v2 schema-field removal fixtures derived from those real saves. Does not claim v1-v6/v8-v9 migration reruns.",
+    "browserCases": 2,
+    "rafP95": [
+      {
+        "width": 844,
+        "height": 390,
+        "mode": "idle",
+        "p95Ms": 83.4,
+        "samples": 56
+      },
+      {
+        "width": 844,
+        "height": 390,
+        "mode": "fx",
+        "p95Ms": 233.3,
+        "samples": 41
+      },
+      {
+        "width": 844,
+        "height": 390,
+        "mode": "render",
+        "p95Ms": 583.4,
+        "samples": 18
+      },
+      {
+        "width": 667,
+        "height": 375,
+        "mode": "idle",
+        "p95Ms": 83.3,
+        "samples": 65
+      },
+      {
+        "width": 667,
+        "height": 375,
+        "mode": "fx",
+        "p95Ms": 100.1,
+        "samples": 91
+      },
+      {
+        "width": 667,
+        "height": 375,
+        "mode": "render",
+        "p95Ms": 200,
+        "samples": 64
+      }
+    ],
+    "browser": "160.0.8195.19",
+    "performanceScope": "Headless Chromium in this host environment; not physical mobile-device measurement. Serial after screenshot work has finished.",
+    "externalRequests": 0,
+    "pageErrors": 0,
+    "failedRequests": 0,
+    "singleSha256": "cdb86fbbce4308552bb9f2bfbb9f326ad67af961a79d466e4e30e339686a70fe"
+  },
+  "functionalPass": true,
+  "performanceLimitation": "The ≤17ms target was not met. Blank-page control also exceeded 17ms (p95 66.7ms), and byte-identical v10 baseline exceeded it in all six cases. This environment cannot establish compliance or a reliable regression ratio; no claim of physical-device performance.",
+  "pass": false
+}

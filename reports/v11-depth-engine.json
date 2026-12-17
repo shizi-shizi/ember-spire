@@ -1,0 +1,89 @@
+{
+  "version": "11.0.0",
+  "saveSchema": 3,
+  "counts": {
+    "cards": 131,
+    "relics": 54,
+    "events": 33,
+    "enemies": 31,
+    "characters": 3,
+    "schema": 3
+  },
+  "pass": true,
+  "selftests": {
+    "engine": {
+      "passed": 70,
+      "total": 70
+    },
+    "cards": {
+      "passed": 11,
+      "total": 11
+    },
+    "depth": {
+      "passed": 28,
+      "total": 28
+    }
+  },
+  "checks": {
+    "newRuleAssertions": true,
+    "contentRegistration": true,
+    "seedDeterminism": true,
+    "weeklySeedStable": true,
+    "legacySchemasValid": true,
+    "optionalCodexMigration": true,
+    "codexProgressAndMilestones": true
+  },
+  "schemaMigrations": [
+    {
+      "source": 1,
+      "schema": 3,
+      "valid": true
+    },
+    {
+      "source": 2,
+      "schema": 3,
+      "valid": true
+    },
+    {
+      "source": 3,
+      "schema": 3,
+      "valid": true
+    }
+  ],
+  "codexProgress": {
+    "cards": {
+      "found": 1,
+      "total": 131
+    },
+    "relics": {
+      "found": 1,
+      "total": 54
+    },
+    "events": {
+      "found": 1,
+      "total": 30
+    },
+    "enemies": {
+      "found": 1,
+      "total": 31
+    },
+    "fuelledTurns": 10,
+    "fuelledGoal": 10,
+    "milestones": [
+      "firstFuelLoop",
+      "tenFuelLoops"
+    ]
+  },
+  "inputHashes": {
+    "js/core.js": "06e607f5d5e571812ff09bfa0ebf94d6e8128cbd180f33ba5308d06bb7a606b5",
+    "js/data/cards.js": "76974f2bd34e75eb38cfdfaeee12ab595709950fed5b30914684951f0e7e2a48",
+    "js/data/relics.js": "d0595cb83538fafdb1cf0f67c10657c88bbc25e1e06f9be0ac26bd9e411892c0",
+    "js/data/events.js": "422d443ceef99b9cc0b15d2bb1998d205421d0095071394d65d8a7d9751967d5",
+    "js/data/enemies.js": "a5a3e5d95129ef9e30aae29b73023a1d6b01498f06d2e51edefd12b11b121155",
+    "js/cards.js": "04e9e466cde884135fe18061b59ddf0dddac58dc083e3eed172d29c7a1b6e954",
+    "js/relics.js": "802e294d2ce1953485a2f793c19480f4747c76cddec19d841dfd64f7520e186a",
+    "js/map.js": "a861689ac95a2a7ddc7c2308f95b28c03135ff7e61f7ab6d777e1ff89aeabae3",
+    "js/storage.js": "74fe5b26075aca4c42670cd1aed219f5b39c0156bd3176cd4a13d3addd058be3",
+    "js/ai.js": "0902cfe043836d4f2cbb0c400239721d6478c9a1d8bb412f22d75bf15ebcce81"
+  }
+}

@@ -2,25 +2,38 @@
  'use strict';
 
  const stored=E.store.get('settings',{}),saved=stored&&typeof stored==='object'?stored:{};
- let muted=!!saved.muted,volume=clamp(Number.isFinite(Number(saved.volume))?Number(saved.volume):.78,0,1),reducedDynamics=!!saved.reducedDynamics;
- let requestedScene='menu',started=false,starting=null,ctx=null,master=null,musicBus=null,sfxBus=null,dynamicsCompressor=null;
+ // The default leaves headroom for small phone speakers while preserving the synthesized mid band.
+ let muted=!!saved.muted,volume=clamp(Number.isFinite(Number(saved.volume))?Number(saved.volume):.72,0,1),reducedDynamics=!!saved.reducedDynamics;
+ let requestedScene='menu',requestedCharacter='warden',started=false,starting=null,ctx=null,master=null,musicBus=null,sfxBus=null,dynamicsCompressor=null;
  let sceneQueued=false,activeTrack=null,unlockNotified=false,duckTimer=0,duckLevel=1;
  const unlockListeners=[];
  const sourcesByContext=new WeakMap();
  // One 120 BPM transport. Shared voices keep their phase across all seven mixes.
- const BAR=2,FADE=.88,MUSIC_GAIN=1.52,SFX_GAIN=2.8;
- const stems=['hearth','flute','lute','drums','strings','horn','pulse','chimes'];
+ const BAR=2,FADE=.88,MUSIC_GAIN=1.4,SFX_GAIN=2.7;
+ const stems=['hearth','flute','lute','drums','strings','horn','pulse','chimes','motif','eliteLayer','bossLayer','ambient'];
  const scenes={
-  menu:   [1,   1,   .12, 0,   0,   0,   0,  .12],
-  map:    [.98, .46, 1,   .12, 0,   0,   0,  .22],
-  battle: [.91, .18, .58, .92, .62, 0,   0,  0],
-  elite:  [.84, .36, .25, 1,   1,   .34, 0,  0],
-  boss:   [.8,  0,   0,   1,   .76, 1,   0,  .12],
-  lowHP:  [.93, .28, 0,   .18, .42, .16, 1,  0],
-  victory:[.95, .48, .36, 0,   0,   .18, 0,  1]
+  menu:   [1,   1,   .12, 0,   0,   0,   0,  .12, .48, 0,   0,   .48],
+  map:    [.98, .46, 1,   .12, 0,   0,   0,  .22, .42, 0,   0,   .52],
+  battle: [.91, .18, .58, .92, .62, 0,   0,  0,   .52, 0,   0,   .54],
+  elite:  [.84, .36, .25, 1,   1,   .34, 0,  0,   .58, .72, 0,   .52],
+  boss:   [.8,  0,   0,   1,   .76, 1,   0,  .12, .66, 0,   .84, .5],
+  lowHP:  [.93, .28, 0,   .18, .42, .16, 1,  0,   .62, .2,  .28, .55],
+  victory:[.95, .48, .36, 0,   0,   .18, 0,  1,   .5,  0,   0,   .44]
  };
+ const characterMotifs={
+  warden:{root:50,pattern:[[0,7,10],[0,5,7],[3,7,12],[0,7,10]],wave:'triangle',filter:1180,detune:-3,gain:.12},
+  herbalist:{root:69,pattern:[[0,2,5],[2,5,9],[0,4,7],[2,5,12]],wave:'sine',filter:2500,detune:2,gain:.105},
+  lamplighter:{root:57,pattern:[[0,5,7],[0,7,12],[2,7,9],[0,5,12]],wave:'square',filter:1750,detune:5,gain:.1}
+ };
+ const characterNames=new Set(Object.keys(characterMotifs));
+ const ambientKinds={menu:'hearth-bell',map:'wind-bell',battle:'hearth-wind',elite:'wind-metal',boss:'deep-wind',lowHP:'wind-pulse',victory:'hearth-bell'};
  const normalizeScene=name=>name==='low-HP'||name==='low-hp'?'lowHP':
   Object.prototype.hasOwnProperty.call(scenes,name)?name:'battle'; // includes the v8 "combat" spelling
+ const normalizeCharacter=name=>characterNames.has(name)?name:'warden';
+ function currentCharacter(){
+  const run=E.UI&&E.UI.run;
+  return normalizeCharacter(run&&run.char||requestedCharacter);
+ }
  const semitone=m=>440*Math.pow(2,(m-69)/12);
  function clamp(n,a,b){return Math.max(a,Math.min(b,n));}
  function safeTime(c,t,end){return Number.isFinite(t)&&t>=0&&(!Number.isFinite(end)||t<end);}
@@ -112,15 +125,33 @@
    note('chimes',step,p+12,.34,.076,{type:'sine',attack:.008,decay:.22,sustain:.29,release:.53});
    note('chimes',step,p+24,.16,.029,{type:'sine',attack:.006,decay:.095,sustain:.13,release:.22,detune:7});
   });
+  const motif=characterMotifs[track.character]||characterMotifs.warden,motifPhrase=motif.pattern[i%motif.pattern.length];
+  motifPhrase.forEach((interval,j)=>note('motif',j*2,interval+motif.root-root,.28,motif.gain,{type:motif.wave,attack:.018,decay:.12,sustain:.34,release:.18,filter:true,cutoff:motif.filter,cutoffEnd:Math.max(520,motif.filter*.62),detune:motif.detune}));
+  if(track.name==='elite'){
+   [0,3,6].forEach((step,j)=>note('eliteLayer',step,[0,7,10][j],.38,.024,{type:'sawtooth',attack:.025,decay:.16,sustain:.3,release:.2,filter:true,cutoff:980,cutoffEnd:420,detune:-11}));
+   breath('eliteLayer',1.5,.18,.025,980);breath('eliteLayer',5.5,.18,.025,1260);
+  }
+  if(track.name==='boss'){
+   [0,2,4,6].forEach((step,j)=>note('bossLayer',step,[0,7,12,5][j],.46,.03,{type:'sawtooth',freq:semitone(root-12+[0,7,12,5][j]),endFreq:semitone(root-14+[0,7,12,5][j]),attack:.035,decay:.18,sustain:.46,release:.22,filter:true,cutoff:720,cutoffEnd:290,detune:-8}));
+   breath('bossLayer',1.25,.32,.034,330);breath('bossLayer',5.25,.32,.034,280);
+  }
+  const ambient=ambientKinds[track.name]||'hearth-wind';
+  if(ambient==='wind-bell'||ambient==='hearth-bell'){
+   breath('ambient',1.75,.26,.018,ambient==='wind-bell'?1250:880);note('ambient',1.9,24,.42,.014,{type:'sine',attack:.012,decay:.16,sustain:.16,release:.34});
+  }else if(ambient==='deep-wind'||ambient==='wind-metal'){
+   breath('ambient',.7,.46,.024,ambient==='deep-wind'?360:620);breath('ambient',4.7,.38,.022,ambient==='deep-wind'?300:740);
+  }else{
+   breath('ambient',.45,.34,.016,ambient==='wind-pulse'?520:980);breath('ambient',4.45,.28,.014,ambient==='wind-pulse'?430:1180);
+  }
  }
- function score(c,out,name,fade=0){
+ function score(c,out,name,fade=0,character=requestedCharacter){
   const nodes={},now=c.currentTime;
   stems.forEach((stem,i)=>{
    const node=nodes[stem]=c.createGain();node.connect(out);
    node.gain.setValueAtTime(fade?0:scenes[name][i],now);
    if(fade)node.gain.linearRampToValueAtTime(scenes[name][i],now+fade);
   });
-  return {nodes,name,from:fade?stems.map(()=>0):scenes[name],start:now,until:now+fade,sources:new Set()};
+  return {nodes,name,character:characterNames.has(character)?character:'warden',from:fade?stems.map(()=>0):scenes[name],start:now,until:now+fade,sources:new Set()};
  }
  function crossfade(track,name,at){
   if(track.name===name)return;
@@ -137,9 +168,9 @@
   Object.assign(track,{name,from,start:at,until:at+FADE});
  }
  function transitionScene(name,fade){
-  requestedScene=normalizeScene(name);if(!started||!ctx||muted)return;
-  if(activeTrack){crossfade(activeTrack,requestedScene,ctx.currentTime);return;}
-  const track=activeTrack=score(ctx,musicBus,requestedScene,fade||FADE);
+  requestedScene=normalizeScene(name);requestedCharacter=currentCharacter();if(!started||!ctx||muted)return;
+  if(activeTrack){activeTrack.character=requestedCharacter;crossfade(activeTrack,requestedScene,ctx.currentTime);return;}
+  const track=activeTrack=score(ctx,musicBus,requestedScene,fade||FADE,requestedCharacter);
   let next=ctx.currentTime+.035,bar=0;
   function pump(){
    if(track!==activeTrack||ctx.state==='closed')return;
@@ -165,7 +196,7 @@
   E.store.set('settings',Object.assign({},all,{muted,volume:Number(volume.toFixed(3)),reducedDynamics}));
  }
  function emitChange(){
-  const detail={muted,volume,reducedDynamics,scene:requestedScene};
+ const detail={muted,volume,reducedDynamics,scene:requestedScene,character:requestedCharacter};
   try{if(typeof window.CustomEvent==='function')window.dispatchEvent(new CustomEvent('ember-audio-change',{detail}));}catch(e){}
  }
  function notifyUnlock(ok){
@@ -192,10 +223,10 @@
   return true;
  }
 
- const sfxAlias={card:'cardPlay',draw:'cardDraw',click:'uiClick',ui:'uiClick','shield-break':'shieldBreak',blockBreak:'shieldBreak'};
- const varied=new Set(['hit','block','slash','shieldBreak','death','burn','fire','poison','cardPlay','cardDraw','uiClick','heal','ultimate','victory','defeat']);
+ const sfxAlias={card:'cardPlay',draw:'cardDraw',click:'uiClick',ui:'uiClick','shield-break':'shieldBreak',blockBreak:'shieldBreak','block-crack':'blockCrack',transform:'transmute',conversion:'transmute',phase:'phaseShift','phase-transition':'phaseShift'};
+ const varied=new Set(['hit','block','slash','shieldBreak','blockCrack','death','burn','fire','poison','cardPlay','cardDraw','uiClick','heal','ultimate','victory','defeat','transmute','combo','phaseShift']);
  const variations=new WeakMap(),lastCue=new Map(),customSfx=new Map();
- const reservedSfx=new Set(['cardPlay','cardDraw','uiClick','slash','hit','block','shieldBreak','death','burn','poison','fire','heal','reward','victory','defeat','ultimate','turn','upgrade']);
+ const reservedSfx=new Set(['cardPlay','cardDraw','uiClick','slash','hit','block','shieldBreak','blockCrack','death','burn','poison','fire','heal','reward','victory','defeat','ultimate','turn','upgrade','transmute','combo','phaseShift']);
  function cleanRecipe(recipe){
   if(!recipe||typeof recipe!=='object')return null;
   const tones=Array.isArray(recipe.tones)?recipe.tones.slice(0,12).filter(x=>x&&Number.isFinite(Number(x.hz))&&Number(x.hz)>=80).map(x=>({
@@ -268,6 +299,11 @@
     ping(515,0,.087,.1,'triangle',{endFreq:288,attack:.003});
     [1810,2495,1367,2920,956].forEach((f,i)=>ping(f,[0,.024,.057,.109,.181][i],.144,.074-i*.008,'sine',
      {endFreq:f*.9,attack:.003,decay:.067,sustain:.13,release:.134}));break;
+   case 'blockCrack':
+    // A dry ceramic split sits above the existing shield-break swell.
+    noiseAt(0,.075,.12,'highpass',4200);noiseAt(.048,.19,.075,'bandpass',2350);
+    ping(710,0,.085,.105,'square',{endFreq:178,attack:.002,decay:.055,sustain:.035,release:.08,filter:true,cutoff:3600,cutoffEnd:620});
+    ping(1430,.018,.12,.052,'triangle',{endFreq:390,attack:.002,decay:.07,sustain:.03,release:.1});break;
    case 'death':
     noiseAt(.036,.5,.092,'bandpass',810);
     [392,293.66,196].forEach((f,i)=>ping(f,i*.102,.42,.101-i*.012,'triangle',
@@ -299,6 +335,16 @@
     ping(294,0,.12,.08,'sine');ping(392,.11,.16,.07,'triangle');break;
    case 'upgrade':
     [440,554.37,659.25,880].forEach((f,i)=>ping(f,i*.075,.22,.085,'sine',{release:.19}));break;
+   case 'transmute':
+    noiseAt(0,.18,.048,'bandpass',1800);
+    [220,330,495,742.5].forEach((f,i)=>ping(f,i*.075,.22,.067,i%2?'triangle':'sine',{attack:.009,decay:.1,sustain:.2,release:.16,filter:true,cutoff:1800+i*420,cutoffEnd:760}));break;
+   case 'combo':
+    [330,415.3,523.25,659.25].forEach((f,i)=>ping(f,i*.052,.11,.062,i===3?'sine':'triangle',{attack:.004,decay:.055,sustain:.16,release:.09}));
+    noiseAt(.11,.16,.036,'highpass',2800);break;
+   case 'phaseShift':
+    noiseAt(0,.42,.066,'lowpass',560);
+    ping(196,0,.5,.11,'sawtooth',{endFreq:98,attack:.014,decay:.18,sustain:.26,release:.22,filter:true,cutoff:1200,cutoffEnd:340});
+    ping(2093,.09,.34,.105,'sine',{endFreq:3136,attack:.008,decay:.13,sustain:.18,release:.18});break;
    default:return false;
   }
   return true;
@@ -325,8 +371,14 @@
   }
   emitChange();return reducedDynamics;
  }
+ function setCharacter(value){
+  requestedCharacter=normalizeCharacter(value);
+  if(activeTrack)activeTrack.character=requestedCharacter;
+  emitChange();return requestedCharacter;
+ }
  const audio={
   get currentScene(){return requestedScene;},
+  get character(){return requestedCharacter;},
   get layers(){return activeTrack?Object.fromEntries(stems.map(k=>[k,activeTrack.nodes[k].gain.value])):{};},
   get started(){return started;},
   get muted(){return muted;},set muted(v){setMuted(v);},
@@ -349,6 +401,7 @@
   },
   scene(name){
    requestedScene=normalizeScene(name);
+   requestedCharacter=currentCharacter();
    // UI sets a coarse scene before rendering. afterRender refines it in this task.
    if(started&&!muted&&!sceneQueued){
     sceneQueued=true;
@@ -371,19 +424,20 @@
   toggle(){return setMuted(!muted);},
   setVolume,
   setReducedDynamics,
+  setCharacter,
   registerSfx,unregisterSfx,
   get registeredSfx(){return [...customSfx.keys()];},
   onUnlock(fn){if(typeof fn!=='function')return()=>{};unlockListeners.push(fn);if(unlockNotified){try{fn({ok:this.backend==='native',backend:this.backend,muted,volume});}catch(e){}}return()=>{const i=unlockListeners.indexOf(fn);if(i>=0)unlockListeners.splice(i,1);};},
-  hooks:{cardPlay:'cardPlay',cardDraw:'cardDraw',slash:'slash',hit:'hit',block:'block',shieldBreak:'shieldBreak',death:'death',burn:'burn',poison:'poison',fire:'fire',heal:'heal',uiClick:'uiClick',reward:'reward',victory:'victory',defeat:'defeat',ultimate:'ultimate',elite:'upgrade',boss:'ultimate'},
+  hooks:{cardPlay:'cardPlay',cardDraw:'cardDraw',slash:'slash',hit:'hit',block:'block',shieldBreak:'shieldBreak',blockCrack:'blockCrack',death:'death',burn:'burn',poison:'poison',fire:'fire',heal:'heal',uiClick:'uiClick',reward:'reward',victory:'victory',defeat:'defeat',ultimate:'ultimate',transmute:'transmute',combo:'combo',phaseShift:'phaseShift',elite:'upgrade',boss:'ultimate'},
   async _renderOffline(options){
    options=options||{};const Offline=window.OfflineAudioContext||window.webkitOfflineAudioContext;
    if(!Offline)throw new Error('OfflineAudioContext unavailable');
-   const kind=options.sfx,sceneName=normalizeScene(options.scene||'menu'),seconds=Math.max(.2,Number(options.duration)||(kind?2:12)),rate=48000;
+   const kind=options.sfx,sceneName=normalizeScene(options.scene||'menu'),seconds=Math.max(.2,Number(options.duration)||(kind?2:12)),rate=48000,character=normalizeCharacter(options.character||'warden');
    const c=new Offline(2,Math.ceil(seconds*rate),rate);c.__emberEnd=seconds;
    const {music,fx}=buses(c,options.volume===undefined?volume:clamp(options.volume,0,1),options.reducedDynamics===undefined?reducedDynamics:!!options.reducedDynamics);
    const events=Array.isArray(options.events)?options.events:[];
    if(options.scene||(!kind&&!Array.isArray(options.events))){
-    const track=score(c,music,sceneName);
+    const track=score(c,music,sceneName,0,character);
     for(let bar=0;bar*BAR+.045<seconds;bar++)scheduleBar(c,track,bar,.045+bar*BAR,seconds);
     for(const event of events)if(event.scene)crossfade(track,normalizeScene(event.scene),.045+Math.max(0,Number(event.at)||0));
    }

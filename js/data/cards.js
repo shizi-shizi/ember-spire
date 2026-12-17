@@ -157,6 +157,12 @@
  v10('emberstrike','烬潮穿炉',1,'攻击','ember','普通',[f('emberStrike',4,2,{cap:3,factor:3})],{tags:['余烬','燃牌','转化','攻击'],art:'ember-lantern'});
  v10('cinderward','余烬折甲',1,'技能','ember','普通',[f('emberBlock',4,2,{cap:3,factor:3})],{tags:['余烬','燃牌','转化','格挡'],art:'ember-seal'});
  E.cardKeywords.emberConversion={name:'余烬转化',one:'转化牌可消耗至多3余烬，将每点余烬换成攻击伤害或格挡。',detail:'烬潮穿炉将基础伤害加上每点所耗余烬的额外伤害；余烬折甲将基础格挡加上每点所耗余烬的额外格挡。实际消耗量不超过当前余烬与牌面上限。烈燃会加倍最终伤害或格挡，但不会加倍消耗上限；回燃仍先支付2余烬并回收燃牌。'};
+ // v11：把本回合的燃牌、转化与再次添薪连成可主动执行的短循环。
+ const v11=(id,name,cost,type,arch,rarity,effects,meta)=>add(id,name,cost,type,arch,rarity,effects,Object.assign({v11Card:true,rewardWeight:1.15},meta||{}));
+ v11('kilnscript','窑心铭',1,'能力','ember','稀有',[f('afterglow',1,1)],{kilnEcho:true,tags:['燃牌','余烬','转化','回炼'],art:'ember-seal'});
+ v11('ashrake','拾薪断',1,'攻击','ember','普通',[f('damagePerBurn',2,1),f('emberStrike',4,2,{cap:2,factor:2})],{tags:['燃牌','余烬','转化','攻击'],art:'ember-lantern'});
+ v11('kilnveil','回炉成垒',1,'技能','guard','稀有',[f('recoverBurn',1,0),f('emberBlock',4,2,{cap:2,factor:2})],{tags:['回收','燃牌','余烬','转化','格挡'],art:'guard-knot'});
+ E.cardKeywords.kilnLoop={name:'窑火回炼',one:'本回合先燃牌，再用余烬转化；之后再次燃牌可触发回炼收益。',detail:'窑心铭在本场每回合首次满足“本回合已燃牌，且转化牌至少消耗1余烬”时，额外获得3格挡并抽1张牌。拾薪断会按本回合已燃牌数造成伤害，再消耗至多2余烬攻击。回炉成垒先回收最近燃牌，再将至多2余烬转为格挡。持有回薪扣时，完成一次燃牌后的转化后，再燃牌会额外返还1余烬；每回合限一次。烈燃、回燃、精英词缀与幕间立约仍按原规则结算。'};
  const effectTags={ember:'余烬',damageEmber:'余烬',emberturn:'余烬',burn:'灼烧',burnstrike:'燃牌',afterglow:'燃牌',blockPerBurn:'燃牌',poison:'中毒',poisonDouble:'中毒',venom:'中毒',toxicstrike:'中毒',damagePoison:'中毒',blockPerPoison:'中毒',block:'格挡',retain:'保留格挡',retaliate:'反伤',thorns:'反伤',dex:'敏捷',draw:'抽牌',drawturn:'抽牌',vulnerable:'易伤'};
  Object.values(E.cards).forEach(c=>{
   c.archetypeTag=c.archetypeTag||(c.arch==='ember'?'焚忆':c.arch==='poison'?'幽毒':'铁誓');

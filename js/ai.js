@@ -4,11 +4,17 @@
  const alive=r=>r.battle.enemies.filter(e=>e.hp>0);
  E.AI={
   incoming(r){return alive(r).reduce((sum,e)=>{const x=e.intent;if(!x||x.kind!=='attack')return sum;return sum+E.damageNumber(E.enemyAttack(r,e,x.n+(e.status.chargedDamage||0)),e.status,r.battle.status)*(x.hits||1);},0);},
-  cardValue(id,arch,up,temper){const c=E.getCard({id,up,temper}),weights={damage:1,block:.85,poison:2.5,burn:2.5,weak:3,vulnerable:3,draw:4,energy:5,ember:3,heal:2.3,strength:6,dex:6,thorns:5,regen:4,ritual:8,venom:8,emberturn:7,drawturn:8,burnstrike:5,afterglow:6,toxicstrike:7,comboshield:3,retaliate:5,retain:2,recoverBurn:4,damagePerBurn:3,chainEmber:2,empowerDraw:3,damageEmber:1.6,emberStrike:2.1,emberBlock:3,damagePoison:1.6,damageBlock:14,poisonDouble:4,blockPerBurn:2,blockPerPoison:3,cleanse:2,selfhurt:-1};let v=c.effects.reduce((s,e)=>s+(weights[e.kind]||1)*e.n*(e.hits||1)*(e.all?1.25:1),0)/(Math.max(.6,c.cost)+.5);if(c.arch===arch)v*=1.3;if(c.type==='能力')v*=.88;return v;},
+  cardValue(id,arch,up,temper){const c=E.getCard({id,up,temper}),weights={damage:1,block:.85,poison:2.5,burn:2.5,weak:3,vulnerable:3,draw:4,energy:5,ember:3,heal:2.3,strength:6,dex:6,thorns:5,regen:4,ritual:8,venom:8,emberturn:7,drawturn:8,burnstrike:5,afterglow:6,toxicstrike:7,comboshield:3,retaliate:5,retain:2,recoverBurn:4,damagePerBurn:3,chainEmber:2,empowerDraw:3,damageEmber:1.6,emberStrike:2.1,emberBlock:3,damagePoison:1.6,damageBlock:14,poisonDouble:4,blockPerBurn:2,blockPerPoison:3,cleanse:2,selfhurt:-1};let v=c.effects.reduce((s,e)=>s+(weights[e.kind]||1)*e.n*(e.hits||1)*(e.all?1.25:1),0)/(Math.max(.6,c.cost)+.5);if(c.kilnEcho)v+=8;if(c.arch===arch)v*=1.3;if(c.type==='能力')v*=.88;return v;},
   action(r){if(r.phase!=='battle')return null;const b=r.battle,enemies=alive(r);if(!enemies.length)return {type:'end'};if(b.played>=20)return {type:'end'};const incoming=this.incoming(r),deficit=Math.max(0,incoming-b.block),nearest=enemies.slice().sort((a,b)=>a.hp-b.hp)[0];
    if(b.ember>=6&&(incoming>0||enemies.some(e=>e.hp>15)))return {type:'ultimate'};
    // Set up visible recovery/chain payoffs before spending all energy on plays.
    const cycleSize=b.hand.length+b.draw.length+b.discard.length;
+   const hasReadyConverter=b.hand.some(card=>card.cost<=b.energy&&E.getCard(card).effects.some(e=>['emberStrike','emberBlock'].includes(e.kind)));
+   const fuelCandidates=()=>b.hand.filter(card=>!E.getCard(card).effects.some(e=>['emberStrike','emberBlock'].includes(e.kind))).map(c=>({c,v:this.cardValue(c.id,E.cards[c.id].arch,c.up,c.temper),offense:E.getCard(c).effects.some(e=>['damage','damageEmber','damagePoison','damageBlock','damagePerBurn','emberStrike','poison','burn'].includes(e.kind))})).sort((a,b)=>a.v-b.v);
+   if(b.ember<6&&cycleSize>5&&enemies.reduce((s,e)=>s+e.hp,0)>18&&((b.powers.kilnEcho&&b.burnsThisTurn===0&&hasReadyConverter)||(E.has(r,'retortseal')&&b.fuelledConversionTurn===b.turn&&b.fuelReturnTurn!==b.turn))){
+    const offenseCount=[...b.hand,...b.draw,...b.discard].filter(card=>E.getCard(card).effects.some(e=>['damage','damageEmber','damagePoison','damageBlock','damagePerBurn','emberStrike','poison','burn'].includes(e.kind))).length;
+    const fuel=fuelCandidates().find(x=>!x.offense||offenseCount>1);if(fuel)return {type:'burn',uid:fuel.c.uid};
+   }
    if(b.burnsThisTurn<2&&b.ember<6&&cycleSize>6&&enemies.reduce((s,e)=>s+e.hp,0)>18){
     const recoverable=(b.burnedUids||[]).some(uid=>b.exhaust.some(c=>c.uid===uid));
     const setups=b.hand.filter(card=>{const c=E.getCard(card);return c.cost<=b.energy&&c.effects.some(e=>e.kind==='recoverBurn'&&!recoverable&&b.burnsThisTurn===0||cycleSize>8&&['damagePerBurn','chainEmber'].includes(e.kind));});

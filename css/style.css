@@ -1415,3 +1415,139 @@ button:hover{background:linear-gradient(180deg,#383c31,#20251f)}
 @media(prefers-reduced-motion:reduce) and (max-height:510px){
  .combat .enemy-line:has(.enemy:nth-child(3)) .enemy .portrait>img{scale:.91}
 }
+
+/* v11 ART · smoke-blue iron, candle gold and cinnabar. All surfaces reuse the
+   licensed v10 fibre; rarity stays common / rare / legendary across every view. */
+:root{
+ --bg:#0b1b21;--panel:#152a30;--line:#586c69;--ink:#e9e3cf;--muted:#a8b7b0;
+ --v11-common:#b5c0b8;--v11-rare:#96d0c7;--v11-legendary:#efc27e;
+ --lacquer:var(--fibre),linear-gradient(126deg,#263d43f7,#13282efb 58%,#0c1e25);
+ --lip:inset 0 1px #e8d7ad26,inset 0 -2px #020d1180,0 2px 4px #020e1470;
+ --inlay:inset 0 0 0 2px #08181e,inset 0 0 0 3px #c9a06b25,inset 0 0 25px #06151b80,0 6px 14px #020a1090
+}
+/* Entry staging belongs to the scenery plane; the FX and intent planes keep
+   their original transforms, timing and pointer targets. No continuous motion. */
+.combat:is(.boss-battle,.elite-battle) .battle-caption{
+ background:linear-gradient(90deg,#492b24e8,#14272bd9 48%,#10242b70);
+ border-bottom:1px solid #bc8e5359
+}
+.combat:is(.boss-battle,.elite-battle) .battle-caption .eyebrow{
+ color:#eac58e;font-weight:700;border-left:2px solid #bf6345;padding-left:9px;letter-spacing:.16em
+}
+.combat.elite-battle.scene:after,.combat.boss-battle.scene:after{
+ content:"";display:block;position:absolute;inset:0;z-index:1;pointer-events:none;
+ opacity:1;mix-blend-mode:normal;
+ background:radial-gradient(ellipse 31% 53% at 66% 39%,#dfac6015,transparent 76%),
+ linear-gradient(90deg,#0310184d,transparent 28% 74%,#03101870),linear-gradient(#05141c35,transparent 50%,#05141c15)
+}
+.combat.boss-battle.scene:after{
+ background:radial-gradient(ellipse 24% 49% at 67% 41%,#daa05b24,transparent 75%),
+ linear-gradient(115deg,transparent 33%,#c4995520 47%,transparent 61%),
+ linear-gradient(90deg,#030e1761,transparent 29% 73%,#030e1770),linear-gradient(#07121c45,transparent 57%)
+}
+.combat.boss-battle .enemy:before{
+ inset:-9% -19% 30px;opacity:.66;
+ background:url('../assets/scenes/v8/sovereign-halo.svg') center 46%/95% no-repeat,
+ radial-gradient(ellipse 47% 48% at 50% 43%,#cfa96c28,transparent 86%)
+}
+.combat.elite-battle .enemy:before{
+ inset:3% -14% 27px;border-top-color:#cfaa6745;
+ background:linear-gradient(65deg,transparent 35%,#c99c5c28 35.4%,transparent 36%),
+ linear-gradient(-65deg,transparent 35%,#c99c5c28 35.4%,transparent 36%),
+ radial-gradient(ellipse 45% 53% at 50% 52%,#c8975526,transparent 82%)
+}
+.combat .combatant .portrait{
+ --ground:radial-gradient(ellipse 32% 4.6% at 52% 98%,#020b10fa 14%,#020c10d9 43%,#08171964 68%,transparent 92%);
+ background:var(--ground),radial-gradient(ellipse 46% 31% at 48% 81%,#688f8d20,transparent)
+}
+.combat .hero .portrait{
+ background:var(--ground),radial-gradient(ellipse 25% 42% at 30% 76%,#e6a35b32,transparent)
+}
+.combat .combatant .portrait:before{
+ inset:auto -11% -2px;height:19%;
+ background:radial-gradient(ellipse 45% 24% at 50% 88%,#07191ba8,transparent 83%),
+ radial-gradient(ellipse 39% 34% at 32% 73%,#6d939235,transparent 85%),
+ radial-gradient(ellipse 32% 22% at 73% 86%,#83a19b29,transparent 86%)
+}
+.combat.act2 .combatant .portrait:before{
+ background:radial-gradient(ellipse 48% 25% at 50% 90%,#07171aa3,transparent 84%),
+ radial-gradient(ellipse 42% 29% at 30% 73%,#88aaa33e,transparent 86%),
+ radial-gradient(ellipse 38% 24% at 74% 83%,#729a9438,transparent 88%)
+}
+.combat .entity-name{background:linear-gradient(90deg,transparent,#10282be6 24% 76%,transparent);text-shadow:0 1px 2px #020b10}
+.combat .enemy.targeted .entity-name{
+ background:linear-gradient(90deg,transparent,#633428ed 26%,#402923e8 74%,transparent);color:#f3d4a0
+}
+.combat .enemy .hp-track{border-color:#b69a66;background:#07161c;box-shadow:inset 0 1px #020c10,0 2px 3px #020b1080}
+.combat .enemy .hp-track>i{background:linear-gradient(#cfad78,#a46e48 25%,#87503c 82%,#563124);box-shadow:inset 0 1px #ecd5a548}
+.combat.boss-battle .enemy .hp-track{border-color:#d1ad6e;box-shadow:0 0 0 1px #392f24,inset 0 0 0 1px #0b1419,0 3px 4px #020a10b0}
+.combat .intent{background:linear-gradient(117deg,#263b3c,#0d2129);border-color:#9fae99;box-shadow:inset 0 1px #f1e1b722,0 3px 5px #020a0fbb}
+.combat .intent.hostile{background:linear-gradient(110deg,#683c2b,#302924);border-color:#d2a66f;color:#ffe3b4}
+.combat .intent.lethal-intent{background:#802d22;border-color:#fca56c;color:#fff1d9}
+/* A cool pewter common frame is distinct from jade rare and gilded legendary;
+   existing circle / diamond / crown seals also retain a colour-free distinction. */
+.card.common{--rarity-metal:var(--v11-common);--alloy:#586e6a}
+.card.rare{--rarity-metal:var(--v11-rare);--alloy:#3d736f}
+.card.legendary{--rarity-metal:var(--v11-legendary);--alloy:#9f6a38}
+.card{background:#152c32;box-shadow:0 4px 7px #020c10c9,inset 0 0 0 1px #d6c29924;border-radius:4px 4px 3px 3px}
+.card .card-art,.hand .card .card-art{
+ background:linear-gradient(0deg,#07191ff5 0%,#0b222aed 21%,#10292ed9 calc(100% - var(--rules-top) - 4%),#122c2e24 calc(100% - var(--rules-top) + 10%),transparent 76%),
+ linear-gradient(105deg,#08191e4d,transparent 54%,#44696812),
+ var(--card-illustration) center 5% / 100% auto no-repeat,linear-gradient(120deg,#274047,#0b1d25)
+}
+.shop-screen .card .card-art{background-position:center,center,center 94%,center}
+.card .card-art small,.hand .card .card-art small,.shop-screen .compact .card-art small{
+ color:#e7e7d6;background:linear-gradient(90deg,#0a1b22eb 67%,#11282ab3);border-left-color:var(--rarity-metal)
+}
+.card:before,.card.rare:before,.card.legendary:before{
+ border-color:#c9d2bf24;box-shadow:inset 0 1px var(--rarity-metal),inset 0 -1px var(--alloy);
+ background:linear-gradient(136deg,var(--rarity-metal) 0 15%,transparent 18%) left top/16px 16px no-repeat,
+ linear-gradient(-44deg,var(--rarity-metal) 0 15%,transparent 18%) right bottom/16px 16px no-repeat,
+ linear-gradient(118deg,transparent 12%,#ffecc610 24%,transparent 38%)
+}
+.card.rare:before{border-block-color:#91beb577}
+.card.legendary:before{border-block-color:#d9ad70a3;border-block-width:2px}
+.card.upgraded:before{border-bottom:2px solid #d78059}
+.card .card-head .cost{background:linear-gradient(138deg,#efead5,var(--rarity-metal) 57%,var(--alloy));box-shadow:inset 0 0 0 1px #f0eac94d,0 1px 2px #020c12}
+.card .card-foot{color:#cfcbb2}
+/* The outer panel carries the brass edge. Repeated choices use dark iron;
+   the warm leaf or cinnabar remains reserved for the next available action. */
+.map-screen .map-copy,.node-screen.scene>section{border-color:#a7895b9c;box-shadow:var(--inlay)}
+.node-screen .node-options>.choice,.shop-screen .shop-relics .choice,.modal .glossary-list .glossary-entry{
+ background:radial-gradient(ellipse 95px 100px at 0 35%,#dab27812,transparent),var(--lacquer);
+ border-color:#71867d77;box-shadow:inset 0 1px #d9d8bc17,0 2px 4px #020e1461
+}
+.modal .glossary-list .glossary-entry{border-color:#71867d66!important;border-left-color:#ab8a595e!important}
+.modal:has(.glossary-list)>header{border-color:#ac8d5b9c}
+.node-screen .choice b,.glossary-list .glossary-entry b{color:#e1c99a}
+.node-screen .choice small,.glossary-list .glossary-entry small{color:#c7d1c6}
+.node-screen .node-options>.choice:enabled:hover,.modal .glossary-list .glossary-entry:hover{border-color:#d4ad72!important;background:linear-gradient(115deg,#4f3a2c,#21343a)}
+.node-screen .node-footer button:enabled,.reward-choice>.outline:enabled,.result:has(.result-stats)>.settings-actions>.primary{
+ background:var(--leaf);color:#17272b;border-color:#ebc783;font-weight:700;box-shadow:var(--lip);text-shadow:0 1px #f7e4b73d
+}
+.shop-screen .node-options>.outline,.result:has(.result-stats)>.settings-actions>button:not(.primary){background:var(--lacquer);border-color:#78908480;color:#d9ddcc;box-shadow:var(--lip)}
+.shop-screen .shop-items article>button:enabled{background:var(--cinnabar);border-color:#c58f5d9e;box-shadow:var(--lip)}
+.map-screen .map-node:not(.reachable):not(.done){border-color:#79938a85;box-shadow:inset 0 1px #d7ddbf2b,0 2px 4px #020e1470}
+.map-screen .map-node.reachable{box-shadow:inset 0 0 0 2px #57251a,inset 0 0 0 3px #f2a36455,0 0 0 2px #b8824861,0 0 15px #e3943f60}
+.topbar nav button,.menu-head button{border-color:#8a9b8252;color:#c7d1c6;box-shadow:inset 0 1px #e5ddb323,inset 0 -1px #020c11a1}
+.combat-actions button:disabled{opacity:.57;color:#a8b7b0;border-color:#687d747d}
+.combat-actions .play-button:enabled{background:var(--cinnabar);color:#ffe1ad;border-color:#dbb175}
+.result:has(.result-stats) .result-stats{background:var(--fibre),linear-gradient(120deg,#223b40dd,#10252bd6);border-color:#b08b566e;box-shadow:var(--lip)}
+.result-stats .stat small{color:#a9bcb4}.result-stats .stat b{color:#efd3a0}
+.result:has(.result-stats)>.eyebrow{color:#c6b28a}
+:is(.node-screen,.modal,.result) button:focus-visible{outline:2px solid #efce93;outline-offset:2px}
+.rotate-overlay:not([hidden]){background:var(--fibre),var(--wash),linear-gradient(#091921b0,#06151bef),var(--court) 60% center/cover}
+.rotate-overlay span{letter-spacing:.16em}.rotate-overlay small{color:#cbd4c4;line-height:1.6}
+@media(min-height:601px) and (min-width:960px){
+ .combat.boss-battle .enemy .portrait>img{scale:1.075 .98}
+ .combat.elite-battle .enemy .portrait>img{scale:1.04 .94}
+ .combat:is(.boss-battle,.elite-battle) .battle-caption .eyebrow{font-size:11px}
+}
+@media(max-height:510px) and (orientation:landscape){
+ .combat:is(.boss-battle,.elite-battle) .battle-caption .eyebrow{font-size:8px;letter-spacing:.12em;padding-left:6px}
+ .combat.boss-battle .enemy:before{inset:-5% -16% 27px}
+ .combat .card:before{background:linear-gradient(-44deg,var(--rarity-metal) 0 15%,transparent 18%) right bottom/16px 16px no-repeat}
+ .combat .card.legendary:before{border-block-width:2px}
+ .combat .combatant .portrait:before{height:17%}
+ .combat .intent{box-shadow:inset 0 1px #f1e1b722,0 2px 3px #020a0fa3}
+}

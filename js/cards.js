@@ -23,7 +23,7 @@
  E.effectText=e=>{const n=e.n,p=e.all?'所有敌人':'目标';return ({
   recoverBurn:'回收最近燃掉的'+n+'张牌至弃牌堆（不受烈燃加倍）',damagePerBurn:'对'+p+'造成本回合燃牌数×'+n+'的攻击伤害',chainEmber:'连燃：本回合燃牌至少2张时，获得'+n+'余烬（不受烈燃加倍）',empowerDraw:'烬读：以烈燃或回燃打出时，抽'+n+'张牌（不受烈燃加倍）',damage:'对'+p+'造成'+n+'伤害'+(e.hits?'，连续'+e.hits+'次':''),block:'获得'+n+'格挡',poison:'使'+p+'获得'+n+'中毒（行动前按层数伤害并减1层，无视格挡）',burn:'使'+p+'获得'+n+'灼烧（行动后每层造成2点，先削格挡再清空）',draw:'抽'+n+'张牌',energy:'获得'+n+'能量',ember:'获得'+n+'余烬',strength:'获得'+n+'力量',thorns:'获得'+n+'反伤',weak:'使'+p+'获得'+n+'虚弱',vulnerable:'使'+p+'获得'+n+'易伤',regen:'获得'+n+'再生',heal:'回复'+n+'生命',venom:'每回合开始时，使所有敌人获得'+n+'中毒',dex:'获得'+n+'敏捷（每次获得格挡时额外增加对应数值）',selfhurt:'失去'+n+'生命（无视格挡）',damageEmber:'造成'+n+'＋当前余烬×'+e.factor+'的攻击伤害',emberStrike:'对'+p+'造成'+n+'点基础攻击伤害；消耗至多'+e.cap+'余烬，每点再造成'+e.factor+'点攻击伤害。烈燃加倍总伤害，消耗上限不变',emberBlock:'获得'+n+'点基础格挡；消耗至多'+e.cap+'余烬，每点再获得'+e.factor+'点格挡。烈燃加倍总格挡，消耗上限不变',damagePoison:'造成'+n+'＋目标中毒层数的攻击伤害',damageBlock:'造成当前格挡×'+n+'的攻击伤害',poisonDouble:'使目标现有中毒层数变为'+n+'倍（不受烬化加倍）',blockPerBurn:'获得本场燃牌数×'+n+'格挡',blockPerPoison:'获得所有存活敌人中毒总层数×'+n+'格挡（向下取整）',cleanse:'依次清除最多'+n+'种负面状态（虚弱、易伤、中毒、灼烧）',emberturn:'每回合开始时获得'+n+'余烬',burnstrike:'每次燃牌，对随机存活敌人造成'+n+'伤害（不加力量）',afterglow:'每回合第一次燃牌，抽'+n+'张牌',ritual:'每回合开始时获得'+n+'力量',toxicstrike:'每次攻击命中时，施加'+n+'中毒',comboshield:'每打出3张攻击牌，获得'+n+'格挡',retaliate:'回合结束时若有格挡，对所有敌人造成'+n+'伤害（不加力量）',retain:'下回合开始时最多保留'+n+'格挡',drawturn:'每回合开始时额外抽'+n+'张牌'
  })[e.kind]||('未知效果 '+e.kind);};
- E.cardText=c=>{const d=E.getCard(c);let text=d.effects.map(E.effectText).join('；')+'。';if(d.temperName)text+='已淬炼：'+d.temperName+'。';if(d.type==='能力')text+='打出后本场移除。';if(d.innate)text+='先天：战斗开始时保证进入起手手牌。';if(d.retainCard)text+='留手：回合结束时若仍在手牌，保留到下回合。';if(d.burnHand)text+='焚尽：打出时燃掉其余手牌，并逐张触发燃牌收益。';if(d.neutral)text+='无色牌：可进入任一构筑。';if((d.v5Card||d.v7Card||d.v8Card||d.v10Card)&&d.tags&&d.tags.length)text+='协同标签：'+d.tags.join('、')+'。';return text;};
+ E.cardText=c=>{const d=E.getCard(c);let text=d.effects.map(E.effectText).join('；')+'。';if(d.temperName)text+='已淬炼：'+d.temperName+'。';if(d.type==='能力')text+='打出后本场移除。';if(d.innate)text+='先天：战斗开始时保证进入起手手牌。';if(d.retainCard)text+='留手：回合结束时若仍在手牌，保留到下回合。';if(d.burnHand)text+='焚尽：打出时燃掉其余手牌，并逐张触发燃牌收益。';if(d.kilnEcho)text+='窑火回炼：本回合燃过牌后，首次余烬转化消耗至少1点时，额外获得3格挡并抽1张牌。';if(d.neutral)text+='无色牌：可进入任一构筑。';if((d.v5Card||d.v7Card||d.v8Card||d.v10Card||d.v11Card)&&d.tags&&d.tags.length)text+='协同标签：'+d.tags.join('、')+'。';return text;};
  E.needsTarget=c=>E.getCard(c).effects.some(e=>['damage','damageEmber','damagePoison','damageBlock','damagePerBurn','emberStrike','poison','poisonDouble','burn','weak','vulnerable'].includes(e.kind)&&!e.all);
 
  // Card-only hooks let this lane add draw/burn behavior without changing combat.js.
@@ -73,14 +73,30 @@
  });
  hookAssignment('playCard',original=>function(r,uid,target){
   const b=r.battle,card=b&&b.hand.find(c=>c.uid===uid),data=card&&E.cards[card.id];
-  if(!data||!data.burnHand||r.phase!=='battle')return original(r,uid,target);
+  const armEcho=played=>{if(played&&data&&data.kilnEcho&&r.battle)r.battle.powers.kilnEcho=1;return played;};
+  if(!data||!data.burnHand||r.phase!=='battle')return armEcho(original(r,uid,target));
   const enemy=b.enemies.find(e=>e.uid===target&&e.hp>0);
   if(data.cost>b.energy||E.needsTarget(card)&&!enemy)return original(r,uid,target);
   const others=b.hand.filter(c=>c.uid!==uid).map(c=>c.uid);
   const played=original(r,uid,target);if(!played)return false;
   // Resolve the card first so a lethal burn trigger cannot interrupt its own play.
   for(const other of others){if(r.phase!=='battle')break;E.burnCard(r,other);}
-  return true;
+  return armEcho(true);
+ });
+ // v11's ability uses an existing effect for its base draw-on-burn rule and
+ // installs one optional battle power after the card resolves.
+ // The combat engine reports the actual converted amount after mode payment
+ // and any recovery effects, so Warden's refund and 烈燃/回燃 stay exact.
+ hookAssignment('trigger',original=>function(r,event,context){
+  const result=original(r,event,context);
+  if(event!=='play'||!r.battle||r.phase!=='battle'||!(Number(context&&context.spentEmber)>0))return result;
+  const b=r.battle,turn=b.turn;r.stats.conversions=(r.stats.conversions||0)+Number(context.spentEmber);b.conversionSpentTurn=turn;
+  if(b.burnsThisTurn>0){
+   r.stats.fuelledConversions=(r.stats.fuelledConversions||0)+1;
+   if(b.fuelledConversionTurn!==turn){b.fuelledConversionTurn=turn;r.stats.fuelledTurns=(r.stats.fuelledTurns||0)+1;}
+   if(b.powers.kilnEcho&&b.kilnEchoTurn!==turn){b.kilnEchoTurn=turn;E.block(r,3);E.draw(r,1);E.log(r,'窑心铭 · 窑火回炼');b.fx.push({type:'status',target:'hero',n:'窑火回炼'});}
+  }
+  return result;
  });
  E.cardEngineSelftest=()=>{
   const checks=[],ok=(name,value,detail)=>checks.push({name,pass:!!value,...(detail?{detail}:{})});
@@ -91,6 +107,9 @@
    ok('每张v5牌升级改变效果数值',weakUpgrades.length===0,weakUpgrades);
    ok('新牌含先天、留手与燃牌词条数据',!!E.cardKeywords.innate&&!!E.cardKeywords.retainCard&&!!E.cardKeywords.burnHand&&v5.some(c=>c.innate)&&v5.some(c=>c.retainCard)&&v5.some(c=>c.burnHand));
    ok('v10余烬转化牌与升级登记',v10.length===2&&!!E.cardKeywords.emberConversion&&v10.every(c=>E.getCard({id:c.id,up:false}).effects.some(e=>e.kind==='emberStrike'||e.kind==='emberBlock')&&JSON.stringify(E.getCard({id:c.id,up:false}).effects)!==JSON.stringify(E.getCard({id:c.id,up:true}).effects)));
+   const v11=Object.values(E.cards).filter(c=>c.v11Card);
+   ok('v11回炼牌登记且升级改变牌面',v11.length===3&&!!E.cardKeywords.kilnLoop&&v11.every(c=>JSON.stringify(E.getCard({id:c.id,up:false}).effects)!==JSON.stringify(E.getCard({id:c.id,up:true}).effects)));
+   const loopRun=E.newRun('warden',73311,[]);loopRun.current={type:'fight'};loopRun.relics=['emberpin','retortseal'];E.startBattle(loopRun,['sentry']);const loopBattle=loopRun.battle,loopEnemy=loopBattle.enemies[0];loopEnemy.hp=loopEnemy.maxHp=500;loopBattle.hand=[E.card(loopRun,'kilnscript')];loopBattle.energy=3;const scriptPlayed=E.playCard(loopRun,loopBattle.hand[0].uid);loopBattle.hand=[E.card(loopRun,'guard')];loopBattle.draw=[E.card(loopRun,'cut'),E.card(loopRun,'guard')];const fueled=E.burnCard(loopRun,loopBattle.hand[0].uid);loopBattle.hand.push(E.card(loopRun,'emberstrike'));loopBattle.energy=3;const blockBeforeLoop=loopBattle.block,conversionPlayed=E.playCard(loopRun,loopBattle.hand.find(c=>c.id==='emberstrike').uid,loopEnemy.uid),echoWorked=loopBattle.block===blockBeforeLoop+3&&loopBattle.kilnEchoTurn===loopBattle.turn&&loopRun.stats.fuelledTurns===1;loopBattle.hand=[E.card(loopRun,'cut')];const emberBeforeRetort=loopBattle.ember;E.burnCard(loopRun,loopBattle.hand[0].uid);ok('燃牌后余烬转化触发窑心铭与回薪扣',scriptPlayed&&fueled&&conversionPlayed&&echoWorked&&loopBattle.ember===emberBeforeRetort+2,{ember:loopBattle.ember,block:loopBattle.block,fuelledTurns:loopRun.stats.fuelledTurns});
    const rewardRun=E.newRun('warden',73001,[]);rewardRun.current={type:'fight'};E.rewards(rewardRun);ok('加权奖励无重复且新牌权重生效',rewardRun.reward.cards.length===3&&new Set(rewardRun.reward.cards).size===3&&v5.every(c=>E.rewardPoolWeights([c.id])[c.id]>1));
    const innateRun=E.newRun('warden',73002,[]);innateRun.deck=['firstspark','cut','guard','cut','guard','cut'].map(id=>E.card(innateRun,id));E.startBattle(innateRun,['sentry']);ok('先天牌进入战斗起手',innateRun.battle.hand.some(c=>c.id==='firstspark'));
    const retainRun=E.newRun('warden',73003,[]);retainRun.deck=['bulwarkmemory','cut','guard','cut','guard','cut'].map(id=>E.card(retainRun,id));E.startBattle(retainRun,['sentry']);const retained=E.card(retainRun,'bulwarkmemory');retainRun.battle.hand=[retained,...['cut','guard','cut','guard'].map(id=>E.card(retainRun,id))];E.endTurn(retainRun);ok('留手牌保留至下一回合',retainRun.phase==='battle'&&retainRun.battle.hand.some(c=>c.uid===retained.uid));

@@ -1,0 +1,14 @@
+{
+  "asset": "assets/scenes/combat-composite-act2.webp",
+  "source": "assets/scenes/act2-art5.webp",
+  "license": "original-project-art",
+  "originalBytes": 53124,
+  "bytes": 41216,
+  "deltaBytes": -11908,
+  "sha256": "a9a5bf7f25aaf80571a6914f56eb0a8aa1862f4efb3f403e93f634e1d5482c6d",
+  "seed": 22192,
+  "sourceSHA256": "069b54a9d40d79128db5b5386ef25f5b8420a701c8cab4bf474096934be3e533",
+  "newAssetPaths": [],
+  "review": "shots/v11-art/assets/act2-before-after.jpg",
+  "runtimeCost": "One existing static WebP; no extra image request, DOM layer or animation"
+}
