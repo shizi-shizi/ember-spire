@@ -36,4 +36,4 @@ FX复测的 host load average 起始为0.09/0.50/0.59，结束为0.46/0.54/0.60�
 
 音频为本地 Web Audio 合成，无音频网络请求。自动测量覆盖48 kHz双声道、10个场景、90组转场和新增 cues，未进行主观试听。详见[音频报告](reports/v13-audio-levels.json)。
 
-Release commit 与 Pages 响应将在提交推送后记录。
+Release commit `a98d711be9890cee911390186e1ef5a9e9aafec4`（`Release EMBER SPIRE 13.0.0`）已推送至 `origin/main`。Pages 根地址与 v13 单文件地址均于2026-12-17T22:55:47Z返回 HTTP 200。
