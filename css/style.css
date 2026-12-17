@@ -1570,7 +1570,7 @@ button:hover{background:linear-gradient(180deg,#383c31,#20251f)}
 :is(.battle-relic,.relic-entry,.glossary-entry)[data-glossary]:is([data-glossary$=":embersieve"],[data-glossary$=":retortseal"],[data-glossary$=":ironloom"],[data-glossary$=":phoenixquill"],[data-glossary$=":venompress"]){--relic-art:none}
 .card:is(.common,.rare,.legendary) .card-art{
  background:linear-gradient(to bottom,#0010164d,transparent 21%,transparent calc(var(--rules-top) - 12%),#092029e8 var(--rules-top),#0a1d24f2),
- var(--card-illustration,url('../assets/cards/ember-seal.svg')) center top / auto calc(var(--rules-top) + 19%) no-repeat,
+ var(--card-illustration,url('../assets/cards/ember-seal.svg')) center var(--plate-offset,top) / var(--plate-fit,auto calc(var(--rules-top) + 19%)) no-repeat,
  linear-gradient(#0c2129b0,#0b2026d9),
  var(--card-illustration,url('../assets/cards/ember-seal.svg')) center/cover no-repeat,#112931
 }
@@ -1814,11 +1814,304 @@ body:has(.result-stats) #toast.visible{transform:translateY(0)}
  .result.scene.honours header{padding:3px 7px}
 }
 
-/* v12 depth content art aliases: keep every new card ID on a painted card face. */
-.card[data-card-id="emberpulse"],.card[data-card-id="emberrake"]{--card-illustration:url('../assets/cards/ember-lantern.svg')}
-.card[data-card-id="cinderloom"],.card[data-card-id="cinderkey"]{--card-illustration:url('../assets/cards/guard-knot.svg')}
-.card[data-card-id="ashweave"],.card[data-card-id="returnflame"]{--card-illustration:url('../assets/cards/ember-seal.svg')}
-[data-glossary="relic:salvagescale"],[data-stock="salvagescale"]{--single-stamp:url('../assets/icons/v12/retortseal.svg')}
-[data-glossary="relic:embercasket"],[data-stock="embercasket"]{--single-stamp:url('../assets/icons/v12/embersieve.svg')}
+/* v13 · Return-fire woodcuts. Keep the same ink on the card and its folio swatch. */
+.card[data-card-id="emberpulse"]{--card-illustration:url('../assets/cards/v13/emberpulse.svg');--plate-fit:100% var(--rules-top);--plate-offset:15%}
+.card[data-card-id="emberrake"]{--card-illustration:url('../assets/cards/v13/emberrake.svg');--plate-fit:100% var(--rules-top);--plate-offset:15%}
+.card[data-card-id="cinderloom"]{--card-illustration:url('../assets/cards/v13/cinderloom.svg');--plate-fit:100% var(--rules-top);--plate-offset:15%}
+.card[data-card-id="cinderkey"]{--card-illustration:url('../assets/cards/v13/cinderkey.svg');--plate-fit:100% var(--rules-top);--plate-offset:15%}
+.card[data-card-id="ashweave"]{--card-illustration:url('../assets/cards/v13/ashweave.svg');--plate-fit:100% var(--rules-top);--plate-offset:15%}
+.card[data-card-id="returnflame"]{--card-illustration:url('../assets/cards/v13/returnflame.svg');--plate-fit:100% var(--rules-top);--plate-offset:15%}
+/* v13 depth cards share the closest commissioned card illustration. */
+.card[data-card-id="pulsebraid"]{--card-illustration:url('../assets/cards/v13/emberpulse.svg');--plate-fit:100% var(--rules-top);--plate-offset:15%}
+.card[data-card-id="loopflare"]{--card-illustration:url('../assets/cards/v13/returnflame.svg');--plate-fit:100% var(--rules-top);--plate-offset:15%}
+.card[data-card-id="cinderorbit"]{--card-illustration:url('../assets/cards/v13/cinderloom.svg');--plate-fit:100% var(--rules-top);--plate-offset:15%}
+.card[data-card-id="ashloop"]{--card-illustration:url('../assets/cards/v13/ashweave.svg');--plate-fit:100% var(--rules-top);--plate-offset:15%}
+[data-glossary="relic:salvagescale"],[data-stock="salvagescale"]{--single-stamp:url('../assets/icons/v13/salvagescale.svg')}
+[data-glossary="relic:embercasket"],[data-stock="embercasket"]{--single-stamp:url('../assets/icons/v13/embercasket.svg')}
 :is(.shop-screen,.modal) [data-stock]:is([data-stock="salvagescale"],[data-stock="embercasket"]){--seal:var(--single-stamp) center / 92% no-repeat #3d2720;--seal-ink:transparent;--seal-content:""}
 :is(.battle-relic,.relic-entry,.glossary-entry)[data-glossary]:is([data-glossary$=":salvagescale"],[data-glossary$=":embercasket"]){--relic-art:none}
+
+/* The two event plates are complete square compositions, including the light source. */
+.node-screen.scene:is([data-plate="pulseforge"],[data-plate="sealedember"]) .node-illustration>img{
+ content:normal;object-fit:contain;mask-image:radial-gradient(ellipse closest-side,#000 65%,transparent 101%)
+}
+.node-screen.scene:is([data-plate="pulseforge"],[data-plate="sealedember"]) .node-illustration:after{
+ background:var(--fibre),radial-gradient(ellipse at center,transparent 38%,#07171d96)
+}
+/* Collection leaves and a two-column index. The header is outside the scroll pane. */
+.modal .glossary-list{display:grid;gap:8px;min-width:0}
+.modal .glossary-list .glossary-entry{width:100%;min-height:65px;white-space:normal}
+.modal:has(.glossary-list)>header .folio-nav{gap:clamp(4px,1vh,10px)}
+.modal:has(.glossary-list) .folio-nav button{
+ display:flex;align-items:center;gap:5px;justify-content:space-between;min-height:clamp(30px,6vh,52px);
+ padding:5px 10%;letter-spacing:.14em;border-color:#94735099
+}
+.modal:has(.glossary-list) .folio-nav button[aria-current]{
+ background:var(--fibre),linear-gradient(115deg,#88351f,#45261f);border-color:#e3b272;box-shadow:inset 3px 0 #f2b25f
+}
+.folio-nav small{font:500 var(--note-size)/1 var(--sans);letter-spacing:0;color:#d3d9c6;font-variant-numeric:tabular-nums}
+.folio-back{margin-top:10px}
+.glossary-list .folio:not(:first-child):after{content:"◆ 已见";font:500 var(--note-size)/1 var(--sans);color:#e4b76f;margin-left:auto}
+.glossary-list .sighted{position:absolute;right:6px;top:6px;color:#ffda86;font:13px/1 var(--sans);text-shadow:0 0 7px #ff994c}
+.modal .glossary-list .glossary-entry.leaf{
+ --thumb:clamp(81px,11vw,135px);position:relative;overflow:hidden;min-height:clamp(60px,10.6vh,94px)!important;
+ padding:5px 9px 5px calc(var(--thumb) + 7px)!important;justify-content:center
+}
+.glossary-list .leaf:before,.glossary-list .leaf .swatch:is(.card):before,.glossary-list .leaf .swatch:is(.card):after{display:none}
+.glossary-list .leaf .swatch,.glossary-list .leaf img{
+ position:absolute;inset:0 auto 0 0;width:var(--thumb);min-width:0;height:100%;margin:0;pointer-events:none;
+ border:0;border-radius:0;box-shadow:none;transform:none;object-fit:cover;
+ mask-image:linear-gradient(90deg,#000 75%,transparent)
+}
+.glossary-list .leaf .swatch{background:var(--card-illustration) 60% center/cover no-repeat,#193138;border-left:3px solid var(--rarity-metal)}
+.modal .glossary-list .leaf:has(.rare) b{color:#98ded2}
+.modal .glossary-list .leaf:has(.legendary) b{color:#ffca74}
+.modal .glossary-entry.event-record{display:flow-root;padding:10px 2%}
+.event-record img{float:left;width:min(36%,37vh);margin-right:15px;mask-image:radial-gradient(ellipse,#000 55%,transparent 73%)}
+.event-record p+p{border-top:1px solid #bd98504d;padding-top:7px}
+@media(max-height:500px){
+ .modal:has(.glossary-list)>header{padding:8px;gap:4px}
+ .modal:has(.glossary-list) .folio-nav button{font-size:13px;padding-inline:6px}
+ .modal .glossary-list .glossary-entry.leaf{--thumb:clamp(68px,10vw,98px)}
+ .glossary-list .glossary-entry.leaf small{font-size:11px}
+}
+.kiln-trail{
+ display:flex;align-items:center;justify-content:space-between;gap:6px;width:min(900px,96%);padding:9px 2%;color:#adbfbc;
+ background:var(--fibre),linear-gradient(90deg,#492d21,#132930 65%);font:500 var(--copy-size)/1.45 var(--sans);
+ border:1px solid #997a4e80;box-shadow:var(--lip)
+}
+.kiln-trail b{font:700 var(--title-size)/1.2 var(--serif);color:#ffdb9f}
+.kiln-trail .lit{color:#ffda8f}
+.kiln-trail .lit:before{content:"◆ ";color:#ef9942}
+.honours .kiln-trail progress{width:clamp(42px,11vw,130px);margin:0 6px}
+.honours .kiln-trail progress::-webkit-progress-bar{background:#0c1b20}
+.result.scene.honours{gap:clamp(6px,1.3vh,16px)!important}
+.result.scene.honours header,.kiln-trail{flex-shrink:0}
+@media(max-height:490px){.kiln-trail{padding-block:5px}.honours .kiln-trail progress{margin:0 2px}}
+/* Local weekly ledger. The numeric record comes from the challenge week, never from the seed. */
+.result.weekly-trace{
+ background:var(--fibre),linear-gradient(115deg,#07151be3,#14282cb3 56%,#081719eb),var(--lake) center/cover;
+ gap:clamp(7px,1.8vh,20px)!important;padding-block:clamp(9px,6vh,82px)!important
+}
+.result.weekly-trace>*{flex-shrink:0}
+.weekly-trace .relic-entry{
+ border:1px solid #a38a587d;background:var(--fibre),linear-gradient(110deg,#23383bed,#0d2029f5);
+ box-shadow:var(--inlay);text-align:left
+}
+.result.weekly-trace header h1{color:#ffe0a5;font:700 clamp(21px,4.1vh,40px)/1.2 var(--serif)!important}
+.weekly-trace .relic-entry b{font:700 var(--title-size)/1.35 var(--serif);color:#ffdc96}
+.weekly-trace .relic-entry p{font-size:var(--copy-size)!important;color:#d4dac9}
+.weekly-trace .week-tally{
+ float:right;display:grid;place-items:center;width:22%;margin:0 0 0 10px;
+ font-size:var(--note-size);color:#ffd295;background:radial-gradient(ellipse,#9a49285e,transparent 72%);border-left:1px solid #b299675c
+}
+.week-tally b{font:700 clamp(24px,5vh,44px)/1.1 var(--number)!important}
+.weekly-trace .unlock-grid .contender{
+ display:flex;flex-direction:column;position:relative;isolation:isolate;overflow:hidden;
+ min-height:clamp(135px,33vh,295px);padding:clamp(8px,1.9vh,20px);gap:4px;
+ background:var(--fibre),radial-gradient(ellipse at 78% 40%,#9f553557,transparent 52%),linear-gradient(110deg,#0a2026,#29383aef);
+ border-block-color:#c9aa70
+}
+.weekly-trace .contender img{
+ position:absolute;z-index:-1;height:127%;max-width:85%;object-fit:contain;object-position:right top;right:-4%;top:3%;
+ mask-image:linear-gradient(#000 42%,transparent 88%);pointer-events:none
+}
+.weekly-trace .contender p,.weekly-trace .contender b{max-width:48%;text-shadow:0 2px 4px #000,0 1px 1px #000}
+.weekly-trace .contender button{margin-top:auto;min-height:32px;padding:5px 1px;box-shadow:var(--lip);background:var(--cinnabar);color:#ffdfa2;border-color:#c69355}
+.weekly-trace .contender:has(:disabled) img{filter:grayscale(.8);opacity:.6}
+.weekly-trace .contender button:disabled{background:#14242b;color:#ccc}
+@media(max-height:480px){
+ .result.weekly-trace{padding-block:7px!important;gap:6px!important}
+ .weekly-trace .relic-entry p{font-size:10.5px!important}
+ .weekly-trace .unlock-grid .contender{min-height:clamp(116px,33vh,150px)}
+ .weekly-trace .contender p,.weekly-trace .contender b{max-width:55%}
+}
+
+.glossary-list .leaf img.event-sign,.event-record img.event-sign{
+ padding:10px;object-fit:contain;background:radial-gradient(ellipse,#59331f,#0a151d 73%)
+}
+.event-record img.event-sign{padding:5%}
+@media(min-height:481px){
+ .weekly-trace .contender img{right:-10%;max-width:77%}
+ .weekly-trace .contender p{text-wrap:balance}
+}
+.weekly-trace .contender b small{display:block;color:#dbb687;font-size:10px}
+.weekly-trace .contender button:disabled{opacity:.88}
+@media(max-height:480px){.result.weekly-trace header button{padding:4px 8px;min-height:36px}}
+/* Visible engraved ground lines, with amber on the chosen direction and verdigris behind. */
+.map-screen .map-row .map-connections path[data-route]{vector-effect:non-scaling-stroke}
+.map-screen .map-row .map-connections path[data-route="branch"]{stroke:#99bdb4;stroke-dasharray:2 5;stroke-width:1.55;opacity:.58}
+.map-screen .map-row .map-connections path[data-route="taken"]{stroke:#87cbbf;stroke-width:3}
+.map-screen .map-row .map-connections path[data-route="next"]{stroke:#ffdb8d;stroke-width:3.1;stroke-dasharray:9 5}
+.map-screen .map-row:has(.reachable):before{
+ background:radial-gradient(ellipse at 50% 35%,#cd774336,transparent 68%),linear-gradient(90deg,transparent,#61342170 17% 83%,transparent);
+ inset:-9px -4% 8%
+}
+.map-screen .map-row .map-node:not(.reachable,.done){
+ border-color:#b5ae8b96;background:var(--fibre),radial-gradient(ellipse at 40% 4%,#465950,#16272e 58%,#0d1a22);
+ box-shadow:inset 0 -3px #071319,0 0 0 2px #081720,0 4px 6px #01090fa1
+}
+.map-screen .map-node:not(.done):not(.reachable) span{opacity:.86}
+.map-screen .map-row .map-node.done{
+ background:radial-gradient(ellipse at 40% 18%,#597169,#153636 76%);
+ border-color:#96ddc8;box-shadow:inset 0 -2px #0a1b1d,0 0 0 2px #092029,0 0 0 3px #59998c70
+}
+.map-screen .map-row .map-node.done:after{background:#8ac8b4;color:#061c23;border-color:#16383c;font-weight:900}
+.map-screen .map-row .map-node.reachable{
+ background:var(--fibre),radial-gradient(ellipse at 50% 100%,#bf572a,#6f2417 60%,#301a17);
+ box-shadow:inset 0 -3px #321610,0 0 0 3px #321911,0 0 0 4px #efb453,0 3px 0 4px #68351d,0 0 20px 4px #e18c4857
+}
+.map-screen .map-row .map-node.reachable>span:after{
+ content:"";position:absolute;top:-10px;left:calc(50% - 3px);width:6px;height:6px;transform:rotate(45deg);
+ border:1px solid #482811;background:linear-gradient(135deg,#fffac8,#e78036);box-shadow:0 0 0 1px #daa05d;pointer-events:none
+}
+.map-screen .map-node:is(.elite,.boss):not(.done,.reachable):before{border-color:#e99a60;border-width:2px}
+.map-screen.act2 .map-note{background-image:linear-gradient(transparent 39%,#0b1f2477 61%,#0c2127 91%),url('../assets/scenes/v9/court.svg');background-size:100% 100%,cover}
+.map-screen.act2 .map-copy{background:var(--fibre),linear-gradient(150deg,#355052eb,#0b202af5 66%)}
+.map-copy .elevation{display:flex;gap:3px;margin:7px 0 8px}
+.map-copy .elevation i{height:6px;flex:1;background:#142429;border:1px solid #79888280;transform:skew(-18deg)}
+.map-copy .elevation .passed{background:#77b7ae}
+.map-copy .elevation .ahead{background:#ffd484;box-shadow:0 0 7px #ff993e}
+/* Lift the items out of their illustrated alcoves without additional compositing layers in combat. */
+.node-screen .chest-find{
+ position:relative;text-align:left;padding:10px 10px 10px clamp(55px,7vw,88px);border-block:1px solid #c59b5b77;
+ background:var(--fibre),linear-gradient(100deg,#372c22c9,#10242acf)
+}
+.node-screen .chest-find:before{
+ content:"";position:absolute;left:6px;top:50%;transform:translateY(-50%);width:clamp(41px,6vw,74px);aspect-ratio:1;
+ background:var(--single-stamp,url('../assets/icons/v7/chest.svg')) center/64% no-repeat,var(--halo) center/contain no-repeat,radial-gradient(#ba612d63,transparent 70%)
+}
+.node-screen .chest-find b{font:700 var(--title-size)/1.35 var(--serif);color:#ffdc92}
+.node-screen .chest-find p{font:500 var(--copy-size)/1.5 var(--sans);color:#d5ddcc;margin:2px 0 0}
+.node-screen[data-plate="chest"] .node-illustration:after{
+ background:url('../assets/scenes/v12/coffer.svg') center/78% auto no-repeat,
+ radial-gradient(ellipse 34% 2.8% at 50% 69%,#000c,transparent),
+ repeating-conic-gradient(from 6deg,#f8ad4615 0 4deg,transparent 5deg 29deg),
+ radial-gradient(ellipse closest-side,#bd592b99,transparent);
+ mask-image:radial-gradient(ellipse closest-side,#000 70%,transparent)
+}
+.node-screen[data-plate="chest"] .choice .spoils:before{width:1.6em;height:1.6em}
+.shop-screen .shop-relics>.choice{background:var(--fibre),linear-gradient(121deg,#423123,#162b2e 39%,#0a1e26);border-block-color:#b08a56a1}
+.shop-screen .shop-relics [data-stock] i{box-shadow:0 0 10px #faa7444d,inset 0 0 3px #130e0d}
+.shop-screen .shop-relics .choice:has([data-stock="embercasket"],[data-stock="salvagescale"]){border-left-color:#88d1c3}
+.shop-screen .shop-items article:has(.rare){border-bottom-color:#8dd3c6}
+.shop-screen .shop-items article:has(.legendary){border-bottom-color:#ffc565}
+.reward-screen .reward-choice{--trim:#b4bca9;position:relative;
+ background:var(--fibre),radial-gradient(ellipse at 50% 0%,color-mix(in srgb,var(--trim) 22%,transparent),transparent 61%),linear-gradient(#0b1e26bc,#0c1e24f2 74%,#241e1c);
+ box-shadow:inset 0 0 0 3px #07151977,inset 0 3px var(--trim),0 5px 14px #0007
+}
+.reward-screen .reward-choice:has(.rare){--trim:#88dbcd}
+.reward-screen .reward-choice:has(.legendary){--trim:#ffce77}
+.reward-screen .reward-choice .reward-synergy b{color:var(--trim)}
+.reward-screen .spoils{border-block:1px solid #cd955164;padding:2px 3px;background:#77361952}
+@media(max-height:450px){
+ .shop-screen.node-screen>section{height:99%;padding:5px 1.7%;row-gap:4px}
+ .shop-screen .shop-items article{gap:3px}
+ .shop-screen .shop-relics>.choice{padding:4px 6px;gap:1px 2px;min-height:0}
+ .shop-screen .shop-relics small{font-size:10.5px;line-height:1.22}
+ .shop-screen .shop-items article>.card{height:31.8dvh}
+ .shop-screen .node-footer,.shop-screen .node-options>.outline{min-height:30px}
+ .node-screen .chest-find{padding-block:6px}
+ .node-screen .chest-find p{font-size:11px}
+}
+/* Closing illustration and ledger. No second stats query or change to settlement. */
+.result.scene:has(.result-stats) .result-stats{grid-template-columns:repeat(6,minmax(0,1fr))}
+.result.scene:has(.result-stats) .stat{min-width:0}
+.result.scene:has(.result-stats) .stat small{letter-spacing:.03em;white-space:nowrap}
+.result-stats .stat:nth-child(5){background:linear-gradient(155deg,#2361579e,#172b2c)}
+.result-stats .stat:nth-child(5) b{color:#ace1cb}
+.result.scene:has(.result-stats)>.journey-line{position:static}
+.journey-hero{
+ position:absolute;top:15%;left:4%;width:37%;height:78%;object-fit:contain;
+ mask-image:linear-gradient(#000 70%,transparent 96%);pointer-events:none
+}
+.result-victory .journey-hero{filter:sepia(.14) brightness(1.09)}
+.result-defeat .journey-hero{filter:grayscale(.6) brightness(.72)}
+.result.scene:has(.result-stats):before{
+ background:var(--fibre),linear-gradient(97deg,#06171b21 13%,#0c1d23dc 45%,#0b1b22d4 68%,#07161de8),
+ var(--halo) 9% 38%/36% auto no-repeat,radial-gradient(ellipse at 19% 42%,#6d77787a,transparent 35%),var(--lake) center/cover
+}
+.result.scene.result-victory:has(.result-stats):before{
+ background:var(--fibre),linear-gradient(97deg,#341d1412 12%,#0c1d23df 46%,#0b1b22d4 68%,#07161de8),
+ var(--halo) 9% 38%/36% auto no-repeat,radial-gradient(ellipse at 22% 35%,#e5943599,transparent 38%),var(--lake) center/cover
+}
+@media(max-height:520px){
+ .result.scene:has(.result-stats){padding:8px 3% 8px 41%;gap:5px}
+ .result.scene:has(.result-stats) .stat small{font-size:10px}
+ .result.scene:has(.result-stats) h1{line-height:1.28}
+ .result.scene:has(.result-stats)>.settings-actions:has([data-action="weekly"]){grid-template-columns:repeat(4,1fr)}
+}
+@media(prefers-reduced-motion:no-preference){
+ .node-screen[data-plate="chest"] .chest-find,.result.scene:has(.result-stats) .stat b{
+  animation:stamp-press .42s cubic-bezier(.19,.73,.26,1.18) both
+ }
+ .result-stats .stat:nth-child(5) b{animation-delay:.06s}
+ .result-stats .stat:last-child b{animation-delay:.11s}
+ @keyframes stamp-press{0%{opacity:.4;transform:translateY(-5px) scale(1.1)}67%{opacity:1;transform:translateY(1px) scale(.975)}100%{transform:none}}
+}
+
+/* Etched silver, verdigris and chased brass. Keep inspection and FX handles intact. */
+.card:is(.common,.rare,.legendary) .card-art{
+ box-shadow:inset 0 2px 1px #fff2c740,inset 0 -3px #02111491,inset 0 0 9px #050e15b0
+}
+.card:is(.common,.rare,.legendary):not(.swatch):before{
+ background:linear-gradient(135deg,var(--rarity-metal),transparent 37%) left top/18px 18px no-repeat,
+ linear-gradient(-135deg,var(--rarity-metal),transparent 37%) right top/18px 18px no-repeat,
+ linear-gradient(45deg,var(--rarity-metal) 24%,transparent 26%) left bottom/13px 13px no-repeat,
+ linear-gradient(-45deg,var(--rarity-metal) 24%,transparent 26%) right bottom/13px 13px no-repeat;
+ box-shadow:inset 0 0 0 1px #061116a3,inset 0 0 6px #0004
+}
+.card.rare:not(.swatch):before{border-inline:2px groove #83cfc5}
+.card.legendary:not(.swatch):before{border:3px double #ffce77}
+.card.rare:not(.swatch):after{background:linear-gradient(135deg,#e4fff7,#88dbcb 45%,#307776 49%,#264647)}
+.card:is(.common,.rare,.legendary) p{
+ background:var(--fibre),linear-gradient(150deg,#162d32ec,#081a22dd);
+ border-top:1px solid color-mix(in srgb,var(--rarity-metal) 45%,transparent)
+}
+.hand .card .card-art small,.shop-screen .compact .card-art small{padding:1px 2px;font-size:8px}
+@media(max-height:450px){
+ .hand .card{--rules-top:46%;--leading:12px}
+ .hand .card .card-art:before{top:23px}
+ .hand .card .card-art small{letter-spacing:-.25px}
+ .hand .card:not(.tempered) .card-head span{font-size:var(--name-size)}
+}
+/* Light is static to avoid an additional filter pass during attack and hit transforms. */
+.combat.scene .combatant .portrait{
+ --ground:radial-gradient(ellipse 26% 4.2% at 50% 97%,#010609 16%,#041116f5 55%,transparent),
+ radial-gradient(ellipse 41% 7% at 50% 95%,#091718c9,transparent 89%);
+ --mist:#74a39c66;--wick:#ffa04454
+}
+.combat.scene.act2 .combatant .portrait{--mist:#83afb478;--wick:#ffb35c57}
+.combat.scene .hero .portrait{
+ background:var(--ground),radial-gradient(ellipse 27% 32% at 32% 72%,#ff9c465c,transparent),
+ radial-gradient(ellipse 30% 45% at 67% 45%,#749ea137,transparent)
+}
+.combat.scene .enemy .portrait{
+ background:var(--ground),radial-gradient(ellipse 36% 41% at 63% 70%,var(--mist),transparent),
+ radial-gradient(ellipse 24% 38% at 39% 57%,var(--wick),transparent)
+}
+.combat.scene .combatant .portrait:before{
+ inset:auto -4% -1%;height:23%;
+ background:url('../assets/scenes/v12/shore.svg') center bottom/84% 68% no-repeat,
+ radial-gradient(ellipse 25% 16% at 50% 84%,#041319dd,transparent),
+ radial-gradient(ellipse 36% 26% at 67% 70%,var(--mist),transparent),
+ radial-gradient(ellipse 31% 42% at 30% 55%,var(--wick),transparent)
+}
+.combat.scene.act2 .combatant .portrait:before{
+ background:url('../assets/scenes/v12/shore.svg') 37% bottom/78% 60% no-repeat,
+ radial-gradient(ellipse 39% 17% at 52% 87%,#04151be8,transparent),
+ radial-gradient(ellipse 46% 26% at 38% 60%,var(--mist),transparent),
+ radial-gradient(ellipse 28% 48% at 29% 67%,var(--wick),transparent)
+}
+@media(max-height:600px){
+ .combat.scene .enemy-line:not(:has(.enemy:nth-child(3))) .enemy:has([data-glossary="enemy:ashlock"]) .intent{left:100%}
+ .combat.scene .enemy-line:not(:has(.enemy:nth-child(3))) .enemy:has([data-glossary="enemy:kilnlistener"]) .intent{left:87%;font-size:10px}
+ .combat.scene .enemy:has([data-glossary="enemy:kilnlistener"]) .portrait>img{scale:.9 .8}
+}
+/* Extra room for the engraving when the display copy fits on two lines. */
+.reward-choice .card:has(.card-art .pulse-face){--rules-top:58%}
+.shop-items .card:has(.card-art .pulse-face){--rules-top:55%}
+.glossary-list [data-glossary="emberPulse"]{--status-icon:url('../assets/icons/v7/charge.svg')}
+.glossary-list [data-glossary="v12Loop"]{--status-icon:url('../assets/icons/v13/embercasket.svg')}
+.glossary-list [data-glossary="weekly"]{--status-icon:url('../assets/icons/v7/ember.svg')}
+.glossary-list [data-glossary="depthProgress"]{--status-icon:url('../assets/icons/v13/salvagescale.svg')}

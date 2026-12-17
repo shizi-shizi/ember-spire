@@ -1,0 +1,234 @@
+{
+  "version": "13.0.0",
+  "saveSchema": 3,
+  "counts": {
+    "cards": 141,
+    "relics": 59,
+    "events": 37,
+    "enemies": 35,
+    "characters": 3,
+    "schema": 3
+  },
+  "pass": true,
+  "selftests": {
+    "engine": {
+      "passed": 82,
+      "total": 82
+    },
+    "cards": {
+      "passed": 17,
+      "total": 17
+    },
+    "depth": {
+      "passed": 34,
+      "total": 34
+    }
+  },
+  "checks": {
+    "newRuleAssertions": true,
+    "contentRegistration": true,
+    "seedDeterminism": true,
+    "weeklySeedStable": true,
+    "legacyV1ThroughV12Migration": true,
+    "optionalCodexMigration": true,
+    "weeklyFuelledTurnsPreserved": true,
+    "codexProgressAndMilestones": true,
+    "milestoneToastAndIdempotence": true
+  },
+  "schemaMigrations": [
+    {
+      "source": "v1",
+      "sourceSchema": 1,
+      "schema": 3,
+      "valid": true
+    },
+    {
+      "source": "v2",
+      "sourceSchema": 2,
+      "schema": 3,
+      "valid": true
+    },
+    {
+      "source": "v2.1",
+      "sourceSchema": 2,
+      "schema": 3,
+      "valid": true
+    },
+    {
+      "source": "v3",
+      "sourceSchema": 2,
+      "schema": 3,
+      "valid": true
+    },
+    {
+      "source": "v4",
+      "sourceSchema": 2,
+      "schema": 3,
+      "valid": true
+    },
+    {
+      "source": "v5",
+      "sourceSchema": 2,
+      "schema": 3,
+      "valid": true
+    },
+    {
+      "source": "v6",
+      "sourceSchema": 2,
+      "schema": 3,
+      "valid": true
+    },
+    {
+      "source": "v7",
+      "sourceSchema": 2,
+      "schema": 3,
+      "valid": true
+    },
+    {
+      "source": "v8",
+      "sourceSchema": 3,
+      "schema": 3,
+      "valid": true
+    },
+    {
+      "source": "v9",
+      "sourceSchema": 3,
+      "schema": 3,
+      "valid": true
+    },
+    {
+      "source": "v10",
+      "sourceSchema": 3,
+      "schema": 3,
+      "valid": true
+    },
+    {
+      "source": "v11",
+      "sourceSchema": 3,
+      "schema": 3,
+      "valid": true
+    },
+    {
+      "source": "v12",
+      "sourceSchema": 3,
+      "schema": 3,
+      "valid": true
+    }
+  ],
+  "codexProgress": {
+    "cards": {
+      "found": 1,
+      "total": 141
+    },
+    "relics": {
+      "found": 2,
+      "total": 59
+    },
+    "events": {
+      "found": 2,
+      "total": 34
+    },
+    "enemies": {
+      "found": 2,
+      "total": 35
+    },
+    "fuelledTurns": 10,
+    "fuelledGoal": 10,
+    "pulseTriggers": 0,
+    "pulseLoops": 0,
+    "pulseGoal": 10,
+    "milestones": [
+      "firstFuelLoop",
+      "tenFuelLoops"
+    ]
+  },
+  "depthProgress": {
+    "codex": {
+      "cards": {
+        "found": 1,
+        "total": 141
+      },
+      "relics": {
+        "found": 2,
+        "total": 59
+      },
+      "events": {
+        "found": 2,
+        "total": 34
+      },
+      "enemies": {
+        "found": 2,
+        "total": 35
+      },
+      "fuelledTurns": 10,
+      "fuelledGoal": 10,
+      "pulseTriggers": 0,
+      "pulseLoops": 0,
+      "pulseGoal": 10,
+      "milestones": [
+        "firstFuelLoop",
+        "tenFuelLoops"
+      ]
+    },
+    "milestones": [
+      {
+        "id": "firstFuelLoop",
+        "name": "初识回炼",
+        "goal": 1,
+        "current": 1,
+        "done": true
+      },
+      {
+        "id": "tenFuelLoops",
+        "name": "十次续火",
+        "goal": 10,
+        "current": 10,
+        "done": true
+      },
+      {
+        "id": "firstPulseLoop",
+        "name": "脉环初鸣",
+        "goal": 1,
+        "current": 0,
+        "done": false
+      },
+      {
+        "id": "tenPulseLoops",
+        "name": "十次回声",
+        "goal": 10,
+        "current": 0,
+        "done": false
+      }
+    ],
+    "weekly": {
+      "weekKey": "2026-12-14",
+      "seed": 1673439572,
+      "attempts": 3,
+      "wins": 1,
+      "bestAct": 2,
+      "bestFloor": 4,
+      "fuelledTurns": 7,
+      "pulseLoops": 0
+    }
+  },
+  "milestoneToast": {
+    "messages": [
+      "成就达成 · 初识回炼"
+    ],
+    "repeatSettlementSilent": true
+  },
+  "inputHashes": {
+    "js/core.js": "ac1e4453e5be7e5b0174f0e3c1e0901d1381d7eb9ca38e639a62f5f8b613e1ab",
+    "js/data/cards.js": "a27d513481b1a1616291b53f3912777f718c183a0ba8622358e25d4b0e603926",
+    "js/data/relics.js": "9266ca1164f380ac8f838500d5c051d6337e5dacb28892bbad39c931cc7074a6",
+    "js/data/events.js": "9b4bff583e671100c5c83e9b753c8493db7b3347bee5bb0e2859d45fa39050d9",
+    "js/data/enemies.js": "63aff88e451010a4ace019d3d7e263c0f0596cb83fb819dc9e20454786f5c7f7",
+    "js/cards.js": "fdbec4940fc22f110070288e367bd75911a37b52ba69f02c9c9602cb39d9dca5",
+    "js/relics.js": "973ee0551a1fa062ae31aa89780d4a0e5e1f699e03e8f631ae20127951d2308a",
+    "js/map.js": "e2b4be1d3f94bd7f5310814b43e41615a32a0bb759aaebde35e9c5ef3c99a0ec",
+    "js/storage.js": "e9577458b282902db778483d3f5709c4cc662d397ebb51740a8a5e2221c92f21",
+    "js/combat.js": "aa72f47ec99a6834d4d7f20354a3c7073f4a54f720aab556f5183cbcf1d6b796",
+    "js/enemies.js": "324938dde00238662586013796c904691c1219931d3cee82cf14cffd2cd29066",
+    "js/ai.js": "623c12022b4b5b0b5e3c3a72b315aee6990b5009ea657080ab3765f7589237d8"
+  }
+}

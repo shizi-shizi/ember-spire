@@ -9,7 +9,7 @@
  const unlockListeners=[];
  const sourcesByContext=new WeakMap();
  const seenFxAudioSignals=new WeakSet();
- const seenRelicTurns=new WeakMap();
+ const seenRelicTurns=new WeakMap(),seenWeeklyRuns=new WeakSet();
  // One 120 BPM transport. Shared voices keep their phase across all seven mixes.
  const BAR=2,FADE=.88,MUSIC_GAIN=1.4,SFX_GAIN=2.7;
  const stems=['hearth','flute','lute','drums','strings','horn','pulse','chimes','motif','eliteLayer','bossLayer','ambient'];
@@ -26,9 +26,9 @@
   settlement:[.84, .62, .42, 0, .25, .3,  0,  1,   .76, 0,   0,   .56]
  };
  const characterMotifs={
-  warden:{root:50,pattern:[[0,7,10],[0,5,7],[3,7,12],[0,7,10]],wave:'triangle',filter:1180,detune:-3,gain:.12},
-  herbalist:{root:69,pattern:[[0,2,5],[2,5,9],[0,4,7],[2,5,12]],wave:'sine',filter:2500,detune:2,gain:.105},
-  lamplighter:{root:57,pattern:[[0,5,7],[0,7,12],[2,7,9],[0,5,12]],wave:'square',filter:1750,detune:5,gain:.1}
+  warden:{root:50,pattern:[[0,7,10,7],[0,5,7,3],[3,7,12,10],[0,7,10,12]],wave:'triangle',filter:1180,detune:-3,gain:.12},
+  herbalist:{root:69,pattern:[[0,2,5,9],[2,5,9,12],[0,4,7,11],[2,5,12,9]],wave:'sine',filter:2500,detune:2,gain:.105},
+  lamplighter:{root:57,pattern:[[0,5,7,12],[0,7,12,5],[2,7,9,14],[0,5,12,7]],wave:'square',filter:1750,detune:5,gain:.1}
  };
  const characterNames=new Set(Object.keys(characterMotifs));
  const ambientKinds={menu:'hearth-bell',map:'wind-bell',shop:'coin-hearth',event:'whisper-wind',battle:'hearth-wind',elite:'wind-metal',boss:'deep-wind',lowHP:'wind-pulse',victory:'hearth-bell',settlement:'dawn-bell'};
@@ -144,7 +144,7 @@
    note('chimes',step,p+24,.16,.029,{type:'sine',attack:.006,decay:.095,sustain:.13,release:.22,detune:7});
   });
   const motif=characterMotifs[track.character]||characterMotifs.warden,motifPhrase=motif.pattern[i%motif.pattern.length];
-  motifPhrase.forEach((interval,j)=>note('motif',j*2,interval+motif.root-root,.28,motif.gain,{type:motif.wave,attack:.018,decay:.12,sustain:.34,release:.18,filter:true,cutoff:motif.filter,cutoffEnd:Math.max(520,motif.filter*.62),detune:motif.detune}));
+  motifPhrase.forEach((interval,j)=>note('motif',j*2,interval+motif.root-root,.28,motif.gain*(j===3?.82:1),{type:motif.wave,attack:.018,decay:.12,sustain:.34,release:.18,filter:true,cutoff:motif.filter,cutoffEnd:Math.max(520,motif.filter*.62),detune:motif.detune}));
   if(track.name==='elite'){
    [0,3,6].forEach((step,j)=>note('eliteLayer',step,[0,7,10][j],.38,.024,{type:'sawtooth',attack:.025,decay:.16,sustain:.3,release:.2,filter:true,cutoff:980,cutoffEnd:420,detune:-11}));
    breath('eliteLayer',1.5,.18,.025,980);breath('eliteLayer',5.5,.18,.025,1260);
@@ -154,24 +154,32 @@
    breath('bossLayer',1.25,.32,.034,330);breath('bossLayer',5.25,.32,.034,280);
   }
   const ambient=ambientKinds[track.name]||'hearth-wind';
-  if(ambient==='wind-bell'||ambient==='hearth-bell'){
-   breath('ambient',1.75,.26,.018,ambient==='wind-bell'?1250:880);note('ambient',1.9,24,.42,.014,{type:'sine',attack:.012,decay:.16,sustain:.16,release:.34});
-  }else if(ambient==='coin-hearth'){
+  // Slow filtered room tones sit under the score: fire crackle, moving air, and
+  // distant bell partials have separate envelopes and stay inside the ambient stem.
+  if(ambient.includes('hearth')){
+   breath('ambient',0,.42,.012,720);breath('ambient',1.65,.075,.009,3650);
+   breath('ambient',2.2,.09,.007,4920);breath('ambient',5.1,.13,.008,2550);
+  }
+  if(ambient.includes('wind')){
+   const low=ambient==='deep-wind'?320:ambient==='wind-pulse'?510:ambient==='wind-metal'?610:570;
+   breath('ambient',.55,.58,.012,low);breath('ambient',4.45,.52,.009,low*1.34);
+  }
+  if(ambient.includes('bell')){
+   const dawn=ambient==='dawn-bell';
+   note('ambient',dawn ? .5 : 4,dawn ? 24 : 31,dawn ? .62 : .58,dawn ? .012 : .008,{type:'sine',attack:.025,decay:.3,sustain:.08,release:.82});
+   note('ambient',dawn ? 4.5 : 4,dawn ? 31 : 38,dawn ? .52 : .44,dawn ? .006 : .004,{type:'sine',attack:.025,decay:.26,sustain:.06,release:.72});
+   if(dawn)note('ambient',7,36,.4,.0045,{type:'sine',attack:.02,decay:.22,sustain:.05,release:.6});
+  }
+  if(ambient==='coin-hearth'){
    breath('ambient',.42,.12,.014,2600);
    note('ambient',.5,31,.16,.028,{type:'sine',attack:.004,decay:.08,sustain:.12,release:.22});
    note('ambient',1.12,36,.2,.024,{type:'triangle',attack:.004,decay:.1,sustain:.1,release:.26});
    note('ambient',3.62,38,.16,.02,{type:'sine',attack:.004,decay:.08,sustain:.1,release:.2});
   }else if(ambient==='whisper-wind'){
-   breath('ambient',.32,.58,.019,760);breath('ambient',3.72,.46,.017,1120);
-   note('ambient',1.62,19,.72,.018,{type:'sine',attack:.12,decay:.3,sustain:.22,release:.42,filter:true,cutoff:1350,cutoffEnd:620});
-  }else if(ambient==='dawn-bell'){
-   note('ambient',.28,24,.8,.028,{type:'sine',attack:.015,decay:.32,sustain:.18,release:.68});
-   note('ambient',1.48,31,.72,.022,{type:'sine',attack:.015,decay:.28,sustain:.16,release:.6});
-   note('ambient',3.34,36,.62,.018,{type:'sine',attack:.015,decay:.25,sustain:.14,release:.54});
-  }else if(ambient==='deep-wind'||ambient==='wind-metal'){
-   breath('ambient',.7,.46,.024,ambient==='deep-wind'?360:620);breath('ambient',4.7,.38,.022,ambient==='deep-wind'?300:740);
-  }else{
-   breath('ambient',.45,.34,.016,ambient==='wind-pulse'?520:980);breath('ambient',4.45,.28,.014,ambient==='wind-pulse'?430:1180);
+   breath('ambient',.32,.58,.009,760);breath('ambient',3.72,.46,.008,1120);
+   note('ambient',1.62,19,.72,.012,{type:'sine',attack:.12,decay:.3,sustain:.22,release:.42,filter:true,cutoff:1350,cutoffEnd:620});
+  }else if(ambient==='wind-metal'){
+   note('ambient',5,31,.28,.012,{type:'triangle',attack:.012,decay:.14,sustain:.12,release:.3,filter:true,cutoff:2800,cutoffEnd:1200,detune:-8});
   }
   if(track.name==='shop'){
    [0,2,4,6].forEach((step,j)=>note('lute',step,[24,31,36,31][j],.28,.032,{type:'triangle',attack:.008,decay:.11,sustain:.16,release:.2,filter:true,cutoff:2800,cutoffEnd:1200}));
@@ -260,10 +268,10 @@
   return true;
  }
 
- const sfxAlias={card:'cardPlay',draw:'cardDraw',click:'uiClick',ui:'uiClick','shield-break':'shieldBreak',blockBreak:'shieldBreak','block-crack':'blockCrack',transform:'transmute',conversion:'transmute',phase:'phaseShift','phase-transition':'phaseShift',rekindle:'rekindle','ember-loop':'rekindle',relic:'relicTrigger','relic-trigger':'relicTrigger'};
- const varied=new Set(['hit','block','slash','shieldBreak','blockCrack','death','burn','fire','poison','cardPlay','cardDraw','uiClick','heal','ultimate','victory','defeat','transmute','rekindle','relicTrigger','combo','phaseShift']);
+ const sfxAlias={card:'cardPlay',draw:'cardDraw',click:'uiClick',ui:'uiClick','shield-break':'shieldBreak',blockBreak:'shieldBreak','block-crack':'blockCrack',transform:'transmute',conversion:'transmute',phase:'phaseShift','phase-transition':'phaseShift',rekindle:'rekindle','ember-loop':'rekindle','ember-pulse':'emberPulse',relic:'relicTrigger','relic-trigger':'relicTrigger','relic-loop':'relicLoop','weekly-challenge':'weeklyChallenge','ambient-hearth':'ambientHearth','ambient-wind':'ambientWind','ambient-bell':'ambientBell'};
+ const varied=new Set(['hit','block','slash','shieldBreak','blockCrack','death','burn','fire','poison','cardPlay','cardDraw','uiClick','heal','ultimate','victory','defeat','transmute','rekindle','relicTrigger','relicLoop','emberPulse','weeklyChallenge','ambientHearth','ambientWind','ambientBell','eliteAccent','bossAccent','combo','phaseShift']);
  const variations=new WeakMap(),lastCue=new Map(),customSfx=new Map();
- const reservedSfx=new Set(['cardPlay','cardDraw','uiClick','slash','hit','block','shieldBreak','blockCrack','death','burn','poison','fire','heal','reward','victory','defeat','ultimate','turn','upgrade','transmute','rekindle','relicTrigger','combo','phaseShift']);
+ const reservedSfx=new Set(['cardPlay','cardDraw','uiClick','slash','hit','block','shieldBreak','blockCrack','death','burn','poison','fire','heal','reward','victory','defeat','ultimate','turn','upgrade','transmute','rekindle','relicTrigger','relicLoop','emberPulse','weeklyChallenge','ambientHearth','ambientWind','ambientBell','eliteAccent','bossAccent','combo','phaseShift']);
  function cleanRecipe(recipe){
   if(!recipe||typeof recipe!=='object')return null;
   const tones=Array.isArray(recipe.tones)?recipe.tones.slice(0,12).filter(x=>x&&Number.isFinite(Number(x.hz))&&Number(x.hz)>=80).map(x=>({
@@ -391,6 +399,36 @@
     noiseAt(0,.42,.066,'lowpass',560);
     ping(196,0,.5,.11,'sawtooth',{endFreq:98,attack:.014,decay:.18,sustain:.26,release:.22,filter:true,cutoff:1200,cutoffEnd:340});
     ping(2093,.09,.34,.105,'sine',{endFreq:3136,attack:.008,decay:.13,sustain:.18,release:.18});break;
+   case 'emberPulse':
+    noiseAt(0,.105,.045,'bandpass',1780);
+    [330,495,660,990].forEach((f,i)=>ping(f,i*.062,.15,.062,i===3?'sine':'triangle',{attack:.005,decay:.07,sustain:.16,release:.15}));break;
+   case 'relicLoop':
+    noiseAt(0,.11,.03,'highpass',3400);
+    [392,587.33,783.99,587.33,392].forEach((f,i)=>ping(f,i*.073,.2,.059,i%2?'sine':'triangle',{attack:.007,decay:.1,sustain:.18,release:.19,filter:true,cutoff:3200,cutoffEnd:1500}));
+    ping(196,.31,.32,.04,'sine',{attack:.018,decay:.16,sustain:.12,release:.28});break;
+   case 'weeklyChallenge':
+    noiseAt(0,.095,.052,'bandpass',1050);
+    ping(220,0,.16,.074,'triangle',{endFreq:165,attack:.003,decay:.09,sustain:.1,release:.11});
+    [440,659.25,880,1174.66].forEach((f,i)=>ping(f,.13+i*.105,.3,.065-i*.006,i===3?'sine':'triangle',{attack:.008,decay:.13,sustain:.16,release:.28}));break;
+   case 'ambientHearth':
+    noiseAt(0,.46,.036,'bandpass',860);
+    [.08,.19,.34].forEach((t,i)=>noiseAt(t,.055,.036-i*.007,'highpass',3150+i*620));
+    ping(174.61,.02,.3,.042,'sine',{endFreq:196,attack:.05,decay:.12,sustain:.2,release:.15});break;
+   case 'ambientWind':
+    noiseAt(0,.48,.031,'bandpass',530);noiseAt(.12,.39,.02,'bandpass',840);
+    ping(293.66,.08,.42,.026,'sine',{endFreq:261.63,attack:.1,decay:.18,sustain:.12,release:.25,filter:true,cutoff:1150,cutoffEnd:680});break;
+   case 'ambientBell':
+    [523.25,659.25,783.99].forEach((f,i)=>ping(f,i*.09,.6,.044-i*.008,'sine',{attack:.014,decay:.28,sustain:.08,release:.55}));break;
+   case 'eliteAccent':
+    noiseAt(0,.15,.058,'bandpass',2850);
+    ping(247,0,.22,.075,'sawtooth',{endFreq:311,attack:.003,decay:.12,sustain:.1,release:.13,filter:true,cutoff:1950,cutoffEnd:3100});
+    ping(987.77,.035,.23,.052,'triangle',{endFreq:1174.66,attack:.003,decay:.1,sustain:.12,release:.18});
+    ping(1480,.11,.28,.033,'sine',{attack:.005,decay:.14,sustain:.08,release:.25});break;
+   case 'bossAccent':
+    noiseAt(0,.34,.073,'lowpass',620);
+    ping(146.83,0,.48,.125,'sawtooth',{endFreq:110,attack:.008,decay:.2,sustain:.17,release:.23,filter:true,cutoff:920,cutoffEnd:310});
+    ping(293.66,.045,.35,.07,'triangle',{endFreq:220,attack:.008,decay:.14,sustain:.13,release:.22});
+    ping(587.33,.13,.28,.043,'sine',{attack:.01,decay:.13,sustain:.09,release:.23});break;
    default:return false;
   }
   return true;
@@ -423,6 +461,9 @@
   emitChange();return requestedCharacter;
  }
  function consumePendingAudioSignals(run){
+  if(run&&typeof run==='object'&&run.challenge&&run.challenge.type==='weekly'&&!seenWeeklyRuns.has(run)&&started){
+   seenWeeklyRuns.add(run);audio.sfx('weeklyChallenge',{gain:.76});
+  }
   const queue=run&&run.battle&&run.battle.fx;if(!Array.isArray(queue))return;
   const battle=run&&run.battle,turn=Number(battle&&battle.turn);
   // Scope turn de-duplication to the current battle object. A new battle can
@@ -435,21 +476,22 @@
    seenTurns.add(marker);audio.sfx(kind,options);
   };
   if(battle&&Number.isFinite(turn)){
-   if(battle.embersieveTurn===turn&&run.relics?.includes('embersieve'))turnCue('embersieve','rekindle',{pitch:1.08,gain:.8});
+   if(battle.embersieveTurn===turn&&run.relics?.includes('embersieve'))turnCue('embersieve','relicLoop',{pitch:1.08,gain:.8});
    if(battle.fuelReturnTurn===turn&&run.relics?.includes('retortseal'))turnCue('retortseal','relicTrigger',{pitch:.96,gain:.8});
   }
   for(const event of queue){
    if(!event||typeof event!=='object'||seenFxAudioSignals.has(event))continue;
    if(event.type!=='status'||event.target!=='hero'||typeof event.n!=='string')continue;
+   if(event.n==='余烬脉冲'){seenFxAudioSignals.add(event);turnCue('emberPulse','emberPulse',{gain:.9});continue;}
    let relicId=null;
    if(Array.isArray(run.relics))relicId=run.relics.find(id=>E.relics&&E.relics[id]&&E.relics[id].name===event.n)||null;
    if(relicId){
     seenFxAudioSignals.add(event);
-    // The ember-loop relic answers with the rising rekindle motif; new relic
-    // procs use the separate bright three-note relic signature.
-    turnCue(relicId==='embersieve'||relicId==='retortseal'?relicId:'status:'+relicId,relicId==='embersieve'?'rekindle':'relicTrigger',{pitch:relicId==='embersieve'?1.08:.96,gain:.8});
+    // The loop relic returns with its circular motif; other relics use the
+    // separate three-note trigger signature.
+    turnCue(relicId==='embersieve'||relicId==='retortseal'?relicId:'status:'+relicId,relicId==='embersieve'?'relicLoop':'relicTrigger',{pitch:relicId==='embersieve'?1.08:.96,gain:.8});
    }else if(event.n.startsWith('回收')){
-    seenFxAudioSignals.add(event);turnCue('recover','rekindle',{pitch:1.02,gain:.76});
+    seenFxAudioSignals.add(event);turnCue('recover','relicLoop',{pitch:1.02,gain:.76});
    }
   }
  }
@@ -472,14 +514,19 @@
    starting=Promise.resolve(ctx.resume()).then(()=>{
     started=true;this.backend='native';starting=null;
     if(!muted)transitionScene(requestedScene,1.45);
+    try{consumePendingAudioSignals(E.UI&&E.UI.run);}catch(e){}
     notifyUnlock(true);return true;
    }).catch(()=>{this.backend='silent';starting=null;notifyUnlock(false);return false;});
    return starting;
   },
   scene(name){
+   const previousScene=requestedScene;
    requestedScene=resolveScene(name);
    requestedCharacter=currentCharacter();
    try{consumePendingAudioSignals(E.UI&&E.UI.run);}catch(e){}
+   if(started&&!muted&&requestedScene!==previousScene){
+    try{if(requestedScene==='elite')audio.sfx('eliteAccent',{gain:.72});else if(requestedScene==='boss')audio.sfx('bossAccent',{gain:.72});}catch(e){}
+   }
    // UI sets a coarse scene before rendering. afterRender refines it in this task.
    if(started&&!muted&&!sceneQueued){
     sceneQueued=true;
@@ -506,7 +553,7 @@
   registerSfx,unregisterSfx,
   get registeredSfx(){return [...customSfx.keys()];},
   onUnlock(fn){if(typeof fn!=='function')return()=>{};unlockListeners.push(fn);if(unlockNotified){try{fn({ok:this.backend==='native',backend:this.backend,muted,volume});}catch(e){}}return()=>{const i=unlockListeners.indexOf(fn);if(i>=0)unlockListeners.splice(i,1);};},
-  hooks:{cardPlay:'cardPlay',cardDraw:'cardDraw',slash:'slash',hit:'hit',block:'block',shieldBreak:'shieldBreak',blockCrack:'blockCrack',death:'death',burn:'burn',poison:'poison',fire:'fire',heal:'heal',uiClick:'uiClick',reward:'reward',victory:'victory',defeat:'defeat',ultimate:'ultimate',transmute:'transmute',rekindle:'rekindle',relicTrigger:'relicTrigger',combo:'combo',phaseShift:'phaseShift',elite:'upgrade',boss:'ultimate'},
+  hooks:{cardPlay:'cardPlay',cardDraw:'cardDraw',slash:'slash',hit:'hit',block:'block',shieldBreak:'shieldBreak',blockCrack:'blockCrack',death:'death',burn:'burn',poison:'poison',fire:'fire',heal:'heal',uiClick:'uiClick',reward:'reward',victory:'victory',defeat:'defeat',ultimate:'ultimate',transmute:'transmute',rekindle:'rekindle',relicTrigger:'relicTrigger',relicLoop:'relicLoop',emberPulse:'emberPulse',weeklyChallenge:'weeklyChallenge',ambientHearth:'ambientHearth',ambientWind:'ambientWind',ambientBell:'ambientBell',eliteAccent:'eliteAccent',bossAccent:'bossAccent',combo:'combo',phaseShift:'phaseShift',elite:'upgrade',boss:'ultimate'},
   async _renderOffline(options){
    options=options||{};const Offline=window.OfflineAudioContext||window.webkitOfflineAudioContext;
    if(!Offline)throw new Error('OfflineAudioContext unavailable');

@@ -1,0 +1,1865 @@
+{
+  "sources": [
+    {
+      "source": "v1",
+      "product": "1.0",
+      "seed": 770001,
+      "rows": 7,
+      "sha256": "d1283182de0ce1ad8d46e1e2825b8daa1e54b5228d62146355488978d896dbda",
+      "schema": 1
+    },
+    {
+      "source": "v2",
+      "product": "2.0.0",
+      "seed": 770002,
+      "rows": 12,
+      "sha256": "c3af6cfef971d8564b5c29be259f48e17b18fc3acb4f6db44ba6369e9e338ef1",
+      "schema": 2
+    },
+    {
+      "source": "v2.1",
+      "product": "2.1.0",
+      "seed": 770003,
+      "rows": 12,
+      "sha256": "d620160905296bec7acd3f2d625c1b1414a510fe212085cbc5047f2a8a2fcbad",
+      "schema": 2
+    },
+    {
+      "source": "v3",
+      "product": "2.2.0",
+      "seed": 770004,
+      "rows": 12,
+      "sha256": "744a03c786b176621f125ffa79af22dbcd182b03e030597534c89024b23dc851",
+      "schema": 2
+    },
+    {
+      "source": "v4",
+      "product": "4.0.0",
+      "seed": 770005,
+      "rows": 12,
+      "sha256": "cacc0f8e02dc74e2672892eca1f99378c12e14eb65e37d90412a28f94e917277",
+      "schema": 2
+    },
+    {
+      "source": "v5",
+      "product": "5.0.0",
+      "seed": 770006,
+      "rows": 12,
+      "sha256": "19abaf06e68b52b36faffa30c1ab96798b51c1f73019583769ec2dfdb3b0bfb6",
+      "schema": 2
+    },
+    {
+      "source": "v6",
+      "product": "6.0.0",
+      "seed": 770007,
+      "rows": 12,
+      "sha256": "c32e833619ac40cd5aa9ae7f97cadaedd4fb1f9d999564e8b3013bcbac4a97e6",
+      "schema": 2
+    },
+    {
+      "source": "v7",
+      "product": "7.0.0",
+      "seed": 770008,
+      "rows": 12,
+      "sha256": "61938fb6213fe7d40e7415a151d25f6289655b976564787c93e4b840f59a89b5",
+      "schema": 2
+    },
+    {
+      "source": "v8",
+      "product": "8.0.0",
+      "seed": 770009,
+      "rows": 12,
+      "sha256": "7d2e9198d456d0e6cdccc53ed8b5ad18c3126ca6b195ac39ce10d23d82f88cdd",
+      "schema": 3
+    },
+    {
+      "source": "v9",
+      "product": "9.0.0",
+      "seed": 770010,
+      "rows": 12,
+      "sha256": "4aba06cb036a498e9e68f1a0c7cb1cc9c319cb93410f7b1e40d6f6f7beb53139",
+      "schema": 3
+    },
+    {
+      "source": "v10",
+      "product": "10.0.0",
+      "seed": 770011,
+      "rows": 12,
+      "sha256": "39730bedae3855c46b3324841c0f62f506c27a36224986fe7d4716503b5093b3",
+      "schema": 3
+    },
+    {
+      "source": "v11",
+      "product": "11.0.0",
+      "seed": 770012,
+      "rows": 12,
+      "sha256": "f6a560fafa589f7fcfbe8788713a0854a296075e9d83870c1a883492c23afe74",
+      "schema": 3
+    },
+    {
+      "source": "v12",
+      "product": "12.0.0",
+      "seed": 770013,
+      "rows": 12,
+      "sha256": "6c7be52c066274dddfb62408426c8f5d3a0117a04c55e8a9ae4c8bb1903fb9ed",
+      "schema": 3
+    }
+  ],
+  "targets": [
+    {
+      "format": "folder",
+      "source": "v1",
+      "fixture": "map",
+      "schema": 3,
+      "phase": "map",
+      "seedPreserved": true,
+      "rngPreserved": true,
+      "weeklyPreserved": true,
+      "continued": true,
+      "valid": true
+    },
+    {
+      "format": "folder",
+      "source": "v1",
+      "fixture": "battle",
+      "schema": 3,
+      "phase": "battle",
+      "seedPreserved": true,
+      "rngPreserved": true,
+      "weeklyPreserved": true,
+      "keptFuel": true,
+      "recoverable": false,
+      "continued": true,
+      "valid": true
+    },
+    {
+      "format": "folder",
+      "source": "v2",
+      "fixture": "map",
+      "schema": 3,
+      "phase": "map",
+      "seedPreserved": true,
+      "rngPreserved": true,
+      "weeklyPreserved": true,
+      "continued": true,
+      "valid": true
+    },
+    {
+      "format": "folder",
+      "source": "v2",
+      "fixture": "battle",
+      "schema": 3,
+      "phase": "battle",
+      "seedPreserved": true,
+      "rngPreserved": true,
+      "weeklyPreserved": true,
+      "keptFuel": true,
+      "recoverable": false,
+      "continued": true,
+      "valid": true
+    },
+    {
+      "format": "folder",
+      "source": "v2.1",
+      "fixture": "map",
+      "schema": 3,
+      "phase": "map",
+      "seedPreserved": true,
+      "rngPreserved": true,
+      "weeklyPreserved": true,
+      "continued": true,
+      "valid": true
+    },
+    {
+      "format": "folder",
+      "source": "v2.1",
+      "fixture": "battle",
+      "schema": 3,
+      "phase": "battle",
+      "seedPreserved": true,
+      "rngPreserved": true,
+      "weeklyPreserved": true,
+      "keptFuel": true,
+      "recoverable": false,
+      "continued": true,
+      "valid": true
+    },
+    {
+      "format": "folder",
+      "source": "v3",
+      "fixture": "map",
+      "schema": 3,
+      "phase": "map",
+      "seedPreserved": true,
+      "rngPreserved": true,
+      "weeklyPreserved": true,
+      "continued": true,
+      "valid": true
+    },
+    {
+      "format": "folder",
+      "source": "v3",
+      "fixture": "battle",
+      "schema": 3,
+      "phase": "battle",
+      "seedPreserved": true,
+      "rngPreserved": true,
+      "weeklyPreserved": true,
+      "keptFuel": true,
+      "recoverable": false,
+      "continued": true,
+      "valid": true
+    },
+    {
+      "format": "folder",
+      "source": "v4",
+      "fixture": "map",
+      "schema": 3,
+      "phase": "map",
+      "seedPreserved": true,
+      "rngPreserved": true,
+      "weeklyPreserved": true,
+      "continued": true,
+      "valid": true
+    },
+    {
+      "format": "folder",
+      "source": "v4",
+      "fixture": "battle",
+      "schema": 3,
+      "phase": "battle",
+      "seedPreserved": true,
+      "rngPreserved": true,
+      "weeklyPreserved": true,
+      "keptFuel": true,
+      "recoverable": false,
+      "continued": true,
+      "valid": true
+    },
+    {
+      "format": "folder",
+      "source": "v5",
+      "fixture": "map",
+      "schema": 3,
+      "phase": "map",
+      "seedPreserved": true,
+      "rngPreserved": true,
+      "weeklyPreserved": true,
+      "continued": true,
+      "valid": true
+    },
+    {
+      "format": "folder",
+      "source": "v5",
+      "fixture": "battle",
+      "schema": 3,
+      "phase": "battle",
+      "seedPreserved": true,
+      "rngPreserved": true,
+      "weeklyPreserved": true,
+      "keptFuel": true,
+      "recoverable": false,
+      "continued": true,
+      "valid": true
+    },
+    {
+      "format": "folder",
+      "source": "v6",
+      "fixture": "map",
+      "schema": 3,
+      "phase": "map",
+      "seedPreserved": true,
+      "rngPreserved": true,
+      "weeklyPreserved": true,
+      "continued": true,
+      "valid": true
+    },
+    {
+      "format": "folder",
+      "source": "v6",
+      "fixture": "battle",
+      "schema": 3,
+      "phase": "battle",
+      "seedPreserved": true,
+      "rngPreserved": true,
+      "weeklyPreserved": true,
+      "keptFuel": true,
+      "recoverable": false,
+      "continued": true,
+      "valid": true
+    },
+    {
+      "format": "folder",
+      "source": "v7",
+      "fixture": "map",
+      "schema": 3,
+      "phase": "map",
+      "seedPreserved": true,
+      "rngPreserved": true,
+      "weeklyPreserved": true,
+      "continued": true,
+      "valid": true
+    },
+    {
+      "format": "folder",
+      "source": "v7",
+      "fixture": "battle",
+      "schema": 3,
+      "phase": "battle",
+      "seedPreserved": true,
+      "rngPreserved": true,
+      "weeklyPreserved": true,
+      "keptFuel": true,
+      "recoverable": true,
+      "continued": true,
+      "valid": true
+    },
+    {
+      "format": "folder",
+      "source": "v8",
+      "fixture": "map",
+      "schema": 3,
+      "phase": "map",
+      "seedPreserved": true,
+      "rngPreserved": true,
+      "weeklyPreserved": true,
+      "continued": true,
+      "valid": true
+    },
+    {
+      "format": "folder",
+      "source": "v8",
+      "fixture": "battle",
+      "schema": 3,
+      "phase": "battle",
+      "seedPreserved": true,
+      "rngPreserved": true,
+      "weeklyPreserved": true,
+      "keptFuel": true,
+      "recoverable": true,
+      "continued": true,
+      "valid": true
+    },
+    {
+      "format": "folder",
+      "source": "v8",
+      "fixture": "weekly",
+      "schema": 3,
+      "phase": "battle",
+      "seedPreserved": true,
+      "rngPreserved": true,
+      "weeklyPreserved": true,
+      "sameWeeklySeed": true,
+      "bossVariantPreserved": true,
+      "continued": true,
+      "valid": true
+    },
+    {
+      "format": "folder",
+      "source": "v9",
+      "fixture": "map",
+      "schema": 3,
+      "phase": "map",
+      "seedPreserved": true,
+      "rngPreserved": true,
+      "weeklyPreserved": true,
+      "continued": true,
+      "valid": true
+    },
+    {
+      "format": "folder",
+      "source": "v9",
+      "fixture": "battle",
+      "schema": 3,
+      "phase": "battle",
+      "seedPreserved": true,
+      "rngPreserved": true,
+      "weeklyPreserved": true,
+      "keptFuel": true,
+      "recoverable": true,
+      "continued": true,
+      "valid": true
+    },
+    {
+      "format": "folder",
+      "source": "v9",
+      "fixture": "weekly",
+      "schema": 3,
+      "phase": "battle",
+      "seedPreserved": true,
+      "rngPreserved": true,
+      "weeklyPreserved": true,
+      "sameWeeklySeed": true,
+      "bossVariantPreserved": true,
+      "continued": true,
+      "valid": true
+    },
+    {
+      "format": "folder",
+      "source": "v10",
+      "fixture": "map",
+      "schema": 3,
+      "phase": "map",
+      "seedPreserved": true,
+      "rngPreserved": true,
+      "weeklyPreserved": true,
+      "continued": true,
+      "valid": true
+    },
+    {
+      "format": "folder",
+      "source": "v10",
+      "fixture": "battle",
+      "schema": 3,
+      "phase": "battle",
+      "seedPreserved": true,
+      "rngPreserved": true,
+      "weeklyPreserved": true,
+      "keptFuel": true,
+      "recoverable": true,
+      "continued": true,
+      "valid": true
+    },
+    {
+      "format": "folder",
+      "source": "v10",
+      "fixture": "weekly",
+      "schema": 3,
+      "phase": "battle",
+      "seedPreserved": true,
+      "rngPreserved": true,
+      "weeklyPreserved": true,
+      "sameWeeklySeed": true,
+      "bossVariantPreserved": true,
+      "continued": true,
+      "valid": true
+    },
+    {
+      "format": "folder",
+      "source": "v11",
+      "fixture": "map",
+      "schema": 3,
+      "phase": "map",
+      "seedPreserved": true,
+      "rngPreserved": true,
+      "weeklyPreserved": true,
+      "continued": true,
+      "valid": true
+    },
+    {
+      "format": "folder",
+      "source": "v11",
+      "fixture": "battle",
+      "schema": 3,
+      "phase": "battle",
+      "seedPreserved": true,
+      "rngPreserved": true,
+      "weeklyPreserved": true,
+      "keptFuel": true,
+      "recoverable": true,
+      "continued": true,
+      "valid": true
+    },
+    {
+      "format": "folder",
+      "source": "v11",
+      "fixture": "weekly",
+      "schema": 3,
+      "phase": "battle",
+      "seedPreserved": true,
+      "rngPreserved": true,
+      "weeklyPreserved": true,
+      "sameWeeklySeed": true,
+      "bossVariantPreserved": true,
+      "continued": true,
+      "valid": true
+    },
+    {
+      "format": "folder",
+      "source": "v12",
+      "fixture": "map",
+      "schema": 3,
+      "phase": "map",
+      "seedPreserved": true,
+      "rngPreserved": true,
+      "weeklyPreserved": true,
+      "continued": true,
+      "valid": true
+    },
+    {
+      "format": "folder",
+      "source": "v12",
+      "fixture": "battle",
+      "schema": 3,
+      "phase": "battle",
+      "seedPreserved": true,
+      "rngPreserved": true,
+      "weeklyPreserved": true,
+      "keptFuel": true,
+      "recoverable": true,
+      "continued": true,
+      "valid": true
+    },
+    {
+      "format": "folder",
+      "source": "v12",
+      "fixture": "weekly",
+      "schema": 3,
+      "phase": "battle",
+      "seedPreserved": true,
+      "rngPreserved": true,
+      "weeklyPreserved": true,
+      "sameWeeklySeed": true,
+      "bossVariantPreserved": true,
+      "continued": true,
+      "valid": true
+    },
+    {
+      "format": "single",
+      "source": "v1",
+      "fixture": "map",
+      "schema": 3,
+      "phase": "map",
+      "seedPreserved": true,
+      "rngPreserved": true,
+      "weeklyPreserved": true,
+      "continued": true,
+      "valid": true
+    },
+    {
+      "format": "single",
+      "source": "v1",
+      "fixture": "battle",
+      "schema": 3,
+      "phase": "battle",
+      "seedPreserved": true,
+      "rngPreserved": true,
+      "weeklyPreserved": true,
+      "keptFuel": true,
+      "recoverable": false,
+      "continued": true,
+      "valid": true
+    },
+    {
+      "format": "single",
+      "source": "v2",
+      "fixture": "map",
+      "schema": 3,
+      "phase": "map",
+      "seedPreserved": true,
+      "rngPreserved": true,
+      "weeklyPreserved": true,
+      "continued": true,
+      "valid": true
+    },
+    {
+      "format": "single",
+      "source": "v2",
+      "fixture": "battle",
+      "schema": 3,
+      "phase": "battle",
+      "seedPreserved": true,
+      "rngPreserved": true,
+      "weeklyPreserved": true,
+      "keptFuel": true,
+      "recoverable": false,
+      "continued": true,
+      "valid": true
+    },
+    {
+      "format": "single",
+      "source": "v2.1",
+      "fixture": "map",
+      "schema": 3,
+      "phase": "map",
+      "seedPreserved": true,
+      "rngPreserved": true,
+      "weeklyPreserved": true,
+      "continued": true,
+      "valid": true
+    },
+    {
+      "format": "single",
+      "source": "v2.1",
+      "fixture": "battle",
+      "schema": 3,
+      "phase": "battle",
+      "seedPreserved": true,
+      "rngPreserved": true,
+      "weeklyPreserved": true,
+      "keptFuel": true,
+      "recoverable": false,
+      "continued": true,
+      "valid": true
+    },
+    {
+      "format": "single",
+      "source": "v3",
+      "fixture": "map",
+      "schema": 3,
+      "phase": "map",
+      "seedPreserved": true,
+      "rngPreserved": true,
+      "weeklyPreserved": true,
+      "continued": true,
+      "valid": true
+    },
+    {
+      "format": "single",
+      "source": "v3",
+      "fixture": "battle",
+      "schema": 3,
+      "phase": "battle",
+      "seedPreserved": true,
+      "rngPreserved": true,
+      "weeklyPreserved": true,
+      "keptFuel": true,
+      "recoverable": false,
+      "continued": true,
+      "valid": true
+    },
+    {
+      "format": "single",
+      "source": "v4",
+      "fixture": "map",
+      "schema": 3,
+      "phase": "map",
+      "seedPreserved": true,
+      "rngPreserved": true,
+      "weeklyPreserved": true,
+      "continued": true,
+      "valid": true
+    },
+    {
+      "format": "single",
+      "source": "v4",
+      "fixture": "battle",
+      "schema": 3,
+      "phase": "battle",
+      "seedPreserved": true,
+      "rngPreserved": true,
+      "weeklyPreserved": true,
+      "keptFuel": true,
+      "recoverable": false,
+      "continued": true,
+      "valid": true
+    },
+    {
+      "format": "single",
+      "source": "v5",
+      "fixture": "map",
+      "schema": 3,
+      "phase": "map",
+      "seedPreserved": true,
+      "rngPreserved": true,
+      "weeklyPreserved": true,
+      "continued": true,
+      "valid": true
+    },
+    {
+      "format": "single",
+      "source": "v5",
+      "fixture": "battle",
+      "schema": 3,
+      "phase": "battle",
+      "seedPreserved": true,
+      "rngPreserved": true,
+      "weeklyPreserved": true,
+      "keptFuel": true,
+      "recoverable": false,
+      "continued": true,
+      "valid": true
+    },
+    {
+      "format": "single",
+      "source": "v6",
+      "fixture": "map",
+      "schema": 3,
+      "phase": "map",
+      "seedPreserved": true,
+      "rngPreserved": true,
+      "weeklyPreserved": true,
+      "continued": true,
+      "valid": true
+    },
+    {
+      "format": "single",
+      "source": "v6",
+      "fixture": "battle",
+      "schema": 3,
+      "phase": "battle",
+      "seedPreserved": true,
+      "rngPreserved": true,
+      "weeklyPreserved": true,
+      "keptFuel": true,
+      "recoverable": false,
+      "continued": true,
+      "valid": true
+    },
+    {
+      "format": "single",
+      "source": "v7",
+      "fixture": "map",
+      "schema": 3,
+      "phase": "map",
+      "seedPreserved": true,
+      "rngPreserved": true,
+      "weeklyPreserved": true,
+      "continued": true,
+      "valid": true
+    },
+    {
+      "format": "single",
+      "source": "v7",
+      "fixture": "battle",
+      "schema": 3,
+      "phase": "battle",
+      "seedPreserved": true,
+      "rngPreserved": true,
+      "weeklyPreserved": true,
+      "keptFuel": true,
+      "recoverable": true,
+      "continued": true,
+      "valid": true
+    },
+    {
+      "format": "single",
+      "source": "v8",
+      "fixture": "map",
+      "schema": 3,
+      "phase": "map",
+      "seedPreserved": true,
+      "rngPreserved": true,
+      "weeklyPreserved": true,
+      "continued": true,
+      "valid": true
+    },
+    {
+      "format": "single",
+      "source": "v8",
+      "fixture": "battle",
+      "schema": 3,
+      "phase": "battle",
+      "seedPreserved": true,
+      "rngPreserved": true,
+      "weeklyPreserved": true,
+      "keptFuel": true,
+      "recoverable": true,
+      "continued": true,
+      "valid": true
+    },
+    {
+      "format": "single",
+      "source": "v8",
+      "fixture": "weekly",
+      "schema": 3,
+      "phase": "battle",
+      "seedPreserved": true,
+      "rngPreserved": true,
+      "weeklyPreserved": true,
+      "sameWeeklySeed": true,
+      "bossVariantPreserved": true,
+      "continued": true,
+      "valid": true
+    },
+    {
+      "format": "single",
+      "source": "v9",
+      "fixture": "map",
+      "schema": 3,
+      "phase": "map",
+      "seedPreserved": true,
+      "rngPreserved": true,
+      "weeklyPreserved": true,
+      "continued": true,
+      "valid": true
+    },
+    {
+      "format": "single",
+      "source": "v9",
+      "fixture": "battle",
+      "schema": 3,
+      "phase": "battle",
+      "seedPreserved": true,
+      "rngPreserved": true,
+      "weeklyPreserved": true,
+      "keptFuel": true,
+      "recoverable": true,
+      "continued": true,
+      "valid": true
+    },
+    {
+      "format": "single",
+      "source": "v9",
+      "fixture": "weekly",
+      "schema": 3,
+      "phase": "battle",
+      "seedPreserved": true,
+      "rngPreserved": true,
+      "weeklyPreserved": true,
+      "sameWeeklySeed": true,
+      "bossVariantPreserved": true,
+      "continued": true,
+      "valid": true
+    },
+    {
+      "format": "single",
+      "source": "v10",
+      "fixture": "map",
+      "schema": 3,
+      "phase": "map",
+      "seedPreserved": true,
+      "rngPreserved": true,
+      "weeklyPreserved": true,
+      "continued": true,
+      "valid": true
+    },
+    {
+      "format": "single",
+      "source": "v10",
+      "fixture": "battle",
+      "schema": 3,
+      "phase": "battle",
+      "seedPreserved": true,
+      "rngPreserved": true,
+      "weeklyPreserved": true,
+      "keptFuel": true,
+      "recoverable": true,
+      "continued": true,
+      "valid": true
+    },
+    {
+      "format": "single",
+      "source": "v10",
+      "fixture": "weekly",
+      "schema": 3,
+      "phase": "battle",
+      "seedPreserved": true,
+      "rngPreserved": true,
+      "weeklyPreserved": true,
+      "sameWeeklySeed": true,
+      "bossVariantPreserved": true,
+      "continued": true,
+      "valid": true
+    },
+    {
+      "format": "single",
+      "source": "v11",
+      "fixture": "map",
+      "schema": 3,
+      "phase": "map",
+      "seedPreserved": true,
+      "rngPreserved": true,
+      "weeklyPreserved": true,
+      "continued": true,
+      "valid": true
+    },
+    {
+      "format": "single",
+      "source": "v11",
+      "fixture": "battle",
+      "schema": 3,
+      "phase": "battle",
+      "seedPreserved": true,
+      "rngPreserved": true,
+      "weeklyPreserved": true,
+      "keptFuel": true,
+      "recoverable": true,
+      "continued": true,
+      "valid": true
+    },
+    {
+      "format": "single",
+      "source": "v11",
+      "fixture": "weekly",
+      "schema": 3,
+      "phase": "battle",
+      "seedPreserved": true,
+      "rngPreserved": true,
+      "weeklyPreserved": true,
+      "sameWeeklySeed": true,
+      "bossVariantPreserved": true,
+      "continued": true,
+      "valid": true
+    },
+    {
+      "format": "single",
+      "source": "v12",
+      "fixture": "map",
+      "schema": 3,
+      "phase": "map",
+      "seedPreserved": true,
+      "rngPreserved": true,
+      "weeklyPreserved": true,
+      "continued": true,
+      "valid": true
+    },
+    {
+      "format": "single",
+      "source": "v12",
+      "fixture": "battle",
+      "schema": 3,
+      "phase": "battle",
+      "seedPreserved": true,
+      "rngPreserved": true,
+      "weeklyPreserved": true,
+      "keptFuel": true,
+      "recoverable": true,
+      "continued": true,
+      "valid": true
+    },
+    {
+      "format": "single",
+      "source": "v12",
+      "fixture": "weekly",
+      "schema": 3,
+      "phase": "battle",
+      "seedPreserved": true,
+      "rngPreserved": true,
+      "weeklyPreserved": true,
+      "sameWeeklySeed": true,
+      "bossVariantPreserved": true,
+      "continued": true,
+      "valid": true
+    }
+  ],
+  "browser": [
+    {
+      "format": "folder",
+      "steps": [
+        "boss",
+        "choice1",
+        "choice2",
+        "finale"
+      ],
+      "selftest": [
+        {
+          "name": "确定性地图",
+          "pass": true
+        },
+        {
+          "name": "双幕路线各12层",
+          "pass": true
+        },
+        {
+          "name": "首层可达",
+          "pass": true
+        },
+        {
+          "name": "内容下限",
+          "pass": true
+        },
+        {
+          "name": "角色初始牌组",
+          "pass": true
+        },
+        {
+          "name": "三条构筑均有多套独立牌图",
+          "pass": true,
+          "detail": {
+            "ember": [
+              "ember-seal",
+              "ember-lantern"
+            ],
+            "poison": [
+              "poison-lotus",
+              "poison-moth"
+            ],
+            "guard": [
+              "guard-mirror",
+              "guard-knot"
+            ]
+          }
+        },
+        {
+          "name": "每张牌效果文案存在",
+          "pass": true,
+          "detail": []
+        },
+        {
+          "name": "青玉蛊仅强化每场战斗的首次施毒",
+          "pass": true
+        },
+        {
+          "name": "灼烧在敌人行动后爆发并先削格挡",
+          "pass": true
+        },
+        {
+          "name": "中毒在敌人行动前无视格挡且只衰减一层",
+          "pass": true
+        },
+        {
+          "name": "玩家受到灼烧后有完整回合应对",
+          "pass": true
+        },
+        {
+          "name": "玩家格挡可抵消回合末灼烧",
+          "pass": true
+        },
+        {
+          "name": "三流派分支淬炼会生成不同效果",
+          "pass": true
+        },
+        {
+          "name": "灼烧和中毒牌面规则有明确区分",
+          "pass": true
+        },
+        {
+          "name": "卡牌效果均由规则原语覆盖",
+          "pass": true,
+          "detail": []
+        },
+        {
+          "name": "战斗抽5张牌",
+          "pass": true
+        },
+        {
+          "name": "燃牌生成余烬并移出循环",
+          "pass": true
+        },
+        {
+          "name": "多段伤害结算",
+          "pass": true
+        },
+        {
+          "name": "敌方中毒结算",
+          "pass": true
+        },
+        {
+          "name": "地图战斗/奖励闭环",
+          "pass": true
+        },
+        {
+          "name": "事件数据可选",
+          "pass": true
+        },
+        {
+          "name": "事件效果返回地图",
+          "pass": true
+        },
+        {
+          "name": "商店库存与删牌",
+          "pass": true
+        },
+        {
+          "name": "第一幕Boss转入幕间",
+          "pass": true
+        },
+        {
+          "name": "第二幕Boss可结算胜利",
+          "pass": true
+        },
+        {
+          "name": "存档读写",
+          "pass": true
+        },
+        {
+          "name": "v2局内存档可恢复",
+          "pass": true
+        },
+        {
+          "name": "v1局内存档迁移",
+          "pass": true
+        },
+        {
+          "name": "损坏存档安全回退",
+          "pass": true
+        },
+        {
+          "name": "v5牌池数量与流派分布",
+          "pass": true,
+          "detail": {
+            "ember": 9,
+            "poison": 9,
+            "guard": 9,
+            "neutral": 10
+          }
+        },
+        {
+          "name": "每张v5牌升级改变效果数值",
+          "pass": true,
+          "detail": []
+        },
+        {
+          "name": "新牌含先天、留手与燃牌词条数据",
+          "pass": true
+        },
+        {
+          "name": "v10余烬转化牌与升级登记",
+          "pass": true
+        },
+        {
+          "name": "v11回炼牌登记且升级改变牌面",
+          "pass": true
+        },
+        {
+          "name": "燃牌后余烬转化触发窑心铭与回薪扣",
+          "pass": true,
+          "detail": {
+            "ember": 2,
+            "block": 9,
+            "fuelledTurns": 1
+          }
+        },
+        {
+          "name": "v12六张新牌、脉冲和回环图鉴登记",
+          "pass": true
+        },
+        {
+          "name": "余烬脉冲按实际转化触发；烈燃支付与回燃不计",
+          "pass": true,
+          "detail": {
+            "normalPulse": true,
+            "noEmberPulse": true,
+            "flarePaymentExcluded": true,
+            "flareConversionCounts": true,
+            "rekindleExcludesPulse": true
+          }
+        },
+        {
+          "name": "拾灰秤须先回收再转化且每回合限一次",
+          "pass": true
+        },
+        {
+          "name": "封火匣只奖励上回合回炼后带入的余烬",
+          "pass": true
+        },
+        {
+          "name": "加权奖励无重复且新牌权重生效",
+          "pass": true
+        },
+        {
+          "name": "先天牌进入战斗起手",
+          "pass": true
+        },
+        {
+          "name": "留手牌保留至下一回合",
+          "pass": true
+        },
+        {
+          "name": "焚尽牌逐张触发燃牌并打出本牌",
+          "pass": true,
+          "detail": {
+            "burns": 4,
+            "exhaust": 4
+          }
+        },
+        {
+          "name": "焚牌触发致死被动时先完成焚尽牌结算",
+          "pass": true
+        },
+        {
+          "name": "荆衣 · 燃牌解除，次回合重披",
+          "pass": true
+        },
+        {
+          "name": "催漏 · 回收推迟暴怒",
+          "pass": true
+        },
+        {
+          "name": "纸税 · 第三张添残忆，燃技能免税",
+          "pass": true
+        },
+        {
+          "name": "隔火 · 先燃牌再施加灼烧",
+          "pass": true
+        },
+        {
+          "name": "精英与塔主词缀固定种子预告且不消耗路线随机数",
+          "pass": true
+        },
+        {
+          "name": "荆衣 · 进阶III加厚，进阶V须燃攻击拆除",
+          "pass": true
+        },
+        {
+          "name": "催漏 · 进阶III增力，进阶V缩短倒计时",
+          "pass": true
+        },
+        {
+          "name": "纸税 · 进阶III加盾，进阶V提前收税",
+          "pass": true
+        },
+        {
+          "name": "隔火 · 进阶III延长封火，进阶V需要连燃两张",
+          "pass": true
+        },
+        {
+          "name": "还魂笔 · 第二燃自动回收并返能量",
+          "pass": true
+        },
+        {
+          "name": "百毒瓮 · 已中毒目标加五层，每回合一次",
+          "pass": true
+        },
+        {
+          "name": "铸誓机 · 格挡一半转伤",
+          "pass": true
+        },
+        {
+          "name": "添薪 · 燃后烈燃仅抽一次",
+          "pass": true
+        },
+        {
+          "name": "养孢 · 首次回收幽毒牌",
+          "pass": true
+        },
+        {
+          "name": "叠甲 · 第二燃格挡",
+          "pass": true
+        },
+        {
+          "name": "毒烟 · 第二燃点燃中毒目标",
+          "pass": true
+        },
+        {
+          "name": "热铸 · 每回合仅首次回收得格挡",
+          "pass": true
+        },
+        {
+          "name": "药盾 · 首燃技能且有毒敌可消灼烧",
+          "pass": true
+        },
+        {
+          "name": "野火 · 连燃抽牌返能量，回收叠灼烧",
+          "pass": true
+        },
+        {
+          "name": "嫁毒 · 首燃施毒，烈燃反噬",
+          "pass": true
+        },
+        {
+          "name": "归垒 · 首回合扣能量，首次回收攻守兼备",
+          "pass": true
+        },
+        {
+          "name": "飞烬 · 燃牌伤敌，余烬不跨回合",
+          "pass": true
+        },
+        {
+          "name": "酿魂 · 回燃施毒，烈燃灼身",
+          "pass": true
+        },
+        {
+          "name": "披甲 · 降能量，首燃技能提供格挡和反伤",
+          "pass": true
+        },
+        {
+          "name": "余烬转化 · 烈燃加倍输出，消耗上限不变",
+          "pass": true
+        },
+        {
+          "name": "余烬回环 · 首次转化返烬且每回合重置",
+          "pass": true
+        },
+        {
+          "name": "窑心账页 · 卡牌与遗物锻造选项均可结算",
+          "pass": true
+        },
+        {
+          "name": "守炉监 · 灼烧后蓄力的精英轮转可结算",
+          "pass": true
+        },
+        {
+          "name": "听炉童 · 实际余烬转化卸去至多6蓄力",
+          "pass": true
+        },
+        {
+          "name": "锁灰司库 · 每回合首次回收燃牌拆去至多8格挡",
+          "pass": true
+        },
+        {
+          "name": "沈烬 · 每回合首次燃牌获得6格挡",
+          "pass": true
+        },
+        {
+          "name": "两拍之间与寄到明夜的火 · 新事件选项可结算",
+          "pass": true
+        }
+      ],
+      "won": true
+    },
+    {
+      "format": "single",
+      "steps": [
+        "boss",
+        "choice1",
+        "choice2",
+        "finale"
+      ],
+      "selftest": [
+        {
+          "name": "确定性地图",
+          "pass": true
+        },
+        {
+          "name": "双幕路线各12层",
+          "pass": true
+        },
+        {
+          "name": "首层可达",
+          "pass": true
+        },
+        {
+          "name": "内容下限",
+          "pass": true
+        },
+        {
+          "name": "角色初始牌组",
+          "pass": true
+        },
+        {
+          "name": "三条构筑均有多套独立牌图",
+          "pass": true,
+          "detail": {
+            "ember": [
+              "ember-seal",
+              "ember-lantern"
+            ],
+            "poison": [
+              "poison-lotus",
+              "poison-moth"
+            ],
+            "guard": [
+              "guard-mirror",
+              "guard-knot"
+            ]
+          }
+        },
+        {
+          "name": "每张牌效果文案存在",
+          "pass": true,
+          "detail": []
+        },
+        {
+          "name": "青玉蛊仅强化每场战斗的首次施毒",
+          "pass": true
+        },
+        {
+          "name": "灼烧在敌人行动后爆发并先削格挡",
+          "pass": true
+        },
+        {
+          "name": "中毒在敌人行动前无视格挡且只衰减一层",
+          "pass": true
+        },
+        {
+          "name": "玩家受到灼烧后有完整回合应对",
+          "pass": true
+        },
+        {
+          "name": "玩家格挡可抵消回合末灼烧",
+          "pass": true
+        },
+        {
+          "name": "三流派分支淬炼会生成不同效果",
+          "pass": true
+        },
+        {
+          "name": "灼烧和中毒牌面规则有明确区分",
+          "pass": true
+        },
+        {
+          "name": "卡牌效果均由规则原语覆盖",
+          "pass": true,
+          "detail": []
+        },
+        {
+          "name": "战斗抽5张牌",
+          "pass": true
+        },
+        {
+          "name": "燃牌生成余烬并移出循环",
+          "pass": true
+        },
+        {
+          "name": "多段伤害结算",
+          "pass": true
+        },
+        {
+          "name": "敌方中毒结算",
+          "pass": true
+        },
+        {
+          "name": "地图战斗/奖励闭环",
+          "pass": true
+        },
+        {
+          "name": "事件数据可选",
+          "pass": true
+        },
+        {
+          "name": "事件效果返回地图",
+          "pass": true
+        },
+        {
+          "name": "商店库存与删牌",
+          "pass": true
+        },
+        {
+          "name": "第一幕Boss转入幕间",
+          "pass": true
+        },
+        {
+          "name": "第二幕Boss可结算胜利",
+          "pass": true
+        },
+        {
+          "name": "存档读写",
+          "pass": true
+        },
+        {
+          "name": "v2局内存档可恢复",
+          "pass": true
+        },
+        {
+          "name": "v1局内存档迁移",
+          "pass": true
+        },
+        {
+          "name": "损坏存档安全回退",
+          "pass": true
+        },
+        {
+          "name": "v5牌池数量与流派分布",
+          "pass": true,
+          "detail": {
+            "ember": 9,
+            "poison": 9,
+            "guard": 9,
+            "neutral": 10
+          }
+        },
+        {
+          "name": "每张v5牌升级改变效果数值",
+          "pass": true,
+          "detail": []
+        },
+        {
+          "name": "新牌含先天、留手与燃牌词条数据",
+          "pass": true
+        },
+        {
+          "name": "v10余烬转化牌与升级登记",
+          "pass": true
+        },
+        {
+          "name": "v11回炼牌登记且升级改变牌面",
+          "pass": true
+        },
+        {
+          "name": "燃牌后余烬转化触发窑心铭与回薪扣",
+          "pass": true,
+          "detail": {
+            "ember": 2,
+            "block": 9,
+            "fuelledTurns": 1
+          }
+        },
+        {
+          "name": "v12六张新牌、脉冲和回环图鉴登记",
+          "pass": true
+        },
+        {
+          "name": "余烬脉冲按实际转化触发；烈燃支付与回燃不计",
+          "pass": true,
+          "detail": {
+            "normalPulse": true,
+            "noEmberPulse": true,
+            "flarePaymentExcluded": true,
+            "flareConversionCounts": true,
+            "rekindleExcludesPulse": true
+          }
+        },
+        {
+          "name": "拾灰秤须先回收再转化且每回合限一次",
+          "pass": true
+        },
+        {
+          "name": "封火匣只奖励上回合回炼后带入的余烬",
+          "pass": true
+        },
+        {
+          "name": "加权奖励无重复且新牌权重生效",
+          "pass": true
+        },
+        {
+          "name": "先天牌进入战斗起手",
+          "pass": true
+        },
+        {
+          "name": "留手牌保留至下一回合",
+          "pass": true
+        },
+        {
+          "name": "焚尽牌逐张触发燃牌并打出本牌",
+          "pass": true,
+          "detail": {
+            "burns": 4,
+            "exhaust": 4
+          }
+        },
+        {
+          "name": "焚牌触发致死被动时先完成焚尽牌结算",
+          "pass": true
+        },
+        {
+          "name": "荆衣 · 燃牌解除，次回合重披",
+          "pass": true
+        },
+        {
+          "name": "催漏 · 回收推迟暴怒",
+          "pass": true
+        },
+        {
+          "name": "纸税 · 第三张添残忆，燃技能免税",
+          "pass": true
+        },
+        {
+          "name": "隔火 · 先燃牌再施加灼烧",
+          "pass": true
+        },
+        {
+          "name": "精英与塔主词缀固定种子预告且不消耗路线随机数",
+          "pass": true
+        },
+        {
+          "name": "荆衣 · 进阶III加厚，进阶V须燃攻击拆除",
+          "pass": true
+        },
+        {
+          "name": "催漏 · 进阶III增力，进阶V缩短倒计时",
+          "pass": true
+        },
+        {
+          "name": "纸税 · 进阶III加盾，进阶V提前收税",
+          "pass": true
+        },
+        {
+          "name": "隔火 · 进阶III延长封火，进阶V需要连燃两张",
+          "pass": true
+        },
+        {
+          "name": "还魂笔 · 第二燃自动回收并返能量",
+          "pass": true
+        },
+        {
+          "name": "百毒瓮 · 已中毒目标加五层，每回合一次",
+          "pass": true
+        },
+        {
+          "name": "铸誓机 · 格挡一半转伤",
+          "pass": true
+        },
+        {
+          "name": "添薪 · 燃后烈燃仅抽一次",
+          "pass": true
+        },
+        {
+          "name": "养孢 · 首次回收幽毒牌",
+          "pass": true
+        },
+        {
+          "name": "叠甲 · 第二燃格挡",
+          "pass": true
+        },
+        {
+          "name": "毒烟 · 第二燃点燃中毒目标",
+          "pass": true
+        },
+        {
+          "name": "热铸 · 每回合仅首次回收得格挡",
+          "pass": true
+        },
+        {
+          "name": "药盾 · 首燃技能且有毒敌可消灼烧",
+          "pass": true
+        },
+        {
+          "name": "野火 · 连燃抽牌返能量，回收叠灼烧",
+          "pass": true
+        },
+        {
+          "name": "嫁毒 · 首燃施毒，烈燃反噬",
+          "pass": true
+        },
+        {
+          "name": "归垒 · 首回合扣能量，首次回收攻守兼备",
+          "pass": true
+        },
+        {
+          "name": "飞烬 · 燃牌伤敌，余烬不跨回合",
+          "pass": true
+        },
+        {
+          "name": "酿魂 · 回燃施毒，烈燃灼身",
+          "pass": true
+        },
+        {
+          "name": "披甲 · 降能量，首燃技能提供格挡和反伤",
+          "pass": true
+        },
+        {
+          "name": "余烬转化 · 烈燃加倍输出，消耗上限不变",
+          "pass": true
+        },
+        {
+          "name": "余烬回环 · 首次转化返烬且每回合重置",
+          "pass": true
+        },
+        {
+          "name": "窑心账页 · 卡牌与遗物锻造选项均可结算",
+          "pass": true
+        },
+        {
+          "name": "守炉监 · 灼烧后蓄力的精英轮转可结算",
+          "pass": true
+        },
+        {
+          "name": "听炉童 · 实际余烬转化卸去至多6蓄力",
+          "pass": true
+        },
+        {
+          "name": "锁灰司库 · 每回合首次回收燃牌拆去至多8格挡",
+          "pass": true
+        },
+        {
+          "name": "沈烬 · 每回合首次燃牌获得6格挡",
+          "pass": true
+        },
+        {
+          "name": "两拍之间与寄到明夜的火 · 新事件选项可结算",
+          "pass": true
+        }
+      ],
+      "won": true
+    }
+  ],
+  "newContentBrowser": [
+    {
+      "format": "folder",
+      "captures": [
+        {
+          "name": "card-emberpulse",
+          "path": "shots/v13-art/legacy/folder-card-emberpulse.png",
+          "width": 844,
+          "height": 390,
+          "sha256": "9741f14a2ecd497973334bdbea81f12198aa9774baad4778ab98f6edff336db2"
+        },
+        {
+          "name": "card-cinderloom",
+          "path": "shots/v13-art/legacy/folder-card-cinderloom.png",
+          "width": 844,
+          "height": 390,
+          "sha256": "3cf32fb6b6f534889bbb4faf539af9dc697afc24e293be07acaf9427d4059378"
+        },
+        {
+          "name": "card-ashweave",
+          "path": "shots/v13-art/legacy/folder-card-ashweave.png",
+          "width": 844,
+          "height": 390,
+          "sha256": "eda32a6ae92fa090464cbce15282293083db3ddd6e7375be69e9089dc27b2e23"
+        },
+        {
+          "name": "card-returnflame",
+          "path": "shots/v13-art/legacy/folder-card-returnflame.png",
+          "width": 844,
+          "height": 390,
+          "sha256": "6d8c74ab5667682ddd9948bace504a630aac06c55d1343e091a35d41c8f003f5"
+        },
+        {
+          "name": "card-cinderkey",
+          "path": "shots/v13-art/legacy/folder-card-cinderkey.png",
+          "width": 844,
+          "height": 390,
+          "sha256": "9273933ca0480c018e63a6fdc93bdbd60a37e2a710eb16070898908f7329964c"
+        },
+        {
+          "name": "card-emberrake",
+          "path": "shots/v13-art/legacy/folder-card-emberrake.png",
+          "width": 844,
+          "height": 390,
+          "sha256": "ae98b34f651746ef68125ce73cd5f53600344850f68bef9f807836c5562b387c"
+        },
+        {
+          "name": "relic-salvagescale",
+          "path": "shots/v13-art/legacy/folder-relic-salvagescale.png",
+          "width": 844,
+          "height": 390,
+          "sha256": "f2ea62dca62a0ab50c279b8484010751361d4245c8424e133b93220c528a079d"
+        },
+        {
+          "name": "relic-embercasket",
+          "path": "shots/v13-art/legacy/folder-relic-embercasket.png",
+          "width": 844,
+          "height": 390,
+          "sha256": "357832181694dae3c30af5de8e6007dabfd5e007ecff0145218d6de207cfff58"
+        },
+        {
+          "name": "enemy-kilnlistener",
+          "path": "shots/v13-art/legacy/folder-enemy-kilnlistener.png",
+          "width": 844,
+          "height": 390,
+          "sha256": "0f1b880088ab14763bed4ca3d929d27d02131ae736353dfdb3faf9798c9fd007"
+        },
+        {
+          "name": "enemy-ashlock",
+          "path": "shots/v13-art/legacy/folder-enemy-ashlock.png",
+          "width": 844,
+          "height": 390,
+          "sha256": "e399bd5b0279d05fa34f22795d1fa47577c63764676fe411450ad449b5ae0ee0"
+        },
+        {
+          "name": "event-pulseforge",
+          "path": "shots/v13-art/legacy/folder-event-pulseforge.png",
+          "width": 844,
+          "height": 390,
+          "sha256": "099e25c9403f17ac2a8fd4363b3b982623c27d938bea9bab953544c108380924"
+        },
+        {
+          "name": "event-sealedember",
+          "path": "shots/v13-art/legacy/folder-event-sealedember.png",
+          "width": 844,
+          "height": 390,
+          "sha256": "8ae4a3c85f626a7e15a82a53bf7cc471725a9a63e74295eb76b0863432f6d12f"
+        },
+        {
+          "name": "weekly-progress",
+          "path": "shots/v13-art/legacy/folder-weekly-progress.png",
+          "width": 844,
+          "height": 390,
+          "sha256": "a7ced6a74a1653018b1d2f0733706f035eb80ee56601614e4c471bf30af7e70a"
+        },
+        {
+          "name": "codex-progress",
+          "path": "shots/v13-art/legacy/folder-codex-progress.png",
+          "width": 844,
+          "height": 390,
+          "sha256": "4d34e19435ee49891b67ba2d910876ae680543afa56eee784cc352c43aefc82a"
+        },
+        {
+          "name": "milestone-toast",
+          "path": "shots/v13-art/legacy/folder-milestone-toast.png",
+          "width": 844,
+          "height": 390,
+          "sha256": "2612de77cc21c54f710efbd2c2022aa2465296561eeaa743837c994578322d70"
+        }
+      ]
+    },
+    {
+      "format": "single",
+      "captures": [
+        {
+          "name": "card-emberpulse",
+          "path": "shots/v13-art/legacy/single-card-emberpulse.png",
+          "width": 844,
+          "height": 390,
+          "sha256": "9741f14a2ecd497973334bdbea81f12198aa9774baad4778ab98f6edff336db2"
+        },
+        {
+          "name": "card-cinderloom",
+          "path": "shots/v13-art/legacy/single-card-cinderloom.png",
+          "width": 844,
+          "height": 390,
+          "sha256": "3cf32fb6b6f534889bbb4faf539af9dc697afc24e293be07acaf9427d4059378"
+        },
+        {
+          "name": "card-ashweave",
+          "path": "shots/v13-art/legacy/single-card-ashweave.png",
+          "width": 844,
+          "height": 390,
+          "sha256": "eda32a6ae92fa090464cbce15282293083db3ddd6e7375be69e9089dc27b2e23"
+        },
+        {
+          "name": "card-returnflame",
+          "path": "shots/v13-art/legacy/single-card-returnflame.png",
+          "width": 844,
+          "height": 390,
+          "sha256": "6d8c74ab5667682ddd9948bace504a630aac06c55d1343e091a35d41c8f003f5"
+        },
+        {
+          "name": "card-cinderkey",
+          "path": "shots/v13-art/legacy/single-card-cinderkey.png",
+          "width": 844,
+          "height": 390,
+          "sha256": "9273933ca0480c018e63a6fdc93bdbd60a37e2a710eb16070898908f7329964c"
+        },
+        {
+          "name": "card-emberrake",
+          "path": "shots/v13-art/legacy/single-card-emberrake.png",
+          "width": 844,
+          "height": 390,
+          "sha256": "ae98b34f651746ef68125ce73cd5f53600344850f68bef9f807836c5562b387c"
+        },
+        {
+          "name": "relic-salvagescale",
+          "path": "shots/v13-art/legacy/single-relic-salvagescale.png",
+          "width": 844,
+          "height": 390,
+          "sha256": "f2ea62dca62a0ab50c279b8484010751361d4245c8424e133b93220c528a079d"
+        },
+        {
+          "name": "relic-embercasket",
+          "path": "shots/v13-art/legacy/single-relic-embercasket.png",
+          "width": 844,
+          "height": 390,
+          "sha256": "357832181694dae3c30af5de8e6007dabfd5e007ecff0145218d6de207cfff58"
+        },
+        {
+          "name": "enemy-kilnlistener",
+          "path": "shots/v13-art/legacy/single-enemy-kilnlistener.png",
+          "width": 844,
+          "height": 390,
+          "sha256": "0f1b880088ab14763bed4ca3d929d27d02131ae736353dfdb3faf9798c9fd007"
+        },
+        {
+          "name": "enemy-ashlock",
+          "path": "shots/v13-art/legacy/single-enemy-ashlock.png",
+          "width": 844,
+          "height": 390,
+          "sha256": "e399bd5b0279d05fa34f22795d1fa47577c63764676fe411450ad449b5ae0ee0"
+        },
+        {
+          "name": "event-pulseforge",
+          "path": "shots/v13-art/legacy/single-event-pulseforge.png",
+          "width": 844,
+          "height": 390,
+          "sha256": "099e25c9403f17ac2a8fd4363b3b982623c27d938bea9bab953544c108380924"
+        },
+        {
+          "name": "event-sealedember",
+          "path": "shots/v13-art/legacy/single-event-sealedember.png",
+          "width": 844,
+          "height": 390,
+          "sha256": "8ae4a3c85f626a7e15a82a53bf7cc471725a9a63e74295eb76b0863432f6d12f"
+        },
+        {
+          "name": "weekly-progress",
+          "path": "shots/v13-art/legacy/single-weekly-progress.png",
+          "width": 844,
+          "height": 390,
+          "sha256": "a7ced6a74a1653018b1d2f0733706f035eb80ee56601614e4c471bf30af7e70a"
+        },
+        {
+          "name": "codex-progress",
+          "path": "shots/v13-art/legacy/single-codex-progress.png",
+          "width": 844,
+          "height": 390,
+          "sha256": "4d34e19435ee49891b67ba2d910876ae680543afa56eee784cc352c43aefc82a"
+        },
+        {
+          "name": "milestone-toast",
+          "path": "shots/v13-art/legacy/single-milestone-toast.png",
+          "width": 844,
+          "height": 390,
+          "sha256": "2612de77cc21c54f710efbd2c2022aa2465296561eeaa743837c994578322d70"
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "external": [],
+  "failed": [],
+  "pass": true,
+  "chromium": "160.0.8195.19"
+}

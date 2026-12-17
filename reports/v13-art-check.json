@@ -1,0 +1,143 @@
+{
+  "created": "2026-12-17T18:47:08.078Z",
+  "browser": "160.0.8195.19",
+  "shots": [
+    {
+      "edition": "check",
+      "name": "menu",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "file": "shots/v13-art/check/menu-667.png",
+      "bytes": 376381,
+      "sha256": "95e3716a9c5023c6074716ef79be891ae1e3ebb0f81275f18ff57c32318584c9"
+    },
+    {
+      "edition": "check",
+      "name": "combat",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "file": "shots/v13-art/check/combat-667.png",
+      "bytes": 328135,
+      "sha256": "81453cc42c27acf67a05cd3fb5fbaaa6e4cce07e2cce89bfa65467617f6fa994"
+    },
+    {
+      "edition": "check",
+      "name": "archive",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "file": "shots/v13-art/check/archive-667.png",
+      "bytes": 256552,
+      "sha256": "36e156cfce22e7e97913ac7ad2bb384fdc556cb1e93104b56f1be193b1014043"
+    },
+    {
+      "edition": "check",
+      "name": "chronicle",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "file": "shots/v13-art/check/chronicle-667.png",
+      "bytes": 244760,
+      "sha256": "aa0884b993cbd7b5f597fe2b557dca71c189ece3bcae95ee23e70859d7a5ddb1"
+    },
+    {
+      "edition": "check",
+      "name": "weekly",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "file": "shots/v13-art/check/weekly-667.png",
+      "bytes": 387049,
+      "sha256": "2a398805d1407d2eceb90a3aa5c05186f82165d4edded667899df642ad15105f"
+    },
+    {
+      "edition": "check",
+      "name": "reward",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "file": "shots/v13-art/check/reward-667.png",
+      "bytes": 405129,
+      "sha256": "df151df4b79ef51ed4571fc8a987e7e1c7df859b7fccac88741e1df55e173212"
+    },
+    {
+      "edition": "check",
+      "name": "shop",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "file": "shots/v13-art/check/shop-667.png",
+      "bytes": 404461,
+      "sha256": "40ac01a1d1b6e33e0b3e8224c1a2530f1234495eeff94baeb0000dbeba520ac5"
+    },
+    {
+      "edition": "check",
+      "name": "map",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "file": "shots/v13-art/check/map-667.png",
+      "bytes": 395991,
+      "sha256": "15ca8ff00441717c9c5f1c7ea5a43da853686d5d7ca56020598495f7cc578d82"
+    },
+    {
+      "edition": "check",
+      "name": "map2",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "file": "shots/v13-art/check/map2-667.png",
+      "bytes": 402110,
+      "sha256": "66c3a6920fe5effd3a1c52ee58d82118404a8ea65c5f9177ea4c37bd1f9a5784"
+    },
+    {
+      "edition": "check",
+      "name": "chest",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "file": "shots/v13-art/check/chest-667.png",
+      "bytes": 390951,
+      "sha256": "e982acb1b9f625434319c44535260e1e39aeb4192133033c818d4ada858065ad"
+    },
+    {
+      "edition": "check",
+      "name": "victory",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "file": "shots/v13-art/check/victory-667.png",
+      "bytes": 417179,
+      "sha256": "3a4da3572fab7b60bbe189941f46dc701608e8e6e1e178c663bc030cfdbd186a"
+    },
+    {
+      "edition": "check",
+      "name": "defeat",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "file": "shots/v13-art/check/defeat-667.png",
+      "bytes": 407958,
+      "sha256": "14e1adc66fdf378d83865c65b7452e5f83d87d59673fb0f0b4455f61121ec875"
+    }
+  ],
+  "errors": [],
+  "external": [],
+  "failed": [],
+  "input": "index.html",
+  "sha256": "1307b069cd2069a5f7edb194819a63e749b788fcb8e7109f680cb42596664541"
+}

@@ -1,0 +1,141 @@
+{
+  "version": "13.0.0",
+  "pass": true,
+  "files": [
+    {
+      "file": "js/core.js",
+      "pass": true,
+      "bytes": 3105,
+      "sha256": "ac1e4453e5be7e5b0174f0e3c1e0901d1381d7eb9ca38e639a62f5f8b613e1ab",
+      "stderr": ""
+    },
+    {
+      "file": "js/data/cards.js",
+      "pass": true,
+      "bytes": 25173,
+      "sha256": "a27d513481b1a1616291b53f3912777f718c183a0ba8622358e25d4b0e603926",
+      "stderr": ""
+    },
+    {
+      "file": "js/data/characters.js",
+      "pass": true,
+      "bytes": 2040,
+      "sha256": "a971b507e1fa76aac9ced22f4f75cb85adb2d589b36bf4815921ab3d2168f5b5",
+      "stderr": ""
+    },
+    {
+      "file": "js/data/enemies.js",
+      "pass": true,
+      "bytes": 11658,
+      "sha256": "63aff88e451010a4ace019d3d7e263c0f0596cb83fb819dc9e20454786f5c7f7",
+      "stderr": ""
+    },
+    {
+      "file": "js/data/events.js",
+      "pass": true,
+      "bytes": 18785,
+      "sha256": "9b4bff583e671100c5c83e9b753c8493db7b3347bee5bb0e2859d45fa39050d9",
+      "stderr": ""
+    },
+    {
+      "file": "js/data/relics.js",
+      "pass": true,
+      "bytes": 12884,
+      "sha256": "9266ca1164f380ac8f838500d5c051d6337e5dacb28892bbad39c931cc7074a6",
+      "stderr": ""
+    },
+    {
+      "file": "js/cards.js",
+      "pass": true,
+      "bytes": 34049,
+      "sha256": "fdbec4940fc22f110070288e367bd75911a37b52ba69f02c9c9602cb39d9dca5",
+      "stderr": ""
+    },
+    {
+      "file": "js/relics.js",
+      "pass": true,
+      "bytes": 9346,
+      "sha256": "973ee0551a1fa062ae31aa89780d4a0e5e1f699e03e8f631ae20127951d2308a",
+      "stderr": ""
+    },
+    {
+      "file": "js/map.js",
+      "pass": true,
+      "bytes": 10670,
+      "sha256": "e2b4be1d3f94bd7f5310814b43e41615a32a0bb759aaebde35e9c5ef3c99a0ec",
+      "stderr": ""
+    },
+    {
+      "file": "js/storage.js",
+      "pass": true,
+      "bytes": 19449,
+      "sha256": "e9577458b282902db778483d3f5709c4cc662d397ebb51740a8a5e2221c92f21",
+      "stderr": ""
+    },
+    {
+      "file": "js/combat.js",
+      "pass": true,
+      "bytes": 16212,
+      "sha256": "aa72f47ec99a6834d4d7f20354a3c7073f4a54f720aab556f5183cbcf1d6b796",
+      "stderr": ""
+    },
+    {
+      "file": "js/enemies.js",
+      "pass": true,
+      "bytes": 6033,
+      "sha256": "324938dde00238662586013796c904691c1219931d3cee82cf14cffd2cd29066",
+      "stderr": ""
+    },
+    {
+      "file": "js/events.js",
+      "pass": true,
+      "bytes": 3106,
+      "sha256": "3c0d9e1d6e88c261c4d70522926578fe331ebff2e3d36dc05195f5e18f88403d",
+      "stderr": ""
+    },
+    {
+      "file": "js/ai.js",
+      "pass": true,
+      "bytes": 12659,
+      "sha256": "623c12022b4b5b0b5e3c3a72b315aee6990b5009ea657080ab3765f7589237d8",
+      "stderr": ""
+    },
+    {
+      "file": "tools/v13-depth-simulate.cjs",
+      "pass": true,
+      "bytes": 12870,
+      "sha256": "2f6011cee7b56cc33d649f326b843ef7f39723897241089255828847c062dba3",
+      "stderr": ""
+    },
+    {
+      "file": "tools/v13-depth-engine.cjs",
+      "pass": true,
+      "bytes": 6859,
+      "sha256": "ebdeb2d3ffcaec6fac9b9a0700c2854d131daadcfd36098b7e86989210c91328",
+      "stderr": ""
+    },
+    {
+      "file": "tools/v13-depth-offline.cjs",
+      "pass": true,
+      "bytes": 12722,
+      "sha256": "79c73ace97a82432225747ef2f86c8ea0e5cfecd6008d2969ad404a4145093d9",
+      "stderr": ""
+    },
+    {
+      "file": "tools/v13-depth-static.cjs",
+      "pass": true,
+      "bytes": 1248,
+      "sha256": "81825947901bc68d00b9b2787baf9ad964dc5cd6e3a3f176b11dcdd18281e026",
+      "stderr": ""
+    }
+  ],
+  "counts": {
+    "checked": 18,
+    "failed": 0
+  },
+  "scope": {
+    "jsData": true,
+    "ownedRuntime": true,
+    "ownedTools": true
+  }
+}

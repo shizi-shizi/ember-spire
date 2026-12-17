@@ -1,0 +1,3489 @@
+{
+  "test": "levels",
+  "file": "index.html",
+  "browser": "160.0.8195.19",
+  "created": "2026-12-17T18:45:48.981Z",
+  "sha256": {
+    "index.html": "1307b069cd2069a5f7edb194819a63e749b788fcb8e7109f680cb42596664541",
+    "js/audio.js": "184fa018446b0570bc14935522ee5d824b3206eab262edb662203e20940ed88e",
+    "js/fx.js": "ac9d7b2389fd39f6fa3a65e4a6f60fe578576a50afb07c42d6cabe475ba4bbc2",
+    "tools/v13-audio-lab.cjs": "0d93a509ea084fbfbe54a96d084f3bb55589bc7f271e819c4b0fd9ab23c277f8",
+    "tools/v13-audio-measure.cjs": "3ce37edf1cd60e501c3ecff47de4ccf87ff24b27e8129917d2ec84dbee44ed7b"
+  },
+  "external": [],
+  "failed": [],
+  "errors": [],
+  "pass": true,
+  "rate": 48000,
+  "channels": 2,
+  "volume": 0.72,
+  "units": "dBFS, stereo sample peak and RMS. State window 2.05–18.05 s. SFX duration and RMS between first and last samples >= -60 dBFS. Onset relative to scheduled source. Hann FFT 16384, 50% overlap, power percentages. Loop continuity checks 10 ms RMS windows at the 16.045 s phrase boundary.",
+  "cueHookProbe": [
+    {
+      "kind": "relicLoop",
+      "options": {
+        "pitch": 1.08,
+        "gain": 0.8
+      }
+    },
+    {
+      "kind": "relicTrigger",
+      "options": {
+        "pitch": 0.96,
+        "gain": 0.8
+      }
+    },
+    {
+      "kind": "relicLoop",
+      "options": {
+        "pitch": 1.02,
+        "gain": 0.76
+      }
+    },
+    {
+      "kind": "relicLoop",
+      "options": {
+        "pitch": 1.08,
+        "gain": 0.8
+      }
+    },
+    {
+      "kind": "relicTrigger",
+      "options": {
+        "pitch": 0.96,
+        "gain": 0.8
+      }
+    },
+    {
+      "kind": "emberPulse",
+      "options": {
+        "gain": 0.9
+      }
+    },
+    {
+      "kind": "weeklyChallenge",
+      "options": {
+        "gain": 0.76
+      }
+    }
+  ],
+  "hookCoverage": [
+    {
+      "name": "emberPulse",
+      "kind": "emberPulse",
+      "registered": true
+    },
+    {
+      "name": "relicLoop",
+      "kind": "relicLoop",
+      "registered": true
+    },
+    {
+      "name": "relicTrigger",
+      "kind": "relicTrigger",
+      "registered": true
+    },
+    {
+      "name": "weeklyChallenge",
+      "kind": "weeklyChallenge",
+      "registered": true
+    },
+    {
+      "name": "ambientHearth",
+      "kind": "ambientHearth",
+      "registered": true
+    },
+    {
+      "name": "ambientWind",
+      "kind": "ambientWind",
+      "registered": true
+    },
+    {
+      "name": "ambientBell",
+      "kind": "ambientBell",
+      "registered": true
+    },
+    {
+      "name": "eliteAccent",
+      "kind": "eliteAccent",
+      "registered": true
+    },
+    {
+      "name": "bossAccent",
+      "kind": "bossAccent",
+      "registered": true
+    }
+  ],
+  "states": [
+    {
+      "scene": "menu",
+      "peak": 0.3897,
+      "peakDb": -8.1859,
+      "rms": 0.1084,
+      "rmsDb": -19.2955,
+      "clipped": 0,
+      "onsetMs": 2005,
+      "durationMs": 16000,
+      "dominantHz": 146.4844,
+      "centroidHz": 308.7246,
+      "below80Pct": 0.0005,
+      "below150Pct": 30.33,
+      "above2kPct": 0.0511,
+      "barRmsDb": [
+        -19.7134,
+        -18.8927,
+        -19.4639,
+        -18.9854,
+        -19.6631,
+        -18.9119,
+        -19.8717,
+        -18.9948
+      ]
+    },
+    {
+      "scene": "map",
+      "peak": 0.4252,
+      "peakDb": -7.4289,
+      "rms": 0.1036,
+      "rmsDb": -19.6945,
+      "clipped": 0,
+      "onsetMs": 2005,
+      "durationMs": 16000,
+      "dominantHz": 146.4844,
+      "centroidHz": 298.4892,
+      "below80Pct": 0.0005,
+      "below150Pct": 31.789,
+      "above2kPct": 0.1171,
+      "barRmsDb": [
+        -20.134,
+        -19.2748,
+        -19.8754,
+        -19.4288,
+        -20.0935,
+        -19.3185,
+        -20.1482,
+        -19.4043
+      ]
+    },
+    {
+      "scene": "shop",
+      "peak": 0.5634,
+      "peakDb": -4.9837,
+      "rms": 0.1137,
+      "rmsDb": -18.8884,
+      "clipped": 0,
+      "onsetMs": 2005,
+      "durationMs": 16000,
+      "dominantHz": 146.4844,
+      "centroidHz": 383.6415,
+      "below80Pct": 0.0004,
+      "below150Pct": 25.1452,
+      "above2kPct": 0.3682,
+      "barRmsDb": [
+        -19.2785,
+        -18.5165,
+        -19.0971,
+        -18.6212,
+        -19.2341,
+        -18.6162,
+        -19.2395,
+        -18.5965
+      ]
+    },
+    {
+      "scene": "event",
+      "peak": 0.4418,
+      "peakDb": -7.0945,
+      "rms": 0.1018,
+      "rmsDb": -19.848,
+      "clipped": 0,
+      "onsetMs": 2005,
+      "durationMs": 16000,
+      "dominantHz": 146.4844,
+      "centroidHz": 311.8119,
+      "below80Pct": 0.0005,
+      "below150Pct": 29.2564,
+      "above2kPct": 0.2913,
+      "barRmsDb": [
+        -20.214,
+        -19.4569,
+        -20.0115,
+        -19.5483,
+        -20.2099,
+        -19.5907,
+        -20.3487,
+        -19.5143
+      ]
+    },
+    {
+      "scene": "battle",
+      "peak": 0.441,
+      "peakDb": -7.1118,
+      "rms": 0.0964,
+      "rmsDb": -20.3162,
+      "clipped": 0,
+      "onsetMs": 2005,
+      "durationMs": 16000,
+      "dominantHz": 146.4844,
+      "centroidHz": 255.428,
+      "below80Pct": 0.0017,
+      "below150Pct": 32.7552,
+      "above2kPct": 0.1886,
+      "barRmsDb": [
+        -20.8435,
+        -19.9485,
+        -20.3475,
+        -20.0413,
+        -20.8467,
+        -19.9568,
+        -20.6756,
+        -19.9981
+      ]
+    },
+    {
+      "scene": "elite",
+      "peak": 0.5443,
+      "peakDb": -5.2834,
+      "rms": 0.0949,
+      "rmsDb": -20.4525,
+      "clipped": 0,
+      "onsetMs": 2005,
+      "durationMs": 16000,
+      "dominantHz": 146.4844,
+      "centroidHz": 269.8787,
+      "below80Pct": 0.0019,
+      "below150Pct": 29.71,
+      "above2kPct": 0.2277,
+      "barRmsDb": [
+        -20.8844,
+        -20.2153,
+        -20.3788,
+        -20.1915,
+        -20.9123,
+        -20.1632,
+        -20.8307,
+        -20.1405
+      ]
+    },
+    {
+      "scene": "boss",
+      "peak": 0.524,
+      "peakDb": -5.6139,
+      "rms": 0.0977,
+      "rmsDb": -20.205,
+      "clipped": 0,
+      "onsetMs": 2005,
+      "durationMs": 16000,
+      "dominantHz": 146.4844,
+      "centroidHz": 290.7309,
+      "below80Pct": 0.0445,
+      "below150Pct": 26.0334,
+      "above2kPct": 0.2559,
+      "barRmsDb": [
+        -20.4833,
+        -20.0295,
+        -20.1086,
+        -19.9709,
+        -20.4833,
+        -19.8422,
+        -20.8807,
+        -19.9435
+      ]
+    },
+    {
+      "scene": "lowHP",
+      "peak": 0.4825,
+      "peakDb": -6.3304,
+      "rms": 0.1027,
+      "rmsDb": -19.7663,
+      "clipped": 0,
+      "onsetMs": 2005,
+      "durationMs": 16000,
+      "dominantHz": 146.4844,
+      "centroidHz": 231.3943,
+      "below80Pct": 0.0008,
+      "below150Pct": 31.3087,
+      "above2kPct": 0.0251,
+      "barRmsDb": [
+        -20.0732,
+        -19.324,
+        -19.79,
+        -19.5093,
+        -20.0814,
+        -19.3772,
+        -20.6205,
+        -19.5119
+      ]
+    },
+    {
+      "scene": "victory",
+      "peak": 0.4614,
+      "peakDb": -6.7176,
+      "rms": 0.1071,
+      "rmsDb": -19.4077,
+      "clipped": 0,
+      "onsetMs": 2005,
+      "durationMs": 16000,
+      "dominantHz": 146.4844,
+      "centroidHz": 387.8567,
+      "below80Pct": 0.0004,
+      "below150Pct": 28.2055,
+      "above2kPct": 0.9392,
+      "barRmsDb": [
+        -19.7372,
+        -19.0554,
+        -19.5387,
+        -19.1731,
+        -19.7228,
+        -19.0793,
+        -19.8901,
+        -19.1572
+      ]
+    },
+    {
+      "scene": "settlement",
+      "peak": 0.5413,
+      "peakDb": -5.3313,
+      "rms": 0.1109,
+      "rmsDb": -19.1,
+      "clipped": 0,
+      "onsetMs": 2005,
+      "durationMs": 16000,
+      "dominantHz": 146.4844,
+      "centroidHz": 488.3661,
+      "below80Pct": 0.0003,
+      "below150Pct": 21.5515,
+      "above2kPct": 1.5325,
+      "barRmsDb": [
+        -19.3691,
+        -18.8115,
+        -19.2253,
+        -18.888,
+        -19.3574,
+        -18.8933,
+        -19.4534,
+        -18.8606
+      ]
+    }
+  ],
+  "sounds": [
+    {
+      "sfx": "hit",
+      "peak": 0.4086,
+      "peakDb": -7.774,
+      "rms": 0.0771,
+      "rmsDb": -22.2617,
+      "clipped": 0,
+      "onsetMs": 6.1042,
+      "durationMs": 165.1042,
+      "dominantHz": 216.7969,
+      "centroidHz": 341.0846,
+      "below80Pct": 0.0122,
+      "below150Pct": 1.1169,
+      "above2kPct": 2.3942,
+      "peakAtVolume1Db": -4.865
+    },
+    {
+      "sfx": "block",
+      "peak": 0.2834,
+      "peakDb": -10.9528,
+      "rms": 0.0487,
+      "rmsDb": -26.2444,
+      "clipped": 0,
+      "onsetMs": 6.1458,
+      "durationMs": 428.4583,
+      "dominantHz": 515.625,
+      "centroidHz": 790.159,
+      "below80Pct": 0,
+      "below150Pct": 0.0003,
+      "above2kPct": 2.1012,
+      "peakAtVolume1Db": -7.884
+    },
+    {
+      "sfx": "blockCrack",
+      "peak": 0.4442,
+      "peakDb": -7.048,
+      "rms": 0.0511,
+      "rmsDb": -25.8273,
+      "clipped": 0,
+      "onsetMs": 6.0625,
+      "durationMs": 206.2083,
+      "dominantHz": 606.4453,
+      "centroidHz": 4141.9082,
+      "below80Pct": 0.0001,
+      "below150Pct": 0.0029,
+      "above2kPct": 34.3836,
+      "peakAtVolume1Db": -4.4924
+    },
+    {
+      "sfx": "burn",
+      "peak": 0.4418,
+      "peakDb": -7.0955,
+      "rms": 0.0616,
+      "rmsDb": -24.2054,
+      "clipped": 0,
+      "onsetMs": 6.1042,
+      "durationMs": 398,
+      "dominantHz": 301.7578,
+      "centroidHz": 1956.6282,
+      "below80Pct": 0.0002,
+      "below150Pct": 0.8466,
+      "above2kPct": 18.3592,
+      "peakAtVolume1Db": -5.2129
+    },
+    {
+      "sfx": "poison",
+      "peak": 0.2672,
+      "peakDb": -11.4644,
+      "rms": 0.0701,
+      "rmsDb": -23.0831,
+      "clipped": 0,
+      "onsetMs": 6.1458,
+      "durationMs": 385.7708,
+      "dominantHz": 345.7031,
+      "centroidHz": 450.1956,
+      "below80Pct": 0,
+      "below150Pct": 0.0003,
+      "above2kPct": 0,
+      "peakAtVolume1Db": -8.6472
+    },
+    {
+      "sfx": "shieldBreak",
+      "peak": 0.4989,
+      "peakDb": -6.0392,
+      "rms": 0.06,
+      "rmsDb": -24.4301,
+      "clipped": 0,
+      "onsetMs": 6.1042,
+      "durationMs": 417.625,
+      "dominantHz": 1766.6016,
+      "centroidHz": 2147.4877,
+      "below80Pct": 0.0001,
+      "below150Pct": 0.0013,
+      "above2kPct": 41.6811,
+      "peakAtVolume1Db": -3.7927
+    },
+    {
+      "sfx": "death",
+      "peak": 0.3849,
+      "peakDb": -8.292,
+      "rms": 0.095,
+      "rmsDb": -20.4483,
+      "clipped": 0,
+      "onsetMs": 6.3542,
+      "durationMs": 865.5,
+      "dominantHz": 272.4609,
+      "centroidHz": 290.039,
+      "below80Pct": 0.0001,
+      "below150Pct": 3.6128,
+      "above2kPct": 0.2464,
+      "peakAtVolume1Db": -5.6198
+    },
+    {
+      "sfx": "uiClick",
+      "peak": 0.2597,
+      "peakDb": -11.709,
+      "rms": 0.0352,
+      "rmsDb": -29.0573,
+      "clipped": 0,
+      "onsetMs": 6.0833,
+      "durationMs": 56.5,
+      "dominantHz": 1157.2266,
+      "centroidHz": 5785.3936,
+      "below80Pct": 0.0001,
+      "below150Pct": 0.0003,
+      "above2kPct": 44.7128,
+      "peakAtVolume1Db": -8.9866
+    },
+    {
+      "sfx": "fire",
+      "peak": 0.3439,
+      "peakDb": -9.2703,
+      "rms": 0.0684,
+      "rmsDb": -23.2977,
+      "clipped": 0,
+      "onsetMs": 6.125,
+      "durationMs": 309.75,
+      "dominantHz": 354.4922,
+      "centroidHz": 762.3553,
+      "below80Pct": 0,
+      "below150Pct": 0.0005,
+      "above2kPct": 6.0738,
+      "peakAtVolume1Db": -6.9439
+    },
+    {
+      "sfx": "transmute",
+      "peak": 0.2634,
+      "peakDb": -11.5886,
+      "rms": 0.0659,
+      "rmsDb": -23.6258,
+      "clipped": 0,
+      "onsetMs": 6.1875,
+      "durationMs": 561.1042,
+      "dominantHz": 503.9063,
+      "centroidHz": 478.4731,
+      "below80Pct": 0.0001,
+      "below150Pct": 0.0045,
+      "above2kPct": 0.6116,
+      "peakAtVolume1Db": -8.2351
+    },
+    {
+      "sfx": "rekindle",
+      "peak": 0.2755,
+      "peakDb": -11.1974,
+      "rms": 0.0571,
+      "rmsDb": -24.8618,
+      "clipped": 0,
+      "onsetMs": 6.2083,
+      "durationMs": 730.25,
+      "dominantHz": 653.3203,
+      "centroidHz": 483.5123,
+      "below80Pct": 0.0001,
+      "below150Pct": 0.0476,
+      "above2kPct": 0.1495,
+      "peakAtVolume1Db": -8.2766
+    },
+    {
+      "sfx": "relicTrigger",
+      "peak": 0.2216,
+      "peakDb": -13.0887,
+      "rms": 0.036,
+      "rmsDb": -28.884,
+      "clipped": 0,
+      "onsetMs": 6.1458,
+      "durationMs": 721.8958,
+      "dominantHz": 1089.8438,
+      "centroidHz": 1446.2498,
+      "below80Pct": 0.0001,
+      "below150Pct": 0.0005,
+      "above2kPct": 3.6647,
+      "peakAtVolume1Db": -10.0397
+    },
+    {
+      "sfx": "relicLoop",
+      "peak": 0.2205,
+      "peakDb": -13.1307,
+      "rms": 0.0508,
+      "rmsDb": -25.8869,
+      "clipped": 0,
+      "onsetMs": 6.1458,
+      "durationMs": 818.7083,
+      "dominantHz": 389.6484,
+      "centroidHz": 621.4314,
+      "below80Pct": 0.0001,
+      "below150Pct": 0.0026,
+      "above2kPct": 1.2693,
+      "peakAtVolume1Db": -8.8749
+    },
+    {
+      "sfx": "emberPulse",
+      "peak": 0.2357,
+      "peakDb": -12.5534,
+      "rms": 0.048,
+      "rmsDb": -26.3767,
+      "clipped": 0,
+      "onsetMs": 6.1667,
+      "durationMs": 448.4167,
+      "dominantHz": 1007.8125,
+      "centroidHz": 747.0619,
+      "below80Pct": 0.0002,
+      "below150Pct": 0.0014,
+      "above2kPct": 0.9331,
+      "peakAtVolume1Db": -9.9114
+    },
+    {
+      "sfx": "weeklyChallenge",
+      "peak": 0.1944,
+      "peakDb": -14.2269,
+      "rms": 0.0448,
+      "rmsDb": -26.9744,
+      "clipped": 0,
+      "onsetMs": 6.1667,
+      "durationMs": 945.8958,
+      "dominantHz": 439.4531,
+      "centroidHz": 713.8104,
+      "below80Pct": 0.0019,
+      "below150Pct": 0.0523,
+      "above2kPct": 0.5161,
+      "peakAtVolume1Db": -11.3241
+    },
+    {
+      "sfx": "ambientHearth",
+      "peak": 0.2269,
+      "peakDb": -12.8815,
+      "rms": 0.0322,
+      "rmsDb": -29.8455,
+      "clipped": 0,
+      "onsetMs": 6.5208,
+      "durationMs": 429.6667,
+      "dominantHz": 181.6406,
+      "centroidHz": 1728.1397,
+      "below80Pct": 0.0002,
+      "below150Pct": 0.0285,
+      "above2kPct": 13.4051,
+      "peakAtVolume1Db": -10.3467
+    },
+    {
+      "sfx": "ambientWind",
+      "peak": 0.089,
+      "peakDb": -21.0088,
+      "rms": 0.0196,
+      "rmsDb": -34.1418,
+      "clipped": 0,
+      "onsetMs": 6.7917,
+      "durationMs": 664.7917,
+      "dominantHz": 281.25,
+      "centroidHz": 329.9233,
+      "below80Pct": 0.0003,
+      "below150Pct": 0.0067,
+      "above2kPct": 0.8478,
+      "peakAtVolume1Db": -18.1783
+    },
+    {
+      "sfx": "ambientBell",
+      "peak": 0.1561,
+      "peakDb": -16.1343,
+      "rms": 0.0287,
+      "rmsDb": -30.8512,
+      "clipped": 0,
+      "onsetMs": 6.2708,
+      "durationMs": 1197.1042,
+      "dominantHz": 527.3438,
+      "centroidHz": 633.4833,
+      "below80Pct": 0,
+      "below150Pct": 0,
+      "above2kPct": 0,
+      "peakAtVolume1Db": -13.1213
+    },
+    {
+      "sfx": "eliteAccent",
+      "peak": 0.2416,
+      "peakDb": -12.3367,
+      "rms": 0.0318,
+      "rmsDb": -29.958,
+      "clipped": 0,
+      "onsetMs": 6.1667,
+      "durationMs": 546.6042,
+      "dominantHz": 1467.7734,
+      "centroidHz": 1095.6903,
+      "below80Pct": 0.0013,
+      "below150Pct": 0.0368,
+      "above2kPct": 5.0284,
+      "peakAtVolume1Db": -8.9077
+    },
+    {
+      "sfx": "bossAccent",
+      "peak": 0.3744,
+      "peakDb": -8.534,
+      "rms": 0.0546,
+      "rmsDb": -25.2564,
+      "clipped": 0,
+      "onsetMs": 6.4375,
+      "durationMs": 657.5208,
+      "dominantHz": 143.5547,
+      "centroidHz": 322.6496,
+      "below80Pct": 0.0082,
+      "below150Pct": 38.6885,
+      "above2kPct": 0.0372,
+      "peakAtVolume1Db": -5.8098
+    },
+    {
+      "sfx": "combo",
+      "peak": 0.2245,
+      "peakDb": -12.9763,
+      "rms": 0.0504,
+      "rmsDb": -25.9448,
+      "clipped": 0,
+      "onsetMs": 6.1458,
+      "durationMs": 331.7708,
+      "dominantHz": 656.25,
+      "centroidHz": 1298.9457,
+      "below80Pct": 0.0001,
+      "below150Pct": 0.0025,
+      "above2kPct": 6.6878,
+      "peakAtVolume1Db": -8.0909
+    },
+    {
+      "sfx": "phaseShift",
+      "peak": 0.5347,
+      "peakDb": -5.4371,
+      "rms": 0.0773,
+      "rmsDb": -22.2405,
+      "clipped": 0,
+      "onsetMs": 6.5,
+      "durationMs": 672.9167,
+      "dominantHz": 184.5703,
+      "centroidHz": 1417.4966,
+      "below80Pct": 0.0021,
+      "below150Pct": 6.1417,
+      "above2kPct": 55.0381,
+      "peakAtVolume1Db": -3.577
+    },
+    {
+      "sfx": "cardPlay",
+      "peak": 0.315,
+      "peakDb": -10.0331,
+      "rms": 0.0729,
+      "rmsDb": -22.7448,
+      "clipped": 0,
+      "onsetMs": 6.1458,
+      "durationMs": 238.0208,
+      "dominantHz": 978.5156,
+      "centroidHz": 860.9579,
+      "below80Pct": 0,
+      "below150Pct": 0.0003,
+      "above2kPct": 0.5916,
+      "peakAtVolume1Db": -7.1166
+    },
+    {
+      "sfx": "cardDraw",
+      "peak": 0.218,
+      "peakDb": -13.2321,
+      "rms": 0.0416,
+      "rmsDb": -27.6264,
+      "clipped": 0,
+      "onsetMs": 6.125,
+      "durationMs": 267.2708,
+      "dominantHz": 544.9219,
+      "centroidHz": 663.9444,
+      "below80Pct": 0.0001,
+      "below150Pct": 0.0014,
+      "above2kPct": 2.7607,
+      "peakAtVolume1Db": -10.3456
+    },
+    {
+      "sfx": "slash",
+      "peak": 0.3466,
+      "peakDb": -9.2029,
+      "rms": 0.046,
+      "rmsDb": -26.7457,
+      "clipped": 0,
+      "onsetMs": 6.125,
+      "durationMs": 254.4792,
+      "dominantHz": 1157.2266,
+      "centroidHz": 2965.2962,
+      "below80Pct": 0,
+      "below150Pct": 0.0004,
+      "above2kPct": 48.7465,
+      "peakAtVolume1Db": -5.3245
+    },
+    {
+      "sfx": "turn",
+      "peak": 0.2126,
+      "peakDb": -13.4491,
+      "rms": 0.0429,
+      "rmsDb": -27.3434,
+      "clipped": 0,
+      "onsetMs": 6.125,
+      "durationMs": 320.9583,
+      "dominantHz": 392.5781,
+      "centroidHz": 343.1761,
+      "below80Pct": 0.0004,
+      "below150Pct": 0.0031,
+      "above2kPct": 0.0326,
+      "peakAtVolume1Db": -10.5958
+    },
+    {
+      "sfx": "heal",
+      "peak": 0.272,
+      "peakDb": -11.3089,
+      "rms": 0.058,
+      "rmsDb": -24.7388,
+      "clipped": 0,
+      "onsetMs": 6.125,
+      "durationMs": 641.1458,
+      "dominantHz": 659.1797,
+      "centroidHz": 721.5198,
+      "below80Pct": 0.0001,
+      "below150Pct": 0.0006,
+      "above2kPct": 0.0001,
+      "peakAtVolume1Db": -7.4474
+    },
+    {
+      "sfx": "reward",
+      "peak": 0.2953,
+      "peakDb": -10.5956,
+      "rms": 0.0582,
+      "rmsDb": -24.7015,
+      "clipped": 0,
+      "onsetMs": 6.125,
+      "durationMs": 949.625,
+      "dominantHz": 659.1797,
+      "centroidHz": 793.1604,
+      "below80Pct": 0,
+      "below150Pct": 0.0005,
+      "above2kPct": 0.0002,
+      "peakAtVolume1Db": -7.7423
+    },
+    {
+      "sfx": "upgrade",
+      "peak": 0.3582,
+      "peakDb": -8.9177,
+      "rms": 0.0657,
+      "rmsDb": -23.6461,
+      "clipped": 0,
+      "onsetMs": 6.125,
+      "durationMs": 588.5625,
+      "dominantHz": 659.1797,
+      "centroidHz": 639.9084,
+      "below80Pct": 0,
+      "below150Pct": 0.0003,
+      "above2kPct": 0,
+      "peakAtVolume1Db": -6.0643
+    },
+    {
+      "sfx": "ultimate",
+      "peak": 0.4365,
+      "peakDb": -7.2003,
+      "rms": 0.0954,
+      "rmsDb": -20.4059,
+      "clipped": 0,
+      "onsetMs": 6.125,
+      "durationMs": 883.1875,
+      "dominantHz": 175.7813,
+      "centroidHz": 466.9009,
+      "below80Pct": 0.0022,
+      "below150Pct": 9.6853,
+      "above2kPct": 2.278,
+      "peakAtVolume1Db": -4.7399
+    },
+    {
+      "sfx": "victory",
+      "peak": 0.6223,
+      "peakDb": -4.12,
+      "rms": 0.1315,
+      "rmsDb": -17.6235,
+      "clipped": 0,
+      "onsetMs": 6.2917,
+      "durationMs": 1576.6667,
+      "dominantHz": 770.5078,
+      "centroidHz": 772.2475,
+      "below80Pct": 0,
+      "below150Pct": 0,
+      "above2kPct": 0.0824,
+      "peakAtVolume1Db": -2.8404
+    },
+    {
+      "sfx": "defeat",
+      "peak": 0.398,
+      "peakDb": -8.0024,
+      "rms": 0.109,
+      "rmsDb": -19.2531,
+      "clipped": 0,
+      "onsetMs": 6.3958,
+      "durationMs": 1574.5,
+      "dominantHz": 392.5781,
+      "centroidHz": 311.9223,
+      "below80Pct": 0,
+      "below150Pct": 0.3009,
+      "above2kPct": 0.001,
+      "peakAtVolume1Db": -4.9899
+    }
+  ],
+  "roleMotifs": [
+    {
+      "character": "warden",
+      "peak": 0.441,
+      "peakDb": -7.1118,
+      "rms": 0.0964,
+      "rmsDb": -20.3162,
+      "clipped": 0,
+      "onsetMs": 2005,
+      "durationMs": 16000,
+      "dominantHz": 146.4844,
+      "centroidHz": 255.428,
+      "below80Pct": 0.0017,
+      "below150Pct": 32.7552,
+      "above2kPct": 0.1886
+    },
+    {
+      "character": "herbalist",
+      "peak": 0.4341,
+      "peakDb": -7.2485,
+      "rms": 0.0958,
+      "rmsDb": -20.3746,
+      "clipped": 0,
+      "onsetMs": 2005,
+      "durationMs": 16000,
+      "dominantHz": 146.4844,
+      "centroidHz": 279.2091,
+      "below80Pct": 0.0016,
+      "below150Pct": 31.4867,
+      "above2kPct": 0.1908
+    },
+    {
+      "character": "lamplighter",
+      "peak": 0.4419,
+      "peakDb": -7.0932,
+      "rms": 0.0963,
+      "rmsDb": -20.3259,
+      "clipped": 0,
+      "onsetMs": 2005,
+      "durationMs": 16000,
+      "dominantHz": 146.4844,
+      "centroidHz": 271.4808,
+      "below80Pct": 0.0016,
+      "below150Pct": 31.1522,
+      "above2kPct": 0.2327
+    }
+  ],
+  "specialLayers": [
+    {
+      "character": "warden",
+      "scene": "elite",
+      "peak": 0.5443,
+      "peakDb": -5.2834,
+      "rms": 0.0954,
+      "rmsDb": -20.4087,
+      "clipped": 0,
+      "onsetMs": 2005,
+      "durationMs": 8000,
+      "dominantHz": 175.7813,
+      "centroidHz": 268.652,
+      "below80Pct": 0.0025,
+      "below150Pct": 30.1747,
+      "above2kPct": 0.2275
+    },
+    {
+      "character": "warden",
+      "scene": "boss",
+      "peak": 0.524,
+      "peakDb": -5.6138,
+      "rms": 0.0984,
+      "rmsDb": -20.1435,
+      "clipped": 0,
+      "onsetMs": 2005,
+      "durationMs": 8000,
+      "dominantHz": 175.7813,
+      "centroidHz": 289.06,
+      "below80Pct": 0.0401,
+      "below150Pct": 26.3591,
+      "above2kPct": 0.2575
+    },
+    {
+      "character": "herbalist",
+      "scene": "elite",
+      "peak": 0.5654,
+      "peakDb": -4.9535,
+      "rms": 0.0947,
+      "rmsDb": -20.4746,
+      "clipped": 0,
+      "onsetMs": 2005,
+      "durationMs": 8000,
+      "dominantHz": 175.7813,
+      "centroidHz": 299.7822,
+      "below80Pct": 0.0023,
+      "below150Pct": 28.5591,
+      "above2kPct": 0.2303
+    },
+    {
+      "character": "herbalist",
+      "scene": "boss",
+      "peak": 0.5515,
+      "peakDb": -5.1687,
+      "rms": 0.0979,
+      "rmsDb": -20.1803,
+      "clipped": 0,
+      "onsetMs": 2005,
+      "durationMs": 8000,
+      "dominantHz": 175.7813,
+      "centroidHz": 326.2435,
+      "below80Pct": 0.0403,
+      "below150Pct": 24.4105,
+      "above2kPct": 0.2589
+    },
+    {
+      "character": "lamplighter",
+      "scene": "elite",
+      "peak": 0.475,
+      "peakDb": -6.4662,
+      "rms": 0.0951,
+      "rmsDb": -20.4322,
+      "clipped": 0,
+      "onsetMs": 2005,
+      "durationMs": 8000,
+      "dominantHz": 175.7813,
+      "centroidHz": 289.4071,
+      "below80Pct": 0.0023,
+      "below150Pct": 28.3344,
+      "above2kPct": 0.2829
+    },
+    {
+      "character": "lamplighter",
+      "scene": "boss",
+      "peak": 0.4903,
+      "peakDb": -6.1907,
+      "rms": 0.098,
+      "rmsDb": -20.1753,
+      "clipped": 0,
+      "onsetMs": 2005,
+      "durationMs": 8000,
+      "dominantHz": 175.7813,
+      "centroidHz": 313.6271,
+      "below80Pct": 0.0404,
+      "below150Pct": 24.423,
+      "above2kPct": 0.3251
+    }
+  ],
+  "distinctCues": [
+    {
+      "sfx": "emberPulse",
+      "peak": 0.2357,
+      "peakDb": -12.5534,
+      "rms": 0.048,
+      "rmsDb": -26.3767,
+      "clipped": 0,
+      "onsetMs": 6.1667,
+      "durationMs": 448.4167,
+      "dominantHz": 1007.8125,
+      "centroidHz": 747.0619,
+      "below80Pct": 0.0002,
+      "below150Pct": 0.0014,
+      "above2kPct": 0.9331,
+      "peakAtVolume1Db": -9.9114
+    },
+    {
+      "sfx": "relicLoop",
+      "peak": 0.2205,
+      "peakDb": -13.1307,
+      "rms": 0.0508,
+      "rmsDb": -25.8869,
+      "clipped": 0,
+      "onsetMs": 6.1458,
+      "durationMs": 818.7083,
+      "dominantHz": 389.6484,
+      "centroidHz": 621.4314,
+      "below80Pct": 0.0001,
+      "below150Pct": 0.0026,
+      "above2kPct": 1.2693,
+      "peakAtVolume1Db": -8.8749
+    },
+    {
+      "sfx": "relicTrigger",
+      "peak": 0.2216,
+      "peakDb": -13.0887,
+      "rms": 0.036,
+      "rmsDb": -28.884,
+      "clipped": 0,
+      "onsetMs": 6.1458,
+      "durationMs": 721.8958,
+      "dominantHz": 1089.8438,
+      "centroidHz": 1446.2498,
+      "below80Pct": 0.0001,
+      "below150Pct": 0.0005,
+      "above2kPct": 3.6647,
+      "peakAtVolume1Db": -10.0397
+    },
+    {
+      "sfx": "weeklyChallenge",
+      "peak": 0.1944,
+      "peakDb": -14.2269,
+      "rms": 0.0448,
+      "rmsDb": -26.9744,
+      "clipped": 0,
+      "onsetMs": 6.1667,
+      "durationMs": 945.8958,
+      "dominantHz": 439.4531,
+      "centroidHz": 713.8104,
+      "below80Pct": 0.0019,
+      "below150Pct": 0.0523,
+      "above2kPct": 0.5161,
+      "peakAtVolume1Db": -11.3241
+    },
+    {
+      "sfx": "ambientHearth",
+      "peak": 0.2269,
+      "peakDb": -12.8815,
+      "rms": 0.0322,
+      "rmsDb": -29.8455,
+      "clipped": 0,
+      "onsetMs": 6.5208,
+      "durationMs": 429.6667,
+      "dominantHz": 181.6406,
+      "centroidHz": 1728.1397,
+      "below80Pct": 0.0002,
+      "below150Pct": 0.0285,
+      "above2kPct": 13.4051,
+      "peakAtVolume1Db": -10.3467
+    },
+    {
+      "sfx": "ambientWind",
+      "peak": 0.089,
+      "peakDb": -21.0088,
+      "rms": 0.0196,
+      "rmsDb": -34.1418,
+      "clipped": 0,
+      "onsetMs": 6.7917,
+      "durationMs": 664.7917,
+      "dominantHz": 281.25,
+      "centroidHz": 329.9233,
+      "below80Pct": 0.0003,
+      "below150Pct": 0.0067,
+      "above2kPct": 0.8478,
+      "peakAtVolume1Db": -18.1783
+    },
+    {
+      "sfx": "ambientBell",
+      "peak": 0.1561,
+      "peakDb": -16.1343,
+      "rms": 0.0287,
+      "rmsDb": -30.8512,
+      "clipped": 0,
+      "onsetMs": 6.2708,
+      "durationMs": 1197.1042,
+      "dominantHz": 527.3438,
+      "centroidHz": 633.4833,
+      "below80Pct": 0,
+      "below150Pct": 0,
+      "above2kPct": 0,
+      "peakAtVolume1Db": -13.1213
+    },
+    {
+      "sfx": "eliteAccent",
+      "peak": 0.2416,
+      "peakDb": -12.3367,
+      "rms": 0.0318,
+      "rmsDb": -29.958,
+      "clipped": 0,
+      "onsetMs": 6.1667,
+      "durationMs": 546.6042,
+      "dominantHz": 1467.7734,
+      "centroidHz": 1095.6903,
+      "below80Pct": 0.0013,
+      "below150Pct": 0.0368,
+      "above2kPct": 5.0284,
+      "peakAtVolume1Db": -8.9077
+    },
+    {
+      "sfx": "bossAccent",
+      "peak": 0.3744,
+      "peakDb": -8.534,
+      "rms": 0.0546,
+      "rmsDb": -25.2564,
+      "clipped": 0,
+      "onsetMs": 6.4375,
+      "durationMs": 657.5208,
+      "dominantHz": 143.5547,
+      "centroidHz": 322.6496,
+      "below80Pct": 0.0082,
+      "below150Pct": 38.6885,
+      "above2kPct": 0.0372,
+      "peakAtVolume1Db": -5.8098
+    },
+    {
+      "sfx": "transmute",
+      "peak": 0.2634,
+      "peakDb": -11.5886,
+      "rms": 0.0659,
+      "rmsDb": -23.6258,
+      "clipped": 0,
+      "onsetMs": 6.1875,
+      "durationMs": 561.1042,
+      "dominantHz": 503.9063,
+      "centroidHz": 478.4731,
+      "below80Pct": 0.0001,
+      "below150Pct": 0.0045,
+      "above2kPct": 0.6116,
+      "peakAtVolume1Db": -8.2351
+    },
+    {
+      "sfx": "rekindle",
+      "peak": 0.2755,
+      "peakDb": -11.1974,
+      "rms": 0.0571,
+      "rmsDb": -24.8618,
+      "clipped": 0,
+      "onsetMs": 6.2083,
+      "durationMs": 730.25,
+      "dominantHz": 653.3203,
+      "centroidHz": 483.5123,
+      "below80Pct": 0.0001,
+      "below150Pct": 0.0476,
+      "above2kPct": 0.1495,
+      "peakAtVolume1Db": -8.2766
+    },
+    {
+      "sfx": "combo",
+      "peak": 0.2245,
+      "peakDb": -12.9763,
+      "rms": 0.0504,
+      "rmsDb": -25.9448,
+      "clipped": 0,
+      "onsetMs": 6.1458,
+      "durationMs": 331.7708,
+      "dominantHz": 656.25,
+      "centroidHz": 1298.9457,
+      "below80Pct": 0.0001,
+      "below150Pct": 0.0025,
+      "above2kPct": 6.6878,
+      "peakAtVolume1Db": -8.0909
+    },
+    {
+      "sfx": "blockCrack",
+      "peak": 0.4442,
+      "peakDb": -7.048,
+      "rms": 0.0511,
+      "rmsDb": -25.8273,
+      "clipped": 0,
+      "onsetMs": 6.0625,
+      "durationMs": 206.2083,
+      "dominantHz": 606.4453,
+      "centroidHz": 4141.9082,
+      "below80Pct": 0.0001,
+      "below150Pct": 0.0029,
+      "above2kPct": 34.3836,
+      "peakAtVolume1Db": -4.4924
+    },
+    {
+      "sfx": "phaseShift",
+      "peak": 0.5347,
+      "peakDb": -5.4371,
+      "rms": 0.0773,
+      "rmsDb": -22.2405,
+      "clipped": 0,
+      "onsetMs": 6.5,
+      "durationMs": 672.9167,
+      "dominantHz": 184.5703,
+      "centroidHz": 1417.4966,
+      "below80Pct": 0.0021,
+      "below150Pct": 6.1417,
+      "above2kPct": 55.0381,
+      "peakAtVolume1Db": -3.577
+    }
+  ],
+  "hitTiers": [
+    {
+      "tier": 0,
+      "peak": 0.3772,
+      "peakDb": -8.4695,
+      "rms": 0.0342,
+      "rmsDb": -29.3131,
+      "clipped": 0,
+      "onsetMs": 6.1042,
+      "durationMs": 163.4583,
+      "dominantHz": 246.0938,
+      "centroidHz": 375.6079,
+      "below80Pct": 0.0047,
+      "below150Pct": 0.6009,
+      "above2kPct": 2.5097,
+      "peakAtVolume1Db": -5.9462
+    },
+    {
+      "tier": 1,
+      "peak": 0.423,
+      "peakDb": -7.4739,
+      "rms": 0.0359,
+      "rmsDb": -28.8947,
+      "clipped": 0,
+      "onsetMs": 6.1042,
+      "durationMs": 162.5625,
+      "dominantHz": 219.7266,
+      "centroidHz": 348.7205,
+      "below80Pct": 0.0113,
+      "below150Pct": 1.0659,
+      "above2kPct": 2.4728,
+      "peakAtVolume1Db": -4.9298
+    },
+    {
+      "tier": 2,
+      "peak": 0.4111,
+      "peakDb": -7.7206,
+      "rms": 0.0375,
+      "rmsDb": -28.5113,
+      "clipped": 0,
+      "onsetMs": 6.0833,
+      "durationMs": 164.7917,
+      "dominantHz": 187.5,
+      "centroidHz": 307.3743,
+      "below80Pct": 0.0276,
+      "below150Pct": 2.4194,
+      "above2kPct": 2.301,
+      "peakAtVolume1Db": -4.8959
+    },
+    {
+      "tier": 3,
+      "peak": 0.5358,
+      "peakDb": -5.4205,
+      "rms": 0.0381,
+      "rmsDb": -28.3895,
+      "clipped": 0,
+      "onsetMs": 6.0833,
+      "durationMs": 164.6875,
+      "dominantHz": 166.9922,
+      "centroidHz": 280.454,
+      "below80Pct": 0.0512,
+      "below150Pct": 5.3157,
+      "above2kPct": 2.2321,
+      "peakAtVolume1Db": -2.9775
+    }
+  ],
+  "loopContinuity": [
+    {
+      "scene": "menu",
+      "boundarySeconds": 16.045,
+      "boundarySampleDelta": 0.0022,
+      "nearbyMaxSampleDelta": 0.0227,
+      "nearbyP99SampleDelta": 0.0166,
+      "rms10msDb": [
+        -21.997,
+        -20.4263,
+        -23.7316,
+        -19.5911,
+        -24.3972,
+        -19.5478,
+        -21.9338,
+        -21.1301,
+        -21.9001,
+        -20.8402,
+        -22.4382,
+        -22.493,
+        -24.124,
+        -20.8095,
+        -19.9921,
+        -19.5532,
+        -16.8048,
+        -16.843,
+        -17.242,
+        -16.4482
+      ],
+      "minRms10msDb": -24.3972
+    },
+    {
+      "scene": "map",
+      "boundarySeconds": 16.045,
+      "boundarySampleDelta": 0.002,
+      "nearbyMaxSampleDelta": 0.0213,
+      "nearbyP99SampleDelta": 0.0158,
+      "rms10msDb": [
+        -21.961,
+        -20.3341,
+        -23.6705,
+        -19.6305,
+        -24.4031,
+        -19.6287,
+        -22.0244,
+        -21.258,
+        -22.0538,
+        -21.0152,
+        -21.9106,
+        -18.3287,
+        -19.0689,
+        -18.6141,
+        -18.6731,
+        -18.7211,
+        -16.79,
+        -16.9704,
+        -17.8609,
+        -16.9189
+      ],
+      "minRms10msDb": -24.4031
+    },
+    {
+      "scene": "shop",
+      "boundarySeconds": 16.045,
+      "boundarySampleDelta": 0.0014,
+      "nearbyMaxSampleDelta": 0.0288,
+      "nearbyP99SampleDelta": 0.0236,
+      "rms10msDb": [
+        -22.2873,
+        -20.6557,
+        -24.02,
+        -19.9729,
+        -24.6495,
+        -19.9827,
+        -22.3747,
+        -21.5971,
+        -22.4023,
+        -21.3695,
+        -21.6371,
+        -14.5525,
+        -14.8707,
+        -14.9652,
+        -15.285,
+        -15.7552,
+        -14.8881,
+        -15.0933,
+        -16.2043,
+        -15.5547
+      ],
+      "minRms10msDb": -24.6495
+    },
+    {
+      "scene": "event",
+      "boundarySeconds": 16.045,
+      "boundarySampleDelta": 0.0015,
+      "nearbyMaxSampleDelta": 0.0203,
+      "nearbyP99SampleDelta": 0.0165,
+      "rms10msDb": [
+        -22.5841,
+        -21.3152,
+        -24.3692,
+        -20.5163,
+        -25.2904,
+        -20.4305,
+        -22.835,
+        -21.9987,
+        -22.798,
+        -21.7419,
+        -23.0704,
+        -19.2036,
+        -19.6778,
+        -17.083,
+        -17.4127,
+        -18.543,
+        -16.0688,
+        -16.2247,
+        -17.378,
+        -16.3888
+      ],
+      "minRms10msDb": -25.2904
+    },
+    {
+      "scene": "battle",
+      "boundarySeconds": 16.045,
+      "boundarySampleDelta": 0.0022,
+      "nearbyMaxSampleDelta": 0.0193,
+      "nearbyP99SampleDelta": 0.0131,
+      "rms10msDb": [
+        -22.3099,
+        -21.1531,
+        -24.0413,
+        -20.3798,
+        -25.243,
+        -20.2925,
+        -22.7116,
+        -21.9034,
+        -22.7125,
+        -21.6574,
+        -19.7042,
+        -16.1567,
+        -16.8209,
+        -17.8418,
+        -18.011,
+        -18.2706,
+        -15.0871,
+        -16.181,
+        -18.1537,
+        -16.7881
+      ],
+      "minRms10msDb": -25.243
+    },
+    {
+      "scene": "elite",
+      "boundarySeconds": 16.045,
+      "boundarySampleDelta": 0.002,
+      "nearbyMaxSampleDelta": 0.0246,
+      "nearbyP99SampleDelta": 0.015,
+      "rms10msDb": [
+        -22.8621,
+        -21.9991,
+        -24.4534,
+        -21.2322,
+        -26.0501,
+        -21.016,
+        -23.4574,
+        -22.6426,
+        -23.4167,
+        -22.3403,
+        -19.7363,
+        -15.7464,
+        -16.0751,
+        -17.2006,
+        -16.8623,
+        -17.9092,
+        -14.3948,
+        -15.8695,
+        -17.6596,
+        -16.5874
+      ],
+      "minRms10msDb": -26.0501
+    },
+    {
+      "scene": "boss",
+      "boundarySeconds": 16.045,
+      "boundarySampleDelta": 0.0019,
+      "nearbyMaxSampleDelta": 0.0202,
+      "nearbyP99SampleDelta": 0.0126,
+      "rms10msDb": [
+        -23.4047,
+        -21.9847,
+        -24.6108,
+        -21.4759,
+        -26.8408,
+        -21.6437,
+        -23.8443,
+        -22.4488,
+        -23.956,
+        -22.931,
+        -20.0578,
+        -16.1517,
+        -16.2397,
+        -17.624,
+        -17.3554,
+        -18.9026,
+        -14.7638,
+        -16.0857,
+        -17.3732,
+        -17.1405
+      ],
+      "minRms10msDb": -26.8408
+    },
+    {
+      "scene": "lowHP",
+      "boundarySeconds": 16.045,
+      "boundarySampleDelta": 0.0023,
+      "nearbyMaxSampleDelta": 0.0173,
+      "nearbyP99SampleDelta": 0.0111,
+      "rms10msDb": [
+        -22.3162,
+        -21.0418,
+        -23.9851,
+        -20.1867,
+        -25.1041,
+        -20.1289,
+        -22.5383,
+        -21.7455,
+        -22.5208,
+        -21.4673,
+        -21.1278,
+        -15.7343,
+        -12.7999,
+        -20.0606,
+        -15.0797,
+        -21.2299,
+        -18.5606,
+        -14.8728,
+        -15.7908,
+        -15.6603
+      ],
+      "minRms10msDb": -25.1041
+    },
+    {
+      "scene": "victory",
+      "boundarySeconds": 16.045,
+      "boundarySampleDelta": 0.0011,
+      "nearbyMaxSampleDelta": 0.0224,
+      "nearbyP99SampleDelta": 0.0181,
+      "rms10msDb": [
+        -22.1868,
+        -20.6382,
+        -23.9312,
+        -19.91,
+        -24.71,
+        -19.9198,
+        -22.3098,
+        -21.5365,
+        -22.2994,
+        -21.2692,
+        -22.67,
+        -17.7043,
+        -18.2636,
+        -17.5546,
+        -17.3965,
+        -17.9867,
+        -16.3651,
+        -16.4339,
+        -17.2253,
+        -16.3604
+      ],
+      "minRms10msDb": -24.71
+    },
+    {
+      "scene": "settlement",
+      "boundarySeconds": 16.045,
+      "boundarySampleDelta": 0.0009,
+      "nearbyMaxSampleDelta": 0.0266,
+      "nearbyP99SampleDelta": 0.0233,
+      "rms10msDb": [
+        -22.9171,
+        -21.6239,
+        -24.7111,
+        -20.9332,
+        -25.4669,
+        -20.9188,
+        -23.2673,
+        -22.4693,
+        -23.2268,
+        -22.2393,
+        -23.0744,
+        -15.8591,
+        -15.8323,
+        -15.0974,
+        -15.3283,
+        -16.1923,
+        -15.0318,
+        -15.1093,
+        -16.244,
+        -15.483
+      ],
+      "minRms10msDb": -25.4669
+    }
+  ],
+  "dynamicsComparison": {
+    "normal": {
+      "rmsDb": -20.205,
+      "peakDb": -5.6139,
+      "crestDb": 14.5911
+    },
+    "reduced": {
+      "rmsDb": -17.5846,
+      "peakDb": -5.1809,
+      "crestDb": 12.4037
+    },
+    "crestReductionDb": 2.1874
+  },
+  "boundedRegistryStress": {
+    "peak": 0.881,
+    "peakDb": -1.1009,
+    "rms": 0.1503,
+    "rmsDb": -16.4589,
+    "clipped": 0,
+    "onsetMs": 6.0208,
+    "durationMs": 849.8542,
+    "dominantHz": 1678.7109,
+    "centroidHz": 3814.3253,
+    "below80Pct": 0.0009,
+    "below150Pct": 0.0149,
+    "above2kPct": 70.426
+  },
+  "variationHz": {
+    "emberPulse": [
+      333.789,
+      335.8954,
+      333.4473,
+      326.1925,
+      331.6313,
+      323.5304,
+      334.0632
+    ],
+    "relicLoop": [
+      385.7097,
+      399.1082,
+      385.3076,
+      397.2,
+      395.0641,
+      391.5936,
+      397.3797
+    ],
+    "weeklyChallenge": [
+      218.2282,
+      223.9402,
+      225.0353,
+      220.4274,
+      224.206,
+      222.9667,
+      221.5915
+    ],
+    "ambientHearth": [
+      174.9316,
+      176.7445,
+      171.8018,
+      174.0377,
+      177.7914,
+      175.9125,
+      171.8376
+    ],
+    "ambientWind": [
+      289.0662,
+      287.2209,
+      288.5402,
+      299.0339,
+      292.7209,
+      296.8619,
+      292.4847
+    ],
+    "ambientBell": [
+      521.2369,
+      530.2132,
+      531.477,
+      522.2053,
+      517.5242,
+      513.4015,
+      524.111
+    ],
+    "eliteAccent": [
+      248.327,
+      248.9122,
+      249.9019,
+      251.6991,
+      247.7319,
+      243.058,
+      244.4703
+    ],
+    "bossAccent": [
+      148.8393,
+      148.0447,
+      145.7443,
+      149.1728,
+      145.1734,
+      148.3301,
+      149.4428
+    ]
+  },
+  "transitions": [
+    {
+      "from": "menu",
+      "to": "map",
+      "bars": [
+        -19.7134,
+        -19.266,
+        -19.8754
+      ],
+      "windows": [
+        -19.6249,
+        -19.8038,
+        -19.1498,
+        -19.3854,
+        -19.7261,
+        -20.0299
+      ],
+      "peakDb": -8.248,
+      "maxStepDb": 0.654
+    },
+    {
+      "from": "menu",
+      "to": "shop",
+      "bars": [
+        -19.7134,
+        -18.9272,
+        -19.0971
+      ],
+      "windows": [
+        -19.6249,
+        -19.8038,
+        -18.9113,
+        -18.9432,
+        -18.6784,
+        -19.5605
+      ],
+      "peakDb": -6.8253,
+      "maxStepDb": 0.8925
+    },
+    {
+      "from": "menu",
+      "to": "event",
+      "bars": [
+        -19.7134,
+        -19.4967,
+        -20.0115
+      ],
+      "windows": [
+        -19.6249,
+        -19.8038,
+        -19.2853,
+        -19.719,
+        -19.8494,
+        -20.1799
+      ],
+      "peakDb": -8.1204,
+      "maxStepDb": 0.5185
+    },
+    {
+      "from": "menu",
+      "to": "battle",
+      "bars": [
+        -19.7134,
+        -19.7679,
+        -20.3475
+      ],
+      "windows": [
+        -19.6249,
+        -19.8038,
+        -19.5911,
+        -19.9522,
+        -20.2203,
+        -20.4786
+      ],
+      "peakDb": -7.4385,
+      "maxStepDb": 0.3611
+    },
+    {
+      "from": "menu",
+      "to": "elite",
+      "bars": [
+        -19.7134,
+        -19.9921,
+        -20.3788
+      ],
+      "windows": [
+        -19.6249,
+        -19.8038,
+        -19.7449,
+        -20.2542,
+        -20.2587,
+        -20.5023
+      ],
+      "peakDb": -5.2834,
+      "maxStepDb": 0.5093
+    },
+    {
+      "from": "menu",
+      "to": "boss",
+      "bars": [
+        -19.7134,
+        -19.9481,
+        -20.1086
+      ],
+      "windows": [
+        -19.6249,
+        -19.8038,
+        -19.7001,
+        -20.2111,
+        -20.0461,
+        -20.172
+      ],
+      "peakDb": -5.6139,
+      "maxStepDb": 0.511
+    },
+    {
+      "from": "menu",
+      "to": "lowHP",
+      "bars": [
+        -19.7134,
+        -19.4714,
+        -19.79
+      ],
+      "windows": [
+        -19.6249,
+        -19.8038,
+        -19.4796,
+        -19.4631,
+        -19.887,
+        -19.6951
+      ],
+      "peakDb": -6.7141,
+      "maxStepDb": 0.4239
+    },
+    {
+      "from": "menu",
+      "to": "victory",
+      "bars": [
+        -19.7134,
+        -19.2333,
+        -19.5387
+      ],
+      "windows": [
+        -19.6249,
+        -19.8038,
+        -19.1171,
+        -19.3526,
+        -19.2564,
+        -19.8407
+      ],
+      "peakDb": -8.084,
+      "maxStepDb": 0.6867
+    },
+    {
+      "from": "menu",
+      "to": "settlement",
+      "bars": [
+        -19.7134,
+        -19.1805,
+        -19.2253
+      ],
+      "windows": [
+        -19.6249,
+        -19.8038,
+        -19.1505,
+        -19.2108,
+        -18.9071,
+        -19.5686
+      ],
+      "peakDb": -6.8199,
+      "maxStepDb": 0.6615
+    },
+    {
+      "from": "map",
+      "to": "menu",
+      "bars": [
+        -20.134,
+        -18.9731,
+        -19.4639
+      ],
+      "windows": [
+        -20.0268,
+        -20.244,
+        -18.9813,
+        -18.9648,
+        -19.3298,
+        -19.6023
+      ],
+      "peakDb": -7.483,
+      "maxStepDb": 1.2627
+    },
+    {
+      "from": "map",
+      "to": "shop",
+      "bars": [
+        -20.134,
+        -18.8421,
+        -19.0971
+      ],
+      "windows": [
+        -20.0268,
+        -20.244,
+        -18.7433,
+        -18.9432,
+        -18.6784,
+        -19.5605
+      ],
+      "peakDb": -6.8253,
+      "maxStepDb": 1.5007
+    },
+    {
+      "from": "map",
+      "to": "event",
+      "bars": [
+        -20.134,
+        -19.5219,
+        -20.0115
+      ],
+      "windows": [
+        -20.0268,
+        -20.244,
+        -19.3333,
+        -19.719,
+        -19.8494,
+        -20.1799
+      ],
+      "peakDb": -7.483,
+      "maxStepDb": 0.9107
+    },
+    {
+      "from": "map",
+      "to": "battle",
+      "bars": [
+        -20.134,
+        -19.7918,
+        -20.3475
+      ],
+      "windows": [
+        -20.0268,
+        -20.244,
+        -19.6371,
+        -19.9522,
+        -20.2203,
+        -20.4786
+      ],
+      "peakDb": -7.4385,
+      "maxStepDb": 0.6069
+    },
+    {
+      "from": "map",
+      "to": "elite",
+      "bars": [
+        -20.134,
+        -20.0465,
+        -20.3788
+      ],
+      "windows": [
+        -20.0268,
+        -20.244,
+        -19.8483,
+        -20.2542,
+        -20.2587,
+        -20.5023
+      ],
+      "peakDb": -5.2834,
+      "maxStepDb": 0.4059
+    },
+    {
+      "from": "map",
+      "to": "boss",
+      "bars": [
+        -20.134,
+        -19.9799,
+        -20.1086
+      ],
+      "windows": [
+        -20.0268,
+        -20.244,
+        -19.7603,
+        -20.2111,
+        -20.0461,
+        -20.172
+      ],
+      "peakDb": -5.6139,
+      "maxStepDb": 0.4837
+    },
+    {
+      "from": "map",
+      "to": "lowHP",
+      "bars": [
+        -20.134,
+        -19.5287,
+        -19.79
+      ],
+      "windows": [
+        -20.0268,
+        -20.244,
+        -19.5953,
+        -19.4631,
+        -19.887,
+        -19.6951
+      ],
+      "peakDb": -6.7141,
+      "maxStepDb": 0.6487
+    },
+    {
+      "from": "map",
+      "to": "victory",
+      "bars": [
+        -20.134,
+        -19.2212,
+        -19.5387
+      ],
+      "windows": [
+        -20.0268,
+        -20.244,
+        -19.0936,
+        -19.3526,
+        -19.2564,
+        -19.8407
+      ],
+      "peakDb": -7.483,
+      "maxStepDb": 1.1504
+    },
+    {
+      "from": "map",
+      "to": "settlement",
+      "bars": [
+        -20.134,
+        -19.1449,
+        -19.2253
+      ],
+      "windows": [
+        -20.0268,
+        -20.244,
+        -19.0801,
+        -19.2108,
+        -18.9071,
+        -19.5686
+      ],
+      "peakDb": -6.8199,
+      "maxStepDb": 1.1639
+    },
+    {
+      "from": "shop",
+      "to": "menu",
+      "bars": [
+        -19.2785,
+        -18.7304,
+        -19.4639
+      ],
+      "windows": [
+        -18.9093,
+        -19.6821,
+        -18.5079,
+        -18.9648,
+        -19.3298,
+        -19.6023
+      ],
+      "peakDb": -5.002,
+      "maxStepDb": 1.1742
+    },
+    {
+      "from": "shop",
+      "to": "map",
+      "bars": [
+        -19.2785,
+        -18.9973,
+        -19.8754
+      ],
+      "windows": [
+        -18.9093,
+        -19.6821,
+        -18.641,
+        -19.3854,
+        -19.7261,
+        -20.0299
+      ],
+      "peakDb": -5.0019,
+      "maxStepDb": 1.0411
+    },
+    {
+      "from": "shop",
+      "to": "event",
+      "bars": [
+        -19.2785,
+        -19.2168,
+        -20.0115
+      ],
+      "windows": [
+        -18.9093,
+        -19.6821,
+        -18.7667,
+        -19.719,
+        -19.8494,
+        -20.1799
+      ],
+      "peakDb": -5.0019,
+      "maxStepDb": 0.9523
+    },
+    {
+      "from": "shop",
+      "to": "battle",
+      "bars": [
+        -19.2785,
+        -19.5106,
+        -20.3475
+      ],
+      "windows": [
+        -18.9093,
+        -19.6821,
+        -19.1098,
+        -19.9522,
+        -20.2203,
+        -20.4786
+      ],
+      "peakDb": -5.002,
+      "maxStepDb": 0.8424
+    },
+    {
+      "from": "shop",
+      "to": "elite",
+      "bars": [
+        -19.2785,
+        -19.7511,
+        -20.3788
+      ],
+      "windows": [
+        -18.9093,
+        -19.6821,
+        -19.3004,
+        -20.2542,
+        -20.2587,
+        -20.5023
+      ],
+      "peakDb": -5.0019,
+      "maxStepDb": 0.9538
+    },
+    {
+      "from": "shop",
+      "to": "boss",
+      "bars": [
+        -19.2785,
+        -19.6869,
+        -20.1086
+      ],
+      "windows": [
+        -18.9093,
+        -19.6821,
+        -19.2191,
+        -20.2111,
+        -20.0461,
+        -20.172
+      ],
+      "peakDb": -5.002,
+      "maxStepDb": 0.992
+    },
+    {
+      "from": "shop",
+      "to": "lowHP",
+      "bars": [
+        -19.2785,
+        -19.2708,
+        -19.79
+      ],
+      "windows": [
+        -18.9093,
+        -19.6821,
+        -19.0866,
+        -19.4631,
+        -19.887,
+        -19.6951
+      ],
+      "peakDb": -5.002,
+      "maxStepDb": 0.7728
+    },
+    {
+      "from": "shop",
+      "to": "victory",
+      "bars": [
+        -19.2785,
+        -18.9184,
+        -19.5387
+      ],
+      "windows": [
+        -18.9093,
+        -19.6821,
+        -18.5236,
+        -19.3526,
+        -19.2564,
+        -19.8407
+      ],
+      "peakDb": -5.002,
+      "maxStepDb": 1.1585
+    },
+    {
+      "from": "shop",
+      "to": "settlement",
+      "bars": [
+        -19.2785,
+        -18.7568,
+        -19.2253
+      ],
+      "windows": [
+        -18.9093,
+        -19.6821,
+        -18.3458,
+        -19.2108,
+        -18.9071,
+        -19.5686
+      ],
+      "peakDb": -5.002,
+      "maxStepDb": 1.3363
+    },
+    {
+      "from": "event",
+      "to": "menu",
+      "bars": [
+        -20.214,
+        -18.9329,
+        -19.4639
+      ],
+      "windows": [
+        -20.1344,
+        -20.295,
+        -18.9012,
+        -18.9648,
+        -19.3298,
+        -19.6023
+      ],
+      "peakDb": -7.1181,
+      "maxStepDb": 1.3938
+    },
+    {
+      "from": "event",
+      "to": "map",
+      "bars": [
+        -20.214,
+        -19.247,
+        -19.8754
+      ],
+      "windows": [
+        -20.1344,
+        -20.295,
+        -19.1129,
+        -19.3854,
+        -19.7261,
+        -20.0299
+      ],
+      "peakDb": -7.1181,
+      "maxStepDb": 1.1821
+    },
+    {
+      "from": "event",
+      "to": "shop",
+      "bars": [
+        -20.214,
+        -18.8513,
+        -19.0971
+      ],
+      "windows": [
+        -20.1344,
+        -20.295,
+        -18.7613,
+        -18.9432,
+        -18.6784,
+        -19.5605
+      ],
+      "peakDb": -6.8253,
+      "maxStepDb": 1.5337
+    },
+    {
+      "from": "event",
+      "to": "battle",
+      "bars": [
+        -20.214,
+        -19.7498,
+        -20.3475
+      ],
+      "windows": [
+        -20.1344,
+        -20.295,
+        -19.5563,
+        -19.9522,
+        -20.2203,
+        -20.4786
+      ],
+      "peakDb": -7.1181,
+      "maxStepDb": 0.7387
+    },
+    {
+      "from": "event",
+      "to": "elite",
+      "bars": [
+        -20.214,
+        -19.9811,
+        -20.3788
+      ],
+      "windows": [
+        -20.1344,
+        -20.295,
+        -19.7242,
+        -20.2542,
+        -20.2587,
+        -20.5023
+      ],
+      "peakDb": -5.2834,
+      "maxStepDb": 0.5708
+    },
+    {
+      "from": "event",
+      "to": "boss",
+      "bars": [
+        -20.214,
+        -19.9046,
+        -20.1086
+      ],
+      "windows": [
+        -20.1344,
+        -20.295,
+        -19.6182,
+        -20.2111,
+        -20.0461,
+        -20.172
+      ],
+      "peakDb": -5.6138,
+      "maxStepDb": 0.6768
+    },
+    {
+      "from": "event",
+      "to": "lowHP",
+      "bars": [
+        -20.214,
+        -19.4747,
+        -19.79
+      ],
+      "windows": [
+        -20.1344,
+        -20.295,
+        -19.4863,
+        -19.4631,
+        -19.887,
+        -19.6951
+      ],
+      "peakDb": -6.7141,
+      "maxStepDb": 0.8087
+    },
+    {
+      "from": "event",
+      "to": "victory",
+      "bars": [
+        -20.214,
+        -19.1783,
+        -19.5387
+      ],
+      "windows": [
+        -20.1344,
+        -20.295,
+        -19.0107,
+        -19.3526,
+        -19.2564,
+        -19.8407
+      ],
+      "peakDb": -7.1181,
+      "maxStepDb": 1.2843
+    },
+    {
+      "from": "event",
+      "to": "settlement",
+      "bars": [
+        -20.214,
+        -19.0549,
+        -19.2253
+      ],
+      "windows": [
+        -20.1344,
+        -20.295,
+        -18.9043,
+        -19.2108,
+        -18.9071,
+        -19.5686
+      ],
+      "peakDb": -6.8199,
+      "maxStepDb": 1.3907
+    },
+    {
+      "from": "battle",
+      "to": "menu",
+      "bars": [
+        -20.8435,
+        -19.1415,
+        -19.4639
+      ],
+      "windows": [
+        -20.8171,
+        -20.8701,
+        -19.3257,
+        -18.9648,
+        -19.3298,
+        -19.6023
+      ],
+      "peakDb": -8.1246,
+      "maxStepDb": 1.5444
+    },
+    {
+      "from": "battle",
+      "to": "map",
+      "bars": [
+        -20.8435,
+        -19.4687,
+        -19.8754
+      ],
+      "windows": [
+        -20.8171,
+        -20.8701,
+        -19.5537,
+        -19.3854,
+        -19.7261,
+        -20.0299
+      ],
+      "peakDb": -8.1246,
+      "maxStepDb": 1.3164
+    },
+    {
+      "from": "battle",
+      "to": "shop",
+      "bars": [
+        -20.8435,
+        -19.0982,
+        -19.0971
+      ],
+      "windows": [
+        -20.8171,
+        -20.8701,
+        -19.259,
+        -18.9432,
+        -18.6784,
+        -19.5605
+      ],
+      "peakDb": -6.8253,
+      "maxStepDb": 1.6111
+    },
+    {
+      "from": "battle",
+      "to": "event",
+      "bars": [
+        -20.8435,
+        -19.7086,
+        -20.0115
+      ],
+      "windows": [
+        -20.8171,
+        -20.8701,
+        -19.6981,
+        -19.719,
+        -19.8494,
+        -20.1799
+      ],
+      "peakDb": -8.1203,
+      "maxStepDb": 1.172
+    },
+    {
+      "from": "battle",
+      "to": "elite",
+      "bars": [
+        -20.8435,
+        -20.1979,
+        -20.3788
+      ],
+      "windows": [
+        -20.8171,
+        -20.8701,
+        -20.1424,
+        -20.2542,
+        -20.2587,
+        -20.5023
+      ],
+      "peakDb": -5.2834,
+      "maxStepDb": 0.7277
+    },
+    {
+      "from": "battle",
+      "to": "boss",
+      "bars": [
+        -20.8435,
+        -20.1186,
+        -20.1086
+      ],
+      "windows": [
+        -20.8171,
+        -20.8701,
+        -20.028,
+        -20.2111,
+        -20.0461,
+        -20.172
+      ],
+      "peakDb": -5.6139,
+      "maxStepDb": 0.8421
+    },
+    {
+      "from": "battle",
+      "to": "lowHP",
+      "bars": [
+        -20.8435,
+        -19.6712,
+        -19.79
+      ],
+      "windows": [
+        -20.8171,
+        -20.8701,
+        -19.8897,
+        -19.4631,
+        -19.887,
+        -19.6951
+      ],
+      "peakDb": -6.7141,
+      "maxStepDb": 0.9804
+    },
+    {
+      "from": "battle",
+      "to": "victory",
+      "bars": [
+        -20.8435,
+        -19.4349,
+        -19.5387
+      ],
+      "windows": [
+        -20.8171,
+        -20.8701,
+        -19.5188,
+        -19.3526,
+        -19.2564,
+        -19.8407
+      ],
+      "peakDb": -8.084,
+      "maxStepDb": 1.3513
+    },
+    {
+      "from": "battle",
+      "to": "settlement",
+      "bars": [
+        -20.8435,
+        -19.3977,
+        -19.2253
+      ],
+      "windows": [
+        -20.8171,
+        -20.8701,
+        -19.593,
+        -19.2108,
+        -18.9071,
+        -19.5686
+      ],
+      "peakDb": -6.8199,
+      "maxStepDb": 1.2771
+    },
+    {
+      "from": "elite",
+      "to": "menu",
+      "bars": [
+        -20.8844,
+        -19.1673,
+        -19.4639
+      ],
+      "windows": [
+        -20.9021,
+        -20.8667,
+        -19.3797,
+        -18.9648,
+        -19.3298,
+        -19.6023
+      ],
+      "peakDb": -8.2139,
+      "maxStepDb": 1.487
+    },
+    {
+      "from": "elite",
+      "to": "map",
+      "bars": [
+        -20.8844,
+        -19.5226,
+        -19.8754
+      ],
+      "windows": [
+        -20.9021,
+        -20.8667,
+        -19.6642,
+        -19.3854,
+        -19.7261,
+        -20.0299
+      ],
+      "peakDb": -8.2139,
+      "maxStepDb": 1.2025
+    },
+    {
+      "from": "elite",
+      "to": "shop",
+      "bars": [
+        -20.8844,
+        -19.172,
+        -19.0971
+      ],
+      "windows": [
+        -20.9021,
+        -20.8667,
+        -19.4136,
+        -18.9432,
+        -18.6784,
+        -19.5605
+      ],
+      "peakDb": -6.8253,
+      "maxStepDb": 1.4531
+    },
+    {
+      "from": "elite",
+      "to": "event",
+      "bars": [
+        -20.8844,
+        -19.7394,
+        -20.0115
+      ],
+      "windows": [
+        -20.9021,
+        -20.8667,
+        -19.7598,
+        -19.719,
+        -19.8494,
+        -20.1799
+      ],
+      "peakDb": -8.1204,
+      "maxStepDb": 1.1069
+    },
+    {
+      "from": "elite",
+      "to": "battle",
+      "bars": [
+        -20.8844,
+        -19.9947,
+        -20.3475
+      ],
+      "windows": [
+        -20.9021,
+        -20.8667,
+        -20.0375,
+        -19.9522,
+        -20.2203,
+        -20.4786
+      ],
+      "peakDb": -7.4385,
+      "maxStepDb": 0.8292
+    },
+    {
+      "from": "elite",
+      "to": "boss",
+      "bars": [
+        -20.8844,
+        -20.1194,
+        -20.1086
+      ],
+      "windows": [
+        -20.9021,
+        -20.8667,
+        -20.0296,
+        -20.2111,
+        -20.0461,
+        -20.172
+      ],
+      "peakDb": -5.6139,
+      "maxStepDb": 0.8371
+    },
+    {
+      "from": "elite",
+      "to": "lowHP",
+      "bars": [
+        -20.8844,
+        -19.6991,
+        -19.79
+      ],
+      "windows": [
+        -20.9021,
+        -20.8667,
+        -19.9487,
+        -19.4631,
+        -19.887,
+        -19.6951
+      ],
+      "peakDb": -6.7141,
+      "maxStepDb": 0.918
+    },
+    {
+      "from": "elite",
+      "to": "victory",
+      "bars": [
+        -20.8844,
+        -19.4879,
+        -19.5387
+      ],
+      "windows": [
+        -20.9021,
+        -20.8667,
+        -19.6275,
+        -19.3526,
+        -19.2564,
+        -19.8407
+      ],
+      "peakDb": -8.084,
+      "maxStepDb": 1.2392
+    },
+    {
+      "from": "elite",
+      "to": "settlement",
+      "bars": [
+        -20.8844,
+        -19.4431,
+        -19.2253
+      ],
+      "windows": [
+        -20.9021,
+        -20.8667,
+        -19.6885,
+        -19.2108,
+        -18.9071,
+        -19.5686
+      ],
+      "peakDb": -6.82,
+      "maxStepDb": 1.1782
+    },
+    {
+      "from": "boss",
+      "to": "menu",
+      "bars": [
+        -20.4833,
+        -19.2032,
+        -19.4639
+      ],
+      "windows": [
+        -20.5366,
+        -20.4305,
+        -19.4553,
+        -18.9648,
+        -19.3298,
+        -19.6023
+      ],
+      "peakDb": -7.7102,
+      "maxStepDb": 0.9752
+    },
+    {
+      "from": "boss",
+      "to": "map",
+      "bars": [
+        -20.4833,
+        -19.5413,
+        -19.8754
+      ],
+      "windows": [
+        -20.5366,
+        -20.4305,
+        -19.703,
+        -19.3854,
+        -19.7261,
+        -20.0299
+      ],
+      "peakDb": -7.7102,
+      "maxStepDb": 0.7275
+    },
+    {
+      "from": "boss",
+      "to": "shop",
+      "bars": [
+        -20.4833,
+        -19.195,
+        -19.0971
+      ],
+      "windows": [
+        -20.5366,
+        -20.4305,
+        -19.4624,
+        -18.9432,
+        -18.6784,
+        -19.5605
+      ],
+      "peakDb": -6.8253,
+      "maxStepDb": 0.9681
+    },
+    {
+      "from": "boss",
+      "to": "event",
+      "bars": [
+        -20.4833,
+        -19.753,
+        -20.0115
+      ],
+      "windows": [
+        -20.5366,
+        -20.4305,
+        -19.7872,
+        -19.719,
+        -19.8494,
+        -20.1799
+      ],
+      "peakDb": -7.7102,
+      "maxStepDb": 0.6433
+    },
+    {
+      "from": "boss",
+      "to": "battle",
+      "bars": [
+        -20.4833,
+        -20.0054,
+        -20.3475
+      ],
+      "windows": [
+        -20.5366,
+        -20.4305,
+        -20.0593,
+        -19.9522,
+        -20.2203,
+        -20.4786
+      ],
+      "peakDb": -7.4385,
+      "maxStepDb": 0.3712
+    },
+    {
+      "from": "boss",
+      "to": "elite",
+      "bars": [
+        -20.4833,
+        -20.2094,
+        -20.3788
+      ],
+      "windows": [
+        -20.5366,
+        -20.4305,
+        -20.1651,
+        -20.2542,
+        -20.2587,
+        -20.5023
+      ],
+      "peakDb": -5.2834,
+      "maxStepDb": 0.2654
+    },
+    {
+      "from": "boss",
+      "to": "lowHP",
+      "bars": [
+        -20.4833,
+        -19.6974,
+        -19.79
+      ],
+      "windows": [
+        -20.5366,
+        -20.4305,
+        -19.9451,
+        -19.4631,
+        -19.887,
+        -19.6951
+      ],
+      "peakDb": -6.714,
+      "maxStepDb": 0.4854
+    },
+    {
+      "from": "boss",
+      "to": "victory",
+      "bars": [
+        -20.4833,
+        -19.488,
+        -19.5387
+      ],
+      "windows": [
+        -20.5366,
+        -20.4305,
+        -19.6278,
+        -19.3526,
+        -19.2564,
+        -19.8407
+      ],
+      "peakDb": -7.7102,
+      "maxStepDb": 0.8027
+    },
+    {
+      "from": "boss",
+      "to": "settlement",
+      "bars": [
+        -20.4833,
+        -19.4364,
+        -19.2253
+      ],
+      "windows": [
+        -20.5366,
+        -20.4305,
+        -19.6743,
+        -19.2108,
+        -18.9071,
+        -19.5686
+      ],
+      "peakDb": -6.8199,
+      "maxStepDb": 0.7562
+    },
+    {
+      "from": "lowHP",
+      "to": "menu",
+      "bars": [
+        -20.0732,
+        -18.8703,
+        -19.4639
+      ],
+      "windows": [
+        -20.159,
+        -19.9891,
+        -18.7778,
+        -18.9648,
+        -19.3298,
+        -19.6023
+      ],
+      "peakDb": -7.7256,
+      "maxStepDb": 1.2113
+    },
+    {
+      "from": "lowHP",
+      "to": "map",
+      "bars": [
+        -20.0732,
+        -19.2095,
+        -19.8754
+      ],
+      "windows": [
+        -20.159,
+        -19.9891,
+        -19.0404,
+        -19.3854,
+        -19.7261,
+        -20.0299
+      ],
+      "peakDb": -7.7257,
+      "maxStepDb": 0.9487
+    },
+    {
+      "from": "lowHP",
+      "to": "shop",
+      "bars": [
+        -20.0732,
+        -18.8958,
+        -19.0971
+      ],
+      "windows": [
+        -20.159,
+        -19.9891,
+        -18.8489,
+        -18.9432,
+        -18.6784,
+        -19.5605
+      ],
+      "peakDb": -6.8253,
+      "maxStepDb": 1.1402
+    },
+    {
+      "from": "lowHP",
+      "to": "event",
+      "bars": [
+        -20.0732,
+        -19.424,
+        -20.0115
+      ],
+      "windows": [
+        -20.159,
+        -19.9891,
+        -19.1478,
+        -19.719,
+        -19.8494,
+        -20.1799
+      ],
+      "peakDb": -7.7256,
+      "maxStepDb": 0.8413
+    },
+    {
+      "from": "lowHP",
+      "to": "battle",
+      "bars": [
+        -20.0732,
+        -19.6551,
+        -20.3475
+      ],
+      "windows": [
+        -20.159,
+        -19.989,
+        -19.377,
+        -19.9522,
+        -20.2203,
+        -20.4786
+      ],
+      "peakDb": -7.4385,
+      "maxStepDb": 0.612
+    },
+    {
+      "from": "lowHP",
+      "to": "elite",
+      "bars": [
+        -20.0732,
+        -19.8637,
+        -20.3788
+      ],
+      "windows": [
+        -20.159,
+        -19.9891,
+        -19.5054,
+        -20.2542,
+        -20.2587,
+        -20.5023
+      ],
+      "peakDb": -5.2834,
+      "maxStepDb": 0.7488
+    },
+    {
+      "from": "lowHP",
+      "to": "boss",
+      "bars": [
+        -20.0732,
+        -19.787,
+        -20.1086
+      ],
+      "windows": [
+        -20.159,
+        -19.9891,
+        -19.4007,
+        -20.2111,
+        -20.0461,
+        -20.172
+      ],
+      "peakDb": -5.6139,
+      "maxStepDb": 0.8104
+    },
+    {
+      "from": "lowHP",
+      "to": "victory",
+      "bars": [
+        -20.0732,
+        -19.1813,
+        -19.5387
+      ],
+      "windows": [
+        -20.159,
+        -19.989,
+        -19.0166,
+        -19.3526,
+        -19.2564,
+        -19.8407
+      ],
+      "peakDb": -7.7256,
+      "maxStepDb": 0.9724
+    },
+    {
+      "from": "lowHP",
+      "to": "settlement",
+      "bars": [
+        -20.0732,
+        -19.148,
+        -19.2253
+      ],
+      "windows": [
+        -20.159,
+        -19.989,
+        -19.086,
+        -19.2108,
+        -18.9071,
+        -19.5686
+      ],
+      "peakDb": -6.8199,
+      "maxStepDb": 0.903
+    },
+    {
+      "from": "victory",
+      "to": "menu",
+      "bars": [
+        -19.7372,
+        -18.879,
+        -19.4639
+      ],
+      "windows": [
+        -19.5071,
+        -19.9803,
+        -18.7948,
+        -18.9648,
+        -19.3298,
+        -19.6023
+      ],
+      "peakDb": -6.723,
+      "maxStepDb": 1.1855
+    },
+    {
+      "from": "victory",
+      "to": "map",
+      "bars": [
+        -19.7372,
+        -19.1535,
+        -19.8754
+      ],
+      "windows": [
+        -19.5071,
+        -19.9803,
+        -18.9334,
+        -19.3854,
+        -19.7261,
+        -20.0299
+      ],
+      "peakDb": -6.723,
+      "maxStepDb": 1.0469
+    },
+    {
+      "from": "victory",
+      "to": "shop",
+      "bars": [
+        -19.7372,
+        -18.7407,
+        -19.0971
+      ],
+      "windows": [
+        -19.5071,
+        -19.9803,
+        -18.5472,
+        -18.9432,
+        -18.6784,
+        -19.5605
+      ],
+      "peakDb": -6.723,
+      "maxStepDb": 1.4331
+    },
+    {
+      "from": "victory",
+      "to": "event",
+      "bars": [
+        -19.7372,
+        -19.3777,
+        -20.0115
+      ],
+      "windows": [
+        -19.5071,
+        -19.9803,
+        -19.0613,
+        -19.719,
+        -19.8494,
+        -20.1799
+      ],
+      "peakDb": -6.723,
+      "maxStepDb": 0.919
+    },
+    {
+      "from": "victory",
+      "to": "battle",
+      "bars": [
+        -19.7372,
+        -19.6791,
+        -20.3475
+      ],
+      "windows": [
+        -19.5071,
+        -19.9803,
+        -19.4222,
+        -19.9522,
+        -20.2203,
+        -20.4786
+      ],
+      "peakDb": -6.723,
+      "maxStepDb": 0.5581
+    },
+    {
+      "from": "victory",
+      "to": "elite",
+      "bars": [
+        -19.7372,
+        -19.9262,
+        -20.3788
+      ],
+      "windows": [
+        -19.5071,
+        -19.9803,
+        -19.6212,
+        -20.2542,
+        -20.2587,
+        -20.5023
+      ],
+      "peakDb": -5.2834,
+      "maxStepDb": 0.633
+    },
+    {
+      "from": "victory",
+      "to": "boss",
+      "bars": [
+        -19.7372,
+        -19.8417,
+        -20.1086
+      ],
+      "windows": [
+        -19.5071,
+        -19.9803,
+        -19.5013,
+        -20.2111,
+        -20.0461,
+        -20.172
+      ],
+      "peakDb": -5.6139,
+      "maxStepDb": 0.7098
+    },
+    {
+      "from": "victory",
+      "to": "lowHP",
+      "bars": [
+        -19.7372,
+        -19.4265,
+        -19.79
+      ],
+      "windows": [
+        -19.5071,
+        -19.9803,
+        -19.3901,
+        -19.4631,
+        -19.887,
+        -19.6951
+      ],
+      "peakDb": -6.7141,
+      "maxStepDb": 0.5902
+    },
+    {
+      "from": "victory",
+      "to": "settlement",
+      "bars": [
+        -19.7372,
+        -18.8286,
+        -19.2253
+      ],
+      "windows": [
+        -19.5071,
+        -19.9803,
+        -18.4774,
+        -19.2108,
+        -18.9071,
+        -19.5686
+      ],
+      "peakDb": -6.723,
+      "maxStepDb": 1.5029
+    },
+    {
+      "from": "settlement",
+      "to": "menu",
+      "bars": [
+        -19.3691,
+        -18.8771,
+        -19.4639
+      ],
+      "windows": [
+        -19.1102,
+        -19.6443,
+        -18.7912,
+        -18.9648,
+        -19.3298,
+        -19.6023
+      ],
+      "peakDb": -5.3154,
+      "maxStepDb": 0.8531
+    },
+    {
+      "from": "settlement",
+      "to": "map",
+      "bars": [
+        -19.3691,
+        -19.1578,
+        -19.8754
+      ],
+      "windows": [
+        -19.1102,
+        -19.6443,
+        -18.9415,
+        -19.3854,
+        -19.7261,
+        -20.0299
+      ],
+      "peakDb": -5.3155,
+      "maxStepDb": 0.7028
+    },
+    {
+      "from": "settlement",
+      "to": "shop",
+      "bars": [
+        -19.3691,
+        -18.7276,
+        -19.0971
+      ],
+      "windows": [
+        -19.1102,
+        -19.6443,
+        -18.5223,
+        -18.9432,
+        -18.6784,
+        -19.5605
+      ],
+      "peakDb": -5.3154,
+      "maxStepDb": 1.122
+    },
+    {
+      "from": "settlement",
+      "to": "event",
+      "bars": [
+        -19.3691,
+        -19.3639,
+        -20.0115
+      ],
+      "windows": [
+        -19.1102,
+        -19.6443,
+        -19.0357,
+        -19.719,
+        -19.8494,
+        -20.1799
+      ],
+      "peakDb": -5.3155,
+      "maxStepDb": 0.6833
+    },
+    {
+      "from": "settlement",
+      "to": "battle",
+      "bars": [
+        -19.3691,
+        -19.6828,
+        -20.3475
+      ],
+      "windows": [
+        -19.1102,
+        -19.6443,
+        -19.4292,
+        -19.9522,
+        -20.2203,
+        -20.4786
+      ],
+      "peakDb": -5.3154,
+      "maxStepDb": 0.5341
+    },
+    {
+      "from": "settlement",
+      "to": "elite",
+      "bars": [
+        -19.3691,
+        -19.9163,
+        -20.3788
+      ],
+      "windows": [
+        -19.1102,
+        -19.6443,
+        -19.6028,
+        -20.2542,
+        -20.2587,
+        -20.5023
+      ],
+      "peakDb": -5.2834,
+      "maxStepDb": 0.6514
+    },
+    {
+      "from": "settlement",
+      "to": "boss",
+      "bars": [
+        -19.3691,
+        -19.8286,
+        -20.1086
+      ],
+      "windows": [
+        -19.1102,
+        -19.6443,
+        -19.477,
+        -20.2111,
+        -20.0461,
+        -20.172
+      ],
+      "peakDb": -5.3155,
+      "maxStepDb": 0.7341
+    },
+    {
+      "from": "settlement",
+      "to": "lowHP",
+      "bars": [
+        -19.3691,
+        -19.4252,
+        -19.79
+      ],
+      "windows": [
+        -19.1102,
+        -19.6443,
+        -19.3876,
+        -19.4631,
+        -19.887,
+        -19.6951
+      ],
+      "peakDb": -5.3154,
+      "maxStepDb": 0.5341
+    },
+    {
+      "from": "settlement",
+      "to": "victory",
+      "bars": [
+        -19.3691,
+        -19.0546,
+        -19.5387
+      ],
+      "windows": [
+        -19.1102,
+        -19.6443,
+        -18.7756,
+        -19.3526,
+        -19.2564,
+        -19.8407
+      ],
+      "peakDb": -5.3155,
+      "maxStepDb": 0.8687
+    }
+  ],
+  "stress": [
+    {
+      "name": "simultaneous",
+      "peak": 0.881,
+      "peakDb": -1.1009,
+      "rms": 0.152,
+      "rmsDb": -16.3644,
+      "clipped": 0,
+      "onsetMs": 6.0833,
+      "durationMs": 5948.9167,
+      "dominantHz": 175.7813,
+      "centroidHz": 393.7843,
+      "below80Pct": 0.0371,
+      "below150Pct": 20.7747,
+      "above2kPct": 1.4926
+    },
+    {
+      "name": "rapid",
+      "peak": 0.8413,
+      "peakDb": -1.5011,
+      "rms": 0.2179,
+      "rmsDb": -13.2341,
+      "clipped": 0,
+      "onsetMs": 6.0833,
+      "durationMs": 5948.9167,
+      "dominantHz": 175.7813,
+      "centroidHz": 611.3654,
+      "below80Pct": 0.0174,
+      "below150Pct": 9.874,
+      "above2kPct": 4.0246
+    },
+    {
+      "name": "interrupt",
+      "peak": 0.5636,
+      "peakDb": -4.9799,
+      "rms": 0.1378,
+      "rmsDb": -17.2168,
+      "clipped": 0,
+      "onsetMs": 6.0833,
+      "durationMs": 5948.9167,
+      "dominantHz": 175.7813,
+      "centroidHz": 292.5295,
+      "below80Pct": 0.0215,
+      "below150Pct": 26.7566,
+      "above2kPct": 0.1291
+    }
+  ],
+  "silentPeaks": [
+    0,
+    0,
+    0
+  ],
+  "stateSpreadDb": 1.5641,
+  "maxTransitionStepDb": 1.6111
+}

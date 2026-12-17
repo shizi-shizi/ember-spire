@@ -43,6 +43,16 @@
    {name:'用旧灰换秤',desc:'失去5生命，获得遗物「拾灰秤」',effects:[{kind:'loseHp',n:5},{kind:'relic',id:'salvagescale'}]},
    {name:'买下封火木匣',desc:'支付34金铢，获得遗物「封火匣」',cost:34,effects:[{kind:'relic',id:'embercasket'}]},
    {name:'把火送回炉中',desc:'回复8生命，获得「回焰拾薪」',effects:[{kind:'heal',n:8},{kind:'addCard',id:'returnflame'}]}
+  ]},
+  {id:'pulsechoir',v13Event:true,name:'脉环谣',text:'炉灰里传出两种节拍：一声像牌被燃掉，一声像余烬回到掌心。有人在暗处问：「你要把哪一拍留给下一回合？」',choices:[
+   {name:'把脉声写进牌组',desc:'失去4生命，获得「脉火编绳」',effects:[{kind:'loseHp',n:4},{kind:'addCard',id:'pulsebraid'}]},
+   {name:'以余烬换脉鸣铃',desc:'支付30金铢，获得遗物「脉鸣铃」',cost:30,effects:[{kind:'relic',id:'pulsebell'}]},
+   {name:'把回声留在炉边',desc:'回复8生命，并为下一战储存1余烬',effects:[{kind:'heal',n:8},{kind:'ember',n:1}]}
+  ]},
+  {id:'loopledger',v13Event:true,name:'回环账页',text:'账页上的墨迹不是直线，而是一圈圈回到同一个缺口。你看见自己先舍弃、再取回、再把火送出去。',choices:[
+   {name:'沿账页刻一记回声',desc:'失去5生命，获得「环焰回声」',effects:[{kind:'loseHp',n:5},{kind:'addCard',id:'loopflare'}]},
+   {name:'把炭芯嵌进刻盘',desc:'支付32金铢，获得遗物「回环炭芯」',cost:32,effects:[{kind:'relic',id:'loopcinder'}]},
+   {name:'合上账页养火',desc:'回复10生命，升级1张牌',effects:[{kind:'heal',n:10},{kind:'upgrade',n:1}]}
   ]}
  );
 

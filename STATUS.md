@@ -1,29 +1,39 @@
-# 《烬塔 EMBER SPIRE》v12 整合验收
+# 《烬塔 EMBER SPIRE》v13 整合验收
 
-状态：FINAL: ready · 12.0.0 · 基线 c5b0ffe
+状态：FINAL: ready · 13.0.0 · 基线 d7e715b / v12.0.0
 
-[网页版](https://shizi-shizi.github.io/ember-spire/) · [单文件](versions/v12.html) · [更新说明](CHANGELOG.md) · [接口约定](INTERFACES.md)
+[网页版](https://shizi-shizi.github.io/ember-spire/) · [单文件](versions/v13.html) · [更新说明](CHANGELOG.md) · [接口约定](INTERFACES.md)
 
-四条 lane 已按文件逐项同步、检查合并钩子并留存来源报告；没有修改 lane 原件。整合 checkpoint：[/home/hatch/workspace/goals/goal/hidden_files/work/STATUS-V12-INTEGRATE.md](/home/hatch/workspace/goals/goal/hidden_files/work/STATUS-V12-INTEGRATE.md)。
+## 发布内容
 
-## 内容与构建
+- 内容总量为141张牌、59件遗物、37个事件、35种敌人与3位角色。存档 schema 保持3。资产 manifest 为254项，artRevision 为 `13.0.0-art-r2`。12件新增美术资产均保留源文件字节与哈希。
+- 余烬脉冲与回环路线新增4张牌、3件遗物、2个事件、2种敌人，并把脉环闭环和回炼进度接入图鉴、成就及周挑战记录。
+- 单文件 `versions/v13.html` 与 `dist/ember-spire-single.html` 逐字节一致，为4,912,759 bytes，SHA-256 `f8d26906b369db217c858b3111a14826cab966eae9b0d35d6b9f6d2dc183f213`。构建含233个唯一资源与21个兼容别名，图片资源无损。报告见 [构建](reports/v13-integration-build.json)。
 
-- v12 有137张牌、56件遗物、35个事件、33种敌人与3位角色；存档 schema 为3。engine 78/78、cards 15/15、depth 32/32 通过。
-- `versions/v12.html` 与 `dist/ember-spire-single.html` 逐字节相同：4,802,995 bytes，SHA-256 `6c7be52c066274dddfb62408426c8f5d3a0117a04c55e8a9ae4c8bb1903fb9ed`。构建含221个唯一资源、21个兼容别名，资产字节无损。报告：[build](reports/v12-integration-build.json)、[版本检查点](reports/v12-integration-version-build.json)。
-- 固定种子贪心策略模拟1,200局，409胜，通关率34.08%，超时0；角色胜率差7.25个百分点，符合策略目标范围。结果代表报告中的策略，不等同于玩家总体胜率。详见[平衡报告](reports/v12-integration-balance.json)。
-- 静态检查通过：144个 JS/CJS/MJS 语法文件、20个 Python AST 文件、`node --test tests/*.test.cjs` 2/2；manifest 242项、缺失0，哈希和嵌套本地引用通过。详见[静态报告](reports/v12-integration-static.json)。
+## 验证
 
-## 离线与旧档
+- 162个 JS/CJS/MJS 文件语法通过，24个 Python AST 检查通过。引擎82/82、卡牌17/17、深度34/34通过。`node --test tests/*.test.cjs` 为2/2通过，254项资产哈希与本地引用通过。报告见 [引擎](reports/v13-depth-engine.json)、[静态检查](reports/v13-art-static.json)。
+- 固定种子贪心模拟1,200局，374胜，通关率31.17%，超时0。三角色通关率为29.50%、32.75%、31.25%，最大差3.25个百分点。结果只代表该策略。详见[平衡报告](reports/v13-depth-balance.json)。
+- v1、v2、v2.1、v3–v12共13个来源，在文件夹版与单文件版完成62个地图、战斗和周挑战迁移与继续用例。页面错误、失败请求、外网请求均为0。详见[迁移及离线报告](reports/v13-depth-offline.json)、[FX离线报告](reports/v13-fx-offline.json)与[音频离线报告](reports/v13-audio-offline.json)。
+- v12/v13配对检查59组，另有6个新增展示页。人工逐张查看667×375、844×390、1440×900与390×844截图。竖屏显示横屏引导，游戏容器 inert，按空格不推进；旋转后恢复同一战斗。最终自动检查307个控件，越界、命中遮挡和容器横向溢出均为0。v12基线烬市在667×375有1个按钮越界，v13相同场景已修复。报告见[视觉审查](reports/v13-art-audit.json)，对照截图位于忽略目录 `shots/v13-art/`。
 
-- 文件夹版与单文件版无外网验证通过：零外部请求、零页面错误、零失败请求。FX 在两尺寸、reduced-motion 开关下共8组；音频两版本设置持久化和 v1/v2 示例迁移通过。见[FX离线报告](reports/v12-integration-fx-offline.json)与[音频离线报告](reports/v12-integration-audio-offline.json)。
-- v1、v2、v2.1、v3–v11共12种来源，文件夹版与单文件版共56个地图/战斗/周挑战存档迁移并继续用例通过；两个版本均完成76项引擎自检与完整通关。周挑战保留原种子和Boss词缀。详见[迁移报告](reports/v12-integration-legacy.json)。
+## 帧预算
 
-## 截图与音频
+下表为 Headless Chromium requestAnimationFrame p95，单位 ms。FX普通战斗及美术普通战斗和脉冲内容均在低负载窗口串行复测。各组 rAF 与墙钟 p95 均不超过17 ms。
 
-- 对照图覆盖667×375、844×390、1440×900，以及390×844竖屏和转回844×390。已逐张查看 v11/v12 对照与竖屏恢复图：未见牌、敌人、状态、提示或按钮遮挡、裁切、溢出。竖屏引导让游戏 inert，Space 不推进回合；恢复横屏后相同战斗可继续。图像尺寸、哈希和布局范围复核见[视觉审查报告](reports/v12-integration-visual-review.json)，原图在忽略目录 `shots/v12-integrate/`。
-- 音频自动测量为48 kHz双声道，覆盖10个场景、24个音效、4档命中和90组转场；没有人试听。详见[音频测量](reports/v12-audio-levels.json)。
+| 测试 | 尺寸 | Idle | FX | 连击 | 重绘 |
+| --- | --- | ---: | ---: | ---: | ---: |
+| FX | 844×390 | 16.7 | 16.8 | 16.7 | 16.7 |
+| FX | 667×375 | 16.7 | 16.7 | 16.7 | 16.7 |
+| 美术普通战斗 | 844×390 | 16.7 | 16.7 | 16.7 | 16.7 |
+| 美术普通战斗 | 667×375 | 16.8 | 16.8 | 16.7 | 16.7 |
+| 美术脉冲内容 | 844×390 | 16.7 | 16.8 | 16.7 | 16.7 |
+| 美术脉冲内容 | 667×375 | 16.7 | 16.7 | 16.8 | 16.7 |
 
-## FX 帧预算与发布
+FX复测的 host load average 起始为0.09/0.50/0.59，结束为0.46/0.54/0.60，CPU pressure some.avg10 为0.00和0.28。美术普通战斗与脉冲内容由 runner 等待3个连续空闲样本后启动，无其他 Chromium 进程，启动时 busy core 分别为0.24与0.14，pressure avg10 分别为0.00与0.29。复测前后 load 与 pressure 见[FX帧报告](reports/v13-fx-performance.json)、[美术帧报告](reports/v13-art-performance.json)、[脉冲内容帧报告](reports/v13-art-performance-pulse.json)及[空闲窗口记录](reports/v13-art-performance-host.json)。早先竞争时段数据保存在 `reports/v13-art-performance-*.json`，不作为达标结论。
 
-- FX 帧预算已通过可归因空闲窗口的单 Chromium 串行复测：844×390 与 667×375 的 idle/fx/chain/render rAF p95 分别为16.8/16.8/16.8/16.8 ms与16.7/16.7/16.7/16.7 ms，全部≤17 ms；无页面错误、外部请求或失败请求。复测前后 load、CPU pressure 与进程竞争证据见[FX性能报告](reports/v12-integration-fx-performance.json)。844×390 的 wall-clock p95 诊断值为16.9、18.8、21.6、17.1 ms，保留用于解释调度抖动。
-- Release commit `49625c1`（`Release EMBER SPIRE 12.0.0`）已推送到 `origin/main`。GitHub Pages `https://shizi-shizi.github.io/ember-spire/` 于 2026-12-17T17:59:05Z 返回 HTTP 200。
+## 音频与发布
+
+音频为本地 Web Audio 合成，无音频网络请求。自动测量覆盖48 kHz双声道、10个场景、90组转场和新增 cues，未进行主观试听。详见[音频报告](reports/v13-audio-levels.json)。
+
+Release commit 与 Pages 响应将在提交推送后记录。

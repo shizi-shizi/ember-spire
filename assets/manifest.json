@@ -2908,9 +2908,205 @@
         832
       ],
       "technique": "Pillow relighting, procedural straw, braided sash and talismans composited into embedded 176x352 WebP"
+    },
+    {
+      "id": "cards.v13.emberpulse",
+      "path": "assets/cards/v13/emberpulse.svg",
+      "purpose": "烬脉回声 · 铜轮震火",
+      "version": "13.0.0-art",
+      "author": "Ember Spire project",
+      "license": "original-project-art",
+      "sha256": "229cc7c0fbc4624d59e4e00b373333fc741e3d25a61bde6d154b47046d54984d",
+      "bytes": 1870,
+      "dimensions": [
+        320,
+        168
+      ],
+      "source": "tools/v13-art-assets.py",
+      "technique": "Original procedural SVG, ink contours and firelight"
+    },
+    {
+      "id": "cards.v13.cinderloom",
+      "path": "assets/cards/v13/cinderloom.svg",
+      "purpose": "灰烬织盾 · 铜丝甲",
+      "version": "13.0.0-art",
+      "author": "Ember Spire project",
+      "license": "original-project-art",
+      "sha256": "8dc0d6364548f835e272e9a14ab55cd29ede49b90450c80d7ea5ec8de50d6f24",
+      "bytes": 2192,
+      "dimensions": [
+        320,
+        168
+      ],
+      "source": "tools/v13-art-assets.py",
+      "technique": "Original procedural SVG, ink contours and firelight"
+    },
+    {
+      "id": "cards.v13.ashweave",
+      "path": "assets/cards/v13/ashweave.svg",
+      "purpose": "余温织谱 · 锦卷",
+      "version": "13.0.0-art",
+      "author": "Ember Spire project",
+      "license": "original-project-art",
+      "sha256": "d77171fb170ebce4c57a63b35d06a78142bc8f8db3fcb15259dbf3b4273ce271",
+      "bytes": 2148,
+      "dimensions": [
+        320,
+        168
+      ],
+      "source": "tools/v13-art-assets.py",
+      "technique": "Original procedural SVG, ink contours and firelight"
+    },
+    {
+      "id": "cards.v13.returnflame",
+      "path": "assets/cards/v13/returnflame.svg",
+      "purpose": "回焰拾薪 · 飞火衔枝",
+      "version": "13.0.0-art",
+      "author": "Ember Spire project",
+      "license": "original-project-art",
+      "sha256": "eedea4928268815bef4f86be55b9c5071bedc5fc48ca914d852c8e7548c91d59",
+      "bytes": 2050,
+      "dimensions": [
+        320,
+        168
+      ],
+      "source": "tools/v13-art-assets.py",
+      "technique": "Original procedural SVG, ink contours and firelight"
+    },
+    {
+      "id": "cards.v13.cinderkey",
+      "path": "assets/cards/v13/cinderkey.svg",
+      "purpose": "窑门钥牌 · 双齿铜钥",
+      "version": "13.0.0-art",
+      "author": "Ember Spire project",
+      "license": "original-project-art",
+      "sha256": "f64d9c171bd295dd09a0f883bdec82db3d9062254f9e30cc73bb302fec11076d",
+      "bytes": 2147,
+      "dimensions": [
+        320,
+        168
+      ],
+      "source": "tools/v13-art-assets.py",
+      "technique": "Original procedural SVG, ink contours and firelight"
+    },
+    {
+      "id": "cards.v13.emberrake",
+      "path": "assets/cards/v13/emberrake.svg",
+      "purpose": "烬痕反刃 · 逆鳞刀",
+      "version": "13.0.0-art",
+      "author": "Ember Spire project",
+      "license": "original-project-art",
+      "sha256": "f157300bf91c318880cfd0f3a9d66afffbee060041146241198deb0a35bcdd39",
+      "bytes": 1960,
+      "dimensions": [
+        320,
+        168
+      ],
+      "source": "tools/v13-art-assets.py",
+      "technique": "Original procedural SVG, ink contours and firelight"
+    },
+    {
+      "id": "icons.v13.salvagescale",
+      "path": "assets/icons/v13/salvagescale.svg",
+      "purpose": "拾灰秤",
+      "version": "13.0.0-art",
+      "author": "Ember Spire project",
+      "license": "original-project-art",
+      "sha256": "fb5046cd7ce684dda2397cebd87a852107e9e5bb8e510c9615581d0e2e771ce7",
+      "bytes": 460,
+      "dimensions": [
+        64,
+        64
+      ],
+      "source": "tools/v13-art-assets.py",
+      "technique": "Original procedural SVG, ink contours and firelight"
+    },
+    {
+      "id": "icons.v13.embercasket",
+      "path": "assets/icons/v13/embercasket.svg",
+      "purpose": "封火匣",
+      "version": "13.0.0-art",
+      "author": "Ember Spire project",
+      "license": "original-project-art",
+      "sha256": "5780fc9c75da91c509978ba64a0cecd4d07de46204ea139eade3034e1b973a34",
+      "bytes": 405,
+      "dimensions": [
+        64,
+        64
+      ],
+      "source": "tools/v13-art-assets.py",
+      "technique": "Original procedural SVG, ink contours and firelight"
+    },
+    {
+      "id": "scenes.v13.pulseforge",
+      "path": "assets/scenes/v13/pulseforge.svg",
+      "purpose": "两拍之间 · 砧上双响",
+      "version": "13.0.0-art",
+      "author": "Ember Spire project",
+      "license": "original-project-art",
+      "sha256": "5efc02716d4de2bdea96b4e0bc95cabb73b42795c2f702647016e5d36f5c4781",
+      "bytes": 5216,
+      "dimensions": [
+        480,
+        480
+      ],
+      "source": "tools/v13-art-assets.py",
+      "technique": "Original procedural SVG, ink contours and firelight"
+    },
+    {
+      "id": "scenes.v13.sealedember",
+      "path": "assets/scenes/v13/sealedember.svg",
+      "purpose": "寄到明夜的火 · 灰秤与木匣",
+      "version": "13.0.0-art",
+      "author": "Ember Spire project",
+      "license": "original-project-art",
+      "sha256": "dfb69883e72486c38b4c8fb17674cf8196c76758c2f037db43561f902c406c90",
+      "bytes": 3967,
+      "dimensions": [
+        480,
+        480
+      ],
+      "source": "tools/v13-art-assets.py",
+      "technique": "Original procedural SVG, ink contours and firelight"
+    },
+    {
+      "id": "actors.v13.kilnlistener",
+      "path": "assets/actors/v13/kilnlistener.svg",
+      "purpose": "听炉童 · 铜耳与风巾",
+      "version": "13.0.0-art",
+      "author": "Ember Spire project",
+      "license": "original-project-art",
+      "sha256": "6b234d1f064eba838016545b8c96d23d3607f21839132d87561d5dd453a08f09",
+      "bytes": 21848,
+      "dimensions": [
+        416,
+        748
+      ],
+      "source": "tools/v13-art-assets.py",
+      "technique": "Local project portrait, original painted costume, bronze and lighting, embedded transparent WebP",
+      "derivedFrom": "assets/portraits-ai/candle.webp",
+      "sourceSHA256": "2a340a62faf9cba2577abacfd97101ac023249de037ef673c6d63e691b5fc0ae"
+    },
+    {
+      "id": "actors.v13.ashlock",
+      "path": "assets/actors/v13/ashlock.svg",
+      "purpose": "锁灰司库 · 玄铁面与缄门锁",
+      "version": "13.0.0-art",
+      "author": "Ember Spire project",
+      "license": "original-project-art",
+      "sha256": "f691e7511b23a17e7fdf5d85402916010ce19f24c61b0793848f19f949c490bb",
+      "bytes": 29417,
+      "dimensions": [
+        416,
+        832
+      ],
+      "source": "tools/v13-art-assets.py",
+      "technique": "Local project portrait, original painted costume, bronze and lighting, embedded transparent WebP",
+      "derivedFrom": "assets/portraits-ai/archivist.webp",
+      "sourceSHA256": "c303ea7b80419902b273004d36c9795c5060cfc5b6d1050408cf287d7a02f50a"
     }
   ],
-  "assetCount": 242,
+  "assetCount": 254,
   "generatedArt": [
     {
       "id": "portraits-ai.warden",
@@ -3435,7 +3631,7 @@
       "source": "assets/scenes/act2-art5.webp"
     }
   ],
-  "artRevision": "12.0.0-art-r3",
+  "artRevision": "13.0.0-art-r2",
   "embeddedArt": [
     {
       "id": "v10.fibre",

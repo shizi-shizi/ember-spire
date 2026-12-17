@@ -1,6 +1,6 @@
 (function () {
   'use strict';
-  const E = window.ES = { VERSION: '12.0.0', SAVE_VERSION: 3, ACT_ROWS: 12 };
+  const E = window.ES = { VERSION: '13.0.0', SAVE_VERSION: 3, ACT_ROWS: 12 };
   E.ASCENSION_MODIFIERS = [
     '普通难度。精英与塔主各有一个词缀，路线提前揭示。击败塔主后须立约。',
     '敌人生命提高10%。',

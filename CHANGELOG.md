@@ -1,5 +1,13 @@
 # Changelog
 
+## 13.0.0 · v13 — 2026-12-17
+
+- Added four pulse-loop cards, three relics, two events, and two enemies. The release contains 141 cards, 59 relics, 37 events, 35 enemies, and three characters while retaining save schema 3.
+- Added same-turn pulse-loop progression, codex milestones, and weekly fuelled-turn and pulse-loop records. v1–v12 saves migrate to schema 3 and remain playable.
+- Expanded the card, character, event, enemy, map, shop, codex, and settlement art. Added map, reward, upgrade, combo, and settlement FX while retaining reduced-motion behavior. Music, ambience, and new cues are synthesized locally.
+- Verified 82 engine, 17 card, and 34 depth checks, 254 manifest entries, 62 legacy migration continuations, and 1,200 fixed-seed games (374 wins, 31.17%, zero timeouts). The 4,912,759-byte single file has 233 unique resources and 21 aliases and matches `dist/ember-spire-single.html` byte for byte.
+- Headless Chromium verified offline play, portrait pause and landscape recovery, and 59 before/after scene pairs across 667×375, 844×390, and 1440×900. FX and art requestAnimationFrame p95 stayed at 16.7–16.8 ms in quiet serial runs. Audio was measured automatically. Nobody listened to it. Evidence is indexed in [STATUS.md](STATUS.md).
+
 ## 12.0.0 · v12 — 2026-12-17
 
 - Added six ember-pulse cards, the Salvage Scale and Ember Casket relics, two events, and two enemies. The release contains 137 cards, 56 relics, 35 events, 33 enemies, and three characters while retaining save schema 3.

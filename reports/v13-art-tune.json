@@ -1,0 +1,66 @@
+{
+  "created": "2026-12-17T18:54:19.195Z",
+  "browser": "160.0.8195.19",
+  "shots": [
+    {
+      "edition": "tune",
+      "name": "menu",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "file": "shots/v13-art/tune/menu-844.png",
+      "bytes": 480475,
+      "sha256": "dd5e28ffb7281231ab149a9eb2c265c14f6b090931142e0005f09f70a815765c"
+    },
+    {
+      "edition": "tune",
+      "name": "combat",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "file": "shots/v13-art/tune/combat-844.png",
+      "bytes": 408973,
+      "sha256": "82d67a86cd35a5c41f663d4b2cef131f3895b17ab735b9ab1f491be42152d183"
+    },
+    {
+      "edition": "tune",
+      "name": "hand2",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "file": "shots/v13-art/tune/hand2-844.png",
+      "bytes": 411097,
+      "sha256": "d82b3ac71ef22c585e616138f2c7ff26aff43e3d40f69efaa0a8ce5087417e3d"
+    },
+    {
+      "edition": "tune",
+      "name": "hand",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "file": "shots/v13-art/tune/hand-844.png",
+      "bytes": 422947,
+      "sha256": "d6938521c07d23e225a2a8897afe32d51d31bbceb6ca2bb953829d9ad4bf9aac"
+    },
+    {
+      "edition": "tune",
+      "name": "reward",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "file": "shots/v13-art/tune/reward-844.png",
+      "bytes": 486003,
+      "sha256": "abddef840d3e61a6a6e93dbd9ba36bbef395906ba8122de06c21573f0c1f1974"
+    }
+  ],
+  "errors": [],
+  "external": [],
+  "failed": [],
+  "input": "index.html",
+  "sha256": "1307b069cd2069a5f7edb194819a63e749b788fcb8e7109f680cb42596664541"
+}

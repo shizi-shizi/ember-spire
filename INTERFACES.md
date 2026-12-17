@@ -1,4 +1,17 @@
-# 《烬塔》v12 整合接口契约
+# 《烬塔》v13 整合接口契约
+
+
+## v13 整合补充（2026-12-17）
+
+- 产品使用 `E.VERSION=13.0.0` 与 `SAVE_VERSION=3`，存储 key 继续使用 `emberspire.*`。内容为141卡、59遗物、37事件、35敌人和3角色。旧档 v1–v12 迁移后保持地图、战斗或周挑战阶段并可继续操作，schema 不变。
+- 新卡 `pulsebraid`、`loopflare`、`cinderorbit`、`ashloop` 与既有余烬脉冲组合。只有同回合先燃牌、实际转化触发脉冲、再燃牌时才记一次 `pulseLoops`。支付烈燃或回燃不算实际转化。每回合最多触发一次闭环。
+- 新遗物为 `pulsebell`、`loopcinder`、`ashdial`，事件为 `pulsechoir`、`loopledger`，敌人为 `pulsewisp`、`loopwarden`。规则仍使用既有卡牌效果、遗物 hook、事件 choice、敌人 pattern 与 `onDepthPulse` 钩子。
+- `E.codexProgress(meta.codex)` 与 `E.depthProgress(meta)` 是图鉴、里程碑和周进度的数据源。`meta.codex` 可选包含 `pulseTriggers`、`pulseLoops`、`milestones`。`weeklyRecords[]` 可选包含 `pulseLoops`。缺字段迁移为0或空数组，周记录继续以 `weekKey` 幂等累计。
+- FX 不增加类型。规则沿用 `burn`、`ember`、`draw`、`discard` 和 `status` 队列。可见文案包括“余烬脉冲”“脉冲回环”“脉鸣铃”“回环炭芯”“灰脉刻盘”“脉听 +n”“脉冲拆盾 −n”。卡牌、敌人与事件继续使用现有 `data-card-id`、`data-glossary` 与 `.node-options` 钩子。
+- 音频继续通过 `E.audio.sfx`、`E.audio.hooks`、`E.audio.scene` 复用现有 Web Audio 合成接口。新 hook 为 `emberPulse`、`relicLoop`、`relicTrigger`、`weeklyChallenge`、`ambientHearth`、`ambientWind`、`ambientBell`、`eliteAccent`、`bossAccent`。首次可信输入解锁、设置存储与旧 hook 兼容。
+- 美术加入12件本地原创资产并逐项登记 manifest。深度线新增四张牌沿用最接近的 v13 原创牌图，不增加资源请求。`versions/v13.html` 与 `dist/ember-spire-single.html` 必须逐字节相同。
+
+以下保留 v12 及更早版本的接口约定。
 
 ## v12 整合补充（2026-12-17）
 

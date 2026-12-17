@@ -13,12 +13,15 @@
   ['embersieve','余烬回环','♧','每回合首次以余烬转化牌消耗余烬后，返还1余烬。','稀有'],
   ['retortseal','回薪扣','♨','本回合先燃牌、再以余烬转化牌消耗余烬后，之后首次燃牌额外获得1余烬；每回合限一次。','稀有'],
   ['salvagescale','拾灰秤','⚖','本回合成功回收燃牌后，首次转化至少1余烬时，获得2格挡并抽1张牌；每回合限一次。','稀有'],
-  ['embercasket','封火匣','♨','上回合先燃过牌并实际转化过至少1余烬，且回合结束后仍留有至少1余烬带入本回合，便获得4格挡并抽1张牌；本回合开始时新获得的余烬不计。','稀有']
+  ['embercasket','封火匣','♨','上回合先燃过牌并实际转化过至少1余烬，且回合结束后仍留有至少1余烬带入本回合，便获得4格挡并抽1张牌；本回合开始时新获得的余烬不计。','稀有'],
+  ['pulsebell','脉鸣铃','♪','每回合首次触发余烬脉冲后，获得1能量并抽1张牌；若本回合已燃牌，再获得2格挡。','稀有'],
+  ['loopcinder','回环炭芯','♨','触发余烬脉冲后，下一次燃牌额外获得1余烬和3格挡；每回合限一次。','稀有'],
+  ['ashdial','灰脉刻盘','◌','每回合首次回收燃牌后，下一次触发余烬脉冲时额外抽1张牌；每回合限一次。','普通']
  );
  E.relics=Object.fromEntries(data.map(([id,name,icon,desc,rarity,shopDiscount,removeDiscount])=>[id,{id,name,icon,desc,rarity,shopDiscount:shopDiscount||0,removeDiscount:removeDiscount||0}]));
 
  E.relicFamilies={
-  ember:{name:'炉火',members:['emberpin','cinderseal','twinbell','mothwing','emberloom','ashscribe','coalclip','coalreader','phoenixquill','embersieve','retortseal','embercasket']},
+  ember:{name:'炉火',members:['emberpin','cinderseal','twinbell','mothwing','emberloom','ashscribe','coalclip','coalreader','phoenixquill','embersieve','retortseal','embercasket','pulsebell','loopcinder','ashdial']},
   poison:{name:'青蛊',members:['jadejar','venombead','sporecharm','mouldwick','greenledger','venompress']},
   guard:{name:'铸铁',members:['thornring','wardknot','mirrorplate','threadring','cindertray','moonpearl','returnclasp','ironloom','salvagescale']}
  };
@@ -91,8 +94,11 @@
   embersieve:[{event:'play',when:'firstEmberSpend',effects:[{kind:'ember',n:1}]}],
   retortseal:[{event:'burn',when:'afterFuelConversion',effects:[{kind:'ember',n:1}]}],
   salvagescale:[{event:'play',when:'recoveredConversion',effects:[{kind:'block',n:2},{kind:'draw',n:1}]}],
-  embercasket:[{event:'turn',when:'carriedFuelConversion',effects:[{kind:'block',n:4},{kind:'draw',n:1}]}]
+  embercasket:[{event:'turn',when:'carriedFuelConversion',effects:[{kind:'block',n:4},{kind:'draw',n:1}]}],
+  pulsebell:[{event:'play',when:'pulseConversion',effects:[{kind:'pulseBell',n:1}]}],
+  loopcinder:[{event:'burn',when:'afterPulse',effects:[{kind:'ember',n:1},{kind:'block',n:3}]}],
+  ashdial:[{event:'play',when:'recoveredPulse',effects:[{kind:'draw',n:1}]}]
  };
- const mechanics={glassmask:'fullHealthAttack',jadejar:'firstPoison',lastpage:'fatalRescue',nightseed:'restHeal',wardknot:'retainBlock',teacup:'eventHeal',mirrorplate:'firstHitReduction',hollowflute:'emptyHandBlock',obsidian:'firstBurnWeak',silverhook:'shopDiscount',tallyhook:'shopDiscount'};
+ const mechanics={glassmask:'fullHealthAttack',jadejar:'firstPoison',lastpage:'fatalRescue',nightseed:'restHeal',wardknot:'retainBlock',teacup:'eventHeal',mirrorplate:'firstHitReduction',hollowflute:'emptyHandBlock',obsidian:'firstBurnWeak',silverhook:'shopDiscount',tallyhook:'shopDiscount',pulsebell:'pulseReturn',loopcinder:'afterPulseFuel',ashdial:'recoveredPulse'};
  for(const [id,r] of Object.entries(E.relics)){r.hooks=hooks[id]||[];r.mechanic=mechanics[id]||null;}
 })(window.ES);

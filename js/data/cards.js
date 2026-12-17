@@ -173,7 +173,14 @@
  v12('emberrake','烬痕反刃',1,'攻击','ember','普通',[f('damagePerBurn',3,1),f('emberStrike',2,1,{cap:1,factor:4})],{tags:['燃牌','余烬','转化','攻击'],art:'ember-lantern'});
  E.cardKeywords.emberPulse={name:'余烬脉冲',one:'以普通或烈燃打出，本牌实际转化至少1余烬后，获得1能量并按牌面抽牌。',detail:'烬脉回声与灰烬织盾实际转化余烬后，获得1能量并抽1张牌，升级后抽2张。烈燃支付的2余烬不算转化消耗；以回燃打出时，脉冲不触发，回燃自身的回收与抽1张照常。能量返还始终为1，脉冲抽牌也不受烈燃加倍。'};
  E.cardKeywords.v12Loop={name:'回环节拍',one:'燃牌换取转化资源，再在脉冲、回收与留烬之间安排下一步。',detail:'烬脉回声与灰烬织盾以普通或烈燃打出并实际转化余烬后，返还1能量并抽牌。余温织谱连接首燃抽牌与下回合添薪；回焰拾薪把最近燃牌送回弃牌，连燃后再添余烬。拾灰秤奖励先回收再转化；封火匣奖励完成回炼后留住至少1余烬过回合。全部转化仍受牌面上限限制。'};
- const effectTags={ember:'余烬',damageEmber:'余烬',emberturn:'余烬',emberPulse:'回环',burn:'灼烧',burnstrike:'燃牌',afterglow:'燃牌',blockPerBurn:'燃牌',poison:'中毒',poisonDouble:'中毒',venom:'中毒',toxicstrike:'中毒',damagePoison:'中毒',blockPerPoison:'中毒',block:'格挡',retain:'保留格挡',retaliate:'反伤',thorns:'反伤',dex:'敏捷',draw:'抽牌',drawturn:'抽牌',vulnerable:'易伤'};
+ // v13：让“先燃 → 脉冲转化 → 再燃”成为可主动安排的第二拍。
+ const v13=(id,name,cost,type,arch,rarity,effects,meta)=>add(id,name,cost,type,arch,rarity,effects,Object.assign({v13Card:true,rewardWeight:1.02},meta||{}));
+ v13('pulsebraid','脉火编绳',1,'能力','ember','稀有',[f('pulseEcho',1,1),f('afterglow',1,1)],{tags:['余烬','脉冲','回环'],art:'ember-seal'});
+ v13('loopflare','环焰回声',1,'攻击','ember','普通',[f('damage',3,2),f('emberStrike',2,1,{cap:1,factor:3}),f('emberPulse',1,1),f('pulseEcho',1,0),f('burn',1,1)],{tags:['余烬','转化','脉冲','回环'],art:'ember-lantern'});
+ v13('cinderorbit','灰烬回轨',1,'技能','guard','普通',[f('recoverBurn',1,0),f('emberBlock',2,2,{cap:1,factor:2}),f('emberPulse',1,1),f('pulseEcho',1,0)],{tags:['回收','转化','脉冲','回环','格挡'],art:'guard-knot'});
+ v13('ashloop','灰环借页',1,'技能','guard','普通',[f('draw',1,1),f('recoverBurn',1,0),f('pulseEcho',1,1)],{neutral:true,faction:'colorless',archetypeTag:'无色',displayArch:'colorless',tags:['无色','回收','脉冲','回环'],art:'guard-knot'});
+ E.cardKeywords.pulseLoop={name:'脉冲回环',one:'本回合先燃牌，再以余烬脉冲转化；下一次燃牌可得到回环回馈。',detail:'脉火编绳与带有“脉冲回环”的牌会记住本场的回环准备。先燃牌，再让转化牌实际消耗至少1余烬并触发余烬脉冲，下一次燃牌额外获得1余烬并抽1张牌；每回合只触发一次。若没有先燃牌，脉冲仍按牌面正常返能量与抽牌，但不会启动回环回馈。烈燃支付的2余烬、回燃支付与正常能力牌移除都不算实际转化。'};
+ const effectTags={ember:'余烬',damageEmber:'余烬',emberturn:'余烬',emberPulse:'回环',pulseEcho:'回环',burn:'灼烧',burnstrike:'燃牌',afterglow:'燃牌',blockPerBurn:'燃牌',poison:'中毒',poisonDouble:'中毒',venom:'中毒',toxicstrike:'中毒',damagePoison:'中毒',blockPerPoison:'中毒',block:'格挡',retain:'保留格挡',retaliate:'反伤',thorns:'反伤',dex:'敏捷',draw:'抽牌',drawturn:'抽牌',vulnerable:'易伤'};
  Object.values(E.cards).forEach(c=>{
   c.archetypeTag=c.archetypeTag||(c.arch==='ember'?'焚忆':c.arch==='poison'?'幽毒':'铁誓');
   if(!c.tags)c.tags=[...new Set(c.effects.map(e=>effectTags[e.kind]).filter(Boolean))];

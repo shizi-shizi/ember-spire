@@ -1,0 +1,99 @@
+{
+  "created": "2026-12-17T18:54:07.081Z",
+  "browser": "160.0.8195.19",
+  "shots": [
+    {
+      "edition": "tuning",
+      "name": "menu",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "file": "shots/v13-art/tuning/menu-667.png",
+      "bytes": 376396,
+      "sha256": "9ae03b273089a686a480476669a8f95c3404e96737dea655c97480d23ff46fd8"
+    },
+    {
+      "edition": "tuning",
+      "name": "combat",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "file": "shots/v13-art/tuning/combat-667.png",
+      "bytes": 328273,
+      "sha256": "5bcba1026d39b65d0e44200f0df24c734fb0ff0a0b957bf2fd86b12f216db03e"
+    },
+    {
+      "edition": "tuning",
+      "name": "hand2",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "file": "shots/v13-art/tuning/hand2-667.png",
+      "bytes": 335823,
+      "sha256": "1229b97e5a5672dfa63c9ee0bc661bfb3b0370d7682932c5dfbd8c468e4534b1"
+    },
+    {
+      "edition": "tuning",
+      "name": "hand",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "file": "shots/v13-art/tuning/hand-667.png",
+      "bytes": 340378,
+      "sha256": "72267a7baf4274b57e06c7fb8ce352bd6a738e968c314e2d5fb6184e216fe4f6"
+    },
+    {
+      "edition": "tuning",
+      "name": "shop",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "file": "shots/v13-art/tuning/shop-667.png",
+      "bytes": 399393,
+      "sha256": "0c3bfa989d649477a76f934d3710d4e563bef9045707d0e21d95e7558965395c"
+    },
+    {
+      "edition": "tuning",
+      "name": "reward",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "file": "shots/v13-art/tuning/reward-667.png",
+      "bytes": 387458,
+      "sha256": "53f004e1553d88a26c6859962ae183bf502f1d67e564681c49a7a748a2e53438"
+    },
+    {
+      "edition": "tuning",
+      "name": "record",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "file": "shots/v13-art/tuning/record-667.png",
+      "bytes": 209718,
+      "sha256": "c6e4fede56a03e47dd2c1e518825184f4b6d5febae64697e0915f0f33532bc31"
+    },
+    {
+      "edition": "tuning",
+      "name": "codex",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "file": "shots/v13-art/tuning/codex-667.png",
+      "bytes": 263605,
+      "sha256": "7da099414fc4651f72b1d1b336d1b7d9d2291862baa4f3bcd05081af904cf60f"
+    }
+  ],
+  "errors": [],
+  "external": [],
+  "failed": [],
+  "input": "index.html",
+  "sha256": "1307b069cd2069a5f7edb194819a63e749b788fcb8e7109f680cb42596664541"
+}

@@ -1,0 +1,569 @@
+{
+  "test": "v13-fx offline, reduced motion and legacy saves",
+  "created": "2026-12-17T22:50:55.178Z",
+  "browser": "160.0.8195.19",
+  "cases": [
+    {
+      "build": "index.html",
+      "width": 844,
+      "height": 390,
+      "reduced": true,
+      "version": "13.0.0",
+      "selftestChecks": 80,
+      "backend": {
+        "animation": "native",
+        "particles": null,
+        "reduced": true
+      },
+      "quality": "reduced",
+      "legacySaves": [
+        {
+          "sourceSchema": 1,
+          "seed": 741001,
+          "phase": "battle",
+          "hand": 5,
+          "storedSeed": 741001,
+          "valid": true,
+          "schema": 3,
+          "version": 3,
+          "continued": true
+        },
+        {
+          "sourceSchema": 2,
+          "seed": 741002,
+          "phase": "battle",
+          "hand": 5,
+          "storedSeed": 741002,
+          "valid": true,
+          "schema": 3,
+          "version": 3,
+          "continued": true
+        }
+      ],
+      "fx": {
+        "reduced": true,
+        "ambient": false,
+        "number": "✦ −31",
+        "numberAnimations": 0,
+        "anticipation": false,
+        "aura": false,
+        "auraAnimation": 0,
+        "quality": "reduced",
+        "signals": {
+          "emberPulse": 1,
+          "salvageScaleProc": 1,
+          "emberCasketProc": 1,
+          "weeklyTrail": 0,
+          "pulseNodes": [
+            "status-aura"
+          ]
+        },
+        "challenge": {
+          "type": "weekly",
+          "weekKey": "2026-12-14",
+          "seed": 1673439572
+        }
+      },
+      "errors": [],
+      "external": [],
+      "failed": []
+    },
+    {
+      "build": "index.html",
+      "width": 844,
+      "height": 390,
+      "reduced": false,
+      "version": "13.0.0",
+      "selftestChecks": 80,
+      "backend": {
+        "animation": "native",
+        "particles": "compositor",
+        "reduced": false
+      },
+      "quality": "balanced",
+      "legacySaves": [
+        {
+          "sourceSchema": 1,
+          "seed": 741001,
+          "phase": "battle",
+          "hand": 5,
+          "storedSeed": 741001,
+          "valid": true,
+          "schema": 3,
+          "version": 3,
+          "continued": true
+        },
+        {
+          "sourceSchema": 2,
+          "seed": 741002,
+          "phase": "battle",
+          "hand": 5,
+          "storedSeed": 741002,
+          "valid": true,
+          "schema": 3,
+          "version": 3,
+          "continued": true
+        }
+      ],
+      "fx": {
+        "reduced": false,
+        "ambient": true,
+        "number": "✦ −31",
+        "numberAnimations": 0,
+        "anticipation": false,
+        "aura": false,
+        "auraAnimation": 0,
+        "quality": "economy",
+        "signals": {
+          "emberPulse": 1,
+          "salvageScaleProc": 1,
+          "emberCasketProc": 1,
+          "weeklyTrail": 1,
+          "pulseNodes": [
+            "status-aura",
+            "status-stack",
+            "lantern-pulse",
+            "ember-pulse-wave",
+            "ember-pulse-label",
+            "salvage-scale",
+            "salvage-scale-label",
+            "ember-casket",
+            "ember-casket-label"
+          ]
+        },
+        "challenge": {
+          "type": "weekly",
+          "weekKey": "2026-12-14",
+          "seed": 1673439572
+        }
+      },
+      "errors": [],
+      "external": [],
+      "failed": []
+    },
+    {
+      "build": "index.html",
+      "width": 667,
+      "height": 375,
+      "reduced": true,
+      "version": "13.0.0",
+      "selftestChecks": 80,
+      "backend": {
+        "animation": "native",
+        "particles": null,
+        "reduced": true
+      },
+      "quality": "reduced",
+      "legacySaves": [
+        {
+          "sourceSchema": 1,
+          "seed": 741001,
+          "phase": "battle",
+          "hand": 5,
+          "storedSeed": 741001,
+          "valid": true,
+          "schema": 3,
+          "version": 3,
+          "continued": true
+        },
+        {
+          "sourceSchema": 2,
+          "seed": 741002,
+          "phase": "battle",
+          "hand": 5,
+          "storedSeed": 741002,
+          "valid": true,
+          "schema": 3,
+          "version": 3,
+          "continued": true
+        }
+      ],
+      "fx": {
+        "reduced": true,
+        "ambient": false,
+        "number": "✦ −31",
+        "numberAnimations": 0,
+        "anticipation": false,
+        "aura": false,
+        "auraAnimation": 0,
+        "quality": "reduced",
+        "signals": {
+          "emberPulse": 1,
+          "salvageScaleProc": 1,
+          "emberCasketProc": 1,
+          "weeklyTrail": 0,
+          "pulseNodes": [
+            "status-aura"
+          ]
+        },
+        "challenge": {
+          "type": "weekly",
+          "weekKey": "2026-12-14",
+          "seed": 1673439572
+        }
+      },
+      "errors": [],
+      "external": [],
+      "failed": []
+    },
+    {
+      "build": "index.html",
+      "width": 667,
+      "height": 375,
+      "reduced": false,
+      "version": "13.0.0",
+      "selftestChecks": 80,
+      "backend": {
+        "animation": "native",
+        "particles": "compositor",
+        "reduced": false
+      },
+      "quality": "balanced",
+      "legacySaves": [
+        {
+          "sourceSchema": 1,
+          "seed": 741001,
+          "phase": "battle",
+          "hand": 5,
+          "storedSeed": 741001,
+          "valid": true,
+          "schema": 3,
+          "version": 3,
+          "continued": true
+        },
+        {
+          "sourceSchema": 2,
+          "seed": 741002,
+          "phase": "battle",
+          "hand": 5,
+          "storedSeed": 741002,
+          "valid": true,
+          "schema": 3,
+          "version": 3,
+          "continued": true
+        }
+      ],
+      "fx": {
+        "reduced": false,
+        "ambient": true,
+        "number": "✦ −31",
+        "numberAnimations": 0,
+        "anticipation": false,
+        "aura": false,
+        "auraAnimation": 0,
+        "quality": "economy",
+        "signals": {
+          "emberPulse": 1,
+          "salvageScaleProc": 1,
+          "emberCasketProc": 1,
+          "weeklyTrail": 1,
+          "pulseNodes": [
+            "status-aura",
+            "status-stack",
+            "lantern-pulse",
+            "ember-pulse-wave",
+            "ember-pulse-label",
+            "salvage-scale",
+            "salvage-scale-label",
+            "ember-casket",
+            "ember-casket-label"
+          ]
+        },
+        "challenge": {
+          "type": "weekly",
+          "weekKey": "2026-12-14",
+          "seed": 1673439572
+        }
+      },
+      "errors": [],
+      "external": [],
+      "failed": []
+    },
+    {
+      "build": "shots/v13-fx/ember-spire-single.html",
+      "width": 844,
+      "height": 390,
+      "reduced": true,
+      "version": "13.0.0",
+      "selftestChecks": 80,
+      "backend": {
+        "animation": "native",
+        "particles": null,
+        "reduced": true
+      },
+      "quality": "reduced",
+      "legacySaves": [
+        {
+          "sourceSchema": 1,
+          "seed": 741001,
+          "phase": "battle",
+          "hand": 5,
+          "storedSeed": 741001,
+          "valid": true,
+          "schema": 3,
+          "version": 3,
+          "continued": true
+        },
+        {
+          "sourceSchema": 2,
+          "seed": 741002,
+          "phase": "battle",
+          "hand": 5,
+          "storedSeed": 741002,
+          "valid": true,
+          "schema": 3,
+          "version": 3,
+          "continued": true
+        }
+      ],
+      "fx": {
+        "reduced": true,
+        "ambient": false,
+        "number": "✦ −31",
+        "numberAnimations": 0,
+        "anticipation": false,
+        "aura": false,
+        "auraAnimation": 0,
+        "quality": "reduced",
+        "signals": {
+          "emberPulse": 1,
+          "salvageScaleProc": 1,
+          "emberCasketProc": 1,
+          "weeklyTrail": 0,
+          "pulseNodes": [
+            "status-aura"
+          ]
+        },
+        "challenge": {
+          "type": "weekly",
+          "weekKey": "2026-12-14",
+          "seed": 1673439572
+        }
+      },
+      "errors": [],
+      "external": [],
+      "failed": []
+    },
+    {
+      "build": "shots/v13-fx/ember-spire-single.html",
+      "width": 844,
+      "height": 390,
+      "reduced": false,
+      "version": "13.0.0",
+      "selftestChecks": 80,
+      "backend": {
+        "animation": "native",
+        "particles": "compositor",
+        "reduced": false
+      },
+      "quality": "balanced",
+      "legacySaves": [
+        {
+          "sourceSchema": 1,
+          "seed": 741001,
+          "phase": "battle",
+          "hand": 5,
+          "storedSeed": 741001,
+          "valid": true,
+          "schema": 3,
+          "version": 3,
+          "continued": true
+        },
+        {
+          "sourceSchema": 2,
+          "seed": 741002,
+          "phase": "battle",
+          "hand": 5,
+          "storedSeed": 741002,
+          "valid": true,
+          "schema": 3,
+          "version": 3,
+          "continued": true
+        }
+      ],
+      "fx": {
+        "reduced": false,
+        "ambient": true,
+        "number": "✦ −31",
+        "numberAnimations": 0,
+        "anticipation": false,
+        "aura": false,
+        "auraAnimation": 0,
+        "quality": "economy",
+        "signals": {
+          "emberPulse": 1,
+          "salvageScaleProc": 1,
+          "emberCasketProc": 1,
+          "weeklyTrail": 1,
+          "pulseNodes": [
+            "status-aura",
+            "status-stack",
+            "lantern-pulse",
+            "ember-pulse-wave",
+            "ember-pulse-label",
+            "salvage-scale",
+            "salvage-scale-label",
+            "ember-casket",
+            "ember-casket-label"
+          ]
+        },
+        "challenge": {
+          "type": "weekly",
+          "weekKey": "2026-12-14",
+          "seed": 1673439572
+        }
+      },
+      "errors": [],
+      "external": [],
+      "failed": []
+    },
+    {
+      "build": "shots/v13-fx/ember-spire-single.html",
+      "width": 667,
+      "height": 375,
+      "reduced": true,
+      "version": "13.0.0",
+      "selftestChecks": 80,
+      "backend": {
+        "animation": "native",
+        "particles": null,
+        "reduced": true
+      },
+      "quality": "reduced",
+      "legacySaves": [
+        {
+          "sourceSchema": 1,
+          "seed": 741001,
+          "phase": "battle",
+          "hand": 5,
+          "storedSeed": 741001,
+          "valid": true,
+          "schema": 3,
+          "version": 3,
+          "continued": true
+        },
+        {
+          "sourceSchema": 2,
+          "seed": 741002,
+          "phase": "battle",
+          "hand": 5,
+          "storedSeed": 741002,
+          "valid": true,
+          "schema": 3,
+          "version": 3,
+          "continued": true
+        }
+      ],
+      "fx": {
+        "reduced": true,
+        "ambient": false,
+        "number": "✦ −31",
+        "numberAnimations": 0,
+        "anticipation": false,
+        "aura": false,
+        "auraAnimation": 0,
+        "quality": "reduced",
+        "signals": {
+          "emberPulse": 1,
+          "salvageScaleProc": 1,
+          "emberCasketProc": 1,
+          "weeklyTrail": 0,
+          "pulseNodes": [
+            "status-aura"
+          ]
+        },
+        "challenge": {
+          "type": "weekly",
+          "weekKey": "2026-12-14",
+          "seed": 1673439572
+        }
+      },
+      "errors": [],
+      "external": [],
+      "failed": []
+    },
+    {
+      "build": "shots/v13-fx/ember-spire-single.html",
+      "width": 667,
+      "height": 375,
+      "reduced": false,
+      "version": "13.0.0",
+      "selftestChecks": 80,
+      "backend": {
+        "animation": "native",
+        "particles": "compositor",
+        "reduced": false
+      },
+      "quality": "balanced",
+      "legacySaves": [
+        {
+          "sourceSchema": 1,
+          "seed": 741001,
+          "phase": "battle",
+          "hand": 5,
+          "storedSeed": 741001,
+          "valid": true,
+          "schema": 3,
+          "version": 3,
+          "continued": true
+        },
+        {
+          "sourceSchema": 2,
+          "seed": 741002,
+          "phase": "battle",
+          "hand": 5,
+          "storedSeed": 741002,
+          "valid": true,
+          "schema": 3,
+          "version": 3,
+          "continued": true
+        }
+      ],
+      "fx": {
+        "reduced": false,
+        "ambient": true,
+        "number": "✦ −31",
+        "numberAnimations": 0,
+        "anticipation": false,
+        "aura": false,
+        "auraAnimation": 0,
+        "quality": "economy",
+        "signals": {
+          "emberPulse": 1,
+          "salvageScaleProc": 1,
+          "emberCasketProc": 1,
+          "weeklyTrail": 1,
+          "pulseNodes": [
+            "status-aura",
+            "status-stack",
+            "lantern-pulse",
+            "ember-pulse-wave",
+            "ember-pulse-label",
+            "salvage-scale",
+            "salvage-scale-label",
+            "ember-casket",
+            "ember-casket-label"
+          ]
+        },
+        "challenge": {
+          "type": "weekly",
+          "weekKey": "2026-12-14",
+          "seed": 1673439572
+        }
+      },
+      "errors": [],
+      "external": [],
+      "failed": []
+    }
+  ],
+  "errors": [],
+  "external": [],
+  "failed": [],
+  "pass": true,
+  "sha256": {
+    "index.html": "1307b069cd2069a5f7edb194819a63e749b788fcb8e7109f680cb42596664541",
+    "shots/v13-fx/ember-spire-single.html": "f8d26906b369db217c858b3111a14826cab966eae9b0d35d6b9f6d2dc183f213",
+    "js/fx.js": "53b3e9479e5cc3fac42f706b1ef2b2c31521a4664b9659c27684dabb730a32cc",
+    "tools/v13-fx-offline.cjs": "4bd6e4b37234a02e7051335bc73fdf10d0af5c7ca8ec54884ce29c15c7b77b59"
+  }
+}
