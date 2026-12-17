@@ -1,0 +1,354 @@
+{
+  "test": "v10-fx-shots",
+  "created": "2026-12-16T22:08:20.450Z",
+  "viewports": [
+    {
+      "width": 844,
+      "height": 390,
+      "shots": [
+        {
+          "name": "damage-anticipation",
+          "viewport": {
+            "width": 844,
+            "height": 390
+          },
+          "file": "shots/v10-fx/844x390-damage-anticipation.png",
+          "bytes": 318858,
+          "sha256": "dbdc99202fd8d5738cd7c57140744f115d3da3414dcf57e83049edf767c9f9dd",
+          "setup": {
+            "target": "e1",
+            "beat": "anticipation"
+          },
+          "visibleFx": [
+            "slash",
+            "shockwave",
+            "impact-settle"
+          ],
+          "activeFx": 11
+        },
+        {
+          "name": "damage-impact",
+          "viewport": {
+            "width": 844,
+            "height": 390
+          },
+          "file": "shots/v10-fx/844x390-damage-impact.png",
+          "bytes": 328833,
+          "sha256": "1954b3075c009dd0a8019152cf65707c3bb9cf146f15c21682a279cdefc88b5f",
+          "setup": {
+            "target": "e1",
+            "beat": "burst and hit-stop"
+          },
+          "visibleFx": [
+            "shockwave",
+            "impact-settle"
+          ],
+          "activeFx": 11
+        },
+        {
+          "name": "card-play",
+          "viewport": {
+            "width": 844,
+            "height": 390
+          },
+          "file": "shots/v10-fx/844x390-card-play.png",
+          "bytes": 299404,
+          "sha256": "faa3d14d1fe0d0b123989a12009ebf40fe2a3432abbb25b374b76ffb975949b9",
+          "setup": {
+            "uid": "c9",
+            "target": "e1",
+            "beat": "card flight and synchronized hit"
+          },
+          "visibleFx": [
+            "shockwave",
+            "shockwave"
+          ],
+          "activeFx": 13
+        },
+        {
+          "name": "card-burn",
+          "viewport": {
+            "width": 844,
+            "height": 390
+          },
+          "file": "shots/v10-fx/844x390-card-burn.png",
+          "bytes": 312362,
+          "sha256": "f4038121ac7540b8ef38c4e4c6298bf2c3e4ed16ef6a4405560c0446d5038f50",
+          "setup": {
+            "uid": "c9",
+            "beat": "burn to ember tray"
+          },
+          "visibleFx": [
+            "status-aura",
+            "ember-flare",
+            "burn-chain",
+            "shield",
+            "ember-flare",
+            "lantern-pulse"
+          ],
+          "activeFx": 34
+        },
+        {
+          "name": "status-auras",
+          "viewport": {
+            "width": 844,
+            "height": 390
+          },
+          "file": "shots/v10-fx/844x390-status-auras.png",
+          "bytes": 323910,
+          "sha256": "f476ee060fbd5537db0d7e787135fe83d7af71448f15e5458278ddd7e12481bd",
+          "setup": {
+            "hero": [
+              "burn",
+              "strength",
+              "block"
+            ],
+            "enemy0": [
+              "poison"
+            ],
+            "enemy1": [
+              "vulnerable"
+            ]
+          },
+          "visibleFx": [
+            "status-aura",
+            "status-aura",
+            "status-aura"
+          ],
+          "activeFx": 0
+        },
+        {
+          "name": "intent-change",
+          "viewport": {
+            "width": 844,
+            "height": 390
+          },
+          "file": "shots/v10-fx/844x390-intent-change.png",
+          "bytes": 322206,
+          "sha256": "9af0460e812a5d1dfb363b477e2375748e4624b5500f240b0c7242c8262170c4",
+          "setup": {
+            "enemy": "e1",
+            "beat": "intent update"
+          },
+          "visibleFx": [
+            "intent-change"
+          ],
+          "activeFx": 1
+        },
+        {
+          "name": "ultimate",
+          "viewport": {
+            "width": 844,
+            "height": 390
+          },
+          "file": "shots/v10-fx/844x390-ultimate.png",
+          "bytes": 324491,
+          "sha256": "09b1fed970dc8ce5e72d9bc4176fe898061f687cf108128fcfbf0aa33d179bb8",
+          "setup": {
+            "target": "e1",
+            "beat": "full-screen ultimate"
+          },
+          "visibleFx": [
+            "ultimate",
+            "nova",
+            "lantern-pulse"
+          ],
+          "activeFx": 9
+        }
+      ],
+      "quality": {
+        "tier": "full",
+        "ambientFps": 60,
+        "particleScale": 1,
+        "reason": "initial",
+        "ambientTarget": 18,
+        "ambientParticles": 18
+      },
+      "backend": {
+        "animation": "native",
+        "particles": "compositor",
+        "reduced": false
+      }
+    },
+    {
+      "width": 667,
+      "height": 375,
+      "shots": [
+        {
+          "name": "damage-anticipation",
+          "viewport": {
+            "width": 667,
+            "height": 375
+          },
+          "file": "shots/v10-fx/667x375-damage-anticipation.png",
+          "bytes": 266685,
+          "sha256": "5d08d54740f472d04dbcbdd47cd5ff292c64a3972a9980138b8d15f7ca84fa7b",
+          "setup": {
+            "target": "e1",
+            "beat": "anticipation"
+          },
+          "visibleFx": [
+            "slash",
+            "shockwave",
+            "impact-settle"
+          ],
+          "activeFx": 12
+        },
+        {
+          "name": "damage-impact",
+          "viewport": {
+            "width": 667,
+            "height": 375
+          },
+          "file": "shots/v10-fx/667x375-damage-impact.png",
+          "bytes": 276964,
+          "sha256": "d1be67f527d31a951333a3c929c0afa33b5b7b9d2a0999af0dddd11ed73c5ce9",
+          "setup": {
+            "target": "e1",
+            "beat": "burst and hit-stop"
+          },
+          "visibleFx": [
+            "shockwave",
+            "impact-settle"
+          ],
+          "activeFx": 11
+        },
+        {
+          "name": "card-play",
+          "viewport": {
+            "width": 667,
+            "height": 375
+          },
+          "file": "shots/v10-fx/667x375-card-play.png",
+          "bytes": 248078,
+          "sha256": "9f479ef58c48a1af2fc9b98e2c1f0b1b9253224a6d1e3a197232b4124dfc5547",
+          "setup": {
+            "uid": "c9",
+            "target": "e1",
+            "beat": "card flight and synchronized hit"
+          },
+          "visibleFx": [
+            "slash",
+            "impact-anticipation",
+            "slash",
+            "shockwave",
+            "impact-core",
+            "shockwave",
+            "white-flash"
+          ],
+          "activeFx": 19
+        },
+        {
+          "name": "card-burn",
+          "viewport": {
+            "width": 667,
+            "height": 375
+          },
+          "file": "shots/v10-fx/667x375-card-burn.png",
+          "bytes": 260254,
+          "sha256": "ea6e0f105a67c9b711325d5b3d1cd2fd08cc70e0dbc614728e2679947a1a81fc",
+          "setup": {
+            "uid": "c9",
+            "beat": "burn to ember tray"
+          },
+          "visibleFx": [
+            "status-aura",
+            "ember-flare",
+            "burn-chain",
+            "shield",
+            "lantern-pulse"
+          ],
+          "activeFx": 35
+        },
+        {
+          "name": "status-auras",
+          "viewport": {
+            "width": 667,
+            "height": 375
+          },
+          "file": "shots/v10-fx/667x375-status-auras.png",
+          "bytes": 271258,
+          "sha256": "4eebfde9c84bb12b496f395ddc058c8bdb25443cffc595a591b1d264cc756caa",
+          "setup": {
+            "hero": [
+              "burn",
+              "strength",
+              "block"
+            ],
+            "enemy0": [
+              "poison"
+            ],
+            "enemy1": [
+              "vulnerable"
+            ]
+          },
+          "visibleFx": [
+            "status-aura",
+            "status-aura",
+            "status-aura"
+          ],
+          "activeFx": 0
+        },
+        {
+          "name": "intent-change",
+          "viewport": {
+            "width": 667,
+            "height": 375
+          },
+          "file": "shots/v10-fx/667x375-intent-change.png",
+          "bytes": 267320,
+          "sha256": "ae96e385df900aa291aa88c6ae911ae9617fbf0624573cd7fcf8f838487f695f",
+          "setup": {
+            "enemy": "e1",
+            "beat": "intent update"
+          },
+          "visibleFx": [
+            "intent-change"
+          ],
+          "activeFx": 1
+        },
+        {
+          "name": "ultimate",
+          "viewport": {
+            "width": 667,
+            "height": 375
+          },
+          "file": "shots/v10-fx/667x375-ultimate.png",
+          "bytes": 276529,
+          "sha256": "cbde43984121ef88a28b40d856e21ac1869dd7561d2e0fa7f5d3d8a0ffa55675",
+          "setup": {
+            "target": "e1",
+            "beat": "full-screen ultimate"
+          },
+          "visibleFx": [
+            "ultimate",
+            "nova",
+            "lantern-pulse"
+          ],
+          "activeFx": 12
+        }
+      ],
+      "quality": {
+        "tier": "full",
+        "ambientFps": 60,
+        "particleScale": 1,
+        "reason": "initial",
+        "ambientTarget": 18,
+        "ambientParticles": 18
+      },
+      "backend": {
+        "animation": "native",
+        "particles": "compositor",
+        "reduced": false
+      }
+    }
+  ],
+  "external": [],
+  "failed": [],
+  "errors": [],
+  "pass": true,
+  "sha256": {
+    "js/fx.js": "006fd36de931773969ec5da3980e5c1cd3e7222bf9d3ecaff43c44c3a5868625",
+    "script": "d00605f069f60d4ebff4c54edc80be649f2aa5a7999879c3edf25037a63fe871"
+  }
+}

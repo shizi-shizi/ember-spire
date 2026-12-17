@@ -1,0 +1,27 @@
+{
+  "browser": "160.0.8195.19",
+  "offline": true,
+  "builds": [
+    {
+      "file": "index.html",
+      "seed": 909090,
+      "v8Turn": 2,
+      "v9TurnAfterReload": 3,
+      "battlePreserved": true,
+      "settingsInherited": true,
+      "settingsPersisted": true
+    },
+    {
+      "file": "dist/ember-spire-single.html",
+      "seed": 909090,
+      "v8Turn": 2,
+      "v9TurnAfterReload": 3,
+      "battlePreserved": true,
+      "settingsInherited": true,
+      "settingsPersisted": true
+    }
+  ],
+  "errors": [],
+  "external": [],
+  "failed": []
+}

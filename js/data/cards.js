@@ -152,6 +152,11 @@
  v8('fuelcounter','余烬回锋',1,'攻击','guard','普通',[f('damage',4,2),f('blockPerBurn',2,1)],{tags:['燃牌','格挡','攻击']});
  v8('ashpledge','灰誓拾薪',1,'技能','guard','稀有',[f('block',5,3),f('recoverBurn',1,0),f('ember',1,1)],{tags:['回收','余烬','格挡']});
  v8('lastwick','末页灯芯',1,'技能','guard','稀有',[f('block',3,2),f('empowerDraw',1,1)],{neutral:true,faction:'colorless',archetypeTag:'无色',displayArch:'colorless',tags:['无色','烬读','抽牌','格挡']});
+ // v10 adds an explicit ember conversion choice: spend stored fuel for immediate attack or defense.
+ const v10=(id,name,cost,type,arch,rarity,effects,meta)=>add(id,name,cost,type,arch,rarity,effects,Object.assign({v10Card:true,rewardWeight:1.3},meta||{}));
+ v10('emberstrike','烬潮穿炉',1,'攻击','ember','普通',[f('emberStrike',4,2,{cap:3,factor:3})],{tags:['余烬','燃牌','转化','攻击'],art:'ember-lantern'});
+ v10('cinderward','余烬折甲',1,'技能','ember','普通',[f('emberBlock',4,2,{cap:3,factor:3})],{tags:['余烬','燃牌','转化','格挡'],art:'ember-seal'});
+ E.cardKeywords.emberConversion={name:'余烬转化',one:'转化牌可消耗至多3余烬，将每点余烬换成攻击伤害或格挡。',detail:'烬潮穿炉将基础伤害加上每点所耗余烬的额外伤害；余烬折甲将基础格挡加上每点所耗余烬的额外格挡。实际消耗量不超过当前余烬与牌面上限。烈燃会加倍最终伤害或格挡，但不会加倍消耗上限；回燃仍先支付2余烬并回收燃牌。'};
  const effectTags={ember:'余烬',damageEmber:'余烬',emberturn:'余烬',burn:'灼烧',burnstrike:'燃牌',afterglow:'燃牌',blockPerBurn:'燃牌',poison:'中毒',poisonDouble:'中毒',venom:'中毒',toxicstrike:'中毒',damagePoison:'中毒',blockPerPoison:'中毒',block:'格挡',retain:'保留格挡',retaliate:'反伤',thorns:'反伤',dex:'敏捷',draw:'抽牌',drawturn:'抽牌',vulnerable:'易伤'};
  Object.values(E.cards).forEach(c=>{
   c.archetypeTag=c.archetypeTag||(c.arch==='ember'?'焚忆':c.arch==='poison'?'幽毒':'铁誓');

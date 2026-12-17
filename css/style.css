@@ -1195,3 +1195,223 @@ button:hover{background:linear-gradient(180deg,#383c31,#20251f)}
 @media(max-height:450px) and (max-width:700px) and (orientation:landscape){
  .enemy-line:has(.enemy:nth-child(3)) .intent{translate:0 -12px}
 }
+
+/* v10 · 静态绘景。边光已入画，保留战斗变换与状态通道。 */
+.combat.scene .combatant .portrait>img{
+ filter:none;mask-image:none;object-position:center bottom;transform-origin:50% 100%;
+}
+.menu-landscape:after{filter:none}
+@media(min-height:601px) and (min-width:960px){
+ .combat.scene .hero .portrait>img{scale:1.28}
+ .combat.scene:not(.elite-battle):not(.boss-battle) .enemy-line:not(:has(.enemy:nth-child(3))) .portrait>img{scale:1.18}
+}
+@media(max-height:510px){
+ .combat.scene .hero .portrait>img{scale:1.01}
+}
+
+/* 地雾与脚印锚在立绘自身，状态行数量不影响落点。 */
+.combat .combatant:after{content:none}
+.combat .combatant .portrait{
+ --ground:radial-gradient(ellipse 44% 5% at 54% 98%,#030e13ee 12%,#060e12ac 52%,transparent);
+ background:var(--ground),radial-gradient(ellipse 57% 44% at 50% 69%,#7397952e,transparent);
+}
+.combat .hero .portrait{
+ background:var(--ground),radial-gradient(ellipse 48% 37% at 31% 70%,#ff973c4a,transparent);
+}
+.combat .combatant .portrait:before{
+ inset:auto -18% -3px;height:24%;z-index:2;pointer-events:none;
+ border:0;border-radius:0;opacity:1;
+ background:radial-gradient(ellipse 39% 25% at 33% 75%,#94b8b636,transparent),
+ radial-gradient(ellipse 36% 18% at 69% 83%,#6b938e49,transparent),
+ radial-gradient(ellipse 23% 14% at 51% 89%,#071318ab,transparent)
+}
+.combat .enemy.targeted .portrait:after{
+ inset:auto 0 -4px;width:auto;height:26%;border:0;box-shadow:none;border-radius:0;
+ background:radial-gradient(ellipse 50% 40% at 50% 72%,#f3a34b60,transparent);
+}
+.combat .enemy.targeted .entity-name{
+ background:linear-gradient(90deg,transparent,#7a3925e3 23%,#552820f2 70%,transparent);
+ color:#ffe5aa;
+}
+.combat .enemy.targeted .entity-name:before{
+ content:"";display:inline-block;width:6px;height:6px;transform:rotate(45deg);
+ margin:0 6px 1px 0;background:#ffd285;box-shadow:0 0 4px #ff9612;
+}
+
+.combat .hero .portrait{
+ background:var(--ground),radial-gradient(ellipse 31% 29% at 31% 70%,#ff973c4a,transparent);
+}
+@media(min-height:720px) and (min-width:960px){
+ .combat:not(.elite-battle):not(.boss-battle) .enemy-line:not(:has(.enemy:nth-child(3))) .intent{
+  top:-22%!important;left:55%;transform:translate(-50%,-100%)
+ }
+}
+
+/* 烫金画幅。纸面、图、印记共用一块底板，手牌和检视保留各自排版。 */
+.card .card-art,.hand .card .card-art{
+ background:
+ linear-gradient(0deg,#081a21 1%,#0a2026c2 24%,#0b1c22f0 calc(100% - var(--rules-top) - 1%),transparent calc(100% - var(--rules-top) + 7%)),
+ linear-gradient(105deg,#0b181c8c,transparent 51%,#0c1f230a),
+ var(--card-illustration) center 5% / 100% auto no-repeat,
+ linear-gradient(120deg,#1d393f,#0b1b22);
+}
+.shop-screen .card .card-art{background-position:center,center,center 94%,center}
+.card .card-art small,.hand .card .card-art small,.shop-screen .compact .card-art small{
+ color:#fff1cc;background:linear-gradient(90deg,#0a191ff7 70%,#0c1d2299);
+ border-left:2px solid var(--rarity-metal);text-shadow:0 1px 2px #020d14
+}
+.card p,.hand .card p,.shop-screen .compact p,.modal .card p{
+ background:none;box-shadow:none;text-shadow:0 1px 2px #071316;
+}
+.card .card-art{box-shadow:inset 0 0 8px #071219a3}
+.card .card-foot{color:#f2d5a1;text-shadow:0 1px 2px #050c12}
+.card .card-head,.hand .card .card-head,.shop-screen .compact .card-head{
+ background:linear-gradient(#09171efc 0%,#0c1e23cf 62%,transparent);text-shadow:0 2px 3px #030b0e
+}
+.card.upgraded .card-head,.hand .card.upgraded .card-head,.shop-screen .compact.upgraded .card-head{
+ background:linear-gradient(#9b392aff,#682d21dc 62%,transparent)
+}
+
+.card.common{--rarity-metal:#cebb93;--alloy:#79654b}
+.card.rare{--rarity-metal:#92d6cf;--alloy:#32686b}
+.card.legendary{--rarity-metal:#ffd480;--alloy:#b16126}
+.card:is(.common,.rare,.legendary):not(.selected):not(:hover){
+ border-color:var(--rarity-metal) var(--alloy) var(--alloy) var(--rarity-metal)
+}
+.card:before,.card.rare:before,.card.legendary:before{
+ inset:2px;border-width:1px;border-style:solid;border-color:#f9e2a541;
+ background:
+ linear-gradient(136deg,var(--rarity-metal) 0 22%,transparent 25%) left top/19px 19px no-repeat,
+ linear-gradient(-44deg,var(--rarity-metal) 0 20%,transparent 23%) right bottom/19px 19px no-repeat,
+ linear-gradient(118deg,transparent 12%,#ffecc612 24%,transparent 38%);
+ box-shadow:inset 0 1px var(--rarity-metal),inset 0 -1px var(--alloy)
+}
+.card.upgraded:before{border-bottom:2px solid #e7855d}
+.card.rare:before,.card.legendary:before{border-block-color:var(--rarity-metal)}
+.card:after,.card.rare:after,.card.legendary:after{
+ background:linear-gradient(135deg,#fff5d2,var(--rarity-metal) 50%,var(--alloy));
+ box-shadow:0 0 0 1px #07151d,0 0 5px var(--alloy)
+}
+.card .card-head .cost{
+ color:#1b2424;background:linear-gradient(135deg,#fff5d2 8%,var(--rarity-metal) 53%,var(--alloy));
+ text-shadow:0 1px 1px #fff7dc80;border-radius:40% 12%;border:1px solid #2a2b28;
+ box-shadow:inset 0 0 0 1px #fff2cc7a,0 1px 3px #000
+}
+
+/* v10 · 油纸与鎏金。静态小纹理，避免逐帧滤镜。 */
+:root{
+ --fibre:url("data:image/webp;base64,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");
+ --lacquer:var(--fibre),linear-gradient(122deg,#314348f7,#15282ef7 55%,#102029fc);
+ --leaf:var(--fibre),linear-gradient(113deg,#b98148,#edc386 33%,#f7dba1 41%,#daab6d 60%,#b4753d);
+ --cinnabar:var(--fibre),linear-gradient(167deg,#99422d,#66291f 61%,#421f1c);
+ --lip:inset 0 1px #ffe5b940,inset 0 -2px #020c1185,0 2px 5px #020e1490;
+ --inlay:inset 0 0 0 2px #09191e,inset 0 0 0 3px #d9aa6859,inset 0 0 29px #010a108c,0 7px 16px #020a10a8;
+ --wash:radial-gradient(ellipse at 51% 46%,transparent 53%,#04121749),linear-gradient(111deg,#b4753910,transparent 52%,#5187950d)
+}
+.scene:not(.combat):after{
+ background:var(--fibre),var(--wash);mix-blend-mode:normal;opacity:.77;pointer-events:none
+}
+.topbar,.hand-zone{
+ background:var(--fibre),linear-gradient(112deg,#b27f4a13,transparent 24%,#71989610 56%,transparent),
+ linear-gradient(#1b3138,#0a1920 68%,#09161c);
+ border-color:#d1aa746e
+}
+.topbar nav button,.menu-head button,.combat-actions button:not(.end-button):enabled{
+ background:var(--lacquer);color:#e2e5d7;box-shadow:var(--lip);border-color:#b997655c
+}
+.menu-actions .primary,.combat-actions .end-button:enabled{
+ background:var(--leaf);border-color:#f8d392;color:#172227;
+ box-shadow:inset 0 0 0 2px #59362080,inset 0 0 0 3px #ffe09b73,0 3px 9px #020a0d;
+ font-weight:700;text-shadow:0 1px #ffffdc4d
+}
+.topbar nav button:hover,.menu-head button:hover,.combat-actions button:enabled:hover,.menu-actions .primary:hover{
+ color:#ffe8b8;border-color:#f4ce86;background:var(--cinnabar)
+}
+.menu-copy .seal,.map-note .seal,.modal:has(.glossary-list)>header .text-button{
+ background:var(--cinnabar);color:#ffe1a5;border-color:#cf9957;box-shadow:var(--lip)
+}
+.menu-landscape:before{
+ background:radial-gradient(ellipse 23% 50% at 68% 63%,#ec914354,transparent),
+ radial-gradient(ellipse 24% 52% at 79% 31%,#689f9d4d,transparent),
+ url('../assets/scenes/v8/title-crown.svg') center/cover no-repeat
+}
+.menu:before{
+ background:linear-gradient(90deg,#08171de8,#0b1a20b3 31%,transparent 69%),
+ linear-gradient(0deg,#06151ded,transparent 24%)
+}
+@media(max-height:450px){
+ .menu-copy{top:15%}
+ .menu-footer{margin-top:6px}
+}
+
+.map-screen .map-copy,.node-screen.scene>section{
+ background:radial-gradient(ellipse 89% 120% at 10% 8%,#cf894523,transparent),
+ var(--fibre),linear-gradient(145deg,#1b3036ee,#0e2026f7);
+ box-shadow:var(--inlay);border-color:#c59c62
+}
+.map-screen .map-node.reachable{
+ background:var(--cinnabar);border-color:#ffdc96;box-shadow:inset 0 0 0 2px #57251a,inset 0 0 0 3px #f2a36473,0 0 0 3px #b882487d,0 0 19px #e3943f8f
+}
+.map-screen .map-note{filter:saturate(.85)}
+.node-screen.scene .node-illustration>img{
+ mask-image:linear-gradient(90deg,#000 59%,#000d 76%,transparent);
+}
+.node-screen .node-illustration:after{
+ background:var(--fibre),radial-gradient(ellipse at 44% 49%,transparent 31%,#10252a5c 67%,#07171dc9)
+}
+.node-screen .node-options>.choice,.shop-screen .shop-relics .choice,.modal .glossary-list .glossary-entry{
+ background:radial-gradient(ellipse 75px 95px at 0 35%,#e9ac5430,transparent),var(--lacquer);
+ border-color:#a68a5e8a;box-shadow:var(--lip)
+}
+.node-options>.choice[data-action^="event:"]:before{
+ background:var(--cinnabar);color:#ffe3a3;border:1px solid #d7a96a;box-shadow:var(--lip)
+}
+.shop-screen .shop-items article>button:enabled{
+ background:var(--cinnabar);border-color:#c89050;color:#ffe2a6;box-shadow:var(--lip)
+}
+.modal:has(.glossary-list){
+ background:var(--fibre),linear-gradient(115deg,#0f2429c9,#0c1c21d6),var(--court) center/cover;
+ box-shadow:var(--inlay)
+}
+.modal .glossary-list .glossary-entry:hover,.node-screen .node-options>.choice:enabled:hover,.shop-screen .shop-items article>button:enabled:hover{
+ background:var(--cinnabar);border-color:#edc887
+}
+
+.rotate-overlay:not([hidden]){
+ background:var(--fibre),var(--wash),linear-gradient(#0919219e,#06151be3),
+ var(--court) 60% center/cover;
+ color:#ffdd9d;box-shadow:inset 0 0 0 8px #08171cb3,inset 0 0 0 9px #d9a75d59,inset 0 0 98px #07151a;
+}
+.rotate-overlay:before{
+ content:"";border:3px solid #f0c784;border-radius:12px;width:56px;height:98px;
+ background:radial-gradient(circle at 50% 93%,#ffdb91 2px,transparent 3px),
+ var(--tower) center 46%/90% auto no-repeat,#102229;
+ box-shadow:inset 0 0 0 3px #071319,0 0 42px #da984345
+}
+.rotate-overlay span{
+ background:linear-gradient(90deg,transparent,#8a3329,#612820,transparent);
+ font-size:19px;color:#ffdfac;letter-spacing:.23em;border-color:#d39e57
+}
+.rotate-overlay small{color:#e4d9bf}
+
+/* v10 · 联动使用交叠双环，仍由既有按钮提供可访问名称。 */
+.battle-relic[data-glossary^="link-"]:before{
+ background:radial-gradient(circle at 34% 50%,transparent 24%,#ffe3a4 28% 39%,transparent 43%),
+ radial-gradient(circle at 66% 50%,transparent 24%,#ef8551 28% 39%,transparent 43%);
+ transform:rotate(-35deg)
+}
+@media(max-height:510px) and (orientation:landscape){
+ .combat .card .card-art{box-shadow:none}
+ .combat .card:before{background:linear-gradient(-44deg,var(--rarity-metal) 0 20%,transparent 23%) right bottom/18px 18px no-repeat}
+ .combat .card p{text-shadow:none}
+ .topbar,.combat{--fibre:linear-gradient(111deg,#c6ab7410,transparent 34%,#b7935a09 76%,transparent)}
+ .topbar nav button,.combat .battle-relic{--lacquer:linear-gradient(143deg,#293e43,#102027)}
+ .topbar nav button{box-shadow:inset 0 1px #ffe5b924,inset 0 -2px #020c1185}
+ .combat .hand-zone{background:linear-gradient(#1b3037,#0b1920 46%,#08161c)}
+ .combat .enemy-line:has(.enemy:nth-child(3)) .enemy .portrait>img{
+  scale:.818 .79
+ }
+}
+@media(prefers-reduced-motion:reduce) and (max-height:510px){
+ .combat .enemy-line:has(.enemy:nth-child(3)) .enemy .portrait>img{scale:.91}
+}

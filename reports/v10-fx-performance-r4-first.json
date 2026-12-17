@@ -1,0 +1,274 @@
+{
+  "test": "v10-fx integrated combat",
+  "browser": "160.0.8195.19",
+  "created": "2026-12-16T22:09:20.340Z",
+  "method": "Foreground Chromium, file://, touch, DPR 1, live audio. Each idle rAF sample runs 2.5 s. FX and full-render samples run 5.2 s with 550 ms event spacing. Uses the shipped stylesheet and scene composites without overrides.",
+  "ablations": {
+    "optimized": ""
+  },
+  "results": [
+    {
+      "width": 844,
+      "height": 390,
+      "ablation": "optimized",
+      "mode": "idle",
+      "actions": [],
+      "peak": 0,
+      "music": "battle",
+      "unmuted": true,
+      "rafMs": {
+        "n": 151,
+        "mean": 16.666,
+        "p50": 16.7,
+        "p95": 16.8,
+        "p99": 16.8,
+        "max": 16.8
+      },
+      "wallMs": {
+        "n": 151,
+        "mean": 16.665,
+        "p50": 16.7,
+        "p95": 16.9,
+        "p99": 19.7,
+        "max": 20
+      },
+      "handlerMs": null
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "ablation": "optimized",
+      "mode": "fx",
+      "actions": [
+        100,
+        650,
+        1216.6,
+        1766.6,
+        2316.6,
+        2866.5,
+        3416.5,
+        3966.5,
+        4516.5
+      ],
+      "peak": 30,
+      "music": "battle",
+      "unmuted": true,
+      "rafMs": {
+        "n": 313,
+        "mean": 16.666,
+        "p50": 16.7,
+        "p95": 16.8,
+        "p99": 16.8,
+        "max": 16.8
+      },
+      "wallMs": {
+        "n": 313,
+        "mean": 16.665,
+        "p50": 16.7,
+        "p95": 18.2,
+        "p99": 21,
+        "max": 25.2
+      },
+      "handlerMs": {
+        "n": 9,
+        "mean": 6.2,
+        "p50": 5,
+        "p95": 13.4,
+        "p99": 13.4,
+        "max": 13.4
+      }
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "ablation": "optimized",
+      "mode": "render",
+      "actions": [
+        100,
+        666.7,
+        1200,
+        1766.6,
+        2316.5,
+        2866.5,
+        3416.6,
+        3966.5,
+        4516.5
+      ],
+      "peak": 31,
+      "music": "battle",
+      "unmuted": true,
+      "rafMs": {
+        "n": 306,
+        "mean": 17.047,
+        "p50": 16.7,
+        "p95": 16.8,
+        "p99": 33.4,
+        "max": 50
+      },
+      "wallMs": {
+        "n": 306,
+        "mean": 17.049,
+        "p50": 16.7,
+        "p95": 19.8,
+        "p99": 35.5,
+        "max": 63.7
+      },
+      "handlerMs": {
+        "n": 9,
+        "mean": 9.267,
+        "p50": 8.7,
+        "p95": 10.5,
+        "p99": 10.5,
+        "max": 10.5
+      }
+    },
+    {
+      "width": 667,
+      "height": 375,
+      "ablation": "optimized",
+      "mode": "idle",
+      "actions": [],
+      "peak": 0,
+      "music": "battle",
+      "unmuted": true,
+      "rafMs": {
+        "n": 151,
+        "mean": 16.666,
+        "p50": 16.7,
+        "p95": 16.7,
+        "p99": 16.8,
+        "max": 16.8
+      },
+      "wallMs": {
+        "n": 151,
+        "mean": 16.664,
+        "p50": 16.7,
+        "p95": 16.9,
+        "p99": 17.4,
+        "max": 17.6
+      },
+      "handlerMs": null
+    },
+    {
+      "width": 667,
+      "height": 375,
+      "ablation": "optimized",
+      "mode": "fx",
+      "actions": [
+        100,
+        666.7,
+        1200,
+        1750,
+        2316.6,
+        2866.6,
+        3416.5,
+        3966.5,
+        4516.4
+      ],
+      "peak": 30,
+      "music": "battle",
+      "unmuted": true,
+      "rafMs": {
+        "n": 311,
+        "mean": 16.773,
+        "p50": 16.7,
+        "p95": 16.7,
+        "p99": 16.8,
+        "max": 49.9
+      },
+      "wallMs": {
+        "n": 311,
+        "mean": 16.773,
+        "p50": 16.7,
+        "p95": 17,
+        "p99": 23.5,
+        "max": 36.4
+      },
+      "handlerMs": {
+        "n": 9,
+        "mean": 5.078,
+        "p50": 4.2,
+        "p95": 15.1,
+        "p99": 15.1,
+        "max": 15.1
+      }
+    },
+    {
+      "width": 667,
+      "height": 375,
+      "ablation": "optimized",
+      "mode": "render",
+      "actions": [
+        100,
+        666.6,
+        1216.7,
+        1766.6,
+        2316.5,
+        2866.5,
+        3416.5,
+        3966.5,
+        4516.5
+      ],
+      "peak": 30,
+      "music": "battle",
+      "unmuted": true,
+      "rafMs": {
+        "n": 291,
+        "mean": 17.926,
+        "p50": 16.7,
+        "p95": 16.8,
+        "p99": 66.6,
+        "max": 66.7
+      },
+      "wallMs": {
+        "n": 291,
+        "mean": 17.926,
+        "p50": 16.7,
+        "p95": 21.7,
+        "p99": 65.2,
+        "max": 81.4
+      },
+      "handlerMs": {
+        "n": 9,
+        "mean": 10.833,
+        "p50": 9.1,
+        "p95": 20.1,
+        "p99": 20.1,
+        "max": 20.1
+      }
+    }
+  ],
+  "errors": [],
+  "external": [],
+  "failed": [],
+  "frameBudget": {
+    "targetP95Ms": 17,
+    "optimized": {
+      "cases": 6,
+      "allWithinP95": true,
+      "p95ByViewport": {
+        "667": {
+          "idle": 16.7,
+          "fx": 16.7,
+          "render": 16.8
+        },
+        "844": {
+          "idle": 16.8,
+          "fx": 16.8,
+          "render": 16.8
+        }
+      }
+    }
+  },
+  "pass": true,
+  "sha256": {
+    "index.html": "1307b069cd2069a5f7edb194819a63e749b788fcb8e7109f680cb42596664541",
+    "js/audio.js": "2f21da35b57fa776093f7416a97d406cd89bd0e62d9dba676d5e94536f96ddbe",
+    "js/fx.js": "006fd36de931773969ec5da3980e5c1cd3e7222bf9d3ecaff43c44c3a5868625",
+    "css/style.css": "0cb90914d535bbb52e12044d846bc4865addee236b82901a347b539f986b6a0f",
+    "js/ui.js": "aea141f867a7c231542b03943af8e31d6da7c83522d0a5c334497be23c2bc33d",
+    "assets/scenes/combat-composite-act1.webp": "e5998af845ae8b3c674de09b483d238ebb18648930af31889f11dde37564a952",
+    "assets/scenes/combat-composite-act2.webp": "f7a0a499a9472279f90b47636e98a81b496d84a09d20577734dd3b1fc2a05cb3",
+    "tools/v10-fx-perf.cjs": "9b281b4bea49803b6bedfca5bd3dacab091c461eb3a02968943db3b83f7f0618"
+  }
+}

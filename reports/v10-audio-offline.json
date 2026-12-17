@@ -1,0 +1,130 @@
+{
+  "test": "offline-build-settings-legacy",
+  "created": "2026-12-16T23:24:03.435Z",
+  "sourceSha256": {
+    "index.html": "1307b069cd2069a5f7edb194819a63e749b788fcb8e7109f680cb42596664541",
+    "js/audio.js": "0f429682995f625dab1b3ce95e7e7015b7c0b0cac6b3b6fd600666b6064cccd7"
+  },
+  "external": [],
+  "failed": [],
+  "errors": [],
+  "cases": [
+    {
+      "label": "folder",
+      "file": "index.html",
+      "sha256": "1307b069cd2069a5f7edb194819a63e749b788fcb8e7109f680cb42596664541",
+      "before": {
+        "audio": true,
+        "scene": "menu",
+        "started": false,
+        "run": false
+      },
+      "unlock": {
+        "started": true,
+        "backend": "native",
+        "external": []
+      },
+      "persisted": {
+        "muted": true,
+        "volume": 0.36,
+        "reducedDynamics": true
+      },
+      "afterReload": {
+        "volume": 0.36,
+        "muted": true,
+        "reducedDynamics": true
+      },
+      "legacy": [
+        {
+          "sourceVersion": 1,
+          "loaded": {
+            "saveVersion": 3,
+            "seed": 930001,
+            "phase": "map",
+            "valid": true
+          },
+          "sourceBytes": 2890
+        },
+        {
+          "sourceVersion": 2,
+          "loaded": {
+            "saveVersion": 3,
+            "seed": 930002,
+            "phase": "map",
+            "valid": true
+          },
+          "sourceBytes": 2980
+        }
+      ],
+      "externalRequests": 0
+    },
+    {
+      "label": "single",
+      "file": "shots/v10-audio/.single-check.html",
+      "sha256": "39730bedae3855c46b3324841c0f62f506c27a36224986fe7d4716503b5093b3",
+      "before": {
+        "audio": true,
+        "scene": "menu",
+        "started": false,
+        "run": false
+      },
+      "unlock": {
+        "started": true,
+        "backend": "native",
+        "external": []
+      },
+      "persisted": {
+        "muted": true,
+        "volume": 0.36,
+        "reducedDynamics": true
+      },
+      "afterReload": {
+        "volume": 0.36,
+        "muted": true,
+        "reducedDynamics": true
+      },
+      "legacy": [
+        {
+          "sourceVersion": 1,
+          "loaded": {
+            "saveVersion": 3,
+            "seed": 930001,
+            "phase": "map",
+            "valid": true
+          },
+          "sourceBytes": 2890
+        },
+        {
+          "sourceVersion": 2,
+          "loaded": {
+            "saveVersion": 3,
+            "seed": 930002,
+            "phase": "map",
+            "valid": true
+          },
+          "sourceBytes": 2980
+        }
+      ],
+      "externalRequests": 0
+    }
+  ],
+  "pass": true,
+  "build": {
+    "format": "lossless-deflate-base85",
+    "output": "shots/v10-audio/.single-check.html",
+    "bytes": 4719022,
+    "sha256": "39730bedae3855c46b3324841c0f62f506c27a36224986fe7d4716503b5093b3",
+    "uniqueAssets": 208,
+    "aliases": 21,
+    "assetBytes": 3422770,
+    "sourceJsBytes": 964814,
+    "sourceCssBytes": 189997,
+    "imageTransform": "none; embedded asset bytes match originals exactly",
+    "portraitWidth": null,
+    "encodedAssetBytes": 4278825,
+    "sourceJsPackedBytes": 340139,
+    "sourceCssPackedBytes": 62143,
+    "runtimeBytes": 6898
+  },
+  "browser": "160.0.8195.19"
+}

@@ -103,6 +103,7 @@
    firstPoisonRecovery:()=>active&&event==='recover'&&recovered.some(c=>E.cards[c.id]&&E.cards[c.id].arch==='poison')&&b.mouldwickTurn!==b.turn,
    firstBurn:()=>active&&b.burnsThisTurn===1,
    secondBurn:()=>active&&b.burnsThisTurn===2,
+   firstEmberSpend:()=>active&&event==='play'&&Number(context.spentEmber)>0&&b.embersieveTurn!==b.turn,
    firstVenomFuel:()=>active&&event==='burn'&&E.cards[card?.id]?.arch==='poison'&&b.pressTurn!==b.turn,
    firstGuardFuel:()=>active&&event==='burn'&&E.cards[card?.id]?.arch==='guard'&&!E.cards[card.id].neutral&&b.loomTurn!==b.turn,
    thirdCard:()=>active&&b.played%3===0,
@@ -147,7 +148,7 @@
     }
    }
   }
-  if(active){if(consumed.has('firstTemperedBattle'))b.hundredfoldUsed=true;if(consumed.has('firstRecovery'))b.returnclaspTurn=b.turn;if(consumed.has('attackFuelToEmber'))b.emberloomTurn=b.turn;if(consumed.has('firstPoisonRecovery'))b.mouldwickTurn=b.turn;if(consumed.has('empoweredPlay'))b.empoweredPlayTurn=b.turn;}
+  if(active){if(consumed.has('firstTemperedBattle'))b.hundredfoldUsed=true;if(consumed.has('firstRecovery'))b.returnclaspTurn=b.turn;if(consumed.has('attackFuelToEmber'))b.emberloomTurn=b.turn;if(consumed.has('firstPoisonRecovery'))b.mouldwickTurn=b.turn;if(consumed.has('firstEmberSpend'))b.embersieveTurn=b.turn;if(consumed.has('empoweredPlay'))b.empoweredPlayTurn=b.turn;}
   if(event==='play'&&active&&card&&card.type==='技能')b.firstSkill=true;
   if(event==='start'&&active&&r.reserveEmber){b.ember=Math.min(12,b.ember+r.reserveEmber);r.reserveEmber=0;}
   if(active)depthTrigger(r,event,context,cardType);

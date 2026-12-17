@@ -9,12 +9,13 @@
  data.push(
   ['phoenixquill','还魂笔','✎','每回合第二燃后，自动回收最近燃掉的1张牌并获得1能量。没有可回收牌时无效。','稀有'],
   ['venompress','百毒瓮','❧','每回合首次燃掉幽毒牌时，使全敌获得3中毒。若已中毒，改为获得5中毒。','稀有'],
-  ['ironloom','铸誓机','⬡','每回合首次燃掉铁誓牌时，获得6格挡，再以当前格挡的一半（向下取整）对全敌造成伤害。','稀有']
+  ['ironloom','铸誓机','⬡','每回合首次燃掉铁誓牌时，获得6格挡，再以当前格挡的一半（向下取整）对全敌造成伤害。','稀有'],
+  ['embersieve','余烬回环','♧','每回合首次以余烬转化牌消耗余烬后，返还1余烬。','稀有']
  );
  E.relics=Object.fromEntries(data.map(([id,name,icon,desc,rarity,shopDiscount,removeDiscount])=>[id,{id,name,icon,desc,rarity,shopDiscount:shopDiscount||0,removeDiscount:removeDiscount||0}]));
 
  E.relicFamilies={
-  ember:{name:'炉火',members:['emberpin','cinderseal','twinbell','mothwing','emberloom','ashscribe','coalclip','coalreader','phoenixquill']},
+  ember:{name:'炉火',members:['emberpin','cinderseal','twinbell','mothwing','emberloom','ashscribe','coalclip','coalreader','phoenixquill','embersieve']},
   poison:{name:'青蛊',members:['jadejar','venombead','sporecharm','mouldwick','greenledger','venompress']},
   guard:{name:'铸铁',members:['thornring','wardknot','mirrorplate','threadring','cindertray','moonpearl','returnclasp','ironloom']}
  };
@@ -83,7 +84,8 @@
   returnloop:[{event:'recover',when:'firstRecovery',effects:[{kind:'draw',n:1}]}],
   greenledger:[{event:'recover',when:'firstPoisonRecovery',effects:[{kind:'heal',n:2}]}],
   emberdebt:[{event:'map',when:'eventNode',effects:[{kind:'gold',n:12}]}],
-  coalreader:[{event:'burn',when:'burnedAttack',effects:[{kind:'draw',n:1}]}]
+  coalreader:[{event:'burn',when:'burnedAttack',effects:[{kind:'draw',n:1}]}],
+  embersieve:[{event:'play',when:'firstEmberSpend',effects:[{kind:'ember',n:1}]}]
  };
  const mechanics={glassmask:'fullHealthAttack',jadejar:'firstPoison',lastpage:'fatalRescue',nightseed:'restHeal',wardknot:'retainBlock',teacup:'eventHeal',mirrorplate:'firstHitReduction',hollowflute:'emptyHandBlock',obsidian:'firstBurnWeak',silverhook:'shopDiscount',tallyhook:'shopDiscount'};
  for(const [id,r] of Object.entries(E.relics)){r.hooks=hooks[id]||[];r.mechanic=mechanics[id]||null;}

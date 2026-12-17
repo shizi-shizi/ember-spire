@@ -1,0 +1,443 @@
+{
+  "file": "index.html",
+  "sha256": "1307b069cd2069a5f7edb194819a63e749b788fcb8e7109f680cb42596664541",
+  "css": "2a008e2b3cd0e8247aa3e919596f6bd7b7597cca5de23c39290c1126ef19cc46",
+  "browser": "160.0.8195.19",
+  "checks": [
+    {
+      "size": "667x375",
+      "targets": {
+        "map": {
+          "clipped": [],
+          "scroll": []
+        },
+        "shop": {
+          "clipped": [],
+          "scroll": [
+            [
+              "",
+              0,
+              0
+            ],
+            [
+              "node-scroll",
+              0,
+              0
+            ]
+          ]
+        },
+        "rest": {
+          "clipped": [],
+          "scroll": [
+            [
+              "node-scroll",
+              0,
+              0
+            ]
+          ]
+        },
+        "temper": {
+          "clipped": [],
+          "scroll": [
+            [
+              "node-scroll",
+              0,
+              0
+            ],
+            [
+              "modal",
+              0,
+              844
+            ]
+          ]
+        },
+        "reward": {
+          "clipped": [],
+          "scroll": [
+            [
+              "reward-screen scene",
+              0,
+              0
+            ]
+          ]
+        },
+        "codex": {
+          "clipped": [],
+          "scroll": [
+            [
+              "modal",
+              0,
+              0
+            ],
+            [
+              "glossary-body glossary-list",
+              0,
+              4230
+            ]
+          ]
+        },
+        "event": {
+          "clipped": [],
+          "scroll": [
+            [
+              "node-scroll",
+              0,
+              0
+            ]
+          ]
+        },
+        "chest": {
+          "clipped": [],
+          "scroll": [
+            [
+              "node-scroll",
+              0,
+              0
+            ]
+          ]
+        },
+        "hand": {
+          "clipped": [],
+          "scroll": [
+            [
+              "hand",
+              0,
+              1
+            ]
+          ]
+        }
+      },
+      "codex": {
+        "entries": 114,
+        "stamps": 49,
+        "overflow": []
+      },
+      "events": {
+        "events": 31,
+        "choices": 69,
+        "unreachable": []
+      },
+      "cards": {
+        "regularAndUpgraded": 252,
+        "withTemper": 252,
+        "decodedUnique": 114,
+        "shortenedRules": 360,
+        "failures": []
+      },
+      "intentBounds": [
+        [
+          261.9453125,
+          382.0859375,
+          60,
+          82,
+          true
+        ],
+        [
+          406.6484375,
+          494.3828125,
+          60,
+          82,
+          true
+        ],
+        [
+          536.421875,
+          621.609375,
+          60,
+          82,
+          true
+        ]
+      ]
+    },
+    {
+      "size": "844x390",
+      "targets": {
+        "map": {
+          "clipped": [],
+          "scroll": []
+        },
+        "shop": {
+          "clipped": [],
+          "scroll": [
+            [
+              "",
+              0,
+              0
+            ],
+            [
+              "node-scroll",
+              0,
+              0
+            ]
+          ]
+        },
+        "rest": {
+          "clipped": [],
+          "scroll": [
+            [
+              "node-scroll",
+              0,
+              0
+            ]
+          ]
+        },
+        "temper": {
+          "clipped": [],
+          "scroll": [
+            [
+              "node-scroll",
+              0,
+              0
+            ],
+            [
+              "modal",
+              0,
+              605
+            ]
+          ]
+        },
+        "reward": {
+          "clipped": [],
+          "scroll": [
+            [
+              "reward-screen scene",
+              0,
+              0
+            ]
+          ]
+        },
+        "codex": {
+          "clipped": [],
+          "scroll": [
+            [
+              "modal",
+              0,
+              0
+            ],
+            [
+              "glossary-body glossary-list",
+              0,
+              4390
+            ]
+          ]
+        },
+        "event": {
+          "clipped": [],
+          "scroll": [
+            [
+              "node-scroll",
+              0,
+              0
+            ]
+          ]
+        },
+        "chest": {
+          "clipped": [],
+          "scroll": [
+            [
+              "node-scroll",
+              0,
+              0
+            ]
+          ]
+        },
+        "hand": {
+          "clipped": [],
+          "scroll": [
+            [
+              "hand",
+              0,
+              1
+            ]
+          ]
+        }
+      },
+      "codex": {
+        "entries": 114,
+        "stamps": 49,
+        "overflow": []
+      },
+      "events": {
+        "events": 31,
+        "choices": 69,
+        "unreachable": []
+      },
+      "cards": {
+        "regularAndUpgraded": 252,
+        "withTemper": 252,
+        "decodedUnique": 114,
+        "shortenedRules": 316,
+        "failures": []
+      },
+      "intentBounds": [
+        [
+          402.1796875,
+          522.3203125,
+          60,
+          82,
+          true
+        ],
+        [
+          568.3828125,
+          656.1171875,
+          60,
+          82,
+          true
+        ],
+        [
+          719.65625,
+          804.84375,
+          60,
+          82,
+          true
+        ]
+      ]
+    },
+    {
+      "size": "1440x900",
+      "targets": {
+        "map": {
+          "clipped": [],
+          "scroll": []
+        },
+        "shop": {
+          "clipped": [],
+          "scroll": [
+            [
+              "",
+              0,
+              0
+            ],
+            [
+              "node-scroll",
+              0,
+              0
+            ]
+          ]
+        },
+        "rest": {
+          "clipped": [],
+          "scroll": [
+            [
+              "node-scroll",
+              0,
+              0
+            ]
+          ]
+        },
+        "temper": {
+          "clipped": [],
+          "scroll": [
+            [
+              "node-scroll",
+              0,
+              0
+            ],
+            [
+              "modal",
+              0,
+              554
+            ]
+          ]
+        },
+        "reward": {
+          "clipped": [],
+          "scroll": [
+            [
+              "reward-screen scene",
+              0,
+              0
+            ]
+          ]
+        },
+        "codex": {
+          "clipped": [],
+          "scroll": [
+            [
+              "modal",
+              0,
+              0
+            ],
+            [
+              "glossary-body glossary-list",
+              0,
+              4716
+            ]
+          ]
+        },
+        "event": {
+          "clipped": [],
+          "scroll": [
+            [
+              "node-scroll",
+              0,
+              0
+            ]
+          ]
+        },
+        "chest": {
+          "clipped": [],
+          "scroll": [
+            [
+              "node-scroll",
+              0,
+              0
+            ]
+          ]
+        },
+        "hand": {
+          "clipped": [],
+          "scroll": [
+            [
+              "hand",
+              0,
+              0
+            ]
+          ]
+        }
+      },
+      "codex": {
+        "entries": 114,
+        "stamps": 49,
+        "overflow": []
+      },
+      "events": {
+        "events": 31,
+        "choices": 69,
+        "unreachable": []
+      },
+      "cards": {
+        "regularAndUpgraded": 252,
+        "withTemper": 252,
+        "decodedUnique": 114,
+        "shortenedRules": 225,
+        "failures": []
+      },
+      "intentBounds": [
+        [
+          914.1484375,
+          1059.0078125,
+          347,
+          373,
+          true
+        ],
+        [
+          1083.484375,
+          1189.671875,
+          347,
+          373,
+          true
+        ],
+        [
+          1235.0625,
+          1338.09375,
+          347,
+          373,
+          true
+        ]
+      ]
+    }
+  ],
+  "errors": [],
+  "requests": [],
+  "pass": true
+}

@@ -1,4 +1,16 @@
-# 《烬塔》v9 整合接口契约
+# 《烬塔》v10 整合接口契约
+
+## v10 整合补充（2026-12-17）
+
+- 产品为 `E.VERSION=10.0.0`、`SAVE_VERSION=3`，继续使用 `emberspire.*`。内容为 128 卡、53 遗物、32 事件、30 敌人和 3 角色。v10 不修改旧存档 schema。
+- **美术所有权：** 合并 `css/style.css`、`assets/manifest.json`、`assets/ART-V10.md`、`tools/v10-art.py`、28 个 `assets/portraits-ai/*.webp`、108 个 `assets/cards/v7/*.svg` 和两张 `assets/scenes/combat-composite-act{1,2}.webp`。CSS 内嵌纹理必须与 manifest 的 `embeddedArt` 同步。保留既有 DOM 选择器，无新增资源请求或玩法 API。
+- **内容所有权：** 合并 `js/data/**` 与该 lane 更新的 `js/core.js`、`js/cards.js`、`js/relics.js`、`js/combat.js`、`js/ai.js` 和 `js/autotest.js`。余烬转化牌使用 `effects` 中的 `emberStrike` / `emberBlock` 规则原语和 `cardKeywords.emberConversion`；余烬回环使用 `firstEmberSpend` 遗物钩子及每回合重置的 `embersieveTurn`。事件沿用 `choices/cost/effects`，敌人沿用 `pattern` 与既有意图、图鉴显示。
+- **FX 所有权：** `js/fx.js` 保留现有 FX 类型、事件字段、DOM 选择器和调用顺序。成功 `E.playCard(run, uid, target)` 后、重绘前调用 `E.fx.cardPlay(uid, target)`；成功 `E.burnCard` 后、重绘前调用 `E.fx.burn(uid)`；结束回合先调用 `E.fx.discard(battle.hand.map(c => c.uid))`，再结束回合并重绘；每次重绘后调用 `E.fx.afterRender(run)` 消费 `battle.fx[]`。点击、按钮和拖放路径都遵守此顺序。
+- **音频所有权：** `js/audio.js` 保持 Web Audio 合成，无外部音频文件。菜单场景为 `menu`，地图为 `map`，常规战斗为 `battle`，精英和 Boss 分别为 `elite`、`boss`。FX 重绘后按胜利/奖励/幕间、失败、非战斗、低生命、遭遇类型的顺序选择 `victory`、`menu`、`map`、`lowHP`、`elite` / `boss` / `battle`。命中在 FX `strike` 时刻播放并将 `hitSize` 的 0–3 档传给 `E.audio.sfx`；保留 slash 的四分之一 `strike` 时点及 `E.audio.duck`。
+- 设置 UI 的音量继续使用 `data-audio-volume` 和 `E.audio.setVolume`。减少动态范围复选框使用 `data-audio-reduced-dynamics`，由 `E.audio.reducedDynamics` 初始化、`syncAudioControls()` 同步，并委托调用 `E.audio.setReducedDynamics(checked)`；该设置持久化在既有 `emberspire.settings` 中。新机制若需要独立音色，使用 `registerSfx` / `unregisterSfx` 和合成音色配方。本次余烬机制沿用现有音效与 FX，不新增音色或音频文件。
+- `index.html`、`build.py` 和 `tests/` 未有 lane 侧内容改动，保留主项目版本；由整合后的 `build.py` 生成 `dist/ember-spire-single.html` 与 `versions/v10.html`，两者须逐字节一致。
+
+以下保留 v9 及更早版本的接口约定。
 
 ## v9 整合补充（2026-12-16）
 

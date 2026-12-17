@@ -1,0 +1,86 @@
+{
+  "test": "v10 integrated UI/audio/orientation/offline",
+  "cases": [
+    {
+      "file": "index.html",
+      "initial": {
+        "version": "10.0.0",
+        "scene": "menu",
+        "saveVersion": 3
+      },
+      "scenes": {
+        "map": "map",
+        "battle": "battle",
+        "elite": "elite",
+        "boss": "boss",
+        "lowHp": "lowHP"
+      },
+      "persisted": {
+        "reducedDynamics": true,
+        "stored": true
+      },
+      "settingsAfterReload": true,
+      "settingsScreenshot": "shots/v10-audio/settings-844x390.png",
+      "hitTier": {
+        "kind": "hit",
+        "options": {
+          "tier": 2,
+          "pitch": 0.96,
+          "gain": 1
+        }
+      },
+      "portrait": {
+        "prompt": true,
+        "inert": true
+      },
+      "landscape": {
+        "prompt": false,
+        "inert": false,
+        "combat": true
+      }
+    },
+    {
+      "file": "versions/v10.html",
+      "initial": {
+        "version": "10.0.0",
+        "scene": "menu",
+        "saveVersion": 3
+      },
+      "scenes": {
+        "map": "map",
+        "battle": "battle",
+        "elite": "elite",
+        "boss": "boss",
+        "lowHp": "lowHP"
+      },
+      "persisted": {
+        "reducedDynamics": true,
+        "stored": true
+      },
+      "settingsAfterReload": true,
+      "settingsScreenshot": null,
+      "hitTier": {
+        "kind": "hit",
+        "options": {
+          "tier": 2,
+          "pitch": 0.96,
+          "gain": 1
+        }
+      },
+      "portrait": {
+        "prompt": true,
+        "inert": true
+      },
+      "landscape": {
+        "prompt": false,
+        "inert": false,
+        "combat": true
+      }
+    }
+  ],
+  "errors": [],
+  "external": [],
+  "failed": [],
+  "pass": true,
+  "browser": "160.0.8195.19"
+}

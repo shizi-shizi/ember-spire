@@ -1,0 +1,25 @@
+{
+  "reviewer": "Codex",
+  "comparisonSeed": 909090,
+  "comparison": "v9 and integrated v10 combat screenshots",
+  "viewed": true,
+  "viewports": [
+    "667x375",
+    "844x390",
+    "390x844",
+    "1440x900"
+  ],
+  "reviewedShots": [
+    "shots/v10-art/before/combat-667.png",
+    "shots/v10-art/after/combat-667.png",
+    "shots/v10-art/before/combat-844.png",
+    "shots/v10-art/after/combat-844.png",
+    "shots/v10-art/before/combat-390.png",
+    "shots/v10-art/after/combat-390.png",
+    "shots/v10-art/before/combat-1440.png",
+    "shots/v10-art/after/combat-1440.png",
+    "shots/v10-audio/settings-844x390.png"
+  ],
+  "findings": [],
+  "resolution": "No visual defect found. Recaptured the settings image after the temporary audio-unlock toast cleared."
+}

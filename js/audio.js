@@ -2,8 +2,8 @@
  'use strict';
 
  const stored=E.store.get('settings',{}),saved=stored&&typeof stored==='object'?stored:{};
- let muted=!!saved.muted,volume=clamp(Number.isFinite(Number(saved.volume))?Number(saved.volume):.78,0,1);
- let requestedScene='menu',started=false,starting=null,ctx=null,master=null,musicBus=null,sfxBus=null;
+ let muted=!!saved.muted,volume=clamp(Number.isFinite(Number(saved.volume))?Number(saved.volume):.78,0,1),reducedDynamics=!!saved.reducedDynamics;
+ let requestedScene='menu',started=false,starting=null,ctx=null,master=null,musicBus=null,sfxBus=null,dynamicsCompressor=null;
  let sceneQueued=false,activeTrack=null,unlockNotified=false,duckTimer=0,duckLevel=1;
  const unlockListeners=[];
  const sourcesByContext=new WeakMap();
@@ -63,22 +63,22 @@
   env.gain.exponentialRampToValueAtTime(.0001,at+duration);
   src.connect(filter);filter.connect(env);env.connect(out);rememberSource(c,src,track);src.start(at);src.stop(at+duration+.015);return src;
  }
- function outputChain(c,level){
+ function outputChain(c,level,reduce){
   const gain=c.createGain(),hp=c.createBiquadFilter(),comp=c.createDynamicsCompressor(),ceiling=c.createWaveShaper();
   gain.gain.value=level;
   hp.type='highpass';hp.frequency.value=100;hp.Q.value=-3; // Q in dB for Web Audio highpass
-  comp.threshold.value=-9;comp.knee.value=5;comp.ratio.value=7;comp.attack.value=.003;comp.release.value=.16;
+  comp.threshold.value=reduce?-22:-9;comp.knee.value=reduce?18:5;comp.ratio.value=reduce?9:7;comp.attack.value=reduce?.006:.003;comp.release.value=reduce?.24:.16;
   // Unity through +/-0.6, soft knee above it, including simultaneous full-volume cues.
   ceiling.curve=Float32Array.from({length:2049},(_,i)=>{
    const x=i/1024-1,a=Math.abs(x);
    return a<=.6?x:Math.sign(x)*(.6+.34*Math.tanh((a-.6)/.34));
   });
-  gain.connect(hp);hp.connect(comp);comp.connect(ceiling);ceiling.connect(c.destination);return gain;
+  gain.connect(hp);hp.connect(comp);comp.connect(ceiling);ceiling.connect(c.destination);return {gain,compressor:comp};
  }
- function buses(c,level){
-  const out=outputChain(c,level),music=c.createGain(),fx=c.createGain();
+ function buses(c,level,reduce=reducedDynamics){
+  const chain=outputChain(c,level,reduce),out=chain.gain,music=c.createGain(),fx=c.createGain();
   music.gain.value=MUSIC_GAIN;fx.gain.value=SFX_GAIN;music.connect(out);fx.connect(out);
-  return {out,music,fx};
+  return {out,music,fx,compressor:chain.compressor};
  }
  function scheduleBar(c,track,bar,at,end){
   // D minor, two four-bar phrases. The response ends on A major.
@@ -162,10 +162,10 @@
  }
  function persist(){
   const current=E.store.get('settings',{}),all=current&&typeof current==='object'?current:{};
-  E.store.set('settings',Object.assign({},all,{muted,volume:Number(volume.toFixed(3))}));
+  E.store.set('settings',Object.assign({},all,{muted,volume:Number(volume.toFixed(3)),reducedDynamics}));
  }
  function emitChange(){
-  const detail={muted,volume,scene:requestedScene};
+  const detail={muted,volume,reducedDynamics,scene:requestedScene};
   try{if(typeof window.CustomEvent==='function')window.dispatchEvent(new CustomEvent('ember-audio-change',{detail}));}catch(e){}
  }
  function notifyUnlock(ok){
@@ -176,7 +176,7 @@
   if(E.UI&&typeof E.UI.toast==='function')E.UI.toast(ok?(muted?'声音已就绪 · 当前静音':'声音已开启'):'此设备暂不支持音频');
  }
  function ensureBuses(){
-  ({out:master,music:musicBus,fx:sfxBus}=buses(ctx,muted?0:volume));
+  ({out:master,music:musicBus,fx:sfxBus,compressor:dynamicsCompressor}=buses(ctx,muted?0:volume,reducedDynamics));
  }
  function duckMusic(level,duration){
   if(!started||!ctx||!musicBus||muted)return false;
@@ -193,22 +193,58 @@
  }
 
  const sfxAlias={card:'cardPlay',draw:'cardDraw',click:'uiClick',ui:'uiClick','shield-break':'shieldBreak',blockBreak:'shieldBreak'};
- const cents=[0,49,-34,21,-57,36,-17];
- const varied=new Set(['hit','block','slash','shieldBreak','death','burn','fire','poison','cardPlay','cardDraw','uiClick']);
- const variations=new WeakMap(),lastCue=new Map();
+ const varied=new Set(['hit','block','slash','shieldBreak','death','burn','fire','poison','cardPlay','cardDraw','uiClick','heal','ultimate','victory','defeat']);
+ const variations=new WeakMap(),lastCue=new Map(),customSfx=new Map();
+ const reservedSfx=new Set(['cardPlay','cardDraw','uiClick','slash','hit','block','shieldBreak','death','burn','poison','fire','heal','reward','victory','defeat','ultimate','turn','upgrade']);
+ function cleanRecipe(recipe){
+  if(!recipe||typeof recipe!=='object')return null;
+  const tones=Array.isArray(recipe.tones)?recipe.tones.slice(0,12).filter(x=>x&&Number.isFinite(Number(x.hz))&&Number(x.hz)>=80).map(x=>({
+   hz:clamp(Number(x.hz),80,7600),at:clamp(Number(x.at)||0,0,3),duration:clamp(Number(x.duration)||.12,.025,1.2),
+   gain:clamp(Number(x.gain)||.05,.001,.18),wave:['sine','triangle','square','sawtooth'].includes(x.wave)?x.wave:'triangle',
+   attack:clamp(Number(x.attack)||.008,.003,.3),release:clamp(Number(x.release)||.09,.025,.6),filter:!!x.filter,cutoff:clamp(Number(x.cutoff)||2600,160,9000)
+  })):[];
+  const noises=Array.isArray(recipe.noises)?recipe.noises.slice(0,6).filter(Boolean).map(x=>({
+   at:clamp(Number(x.at)||0,0,3),duration:clamp(Number(x.duration)||.08,.02,.7),gain:clamp(Number(x.gain)||.025,.001,.12),
+   filter:['lowpass','bandpass','highpass'].includes(x.filter)?x.filter:'bandpass',cutoff:clamp(Number(x.cutoff)||2200,160,9000)
+  })):[];
+  return tones.length||noises.length?{tones,noises}:null;
+ }
+ function registerSfx(name,recipe){
+  const key=typeof name==='string'?name.trim():'';
+  if(!/^[a-z][a-zA-Z0-9_-]{0,47}$/.test(key)||reservedSfx.has(key)||Object.prototype.hasOwnProperty.call(sfxAlias,key))return false;
+  const normalized=cleanRecipe(recipe);if(!normalized)return false;
+  customSfx.set(key,normalized);return true;
+ }
+ function unregisterSfx(name){return typeof name==='string'?customSfx.delete(name.trim()):false;}
+ function hitGrade(options){
+  const named={light:0,small:0,medium:1,heavy:2,ember:3,critical:3,ultimate:3};
+  if(typeof options.tier==='string'&&Object.prototype.hasOwnProperty.call(named,options.tier))return named[options.tier];
+  const raw=options.tier??options.damageTier;
+  if(raw!==undefined&&Number.isFinite(Number(raw)))return clamp(Math.floor(Number(raw)),0,3);
+  if(Number(options.pitch)>=1.1)return 3;
+  if(Number(options.pitch)>0&&Number(options.pitch)<=.97)return 2;
+  return 1;
+ }
  function scheduleSfx(c,out,kind,at,track,end,options){
   kind=sfxAlias[kind]||kind;options=options||{};
   const level=clamp(Number(options.gain??1),0,1.15);
   if(!level)return false;
   let pitch=Number(options.pitch)||1;
-  if(varied.has(kind)){
+  if(varied.has(kind)||customSfx.has(kind)){
    if(!variations.has(c))variations.set(c,new Map());
-   const count=variations.get(c),i=count.get(kind)||0;
-   pitch*=Math.pow(2,cents[i]/1200);count.set(kind,(i+1)%cents.length);
+   const count=variations.get(c),previous=count.get(kind);let cents=(Math.random()*70)-35;
+   if(previous!==undefined&&Math.abs(cents-previous)<7)cents=cents<0?cents-11:cents+11;
+   cents=clamp(cents,-46,46);count.set(kind,cents);pitch*=Math.pow(2,cents/1200);
   }
   pitch=clamp(pitch,.75,1.6);
   const ping=(freq,offset,dur,gain,type,extras)=>{const opts=Object.assign({freq:freq*pitch,type:type||'sine',gain:gain*level,attack:.006,decay:.05,sustain:.18,release:.07},extras||{});if(extras&&extras.endFreq)opts.endFreq=extras.endFreq*pitch;return voice(c,out,at+offset,dur,opts,track,end);};
   const noiseAt=(offset,dur,peak,filterType,cutoff)=>noise(c,out,at+offset,dur,peak*level,filterType,Math.min(c.sampleRate*.45,cutoff*pitch),track,end);
+  const recipe=customSfx.get(kind);
+  if(recipe){
+   recipe.tones.forEach(t=>voice(c,out,at+t.at,t.duration,{freq:t.hz*pitch,type:t.wave,gain:t.gain*level,attack:t.attack,decay:Math.min(.16,t.duration*.55),sustain:.12,release:t.release,filter:t.filter,cutoff:Math.min(c.sampleRate*.45,t.cutoff*pitch)},track,end));
+   recipe.noises.forEach(n=>noiseAt(n.at,n.duration,n.gain,n.filter,n.cutoff));
+   return true;
+  }
   switch(kind){
    case 'cardPlay':
     ping(660,0,.085,.14,'triangle');ping(990,.065,.12,.095,'sine');noiseAt(0,.045,.023,'highpass',2800);break;
@@ -217,11 +253,12 @@
    case 'slash':
     noiseAt(0,.22,.15,'bandpass',3600);
     ping(1280,0,.2,.105,'sawtooth',{endFreq:260,attack:.004,decay:.12,sustain:.08,release:.08,filter:true,cutoff:5100,cutoffEnd:500});break;
-   case 'hit':
-    // Short crack, descending body and a quieter octave for small speakers.
-    noiseAt(0,.054,.133,'bandpass',2180);
-    ping(245,0,.118,.177,'sine',{endFreq:123,attack:.003,decay:.085,sustain:.055,release:.065});
-    ping(496,.004,.079,.062,'triangle',{endFreq:224,attack:.003,decay:.046,sustain:.05});break;
+   case 'hit':{
+    // Grade changes body weight and brightness while keeping a phone-speaker harmonic.
+    const grade=hitGrade(options),body=[278,248,214,182][grade],crack=[.108,.118,.13,.142][grade];
+    noiseAt(0,.054,crack,'bandpass',[2580,2380,2110,1840][grade]);
+    ping(body,0,.118,[.15,.16,.17,.18][grade],'sine',{endFreq:Math.max(112,body*.5),attack:.003,decay:.085,sustain:.055,release:.065});
+    ping(body*2,.004,.079,[.052,.055,.06,.064][grade],'triangle',{endFreq:body*.91,attack:.003,decay:.046,sustain:.05});break;}
    case 'block':
     noiseAt(0,.054,.084,'bandpass',3400);
     ping(510,0,.17,.113,'triangle',{attack:.003,release:.13});
@@ -276,12 +313,25 @@
   const n=Number(value);if(!Number.isFinite(n))return volume;
   volume=clamp(n,0,1);persist();if(master&&!muted)master.gain.setTargetAtTime(volume,ctx.currentTime,.035);emitChange();return volume;
  }
+ function setReducedDynamics(value){
+  reducedDynamics=!!value;persist();
+  if(dynamicsCompressor&&ctx&&ctx.state!=='closed'){
+   const now=ctx.currentTime,mode=reducedDynamics;
+   dynamicsCompressor.threshold.setTargetAtTime(mode?-22:-9,now,.025);
+   dynamicsCompressor.knee.setTargetAtTime(mode?18:5,now,.025);
+   dynamicsCompressor.ratio.setTargetAtTime(mode?9:7,now,.025);
+   dynamicsCompressor.attack.setTargetAtTime(mode?.006:.003,now,.025);
+   dynamicsCompressor.release.setTargetAtTime(mode?.24:.16,now,.025);
+  }
+  emitChange();return reducedDynamics;
+ }
  const audio={
   get currentScene(){return requestedScene;},
   get layers(){return activeTrack?Object.fromEntries(stems.map(k=>[k,activeTrack.nodes[k].gain.value])):{};},
   get started(){return started;},
   get muted(){return muted;},set muted(v){setMuted(v);},
   get volume(){return volume;},set volume(v){setVolume(v);},
+  get reducedDynamics(){return reducedDynamics;},set reducedDynamics(v){setReducedDynamics(v);},
   backend:'silent',
   start(){
    if(started){if(ctx&&ctx.state==='suspended')return ctx.resume().then(()=>true).catch(()=>false);return Promise.resolve(true);}
@@ -320,6 +370,9 @@
   duck(level,duration){try{return duckMusic(level,duration);}catch(e){return false;}},
   toggle(){return setMuted(!muted);},
   setVolume,
+  setReducedDynamics,
+  registerSfx,unregisterSfx,
+  get registeredSfx(){return [...customSfx.keys()];},
   onUnlock(fn){if(typeof fn!=='function')return()=>{};unlockListeners.push(fn);if(unlockNotified){try{fn({ok:this.backend==='native',backend:this.backend,muted,volume});}catch(e){}}return()=>{const i=unlockListeners.indexOf(fn);if(i>=0)unlockListeners.splice(i,1);};},
   hooks:{cardPlay:'cardPlay',cardDraw:'cardDraw',slash:'slash',hit:'hit',block:'block',shieldBreak:'shieldBreak',death:'death',burn:'burn',poison:'poison',fire:'fire',heal:'heal',uiClick:'uiClick',reward:'reward',victory:'victory',defeat:'defeat',ultimate:'ultimate',elite:'upgrade',boss:'ultimate'},
   async _renderOffline(options){
@@ -327,7 +380,7 @@
    if(!Offline)throw new Error('OfflineAudioContext unavailable');
    const kind=options.sfx,sceneName=normalizeScene(options.scene||'menu'),seconds=Math.max(.2,Number(options.duration)||(kind?2:12)),rate=48000;
    const c=new Offline(2,Math.ceil(seconds*rate),rate);c.__emberEnd=seconds;
-   const {music,fx}=buses(c,options.volume===undefined?.78:clamp(options.volume,0,1));
+   const {music,fx}=buses(c,options.volume===undefined?volume:clamp(options.volume,0,1),options.reducedDynamics===undefined?reducedDynamics:!!options.reducedDynamics);
    const events=Array.isArray(options.events)?options.events:[];
    if(options.scene||(!kind&&!Array.isArray(options.events))){
     const track=score(c,music,sceneName);

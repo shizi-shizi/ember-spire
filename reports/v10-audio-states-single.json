@@ -1,0 +1,605 @@
+{
+  "test": "states",
+  "file": "versions/v10.html",
+  "browser": "160.0.8195.19",
+  "created": "2026-12-16T23:21:53.584Z",
+  "sha256": {
+    "versions/v10.html": "39730bedae3855c46b3324841c0f62f506c27a36224986fe7d4716503b5093b3",
+    "js/audio.js": "0f429682995f625dab1b3ce95e7e7015b7c0b0cac6b3b6fd600666b6064cccd7",
+    "js/fx.js": "a38ee9f2b9172581657f70ba97b33c8d64a7237c2f0d47a22c638cf5974280ee",
+    "tools/v10-audio-lab.cjs": "d7b37fe8bdd45e3e883827089678556ca9429fcf2b2819fe74d561c5c48b9a41",
+    "tools/v10-audio-states.cjs": "dd3d00b5ded01dc8145ee3888ab05ab8a540aff29798e0c9a6c1509f5f18410e"
+  },
+  "external": [],
+  "failed": [],
+  "errors": [],
+  "pass": true,
+  "states": [
+    {
+      "phase": "menu",
+      "scene": "menu"
+    },
+    {
+      "phase": "map",
+      "scene": "map",
+      "sceneMatches": true,
+      "gains": [
+        [
+          "hearth",
+          0.3017
+        ],
+        [
+          "flute",
+          0.2194
+        ],
+        [
+          "lute",
+          0.1759
+        ],
+        [
+          "drums",
+          0.019
+        ],
+        [
+          "strings",
+          0
+        ],
+        [
+          "horn",
+          0
+        ],
+        [
+          "pulse",
+          0
+        ],
+        [
+          "chimes",
+          0.0524
+        ]
+      ],
+      "sharedTransport": true,
+      "mute": false,
+      "volume": 0.78,
+      "saveVersion": 3
+    },
+    {
+      "phase": "fight",
+      "scene": "battle",
+      "sceneMatches": true,
+      "gains": [
+        [
+          "hearth",
+          0.5248
+        ],
+        [
+          "flute",
+          0.2691
+        ],
+        [
+          "lute",
+          0.4082
+        ],
+        [
+          "drums",
+          0.1457
+        ],
+        [
+          "strings",
+          0.0716
+        ],
+        [
+          "horn",
+          0
+        ],
+        [
+          "pulse",
+          0
+        ],
+        [
+          "chimes",
+          0.0841
+        ]
+      ],
+      "sharedTransport": true,
+      "mute": false,
+      "volume": 0.78,
+      "saveVersion": 3
+    },
+    {
+      "phase": "elite",
+      "scene": "elite",
+      "sceneMatches": true,
+      "gains": [
+        [
+          "hearth",
+          0.5831
+        ],
+        [
+          "flute",
+          0.2815
+        ],
+        [
+          "lute",
+          0.387
+        ],
+        [
+          "drums",
+          0.298
+        ],
+        [
+          "strings",
+          0.2306
+        ],
+        [
+          "horn",
+          0.0538
+        ],
+        [
+          "pulse",
+          0
+        ],
+        [
+          "chimes",
+          0.069
+        ]
+      ],
+      "sharedTransport": true,
+      "mute": false,
+      "volume": 0.78,
+      "saveVersion": 3
+    },
+    {
+      "phase": "elite low health",
+      "scene": "lowHP",
+      "sceneMatches": true,
+      "gains": [
+        [
+          "hearth",
+          0.61
+        ],
+        [
+          "flute",
+          0.2823
+        ],
+        [
+          "lute",
+          0.3587
+        ],
+        [
+          "drums",
+          0.2975
+        ],
+        [
+          "strings",
+          0.2521
+        ],
+        [
+          "horn",
+          0.0643
+        ],
+        [
+          "pulse",
+          0.0692
+        ],
+        [
+          "chimes",
+          0.0634
+        ]
+      ],
+      "sharedTransport": true,
+      "mute": false,
+      "volume": 0.78,
+      "saveVersion": 3
+    },
+    {
+      "phase": "elite recovered",
+      "scene": "elite",
+      "sceneMatches": true,
+      "gains": [
+        [
+          "hearth",
+          0.6406
+        ],
+        [
+          "flute",
+          0.2902
+        ],
+        [
+          "lute",
+          0.3396
+        ],
+        [
+          "drums",
+          0.3667
+        ],
+        [
+          "strings",
+          0.3323
+        ],
+        [
+          "horn",
+          0.0946
+        ],
+        [
+          "pulse",
+          0.0829
+        ],
+        [
+          "chimes",
+          0.0555
+        ]
+      ],
+      "sharedTransport": true,
+      "mute": false,
+      "volume": 0.78,
+      "saveVersion": 3
+    },
+    {
+      "phase": "boss",
+      "scene": "boss",
+      "sceneMatches": true,
+      "gains": [
+        [
+          "hearth",
+          0.6615
+        ],
+        [
+          "flute",
+          0.2621
+        ],
+        [
+          "lute",
+          0.3028
+        ],
+        [
+          "drums",
+          0.4461
+        ],
+        [
+          "strings",
+          0.3915
+        ],
+        [
+          "horn",
+          0.1928
+        ],
+        [
+          "pulse",
+          0.0725
+        ],
+        [
+          "chimes",
+          0.0608
+        ]
+      ],
+      "sharedTransport": true,
+      "mute": false,
+      "volume": 0.78,
+      "saveVersion": 3
+    },
+    {
+      "phase": "boss low health",
+      "scene": "lowHP",
+      "sceneMatches": true,
+      "gains": [
+        [
+          "hearth",
+          0.6983
+        ],
+        [
+          "flute",
+          0.2584
+        ],
+        [
+          "lute",
+          0.258
+        ],
+        [
+          "drums",
+          0.4252
+        ],
+        [
+          "strings",
+          0.4034
+        ],
+        [
+          "horn",
+          0.2069
+        ],
+        [
+          "pulse",
+          0.1871
+        ],
+        [
+          "chimes",
+          0.0545
+        ]
+      ],
+      "sharedTransport": true,
+      "mute": false,
+      "volume": 0.78,
+      "saveVersion": 3
+    },
+    {
+      "phase": "boss recovered",
+      "scene": "boss",
+      "sceneMatches": true,
+      "gains": [
+        [
+          "hearth",
+          0.7125
+        ],
+        [
+          "flute",
+          0.2285
+        ],
+        [
+          "lute",
+          0.2254
+        ],
+        [
+          "drums",
+          0.4898
+        ],
+        [
+          "strings",
+          0.4451
+        ],
+        [
+          "horn",
+          0.2989
+        ],
+        [
+          "pulse",
+          0.1734
+        ],
+        [
+          "chimes",
+          0.0616
+        ]
+      ],
+      "sharedTransport": true,
+      "mute": false,
+      "volume": 0.78,
+      "saveVersion": 3
+    },
+    {
+      "phase": "reward",
+      "scene": "victory",
+      "sceneMatches": true,
+      "gains": [
+        [
+          "hearth",
+          0.747
+        ],
+        [
+          "flute",
+          0.2592
+        ],
+        [
+          "lute",
+          0.2399
+        ],
+        [
+          "drums",
+          0.4312
+        ],
+        [
+          "strings",
+          0.3892
+        ],
+        [
+          "horn",
+          0.2952
+        ],
+        [
+          "pulse",
+          0.1463
+        ],
+        [
+          "chimes",
+          0.1927
+        ]
+      ],
+      "sharedTransport": true,
+      "mute": false,
+      "volume": 0.78,
+      "saveVersion": 3
+    },
+    {
+      "phase": "victory result",
+      "scene": "victory",
+      "sceneMatches": true,
+      "gains": [
+        [
+          "hearth",
+          0.7788
+        ],
+        [
+          "flute",
+          0.2939
+        ],
+        [
+          "lute",
+          0.2588
+        ],
+        [
+          "drums",
+          0.3635
+        ],
+        [
+          "strings",
+          0.3281
+        ],
+        [
+          "horn",
+          0.2771
+        ],
+        [
+          "pulse",
+          0.1233
+        ],
+        [
+          "chimes",
+          0.3194
+        ]
+      ],
+      "sharedTransport": true,
+      "mute": false,
+      "volume": 0.78,
+      "saveVersion": 3
+    },
+    {
+      "phase": "rapid interrupt to map",
+      "scene": "map",
+      "sceneMatches": true,
+      "gains": [
+        [
+          "hearth",
+          0.7978
+        ],
+        [
+          "flute",
+          0.3109
+        ],
+        [
+          "lute",
+          0.3131
+        ],
+        [
+          "drums",
+          0.3359
+        ],
+        [
+          "strings",
+          0.2957
+        ],
+        [
+          "horn",
+          0.255
+        ],
+        [
+          "pulse",
+          0.1111
+        ],
+        [
+          "chimes",
+          0.3327
+        ]
+      ],
+      "sharedTransport": true,
+      "mute": false,
+      "volume": 0.78,
+      "saveVersion": 3
+    },
+    {
+      "phase": "rapid interrupt to menu",
+      "scene": "menu",
+      "sceneMatches": true,
+      "gains": [
+        [
+          "hearth",
+          0.8205
+        ],
+        [
+          "flute",
+          0.3881
+        ],
+        [
+          "lute",
+          0.2914
+        ],
+        [
+          "drums",
+          0.2982
+        ],
+        [
+          "strings",
+          0.2625
+        ],
+        [
+          "horn",
+          0.2264
+        ],
+        [
+          "pulse",
+          0.0987
+        ],
+        [
+          "chimes",
+          0.3088
+        ]
+      ],
+      "sharedTransport": true,
+      "mute": false,
+      "volume": 0.78,
+      "saveVersion": 3
+    }
+  ],
+  "firstTouchUnlock": [
+    {
+      "name": "ember-audio-unlocked",
+      "detail": {
+        "ok": true,
+        "backend": "native",
+        "muted": false,
+        "volume": 0.78
+      }
+    },
+    {
+      "name": "ember-audio-ready",
+      "detail": {
+        "ok": true,
+        "backend": "native",
+        "muted": false,
+        "volume": 0.78
+      }
+    }
+  ],
+  "registry": {
+    "accepted": true,
+    "reserved": false,
+    "invalid": false,
+    "peak": 0.24593687057495117,
+    "removed": true,
+    "unknownPeak": 0,
+    "registered": []
+  },
+  "persistence": {
+    "persisted": {
+      "muted": false,
+      "volume": 0.42,
+      "reducedDynamics": true
+    },
+    "settings": {
+      "volume": 0.42,
+      "muted": true,
+      "reducedDynamics": true,
+      "scene": "menu"
+    }
+  },
+  "mapUsesSeparateScore": true,
+  "mutedMixStopped": true,
+  "legacyArchives": [
+    {
+      "sourceVersion": 1,
+      "loaded": {
+        "version": 3,
+        "seed": 790701,
+        "phase": "map",
+        "valid": true
+      },
+      "sourceBytes": 2892
+    },
+    {
+      "sourceVersion": 2,
+      "loaded": {
+        "version": 3,
+        "seed": 790702,
+        "phase": "map",
+        "valid": true
+      },
+      "sourceBytes": 2980
+    }
+  ]
+}

@@ -1,42 +1,40 @@
-# 《烬塔 EMBER SPIRE》v9 整合验收
+# 《烬塔 EMBER SPIRE》v10 整合验收
 
-FINAL: ready · 9.0.0 · 存档 schema 3 · 基线 `606a106` · 2026-12-16
+FINAL: ready · 10.0.0 · 存档 schema 3 · v9 基线 `269ace4`
 
-[网页版](https://shizi-shizi.github.io/ember-spire/) · [单文件](versions/v9.html) · [更新说明](CHANGELOG.md) · [接口约定](INTERFACES.md)
+[网页版](https://shizi-shizi.github.io/ember-spire/) · [单文件](versions/v10.html) · [更新说明](CHANGELOG.md) · [接口约定](INTERFACES.md)
 
-## 发布包与玩法
+本次整合按文件所有权合并四条 v10 lane。整合过程与冲突决定记录在 [`STATUS-V10-INTEGRATE.md`](../hidden_files/work/STATUS-V10-INTEGRATE.md)。完整汇总证据见 [`reports/v10-integration-verification.json`](reports/v10-integration-verification.json)。
 
-- 两幕塔主奖励后各可立一约。三项选择各有收益和代价，第二次立约决定最终守门人。接通六项遗物联动、战斗徽记、图鉴及战绩复盘。已有存档键保持不变。
-- [正式构建](reports/v9-build.json) 为 5,875,132 字节。核对了 `dist/ember-spire-single.html`、`versions/v9.html` 和离线迁移测试独立构建的单文件，三者逐字节一致。SHA-256 为 `4aba06cb036a498e9e68f1a0c7cb1cc9c319cb93410f7b1e40d6f6f7beb53139`。
-- JavaScript 语法、引擎及资源测试通过。清单共 229 项，含 194 个 SVG 和 35 个 WebP，打包后为 208 个唯一资源及 21 个别名。保留 v1 至 v8 快照、原入口和构建脚本。
+## 发布包与内容
 
-## 规则、平衡与存档
+- 最终单文件为 4,719,022 bytes，SHA-256 为 `39730bedae3855c46b3324841c0f62f506c27a36224986fe7d4716503b5093b3`。`versions/v10.html` 与 `dist/ember-spire-single.html` 逐字节一致。打包含 208 个唯一资源与 21 个兼容别名，图片字节不变。构建记录见 [`reports/v10-integration-build.json`](reports/v10-integration-build.json)。
+- 内容包括 128 张牌、53 件遗物、32 个事件、30 种敌人与 3 位角色。新增余烬转化牌、余烬回环、窑心账页和守炉监使用既有存档 schema 与图鉴通道。
+- 美术合并包含 28 张角色与敌人 WebP、108 张卡牌 SVG、双幕战斗绘景、CSS 与内嵌美术清单。特效保留原事件接口和 DOM 钩子。音频通过 Web Audio 合成，加入音乐场景、四级命中和减少动态范围设置。
+
+## 规则、平衡与兼容
 
 | 检查 | 结果 |
 | --- | --- |
-| [深度规则](reports/v9-depth-engine.json) | 29/29 通过。复核报告输入哈希，沿用原结果。 |
-| [固定种子模拟](reports/v9-depth-balance.json) | 1,200 局，403 胜，33.58%，0 超时。达到 25–45% 目标。仅反映脚本策略。 |
-| [包与输入校验](reports/v9-depth-verification.json) | 源文件与输入哈希吻合。界面修正未改动模拟或规则测试输入，保留两份原报告。 |
-| [离线兼容](reports/v9-depth-offline.json) | 文件夹、单文件各 61/61 自检通过。从 v1、v2、v2.1、v3 至 v8 共 9 个版本迁移 38/38 通过，含 v8 周挑战。两幕立约存档均能重载。 |
-| [实际控件](reports/v9-controls.json) | 在 v8 通过触控开局、设置音量、静音和自动全屏，进入战斗。两种 v9 版本各自续玩第 2 回合，修改音量与静音，进入第 3 回合。重载后战斗和设置均保留。 |
-
-两组离线测试均记录 0 外部请求、0 请求失败、0 页面异常。控件测试只通过界面操作，不写入测试存档。
+| JavaScript 与 Python 语法 | `js/` 和 `tools/` 中 83 个 JS/CJS 文件、`tests/` 中 29 个 JS/CJS 文件及构建与美术 Python 工具通过。汇总见 [`reports/v10-integration-verification.json`](reports/v10-integration-verification.json)。 |
+| 引擎与美术资源 | 引擎自检 68/68 通过。资源测试校验 229 项哈希、194 个 SVG、35 个 WebP 和本地引用。见 [`reports/v10-integration-engine-test.json`](reports/v10-integration-engine-test.json)、[`reports/v10-integration-assets-test.json`](reports/v10-integration-assets-test.json)。 |
+| 深度规则 | 68/68 通过。复核余烬转化、每回合返烬、窑心账页和守炉监循环，数量为 128/53/32/30。见 [`reports/v10-depth-engine.json`](reports/v10-depth-engine.json)。 |
+| 固定种子模拟 | 1,200 局中获胜 373 局，通关率 31.08%，零超时。见 [`reports/v10-depth-balance.json`](reports/v10-depth-balance.json)。结果代表报告内的贪心策略。 |
+| 旧档与离线 | v1 至 v9 共 10 种来源，包含 v2.1。文件夹版与单文件版共 44 个迁移用例通过，外部请求、失败请求与页面错误均为零。存档可继续游玩。见 [`reports/v10-depth-offline.json`](reports/v10-depth-offline.json)。 |
+| 设置、场景与旋转 | 文件夹版和 v10 单文件均验证场景切换、命中档位、减少动态范围持久化，以及竖屏提示和横屏恢复。见 [`reports/v10-integration-browser.json`](reports/v10-integration-browser.json)。 |
 
 ## 画面与性能
 
-- 已逐张检查 [7 张整合截图](reports/v9-integration-shots.json)。对照 v8 与 v9 的 667×375、844×390 横屏和 390×844 竖屏，并检查 v9 的 1440×900 桌面画面。战斗意图、血条、手牌和结束回合按钮可见，竖屏显示旋转提示。长牌文保留省略及详情查看。截图过程无外部请求、失败或页面异常。
-- 另查出 667×375 立约第三项描述被页脚遮挡。已拓宽三选一事件栏、压缩留白并复查两幕截图。[文件夹](reports/v9-art-check-folder.json) 和 [单文件](reports/v9-art-check-single.json) 三个尺寸均通过，覆盖 31 个事件、69 个选项、114 项图鉴和 252 种基础及升级牌面。测试同时检查整张立约按钮的可见范围。
-- 两幕战斗各用一张预合成背景保留远景与绘景，减少全屏图层重复合成。下表为 [最终整合测量](reports/v9-integrated-performance.json)，使用无头 Chromium 160、前台触控、DPR 1、声音开启。六项 rAF 帧间隔 p95 均达到 ≤17 ms。结果仅代表该测试环境，未在实体手机上测量。
-
-| 视口 | 空闲 | 特效 | 全量重绘 |
-| --- | ---: | ---: | ---: |
-| 844×390 | 16.8 ms | 16.8 ms | 16.8 ms |
-| 667×375 | 16.8 ms | 16.8 ms | 16.8 ms |
-
-[战斗截图](docs/screenshots/v9-battle-844x390.webp) · [立约截图](docs/screenshots/v9-vow-667x375.webp) · 七张原图在本地 `shots/v9-integration/`，可通过 `node tools/v9-integration-shots.cjs` 重新生成。
+- 以种子 909090 对照 v9 与整合 v10，分别生成 34 张截图。覆盖 667×375、844×390、390×844 和 1440×900。已查看四个尺寸的前后战斗画面和减少动态范围设置页，没有发现待修视觉缺陷。截图、复核记录和报告位于 [`shots/v10-art/`](shots/v10-art/) 与 [`reports/v10-integration-visual-review.json`](reports/v10-integration-visual-review.json)。竖屏提示和横屏恢复均通过。
+- 最终整合帧间隔的 `requestAnimationFrame` p95 在 667×375 与 844×390 的空闲、特效和全量重绘下均为 16.7–16.8 ms，达到 ≤17 ms 目标。该结果来自 Chromium 测试环境，并非实体手机测量。详见 [`reports/v10-fx-performance.json`](reports/v10-fx-performance.json)。
+- FX 浏览器流程覆盖桌面、横屏手机、紧凑横屏、双幕通关、读档续玩与本地回退。FX 与音频离线报告均未记录外部请求。详见 [`reports/v10-fx-browser.json`](reports/v10-fx-browser.json)、[`reports/v10-fx-offline.json`](reports/v10-fx-offline.json) 和 [`reports/v10-audio-offline.json`](reports/v10-audio-offline.json)。
 
 ## 音频
 
-**仅做自动测量，无人试听。** [文件夹](reports/v9-audio-levels.json) 和 [正式单文件](reports/v9-audio-levels-single.json) 的 48 kHz 双声道测量覆盖 7 个场景、18 个音效和 42 次切换。场景 RMS 跨度 1.3214 dB，切换相邻窗口最大变化 1.6041 dB。[文件夹状态](reports/v9-audio-states.json) 与 [单文件状态](reports/v9-audio-states-single.json) 检查通过。未评价主观听感。
+**仅做自动测量，无人试听。** 48 kHz 双声道报告覆盖 7 个音乐场景、18 个音效、4 级命中与 42 组转场。场景 RMS 跨度为 1.3214 dB，转场最大相邻 1 秒窗变化为 1.6041 dB。文件夹版与 v10 单文件的状态、持久化和离线检查通过。数据来自 [`reports/v10-audio-levels.json`](reports/v10-audio-levels.json)、[`reports/v10-audio-states.json`](reports/v10-audio-states.json)、[`reports/v10-audio-levels-single.json`](reports/v10-audio-levels-single.json) 与 [`reports/v10-audio-states-single.json`](reports/v10-audio-states-single.json)。
 
-美术和音频分支的独立构建、早期帧率及图层对照报告保留供追溯。发布包大小、哈希及帧间隔以上述正式构建与最终整合报告为准。
+## 整合记录
+
+- `INTERFACES.md` 保留 art lane 的 v10 追加内容，并补全 FX、depth、audio 的合并接口。`index.html`、`build.py` 与 `tests/` 在四条 lane 中均与主项目字节一致，因此保持原样。
+- FX 浏览器脚本初次使用了 v9 平衡报告中的胜利种子，该局在 v10 内容下会失败。整合时改为从 v10 平衡报告选择胜利种子，完整双幕流程随后通过。脚本和最终报告均已更新。
+- 音频音色未为新玩法额外注册。新机制沿用现有状态、燃牌和余烬音效，符合 depth lane 的接口说明。

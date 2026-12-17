@@ -1,5 +1,13 @@
 # Changelog
 
+## 10.0.0 · v10 — 2026-12-16
+
+- Added ember conversion cards and the Ember Sieve relic, plus the Kiln Ledger event and Kiln Marshal elite. The release contains 128 cards, 53 relics, 32 events, and 30 enemies while retaining save schema 3.
+- Refined character and enemy portraits, all 108 card illustrations, both combat scenes, and the shared interface materials. Added tiered anticipation, impact, and recovery effects while preserving existing FX event and save interfaces.
+- Added seven adaptive music scenes, tiered hit sounds, custom synthesized sound registration, and a persistent reduced-dynamics setting. Audio was measured automatically. Nobody listened to it.
+- Verified v1–v9 save migration, including v2.1, with 44 folder and single-file cases. The fixed-seed run cleared 373 of 1,200 games (31.08%) with zero timeouts.
+- Released a 4,719,022-byte single file with 208 unique resources and 21 compatibility aliases. Its contents match `dist/ember-spire-single.html` byte for byte. Final phone-size rAF p95 measurements were 16.7–16.8 ms. Evidence is indexed in [STATUS.md](STATUS.md).
+
 ## 9.0.0 · v9 — 2026-12-16
 
 - Added two post-boss vow events. Choose one of three benefits and costs each time. The last choice determines the final guardian. Added four modifiers, three rare relics, six relic combinations, and battle and recap details.

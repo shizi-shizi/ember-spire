@@ -4,7 +4,7 @@
  const alive=r=>r.battle.enemies.filter(e=>e.hp>0);
  E.AI={
   incoming(r){return alive(r).reduce((sum,e)=>{const x=e.intent;if(!x||x.kind!=='attack')return sum;return sum+E.damageNumber(E.enemyAttack(r,e,x.n+(e.status.chargedDamage||0)),e.status,r.battle.status)*(x.hits||1);},0);},
-  cardValue(id,arch,up,temper){const c=E.getCard({id,up,temper}),weights={damage:1,block:.85,poison:2.5,burn:2.5,weak:3,vulnerable:3,draw:4,energy:5,ember:3,heal:2.3,strength:6,dex:6,thorns:5,regen:4,ritual:8,venom:8,emberturn:7,drawturn:8,burnstrike:5,afterglow:6,toxicstrike:7,comboshield:3,retaliate:5,retain:2,recoverBurn:4,damagePerBurn:3,chainEmber:2,empowerDraw:3,damageEmber:1.6,damagePoison:1.6,damageBlock:14,poisonDouble:4,blockPerBurn:2,blockPerPoison:3,cleanse:2,selfhurt:-1};let v=c.effects.reduce((s,e)=>s+(weights[e.kind]||1)*e.n*(e.hits||1)*(e.all?1.25:1),0)/(Math.max(.6,c.cost)+.5);if(c.arch===arch)v*=1.3;if(c.type==='能力')v*=.88;return v;},
+  cardValue(id,arch,up,temper){const c=E.getCard({id,up,temper}),weights={damage:1,block:.85,poison:2.5,burn:2.5,weak:3,vulnerable:3,draw:4,energy:5,ember:3,heal:2.3,strength:6,dex:6,thorns:5,regen:4,ritual:8,venom:8,emberturn:7,drawturn:8,burnstrike:5,afterglow:6,toxicstrike:7,comboshield:3,retaliate:5,retain:2,recoverBurn:4,damagePerBurn:3,chainEmber:2,empowerDraw:3,damageEmber:1.6,emberStrike:2.1,emberBlock:3,damagePoison:1.6,damageBlock:14,poisonDouble:4,blockPerBurn:2,blockPerPoison:3,cleanse:2,selfhurt:-1};let v=c.effects.reduce((s,e)=>s+(weights[e.kind]||1)*e.n*(e.hits||1)*(e.all?1.25:1),0)/(Math.max(.6,c.cost)+.5);if(c.arch===arch)v*=1.3;if(c.type==='能力')v*=.88;return v;},
   action(r){if(r.phase!=='battle')return null;const b=r.battle,enemies=alive(r);if(!enemies.length)return {type:'end'};if(b.played>=20)return {type:'end'};const incoming=this.incoming(r),deficit=Math.max(0,incoming-b.block),nearest=enemies.slice().sort((a,b)=>a.hp-b.hp)[0];
    if(b.ember>=6&&(incoming>0||enemies.some(e=>e.hp>15)))return {type:'ultimate'};
    // Set up visible recovery/chain payoffs before spending all energy on plays.
@@ -23,9 +23,11 @@
     case'damage':score+=ts.reduce((s,t)=>s+Math.min(t.hp,Math.max(0,E.damageNumber(n,b.status,t.status)*multi-t.block))*(t.hp<=E.damageNumber(n,b.status,t.status)*multi?1.5:1),0);break;
     case'damagePerBurn':score+=ts.reduce((s,t)=>s+Math.min(t.hp,Math.max(0,E.damageNumber(n*b.burnsThisTurn,b.status,t.status)-t.block)),0);break;
     case'damageEmber':score+=Math.min(enemy.hp,E.damageNumber(n+b.ember*(e.factor||1),b.status,enemy.status));break;
+    case'emberStrike':{const spent=Math.min(e.cap||0,b.ember);score+=Math.min(enemy.hp,E.damageNumber(n+spent*(e.factor||0),b.status,enemy.status));break;}
     case'damagePoison':score+=Math.min(enemy.hp,E.damageNumber(n+(enemy.status.poison||0),b.status,enemy.status));break;
     case'damageBlock':score+=Math.min(enemy.hp,b.block*n);break;
     case'block':score+=Math.min(deficit,n+(b.status.dex||0))*1.4+Math.max(0,n-deficit)*.05;break;
+    case'emberBlock':{const amount=n+Math.min(e.cap||0,b.ember)*(e.factor||0);score+=Math.min(deficit,amount+(b.status.dex||0))*1.4+Math.max(0,amount-deficit)*.05;break;}
     case'blockPerBurn':score+=Math.min(deficit,b.burnsTotal*n)*1.3;break;
     case'blockPerPoison':score+=Math.min(deficit,enemies.reduce((s,t)=>s+(t.status.poison||0),0)*n)*1.3;break;
     case'poison':score+=ts.reduce((s,t)=>s+Math.min(t.hp,n*2.5),0);break;case'burn':score+=ts.reduce((s,t)=>s+Math.min(t.hp,n*2),0);break;case'venom':score+=alive(r).reduce((s,t)=>s+Math.min(t.hp,n*10),0);break;
@@ -39,7 +41,7 @@
     case'ember':score+=n*(b.ember>=4?7:3);break;
     case'heal':score+=Math.min(r.maxHp-r.hp,n)*2;break;case'selfhurt':score-=n*2;break;case'cleanse':score+=['poison','burn','weak','vulnerable'].reduce((s,k)=>s+(b.status[k]||0)*2,0);break;
     default:score+=this.cardValue(card.id,c.arch,card.up)*(b.turn<4?1:.6)/c.effects.length;
-   }}score=score/(Math.max(.6,c.cost)+.5);if(score>bestScore){bestScore=score;best={type:'play',uid:card.uid,target:enemy.uid,empower:false};const value=c.effects.reduce((s,e)=>s+(['damage','block','poison','burn'].includes(e.kind)?e.n*(e.hits||1):0),0);best.empower=b.ember>=2&&b.ember<5&&value>=10;}}
+   }}score=score/(Math.max(.6,c.cost)+.5);if(score>bestScore){bestScore=score;best={type:'play',uid:card.uid,target:enemy.uid,empower:false};const value=c.effects.reduce((s,e)=>s+(['damage','emberStrike','block','emberBlock','poison','burn'].includes(e.kind)?e.n*(e.hits||1):0),0);best.empower=b.ember>=2&&b.ember<5&&value>=10;}}
    }
    if(best&&bestScore>.1){
     const c=E.getCard(b.hand.find(x=>x.uid===best.uid)),cycling=b.hand.length+b.draw.length+b.discard.length;
@@ -63,7 +65,7 @@
   reward(r,arch){let id=null,value=0;for(const cid of r.reward.cards){const v=this.cardValue(cid,arch,false);if(v>value){id=cid;value=v;}}return r.deck.length<14||value>(r.deck.length<18?8:12)?id:null;},
   nodeAction(r,arch){if(r.phase==='rest'){const upgrades=r.deck.filter(c=>!c.up).map(c=>({c,gain:this.cardValue(c.id,arch,true,c.temper)-this.cardValue(c.id,arch,false,c.temper)})).sort((a,b)=>b.gain-a.gain),upgrade=upgrades[0];let temper=null;for(const c of r.deck.filter(c=>!c.temper)){const base=this.cardValue(c.id,arch,c.up);for(const option of E.temperOptions[E.cards[c.id].arch]){const gain=this.cardValue(c.id,arch,c.up,option.id)-base;if(!temper||gain>temper.gain)temper={c,option,gain};}}if(r.hp<r.maxHp*.67||(!upgrade&&!temper))r.hp=Math.min(r.maxHp,r.hp+Math.ceil(r.maxHp*.3));else if(temper&&temper.gain>(upgrade?upgrade.gain:0)){temper.c.temper=temper.option.id;}else if(upgrade)upgrade.c.up=true;else if(temper)temper.c.temper=temper.option.id;r.phase='map';}
    else if(r.phase==='chest'){E.addRelic(r,r.chest);r.gold+=25;r.phase='map';}
-   else if(r.phase==='event'){const ev=E.events.find(e=>e.id===r.event),choices=ev.choices.map((c,i)=>({c,i})).filter(x=>!x.c.cost||r.gold>=x.c.cost);let pick=choices.find(x=>x.c.effects.some(e=>e.kind==='heal'&&r.hp<r.maxHp*.7));if(!pick)pick=choices.find(x=>x.c.effects.some(e=>e.kind==='relic'));if(!pick)pick=choices[choices.length-1];if(pick)E.applyEvent(r,pick.i);else r.phase='map';}
+   else if(r.phase==='event'){const ev=E.events.find(e=>e.id===r.event);if(ev.id==='kilnledger'){const hasConverter=r.deck.some(c=>['emberstrike','cinderward'].includes(c.id)),choice=!hasConverter&&r.hp>Math.max(12,r.maxHp*.45)?0:r.gold>=30&&!E.has(r,'embersieve')?1:2;E.applyEvent(r,choice);}else{const choices=ev.choices.map((c,i)=>({c,i})).filter(x=>!x.c.cost||r.gold>=x.c.cost);let pick=choices.find(x=>x.c.effects.some(e=>e.kind==='heal'&&r.hp<r.maxHp*.7));if(!pick)pick=choices.find(x=>x.c.effects.some(e=>e.kind==='relic'));if(!pick)pick=choices[choices.length-1];if(pick)E.applyEvent(r,pick.i);else r.phase='map';}}
    else if(r.phase==='shop'){const relic=r.shop.relics.findIndex(x=>!x.sold&&r.gold>=x.cost);if(relic>=0)E.buy(r,'relics',relic);const pool=r.shop.cards.map((x,i)=>({x,i,v:this.cardValue(x.id,arch,false)})).sort((a,b)=>b.v-a.v);if(pool[0]&&r.gold>=pool[0].x.cost&&r.deck.length<18)E.buy(r,'cards',pool[0].i);const i=r.deck.findIndex(c=>c.id==='cut'&&!c.up);if(i>=0&&r.deck.length>8&&r.gold>=E.removeCost(r)){r.gold-=E.removeCost(r);r.deck.splice(i,1);r.removals++;}r.phase='map';}
    else if(r.phase==='interlude')r.phase='map';
   }

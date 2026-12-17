@@ -1,0 +1,1044 @@
+[
+  {
+    "file": "versions/v10.html",
+    "viewport": "desktop",
+    "autotest": {
+      "version": "10.0.0",
+      "pass": true,
+      "checks": [
+        {
+          "name": "确定性地图",
+          "pass": true
+        },
+        {
+          "name": "双幕路线各12层",
+          "pass": true
+        },
+        {
+          "name": "首层可达",
+          "pass": true
+        },
+        {
+          "name": "内容下限",
+          "pass": true
+        },
+        {
+          "name": "角色初始牌组",
+          "pass": true
+        },
+        {
+          "name": "三条构筑均有多套独立牌图",
+          "pass": true,
+          "detail": {
+            "ember": [
+              "ember-seal",
+              "ember-lantern"
+            ],
+            "poison": [
+              "poison-lotus",
+              "poison-moth"
+            ],
+            "guard": [
+              "guard-mirror",
+              "guard-knot"
+            ]
+          }
+        },
+        {
+          "name": "每张牌效果文案存在",
+          "pass": true,
+          "detail": []
+        },
+        {
+          "name": "青玉蛊仅强化每场战斗的首次施毒",
+          "pass": true
+        },
+        {
+          "name": "灼烧在敌人行动后爆发并先削格挡",
+          "pass": true
+        },
+        {
+          "name": "中毒在敌人行动前无视格挡且只衰减一层",
+          "pass": true
+        },
+        {
+          "name": "玩家受到灼烧后有完整回合应对",
+          "pass": true
+        },
+        {
+          "name": "玩家格挡可抵消回合末灼烧",
+          "pass": true
+        },
+        {
+          "name": "三流派分支淬炼会生成不同效果",
+          "pass": true
+        },
+        {
+          "name": "灼烧和中毒牌面规则有明确区分",
+          "pass": true
+        },
+        {
+          "name": "卡牌效果均由规则原语覆盖",
+          "pass": true,
+          "detail": []
+        },
+        {
+          "name": "战斗抽5张牌",
+          "pass": true
+        },
+        {
+          "name": "燃牌生成余烬并移出循环",
+          "pass": true
+        },
+        {
+          "name": "多段伤害结算",
+          "pass": true
+        },
+        {
+          "name": "敌方中毒结算",
+          "pass": true
+        },
+        {
+          "name": "地图战斗/奖励闭环",
+          "pass": true
+        },
+        {
+          "name": "事件数据可选",
+          "pass": true
+        },
+        {
+          "name": "事件效果返回地图",
+          "pass": true
+        },
+        {
+          "name": "商店库存与删牌",
+          "pass": true
+        },
+        {
+          "name": "第一幕Boss转入幕间",
+          "pass": true
+        },
+        {
+          "name": "第二幕Boss可结算胜利",
+          "pass": true
+        },
+        {
+          "name": "存档读写",
+          "pass": true
+        },
+        {
+          "name": "v2局内存档可恢复",
+          "pass": true
+        },
+        {
+          "name": "v1局内存档迁移",
+          "pass": true
+        },
+        {
+          "name": "损坏存档安全回退",
+          "pass": true
+        },
+        {
+          "name": "v5牌池数量与流派分布",
+          "pass": true,
+          "detail": {
+            "ember": 9,
+            "poison": 9,
+            "guard": 9,
+            "neutral": 10
+          }
+        },
+        {
+          "name": "每张v5牌升级改变效果数值",
+          "pass": true,
+          "detail": []
+        },
+        {
+          "name": "新牌含先天、留手与燃牌词条数据",
+          "pass": true
+        },
+        {
+          "name": "v10余烬转化牌与升级登记",
+          "pass": true
+        },
+        {
+          "name": "加权奖励无重复且新牌权重生效",
+          "pass": true
+        },
+        {
+          "name": "先天牌进入战斗起手",
+          "pass": true
+        },
+        {
+          "name": "留手牌保留至下一回合",
+          "pass": true
+        },
+        {
+          "name": "焚尽牌逐张触发燃牌并打出本牌",
+          "pass": true,
+          "detail": {
+            "burns": 4,
+            "exhaust": 4
+          }
+        },
+        {
+          "name": "焚牌触发致死被动时先完成焚尽牌结算",
+          "pass": true
+        },
+        {
+          "name": "荆衣 · 燃牌解除，次回合重披",
+          "pass": true
+        },
+        {
+          "name": "催漏 · 回收推迟暴怒",
+          "pass": true
+        },
+        {
+          "name": "纸税 · 第三张添残忆，燃技能免税",
+          "pass": true
+        },
+        {
+          "name": "隔火 · 先燃牌再施加灼烧",
+          "pass": true
+        },
+        {
+          "name": "精英与塔主词缀固定种子预告且不消耗路线随机数",
+          "pass": true
+        },
+        {
+          "name": "荆衣 · 进阶III加厚，进阶V须燃攻击拆除",
+          "pass": true
+        },
+        {
+          "name": "催漏 · 进阶III增力，进阶V缩短倒计时",
+          "pass": true
+        },
+        {
+          "name": "纸税 · 进阶III加盾，进阶V提前收税",
+          "pass": true
+        },
+        {
+          "name": "隔火 · 进阶III延长封火，进阶V需要连燃两张",
+          "pass": true
+        },
+        {
+          "name": "还魂笔 · 第二燃自动回收并返能量",
+          "pass": true
+        },
+        {
+          "name": "百毒瓮 · 已中毒目标加五层，每回合一次",
+          "pass": true
+        },
+        {
+          "name": "铸誓机 · 格挡一半转伤",
+          "pass": true
+        },
+        {
+          "name": "添薪 · 燃后烈燃仅抽一次",
+          "pass": true
+        },
+        {
+          "name": "养孢 · 首次回收幽毒牌",
+          "pass": true
+        },
+        {
+          "name": "叠甲 · 第二燃格挡",
+          "pass": true
+        },
+        {
+          "name": "毒烟 · 第二燃点燃中毒目标",
+          "pass": true
+        },
+        {
+          "name": "热铸 · 每回合仅首次回收得格挡",
+          "pass": true
+        },
+        {
+          "name": "药盾 · 首燃技能且有毒敌可消灼烧",
+          "pass": true
+        },
+        {
+          "name": "野火 · 连燃抽牌返能量，回收叠灼烧",
+          "pass": true
+        },
+        {
+          "name": "嫁毒 · 首燃施毒，烈燃反噬",
+          "pass": true
+        },
+        {
+          "name": "归垒 · 首回合扣能量，首次回收攻守兼备",
+          "pass": true
+        },
+        {
+          "name": "飞烬 · 燃牌伤敌，余烬不跨回合",
+          "pass": true
+        },
+        {
+          "name": "酿魂 · 回燃施毒，烈燃灼身",
+          "pass": true
+        },
+        {
+          "name": "披甲 · 降能量，首燃技能提供格挡和反伤",
+          "pass": true
+        },
+        {
+          "name": "余烬转化 · 烈燃加倍输出，消耗上限不变",
+          "pass": true
+        },
+        {
+          "name": "余烬回环 · 首次转化返烬且每回合重置",
+          "pass": true
+        },
+        {
+          "name": "窑心账页 · 卡牌与遗物锻造选项均可结算",
+          "pass": true
+        },
+        {
+          "name": "守炉监 · 灼烧后蓄力的精英轮转可结算",
+          "pass": true
+        }
+      ]
+    },
+    "geometry": {
+      "width": 1440,
+      "docWidth": 1440,
+      "docHeight": 900,
+      "images": [
+        {
+          "src": "blob:null/50b06893-67ce-426c-adfd-2386d8b6eafc",
+          "ok": true
+        },
+        {
+          "src": "blob:null/94766376-d4a7-463b-b249-3b0726aaaa1f",
+          "ok": true
+        },
+        {
+          "src": "blob:null/514428e8-8a88-4235-bcf0-53f80ba16168",
+          "ok": true
+        },
+        {
+          "src": "blob:null/226fc982-532f-4345-b1e9-b01a280b7d3a",
+          "ok": true
+        },
+        {
+          "src": "blob:null/bdb348c6-67e6-4c5d-b1bc-1ea785e6e52a",
+          "ok": true
+        },
+        {
+          "src": "blob:null/a39b5fa2-0c28-4744-91b2-094b6fa1ad73",
+          "ok": true
+        },
+        {
+          "src": "blob:null/fb569518-8597-4c17-a3b7-499f88d4a864",
+          "ok": true
+        },
+        {
+          "src": "blob:null/8ca32299-5517-4131-8ccd-0a136eafbb23",
+          "ok": true
+        },
+        {
+          "src": "blob:null/8ca32299-5517-4131-8ccd-0a136eafbb23",
+          "ok": true
+        },
+        {
+          "src": "blob:null/8ca32299-5517-4131-8ccd-0a136eafbb23",
+          "ok": true
+        }
+      ],
+      "buttons": [
+        {
+          "label": "出牌 →",
+          "x": 1278,
+          "y": 701,
+          "right": 1414,
+          "bottom": 733,
+          "visible": true
+        },
+        {
+          "label": "燃掉选中牌 +1♨",
+          "x": 1278,
+          "y": 739,
+          "right": 1414,
+          "bottom": 771,
+          "visible": true
+        },
+        {
+          "label": "烬化 · 2♨",
+          "x": 1278,
+          "y": 777,
+          "right": 1414,
+          "bottom": 809,
+          "visible": true
+        },
+        {
+          "label": "绝式 · 6♨",
+          "x": 1278,
+          "y": 815,
+          "right": 1414,
+          "bottom": 847,
+          "visible": true
+        },
+        {
+          "label": "结束回合 ↵",
+          "x": 1278,
+          "y": 857,
+          "right": 1414,
+          "bottom": 889,
+          "visible": true
+        }
+      ],
+      "cards": [
+        {
+          "left": 309,
+          "right": 463,
+          "width": 154,
+          "bottom": 900,
+          "fullyVisible": true
+        },
+        {
+          "left": 467,
+          "right": 616,
+          "width": 149,
+          "bottom": 895,
+          "fullyVisible": true
+        },
+        {
+          "left": 623,
+          "right": 771,
+          "width": 148,
+          "bottom": 886,
+          "fullyVisible": true
+        },
+        {
+          "left": 778,
+          "right": 927,
+          "width": 149,
+          "bottom": 895,
+          "fullyVisible": true
+        },
+        {
+          "left": 931,
+          "right": 1085,
+          "width": 154,
+          "bottom": 900,
+          "fullyVisible": true
+        }
+      ],
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      }
+    },
+    "errors": [],
+    "external": [],
+    "vendor": {
+      "animation": "native",
+      "particles": "compositor",
+      "audio": "native",
+      "cards": 128,
+      "enemies": 30,
+      "relics": 53,
+      "events": 32
+    }
+  },
+  {
+    "file": "versions/v10.html",
+    "viewport": "phone",
+    "autotest": {
+      "version": "10.0.0",
+      "pass": true,
+      "checks": [
+        {
+          "name": "确定性地图",
+          "pass": true
+        },
+        {
+          "name": "双幕路线各12层",
+          "pass": true
+        },
+        {
+          "name": "首层可达",
+          "pass": true
+        },
+        {
+          "name": "内容下限",
+          "pass": true
+        },
+        {
+          "name": "角色初始牌组",
+          "pass": true
+        },
+        {
+          "name": "三条构筑均有多套独立牌图",
+          "pass": true,
+          "detail": {
+            "ember": [
+              "ember-seal",
+              "ember-lantern"
+            ],
+            "poison": [
+              "poison-lotus",
+              "poison-moth"
+            ],
+            "guard": [
+              "guard-mirror",
+              "guard-knot"
+            ]
+          }
+        },
+        {
+          "name": "每张牌效果文案存在",
+          "pass": true,
+          "detail": []
+        },
+        {
+          "name": "青玉蛊仅强化每场战斗的首次施毒",
+          "pass": true
+        },
+        {
+          "name": "灼烧在敌人行动后爆发并先削格挡",
+          "pass": true
+        },
+        {
+          "name": "中毒在敌人行动前无视格挡且只衰减一层",
+          "pass": true
+        },
+        {
+          "name": "玩家受到灼烧后有完整回合应对",
+          "pass": true
+        },
+        {
+          "name": "玩家格挡可抵消回合末灼烧",
+          "pass": true
+        },
+        {
+          "name": "三流派分支淬炼会生成不同效果",
+          "pass": true
+        },
+        {
+          "name": "灼烧和中毒牌面规则有明确区分",
+          "pass": true
+        },
+        {
+          "name": "卡牌效果均由规则原语覆盖",
+          "pass": true,
+          "detail": []
+        },
+        {
+          "name": "战斗抽5张牌",
+          "pass": true
+        },
+        {
+          "name": "燃牌生成余烬并移出循环",
+          "pass": true
+        },
+        {
+          "name": "多段伤害结算",
+          "pass": true
+        },
+        {
+          "name": "敌方中毒结算",
+          "pass": true
+        },
+        {
+          "name": "地图战斗/奖励闭环",
+          "pass": true
+        },
+        {
+          "name": "事件数据可选",
+          "pass": true
+        },
+        {
+          "name": "事件效果返回地图",
+          "pass": true
+        },
+        {
+          "name": "商店库存与删牌",
+          "pass": true
+        },
+        {
+          "name": "第一幕Boss转入幕间",
+          "pass": true
+        },
+        {
+          "name": "第二幕Boss可结算胜利",
+          "pass": true
+        },
+        {
+          "name": "存档读写",
+          "pass": true
+        },
+        {
+          "name": "v2局内存档可恢复",
+          "pass": true
+        },
+        {
+          "name": "v1局内存档迁移",
+          "pass": true
+        },
+        {
+          "name": "损坏存档安全回退",
+          "pass": true
+        },
+        {
+          "name": "v5牌池数量与流派分布",
+          "pass": true,
+          "detail": {
+            "ember": 9,
+            "poison": 9,
+            "guard": 9,
+            "neutral": 10
+          }
+        },
+        {
+          "name": "每张v5牌升级改变效果数值",
+          "pass": true,
+          "detail": []
+        },
+        {
+          "name": "新牌含先天、留手与燃牌词条数据",
+          "pass": true
+        },
+        {
+          "name": "v10余烬转化牌与升级登记",
+          "pass": true
+        },
+        {
+          "name": "加权奖励无重复且新牌权重生效",
+          "pass": true
+        },
+        {
+          "name": "先天牌进入战斗起手",
+          "pass": true
+        },
+        {
+          "name": "留手牌保留至下一回合",
+          "pass": true
+        },
+        {
+          "name": "焚尽牌逐张触发燃牌并打出本牌",
+          "pass": true,
+          "detail": {
+            "burns": 4,
+            "exhaust": 4
+          }
+        },
+        {
+          "name": "焚牌触发致死被动时先完成焚尽牌结算",
+          "pass": true
+        },
+        {
+          "name": "荆衣 · 燃牌解除，次回合重披",
+          "pass": true
+        },
+        {
+          "name": "催漏 · 回收推迟暴怒",
+          "pass": true
+        },
+        {
+          "name": "纸税 · 第三张添残忆，燃技能免税",
+          "pass": true
+        },
+        {
+          "name": "隔火 · 先燃牌再施加灼烧",
+          "pass": true
+        },
+        {
+          "name": "精英与塔主词缀固定种子预告且不消耗路线随机数",
+          "pass": true
+        },
+        {
+          "name": "荆衣 · 进阶III加厚，进阶V须燃攻击拆除",
+          "pass": true
+        },
+        {
+          "name": "催漏 · 进阶III增力，进阶V缩短倒计时",
+          "pass": true
+        },
+        {
+          "name": "纸税 · 进阶III加盾，进阶V提前收税",
+          "pass": true
+        },
+        {
+          "name": "隔火 · 进阶III延长封火，进阶V需要连燃两张",
+          "pass": true
+        },
+        {
+          "name": "还魂笔 · 第二燃自动回收并返能量",
+          "pass": true
+        },
+        {
+          "name": "百毒瓮 · 已中毒目标加五层，每回合一次",
+          "pass": true
+        },
+        {
+          "name": "铸誓机 · 格挡一半转伤",
+          "pass": true
+        },
+        {
+          "name": "添薪 · 燃后烈燃仅抽一次",
+          "pass": true
+        },
+        {
+          "name": "养孢 · 首次回收幽毒牌",
+          "pass": true
+        },
+        {
+          "name": "叠甲 · 第二燃格挡",
+          "pass": true
+        },
+        {
+          "name": "毒烟 · 第二燃点燃中毒目标",
+          "pass": true
+        },
+        {
+          "name": "热铸 · 每回合仅首次回收得格挡",
+          "pass": true
+        },
+        {
+          "name": "药盾 · 首燃技能且有毒敌可消灼烧",
+          "pass": true
+        },
+        {
+          "name": "野火 · 连燃抽牌返能量，回收叠灼烧",
+          "pass": true
+        },
+        {
+          "name": "嫁毒 · 首燃施毒，烈燃反噬",
+          "pass": true
+        },
+        {
+          "name": "归垒 · 首回合扣能量，首次回收攻守兼备",
+          "pass": true
+        },
+        {
+          "name": "飞烬 · 燃牌伤敌，余烬不跨回合",
+          "pass": true
+        },
+        {
+          "name": "酿魂 · 回燃施毒，烈燃灼身",
+          "pass": true
+        },
+        {
+          "name": "披甲 · 降能量，首燃技能提供格挡和反伤",
+          "pass": true
+        },
+        {
+          "name": "余烬转化 · 烈燃加倍输出，消耗上限不变",
+          "pass": true
+        },
+        {
+          "name": "余烬回环 · 首次转化返烬且每回合重置",
+          "pass": true
+        },
+        {
+          "name": "窑心账页 · 卡牌与遗物锻造选项均可结算",
+          "pass": true
+        },
+        {
+          "name": "守炉监 · 灼烧后蓄力的精英轮转可结算",
+          "pass": true
+        }
+      ]
+    },
+    "geometry": {
+      "width": 844,
+      "docWidth": 844,
+      "docHeight": 390,
+      "images": [
+        {
+          "src": "blob:null/f0d284c1-cb77-40fe-9b9a-df486689829c",
+          "ok": true
+        },
+        {
+          "src": "blob:null/9dd579a7-a906-415d-a9e8-c13a39533a57",
+          "ok": true
+        },
+        {
+          "src": "blob:null/f3c52e20-a852-4e6b-92de-d24b1bbe8111",
+          "ok": true
+        },
+        {
+          "src": "blob:null/ff1ca14b-be62-471e-9dea-d305f08c3453",
+          "ok": true
+        },
+        {
+          "src": "blob:null/e83ffbac-0ead-4c28-921c-f4c3fa421ef6",
+          "ok": true
+        },
+        {
+          "src": "blob:null/d72485df-32e4-47ac-8318-291eac46d970",
+          "ok": true
+        },
+        {
+          "src": "blob:null/5194e585-c404-4a30-a397-34b537718308",
+          "ok": true
+        },
+        {
+          "src": "blob:null/5194e585-c404-4a30-a397-34b537718308",
+          "ok": true
+        },
+        {
+          "src": "blob:null/5194e585-c404-4a30-a397-34b537718308",
+          "ok": true
+        },
+        {
+          "src": "blob:null/e6f27a73-0523-4338-9b02-ce4e0c47b4cc",
+          "ok": true
+        }
+      ],
+      "buttons": [
+        {
+          "label": "出牌 →",
+          "x": 715,
+          "y": 274,
+          "right": 834,
+          "bottom": 296,
+          "visible": true
+        },
+        {
+          "label": "燃掉选中牌 +1♨",
+          "x": 715,
+          "y": 299,
+          "right": 834,
+          "bottom": 321,
+          "visible": true
+        },
+        {
+          "label": "烬化 · 2♨",
+          "x": 715,
+          "y": 324,
+          "right": 773,
+          "bottom": 346,
+          "visible": true
+        },
+        {
+          "label": "绝式 · 6♨",
+          "x": 776,
+          "y": 324,
+          "right": 834,
+          "bottom": 346,
+          "visible": true
+        },
+        {
+          "label": "结束回合 ↵",
+          "x": 715,
+          "y": 349,
+          "right": 834,
+          "bottom": 375,
+          "visible": true
+        }
+      ],
+      "cards": [
+        {
+          "left": 73,
+          "right": 195,
+          "width": 122,
+          "bottom": 389,
+          "fullyVisible": true
+        },
+        {
+          "left": 201,
+          "right": 320,
+          "width": 119,
+          "bottom": 385,
+          "fullyVisible": true
+        },
+        {
+          "left": 328,
+          "right": 446,
+          "width": 119,
+          "bottom": 376,
+          "fullyVisible": true
+        },
+        {
+          "left": 454,
+          "right": 573,
+          "width": 119,
+          "bottom": 385,
+          "fullyVisible": true
+        },
+        {
+          "left": 579,
+          "right": 701,
+          "width": 122,
+          "bottom": 389,
+          "fullyVisible": true
+        }
+      ],
+      "viewport": {
+        "width": 844,
+        "height": 390
+      }
+    },
+    "errors": [],
+    "external": [],
+    "vendor": {
+      "animation": "native",
+      "particles": "compositor",
+      "audio": "native",
+      "cards": 128,
+      "enemies": 30,
+      "relics": 53,
+      "events": 32
+    }
+  },
+  {
+    "file": "versions/v10.html",
+    "viewport": "compact-phone",
+    "geometry": {
+      "width": 667,
+      "docWidth": 667,
+      "docHeight": 375,
+      "images": [
+        {
+          "src": "blob:null/f0d284c1-cb77-40fe-9b9a-df486689829c",
+          "ok": true
+        },
+        {
+          "src": "blob:null/9dd579a7-a906-415d-a9e8-c13a39533a57",
+          "ok": true
+        },
+        {
+          "src": "blob:null/f3c52e20-a852-4e6b-92de-d24b1bbe8111",
+          "ok": true
+        },
+        {
+          "src": "blob:null/ff1ca14b-be62-471e-9dea-d305f08c3453",
+          "ok": true
+        },
+        {
+          "src": "blob:null/e83ffbac-0ead-4c28-921c-f4c3fa421ef6",
+          "ok": true
+        },
+        {
+          "src": "blob:null/d72485df-32e4-47ac-8318-291eac46d970",
+          "ok": true
+        },
+        {
+          "src": "blob:null/5194e585-c404-4a30-a397-34b537718308",
+          "ok": true
+        },
+        {
+          "src": "blob:null/5194e585-c404-4a30-a397-34b537718308",
+          "ok": true
+        },
+        {
+          "src": "blob:null/5194e585-c404-4a30-a397-34b537718308",
+          "ok": true
+        },
+        {
+          "src": "blob:null/e6f27a73-0523-4338-9b02-ce4e0c47b4cc",
+          "ok": true
+        }
+      ],
+      "buttons": [
+        {
+          "label": "出牌 →",
+          "x": 563,
+          "y": 259,
+          "right": 660,
+          "bottom": 281,
+          "visible": true
+        },
+        {
+          "label": "燃掉选中牌 +1♨",
+          "x": 563,
+          "y": 284,
+          "right": 660,
+          "bottom": 306,
+          "visible": true
+        },
+        {
+          "label": "烬化 · 2♨",
+          "x": 563,
+          "y": 309,
+          "right": 610,
+          "bottom": 331,
+          "visible": true
+        },
+        {
+          "label": "绝式 · 6♨",
+          "x": 613,
+          "y": 309,
+          "right": 660,
+          "bottom": 331,
+          "visible": true
+        },
+        {
+          "label": "结束回合 ↵",
+          "x": 563,
+          "y": 334,
+          "right": 660,
+          "bottom": 360,
+          "visible": true
+        }
+      ],
+      "cards": [
+        {
+          "left": 47,
+          "right": 148,
+          "width": 101,
+          "bottom": 373,
+          "fullyVisible": true
+        },
+        {
+          "left": 152,
+          "right": 250,
+          "width": 98,
+          "bottom": 369,
+          "fullyVisible": true
+        },
+        {
+          "left": 255,
+          "right": 352,
+          "width": 98,
+          "bottom": 361,
+          "fullyVisible": true
+        },
+        {
+          "left": 357,
+          "right": 455,
+          "width": 98,
+          "bottom": 369,
+          "fullyVisible": true
+        },
+        {
+          "left": 459,
+          "right": 560,
+          "width": 101,
+          "bottom": 373,
+          "fullyVisible": true
+        }
+      ],
+      "viewport": {
+        "width": 667,
+        "height": 375
+      }
+    }
+  },
+  {
+    "flow": "menu→map→battle→reward→event→shop→rest→death→restart",
+    "passed": true
+  },
+  {
+    "flow": "two-act boss clear",
+    "phase": "won",
+    "act": 2,
+    "floor": 11,
+    "steps": 381
+  },
+  {
+    "flow": "meta unlock→second character→reload save",
+    "passed": true
+  },
+  {
+    "flow": "native vendor fallbacks",
+    "passed": true,
+    "backends": {
+      "animation": "native",
+      "particles": "compositor",
+      "audio": "native"
+    }
+  }
+]

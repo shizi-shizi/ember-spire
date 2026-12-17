@@ -1,0 +1,239 @@
+{
+  "baseline": {
+    "file": "../../../../files/roguelike/versions/v9.html",
+    "sha256": "4aba06cb036a498e9e68f1a0c7cb1cc9c319cb93410f7b1e40d6f6f7beb53139"
+  },
+  "current": {
+    "file": "index.html",
+    "buildSha256": "44dbd9724f7676fa89c33af045607d575faf071fe92b7193d99ce3544e34dfb3"
+  },
+  "chromium": "160.0.8195.19",
+  "seedCases": [
+    {
+      "seed": 1,
+      "character": "warden",
+      "rngEqual": true,
+      "mapEqual": true,
+      "v9Rng": 4222990331,
+      "v10Rng": 4222990331,
+      "v9MapSha256": "a3da7b46d9e3d68fd6c426ca8a899a8282d4e81f4e81181b74fa1ff0c0444b65",
+      "v10MapSha256": "a3da7b46d9e3d68fd6c426ca8a899a8282d4e81f4e81181b74fa1ff0c0444b65"
+    },
+    {
+      "seed": 1,
+      "character": "herbalist",
+      "rngEqual": true,
+      "mapEqual": true,
+      "v9Rng": 4222990331,
+      "v10Rng": 4222990331,
+      "v9MapSha256": "a3da7b46d9e3d68fd6c426ca8a899a8282d4e81f4e81181b74fa1ff0c0444b65",
+      "v10MapSha256": "a3da7b46d9e3d68fd6c426ca8a899a8282d4e81f4e81181b74fa1ff0c0444b65"
+    },
+    {
+      "seed": 1,
+      "character": "lamplighter",
+      "rngEqual": true,
+      "mapEqual": true,
+      "v9Rng": 4222990331,
+      "v10Rng": 4222990331,
+      "v9MapSha256": "a3da7b46d9e3d68fd6c426ca8a899a8282d4e81f4e81181b74fa1ff0c0444b65",
+      "v10MapSha256": "a3da7b46d9e3d68fd6c426ca8a899a8282d4e81f4e81181b74fa1ff0c0444b65"
+    },
+    {
+      "seed": 42,
+      "character": "warden",
+      "rngEqual": true,
+      "mapEqual": true,
+      "v9Rng": 3630673804,
+      "v10Rng": 3630673804,
+      "v9MapSha256": "240062dfefe2f03961aa2f9da2b06d89b8932ae463113701c8f95008fa8e9127",
+      "v10MapSha256": "240062dfefe2f03961aa2f9da2b06d89b8932ae463113701c8f95008fa8e9127"
+    },
+    {
+      "seed": 42,
+      "character": "herbalist",
+      "rngEqual": true,
+      "mapEqual": true,
+      "v9Rng": 3630673804,
+      "v10Rng": 3630673804,
+      "v9MapSha256": "240062dfefe2f03961aa2f9da2b06d89b8932ae463113701c8f95008fa8e9127",
+      "v10MapSha256": "240062dfefe2f03961aa2f9da2b06d89b8932ae463113701c8f95008fa8e9127"
+    },
+    {
+      "seed": 42,
+      "character": "lamplighter",
+      "rngEqual": true,
+      "mapEqual": true,
+      "v9Rng": 3630673804,
+      "v10Rng": 3630673804,
+      "v9MapSha256": "240062dfefe2f03961aa2f9da2b06d89b8932ae463113701c8f95008fa8e9127",
+      "v10MapSha256": "240062dfefe2f03961aa2f9da2b06d89b8932ae463113701c8f95008fa8e9127"
+    },
+    {
+      "seed": 12345,
+      "character": "warden",
+      "rngEqual": true,
+      "mapEqual": true,
+      "v9Rng": 1252747507,
+      "v10Rng": 1252747507,
+      "v9MapSha256": "4eeb25c4703e5bf61f071dc48a911c50b8a88a3f99376d4cb0a76c491f4a2625",
+      "v10MapSha256": "4eeb25c4703e5bf61f071dc48a911c50b8a88a3f99376d4cb0a76c491f4a2625"
+    },
+    {
+      "seed": 12345,
+      "character": "herbalist",
+      "rngEqual": true,
+      "mapEqual": true,
+      "v9Rng": 1252747507,
+      "v10Rng": 1252747507,
+      "v9MapSha256": "4eeb25c4703e5bf61f071dc48a911c50b8a88a3f99376d4cb0a76c491f4a2625",
+      "v10MapSha256": "4eeb25c4703e5bf61f071dc48a911c50b8a88a3f99376d4cb0a76c491f4a2625"
+    },
+    {
+      "seed": 12345,
+      "character": "lamplighter",
+      "rngEqual": true,
+      "mapEqual": true,
+      "v9Rng": 1252747507,
+      "v10Rng": 1252747507,
+      "v9MapSha256": "4eeb25c4703e5bf61f071dc48a911c50b8a88a3f99376d4cb0a76c491f4a2625",
+      "v10MapSha256": "4eeb25c4703e5bf61f071dc48a911c50b8a88a3f99376d4cb0a76c491f4a2625"
+    },
+    {
+      "seed": 770001,
+      "character": "warden",
+      "rngEqual": true,
+      "mapEqual": true,
+      "v9Rng": 738050123,
+      "v10Rng": 738050123,
+      "v9MapSha256": "3cfa6d9a4cfb0776ef45bfe9108c14a003b18dfab0adfd099d6ec8b122ea94bd",
+      "v10MapSha256": "3cfa6d9a4cfb0776ef45bfe9108c14a003b18dfab0adfd099d6ec8b122ea94bd"
+    },
+    {
+      "seed": 770001,
+      "character": "herbalist",
+      "rngEqual": true,
+      "mapEqual": true,
+      "v9Rng": 738050123,
+      "v10Rng": 738050123,
+      "v9MapSha256": "3cfa6d9a4cfb0776ef45bfe9108c14a003b18dfab0adfd099d6ec8b122ea94bd",
+      "v10MapSha256": "3cfa6d9a4cfb0776ef45bfe9108c14a003b18dfab0adfd099d6ec8b122ea94bd"
+    },
+    {
+      "seed": 770001,
+      "character": "lamplighter",
+      "rngEqual": true,
+      "mapEqual": true,
+      "v9Rng": 738050123,
+      "v10Rng": 738050123,
+      "v9MapSha256": "3cfa6d9a4cfb0776ef45bfe9108c14a003b18dfab0adfd099d6ec8b122ea94bd",
+      "v10MapSha256": "3cfa6d9a4cfb0776ef45bfe9108c14a003b18dfab0adfd099d6ec8b122ea94bd"
+    },
+    {
+      "seed": 770010,
+      "character": "warden",
+      "rngEqual": true,
+      "mapEqual": true,
+      "v9Rng": 2703135420,
+      "v10Rng": 2703135420,
+      "v9MapSha256": "97faacbd6e9a15afd6b651d50d05c6f1bc50fac8609817561a0eb9f7cef7e212",
+      "v10MapSha256": "97faacbd6e9a15afd6b651d50d05c6f1bc50fac8609817561a0eb9f7cef7e212"
+    },
+    {
+      "seed": 770010,
+      "character": "herbalist",
+      "rngEqual": true,
+      "mapEqual": true,
+      "v9Rng": 2703135420,
+      "v10Rng": 2703135420,
+      "v9MapSha256": "97faacbd6e9a15afd6b651d50d05c6f1bc50fac8609817561a0eb9f7cef7e212",
+      "v10MapSha256": "97faacbd6e9a15afd6b651d50d05c6f1bc50fac8609817561a0eb9f7cef7e212"
+    },
+    {
+      "seed": 770010,
+      "character": "lamplighter",
+      "rngEqual": true,
+      "mapEqual": true,
+      "v9Rng": 2703135420,
+      "v10Rng": 2703135420,
+      "v9MapSha256": "97faacbd6e9a15afd6b651d50d05c6f1bc50fac8609817561a0eb9f7cef7e212",
+      "v10MapSha256": "97faacbd6e9a15afd6b651d50d05c6f1bc50fac8609817561a0eb9f7cef7e212"
+    },
+    {
+      "seed": 2147483647,
+      "character": "warden",
+      "rngEqual": true,
+      "mapEqual": true,
+      "v9Rng": 1161602473,
+      "v10Rng": 1161602473,
+      "v9MapSha256": "4e92e455f517551eec37ea66ee291affb56d362b9b53ddea68c031dc4bfa8730",
+      "v10MapSha256": "4e92e455f517551eec37ea66ee291affb56d362b9b53ddea68c031dc4bfa8730"
+    },
+    {
+      "seed": 2147483647,
+      "character": "herbalist",
+      "rngEqual": true,
+      "mapEqual": true,
+      "v9Rng": 1161602473,
+      "v10Rng": 1161602473,
+      "v9MapSha256": "4e92e455f517551eec37ea66ee291affb56d362b9b53ddea68c031dc4bfa8730",
+      "v10MapSha256": "4e92e455f517551eec37ea66ee291affb56d362b9b53ddea68c031dc4bfa8730"
+    },
+    {
+      "seed": 2147483647,
+      "character": "lamplighter",
+      "rngEqual": true,
+      "mapEqual": true,
+      "v9Rng": 1161602473,
+      "v10Rng": 1161602473,
+      "v9MapSha256": "4e92e455f517551eec37ea66ee291affb56d362b9b53ddea68c031dc4bfa8730",
+      "v10MapSha256": "4e92e455f517551eec37ea66ee291affb56d362b9b53ddea68c031dc4bfa8730"
+    },
+    {
+      "seed": 4294967295,
+      "character": "warden",
+      "rngEqual": true,
+      "mapEqual": true,
+      "v9Rng": 3309086121,
+      "v10Rng": 3309086121,
+      "v9MapSha256": "d4c02249645fd7fc9e37230bfceccf5bdccca9a01ea5f23bc5627a644c4f9949",
+      "v10MapSha256": "d4c02249645fd7fc9e37230bfceccf5bdccca9a01ea5f23bc5627a644c4f9949"
+    },
+    {
+      "seed": 4294967295,
+      "character": "herbalist",
+      "rngEqual": true,
+      "mapEqual": true,
+      "v9Rng": 3309086121,
+      "v10Rng": 3309086121,
+      "v9MapSha256": "d4c02249645fd7fc9e37230bfceccf5bdccca9a01ea5f23bc5627a644c4f9949",
+      "v10MapSha256": "d4c02249645fd7fc9e37230bfceccf5bdccca9a01ea5f23bc5627a644c4f9949"
+    },
+    {
+      "seed": 4294967295,
+      "character": "lamplighter",
+      "rngEqual": true,
+      "mapEqual": true,
+      "v9Rng": 3309086121,
+      "v10Rng": 3309086121,
+      "v9MapSha256": "d4c02249645fd7fc9e37230bfceccf5bdccca9a01ea5f23bc5627a644c4f9949",
+      "v10MapSha256": "d4c02249645fd7fc9e37230bfceccf5bdccca9a01ea5f23bc5627a644c4f9949"
+    }
+  ],
+  "weekly": {
+    "weekKey": "2026-12-14",
+    "seedEqual": true,
+    "rngEqual": true,
+    "mapEqual": true,
+    "challengeEqual": true,
+    "seed": 1673439572,
+    "rng": 3998236998,
+    "mapSha256": "d7fa7f20e8b1ec263490980dffc5df7fe2c3a6678146f00a1feb2a3e989ff0e4"
+  },
+  "summary": {
+    "cases": 21,
+    "identicalMaps": 21,
+    "identicalRng": 21,
+    "pass": true
+  }
+}

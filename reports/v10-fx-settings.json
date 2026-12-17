@@ -1,0 +1,23 @@
+{
+  "test": "v10-fx mute preference",
+  "created": "2026-12-16T23:19:44.054Z",
+  "errors": [],
+  "external": [],
+  "pass": true,
+  "result": {
+    "muted": true,
+    "mutedSfx": false,
+    "mutedDuck": false,
+    "visualBurns": 1,
+    "visualFlight": 1,
+    "activeFx": 32,
+    "clone": true,
+    "cloneVisibleAfter140ms": true
+  },
+  "browser": "160.0.8195.19",
+  "sha256": {
+    "js/fx.js": "a38ee9f2b9172581657f70ba97b33c8d64a7237c2f0d47a22c638cf5974280ee",
+    "js/audio.js": "0f429682995f625dab1b3ce95e7e7015b7c0b0cac6b3b6fd600666b6064cccd7",
+    "tools/v10-fx-settings.cjs": "fbc98de4cef0daeafea0719cae147a084130298e87edcfce76b775a010fe67b3"
+  }
+}

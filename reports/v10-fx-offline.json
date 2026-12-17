@@ -1,0 +1,222 @@
+{
+  "test": "v10-fx offline, reduced motion and legacy saves",
+  "created": "2026-12-16T23:19:31.521Z",
+  "browser": "160.0.8195.19",
+  "cases": [
+    {
+      "build": "index.html",
+      "width": 844,
+      "height": 390,
+      "reduced": true,
+      "version": "10.0.0",
+      "selftestChecks": 66,
+      "backend": {
+        "animation": "native",
+        "particles": null,
+        "reduced": true
+      },
+      "quality": "reduced",
+      "legacySaves": [
+        {
+          "sourceSchema": 1,
+          "seed": 741001,
+          "phase": "battle",
+          "hand": 5,
+          "storedSeed": 741001,
+          "valid": true,
+          "schema": 3,
+          "version": 3,
+          "continued": true
+        },
+        {
+          "sourceSchema": 2,
+          "seed": 741002,
+          "phase": "battle",
+          "hand": 5,
+          "storedSeed": 741002,
+          "valid": true,
+          "schema": 3,
+          "version": 3,
+          "continued": true
+        }
+      ],
+      "fx": {
+        "reduced": true,
+        "ambient": false,
+        "number": "✦ −31",
+        "numberAnimations": 0,
+        "anticipation": false,
+        "aura": true,
+        "auraAnimation": 0,
+        "quality": "reduced"
+      },
+      "errors": [],
+      "external": [],
+      "failed": []
+    },
+    {
+      "build": "index.html",
+      "width": 667,
+      "height": 375,
+      "reduced": true,
+      "version": "10.0.0",
+      "selftestChecks": 66,
+      "backend": {
+        "animation": "native",
+        "particles": null,
+        "reduced": true
+      },
+      "quality": "reduced",
+      "legacySaves": [
+        {
+          "sourceSchema": 1,
+          "seed": 741001,
+          "phase": "battle",
+          "hand": 5,
+          "storedSeed": 741001,
+          "valid": true,
+          "schema": 3,
+          "version": 3,
+          "continued": true
+        },
+        {
+          "sourceSchema": 2,
+          "seed": 741002,
+          "phase": "battle",
+          "hand": 5,
+          "storedSeed": 741002,
+          "valid": true,
+          "schema": 3,
+          "version": 3,
+          "continued": true
+        }
+      ],
+      "fx": {
+        "reduced": true,
+        "ambient": false,
+        "number": "✦ −31",
+        "numberAnimations": 0,
+        "anticipation": false,
+        "aura": true,
+        "auraAnimation": 0,
+        "quality": "reduced"
+      },
+      "errors": [],
+      "external": [],
+      "failed": []
+    },
+    {
+      "build": "shots/v10-fx/ember-spire-single.html",
+      "width": 844,
+      "height": 390,
+      "reduced": true,
+      "version": "10.0.0",
+      "selftestChecks": 66,
+      "backend": {
+        "animation": "native",
+        "particles": null,
+        "reduced": true
+      },
+      "quality": "reduced",
+      "legacySaves": [
+        {
+          "sourceSchema": 1,
+          "seed": 741001,
+          "phase": "battle",
+          "hand": 5,
+          "storedSeed": 741001,
+          "valid": true,
+          "schema": 3,
+          "version": 3,
+          "continued": true
+        },
+        {
+          "sourceSchema": 2,
+          "seed": 741002,
+          "phase": "battle",
+          "hand": 5,
+          "storedSeed": 741002,
+          "valid": true,
+          "schema": 3,
+          "version": 3,
+          "continued": true
+        }
+      ],
+      "fx": {
+        "reduced": true,
+        "ambient": false,
+        "number": "✦ −31",
+        "numberAnimations": 0,
+        "anticipation": false,
+        "aura": true,
+        "auraAnimation": 0,
+        "quality": "reduced"
+      },
+      "errors": [],
+      "external": [],
+      "failed": []
+    },
+    {
+      "build": "shots/v10-fx/ember-spire-single.html",
+      "width": 667,
+      "height": 375,
+      "reduced": true,
+      "version": "10.0.0",
+      "selftestChecks": 66,
+      "backend": {
+        "animation": "native",
+        "particles": null,
+        "reduced": true
+      },
+      "quality": "reduced",
+      "legacySaves": [
+        {
+          "sourceSchema": 1,
+          "seed": 741001,
+          "phase": "battle",
+          "hand": 5,
+          "storedSeed": 741001,
+          "valid": true,
+          "schema": 3,
+          "version": 3,
+          "continued": true
+        },
+        {
+          "sourceSchema": 2,
+          "seed": 741002,
+          "phase": "battle",
+          "hand": 5,
+          "storedSeed": 741002,
+          "valid": true,
+          "schema": 3,
+          "version": 3,
+          "continued": true
+        }
+      ],
+      "fx": {
+        "reduced": true,
+        "ambient": false,
+        "number": "✦ −31",
+        "numberAnimations": 0,
+        "anticipation": false,
+        "aura": true,
+        "auraAnimation": 0,
+        "quality": "reduced"
+      },
+      "errors": [],
+      "external": [],
+      "failed": []
+    }
+  ],
+  "errors": [],
+  "external": [],
+  "failed": [],
+  "pass": true,
+  "sha256": {
+    "index.html": "1307b069cd2069a5f7edb194819a63e749b788fcb8e7109f680cb42596664541",
+    "shots/v10-fx/ember-spire-single.html": "39730bedae3855c46b3324841c0f62f506c27a36224986fe7d4716503b5093b3",
+    "js/fx.js": "a38ee9f2b9172581657f70ba97b33c8d64a7237c2f0d47a22c638cf5974280ee",
+    "tools/v10-fx-offline.cjs": "af012b168188e653652709604ebe82ba4936b8a536ffd339cc977d11b1572ca3",
+    "reports/v10-fx-build.json": "a6967e6bd521b4bd8ac6539c72c970ee2101729a2366f8c3f6bcf6955ea88a18"
+  }
+}
