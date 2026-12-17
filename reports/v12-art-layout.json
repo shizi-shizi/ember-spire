@@ -1,0 +1,264 @@
+{
+  "created": "2026-12-17T07:50:05.077Z",
+  "browser": "160.0.8195.19",
+  "shots": [
+    {
+      "edition": "layout",
+      "name": "menu",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "file": "shots/v12-art/layout/menu-667.png",
+      "bytes": 376336,
+      "sha256": "d7f9ede204455c57da619e6a4770518bbe9ec41e05bb79d68de314b4939ce1b8"
+    },
+    {
+      "edition": "layout",
+      "name": "combat",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "file": "shots/v12-art/layout/combat-667.png",
+      "bytes": 327779,
+      "sha256": "25adc9982382738f056b354e5cd5b36c2d543441ddfb470ad2ae8d851200d010"
+    },
+    {
+      "edition": "layout",
+      "name": "codex",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "file": "shots/v12-art/layout/codex-667.png",
+      "bytes": 262908,
+      "sha256": "10dcab7e85ab628153ce3baf78501eaa16e2ee7b3d12d5ea3b1d572685c828e6"
+    },
+    {
+      "edition": "layout",
+      "name": "bestiary",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "file": "shots/v12-art/layout/bestiary-667.png",
+      "bytes": 257714,
+      "sha256": "66a2f01528cdd3aab9de4c6ff18f003489c3e6f4d2fbb8d025a344093b5bf5c5"
+    },
+    {
+      "edition": "layout",
+      "name": "achievements",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "file": "shots/v12-art/layout/achievements-667.png",
+      "bytes": 370304,
+      "sha256": "bf009b070c1ed07b4de774290445213e380973a8c645107fa631a089a344d605"
+    },
+    {
+      "edition": "layout",
+      "name": "victory",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "file": "shots/v12-art/layout/victory-667.png",
+      "bytes": 331403,
+      "sha256": "eadbcfbb7204c3fd2650b68640932844c54725cf03138f5ce88272e95d930a53"
+    },
+    {
+      "edition": "layout",
+      "name": "defeat",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "file": "shots/v12-art/layout/defeat-667.png",
+      "bytes": 322448,
+      "sha256": "d49223025a64757b547a01ae13e9ba5ae8cbd255ae0a5e4fdd165795af2bf244"
+    },
+    {
+      "edition": "layout",
+      "name": "menu",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "file": "shots/v12-art/layout/menu-844.png",
+      "bytes": 480500,
+      "sha256": "0f9a5638c67ea018bdfe865c18881582f01cc2a231e24eab764f2fca552c41f5"
+    },
+    {
+      "edition": "layout",
+      "name": "combat",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "file": "shots/v12-art/layout/combat-844.png",
+      "bytes": 409316,
+      "sha256": "ff88aefc7410d6cc0c0b9efa7a32df05526076d5dd22f20c2325354ff2cf1a9b"
+    },
+    {
+      "edition": "layout",
+      "name": "codex",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "file": "shots/v12-art/layout/codex-844.png",
+      "bytes": 348102,
+      "sha256": "1cc07d9b2934292eb23a7eb7b373ad63d22546da13f4f3c540ec42c73a4c3949"
+    },
+    {
+      "edition": "layout",
+      "name": "bestiary",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "file": "shots/v12-art/layout/bestiary-844.png",
+      "bytes": 362517,
+      "sha256": "541eb5ee9e8ad7165362083bd551f858393ff197211816b5575319eb8caa4e7c"
+    },
+    {
+      "edition": "layout",
+      "name": "achievements",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "file": "shots/v12-art/layout/achievements-844.png",
+      "bytes": 492293,
+      "sha256": "f12da3875bf690a3d258cb7b0ee9ad872a23156b421cd79d4f87edf85a7e3e7e"
+    },
+    {
+      "edition": "layout",
+      "name": "victory",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "file": "shots/v12-art/layout/victory-844.png",
+      "bytes": 425624,
+      "sha256": "4f5c69612ab08ca0ffc0607237961081bb706893a66799ece2fe461f1e9cd489"
+    },
+    {
+      "edition": "layout",
+      "name": "defeat",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "file": "shots/v12-art/layout/defeat-844.png",
+      "bytes": 412869,
+      "sha256": "45b39aaf8c98386701b52c84adbaa5563dcc1f37272cf9e5681942d6cd39360d"
+    },
+    {
+      "edition": "layout",
+      "name": "combat",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "file": "shots/v12-art/layout/combat-390.png",
+      "bytes": 387065,
+      "sha256": "4d3bae928c2bf4aaf0da175f243642643b0bd8e95fcdfb3b84da8ae72b74c36c"
+    },
+    {
+      "edition": "layout",
+      "name": "resumed",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "file": "shots/v12-art/layout/resumed-390.png",
+      "bytes": 410085,
+      "sha256": "103573cb71a6b88c4729916683b6e31eb9fa5efaff365b61af8b500908491249"
+    },
+    {
+      "edition": "layout",
+      "name": "menu",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "file": "shots/v12-art/layout/menu-1440.png",
+      "bytes": 1700576,
+      "sha256": "ee6c58e28b9e437e2d281a50c0982c08b226ee78b2ef2934fc2100ad259312ac"
+    },
+    {
+      "edition": "layout",
+      "name": "combat",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "file": "shots/v12-art/layout/combat-1440.png",
+      "bytes": 1310137,
+      "sha256": "4992fddcf608f018b44efc468ddec2fc6dbf663cac4c628d3dad765218f81d32"
+    },
+    {
+      "edition": "layout",
+      "name": "codex",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "file": "shots/v12-art/layout/codex-1440.png",
+      "bytes": 1052484,
+      "sha256": "c038fa30a099c9e5c4278576a98ad5123a74641e1b118ebf66d2c906a8ba26e3"
+    },
+    {
+      "edition": "layout",
+      "name": "bestiary",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "file": "shots/v12-art/layout/bestiary-1440.png",
+      "bytes": 1116901,
+      "sha256": "cdb6fb1d4bd5c4e17fee794eae2cc5809fcf00530b7dee5d9fdbb2013a1a11fc"
+    },
+    {
+      "edition": "layout",
+      "name": "achievements",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "file": "shots/v12-art/layout/achievements-1440.png",
+      "bytes": 1852831,
+      "sha256": "d607e9b51f23bd8a932c22de95e5ed12bee20c2a101c845b627e371cd0519e7a"
+    },
+    {
+      "edition": "layout",
+      "name": "victory",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "file": "shots/v12-art/layout/victory-1440.png",
+      "bytes": 1507603,
+      "sha256": "2d8986f7a7e0ea3f85a5b77acc5ae247bdd098fe8fc17eba17dd95c91d719bcc"
+    },
+    {
+      "edition": "layout",
+      "name": "defeat",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "file": "shots/v12-art/layout/defeat-1440.png",
+      "bytes": 1445909,
+      "sha256": "d19fbc2a93d5b7ffc53bf8b13ee92e55416b194979a2f1a870fc82b6162c2de5"
+    }
+  ],
+  "errors": [],
+  "external": [],
+  "failed": [],
+  "rotation": true,
+  "resume": true
+}

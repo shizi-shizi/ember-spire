@@ -1,0 +1,91 @@
+{
+  "task": "EMBER SPIRE v12 audio lane integration",
+  "status": "merged; static hooks and syntax checks pass; integrated audio measurement pending coordinator scheduling",
+  "baseline": {
+    "commit": "c5b0ffe",
+    "file": "js/audio.js",
+    "sha256": "64bea67c59660398f80227ffb384849b5fbf594c9f877de7177ad0a0fab8639e"
+  },
+  "sourceLane": "/home/hatch/workspace/goals/goal/hidden_files/work/lanes/v12-audio",
+  "files": [
+    {
+      "path": "js/audio.js",
+      "sourceSha256": "2190ff6986f0ad8ce4f14b7122155ec1882dacd55db7980392020b928236c393",
+      "mergedSha256": "2190ff6986f0ad8ce4f14b7122155ec1882dacd55db7980392020b928236c393",
+      "identical": true
+    },
+    {
+      "path": "tools/v12-audio-lab.cjs",
+      "sourceSha256": "c7492ea65b4d74b8a504a65f0ce1b6ff8e7d7785c0d1f3843fb7e903210b816d",
+      "mergedSha256": "c7492ea65b4d74b8a504a65f0ce1b6ff8e7d7785c0d1f3843fb7e903210b816d",
+      "identical": true
+    },
+    {
+      "path": "tools/v12-audio-measure.cjs",
+      "sourceSha256": "b380f2c8f12ef632d4c0bf9b8126e6cdea9d9bfc058bbad802da85cd1bda0764",
+      "mergedSha256": "b380f2c8f12ef632d4c0bf9b8126e6cdea9d9bfc058bbad802da85cd1bda0764",
+      "identical": true
+    },
+    {
+      "path": "tools/v12-audio-offline.cjs",
+      "sourceSha256": "33e7cf6c01063813da12bc5e3b5049a853ac0a0f11c1fc916d64d56757d8aa17",
+      "mergedSha256": "33e7cf6c01063813da12bc5e3b5049a853ac0a0f11c1fc916d64d56757d8aa17",
+      "identical": true
+    },
+    {
+      "path": "tools/v12-audio-shots.cjs",
+      "sourceSha256": "a039d0bf348bfa64b1dd3b07b9875ba80164aca832fc5b8330568d88c833206f",
+      "mergedSha256": "a039d0bf348bfa64b1dd3b07b9875ba80164aca832fc5b8330568d88c833206f",
+      "identical": true
+    },
+    {
+      "path": "reports/v12-audio-levels.json",
+      "sourceSha256": "33e1dc359e416b72e8f281b0f43de71a74f4147ce7a1a06359f05d62dc016ecc",
+      "mergedSha256": "33e1dc359e416b72e8f281b0f43de71a74f4147ce7a1a06359f05d62dc016ecc",
+      "identical": true
+    },
+    {
+      "path": "reports/v12-audio-offline.json",
+      "sourceSha256": "5a9b7bee07008159196356a5a9ebe14c065564a7284508a0081289130dc74e08",
+      "mergedSha256": "5a9b7bee07008159196356a5a9ebe14c065564a7284508a0081289130dc74e08",
+      "identical": true
+    },
+    {
+      "path": "reports/v12-audio-shots.json",
+      "sourceSha256": "ff290abaff004add4641493c0d74f8944fd058a2bb0feaa8c9635a68278eb3a2",
+      "mergedSha256": "ff290abaff004add4641493c0d74f8944fd058a2bb0feaa8c9635a68278eb3a2",
+      "identical": true
+    },
+    {
+      "path": "reports/v12-audio-build.json",
+      "sourceSha256": "51c6a0668fb3ac3250d5ff489d78db88858426878c495fbe26d2b7983e76f6c4",
+      "mergedSha256": "51c6a0668fb3ac3250d5ff489d78db88858426878c495fbe26d2b7983e76f6c4",
+      "identical": true
+    },
+    {
+      "path": "shots/v12-audio/settings-844x390.png",
+      "sourceSha256": "56c1cef4c82a6ae42cf98a0c4d1a234147561187c244eaa1903da635445bbd8b",
+      "mergedSha256": "56c1cef4c82a6ae42cf98a0c4d1a234147561187c244eaa1903da635445bbd8b",
+      "identical": true
+    }
+  ],
+  "conflicts": [],
+  "mergeHooks": {
+    "sceneSelection": "E.fx.afterRender calls E.audio.scene(musicFor(run)); audio resolves map/live phase to shop/event/chest/rest, and menu/victory phases to settlement.",
+    "fxAudioSignals": "E.audio.hooks exposes combo, blockCrack, transmute, rekindle, relicTrigger, phaseShift and legacy aliases; E.audio.scene consumes battle.fx status signals and turn-scoped relic fields.",
+    "signalCompatibility": "FX uses run.battle.fx status entries with target hero and string n; current audio observes these without altering n. Audio identity-scopes turn deduplication by battle object.",
+    "settings": "E.audio.start, onUnlock, setVolume, toggle, setReducedDynamics, settings storage, silent backend, and reduced-motion behavior retain existing APIs; no schema or persisted field changes."
+  },
+  "verification": {
+    "nodeCheck": [
+      "js/audio.js",
+      "tools/v12-audio-lab.cjs",
+      "tools/v12-audio-measure.cjs",
+      "tools/v12-audio-offline.cjs",
+      "tools/v12-audio-shots.cjs"
+    ],
+    "nodeCheckResult": "pass",
+    "audioMeasurement": "source lane report copied; integrated rerun pending after coordinator clears serial Chromium slot",
+    "listening": "Measurements use OfflineAudioContext; nobody auditioned the audio and no physical speaker/acoustic test was performed."
+  }
+}

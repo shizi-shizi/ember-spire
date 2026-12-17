@@ -1,0 +1,130 @@
+{
+  "test": "offline-build-settings-legacy",
+  "created": "2026-12-17T13:30:33.946Z",
+  "sourceSha256": {
+    "index.html": "1307b069cd2069a5f7edb194819a63e749b788fcb8e7109f680cb42596664541",
+    "js/audio.js": "2190ff6986f0ad8ce4f14b7122155ec1882dacd55db7980392020b928236c393"
+  },
+  "external": [],
+  "failed": [],
+  "errors": [],
+  "cases": [
+    {
+      "label": "folder",
+      "file": "index.html",
+      "sha256": "1307b069cd2069a5f7edb194819a63e749b788fcb8e7109f680cb42596664541",
+      "before": {
+        "audio": true,
+        "scene": "menu",
+        "started": false,
+        "run": false
+      },
+      "unlock": {
+        "started": true,
+        "backend": "native",
+        "external": []
+      },
+      "persisted": {
+        "muted": true,
+        "volume": 0.36,
+        "reducedDynamics": true
+      },
+      "afterReload": {
+        "volume": 0.36,
+        "muted": true,
+        "reducedDynamics": true
+      },
+      "legacy": [
+        {
+          "sourceVersion": 1,
+          "loaded": {
+            "saveVersion": 3,
+            "seed": 930001,
+            "phase": "map",
+            "valid": true
+          },
+          "sourceBytes": 2973
+        },
+        {
+          "sourceVersion": 2,
+          "loaded": {
+            "saveVersion": 3,
+            "seed": 930002,
+            "phase": "map",
+            "valid": true
+          },
+          "sourceBytes": 3063
+        }
+      ],
+      "externalRequests": 0
+    },
+    {
+      "label": "single",
+      "file": "shots/v12-integrate/audio/.single-check.html",
+      "sha256": "6c7be52c066274dddfb62408426c8f5d3a0117a04c55e8a9ae4c8bb1903fb9ed",
+      "before": {
+        "audio": true,
+        "scene": "menu",
+        "started": false,
+        "run": false
+      },
+      "unlock": {
+        "started": true,
+        "backend": "native",
+        "external": []
+      },
+      "persisted": {
+        "muted": true,
+        "volume": 0.36,
+        "reducedDynamics": true
+      },
+      "afterReload": {
+        "volume": 0.36,
+        "muted": true,
+        "reducedDynamics": true
+      },
+      "legacy": [
+        {
+          "sourceVersion": 1,
+          "loaded": {
+            "saveVersion": 3,
+            "seed": 930001,
+            "phase": "map",
+            "valid": true
+          },
+          "sourceBytes": 2973
+        },
+        {
+          "sourceVersion": 2,
+          "loaded": {
+            "saveVersion": 3,
+            "seed": 930002,
+            "phase": "map",
+            "valid": true
+          },
+          "sourceBytes": 3063
+        }
+      ],
+      "externalRequests": 0
+    }
+  ],
+  "pass": true,
+  "build": {
+    "format": "lossless-deflate-base85",
+    "output": "shots/v12-integrate/audio/.single-check.html",
+    "bytes": 4802995,
+    "sha256": "6c7be52c066274dddfb62408426c8f5d3a0117a04c55e8a9ae4c8bb1903fb9ed",
+    "uniqueAssets": 221,
+    "aliases": 21,
+    "assetBytes": 3465593,
+    "sourceJsBytes": 1020315,
+    "sourceCssBytes": 218694,
+    "imageTransform": "none; embedded asset bytes match originals exactly",
+    "portraitWidth": null,
+    "encodedAssetBytes": 4332375,
+    "sourceJsPackedBytes": 359825,
+    "sourceCssPackedBytes": 71183,
+    "runtimeBytes": 6898
+  },
+  "browser": "160.0.8195.19"
+}

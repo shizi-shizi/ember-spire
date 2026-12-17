@@ -8,17 +8,22 @@
  let sceneQueued=false,activeTrack=null,unlockNotified=false,duckTimer=0,duckLevel=1;
  const unlockListeners=[];
  const sourcesByContext=new WeakMap();
+ const seenFxAudioSignals=new WeakSet();
+ const seenRelicTurns=new WeakMap();
  // One 120 BPM transport. Shared voices keep their phase across all seven mixes.
  const BAR=2,FADE=.88,MUSIC_GAIN=1.4,SFX_GAIN=2.7;
  const stems=['hearth','flute','lute','drums','strings','horn','pulse','chimes','motif','eliteLayer','bossLayer','ambient'];
  const scenes={
   menu:   [1,   1,   .12, 0,   0,   0,   0,  .12, .48, 0,   0,   .48],
   map:    [.98, .46, 1,   .12, 0,   0,   0,  .22, .42, 0,   0,   .52],
+  shop:   [.94, .62, 1.18,.06, 0,   .08, 0,  .58, .7,  0,   0,   .64],
+  event:  [.9,  .58, .42, 0,   .48, .18, 0,  .5,  .78, 0,   0,   .72],
   battle: [.91, .18, .58, .92, .62, 0,   0,  0,   .52, 0,   0,   .54],
   elite:  [.84, .36, .25, 1,   1,   .34, 0,  0,   .58, .72, 0,   .52],
   boss:   [.8,  0,   0,   1,   .76, 1,   0,  .12, .66, 0,   .84, .5],
   lowHP:  [.93, .28, 0,   .18, .42, .16, 1,  0,   .62, .2,  .28, .55],
-  victory:[.95, .48, .36, 0,   0,   .18, 0,  1,   .5,  0,   0,   .44]
+  victory:[.95, .48, .36, 0,   0,   .18, 0,  1,   .5,  0,   0,   .44],
+  settlement:[.84, .62, .42, 0, .25, .3,  0,  1,   .76, 0,   0,   .56]
  };
  const characterMotifs={
   warden:{root:50,pattern:[[0,7,10],[0,5,7],[3,7,12],[0,7,10]],wave:'triangle',filter:1180,detune:-3,gain:.12},
@@ -26,9 +31,22 @@
   lamplighter:{root:57,pattern:[[0,5,7],[0,7,12],[2,7,9],[0,5,12]],wave:'square',filter:1750,detune:5,gain:.1}
  };
  const characterNames=new Set(Object.keys(characterMotifs));
- const ambientKinds={menu:'hearth-bell',map:'wind-bell',battle:'hearth-wind',elite:'wind-metal',boss:'deep-wind',lowHP:'wind-pulse',victory:'hearth-bell'};
+ const ambientKinds={menu:'hearth-bell',map:'wind-bell',shop:'coin-hearth',event:'whisper-wind',battle:'hearth-wind',elite:'wind-metal',boss:'deep-wind',lowHP:'wind-pulse',victory:'hearth-bell',settlement:'dawn-bell'};
  const normalizeScene=name=>name==='low-HP'||name==='low-hp'?'lowHP':
-  Object.prototype.hasOwnProperty.call(scenes,name)?name:'battle'; // includes the v8 "combat" spelling
+  name==='combat'?'battle':name==='store'?'shop':name==='settle'||name==='result'?'settlement':
+  Object.prototype.hasOwnProperty.call(scenes,name)?name:'battle';
+ function resolveScene(name){
+  const base=normalizeScene(name),run=E.UI&&E.UI.run,phase=run&&run.phase;
+  // Existing UI/FX callers pass map/victory/menu for these phases. Resolve the
+  // more specific mix from the live run without requiring a cross-lane edit.
+  if(base==='map'){
+   if(phase==='shop')return 'shop';
+   if(phase==='event'||phase==='chest'||phase==='rest')return 'event';
+  }
+  if((base==='menu'||base==='victory')&&phase==='interlude')return 'settlement';
+  if(base==='victory'&&(phase==='reward'||phase==='won'))return 'settlement';
+  return base;
+ }
  const normalizeCharacter=name=>characterNames.has(name)?name:'warden';
  function currentCharacter(){
   const run=E.UI&&E.UI.run;
@@ -138,10 +156,29 @@
   const ambient=ambientKinds[track.name]||'hearth-wind';
   if(ambient==='wind-bell'||ambient==='hearth-bell'){
    breath('ambient',1.75,.26,.018,ambient==='wind-bell'?1250:880);note('ambient',1.9,24,.42,.014,{type:'sine',attack:.012,decay:.16,sustain:.16,release:.34});
+  }else if(ambient==='coin-hearth'){
+   breath('ambient',.42,.12,.014,2600);
+   note('ambient',.5,31,.16,.028,{type:'sine',attack:.004,decay:.08,sustain:.12,release:.22});
+   note('ambient',1.12,36,.2,.024,{type:'triangle',attack:.004,decay:.1,sustain:.1,release:.26});
+   note('ambient',3.62,38,.16,.02,{type:'sine',attack:.004,decay:.08,sustain:.1,release:.2});
+  }else if(ambient==='whisper-wind'){
+   breath('ambient',.32,.58,.019,760);breath('ambient',3.72,.46,.017,1120);
+   note('ambient',1.62,19,.72,.018,{type:'sine',attack:.12,decay:.3,sustain:.22,release:.42,filter:true,cutoff:1350,cutoffEnd:620});
+  }else if(ambient==='dawn-bell'){
+   note('ambient',.28,24,.8,.028,{type:'sine',attack:.015,decay:.32,sustain:.18,release:.68});
+   note('ambient',1.48,31,.72,.022,{type:'sine',attack:.015,decay:.28,sustain:.16,release:.6});
+   note('ambient',3.34,36,.62,.018,{type:'sine',attack:.015,decay:.25,sustain:.14,release:.54});
   }else if(ambient==='deep-wind'||ambient==='wind-metal'){
    breath('ambient',.7,.46,.024,ambient==='deep-wind'?360:620);breath('ambient',4.7,.38,.022,ambient==='deep-wind'?300:740);
   }else{
    breath('ambient',.45,.34,.016,ambient==='wind-pulse'?520:980);breath('ambient',4.45,.28,.014,ambient==='wind-pulse'?430:1180);
+  }
+  if(track.name==='shop'){
+   [0,2,4,6].forEach((step,j)=>note('lute',step,[24,31,36,31][j],.28,.032,{type:'triangle',attack:.008,decay:.11,sustain:.16,release:.2,filter:true,cutoff:2800,cutoffEnd:1200}));
+  }else if(track.name==='event'){
+   [1,5].forEach((step,j)=>note('strings',step,[19,24][j],.52,.026,{type:'sine',attack:.08,decay:.22,sustain:.3,release:.36,filter:true,cutoff:1320,cutoffEnd:700}));
+  }else if(track.name==='settlement'){
+   [0,2,4,6].forEach((step,j)=>note('chimes',step,[24,31,36,43][j],.48,.034,{type:'sine',attack:.01,decay:.24,sustain:.2,release:.56}));
   }
  }
  function score(c,out,name,fade=0,character=requestedCharacter){
@@ -168,7 +205,7 @@
   Object.assign(track,{name,from,start:at,until:at+FADE});
  }
  function transitionScene(name,fade){
-  requestedScene=normalizeScene(name);requestedCharacter=currentCharacter();if(!started||!ctx||muted)return;
+  requestedScene=resolveScene(name);requestedCharacter=currentCharacter();if(!started||!ctx||muted)return;
   if(activeTrack){activeTrack.character=requestedCharacter;crossfade(activeTrack,requestedScene,ctx.currentTime);return;}
   const track=activeTrack=score(ctx,musicBus,requestedScene,fade||FADE,requestedCharacter);
   let next=ctx.currentTime+.035,bar=0;
@@ -223,10 +260,10 @@
   return true;
  }
 
- const sfxAlias={card:'cardPlay',draw:'cardDraw',click:'uiClick',ui:'uiClick','shield-break':'shieldBreak',blockBreak:'shieldBreak','block-crack':'blockCrack',transform:'transmute',conversion:'transmute',phase:'phaseShift','phase-transition':'phaseShift'};
- const varied=new Set(['hit','block','slash','shieldBreak','blockCrack','death','burn','fire','poison','cardPlay','cardDraw','uiClick','heal','ultimate','victory','defeat','transmute','combo','phaseShift']);
+ const sfxAlias={card:'cardPlay',draw:'cardDraw',click:'uiClick',ui:'uiClick','shield-break':'shieldBreak',blockBreak:'shieldBreak','block-crack':'blockCrack',transform:'transmute',conversion:'transmute',phase:'phaseShift','phase-transition':'phaseShift',rekindle:'rekindle','ember-loop':'rekindle',relic:'relicTrigger','relic-trigger':'relicTrigger'};
+ const varied=new Set(['hit','block','slash','shieldBreak','blockCrack','death','burn','fire','poison','cardPlay','cardDraw','uiClick','heal','ultimate','victory','defeat','transmute','rekindle','relicTrigger','combo','phaseShift']);
  const variations=new WeakMap(),lastCue=new Map(),customSfx=new Map();
- const reservedSfx=new Set(['cardPlay','cardDraw','uiClick','slash','hit','block','shieldBreak','blockCrack','death','burn','poison','fire','heal','reward','victory','defeat','ultimate','turn','upgrade','transmute','combo','phaseShift']);
+ const reservedSfx=new Set(['cardPlay','cardDraw','uiClick','slash','hit','block','shieldBreak','blockCrack','death','burn','poison','fire','heal','reward','victory','defeat','ultimate','turn','upgrade','transmute','rekindle','relicTrigger','combo','phaseShift']);
  function cleanRecipe(recipe){
   if(!recipe||typeof recipe!=='object')return null;
   const tones=Array.isArray(recipe.tones)?recipe.tones.slice(0,12).filter(x=>x&&Number.isFinite(Number(x.hz))&&Number(x.hz)>=80).map(x=>({
@@ -338,6 +375,15 @@
    case 'transmute':
     noiseAt(0,.18,.048,'bandpass',1800);
     [220,330,495,742.5].forEach((f,i)=>ping(f,i*.075,.22,.067,i%2?'triangle':'sine',{attack:.009,decay:.1,sustain:.2,release:.16,filter:true,cutoff:1800+i*420,cutoffEnd:760}));break;
+   case 'rekindle':
+    noiseAt(0,.16,.04,'bandpass',1250);
+    [196,247,330,494,659].forEach((f,i)=>ping(f,i*.068,.2,.06,i%2?'triangle':'sine',{attack:.008,decay:.09,sustain:.18,release:.16,filter:true,cutoff:1500+i*360,cutoffEnd:820}));
+    ping(988,.28,.28,.038,'sine',{attack:.01,decay:.12,sustain:.18,release:.24});break;
+   case 'relicTrigger':
+    noiseAt(0,.09,.042,'highpass',3600);
+    ping(740,0,.16,.062,'triangle',{attack:.004,decay:.08,sustain:.16,release:.12,filter:true,cutoff:3400,cutoffEnd:1800});
+    ping(1110,.09,.25,.05,'sine',{attack:.006,decay:.12,sustain:.2,release:.24,filter:true,cutoff:4200,cutoffEnd:1900});
+    ping(1480,.18,.34,.03,'sine',{attack:.008,decay:.16,sustain:.14,release:.3});break;
    case 'combo':
     [330,415.3,523.25,659.25].forEach((f,i)=>ping(f,i*.052,.11,.062,i===3?'sine':'triangle',{attack:.004,decay:.055,sustain:.16,release:.09}));
     noiseAt(.11,.16,.036,'highpass',2800);break;
@@ -376,6 +422,37 @@
   if(activeTrack)activeTrack.character=requestedCharacter;
   emitChange();return requestedCharacter;
  }
+ function consumePendingAudioSignals(run){
+  const queue=run&&run.battle&&run.battle.fx;if(!Array.isArray(queue))return;
+  const battle=run&&run.battle,turn=Number(battle&&battle.turn);
+  // Scope turn de-duplication to the current battle object. A new battle can
+  // legitimately reuse the same numeric turn and must get its own relic cue.
+  let seenTurns=seenRelicTurns.get(battle);
+  if(!seenTurns){seenTurns=new Set();if(battle)seenRelicTurns.set(battle,seenTurns);}
+  const turnCue=(key,kind,options)=>{
+   const marker=key+':'+(Number.isFinite(turn)?turn:'unknown');
+   if(seenTurns.has(marker))return;
+   seenTurns.add(marker);audio.sfx(kind,options);
+  };
+  if(battle&&Number.isFinite(turn)){
+   if(battle.embersieveTurn===turn&&run.relics?.includes('embersieve'))turnCue('embersieve','rekindle',{pitch:1.08,gain:.8});
+   if(battle.fuelReturnTurn===turn&&run.relics?.includes('retortseal'))turnCue('retortseal','relicTrigger',{pitch:.96,gain:.8});
+  }
+  for(const event of queue){
+   if(!event||typeof event!=='object'||seenFxAudioSignals.has(event))continue;
+   if(event.type!=='status'||event.target!=='hero'||typeof event.n!=='string')continue;
+   let relicId=null;
+   if(Array.isArray(run.relics))relicId=run.relics.find(id=>E.relics&&E.relics[id]&&E.relics[id].name===event.n)||null;
+   if(relicId){
+    seenFxAudioSignals.add(event);
+    // The ember-loop relic answers with the rising rekindle motif; new relic
+    // procs use the separate bright three-note relic signature.
+    turnCue(relicId==='embersieve'||relicId==='retortseal'?relicId:'status:'+relicId,relicId==='embersieve'?'rekindle':'relicTrigger',{pitch:relicId==='embersieve'?1.08:.96,gain:.8});
+   }else if(event.n.startsWith('回收')){
+    seenFxAudioSignals.add(event);turnCue('recover','rekindle',{pitch:1.02,gain:.76});
+   }
+  }
+ }
  const audio={
   get currentScene(){return requestedScene;},
   get character(){return requestedCharacter;},
@@ -400,8 +477,9 @@
    return starting;
   },
   scene(name){
-   requestedScene=normalizeScene(name);
+   requestedScene=resolveScene(name);
    requestedCharacter=currentCharacter();
+   try{consumePendingAudioSignals(E.UI&&E.UI.run);}catch(e){}
    // UI sets a coarse scene before rendering. afterRender refines it in this task.
    if(started&&!muted&&!sceneQueued){
     sceneQueued=true;
@@ -428,7 +506,7 @@
   registerSfx,unregisterSfx,
   get registeredSfx(){return [...customSfx.keys()];},
   onUnlock(fn){if(typeof fn!=='function')return()=>{};unlockListeners.push(fn);if(unlockNotified){try{fn({ok:this.backend==='native',backend:this.backend,muted,volume});}catch(e){}}return()=>{const i=unlockListeners.indexOf(fn);if(i>=0)unlockListeners.splice(i,1);};},
-  hooks:{cardPlay:'cardPlay',cardDraw:'cardDraw',slash:'slash',hit:'hit',block:'block',shieldBreak:'shieldBreak',blockCrack:'blockCrack',death:'death',burn:'burn',poison:'poison',fire:'fire',heal:'heal',uiClick:'uiClick',reward:'reward',victory:'victory',defeat:'defeat',ultimate:'ultimate',transmute:'transmute',combo:'combo',phaseShift:'phaseShift',elite:'upgrade',boss:'ultimate'},
+  hooks:{cardPlay:'cardPlay',cardDraw:'cardDraw',slash:'slash',hit:'hit',block:'block',shieldBreak:'shieldBreak',blockCrack:'blockCrack',death:'death',burn:'burn',poison:'poison',fire:'fire',heal:'heal',uiClick:'uiClick',reward:'reward',victory:'victory',defeat:'defeat',ultimate:'ultimate',transmute:'transmute',rekindle:'rekindle',relicTrigger:'relicTrigger',combo:'combo',phaseShift:'phaseShift',elite:'upgrade',boss:'ultimate'},
   async _renderOffline(options){
    options=options||{};const Offline=window.OfflineAudioContext||window.webkitOfflineAudioContext;
    if(!Offline)throw new Error('OfflineAudioContext unavailable');
@@ -438,8 +516,23 @@
    const events=Array.isArray(options.events)?options.events:[];
    if(options.scene||(!kind&&!Array.isArray(options.events))){
     const track=score(c,music,sceneName,0,character);
-    for(let bar=0;bar*BAR+.045<seconds;bar++)scheduleBar(c,track,bar,.045+bar*BAR,seconds);
-    for(const event of events)if(event.scene)crossfade(track,normalizeScene(event.scene),.045+Math.max(0,Number(event.at)||0));
+    // Schedule bars in transport order so an offline transition also gets the
+    // destination scene's motif and dedicated layers. Runtime pumping does this
+    // naturally; the offline renderer must interleave scene events explicitly.
+    const sceneEvents=events.filter(event=>event&&event.scene).map(event=>({
+     at:.045+Math.max(0,Number(event.at)||0),name:normalizeScene(event.scene)
+    })).sort((a,b)=>a.at-b.at);
+    let sceneIndex=0;
+    for(let bar=0;bar*BAR+.045<seconds;bar++){
+     const at=.045+bar*BAR;
+     while(sceneIndex<sceneEvents.length&&sceneEvents[sceneIndex].at<=at){
+      crossfade(track,sceneEvents[sceneIndex].name,sceneEvents[sceneIndex].at);sceneIndex++;
+     }
+     scheduleBar(c,track,bar,at,seconds);
+    }
+    while(sceneIndex<sceneEvents.length){
+     crossfade(track,sceneEvents[sceneIndex].name,sceneEvents[sceneIndex].at);sceneIndex++;
+    }
    }
    if(kind)scheduleSfx(c,fx,String(kind),.045,null,seconds,options);
    for(const event of events)if(event.sfx)scheduleSfx(c,fx,String(event.sfx),.045+Math.max(0,Number(event.at)||0),null,seconds,event);

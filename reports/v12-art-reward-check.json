@@ -1,0 +1,44 @@
+{
+  "created": "2026-12-17T09:13:37.290Z",
+  "browser": "160.0.8195.19",
+  "shots": [
+    {
+      "edition": "reward-check",
+      "name": "menu",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "file": "shots/v12-art/reward-check/menu-1440.png",
+      "bytes": 1700576,
+      "sha256": "ee6c58e28b9e437e2d281a50c0982c08b226ee78b2ef2934fc2100ad259312ac"
+    },
+    {
+      "edition": "reward-check",
+      "name": "combat",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "file": "shots/v12-art/reward-check/combat-1440.png",
+      "bytes": 1284785,
+      "sha256": "569f4ac4edf4720b9f56d36fcb103b2cee5f958295a02d8780eb13ae56d79de6"
+    },
+    {
+      "edition": "reward-check",
+      "name": "reward",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "file": "shots/v12-art/reward-check/reward-1440.png",
+      "bytes": 1731381,
+      "sha256": "d8d06cd68f045a4865282f6abc5e6395f7c131c90211ef68437ac299acd54623"
+    }
+  ],
+  "errors": [],
+  "external": [],
+  "failed": [],
+  "input": "shots/v12-art/ember-spire-single.html",
+  "sha256": "5fc7783bc29379634848cb38a17db6cb6da2813643655d2001f565e4e82b6708"
+}

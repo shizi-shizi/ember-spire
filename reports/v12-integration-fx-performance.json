@@ -1,0 +1,501 @@
+{
+  "test": "v12 FX integrated frame budget",
+  "created": "2026-12-17T17:52:08.694953+00:00",
+  "sourceReport": "reports/v12-fx-performance.json",
+  "runLog": "/tmp/v12-fx-perf-r13-1.log",
+  "competitionEvidence": {
+    "before": {
+      "timestamp": "2026-12-17T17:48:25Z",
+      "uptime": "load average: 0.14, 0.56, 0.57",
+      "cpuPressure": "some avg10=0.17 avg60=0.57 avg300=1.91 total=190958768\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0",
+      "highCpuProcesses": "none external above 1.4% CPU; hatch daemon 1.4%"
+    },
+    "after": {
+      "timestamp": "2026-12-17T17:52:08.694984+00:00",
+      "uptime": "17:52:08 up  2:08,  0 user,  load average: 0.33, 0.50, 0.54",
+      "cpuPressure": "some avg10=0.48 avg60=0.37 avg300=1.29 total=193954531\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+      "topProcesses": [
+        "    PID %CPU %MEM     ELAPSED COMMAND         COMMAND",
+        "  31685 60.0  0.1       00:00 python3         python3 -",
+        "  31684 16.6  0.0       00:00 bash            /bin/bash -c python3 - <<'PY' import json, subprocess, pathlib, datetime root = pathlib.Path('/home/hatch/workspace/goals/goal/files/roguelike') source = root / 'reports/v12-fx-performance.json' data = json.loads(source.read_text()) ps = subprocess.run(['ps','-eo','pid,pcpu,pmem,etime,comm,args','--sort=-pcpu'], capture_output=True, text=True, check=True).stdout.splitlines()[:16] pressure = pathlib.Path('/proc/pressure/cpu').read_text() uptime = subprocess.run(['uptime'], capture_output=True, text=True, check=True).stdout.strip() report = {   'test': 'v12 FX integrated frame budget',   'created': datetime.datetime.now(datetime.timezone.utc).isoformat(),   'sourceReport': 'reports/v12-fx-performance.json',   'runLog': '/tmp/v12-fx-perf-r13-1.log',   'competitionEvidence': {     'before': {       'timestamp': '2026-12-17T17:48:25Z',       'uptime': 'load average: 0.14, 0.56, 0.57',       'cpuPressure': 'some avg10=0.17 avg60=0.57 avg300=1.91 total=190958768\\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0',       'highCpuProcesses': 'none external above 1.4% CPU; hatch daemon 1.4%'     },     'after': {       'timestamp': datetime.datetime.now(datetime.timezone.utc).isoformat(),       'uptime': uptime,       'cpuPressure': pressure,       'topProcesses': ps     }   },   'method': data.get('method'),   'hostLoad': data.get('hostLoad'),   'results': data.get('results'),   'errors': data.get('errors'),   'external': data.get('external'),   'failed': data.get('failed'),   'frameBudget': data.get('frameBudget'),   'pass': data.get('pass'),   'sha256': data.get('sha256'), } path = root / 'reports/v12-integration-fx-performance.json' path.write_text(json.dumps(report, ensure_ascii=False, indent=2) + '\\n') print(json.dumps({'pass': report['pass'], 'allWithinP95': report['frameBudget']['optimized']['allWithinP95'], 'p95ByViewport': report['frameBudget']['optimized']['p95ByViewport'], 'errors': report['errors'], 'external': report['external'], 'failed': report['failed'], 'path': str(path)}, ensure_ascii=False)) PY",
+        "    655  1.4  4.0    02:08:27 hatch           /opt/hatch/bin/hatch daemon --runtime-cell-leader=2811",
+        "  30587  0.4  0.8       05:04 codex           /home/hatch/.npm-global/lib/node_modules/@openai/codex/node_modules/@openai/codex-linux-x64/vendor/x86_64-unknown-linux-musl/bin/codex exec --profile jarvis -c model=gpt-6.1-sol -c model_reasoning_effort=max --dangerously-bypass-approvals-and-sandbox EMBER-SPIRE-V12-INTEGRATE-r13 你是《烬塔 EMBER SPIRE》v12 整合线断点续跑，主项目当前目录。r12 turn interrupted（勿重做已完成项）；12zx quota exceeded、jarvis gpt-6.3-astra 暂停供应，勿重试这两条。先读 checkpoint ~/workspace/goals/goal/hidden_files/work/STATUS-V12-INTEGRATE.md 与 git status --short，不要重做已完成项，不要做 rg 大范围扫描，不要 cat 大 JS/CSS。 已完成（勿重做）：四线逐文件同步+合并钩子已应用；137牌/56遗物/35事件/33敌人/3角色/schema3；engine78/78、cards15/15、depth32/32；平衡1,200局34.08%超时0；静态检查通过；versions/v12.html 与 dist 单文件均4,802,995 bytes、SHA-256 6c7be52c066274dddfb62408426c8f5d3a0117a04c55e8a9ae4c8bb1903fb9ed；三尺寸+竖屏截图已复核；旧档56用例、音频/FX离线零外部请求均pass；README/CHANGELOG/INTERFACES/STATUS.md已更新为v12（STATUS暂为整合验收中）。 r12新证据：FX复测首轮（/tmp/v12-fx-perf-r12-1.log）844x390 optimized idle raf p95=16.8ms，但 fx/chain/render p95=50/66.6/49.9ms，期间有外部 python3 bench.py 约84% CPU、pressure avg10=1.22，属竞争污染数据，不可作通过/不通过结论。 剩余全部，按序立即执行： 1. FX帧预算复测：先记录 load/pressure/并行高CPU进程；若外部竞争仍在，短暂等待（每次≤3分钟、最多3次）找空闲窗口后用既有 tools/v12-fx-perf.cjs 单Chromium串行844x390与667x375双尺寸 idle/fx/chain/render，目标 p95≤17ms；报告落 reports/v12-integration-fx-performance.json 并附竞争证据。若空闲窗口下仍超标，定位真实瓶颈并做最小FX优化（不砍视觉效果、不改粒子预算掩盖），重建单文件后复测；仍超标则记录确切数据停在此步并在checkpoint说明，不要假报通过。 2. FX通过后：STATUS.md改FINAL: ready · 12.0.0并补FX结果/Pages/commit信息，README/CHANGELOG同步终版措辞；纯文档改动不重建单文件，若改运行文件须重建并复核大小/SHA。 3. git add 相关文件（不加 shots/ 与无关文件），commit 含 Release EMBER SPIRE 12.0.0，push origin；curl 验证 Pages https://shizi-shizi.github.io/ember-spire/ 200（延迟等待重试）。 4. 每完成一步追加更新 checkpoint STATUS-V12-INTEGRATE.md；最终标 FINAL 并列平衡率、单文件大小/SHA、FX p95、commit hash、Pages 状态。 失败项修到通过，修不动记录确切错误不假报。绝不改其他项目/比赛/lane原件。python 用 python3。",
+        "  29263  0.4  0.8       07:50 codex           /home/hatch/.npm-global/lib/node_modules/@openai/codex/node_modules/@openai/codex-linux-x64/vendor/x86_64-unknown-linux-musl/bin/codex exec --profile jarvis -s workspace-write --add-dir ../entry -c model_reasoning_effort=max -c approval_policy=never # Lane BJ — beat 321 zlib bytes, SQUARE-SAFE, CREDITED-SAFE FIRST TOOL CALL: cat ../anchor.txt before any write. Best lane BI 552 raw / 321 zlib-9 (credited 18/24); BH 561/321. Read ../lane-bi/main.py+REPORT.md, ../lane-bh/main.py+REPORT.md, kit examples ../kit/u-anhtan7d123-128-big-numbers-divisor-sum-fastest-2c5e1063-kit/examples/. CREDITED RULE: author main.py lines yourself via explicit file writes; do NOT cp/rsync another lane's main.py, no scripted rename transforms. Write main.py, bench.py, REPORT.md here only. No entry/submit/credentials. Spec: python3 -P -s main.py, stdin closed, sole /input/<id>.in -> /output/<id>.out, N 1..128, X 2..2^62-1, sigma exact, deterministic, 0.75s/test cap. HARD GATES: kit <=0.25s CPU; 5 hard semiprimes <=0.4s CPU; 128 large prime squares <=0.4s CPU (square shortcut mandatory). Hidden: pseudoprimes/Carmichael (MR proven <2^64), rho restarts, powers, sigma >2^64. Readable honest source only: no eval/exec/encoded/minified/packed. >=3 measured rounds: 2..5000 brute, kit 4 byte-exact, adversarial, timing, sizes. ANGLE: graft BH wins onto BI, authored fresh.",
+        "  29262  0.4  0.7       07:50 codex           /home/hatch/.npm-global/lib/node_modules/@openai/codex/node_modules/@openai/codex-linux-x64/vendor/x86_64-unknown-linux-musl/bin/codex exec --profile jarvis -s workspace-write --add-dir ../entry -c model_reasoning_effort=max -c approval_policy=never # Lane BK — beat 321 zlib bytes, SQUARE-SAFE, CREDITED-SAFE FIRST TOOL CALL: cat ../anchor.txt before any write. Best lane BI 552 raw / 321 zlib-9 (credited 18/24); BH 561/321. Read ../lane-bi/main.py+REPORT.md, ../lane-bh/main.py+REPORT.md, kit examples ../kit/u-anhtan7d123-128-big-numbers-divisor-sum-fastest-2c5e1063-kit/examples/. CREDITED RULE: author main.py lines yourself via explicit file writes; do NOT cp/rsync another lane's main.py, no scripted rename transforms. Write main.py, bench.py, REPORT.md here only. No entry/submit/credentials. Spec: python3 -P -s main.py, stdin closed, sole /input/<id>.in -> /output/<id>.out, N 1..128, X 2..2^62-1, sigma exact, deterministic, 0.75s/test cap. HARD GATES: kit <=0.25s CPU; 5 hard semiprimes <=0.4s CPU; 128 large prime squares <=0.4s CPU (square shortcut mandatory). Hidden: pseudoprimes/Carmichael (MR proven <2^64), rho restarts, powers, sigma >2^64. Readable honest source only: no eval/exec/encoded/minified/packed. >=3 measured rounds: 2..5000 brute, kit 4 byte-exact, adversarial, timing, sizes. ANGLE: fresh encodings beyond BI/BH, authored fresh, gates preserved.",
+        "  27136  0.4  0.9       19:39 codex           /home/hatch/.npm-global/lib/node_modules/@openai/codex/node_modules/@openai/codex-linux-x64/vendor/x86_64-unknown-linux-musl/bin/codex exec --profile jarvis -m gpt-6.1-sol -c model_reasoning_effort=max --dangerously-bypass-approvals-and-sandbox Read BRIEF.md and NOTES.md. main.py = v30 baseline. Route DS: clique DFS micro. Paired vs current main.py, three suite sets, keep repeatable wins. Fuzz/benches correct. Update NOTES.md. Do not submit.",
+        "  24476  0.2  0.8       32:19 codex           /home/hatch/.npm-global/lib/node_modules/@openai/codex/node_modules/@openai/codex-linux-x64/vendor/x86_64-unknown-linux-musl/bin/codex exec --profile jarvis -m gpt-6.1-sol -c model_reasoning_effort=max --dangerously-bypass-approvals-and-sandbox Read BRIEF.md and NOTES.md. main.py = v30 baseline. Route DR: fresh profile attack top cost. Paired vs current main.py, three suite sets, keep repeatable wins. Fuzz/benches correct. Update NOTES.md. Do not submit.",
+        "    768  0.0  0.0    02:08:07 hatch-execd     /opt/hatch/bin/hatch-execd --runtime-cell-leader=2811",
+        "  27314  0.0  0.1       19:06 codex-code-mode /home/hatch/.npm-global/lib/node_modules/@openai/codex/node_modules/@openai/codex-linux-x64/vendor/x86_64-unknown-linux-musl/bin/codex-code-mode-host --listen grpc+stdio://",
+        "  29862  0.0  0.1       07:31 codex-code-mode /home/hatch/.npm-global/lib/node_modules/@openai/codex/node_modules/@openai/codex-linux-x64/vendor/x86_64-unknown-linux-musl/bin/codex-code-mode-host --listen grpc+stdio://",
+        "  29832  0.0  0.1       07:39 codex-code-mode /home/hatch/.npm-global/lib/node_modules/@openai/codex/node_modules/@openai/codex-linux-x64/vendor/x86_64-unknown-linux-musl/bin/codex-code-mode-host --listen grpc+stdio://",
+        "  24633  0.0  0.1       31:52 codex-code-mode /home/hatch/.npm-global/lib/node_modules/@openai/codex/node_modules/@openai/codex-linux-x64/vendor/x86_64-unknown-linux-musl/bin/codex-code-mode-host --listen grpc+stdio://",
+        "  30907  0.0  0.1       04:37 codex-code-mode /home/hatch/.npm-global/lib/node_modules/@openai/codex/node_modules/@openai/codex-linux-x64/vendor/x86_64-unknown-linux-musl/bin/codex-code-mode-host --listen grpc+stdio://",
+        "      1  0.0  0.0    02:08:29 systemd         /usr/lib/systemd/systemd"
+      ]
+    }
+  },
+  "method": "Headless Chromium with background timer, renderer and occlusion throttling disabled; file://, touch, DPR 1, live audio. Each mode samples 5.2 s. Frame intervals come from consecutive requestAnimationFrame timestamps; separate wall-clock gaps use performance.now(), and callbackCount retains the raw callback total. FX triggers are spaced 550 ms apart. Uses shipped styles and scene composites.",
+  "hostLoad": {
+    "start": {
+      "logicalCpus": 4,
+      "loadAverage": [
+        0.09,
+        0.51,
+        0.55
+      ],
+      "cpuPressure": "some avg10=0.17 avg60=0.48 avg300=1.75 total=191366439\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0"
+    },
+    "end": {
+      "logicalCpus": 4,
+      "loadAverage": [
+        0.68,
+        0.64,
+        0.59
+      ],
+      "cpuPressure": "some avg10=1.14 avg60=1.64 avg300=1.93 total=193209918\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0"
+    }
+  },
+  "results": [
+    {
+      "width": 844,
+      "height": 390,
+      "ablation": "optimized",
+      "mode": "idle",
+      "actions": [],
+      "peak": 0,
+      "music": "battle",
+      "unmuted": true,
+      "quality": {
+        "tier": "balanced",
+        "ambientFps": 30,
+        "particleScale": 0.45,
+        "transientScale": 0.65,
+        "reason": "sustained-recovery",
+        "ambientTarget": 8,
+        "ambientParticles": 8
+      },
+      "runningAnimations": 13,
+      "callbackCount": 314,
+      "rafMs": {
+        "n": 313,
+        "mean": 16.666,
+        "p50": 16.7,
+        "p95": 16.8,
+        "p99": 16.8,
+        "max": 16.8
+      },
+      "wallMs": {
+        "n": 313,
+        "mean": 16.665,
+        "p50": 16.7,
+        "p95": 16.9,
+        "p99": 17.7,
+        "max": 18.3
+      },
+      "handlerMs": null
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "ablation": "optimized",
+      "mode": "fx",
+      "actions": [
+        100,
+        650,
+        1200,
+        1766.6,
+        2316.6,
+        2866.6,
+        3416.6,
+        3966.5,
+        4516.4
+      ],
+      "peak": 26,
+      "music": "battle",
+      "unmuted": true,
+      "quality": {
+        "tier": "full",
+        "ambientFps": 60,
+        "particleScale": 1,
+        "transientScale": 0.9,
+        "reason": "sustained-recovery",
+        "ambientTarget": 18,
+        "ambientParticles": 18
+      },
+      "runningAnimations": 27,
+      "callbackCount": 310,
+      "rafMs": {
+        "n": 309,
+        "mean": 16.882,
+        "p50": 16.7,
+        "p95": 16.8,
+        "p99": 33.3,
+        "max": 33.4
+      },
+      "wallMs": {
+        "n": 309,
+        "mean": 16.882,
+        "p50": 16.7,
+        "p95": 18.8,
+        "p99": 32.1,
+        "max": 45
+      },
+      "handlerMs": {
+        "n": 9,
+        "mean": 8.378,
+        "p50": 5.9,
+        "p95": 24.2,
+        "p99": 24.2,
+        "max": 24.2
+      }
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "ablation": "optimized",
+      "mode": "chain",
+      "actions": [
+        100,
+        666.6,
+        1216.6,
+        1766.6,
+        2333.2,
+        2866.5,
+        3416.5,
+        3966.4,
+        4516.5
+      ],
+      "peak": 30,
+      "music": "battle",
+      "unmuted": true,
+      "quality": {
+        "tier": "full",
+        "ambientFps": 60,
+        "particleScale": 1,
+        "transientScale": 0.9,
+        "reason": "sustained-recovery",
+        "ambientTarget": 18,
+        "ambientParticles": 18
+      },
+      "runningAnimations": 29,
+      "callbackCount": 302,
+      "rafMs": {
+        "n": 301,
+        "mean": 17.331,
+        "p50": 16.7,
+        "p95": 16.8,
+        "p99": 50,
+        "max": 66.7
+      },
+      "wallMs": {
+        "n": 301,
+        "mean": 17.33,
+        "p50": 16.7,
+        "p95": 21.6,
+        "p99": 48.5,
+        "max": 61.2
+      },
+      "handlerMs": {
+        "n": 9,
+        "mean": 8.689,
+        "p50": 9.9,
+        "p95": 12.2,
+        "p99": 12.2,
+        "max": 12.2
+      }
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "ablation": "optimized",
+      "mode": "render",
+      "actions": [
+        116.6,
+        666.6,
+        1216.6,
+        1766.5,
+        2316.6,
+        2866.6,
+        3416.5,
+        3966.5,
+        4516.5
+      ],
+      "peak": 28,
+      "music": "battle",
+      "unmuted": true,
+      "quality": {
+        "tier": "full",
+        "ambientFps": 60,
+        "particleScale": 1,
+        "transientScale": 0.9,
+        "reason": "sustained-recovery",
+        "ambientTarget": 18,
+        "ambientParticles": 18
+      },
+      "runningAnimations": 27,
+      "callbackCount": 313,
+      "rafMs": {
+        "n": 312,
+        "mean": 16.719,
+        "p50": 16.7,
+        "p95": 16.8,
+        "p99": 16.8,
+        "max": 33.4
+      },
+      "wallMs": {
+        "n": 312,
+        "mean": 16.719,
+        "p50": 16.7,
+        "p95": 17.1,
+        "p99": 18.9,
+        "max": 32.3
+      },
+      "handlerMs": {
+        "n": 9,
+        "mean": 6,
+        "p50": 5.2,
+        "p95": 11.4,
+        "p99": 11.4,
+        "max": 11.4
+      }
+    },
+    {
+      "width": 667,
+      "height": 375,
+      "ablation": "optimized",
+      "mode": "idle",
+      "actions": [],
+      "peak": 0,
+      "music": "battle",
+      "unmuted": true,
+      "quality": {
+        "tier": "full",
+        "ambientFps": 60,
+        "particleScale": 1,
+        "transientScale": 0.9,
+        "reason": "sustained-recovery",
+        "ambientTarget": 18,
+        "ambientParticles": 18
+      },
+      "runningAnimations": 23,
+      "callbackCount": 314,
+      "rafMs": {
+        "n": 313,
+        "mean": 16.666,
+        "p50": 16.7,
+        "p95": 16.7,
+        "p99": 16.8,
+        "max": 16.8
+      },
+      "wallMs": {
+        "n": 313,
+        "mean": 16.665,
+        "p50": 16.7,
+        "p95": 16.9,
+        "p99": 17.4,
+        "max": 18.5
+      },
+      "handlerMs": null
+    },
+    {
+      "width": 667,
+      "height": 375,
+      "ablation": "optimized",
+      "mode": "fx",
+      "actions": [
+        100.1,
+        650.1,
+        1200,
+        1750,
+        2316.6,
+        2866.6,
+        3400,
+        3966.5,
+        4516.5
+      ],
+      "peak": 29,
+      "music": "battle",
+      "unmuted": true,
+      "quality": {
+        "tier": "full",
+        "ambientFps": 60,
+        "particleScale": 1,
+        "transientScale": 0.9,
+        "reason": "sustained-recovery",
+        "ambientTarget": 18,
+        "ambientParticles": 18
+      },
+      "runningAnimations": 27,
+      "callbackCount": 313,
+      "rafMs": {
+        "n": 312,
+        "mean": 16.72,
+        "p50": 16.7,
+        "p95": 16.7,
+        "p99": 16.8,
+        "max": 33.3
+      },
+      "wallMs": {
+        "n": 312,
+        "mean": 16.72,
+        "p50": 16.6,
+        "p95": 18.4,
+        "p99": 21.1,
+        "max": 38.6
+      },
+      "handlerMs": {
+        "n": 9,
+        "mean": 7.722,
+        "p50": 6.7,
+        "p95": 13.6,
+        "p99": 13.6,
+        "max": 13.6
+      }
+    },
+    {
+      "width": 667,
+      "height": 375,
+      "ablation": "optimized",
+      "mode": "chain",
+      "actions": [
+        100,
+        650.1,
+        1200,
+        1750,
+        2316.6,
+        2850,
+        3416.6,
+        3966.6,
+        4516.6
+      ],
+      "peak": 30,
+      "music": "battle",
+      "unmuted": true,
+      "quality": {
+        "tier": "full",
+        "ambientFps": 60,
+        "particleScale": 1,
+        "transientScale": 0.9,
+        "reason": "sustained-recovery",
+        "ambientTarget": 18,
+        "ambientParticles": 18
+      },
+      "runningAnimations": 29,
+      "callbackCount": 314,
+      "rafMs": {
+        "n": 313,
+        "mean": 16.666,
+        "p50": 16.7,
+        "p95": 16.7,
+        "p99": 16.8,
+        "max": 16.8
+      },
+      "wallMs": {
+        "n": 313,
+        "mean": 16.667,
+        "p50": 16.7,
+        "p95": 17.8,
+        "p99": 19.5,
+        "max": 20.9
+      },
+      "handlerMs": {
+        "n": 9,
+        "mean": 7.956,
+        "p50": 8.1,
+        "p95": 10.6,
+        "p99": 10.6,
+        "max": 10.6
+      }
+    },
+    {
+      "width": 667,
+      "height": 375,
+      "ablation": "optimized",
+      "mode": "render",
+      "actions": [
+        100,
+        666.5,
+        1216.6,
+        1766.6,
+        2316.5,
+        2866.5,
+        3416.5,
+        3966.5,
+        4516.5
+      ],
+      "peak": 29,
+      "music": "battle",
+      "unmuted": true,
+      "quality": {
+        "tier": "full",
+        "ambientFps": 60,
+        "particleScale": 1,
+        "transientScale": 0.9,
+        "reason": "sustained-recovery",
+        "ambientTarget": 18,
+        "ambientParticles": 18
+      },
+      "runningAnimations": 27,
+      "callbackCount": 314,
+      "rafMs": {
+        "n": 313,
+        "mean": 16.666,
+        "p50": 16.7,
+        "p95": 16.7,
+        "p99": 16.8,
+        "max": 16.8
+      },
+      "wallMs": {
+        "n": 313,
+        "mean": 16.666,
+        "p50": 16.7,
+        "p95": 17.3,
+        "p99": 18.5,
+        "max": 24.3
+      },
+      "handlerMs": {
+        "n": 9,
+        "mean": 6.244,
+        "p50": 5.5,
+        "p95": 11.9,
+        "p99": 11.9,
+        "max": 11.9
+      }
+    }
+  ],
+  "errors": [],
+  "external": [],
+  "failed": [],
+  "frameBudget": {
+    "targetP95Ms": 17,
+    "optimized": {
+      "cases": 8,
+      "allWithinP95": true,
+      "p95ByViewport": {
+        "667": {
+          "idle": 16.7,
+          "fx": 16.7,
+          "chain": 16.7,
+          "render": 16.7
+        },
+        "844": {
+          "idle": 16.8,
+          "fx": 16.8,
+          "chain": 16.8,
+          "render": 16.8
+        }
+      }
+    }
+  },
+  "pass": true,
+  "sha256": {
+    "index.html": "1307b069cd2069a5f7edb194819a63e749b788fcb8e7109f680cb42596664541",
+    "js/audio.js": "2190ff6986f0ad8ce4f14b7122155ec1882dacd55db7980392020b928236c393",
+    "js/fx.js": "ac9d7b2389fd39f6fa3a65e4a6f60fe578576a50afb07c42d6cabe475ba4bbc2",
+    "css/style.css": "4a8e587199a6282c5e8b64a6790ef320fb8a19eb44ca2a0e95cf65ddee036391",
+    "js/ui.js": "48df67626af2e599959068d8e5fa99875fc4b91052c3d5bfdacaa824bffc7feb",
+    "assets/scenes/combat-composite-act1.webp": "0afc3ce5bf8c20b2f57996489bca585b2261a83623506a050e8da46a2c989a44",
+    "assets/scenes/combat-composite-act2.webp": "a9a5bf7f25aaf80571a6914f56eb0a8aa1862f4efb3f403e93f634e1d5482c6d",
+    "tools/v12-fx-perf.cjs": "be1468b975739b49a878f99a5a5960b8f40627fb7b4e4a400a056d7864988aaa"
+  }
+}

@@ -1,4 +1,13 @@
-# 《烬塔》v11 整合接口契约
+# 《烬塔》v12 整合接口契约
+
+## v12 整合补充（2026-12-17）
+
+- 产品为 `E.VERSION=12.0.0`、`SAVE_VERSION=3`，存储 key 继续使用 `emberspire.*`。内容为137卡、56遗物、35事件、33敌人和3角色。v1–v11（含v2.1）旧档迁移后保持地图/战斗阶段并可继续操作；周挑战档保留原周种子与Boss词缀。
+- 新增卡牌 `emberpulse`、`cinderloom`、`ashweave`、`returnflame`、`cinderkey`、`emberrake`；遗物 `salvagescale`、`embercasket`；事件 `pulseforge`、`sealedember`；敌人 `kilnlistener`、`ashlock`。新内容沿用现有规则原语、存档字段默认值及图鉴入口。
+- 周挑战通过 `E.weekKey()` / `E.weeklySeed(weekKey)` 固定每周种子；燃牌图鉴进度和里程碑保存在既有 meta 中，缺失字段迁移时提供默认值。里程碑提示仍使用 `E.UI.toast`，并保持幂等。
+- FX 保持既有事件队列、DOM 钩子和 reduced-motion 契约；卡牌/燃牌/弃牌调用顺序不变。音频继续使用本地合成 Web Audio，不新增外部请求。发布包 `versions/v12.html` 与 `dist/ember-spire-single.html` 逐字节一致。
+
+以下保留历版接口约定。
 
 ## v11 整合补充（2026-12-17）
 

@@ -1,0 +1,270 @@
+{
+  "sha256": "5fc7783bc29379634848cb38a17db6cb6da2813643655d2001f565e4e82b6708",
+  "errors": [],
+  "external": [],
+  "failed": [],
+  "cases": [
+    {
+      "width": 667,
+      "height": 375,
+      "steps": [
+        {
+          "label": "initial",
+          "valid": true,
+          "turn": 1,
+          "hp": 88,
+          "block": 0,
+          "energy": 3,
+          "hand": 5,
+          "enemies": [
+            66,
+            48
+          ]
+        },
+        {
+          "label": "retarget",
+          "valid": true,
+          "turn": 1,
+          "hp": 88,
+          "block": 0,
+          "energy": 3,
+          "hand": 5,
+          "enemies": [
+            66,
+            48
+          ]
+        },
+        {
+          "label": "burn",
+          "valid": true,
+          "turn": 1,
+          "hp": 88,
+          "block": 3,
+          "energy": 3,
+          "hand": 4,
+          "enemies": [
+            66,
+            48
+          ]
+        },
+        {
+          "label": "attack",
+          "valid": true,
+          "turn": 1,
+          "hp": 88,
+          "block": 3,
+          "energy": 2,
+          "hand": 3,
+          "enemies": [
+            66,
+            40
+          ]
+        },
+        {
+          "label": "guard",
+          "valid": true,
+          "turn": 1,
+          "hp": 88,
+          "block": 11,
+          "energy": 1,
+          "hand": 2,
+          "enemies": [
+            66,
+            40
+          ]
+        },
+        {
+          "label": "end after rotate",
+          "valid": true,
+          "turn": 2,
+          "hp": 88,
+          "block": 0,
+          "energy": 3,
+          "hand": 5,
+          "enemies": [
+            66,
+            40
+          ]
+        }
+      ],
+      "tabs": true
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "steps": [
+        {
+          "label": "initial",
+          "valid": true,
+          "turn": 1,
+          "hp": 88,
+          "block": 0,
+          "energy": 3,
+          "hand": 5,
+          "enemies": [
+            66,
+            48
+          ]
+        },
+        {
+          "label": "retarget",
+          "valid": true,
+          "turn": 1,
+          "hp": 88,
+          "block": 0,
+          "energy": 3,
+          "hand": 5,
+          "enemies": [
+            66,
+            48
+          ]
+        },
+        {
+          "label": "burn",
+          "valid": true,
+          "turn": 1,
+          "hp": 88,
+          "block": 3,
+          "energy": 3,
+          "hand": 4,
+          "enemies": [
+            66,
+            48
+          ]
+        },
+        {
+          "label": "attack",
+          "valid": true,
+          "turn": 1,
+          "hp": 88,
+          "block": 3,
+          "energy": 2,
+          "hand": 3,
+          "enemies": [
+            66,
+            40
+          ]
+        },
+        {
+          "label": "guard",
+          "valid": true,
+          "turn": 1,
+          "hp": 88,
+          "block": 11,
+          "energy": 1,
+          "hand": 2,
+          "enemies": [
+            66,
+            40
+          ]
+        },
+        {
+          "label": "end after rotate",
+          "valid": true,
+          "turn": 2,
+          "hp": 88,
+          "block": 0,
+          "energy": 3,
+          "hand": 5,
+          "enemies": [
+            66,
+            40
+          ]
+        }
+      ],
+      "tabs": true,
+      "art": {
+        "forms": 262,
+        "decodedDistinct": 119,
+        "missing": []
+      }
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "steps": [
+        {
+          "label": "initial",
+          "valid": true,
+          "turn": 1,
+          "hp": 88,
+          "block": 0,
+          "energy": 3,
+          "hand": 5,
+          "enemies": [
+            66,
+            48
+          ]
+        },
+        {
+          "label": "retarget",
+          "valid": true,
+          "turn": 1,
+          "hp": 88,
+          "block": 0,
+          "energy": 3,
+          "hand": 5,
+          "enemies": [
+            66,
+            48
+          ]
+        },
+        {
+          "label": "burn",
+          "valid": true,
+          "turn": 1,
+          "hp": 88,
+          "block": 3,
+          "energy": 3,
+          "hand": 4,
+          "enemies": [
+            66,
+            48
+          ]
+        },
+        {
+          "label": "attack",
+          "valid": true,
+          "turn": 1,
+          "hp": 88,
+          "block": 3,
+          "energy": 2,
+          "hand": 3,
+          "enemies": [
+            66,
+            40
+          ]
+        },
+        {
+          "label": "guard",
+          "valid": true,
+          "turn": 1,
+          "hp": 88,
+          "block": 11,
+          "energy": 1,
+          "hand": 2,
+          "enemies": [
+            66,
+            40
+          ]
+        },
+        {
+          "label": "end after rotate",
+          "valid": true,
+          "turn": 2,
+          "hp": 88,
+          "block": 0,
+          "energy": 3,
+          "hand": 5,
+          "enemies": [
+            66,
+            40
+          ]
+        }
+      ],
+      "tabs": true
+    }
+  ],
+  "pass": true,
+  "browser": "160.0.8195.19"
+}

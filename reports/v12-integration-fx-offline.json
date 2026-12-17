@@ -1,0 +1,425 @@
+{
+  "test": "v12-fx offline, reduced motion and legacy saves",
+  "created": "2026-12-17T13:28:26.223Z",
+  "browser": "160.0.8195.19",
+  "cases": [
+    {
+      "build": "index.html",
+      "width": 844,
+      "height": 390,
+      "reduced": true,
+      "version": "12.0.0",
+      "selftestChecks": 76,
+      "backend": {
+        "animation": "native",
+        "particles": null,
+        "reduced": true
+      },
+      "quality": "reduced",
+      "legacySaves": [
+        {
+          "sourceSchema": 1,
+          "seed": 741001,
+          "phase": "battle",
+          "hand": 5,
+          "storedSeed": 741001,
+          "valid": true,
+          "schema": 3,
+          "version": 3,
+          "continued": true
+        },
+        {
+          "sourceSchema": 2,
+          "seed": 741002,
+          "phase": "battle",
+          "hand": 5,
+          "storedSeed": 741002,
+          "valid": true,
+          "schema": 3,
+          "version": 3,
+          "continued": true
+        }
+      ],
+      "fx": {
+        "reduced": true,
+        "ambient": false,
+        "number": "✦ −31",
+        "numberAnimations": 0,
+        "anticipation": false,
+        "aura": true,
+        "auraAnimation": 0,
+        "quality": "reduced"
+      },
+      "errors": [],
+      "external": [],
+      "failed": []
+    },
+    {
+      "build": "index.html",
+      "width": 844,
+      "height": 390,
+      "reduced": false,
+      "version": "12.0.0",
+      "selftestChecks": 76,
+      "backend": {
+        "animation": "native",
+        "particles": "compositor",
+        "reduced": false
+      },
+      "quality": "balanced",
+      "legacySaves": [
+        {
+          "sourceSchema": 1,
+          "seed": 741001,
+          "phase": "battle",
+          "hand": 5,
+          "storedSeed": 741001,
+          "valid": true,
+          "schema": 3,
+          "version": 3,
+          "continued": true
+        },
+        {
+          "sourceSchema": 2,
+          "seed": 741002,
+          "phase": "battle",
+          "hand": 5,
+          "storedSeed": 741002,
+          "valid": true,
+          "schema": 3,
+          "version": 3,
+          "continued": true
+        }
+      ],
+      "fx": {
+        "reduced": false,
+        "ambient": true,
+        "number": "✦ −31",
+        "numberAnimations": 1,
+        "anticipation": true,
+        "aura": true,
+        "auraAnimation": 1,
+        "quality": "economy"
+      },
+      "errors": [],
+      "external": [],
+      "failed": []
+    },
+    {
+      "build": "index.html",
+      "width": 667,
+      "height": 375,
+      "reduced": true,
+      "version": "12.0.0",
+      "selftestChecks": 76,
+      "backend": {
+        "animation": "native",
+        "particles": null,
+        "reduced": true
+      },
+      "quality": "reduced",
+      "legacySaves": [
+        {
+          "sourceSchema": 1,
+          "seed": 741001,
+          "phase": "battle",
+          "hand": 5,
+          "storedSeed": 741001,
+          "valid": true,
+          "schema": 3,
+          "version": 3,
+          "continued": true
+        },
+        {
+          "sourceSchema": 2,
+          "seed": 741002,
+          "phase": "battle",
+          "hand": 5,
+          "storedSeed": 741002,
+          "valid": true,
+          "schema": 3,
+          "version": 3,
+          "continued": true
+        }
+      ],
+      "fx": {
+        "reduced": true,
+        "ambient": false,
+        "number": "✦ −31",
+        "numberAnimations": 0,
+        "anticipation": false,
+        "aura": true,
+        "auraAnimation": 0,
+        "quality": "reduced"
+      },
+      "errors": [],
+      "external": [],
+      "failed": []
+    },
+    {
+      "build": "index.html",
+      "width": 667,
+      "height": 375,
+      "reduced": false,
+      "version": "12.0.0",
+      "selftestChecks": 76,
+      "backend": {
+        "animation": "native",
+        "particles": "compositor",
+        "reduced": false
+      },
+      "quality": "balanced",
+      "legacySaves": [
+        {
+          "sourceSchema": 1,
+          "seed": 741001,
+          "phase": "battle",
+          "hand": 5,
+          "storedSeed": 741001,
+          "valid": true,
+          "schema": 3,
+          "version": 3,
+          "continued": true
+        },
+        {
+          "sourceSchema": 2,
+          "seed": 741002,
+          "phase": "battle",
+          "hand": 5,
+          "storedSeed": 741002,
+          "valid": true,
+          "schema": 3,
+          "version": 3,
+          "continued": true
+        }
+      ],
+      "fx": {
+        "reduced": false,
+        "ambient": true,
+        "number": "✦ −31",
+        "numberAnimations": 1,
+        "anticipation": true,
+        "aura": true,
+        "auraAnimation": 1,
+        "quality": "economy"
+      },
+      "errors": [],
+      "external": [],
+      "failed": []
+    },
+    {
+      "build": "shots/v12-integrate/legacy/ember-spire-single.html",
+      "width": 844,
+      "height": 390,
+      "reduced": true,
+      "version": "12.0.0",
+      "selftestChecks": 76,
+      "backend": {
+        "animation": "native",
+        "particles": null,
+        "reduced": true
+      },
+      "quality": "reduced",
+      "legacySaves": [
+        {
+          "sourceSchema": 1,
+          "seed": 741001,
+          "phase": "battle",
+          "hand": 5,
+          "storedSeed": 741001,
+          "valid": true,
+          "schema": 3,
+          "version": 3,
+          "continued": true
+        },
+        {
+          "sourceSchema": 2,
+          "seed": 741002,
+          "phase": "battle",
+          "hand": 5,
+          "storedSeed": 741002,
+          "valid": true,
+          "schema": 3,
+          "version": 3,
+          "continued": true
+        }
+      ],
+      "fx": {
+        "reduced": true,
+        "ambient": false,
+        "number": "✦ −31",
+        "numberAnimations": 0,
+        "anticipation": false,
+        "aura": true,
+        "auraAnimation": 0,
+        "quality": "reduced"
+      },
+      "errors": [],
+      "external": [],
+      "failed": []
+    },
+    {
+      "build": "shots/v12-integrate/legacy/ember-spire-single.html",
+      "width": 844,
+      "height": 390,
+      "reduced": false,
+      "version": "12.0.0",
+      "selftestChecks": 76,
+      "backend": {
+        "animation": "native",
+        "particles": "compositor",
+        "reduced": false
+      },
+      "quality": "balanced",
+      "legacySaves": [
+        {
+          "sourceSchema": 1,
+          "seed": 741001,
+          "phase": "battle",
+          "hand": 5,
+          "storedSeed": 741001,
+          "valid": true,
+          "schema": 3,
+          "version": 3,
+          "continued": true
+        },
+        {
+          "sourceSchema": 2,
+          "seed": 741002,
+          "phase": "battle",
+          "hand": 5,
+          "storedSeed": 741002,
+          "valid": true,
+          "schema": 3,
+          "version": 3,
+          "continued": true
+        }
+      ],
+      "fx": {
+        "reduced": false,
+        "ambient": true,
+        "number": "✦ −31",
+        "numberAnimations": 1,
+        "anticipation": true,
+        "aura": true,
+        "auraAnimation": 1,
+        "quality": "economy"
+      },
+      "errors": [],
+      "external": [],
+      "failed": []
+    },
+    {
+      "build": "shots/v12-integrate/legacy/ember-spire-single.html",
+      "width": 667,
+      "height": 375,
+      "reduced": true,
+      "version": "12.0.0",
+      "selftestChecks": 76,
+      "backend": {
+        "animation": "native",
+        "particles": null,
+        "reduced": true
+      },
+      "quality": "reduced",
+      "legacySaves": [
+        {
+          "sourceSchema": 1,
+          "seed": 741001,
+          "phase": "battle",
+          "hand": 5,
+          "storedSeed": 741001,
+          "valid": true,
+          "schema": 3,
+          "version": 3,
+          "continued": true
+        },
+        {
+          "sourceSchema": 2,
+          "seed": 741002,
+          "phase": "battle",
+          "hand": 5,
+          "storedSeed": 741002,
+          "valid": true,
+          "schema": 3,
+          "version": 3,
+          "continued": true
+        }
+      ],
+      "fx": {
+        "reduced": true,
+        "ambient": false,
+        "number": "✦ −31",
+        "numberAnimations": 0,
+        "anticipation": false,
+        "aura": true,
+        "auraAnimation": 0,
+        "quality": "reduced"
+      },
+      "errors": [],
+      "external": [],
+      "failed": []
+    },
+    {
+      "build": "shots/v12-integrate/legacy/ember-spire-single.html",
+      "width": 667,
+      "height": 375,
+      "reduced": false,
+      "version": "12.0.0",
+      "selftestChecks": 76,
+      "backend": {
+        "animation": "native",
+        "particles": "compositor",
+        "reduced": false
+      },
+      "quality": "balanced",
+      "legacySaves": [
+        {
+          "sourceSchema": 1,
+          "seed": 741001,
+          "phase": "battle",
+          "hand": 5,
+          "storedSeed": 741001,
+          "valid": true,
+          "schema": 3,
+          "version": 3,
+          "continued": true
+        },
+        {
+          "sourceSchema": 2,
+          "seed": 741002,
+          "phase": "battle",
+          "hand": 5,
+          "storedSeed": 741002,
+          "valid": true,
+          "schema": 3,
+          "version": 3,
+          "continued": true
+        }
+      ],
+      "fx": {
+        "reduced": false,
+        "ambient": true,
+        "number": "✦ −31",
+        "numberAnimations": 1,
+        "anticipation": true,
+        "aura": true,
+        "auraAnimation": 1,
+        "quality": "balanced"
+      },
+      "errors": [],
+      "external": [],
+      "failed": []
+    }
+  ],
+  "errors": [],
+  "external": [],
+  "failed": [],
+  "pass": true,
+  "sha256": {
+    "index.html": "1307b069cd2069a5f7edb194819a63e749b788fcb8e7109f680cb42596664541",
+    "shots/v12-integrate/legacy/ember-spire-single.html": "6c7be52c066274dddfb62408426c8f5d3a0117a04c55e8a9ae4c8bb1903fb9ed",
+    "js/fx.js": "ac9d7b2389fd39f6fa3a65e4a6f60fe578576a50afb07c42d6cabe475ba4bbc2",
+    "tools/v12-integration-fx-offline.cjs": "efa61e725d3a2694645f4b41266621f93ebb7610456ca45d812d7df90be7535e"
+  }
+}

@@ -33,6 +33,18 @@
  {id:'afterfire',name:'未冷的炉印',text:'炉门内侧刻着三道相扣的火痕。先舍一张牌，再借余烬回击，最后添入新薪，旧炉才会回应。',choices:[{name:'把火痕刻进牌里',desc:'失去4生命，获得「窑心铭」',effects:[{"kind":"loseHp","n":4},{"kind":"addCard","id":"kilnscript"}]},{name:'取走回薪铜扣',desc:'支付32金铢，获得遗物「回薪扣」',cost:32,effects:[{"kind":"relic","id":"retortseal"}]},{name:'熄火保存炉印',desc:'回复12生命，随机升级1张未升级牌；若无可升级牌则仅回复',effects:[{"kind":"heal","n":12},{"kind":"upgrade","n":1}]}]},
  {id:'kilnledger',name:'窑心账页',text:'炉膛里压着一页尚未冷却的账纸。每一道墨痕都指向被你留下的余烬。',choices:[{name:'铸一柄烬潮短刃',desc:'失去5生命，加入「烬潮穿炉」',effects:[{"kind":"loseHp","n":5},{"kind":"addCard","id":"emberstrike"}]},{name:'买下余烬回环',desc:'支付30金铢，获得遗物「余烬回环」',cost:30,effects:[{"kind":"relic","id":"embersieve"}]},{name:'把账页封进炉壁',desc:'回复10生命，放弃本页的锻造机会',effects:[{"kind":"heal","n":10}]}]}
  ];
+ E.events.push(
+  {id:'pulseforge',v12Event:true,name:'两拍之间',text:'锻匠没有抬头，只让你听炉中的两声轻响。「一声把火送出去，一声把手空出来。缺了哪声，都走不远。」',choices:[
+   {name:'学第一拍：借火回击',desc:'失去4生命，获得「烬脉回声」',effects:[{kind:'loseHp',n:4},{kind:'addCard',id:'emberpulse'}]},
+   {name:'学第二拍：留手护身',desc:'支付25金铢，获得并升级「灰烬织盾」',cost:25,effects:[{kind:'addCard',id:'cinderloom',up:true}]},
+   {name:'带走未敲的铜坯',desc:'获得18金铢，为下一战储存1余烬',effects:[{kind:'gold',n:18},{kind:'ember',n:1}]}
+  ]},
+  {id:'sealedember',v12Event:true,name:'寄到明夜的火',text:'木匣里躺着一粒未熄的炭，旁边压着称灰的小秤。「取回来的旧物有重量。留下来的火，也有。」',choices:[
+   {name:'用旧灰换秤',desc:'失去5生命，获得遗物「拾灰秤」',effects:[{kind:'loseHp',n:5},{kind:'relic',id:'salvagescale'}]},
+   {name:'买下封火木匣',desc:'支付34金铢，获得遗物「封火匣」',cost:34,effects:[{kind:'relic',id:'embercasket'}]},
+   {name:'把火送回炉中',desc:'回复8生命，获得「回焰拾薪」',effects:[{kind:'heal',n:8},{kind:'addCard',id:'returnflame'}]}
+  ]}
+ );
 
  // Reserved events use the normal three-button screen. They are never
  // eligible at a random node and do not count as visits or consume RNG.

@@ -1,0 +1,857 @@
+{
+  "created": "2026-12-17T08:55:05.695Z",
+  "syntax": [
+    {
+      "file": "js/ai.js",
+      "pass": true
+    },
+    {
+      "file": "js/audio.js",
+      "pass": true
+    },
+    {
+      "file": "js/autotest.js",
+      "pass": true
+    },
+    {
+      "file": "js/cards.js",
+      "pass": true
+    },
+    {
+      "file": "js/combat.js",
+      "pass": true
+    },
+    {
+      "file": "js/core.js",
+      "pass": true
+    },
+    {
+      "file": "js/data/cards.js",
+      "pass": true
+    },
+    {
+      "file": "js/data/characters.js",
+      "pass": true
+    },
+    {
+      "file": "js/data/enemies.js",
+      "pass": true
+    },
+    {
+      "file": "js/data/events.js",
+      "pass": true
+    },
+    {
+      "file": "js/data/relics.js",
+      "pass": true
+    },
+    {
+      "file": "js/enemies.js",
+      "pass": true
+    },
+    {
+      "file": "js/events.js",
+      "pass": true
+    },
+    {
+      "file": "js/fx.js",
+      "pass": true
+    },
+    {
+      "file": "js/map.js",
+      "pass": true
+    },
+    {
+      "file": "js/relics.js",
+      "pass": true
+    },
+    {
+      "file": "js/storage.js",
+      "pass": true
+    },
+    {
+      "file": "js/ui.js",
+      "pass": true
+    },
+    {
+      "file": "tools/v10-art-shots.cjs",
+      "pass": true
+    },
+    {
+      "file": "tools/v10-audio-lab.cjs",
+      "pass": true
+    },
+    {
+      "file": "tools/v10-audio-measure.cjs",
+      "pass": true
+    },
+    {
+      "file": "tools/v10-audio-offline.cjs",
+      "pass": true
+    },
+    {
+      "file": "tools/v10-audio-shots.cjs",
+      "pass": true
+    },
+    {
+      "file": "tools/v10-audio-states.cjs",
+      "pass": true
+    },
+    {
+      "file": "tools/v10-depth-engine.cjs",
+      "pass": true
+    },
+    {
+      "file": "tools/v10-depth-offline.cjs",
+      "pass": true
+    },
+    {
+      "file": "tools/v10-depth-seeds.cjs",
+      "pass": true
+    },
+    {
+      "file": "tools/v10-depth-simulate.cjs",
+      "pass": true
+    },
+    {
+      "file": "tools/v10-fx-browser.cjs",
+      "pass": true
+    },
+    {
+      "file": "tools/v10-fx-offline.cjs",
+      "pass": true
+    },
+    {
+      "file": "tools/v10-fx-perf-baseline.cjs",
+      "pass": true
+    },
+    {
+      "file": "tools/v10-fx-perf.cjs",
+      "pass": true
+    },
+    {
+      "file": "tools/v10-fx-settings.cjs",
+      "pass": true
+    },
+    {
+      "file": "tools/v10-fx-shots.cjs",
+      "pass": true
+    },
+    {
+      "file": "tools/v10-integration-check.cjs",
+      "pass": true
+    },
+    {
+      "file": "tools/v11-audio-lab.cjs",
+      "pass": true
+    },
+    {
+      "file": "tools/v11-audio-measure.cjs",
+      "pass": true
+    },
+    {
+      "file": "tools/v11-audio-offline.cjs",
+      "pass": true
+    },
+    {
+      "file": "tools/v11-audio-shots.cjs",
+      "pass": true
+    },
+    {
+      "file": "tools/v11-depth-engine.cjs",
+      "pass": true
+    },
+    {
+      "file": "tools/v11-depth-offline.cjs",
+      "pass": true
+    },
+    {
+      "file": "tools/v11-depth-simulate.cjs",
+      "pass": true
+    },
+    {
+      "file": "tools/v11-fx-offline.cjs",
+      "pass": true
+    },
+    {
+      "file": "tools/v11-fx-perf.cjs",
+      "pass": true
+    },
+    {
+      "file": "tools/v11-fx-shots.cjs",
+      "pass": true
+    },
+    {
+      "file": "tools/v12-art-balance.cjs",
+      "pass": true
+    },
+    {
+      "file": "tools/v12-art-interaction.cjs",
+      "pass": true
+    },
+    {
+      "file": "tools/v12-art-perf.cjs",
+      "pass": true
+    },
+    {
+      "file": "tools/v12-art-shots.cjs",
+      "pass": true
+    },
+    {
+      "file": "tools/v12-art-verify-engine.cjs",
+      "pass": true
+    },
+    {
+      "file": "tools/v12-art-verify-offline.cjs",
+      "pass": true
+    },
+    {
+      "file": "tools/v12-art-verify-static.cjs",
+      "pass": true
+    },
+    {
+      "file": "tools/v6-evidence.cjs",
+      "pass": true
+    },
+    {
+      "file": "tools/v6-fx-evidence.cjs",
+      "pass": true
+    },
+    {
+      "file": "tools/v7-art-evidence.cjs",
+      "pass": true
+    },
+    {
+      "file": "tools/v7-art-performance.cjs",
+      "pass": true
+    },
+    {
+      "file": "tools/v7-card-art.cjs",
+      "pass": true
+    },
+    {
+      "file": "tools/v7-card-contact.cjs",
+      "pass": true
+    },
+    {
+      "file": "tools/v7-perf-io.cjs",
+      "pass": true
+    },
+    {
+      "file": "tools/v7-perf-package-check.cjs",
+      "pass": true
+    },
+    {
+      "file": "tools/v7-perf-package-proof.cjs",
+      "pass": true
+    },
+    {
+      "file": "tools/v7-perf-package-runtime.js",
+      "pass": true
+    },
+    {
+      "file": "tools/v7-perf-portrait-proof.cjs",
+      "pass": true
+    },
+    {
+      "file": "tools/v7-perf-trace.cjs",
+      "pass": true
+    },
+    {
+      "file": "tools/v7-perf-visual.cjs",
+      "pass": true
+    },
+    {
+      "file": "tools/v8-content-browser.cjs",
+      "pass": true
+    },
+    {
+      "file": "tools/v8-content-engine.cjs",
+      "pass": true
+    },
+    {
+      "file": "tools/v8-content-fullscreen.cjs",
+      "pass": true
+    },
+    {
+      "file": "tools/v8-content-legacy.cjs",
+      "pass": true
+    },
+    {
+      "file": "tools/v8-content-simulate.cjs",
+      "pass": true
+    },
+    {
+      "file": "tools/v8-fx-browser.cjs",
+      "pass": true
+    },
+    {
+      "file": "tools/v8-fx-perf.cjs",
+      "pass": true
+    },
+    {
+      "file": "tools/v8-fx-smoke.cjs",
+      "pass": true
+    },
+    {
+      "file": "tools/v8-fx-verify.cjs",
+      "pass": true
+    },
+    {
+      "file": "tools/v8-merge-acceptance.cjs",
+      "pass": true
+    },
+    {
+      "file": "tools/v8-merge-contracts.cjs",
+      "pass": true
+    },
+    {
+      "file": "tools/v8-merge-hooks.cjs",
+      "pass": true
+    },
+    {
+      "file": "tools/v8-merge-legacy.cjs",
+      "pass": true
+    },
+    {
+      "file": "tools/v8-merge-regression.cjs",
+      "pass": true
+    },
+    {
+      "file": "tools/v8-merge-retention.cjs",
+      "pass": true
+    },
+    {
+      "file": "tools/v9-art-check.cjs",
+      "pass": true
+    },
+    {
+      "file": "tools/v9-art-package.cjs",
+      "pass": true
+    },
+    {
+      "file": "tools/v9-art.cjs",
+      "pass": true
+    },
+    {
+      "file": "tools/v9-audio-ablation.cjs",
+      "pass": true
+    },
+    {
+      "file": "tools/v9-audio-frames.cjs",
+      "pass": true
+    },
+    {
+      "file": "tools/v9-audio-lab.cjs",
+      "pass": true
+    },
+    {
+      "file": "tools/v9-audio-measure.cjs",
+      "pass": true
+    },
+    {
+      "file": "tools/v9-audio-shots.cjs",
+      "pass": true
+    },
+    {
+      "file": "tools/v9-audio-states.cjs",
+      "pass": true
+    },
+    {
+      "file": "tools/v9-capture-scene-composites.cjs",
+      "pass": true
+    },
+    {
+      "file": "tools/v9-controls.cjs",
+      "pass": true
+    },
+    {
+      "file": "tools/v9-depth-engine.cjs",
+      "pass": true
+    },
+    {
+      "file": "tools/v9-depth-offline.cjs",
+      "pass": true
+    },
+    {
+      "file": "tools/v9-depth-simulate.cjs",
+      "pass": true
+    },
+    {
+      "file": "tools/v9-depth-verify.cjs",
+      "pass": true
+    },
+    {
+      "file": "tools/v9-integration-shots.cjs",
+      "pass": true
+    },
+    {
+      "file": "tools/v9-perf-composite-experiment.cjs",
+      "pass": true
+    },
+    {
+      "file": "tools/v9-perf-iterations.cjs",
+      "pass": true
+    },
+    {
+      "file": "tools/v9-perf-probe-run.cjs",
+      "pass": true
+    },
+    {
+      "file": "tools/v9-perf-probe.cjs",
+      "pass": true
+    },
+    {
+      "file": "tests/assets.test.cjs",
+      "pass": true
+    },
+    {
+      "file": "tests/audio-measure.cjs",
+      "pass": true
+    },
+    {
+      "file": "tests/browser.cjs",
+      "pass": true
+    },
+    {
+      "file": "tests/engine.test.cjs",
+      "pass": true
+    },
+    {
+      "file": "tests/harness.cjs",
+      "pass": true
+    },
+    {
+      "file": "tests/rapid-touch.cjs",
+      "pass": true
+    },
+    {
+      "file": "tests/robustness.cjs",
+      "pass": true
+    },
+    {
+      "file": "tests/round3-screenshots.cjs",
+      "pass": true
+    },
+    {
+      "file": "tests/simulate-v5.cjs",
+      "pass": true
+    },
+    {
+      "file": "tests/simulate.cjs",
+      "pass": true
+    },
+    {
+      "file": "tests/v4-acceptance.cjs",
+      "pass": true
+    },
+    {
+      "file": "tests/v5-acceptance.cjs",
+      "pass": true
+    },
+    {
+      "file": "tests/v5-integration.cjs",
+      "pass": true
+    },
+    {
+      "file": "tests/v5-performance.cjs",
+      "pass": true
+    },
+    {
+      "file": "tests/v6-acceptance.cjs",
+      "pass": true
+    },
+    {
+      "file": "tests/v6-performance.cjs",
+      "pass": true
+    },
+    {
+      "file": "tests/v7-acceptance.cjs",
+      "pass": true
+    },
+    {
+      "file": "tests/v7-depth-ai.cjs",
+      "pass": true
+    },
+    {
+      "file": "tests/v7-depth-browser.cjs",
+      "pass": true
+    },
+    {
+      "file": "tests/v7-depth-cards.cjs",
+      "pass": true
+    },
+    {
+      "file": "tests/v7-depth-fullscreen.cjs",
+      "pass": true
+    },
+    {
+      "file": "tests/v7-depth-integration.cjs",
+      "pass": true
+    },
+    {
+      "file": "tests/v7-depth-legacy.cjs",
+      "pass": true
+    },
+    {
+      "file": "tests/v7-depth-simulate.cjs",
+      "pass": true
+    },
+    {
+      "file": "tests/v7-depth-world.cjs",
+      "pass": true
+    },
+    {
+      "file": "tests/v7-merge-hooks.cjs",
+      "pass": true
+    },
+    {
+      "file": "tests/v7-perf-fx.cjs",
+      "pass": true
+    },
+    {
+      "file": "tests/v7-perf-smoke.cjs",
+      "pass": true
+    },
+    {
+      "file": "tests/v7-perf.cjs",
+      "pass": true
+    }
+  ],
+  "python": [
+    {
+      "file": "build.py",
+      "pass": true
+    },
+    {
+      "file": "tools/matte_portraits.py",
+      "pass": true
+    },
+    {
+      "file": "tools/update_v6_manifest.py",
+      "pass": true
+    },
+    {
+      "file": "tools/v10-art.py",
+      "pass": true
+    },
+    {
+      "file": "tools/v12-art-review.py",
+      "pass": true
+    },
+    {
+      "file": "tools/v12-art.py",
+      "pass": true
+    },
+    {
+      "file": "tools/v6-matte-proof.py",
+      "pass": true
+    },
+    {
+      "file": "tools/v7-art-audit.py",
+      "pass": true
+    },
+    {
+      "file": "tools/v7-art-contact.py",
+      "pass": true
+    },
+    {
+      "file": "tools/v7-assemble-art.py",
+      "pass": true
+    },
+    {
+      "file": "tools/v7-icons.py",
+      "pass": true
+    },
+    {
+      "file": "tools/v7-merge-audit.py",
+      "pass": true
+    },
+    {
+      "file": "tools/v7-scene-art.py",
+      "pass": true
+    },
+    {
+      "file": "tools/v8-merge-audit.py",
+      "pass": true
+    },
+    {
+      "file": "tools/v8-merge-contact.py",
+      "pass": true
+    },
+    {
+      "file": "tools/v8-merge-run.py",
+      "pass": true
+    },
+    {
+      "file": "tools/v9-art-sheets.py",
+      "pass": true
+    },
+    {
+      "file": "tools/v9-plates.py",
+      "pass": true
+    },
+    {
+      "file": "assets/generate_art.py",
+      "pass": true
+    },
+    {
+      "file": "assets/generate_expansion.py",
+      "pass": true
+    }
+  ],
+  "tests": {
+    "status": 0,
+    "pass": true,
+    "output": "PASS 242 manifest hashes: 207 SVG + 35 WebP; nested references local; all 28 portraits and card art registered.\n✔ tests/assets.test.cjs (1635.327486ms)\n{\n  \"version\": \"11.0.0\",\n  \"pass\": true,\n  \"checks\": [\n    {\n      \"name\": \"确定性地图\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"双幕路线各12层\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"首层可达\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"内容下限\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"角色初始牌组\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"三条构筑均有多套独立牌图\",\n      \"pass\": true,\n      \"detail\": {\n        \"ember\": [\n          \"ember-seal\",\n          \"ember-lantern\"\n        ],\n        \"poison\": [\n          \"poison-lotus\",\n          \"poison-moth\"\n        ],\n        \"guard\": [\n          \"guard-mirror\",\n          \"guard-knot\"\n        ]\n      }\n    },\n    {\n      \"name\": \"每张牌效果文案存在\",\n      \"pass\": true,\n      \"detail\": []\n    },\n    {\n      \"name\": \"青玉蛊仅强化每场战斗的首次施毒\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"灼烧在敌人行动后爆发并先削格挡\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"中毒在敌人行动前无视格挡且只衰减一层\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"玩家受到灼烧后有完整回合应对\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"玩家格挡可抵消回合末灼烧\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"三流派分支淬炼会生成不同效果\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"灼烧和中毒牌面规则有明确区分\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"卡牌效果均由规则原语覆盖\",\n      \"pass\": true,\n      \"detail\": []\n    },\n    {\n      \"name\": \"战斗抽5张牌\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"燃牌生成余烬并移出循环\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"多段伤害结算\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"敌方中毒结算\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"地图战斗/奖励闭环\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"事件数据可选\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"事件效果返回地图\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"商店库存与删牌\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"第一幕Boss转入幕间\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"第二幕Boss可结算胜利\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"存档读写\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"v2局内存档可恢复\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"v1局内存档迁移\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"损坏存档安全回退\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"v5牌池数量与流派分布\",\n      \"pass\": true,\n      \"detail\": {\n        \"ember\": 9,\n        \"poison\": 9,\n        \"guard\": 9,\n        \"neutral\": 10\n      }\n    },\n    {\n      \"name\": \"每张v5牌升级改变效果数值\",\n      \"pass\": true,\n      \"detail\": []\n    },\n    {\n      \"name\": \"新牌含先天、留手与燃牌词条数据\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"v10余烬转化牌与升级登记\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"v11回炼牌登记且升级改变牌面\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"燃牌后余烬转化触发窑心铭与回薪扣\",\n      \"pass\": true,\n      \"detail\": {\n        \"ember\": 2,\n        \"block\": 6,\n        \"fuelledTurns\": 1\n      }\n    },\n    {\n      \"name\": \"加权奖励无重复且新牌权重生效\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"先天牌进入战斗起手\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"留手牌保留至下一回合\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"焚尽牌逐张触发燃牌并打出本牌\",\n      \"pass\": true,\n      \"detail\": {\n        \"burns\": 4,\n        \"exhaust\": 4\n      }\n    },\n    {\n      \"name\": \"焚牌触发致死被动时先完成焚尽牌结算\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"荆衣 · 燃牌解除，次回合重披\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"催漏 · 回收推迟暴怒\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"纸税 · 第三张添残忆，燃技能免税\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"隔火 · 先燃牌再施加灼烧\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"精英与塔主词缀固定种子预告且不消耗路线随机数\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"荆衣 · 进阶III加厚，进阶V须燃攻击拆除\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"催漏 · 进阶III增力，进阶V缩短倒计时\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"纸税 · 进阶III加盾，进阶V提前收税\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"隔火 · 进阶III延长封火，进阶V需要连燃两张\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"还魂笔 · 第二燃自动回收并返能量\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"百毒瓮 · 已中毒目标加五层，每回合一次\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"铸誓机 · 格挡一半转伤\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"添薪 · 燃后烈燃仅抽一次\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"养孢 · 首次回收幽毒牌\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"叠甲 · 第二燃格挡\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"毒烟 · 第二燃点燃中毒目标\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"热铸 · 每回合仅首次回收得格挡\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"药盾 · 首燃技能且有毒敌可消灼烧\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"野火 · 连燃抽牌返能量，回收叠灼烧\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"嫁毒 · 首燃施毒，烈燃反噬\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"归垒 · 首回合扣能量，首次回收攻守兼备\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"飞烬 · 燃牌伤敌，余烬不跨回合\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"酿魂 · 回燃施毒，烈燃灼身\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"披甲 · 降能量，首燃技能提供格挡和反伤\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"余烬转化 · 烈燃加倍输出，消耗上限不变\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"余烬回环 · 首次转化返烬且每回合重置\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"窑心账页 · 卡牌与遗物锻造选项均可结算\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"守炉监 · 灼烧后蓄力的精英轮转可结算\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"阿烛每回合首次燃牌获得额外余烬\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"阿烛绝式灼烧虚弱与格挡结算\",\n      \"pass\": true\n    }\n  ]\n}\n✔ tests/engine.test.cjs (818.18794ms)\nℹ tests 2\nℹ suites 0\nℹ pass 2\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 1722.46692\n",
+    "errors": ""
+  },
+  "protectedSources": [
+    {
+      "file": "js/ai.js",
+      "sha256": "0902cfe043836d4f2cbb0c400239721d6478c9a1d8bb412f22d75bf15ebcce81",
+      "unchanged": true
+    },
+    {
+      "file": "js/audio.js",
+      "sha256": "64bea67c59660398f80227ffb384849b5fbf594c9f877de7177ad0a0fab8639e",
+      "unchanged": true
+    },
+    {
+      "file": "js/autotest.js",
+      "sha256": "bdcb86f01b847ef6449d9c9d8e21ca87f3d090316abcb1eb5caf82284c8a6ad2",
+      "unchanged": true
+    },
+    {
+      "file": "js/cards.js",
+      "sha256": "04e9e466cde884135fe18061b59ddf0dddac58dc083e3eed172d29c7a1b6e954",
+      "unchanged": true
+    },
+    {
+      "file": "js/combat.js",
+      "sha256": "78282a71fa83faf6a886720ff29545c3e9f6bd9aacefbcc9537093b42c0f7488",
+      "unchanged": true
+    },
+    {
+      "file": "js/core.js",
+      "sha256": "06e607f5d5e571812ff09bfa0ebf94d6e8128cbd180f33ba5308d06bb7a606b5",
+      "unchanged": true
+    },
+    {
+      "file": "js/enemies.js",
+      "sha256": "d1056594bbf79d170d9debe749859e4428214ed8d644cfb906594360ee716914",
+      "unchanged": true
+    },
+    {
+      "file": "js/events.js",
+      "sha256": "3c0d9e1d6e88c261c4d70522926578fe331ebff2e3d36dc05195f5e18f88403d",
+      "unchanged": true
+    },
+    {
+      "file": "js/fx.js",
+      "sha256": "d247b02320fd5d1cfa0cebc0bdbe5e55faed83940828fbc8823fba749039d0f9",
+      "unchanged": true
+    },
+    {
+      "file": "js/map.js",
+      "sha256": "a861689ac95a2a7ddc7c2308f95b28c03135ff7e61f7ab6d777e1ff89aeabae3",
+      "unchanged": true
+    },
+    {
+      "file": "js/relics.js",
+      "sha256": "802e294d2ce1953485a2f793c19480f4747c76cddec19d841dfd64f7520e186a",
+      "unchanged": true
+    },
+    {
+      "file": "js/storage.js",
+      "sha256": "74fe5b26075aca4c42670cd1aed219f5b39c0156bd3176cd4a13d3addd058be3",
+      "unchanged": true
+    },
+    {
+      "file": "js/data/cards.js",
+      "sha256": "76974f2bd34e75eb38cfdfaeee12ab595709950fed5b30914684951f0e7e2a48",
+      "unchanged": true
+    },
+    {
+      "file": "js/data/characters.js",
+      "sha256": "71481cc644aab3ebf75f0f46acea93f8f4136e0aedf61625b5a1d69a6e062dc3",
+      "unchanged": true
+    },
+    {
+      "file": "js/data/enemies.js",
+      "sha256": "a5a3e5d95129ef9e30aae29b73023a1d6b01498f06d2e51edefd12b11b121155",
+      "unchanged": true
+    },
+    {
+      "file": "js/data/events.js",
+      "sha256": "422d443ceef99b9cc0b15d2bb1998d205421d0095071394d65d8a7d9751967d5",
+      "unchanged": true
+    },
+    {
+      "file": "js/data/relics.js",
+      "sha256": "d0595cb83538fafdb1cf0f67c10657c88bbc25e1e06f9be0ac26bd9e411892c0",
+      "unchanged": true
+    },
+    {
+      "file": "tests/assets.test.cjs",
+      "sha256": "5cfeb744710f80f57ead36d722673e3bfd1b96aaef892b2e34942ceb14cae421",
+      "unchanged": true
+    },
+    {
+      "file": "tests/audio-measure.cjs",
+      "sha256": "656b7041e48e70dc6ec9a10d2e381ee7119b3961ca6546f7ea6a9157c27e9822",
+      "unchanged": true
+    },
+    {
+      "file": "tests/browser.cjs",
+      "sha256": "4673c87df6bdc8e9b42c16e6f5f34b9e3be8ae620caefdcb42268f4f06e79b27",
+      "unchanged": true
+    },
+    {
+      "file": "tests/engine.test.cjs",
+      "sha256": "5cba9af5123a04f65ca103e882d1a48c593d211186805495865a0701214c2cfb",
+      "unchanged": true
+    },
+    {
+      "file": "tests/harness.cjs",
+      "sha256": "e85469b4f49becae302b4ec35a43449f33bbc99a19d873eedbbdbbebd71c513a",
+      "unchanged": true
+    },
+    {
+      "file": "tests/rapid-touch.cjs",
+      "sha256": "36c89c794025de1a13d8c83d626618c77e4d16b7ed750eabbaa411310488b13e",
+      "unchanged": true
+    },
+    {
+      "file": "tests/robustness.cjs",
+      "sha256": "45fda7c80b7896496f3a88329a23296a5f29c8cf325cff92d4b78d03fa77c543",
+      "unchanged": true
+    },
+    {
+      "file": "tests/round3-screenshots.cjs",
+      "sha256": "6df7f301a49f477d51a507ad40bbe9d6c1dc7f07944ba495c1e7d90b4af49bef",
+      "unchanged": true
+    },
+    {
+      "file": "tests/simulate-v5.cjs",
+      "sha256": "d6df7a2224d68dee873cccc1edf69140a8a7b8540e49b139fbf0d315ec14110d",
+      "unchanged": true
+    },
+    {
+      "file": "tests/simulate.cjs",
+      "sha256": "7ef94ae93608af999eff211c47fedfeb1366d09da73c46ee144a5064b3218906",
+      "unchanged": true
+    },
+    {
+      "file": "tests/v4-acceptance.cjs",
+      "sha256": "432861282f176b55ee23d9004851d638b6aee34685c34f23a49b9d0791c49fe4",
+      "unchanged": true
+    },
+    {
+      "file": "tests/v5-acceptance.cjs",
+      "sha256": "d3ff3052249ec71715bdf3bcf4a0a089d5feef5a802b2e99d5e7cec21b0f8660",
+      "unchanged": true
+    },
+    {
+      "file": "tests/v5-integration.cjs",
+      "sha256": "cb97fbd5d1596a63e251c2134a17c6b392da5beebf064bd56ba22ed0fdac3ac2",
+      "unchanged": true
+    },
+    {
+      "file": "tests/v5-performance.cjs",
+      "sha256": "d1bf2c9a466302c444e113a7dab915c070853d59987fe250829b1ff65c7ef817",
+      "unchanged": true
+    },
+    {
+      "file": "tests/v6-acceptance.cjs",
+      "sha256": "bf98a2e03930d225c175e49aed8eeee715691c104bd422dac5fcbb7742e22e54",
+      "unchanged": true
+    },
+    {
+      "file": "tests/v6-performance.cjs",
+      "sha256": "c9bf20e96613fc23e4ef58a3ba95c3766af09c49b644e6a21530cf7f3115c166",
+      "unchanged": true
+    },
+    {
+      "file": "tests/v7-acceptance.cjs",
+      "sha256": "c058e816e802e4bfdb34b8425737a60c04e539c1ec22524706aba6e47e29a1a4",
+      "unchanged": true
+    },
+    {
+      "file": "tests/v7-depth-ai.cjs",
+      "sha256": "371aaf85d25b47cb018fdb3357fcab538402ef6ae7f22e8441554b54b6e284a0",
+      "unchanged": true
+    },
+    {
+      "file": "tests/v7-depth-browser.cjs",
+      "sha256": "391a5bcd6422f390974479759735e39729dfdc30e4398ea3c9c1a42d97ca408a",
+      "unchanged": true
+    },
+    {
+      "file": "tests/v7-depth-cards.cjs",
+      "sha256": "e66bfcf0ec996b46dc49428732ff750f9f5f1b6e3a0828a97756644483ead1f2",
+      "unchanged": true
+    },
+    {
+      "file": "tests/v7-depth-fullscreen.cjs",
+      "sha256": "2d8411d5718002aa7f93008aec57b75a5a6da9ce8f12faa27a339e007bdb86b6",
+      "unchanged": true
+    },
+    {
+      "file": "tests/v7-depth-integration.cjs",
+      "sha256": "5060a4b70896476ed4a667811d9189e75ee9c4545bbf7a9c4d05799396ec1cf7",
+      "unchanged": true
+    },
+    {
+      "file": "tests/v7-depth-legacy.cjs",
+      "sha256": "890bb1dcb66f29280828098c2e7d276f3fe4024347e40941154f4e33830f033e",
+      "unchanged": true
+    },
+    {
+      "file": "tests/v7-depth-simulate.cjs",
+      "sha256": "06cb278001c84c4bacd174459ce354c850b56cf65262f669bb09473b3d1938a1",
+      "unchanged": true
+    },
+    {
+      "file": "tests/v7-depth-world.cjs",
+      "sha256": "bbc47120eb1af6b16a47149394f7be46394cfd56e5ffd49c287f7b652a77dd83",
+      "unchanged": true
+    },
+    {
+      "file": "tests/v7-merge-hooks.cjs",
+      "sha256": "3ead4bf47b8c53f89f0da5d049e4f06d5c75af91fae47f1de189f8522573a17a",
+      "unchanged": true
+    },
+    {
+      "file": "tests/v7-perf-fx.cjs",
+      "sha256": "b976e243249601d5fc90a13845033f7a59dcfe8242061815399f3bfdeb87184a",
+      "unchanged": true
+    },
+    {
+      "file": "tests/v7-perf-smoke.cjs",
+      "sha256": "79b50c4bea5b43e49c9e5bf90226608ca777e875f8d9929c84f08f42d236a9db",
+      "unchanged": true
+    },
+    {
+      "file": "tests/v7-perf.cjs",
+      "sha256": "3c13bdf2498deeb0af97aea4f42dea67f36894881bc7cb638ae1d25df5710fa1",
+      "unchanged": true
+    },
+    {
+      "file": "index.html",
+      "sha256": "1307b069cd2069a5f7edb194819a63e749b788fcb8e7109f680cb42596664541",
+      "unchanged": true
+    },
+    {
+      "file": "build.py",
+      "sha256": "5d7a7fd69398251e00a13b63736959b76d11cc258ff98b87f55998690f0377a7",
+      "unchanged": true
+    },
+    {
+      "file": "versions/v11.html",
+      "sha256": "f6a560fafa589f7fcfbe8788713a0854a296075e9d83870c1a883492c23afe74",
+      "unchanged": true
+    }
+  ],
+  "pass": true
+}

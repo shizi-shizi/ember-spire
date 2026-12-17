@@ -1,0 +1,350 @@
+{
+  "lane": "fx",
+  "baseline": "c5b0ffe",
+  "files": [
+    {
+      "path": "js/fx.js",
+      "sourceSha256": "ac9d7b2389fd39f6fa3a65e4a6f60fe578576a50afb07c42d6cabe475ba4bbc2",
+      "baselineSha256": "d247b02320fd5d1cfa0cebc0bdbe5e55faed83940828fbc8823fba749039d0f9",
+      "previousSha256": "d247b02320fd5d1cfa0cebc0bdbe5e55faed83940828fbc8823fba749039d0f9",
+      "finalSha256": "ac9d7b2389fd39f6fa3a65e4a6f60fe578576a50afb07c42d6cabe475ba4bbc2",
+      "action": "copy-file"
+    },
+    {
+      "path": "tools/v12-fx-offline.cjs",
+      "sourceSha256": "c97c402ff932bf6f97b539b55afc22fef5664ec542bd9911213baa266aaf45ac",
+      "baselineSha256": null,
+      "previousSha256": null,
+      "finalSha256": "c97c402ff932bf6f97b539b55afc22fef5664ec542bd9911213baa266aaf45ac",
+      "action": "copy-file"
+    },
+    {
+      "path": "tools/v12-fx-perf.cjs",
+      "sourceSha256": "be1468b975739b49a878f99a5a5960b8f40627fb7b4e4a400a056d7864988aaa",
+      "baselineSha256": null,
+      "previousSha256": null,
+      "finalSha256": "be1468b975739b49a878f99a5a5960b8f40627fb7b4e4a400a056d7864988aaa",
+      "action": "copy-file"
+    },
+    {
+      "path": "tools/v12-fx-shots.cjs",
+      "sourceSha256": "8b1f84afd4242a5ec2d77c56db8ab189b0beb0750dbedd93252632f4b0f705bb",
+      "baselineSha256": null,
+      "previousSha256": null,
+      "finalSha256": "8b1f84afd4242a5ec2d77c56db8ab189b0beb0750dbedd93252632f4b0f705bb",
+      "action": "copy-file"
+    },
+    {
+      "path": "reports/v12-fx-build.json",
+      "sourceSha256": "8700bd2bf599776d510d811b812a185fc2921beff0e0028f6b9dc2cae9af2532",
+      "baselineSha256": null,
+      "previousSha256": null,
+      "finalSha256": "8700bd2bf599776d510d811b812a185fc2921beff0e0028f6b9dc2cae9af2532",
+      "action": "copy-file"
+    },
+    {
+      "path": "reports/v12-fx-offline.json",
+      "sourceSha256": "36cd8195415ce87e19d1965b6dbd1b0777dc19755c3c0bbe7eaba47105c142d4",
+      "baselineSha256": null,
+      "previousSha256": null,
+      "finalSha256": "36cd8195415ce87e19d1965b6dbd1b0777dc19755c3c0bbe7eaba47105c142d4",
+      "action": "copy-file"
+    },
+    {
+      "path": "reports/v12-fx-performance.json",
+      "sourceSha256": "26169e8ad7f586cf869fa085e19d878274ad3a570ea390f35445aaab2cfd86f2",
+      "baselineSha256": null,
+      "previousSha256": null,
+      "finalSha256": "26169e8ad7f586cf869fa085e19d878274ad3a570ea390f35445aaab2cfd86f2",
+      "action": "copy-file"
+    },
+    {
+      "path": "reports/v12-fx-shots.json",
+      "sourceSha256": "56f59ba35dd6bcafe4d2efb11999878fdc7db65ba307713b5ffb66a1768b8ce9",
+      "baselineSha256": null,
+      "previousSha256": null,
+      "finalSha256": "56f59ba35dd6bcafe4d2efb11999878fdc7db65ba307713b5ffb66a1768b8ce9",
+      "action": "copy-file"
+    },
+    {
+      "path": "shots/v12-fx/667x375-achievement-unlock.png",
+      "sourceSha256": "96d083f720769eddc3342cd3cc631979243df2bc9464faae142dbbbca9c4d1dc",
+      "baselineSha256": null,
+      "previousSha256": null,
+      "finalSha256": "96d083f720769eddc3342cd3cc631979243df2bc9464faae142dbbbca9c4d1dc",
+      "action": "copy-file"
+    },
+    {
+      "path": "shots/v12-fx/667x375-card-play-flight.png",
+      "sourceSha256": "240597ca102570fd82ebe3636c607d8ac3e2ea6bc9dec1fdfa27437b0e32fc00",
+      "baselineSha256": null,
+      "previousSha256": null,
+      "finalSha256": "240597ca102570fd82ebe3636c607d8ac3e2ea6bc9dec1fdfa27437b0e32fc00",
+      "action": "copy-file"
+    },
+    {
+      "path": "shots/v12-fx/667x375-card-target-lock.png",
+      "sourceSha256": "69e3c712b14477d0f5fad9128a7bb4ee0c152138aeb8a3f80b736f93143aa724",
+      "baselineSha256": null,
+      "previousSha256": null,
+      "finalSha256": "69e3c712b14477d0f5fad9128a7bb4ee0c152138aeb8a3f80b736f93143aa724",
+      "action": "copy-file"
+    },
+    {
+      "path": "shots/v12-fx/667x375-defeat-result.png",
+      "sourceSha256": "ed1f1ba6a51125b1a67f3a709a2dbb4f4897d001900d005e81b58d8d52329476",
+      "baselineSha256": null,
+      "previousSha256": null,
+      "finalSha256": "ed1f1ba6a51125b1a67f3a709a2dbb4f4897d001900d005e81b58d8d52329476",
+      "action": "copy-file"
+    },
+    {
+      "path": "shots/v12-fx/667x375-ember-sieve-loop.png",
+      "sourceSha256": "272175826e0903632dec50f2f6c147d64446aec97cf923fa52c649d8c1bcd425",
+      "baselineSha256": null,
+      "previousSha256": null,
+      "finalSha256": "272175826e0903632dec50f2f6c147d64446aec97cf923fa52c649d8c1bcd425",
+      "action": "copy-file"
+    },
+    {
+      "path": "shots/v12-fx/667x375-kiln-loop-echo.png",
+      "sourceSha256": "2af47cf29d2bf98faccd6e1c8755a7a6982b48fc00c8473cf015cdef5ad02132",
+      "baselineSha256": null,
+      "previousSha256": null,
+      "finalSha256": "2af47cf29d2bf98faccd6e1c8755a7a6982b48fc00c8473cf015cdef5ad02132",
+      "action": "copy-file"
+    },
+    {
+      "path": "shots/v12-fx/667x375-map-path-arrival.png",
+      "sourceSha256": "79c00d9db0152388c8212594a505471ee01c69513facd274bec7e921508af810",
+      "baselineSha256": null,
+      "previousSha256": null,
+      "finalSha256": "79c00d9db0152388c8212594a505471ee01c69513facd274bec7e921508af810",
+      "action": "copy-file"
+    },
+    {
+      "path": "shots/v12-fx/667x375-node-entry.png",
+      "sourceSha256": "223107f338fb9c59b5f2cccd58cfa8977021ed5c872c1e0fa390511092133c81",
+      "baselineSha256": null,
+      "previousSha256": null,
+      "finalSha256": "223107f338fb9c59b5f2cccd58cfa8977021ed5c872c1e0fa390511092133c81",
+      "action": "copy-file"
+    },
+    {
+      "path": "shots/v12-fx/667x375-retort-seal-return.png",
+      "sourceSha256": "13e245d021a1a3428e6842302e09d8c041b863b1b9ce1759a096c196c13b07ba",
+      "baselineSha256": null,
+      "previousSha256": null,
+      "finalSha256": "13e245d021a1a3428e6842302e09d8c041b863b1b9ce1759a096c196c13b07ba",
+      "action": "copy-file"
+    },
+    {
+      "path": "shots/v12-fx/667x375-reward-claim.png",
+      "sourceSha256": "5f0db30c3adbc6afb6d18dab318f06d1c06330112babf9cd0a91adbbd8f7dafd",
+      "baselineSha256": null,
+      "previousSha256": null,
+      "finalSha256": "5f0db30c3adbc6afb6d18dab318f06d1c06330112babf9cd0a91adbbd8f7dafd",
+      "action": "copy-file"
+    },
+    {
+      "path": "shots/v12-fx/667x375-three-hit-cadence.png",
+      "sourceSha256": "69a6216da990b176ade034573e756125a92486ded64cd680564706800d2a9413",
+      "baselineSha256": null,
+      "previousSha256": null,
+      "finalSha256": "69a6216da990b176ade034573e756125a92486ded64cd680564706800d2a9413",
+      "action": "copy-file"
+    },
+    {
+      "path": "shots/v12-fx/667x375-touch-feedback.png",
+      "sourceSha256": "62f3bc5d2629c188ab12ff34a2373d5827ea242f6a78865399043a9105a406dd",
+      "baselineSha256": null,
+      "previousSha256": null,
+      "finalSha256": "62f3bc5d2629c188ab12ff34a2373d5827ea242f6a78865399043a9105a406dd",
+      "action": "copy-file"
+    },
+    {
+      "path": "shots/v12-fx/667x375-upgrade-confirm.png",
+      "sourceSha256": "c29cef4e879472d87d5b35841ae43f4f0bf5bf9e1e8deee9c0d344b67c8d2606",
+      "baselineSha256": null,
+      "previousSha256": null,
+      "finalSha256": "c29cef4e879472d87d5b35841ae43f4f0bf5bf9e1e8deee9c0d344b67c8d2606",
+      "action": "copy-file"
+    },
+    {
+      "path": "shots/v12-fx/667x375-victory-result.png",
+      "sourceSha256": "ee2e422d5ccf7bf1ac235c0eb5493dae8c6270ddefc0573a27094f8bcb613389",
+      "baselineSha256": null,
+      "previousSha256": null,
+      "finalSha256": "ee2e422d5ccf7bf1ac235c0eb5493dae8c6270ddefc0573a27094f8bcb613389",
+      "action": "copy-file"
+    },
+    {
+      "path": "shots/v12-fx/844x390-achievement-unlock.png",
+      "sourceSha256": "b1695c9d7195a805b8d2bf376caf3f37d70543180fcc40328c5a27222e3bc9f0",
+      "baselineSha256": null,
+      "previousSha256": null,
+      "finalSha256": "b1695c9d7195a805b8d2bf376caf3f37d70543180fcc40328c5a27222e3bc9f0",
+      "action": "copy-file"
+    },
+    {
+      "path": "shots/v12-fx/844x390-block-break.png",
+      "sourceSha256": "5f7bf57a5dbe7d3d10b20c94444bb9ab76b74214c5e655976759d8c8461535ea",
+      "baselineSha256": null,
+      "previousSha256": null,
+      "finalSha256": "5f7bf57a5dbe7d3d10b20c94444bb9ab76b74214c5e655976759d8c8461535ea",
+      "action": "copy-file"
+    },
+    {
+      "path": "shots/v12-fx/844x390-burn-chain.png",
+      "sourceSha256": "c80d429f13492a7b5cee82a5517f86f3ac86fde79e2c34fc52aa3cd16333e69f",
+      "baselineSha256": null,
+      "previousSha256": null,
+      "finalSha256": "c80d429f13492a7b5cee82a5517f86f3ac86fde79e2c34fc52aa3cd16333e69f",
+      "action": "copy-file"
+    },
+    {
+      "path": "shots/v12-fx/844x390-card-play-flight.png",
+      "sourceSha256": "217b34e10193bdbc34a6ad64b6990a85543b883c8441f4ef4a53313b98afa7f5",
+      "baselineSha256": null,
+      "previousSha256": null,
+      "finalSha256": "217b34e10193bdbc34a6ad64b6990a85543b883c8441f4ef4a53313b98afa7f5",
+      "action": "copy-file"
+    },
+    {
+      "path": "shots/v12-fx/844x390-card-target-lock.png",
+      "sourceSha256": "caf4e70d85260e648b66526cab6d73ff3930b01b829860d6f39e51f8e55a11b7",
+      "baselineSha256": null,
+      "previousSha256": null,
+      "finalSha256": "caf4e70d85260e648b66526cab6d73ff3930b01b829860d6f39e51f8e55a11b7",
+      "action": "copy-file"
+    },
+    {
+      "path": "shots/v12-fx/844x390-defeat-result.png",
+      "sourceSha256": "6500c54bd8471dc6bf327304d76a8196b0fed218db2592d4ad15709a8a6c06da",
+      "baselineSha256": null,
+      "previousSha256": null,
+      "finalSha256": "6500c54bd8471dc6bf327304d76a8196b0fed218db2592d4ad15709a8a6c06da",
+      "action": "copy-file"
+    },
+    {
+      "path": "shots/v12-fx/844x390-ember-conversion.png",
+      "sourceSha256": "50c0da525ab326b7517f64d4fb01ca15fc711534c157367156e2e0839b6dbc8e",
+      "baselineSha256": null,
+      "previousSha256": null,
+      "finalSha256": "50c0da525ab326b7517f64d4fb01ca15fc711534c157367156e2e0839b6dbc8e",
+      "action": "copy-file"
+    },
+    {
+      "path": "shots/v12-fx/844x390-ember-sieve-loop.png",
+      "sourceSha256": "dd555b34e61bcd6e6f4383684dfc7d26dbe23c83de18cd714e25c0dd550c07cf",
+      "baselineSha256": null,
+      "previousSha256": null,
+      "finalSha256": "dd555b34e61bcd6e6f4383684dfc7d26dbe23c83de18cd714e25c0dd550c07cf",
+      "action": "copy-file"
+    },
+    {
+      "path": "shots/v12-fx/844x390-kiln-loop-echo.png",
+      "sourceSha256": "720999426c1c46c70770411665bb10110fb70420217aea4fbdd540330c2ebf2f",
+      "baselineSha256": null,
+      "previousSha256": null,
+      "finalSha256": "720999426c1c46c70770411665bb10110fb70420217aea4fbdd540330c2ebf2f",
+      "action": "copy-file"
+    },
+    {
+      "path": "shots/v12-fx/844x390-map-path-arrival.png",
+      "sourceSha256": "46c5988c28764912a8901809fc3d1d00ddddcf62cba8f3077fcdaa9cd869c8fe",
+      "baselineSha256": null,
+      "previousSha256": null,
+      "finalSha256": "46c5988c28764912a8901809fc3d1d00ddddcf62cba8f3077fcdaa9cd869c8fe",
+      "action": "copy-file"
+    },
+    {
+      "path": "shots/v12-fx/844x390-node-entry.png",
+      "sourceSha256": "9a4d74cd1bb889dbd8bffa6dc4b3bef4eb47882578ece58bde223d2c45c414a0",
+      "baselineSha256": null,
+      "previousSha256": null,
+      "finalSha256": "9a4d74cd1bb889dbd8bffa6dc4b3bef4eb47882578ece58bde223d2c45c414a0",
+      "action": "copy-file"
+    },
+    {
+      "path": "shots/v12-fx/844x390-retort-seal-return.png",
+      "sourceSha256": "eb6c2f843d91a4067ddb14a3a6204e935022dca6595d765f98f36ab33a00721d",
+      "baselineSha256": null,
+      "previousSha256": null,
+      "finalSha256": "eb6c2f843d91a4067ddb14a3a6204e935022dca6595d765f98f36ab33a00721d",
+      "action": "copy-file"
+    },
+    {
+      "path": "shots/v12-fx/844x390-reward-claim.png",
+      "sourceSha256": "1964b12a9d69b9ed1ffd5ccb959715e64051bbae51a6476084b597e80b50b4b5",
+      "baselineSha256": null,
+      "previousSha256": null,
+      "finalSha256": "1964b12a9d69b9ed1ffd5ccb959715e64051bbae51a6476084b597e80b50b4b5",
+      "action": "copy-file"
+    },
+    {
+      "path": "shots/v12-fx/844x390-status-stack.png",
+      "sourceSha256": "16c08227d96434b965768247098e88792cf76afb621d1c3ab75c9d630e5443bd",
+      "baselineSha256": null,
+      "previousSha256": null,
+      "finalSha256": "16c08227d96434b965768247098e88792cf76afb621d1c3ab75c9d630e5443bd",
+      "action": "copy-file"
+    },
+    {
+      "path": "shots/v12-fx/844x390-three-hit-cadence.png",
+      "sourceSha256": "7d51d32171f5780ffd42685d311dd202c20aa8f7f44bd09e5f0dd0a955ce72c9",
+      "baselineSha256": null,
+      "previousSha256": null,
+      "finalSha256": "7d51d32171f5780ffd42685d311dd202c20aa8f7f44bd09e5f0dd0a955ce72c9",
+      "action": "copy-file"
+    },
+    {
+      "path": "shots/v12-fx/844x390-three-hit-rhythm.png",
+      "sourceSha256": "a7cd56762f44b9ad4c0a981b70e0e002707884acafdba50c808774a0898a38ee",
+      "baselineSha256": null,
+      "previousSha256": null,
+      "finalSha256": "a7cd56762f44b9ad4c0a981b70e0e002707884acafdba50c808774a0898a38ee",
+      "action": "copy-file"
+    },
+    {
+      "path": "shots/v12-fx/844x390-touch-feedback.png",
+      "sourceSha256": "05e4daa562124c7522c1eb46bf0ba20da91f2f14bd5c12b89c51760eee8b7a79",
+      "baselineSha256": null,
+      "previousSha256": null,
+      "finalSha256": "05e4daa562124c7522c1eb46bf0ba20da91f2f14bd5c12b89c51760eee8b7a79",
+      "action": "copy-file"
+    },
+    {
+      "path": "shots/v12-fx/844x390-upgrade-confirm.png",
+      "sourceSha256": "8ecb4f37a5ae1f9d32955aa03c4d8d417c736d5f7807ff2178bea622a4bb8623",
+      "baselineSha256": null,
+      "previousSha256": null,
+      "finalSha256": "8ecb4f37a5ae1f9d32955aa03c4d8d417c736d5f7807ff2178bea622a4bb8623",
+      "action": "copy-file"
+    },
+    {
+      "path": "shots/v12-fx/844x390-victory-result.png",
+      "sourceSha256": "9f7ddf3a16f1392ab70f98be5f1dc9758e15046591961e3e9edfe20dc99bba10",
+      "baselineSha256": null,
+      "previousSha256": null,
+      "finalSha256": "9f7ddf3a16f1392ab70f98be5f1dc9758e15046591961e3e9edfe20dc99bba10",
+      "action": "copy-file"
+    },
+    {
+      "path": "shots/v12-fx/ember-spire-single.html",
+      "sourceSha256": "e92b925e8c1e976d915ebf765455f5b6886470c055b101a6586f24c647af1303",
+      "baselineSha256": null,
+      "previousSha256": null,
+      "finalSha256": "e92b925e8c1e976d915ebf765455f5b6886470c055b101a6586f24c647af1303",
+      "action": "copy-file"
+    }
+  ],
+  "conflicts": [],
+  "hooks": [
+    "UI cardPlay/burn before render, discard before endTurn, afterRender after paint will be audited on merged UI",
+    "status/target/n unchanged: 余烬回环 / 回薪扣 / 窑火回炼",
+    "original DOM selectors and achievement toast prefix retained",
+    "ambient and transient particle budgets copied byte-for-byte; reduced-motion retained"
+  ],
+  "pass": true
+}

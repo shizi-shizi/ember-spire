@@ -1,0 +1,65 @@
+{
+  "created": "2026-12-17T07:45:46.994Z",
+  "browser": "160.0.8195.19",
+  "shots": [
+    {
+      "edition": "inspect",
+      "name": "menu",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "file": "shots/v12-art/inspect/menu-667.png",
+      "bytes": 376341,
+      "sha256": "58bf766910edbeeb6a4e528808ec3b01731ba5ae80ea7b98564c6518491d599c"
+    },
+    {
+      "edition": "inspect",
+      "name": "combat",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "file": "shots/v12-art/inspect/combat-667.png",
+      "bytes": 327783,
+      "sha256": "08001521f3765573211c37191588b876edc58a5fbd43e5d3fae0082ad51fc00e"
+    },
+    {
+      "edition": "inspect",
+      "name": "hand2",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "file": "shots/v12-art/inspect/hand2-667.png",
+      "bytes": 333372,
+      "sha256": "69a83f7c8a6ff81dce2591b7c33fc6c4a34ded3719696dfde824826d3d7cdaf5"
+    },
+    {
+      "edition": "inspect",
+      "name": "reward",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "file": "shots/v12-art/inspect/reward-667.png",
+      "bytes": 403405,
+      "sha256": "e9cc5fb0b3164acc0f640a32e14746945f3d829400141c50ebe762a34d682527"
+    },
+    {
+      "edition": "inspect",
+      "name": "event2",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "file": "shots/v12-art/inspect/event2-667.png",
+      "bytes": 371469,
+      "sha256": "bca067673f11747c777a1b4889bc531e667046467fbefae0dda215613681cf25"
+    }
+  ],
+  "errors": [],
+  "external": [],
+  "failed": [],
+  "error": "page.evaluate: Target page, context or browser has been closed\n    at capture (/home/hatch/workspace/goals/goal/hidden_files/work/lanes/v12-art/tools/v12-art-shots.cjs:51:16)\n    at async /home/hatch/workspace/goals/goal/hidden_files/work/lanes/v12-art/tools/v12-art-shots.cjs:66:52"
+}

@@ -1,0 +1,230 @@
+{
+  "passAll": true,
+  "created": "2026-12-17T09:17:38.445284+00:00",
+  "lane": "v12-art-r3",
+  "baseline": "c5b0ffe",
+  "chromium": "160.0.8195.19",
+  "build": {
+    "format": "lossless-deflate-base85",
+    "output": "shots/v12-art/ember-spire-single.html",
+    "bytes": 4791389,
+    "sha256": "5fc7783bc29379634848cb38a17db6cb6da2813643655d2001f565e4e82b6708",
+    "uniqueAssets": 221,
+    "aliases": 21,
+    "assetBytes": 3465593,
+    "sourceJsBytes": 988497,
+    "sourceCssBytes": 217694,
+    "imageTransform": "none; embedded asset bytes match originals exactly",
+    "portraitWidth": null,
+    "encodedAssetBytes": 4332375,
+    "sourceJsPackedBytes": 348444,
+    "sourceCssPackedBytes": 70958,
+    "runtimeBytes": 6898
+  },
+  "baselineBytes": 4713697,
+  "deltaBytes": 77692,
+  "deltaPercent": 1.648,
+  "assetBytesAdded": 54731,
+  "runtime": {
+    "js/ui.js": {
+      "sha256": "48df67626af2e599959068d8e5fa99875fc4b91052c3d5bfdacaa824bffc7feb",
+      "bytes": 83362
+    },
+    "css/style.css": {
+      "sha256": "3a23141011c64438fc7756ee5cbd6c405c5078118542708579cce17dbaa59f8a",
+      "bytes": 219667
+    },
+    "assets/manifest.json": {
+      "sha256": "aab7d758395a146f5a6867f95b4428abf3b2a5014603d5fea7b9aaa04179fafc",
+      "bytes": 152646
+    },
+    "assets/actors/v12/cinderwinder.svg": {
+      "sha256": "0667e6ca331267abbf7f74f4df56965959b2fe2fe0f2b28dced1904390dde925",
+      "bytes": 31629
+    },
+    "assets/cards/v12/ashrake.svg": {
+      "sha256": "11aa9d60c483ba5b62b97545626714f96105aa6863625ca9f237f893e8aa7e98",
+      "bytes": 2575
+    },
+    "assets/cards/v12/cinderward.svg": {
+      "sha256": "a8d29852ca57f97b5ba5a4e714197431f6ec466c69a2c346d7f40176e6d7ae63",
+      "bytes": 2263
+    },
+    "assets/cards/v12/emberstrike.svg": {
+      "sha256": "6af673a3ee0b96062ca86cc6c4a446b7e0f960dbd14ef400edd17b775b1dbcb5",
+      "bytes": 2539
+    },
+    "assets/cards/v12/kilnscript.svg": {
+      "sha256": "89e897f52febe7228149635e65d22b6743639e3e1b5b53a0beafb6db37d50ca9",
+      "bytes": 2802
+    },
+    "assets/cards/v12/kilnveil.svg": {
+      "sha256": "c8a44fd62b9f9ea0b24f685aec7a38164f1d2ca71ecf31f2644904147563e480",
+      "bytes": 2704
+    },
+    "assets/icons/v12/embersieve.svg": {
+      "sha256": "ccd32511aaeba7d96a2b9fcbd70327f22b4abbf9d62e480c0d1cf32b955ed587",
+      "bytes": 258
+    },
+    "assets/icons/v12/ironloom.svg": {
+      "sha256": "7b7276dd3e7a737244b00a8c257c9993f18dc0d788aa67434f97987b7c268446",
+      "bytes": 246
+    },
+    "assets/icons/v12/phoenixquill.svg": {
+      "sha256": "36f2dd717d574e142007103a4a6edbaef0511f581f8b79d975ba0bd859a0c502",
+      "bytes": 248
+    },
+    "assets/icons/v12/retortseal.svg": {
+      "sha256": "8725759307fa9f6f93fe2f207f704167d6742f644acd8fb23a827b74352da7f0",
+      "bytes": 261
+    },
+    "assets/icons/v12/venompress.svg": {
+      "sha256": "eedd0dce192c0909555694a93bb54f1a1b50b39ec1192b6071ac8d94f47ca3b8",
+      "bytes": 248
+    },
+    "assets/scenes/v12/coffer.svg": {
+      "sha256": "ca8d2bde99802616e85b9bf00473aff2679426b90fda2d01d813e395484766b8",
+      "bytes": 4699
+    },
+    "assets/scenes/v12/shore.svg": {
+      "sha256": "3987696e5002179591bb10eb23827114c264e2bb3212f595b96e50083fe52717",
+      "bytes": 4259
+    }
+  },
+  "manualReview": {
+    "before": 40,
+    "after": 47,
+    "details": 6,
+    "comparisons": [
+      "shots/v12-art/compare/1440-1.jpg",
+      "shots/v12-art/compare/1440-2.jpg",
+      "shots/v12-art/compare/1440-3.jpg",
+      "shots/v12-art/compare/1440-4.jpg",
+      "shots/v12-art/compare/1440-5.jpg",
+      "shots/v12-art/compare/390.jpg",
+      "shots/v12-art/compare/667-1.jpg",
+      "shots/v12-art/compare/667-2.jpg",
+      "shots/v12-art/compare/667-3.jpg",
+      "shots/v12-art/compare/667-4.jpg",
+      "shots/v12-art/compare/667-5.jpg",
+      "shots/v12-art/compare/844-1.jpg",
+      "shots/v12-art/compare/844-2.jpg",
+      "shots/v12-art/compare/844-3.jpg",
+      "shots/v12-art/compare/844-4.jpg",
+      "shots/v12-art/compare/844-5.jpg",
+      "shots/v12-art/compare/highlights.jpg"
+    ],
+    "scope": [
+      "667x375",
+      "844x390",
+      "1440x900",
+      "390x844 rotation and 844x390 resume"
+    ],
+    "notes": [
+      "统一深青灰、烛金与朱砂",
+      "双幕后景低饱和，炉甲和灯笼留暖光",
+      "接触暗部、雾、鞋前芦石与笠下投影",
+      "菜单、战斗、地图、商店共用调色与颗粒暗角",
+      "普通、稀有与传说以色、纹样和框线区分",
+      "保留动作时序，选牌扫光服从减少动态设置",
+      "小屏可辨角色、敌方意图与手牌，长规则由详情补全"
+    ],
+    "supplements": [
+      "1440 reward captured after CSS image decoding and animation settling",
+      "resumed-390.png is named for the starting width and shows 844x390"
+    ]
+  },
+  "syntax": {
+    "js": 129,
+    "python": 20,
+    "protected": 49,
+    "existingTests": true
+  },
+  "counts": {
+    "cards": 131,
+    "relics": 54,
+    "events": 33,
+    "enemies": 31,
+    "characters": 3,
+    "schema": 3
+  },
+  "engine": {
+    "engine": {
+      "passed": 70,
+      "total": 70
+    },
+    "cards": {
+      "passed": 11,
+      "total": 11
+    },
+    "depth": {
+      "passed": 28,
+      "total": 28
+    }
+  },
+  "offline": {
+    "sources": 12,
+    "cases": 56,
+    "errors": 0,
+    "external": 0,
+    "failed": 0
+  },
+  "art": {
+    "forms": 262,
+    "decodedDistinct": 119,
+    "missing": []
+  },
+  "interactionSteps": 18,
+  "performance": {
+    "targetP95Ms": 17,
+    "optimized": {
+      "cases": 8,
+      "allWithinP95": true,
+      "p95ByViewport": {
+        "667": {
+          "idle": 16.8,
+          "fx": 16.7,
+          "chain": 16.7,
+          "render": 16.8
+        },
+        "844": {
+          "idle": 16.7,
+          "fx": 16.8,
+          "chain": 16.8,
+          "render": 16.8
+        }
+      }
+    }
+  },
+  "balance": {
+    "runs": 1200,
+    "wins": 339,
+    "clearRate": 28.25,
+    "timeouts": 0,
+    "heroSpreadPP": 11.5,
+    "checks": {
+      "withinClearRateTarget": true,
+      "zeroTimeouts": true,
+      "heroSpreadUnder15PP": true,
+      "allAffixesMet": true,
+      "allBoonsPicked": true,
+      "allNewCardsOfferedAndPicked": true,
+      "newEventSeen": true,
+      "newEnemyMet": true,
+      "newLoopUsed": true,
+      "unchangedFromV11": true
+    }
+  },
+  "evidence": {
+    "reports/v12-art-before.json": "f8706facb7fb5236cfc8dd5a99457307feb57e08ecef172cefb318e2bb974067",
+    "reports/v12-art-after.json": "fec045f418c01b6964adcc710f4604212a8c9669ee47ff235a7cc5b78f1c8962",
+    "reports/v12-art-build.json": "b6976ed9cec658237365b2f3a7e4b9a77538d12aa03a545af9bb38c4afeaed7a",
+    "reports/v12-art-legacy.json": "5427aa1d3157e6b668b06c05578026baf1f040e2db568e022d1416cfca2d3e38",
+    "reports/v12-art-interaction.json": "34466a792386fb158bb570445af2742365072a2d0d25fad7363cfe2114b43209",
+    "reports/v12-art-validation-engine.json": "b5fda5c887f5cdf4ddc86f8f01dd1248f8e2d3073869cd258840e284b906e04f",
+    "reports/v12-art-validation-static.json": "63b545b8e4c742a97d9177d9905f5ff84e10d1ba4c054784e44e109d14aba4b3",
+    "reports/v12-art-performance.json": "d4559f29670684bafb1698f2a7c7bf263647c57001800af6190ef3ed2ce34ad2",
+    "reports/v12-art-balance.json": "01e7a7fec219fef78fce72e0c477c308675c6690b81275e85f4f838cde8b3a19",
+    "reports/v12-art-reward-check.json": "ed458f22268dc2da7054114b122dc4da5b93505fcd29b7e2a3fe01e70c0307cb"
+  }
+}

@@ -1551,3 +1551,274 @@ button:hover{background:linear-gradient(180deg,#383c31,#20251f)}
  .combat .combatant .portrait:before{height:17%}
  .combat .intent{box-shadow:inset 0 1px #f1e1b722,0 2px 3px #020a0fa3}
 }
+
+/* v12 ART | Etched kiln seals. Maintain the ID fallback for future card definitions. */
+.card[data-card-id="kilnscript"]{--card-illustration:url('../assets/cards/v12/kilnscript.svg')}
+.card[data-card-id="ashrake"]{--card-illustration:url('../assets/cards/v12/ashrake.svg')}
+.card[data-card-id="kilnveil"]{--card-illustration:url('../assets/cards/v12/kilnveil.svg')}
+.card[data-card-id="emberstrike"]{--card-illustration:url('../assets/cards/v12/emberstrike.svg')}
+.card[data-card-id="cinderward"]{--card-illustration:url('../assets/cards/v12/cinderward.svg')}
+[data-glossary="relic:embersieve"],[data-stock="embersieve"]{--single-stamp:url('../assets/icons/v12/embersieve.svg')}
+[data-glossary="relic:retortseal"],[data-stock="retortseal"]{--single-stamp:url('../assets/icons/v12/retortseal.svg')}
+[data-glossary="relic:phoenixquill"],[data-stock="phoenixquill"]{--single-stamp:url('../assets/icons/v12/phoenixquill.svg')}
+[data-glossary="relic:venompress"],[data-stock="venompress"]{--single-stamp:url('../assets/icons/v12/venompress.svg')}
+[data-glossary="relic:ironloom"],[data-stock="ironloom"]{--single-stamp:url('../assets/icons/v12/ironloom.svg')}
+.battle-relic[data-glossary^="relic:"]:before,.modal .glossary-list .glossary-entry[data-glossary^="relic:"]:before,
+.modal>.relic-entry[data-glossary^="relic:"]:before{
+ background:var(--single-stamp,none) center/85% no-repeat,var(--relic-art) var(--stamp,center)/700% 700% no-repeat content-box,radial-gradient(#60412e,#1b191d)
+}
+:is(.battle-relic,.relic-entry,.glossary-entry)[data-glossary]:is([data-glossary$=":embersieve"],[data-glossary$=":retortseal"],[data-glossary$=":ironloom"],[data-glossary$=":phoenixquill"],[data-glossary$=":venompress"]){--relic-art:none}
+.card:is(.common,.rare,.legendary) .card-art{
+ background:linear-gradient(to bottom,#0010164d,transparent 21%,transparent calc(var(--rules-top) - 12%),#092029e8 var(--rules-top),#0a1d24f2),
+ var(--card-illustration,url('../assets/cards/ember-seal.svg')) center top / auto calc(var(--rules-top) + 19%) no-repeat,
+ linear-gradient(#0c2129b0,#0b2026d9),
+ var(--card-illustration,url('../assets/cards/ember-seal.svg')) center/cover no-repeat,#112931
+}
+.card:is(.common,.rare,.legendary) .card-art:after{
+ content:"";position:absolute;inset:0;pointer-events:none;background:var(--fibre),linear-gradient(114deg,transparent 30%,#ffe4a226 39%,transparent 45%);opacity:.46
+}
+.card:is(.common,.rare,.legendary) .card-art small{z-index:2;color:var(--rarity-metal);background:#06171ae3}
+.card.rare{--rarity-metal:#8fd7cf;--alloy:#2a6967}
+.card.legendary{--rarity-metal:#ffce77;--alloy:#9e5628}
+.card:is(.common,.rare,.legendary):before{
+ border:1px solid #d8d5ba30;border-block-color:var(--rarity-metal);
+ background:linear-gradient(-45deg,var(--rarity-metal) 21%,transparent 23%) right bottom/16px 16px no-repeat,
+ linear-gradient(45deg,var(--rarity-metal) 21%,transparent 23%) left bottom/16px 16px no-repeat,
+ linear-gradient(150deg,transparent 35%,#ffffff0a 41%,transparent 56%);
+ box-shadow:inset 0 0 0 1px #07182080,inset 0 0 8px #0004
+}
+.card:is(.rare):before{border-inline-color:#80d5cd88}
+.card:is(.legendary):before{border:3px double var(--rarity-metal)}
+.card:is(.rare,.common,.legendary).upgraded:before{border-bottom:2px solid #ec8157}
+.card:is(.common,.rare,.legendary) p{
+ height:auto;max-height:calc(100% - var(--rules-top) - var(--foot-size) - 8px);
+ background:linear-gradient(155deg,#152a2d94,#081d2466);color:#f4ebd8;box-shadow:none
+}
+.card .card-foot{border-top:1px solid #beae812b;padding-top:1px;color:#d4c9ac}
+@media(min-height:651px){
+ .reward-choice .card,.deck-grid .card,.shop-items .card{--rules-lines:6}
+}
+@media(max-height:450px){
+ .hand .card{--rules-top:47%;--leading:12.6px}
+ .shop-screen .shop-items .compact{--rules-top:48%;--leading:12px}
+ .reward-choice .card{--leading:12px;--rules-top:44%;--rules-lines:5;max-width:212px}
+}
+@media(prefers-reduced-motion:no-preference){
+ .hand .card.selected .card-art:after,.reward-choice:hover .card-art:after{animation:foil-pass .52s ease-out both}
+ @keyframes foil-pass{0%{transform:translateX(-75%);opacity:0}40%{opacity:1}100%{transform:translateX(84%);opacity:0}}
+}
+/* Static waterline in front of boots, behind nameplates. The portrait image stays the FX target. */
+.combat.scene .combatant .portrait{
+ --ground:radial-gradient(ellipse 31% 4.4% at 50% 97%,#02080dfc 9%,#020b10eb 52%,#02151c88 75%,transparent 99%);
+ --mist:#99b0a341;--wick:#efa1512e
+}
+.combat.act2 .combatant .portrait{--mist:#94c3c14a;--wick:#ed9a4933}
+.combat.scene .combatant .portrait:before{
+ content:"";position:absolute;inset:auto -7% -1% 0;height:18%;pointer-events:none;z-index:3;
+ border-radius:0;transform:none;filter:none;
+ background:url('../assets/scenes/v12/shore.svg') center bottom/86% 75% no-repeat,
+ radial-gradient(ellipse 41% 26% at 44% 84%,#05161cbd,transparent),
+ radial-gradient(ellipse 41% 28% at 35% 71%,var(--mist),transparent),
+ radial-gradient(ellipse 24% 55% at 34% 49%,var(--wick),transparent);
+ mask-image:linear-gradient(90deg,transparent,#000 30% 64%,transparent)
+}
+.combat.scene .enemy .portrait:before{transform:scaleX(-1)}
+@media(max-height:650px){
+ .combat.scene .enemy-line:not(:has(.enemy:nth-child(3))) .enemy:has([data-glossary="enemy:cinderwinder"]) .intent{left:100%}
+}
+.combat.scene .enemy:has([data-glossary="enemy:cinderwinder"]) .portrait{
+ background:var(--ground),radial-gradient(ellipse 44% 53% at 50% 46%,#f08d462c,transparent)
+}
+
+/* Route ink follows run.lane. Keep path elements intact for decorateMap. */
+.map-screen .map-row .map-connections path[data-route]{
+ stroke:#a6bfba;stroke-width:1.25;stroke-linecap:round;stroke-dasharray:2 6;opacity:.45;animation:none
+}
+.map-screen .map-row .map-connections path[data-route="taken"]{stroke:#77b9ae;stroke-width:2.5;stroke-dasharray:none;opacity:.94}
+.map-screen .map-row .map-connections path[data-route="next"]{
+ stroke:#ffce7a;stroke-width:2.7;stroke-dasharray:7 5;opacity:1
+}
+@media(prefers-reduced-motion:no-preference){
+ .map-screen .map-row .map-connections path.path-glimmer[data-route="next"]{animation:v5-path-light 2.4s linear infinite}
+}
+.map-screen .map-row:has(.reachable):before{
+ background:linear-gradient(90deg, transparent,#df953321 18% 82%,transparent);
+ border-image:linear-gradient(90deg,transparent,#d9ac624f,transparent) 1;border-block:1px solid
+}
+.map-screen .map-node:before{
+ content:"";position:absolute;inset:3px;border-radius:inherit;border:1px solid #c9c19655;
+ box-shadow:inset 0 1px 3px #02080b88;pointer-events:none
+}
+.map-screen .map-node:not(.done):not(.reachable){
+ background:radial-gradient(ellipse at 36% 20%,#314a4e,#12272d 74%);border-color:#89a0999e
+}
+.map-screen .map-node.done{background:linear-gradient(130deg,#3f7069,#102328);opacity:1}
+.map-screen .map-row .map-node.reachable{
+ background:var(--fibre),radial-gradient(ellipse at 49% 78%,#9d462c,#662518 60%,#311c18);
+ border:2px solid #ffd285;box-shadow:inset 0 1px #fff1b695,0 0 0 3px #431e16,0 0 0 4px #dd9c57a3,0 0 22px #e08a4480
+}
+.map-screen .map-node.reachable:before{border-color:#fdd59e91}
+.map-screen .map-node.reachable small{top:calc(100% + 8px);background:linear-gradient(90deg,#211b1a99,#56271e,#211b1a99);color:#ffe1a1;padding-inline:7px}
+.map-screen .map-node:is(.shop,.chest){border-radius:20%}
+.map-screen .map-node.elite{border-radius:4% 45%}
+.map-screen .map-node.boss{border-radius:32% 32% 10% 10%;border-color:#d8965d}
+.map-screen .map-node>span{filter:drop-shadow(0 1px 1px #0a0d0c)}
+.map-screen .map-row:has(.reachable) label{font-size:1.08em;text-shadow:0 0 9px #ffc06e80}
+.map-screen .map-copy{background:var(--fibre),linear-gradient(160deg,#293a39db,#102329f5 57%);border-top-color:#ceac79}
+.map-copy .map-key{background:linear-gradient(90deg,#c79f6011,transparent)}
+/* Offerings */
+.reward-screen.scene{
+ background:linear-gradient(#07151ce8,#08171cc9 22%,transparent 46%,#05171eb8),var(--halo) center 70%/auto 95% no-repeat,
+ radial-gradient(ellipse at 50% 43%,#b8663459,#0b1d22ed 67%),var(--lake) center/cover
+}
+.reward-screen h1,.node-screen[data-plate="chest"] h1{color:#ffe1a6;text-shadow:0 2px 3px #140e0a,0 0 20px #de905362}
+.reward-screen>.muted{padding-inline:10px;background:linear-gradient(90deg,transparent,#08181fd9 15% 85%,transparent)}
+.spoils{color:#ffdb93}
+.spoils:before{content:"";display:inline-block;width:1.3em;height:1.3em;vertical-align:-.27em;margin-right:3px;background:var(--single-stamp,url('../assets/icons/v7/ritual.svg')) center/contain no-repeat}
+.reward-screen .reward-choice{
+ background:var(--fibre),linear-gradient(#172b32aa,#0c2027ed 70%,#241e1c);
+ border:1px solid #ba915c63;border-block-color:#e1b674ab;box-shadow:inset 0 0 0 3px #07151977,0 5px 14px #0007;
+ padding-top:clamp(5px,1vh,14px)
+}
+.reward-screen .reward-choice:has(.rare){border-top-color:#8ed8cd}
+.reward-screen .reward-choice:has(.legendary){border-top:2px solid #ffca78}
+.reward-screen .reward-choice:has(:focus-visible),.reward-screen .reward-choice:hover{border-color:#d1ad76}
+.node-screen[data-plate="chest"] .node-illustration:after{
+ background:url('../assets/scenes/v12/coffer.svg') center/78% auto no-repeat,radial-gradient(ellipse closest-side,#b4542982,transparent 90%)
+}
+.node-screen[data-plate="afterfire"] .node-illustration:after{
+ background:url('../assets/cards/v12/kilnscript.svg') center/82% auto no-repeat,radial-gradient(ellipse closest-side,#c16e2861,transparent);
+ mask-image:radial-gradient(ellipse 38% 29%,#000 46%,transparent 86%)
+}
+.node-screen[data-plate="chest"] [data-action="chest"].choice{
+ background:var(--fibre),linear-gradient(120deg,#67311e,#41241e,#16232a);
+ border-color:#ecb975;color:#ffe1a7;box-shadow:inset 0 0 0 2px #140f0d7d,0 2px 12px #01090f80
+}
+.shop-screen .shop-items article{border-bottom:2px solid #a36e46;box-shadow:0 5px 8px #080e13a1}
+.shop-screen .shop-items article:has(>button:disabled) .card{opacity:.74}
+.shop-screen .shop-items article>button:enabled{color:#ffe5a9;background:var(--fibre),linear-gradient(120deg,#903f2a,#4c271e);border-color:#cf935a}
+.shop-screen .shop-relics>.choice{border-left:3px solid #dcb275;color:#ffcf7d;box-shadow:var(--lip)}
+.shop-screen .shop-relics [data-stock]{color:#ffe0a7}
+.shop-screen .shop-relics [data-stock] i{
+ display:inline-block;font-style:normal;vertical-align:middle;text-align:center;
+ width:1.42em;height:1.42em;border:1px solid #ae8654;background:#3d2720;color:#ffda95
+}
+:is(.shop-screen,.modal) [data-stock]:is([data-stock="embersieve"],[data-stock="retortseal"],[data-stock="phoenixquill"],[data-stock="venompress"],[data-stock="ironloom"]){
+ --seal:var(--single-stamp) center / 92% no-repeat #3d2720;--seal-ink:transparent;--seal-content:""
+}
+.shop-screen .shop-relics [data-stock] i{color:var(--seal-ink,#ffda95);background:var(--seal,#3d2720)}
+.modal>.glossary-body.relic-record:before{
+ content:var(--seal-content,none);float:left;width:3em;height:3em;margin-right:1em;border:1px solid #ae8654;border-radius:50%;background:var(--seal)
+}
+.modal>.glossary-body.enemy-record{display:flow-root;background:radial-gradient(ellipse at 15% 44%,#ba753846,transparent 35%),var(--fibre),#10232b}
+.enemy-record img{display:block;float:left;width:23%;max-height:clamp(138px,35vh,265px);object-fit:contain;margin-right:4%;mask-image:linear-gradient(#000 84%,transparent)}
+@media(min-height:651px){
+ .shop-screen .shop-items .card{--rules-top:54%}
+ .shop-screen .shop-relics>.choice{min-height:86px}
+}
+
+/* The rulebook's binding and chapter markers. */
+.modal:has(.glossary-list)>header{
+ background:linear-gradient(#0c2129b8,#0d1d2377 55%,#07171c88),var(--tower) center 72%/auto 85% no-repeat,linear-gradient(#25383d,#14262c)
+}
+.modal:has(.glossary-list)>header .folio-nav{grid-column:1/-1;display:grid;gap:6px}
+.modal:has(.glossary-list) .folio-nav button{
+ background:var(--fibre),linear-gradient(90deg,#3a3127ed,#0a2027ec);
+ border:1px solid #e7b17380;color:#f1d5a3;letter-spacing:.3em;
+ font:700 var(--title-size)/1.2 var(--serif);min-height:36px
+}
+.modal:has(.glossary-list) .folio-nav button:is(:hover,:focus-visible){border-color:#f5c78a;background:var(--cinnabar)}
+.glossary-list .folio{
+ grid-column:1/-1;text-align:left;display:flex;align-items:center;gap:1em;
+ margin:0;padding:6px 9px;font:700 var(--title-size)/1.25 var(--serif);letter-spacing:.1em;color:#ffd798;
+ background:linear-gradient(90deg,#663326,#213337 58%,transparent);border-left:3px solid #de8b51
+}
+.glossary-list .folio small{font:500 var(--note-size)/1.3 var(--sans);color:#e5e4c9;letter-spacing:0}
+.modal .glossary-list .glossary-entry.bestiary{
+ overflow:hidden;min-height:clamp(78px,12vh,110px);padding-left:clamp(79px,11vw,122px)!important;justify-content:center;
+ background:var(--fibre),radial-gradient(circle at 13% 55%,#95643870,transparent 39%),linear-gradient(105deg,#2a3a3b,#0c2027)
+}
+.glossary-list .glossary-entry.bestiary:before{display:none}
+.bestiary img{position:absolute;height:167%;top:2%;left:1%;width:clamp(70px,10vw,114px);object-fit:contain;object-position:50% 0;mask-image:linear-gradient(90deg,transparent,#000 13% 85%,transparent)}
+.glossary-list [data-glossary="kilnLoop"]{--status-icon:url('../assets/icons/v12/retortseal.svg')}
+.glossary-list [data-glossary="emberConversion"]{--status-icon:url('../assets/icons/v12/embersieve.svg')}
+/* Honour roll. Shape/label remains readable in greyscale. */
+.result.scene.honours{
+ background:var(--fibre),linear-gradient(125deg,#081821ee,#10242bc9 49%,#07141bd9),var(--lake) center/cover;
+ gap:clamp(10px,2vh,22px)!important;padding-block:clamp(10px,3vh,34px)!important
+}
+.result.scene.honours header{padding:7px 12px;box-shadow:var(--lip);background:linear-gradient(110deg,#172d33,#17292ad9 75%,#92553342);border-bottom:1px solid #976e3e}
+.honours header h1{font:700 clamp(20px,3vh,30px)/1.35 var(--serif)!important;color:#ffe2ad;margin:0}
+.honours progress{height:8px;width:25%;margin-left:auto;background:#0e2226;border:1px solid #cb9e655e}
+.honours progress::-webkit-progress-bar{background:repeating-linear-gradient(90deg,#102026 0 3.6%,#3a4441 3.7% 4%)}
+.honours progress::-webkit-progress-value{background:linear-gradient(90deg,#a04629,#f6c478)}
+.result.scene.honours .unlock-grid{max-height:78vh!important;min-height:0;scrollbar-width:thin;scrollbar-color:#996b47 #0a1b21;padding-right:4px}
+.honours{--medal:url('../assets/icons/v7/boss.svg')}
+.honours .relic-entry[data-medal]{
+ position:relative;min-height:clamp(60px,8vh,82px);
+ padding:10px 9px 9px 55px!important;display:flex;justify-content:center;flex-direction:column;text-align:left;
+ background:var(--fibre),linear-gradient(120deg,#693223,#222c2b 86%);border:1px solid #ca9254;
+ box-shadow:var(--lip);color:#ffe2a5
+}
+.honours [data-medal^="burn_"]{--medal:url('../assets/icons/v12/embersieve.svg')!important}
+.honours [data-medal^="damage_"],.honours [data-medal^="kills_"]{--medal:url('../assets/icons/v7/attack.svg')!important}
+.honours [data-medal^="ascension_"]{--medal:url('../assets/icons/v7/elite.svg')!important}
+.honours [data-medal="relics_8"]{--medal:url('../assets/icons/v7/chest.svg')!important}
+.honours [data-medal="poison_kill"]{--medal:url('../assets/icons/v12/venompress.svg')!important}
+.honours [data-medal="temper_5"]{--medal:url('../assets/icons/v12/ironloom.svg')!important}
+.honours [data-medal]:before{
+ content:"";position:absolute;left:10px;top:50%;transform:translateY(-50%);height:34px;width:34px;border:1px solid #efbd72;
+ border-radius:50%;box-shadow:0 0 0 2px #341712,0 2px 12px #e88d4866;background:var(--medal) center/70% no-repeat,radial-gradient(#8a452d,#2c1b18)
+}
+.result.honours .unlock-grid .relic-entry.is-locked{background:var(--lacquer);border:1px solid #91ada54a;border-left:2px solid #698484;opacity:.9!important}
+.honours .relic-entry.is-locked:before{filter:grayscale(.8);opacity:.57;box-shadow:0 0 0 2px #05151c}
+.honours .relic-entry[data-medal] b{font:700 var(--title-size)/1.25 var(--serif);color:#ffe3aa}
+.honours .relic-entry[data-locked="true"] b{color:#b9cbc4}
+.honours .relic-entry[data-medal] p{font:500 var(--note-size)/1.4 var(--sans)!important;color:#dfded3}
+/* End-of-run ledger. Reserve left stage for the achievement ribbon. */
+body:has(.result-stats) #toast{
+ left:4vw;bottom:8%;max-width:35vw;transform:translateY(7px);background:var(--fibre),linear-gradient(120deg,#6f3223,#101d24);
+ border:1px solid #ddab60;color:#ffe2ac;padding:10px 15px
+}
+body:has(.result-stats) #toast.visible{transform:translateY(0)}
+.result.scene:has(.result-stats){
+ overflow:auto;justify-content:safe center;
+ --page-width:clamp(480px,38vw,640px)
+}
+.result.scene:has(.result-stats) .result-stats+.muted{padding-right:34px}
+.result.scene:has(.result-stats)>.journey-line{
+ padding:5px 0 0;color:#e3cfa6;margin:0;
+ font:600 var(--copy-size)/1.5 var(--serif);letter-spacing:.03em
+}
+.result.scene:has(.result-stats) .result-stats{
+ max-width:var(--page-width);display:grid;grid-template-columns:repeat(4,1fr);padding:0;
+ background:linear-gradient(130deg,#223b41,#102029);border:1px solid #c69554aa
+}
+.result-stats .stat{
+ padding:clamp(9px,2vh,20px) 0;align-items:center;gap:2px;background:var(--fibre),linear-gradient(130deg,#ca96551c,transparent);
+ border-inline-end:1px solid #cea9794a
+}
+.result-stats .stat:last-child{background:var(--fibre),linear-gradient(125deg,#703822,#361e1b);border:0}
+.result-stats .stat small{font-size:clamp(10px,1.4vh,14px);letter-spacing:.15em;color:#d6dccd}
+.result-stats .stat b{font-size:clamp(21px,4.2vh,40px);color:#ffde99;text-shadow:0 2px 3px #060d0e}
+.result.scene:has(.result-stats)>.settings-actions{
+ display:grid;grid-template-columns:repeat(3,1fr);width:100%;max-width:var(--page-width)
+}
+.result.scene:has(.result-stats)>.settings-actions button{padding:7px 2px;min-width:0;font-size:clamp(11px,1.6vh,14px);min-height:clamp(32px,5vh,48px)}
+.result.scene:has(.result-stats)>.settings-actions [data-action="fullscreenToggle"]{position:absolute;bottom:calc(100% + 1px);right:0;min-height:22px;width:28px;padding:1px 2px;font-size:12px}
+@media(max-height:520px){
+ .result.scene:has(.result-stats){padding:10px 4% 10px 45%;gap:7px}
+ .result.scene:has(.result-stats)>.journey-line{font-size:11px;padding:0}
+ .result.scene:has(.result-stats)>.muted{padding-right:28px;font-size:10px}
+ .result.scene:has(.result-stats) .result-stats{margin:1px 0}
+ .result.scene.honours header{padding:3px 7px}
+}
+
+/* v12 depth content art aliases: keep every new card ID on a painted card face. */
+.card[data-card-id="emberpulse"],.card[data-card-id="emberrake"]{--card-illustration:url('../assets/cards/ember-lantern.svg')}
+.card[data-card-id="cinderloom"],.card[data-card-id="cinderkey"]{--card-illustration:url('../assets/cards/guard-knot.svg')}
+.card[data-card-id="ashweave"],.card[data-card-id="returnflame"]{--card-illustration:url('../assets/cards/ember-seal.svg')}
+[data-glossary="relic:salvagescale"],[data-stock="salvagescale"]{--single-stamp:url('../assets/icons/v12/retortseal.svg')}
+[data-glossary="relic:embercasket"],[data-stock="embercasket"]{--single-stamp:url('../assets/icons/v12/embersieve.svg')}
+:is(.shop-screen,.modal) [data-stock]:is([data-stock="salvagescale"],[data-stock="embercasket"]){--seal:var(--single-stamp) center / 92% no-repeat #3d2720;--seal-ink:transparent;--seal-content:""}
+:is(.battle-relic,.relic-entry,.glossary-entry)[data-glossary]:is([data-glossary$=":salvagescale"],[data-glossary$=":embercasket"]){--relic-art:none}

@@ -1,5 +1,12 @@
 # Changelog
 
+## 12.0.0 · v12 — 2026-12-17
+
+- Added six ember-pulse cards, the Salvage Scale and Ember Casket relics, two events, and two enemies. The release contains 137 cards, 56 relics, 35 events, 33 enemies, and three characters while retaining save schema 3.
+- Added ember-loop codex milestones and the weekly ember-trail challenge. Existing v1–v11 saves migrate to schema 3 and can continue in both folder and single-file editions.
+- Refined the combat art and interface for new content. Added synthesized audio cues through the existing Web Audio system and retained reduced-motion support.
+- Verified 78 engine checks, 15 card checks, 32 depth checks, 242 manifest assets, 56 legacy migration continuations, and 1,200 fixed-seed games (409 wins, 34.08%, zero timeouts). The 4,802,995-byte single file matches `dist/ember-spire-single.html` byte for byte. Headless Chromium measured requestAnimationFrame p95 at 16.7–16.8 ms across both phone sizes and idle, FX, chain, and full-render samples. Audio was measured automatically; nobody listened to it. Evidence is indexed in [STATUS.md](STATUS.md).
+
 ## 11.0.0 · v11 — 2026-12-17
 
 - Added three ember loop cards, the Retort Seal relic, the Uncooled Kiln Mark event, and the Cinder Winder enemy. The release contains 131 cards, 54 relics, 33 events, and 31 enemies while retaining save schema 3.

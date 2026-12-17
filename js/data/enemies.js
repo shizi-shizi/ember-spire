@@ -44,4 +44,8 @@
     cinderwinder:{id:'cinderwinder',name:'搬灰窑卒',hp:44,act:2,portrait:'kiln',family:'炉契游兵',summary:'先塞入残忆，再以灼烧和蓄力逼你调整燃牌时机。',detail:'搬灰窑卒按「塞入1张残忆 → 获得12格挡 → 施加2灼烧 → 连击6×2 → 蓄力5 → 攻击16」循环。残忆会占用抽牌位置并带来生命代价；玩家灼烧在回合结束时先削格挡再扣生命。若要燃牌换余烬，可考虑先处理蓄力，或把转化留到格挡与攻击都能兼顾的回合。',pattern:[{kind:'junk',n:1},g(12),{kind:'debuff',n:2,status:'burn'},a(6,2),{kind:'charge',n:5},a(16)]},
     kilnmarshal:{id:'kilnmarshal',name:'守炉监',hp:82,act:1,elite:true,portrait:'archivist',family:'炉契精英',summary:'先施灼烧，再蓄力重击；其间以格挡和残忆拖慢出牌。',detail:'守炉监按「施加2灼烧 → 蓄力7 → 攻击18 → 获得16格挡 → 塞入1张残忆 → 连击7×2」循环。灼烧会在你的回合结束时先削格挡再伤生命；蓄力强化下一次攻击。可趁它蓄力时用余烬转化争取击杀，也可先格挡并为重击留资源。',pattern:[{kind:'debuff',n:2,status:'burn'},{kind:'charge',n:7},a(18),g(16),{kind:'junk',n:1},a(7,2)]}
   };
+  Object.assign(E.enemies,{
+    kilnlistener:{id:'kilnlistener',v12Enemy:true,name:'听炉童',hp:34,act:1,portrait:'candle',family:'炉契游兵',summary:'先听火蓄力；实际转化余烬可卸去它的炉压。',detail:'听炉童按「蓄力6 → 攻击10 → 获得9格挡 → 塞入1张残忆」循环。它已有蓄力时，每回合首次以转化牌实际消耗余烬，可清除至多6点蓄力；烈燃支付本身无效。可把转化留到重击前一回合，或趁它听炉时先争取击杀。',pattern:[{kind:'charge',n:6},a(10),g(9),{kind:'junk',n:1}]},
+    ashlock:{id:'ashlock',v12Enemy:true,name:'锁灰司库',hp:106,act:2,elite:true,portrait:'archivist',family:'炉契精英',summary:'先架盾再连击；成功回收燃牌可拆去一部分护盾。',detail:'锁灰司库按「获得18格挡 → 连击7×3 → 施加2灼烧 → 蓄力6 → 攻击22 → 塞入1张残忆」循环。它有格挡时，每回合首次成功回收燃牌可拆去至多8格挡；回收的牌不受影响。可先留下一张可回收的燃牌，在它架盾后用回燃或回收牌开路，再决定转化余烬还是为重击留火。',pattern:[g(18),a(7,3),{kind:'debuff',n:2,status:'burn'},{kind:'charge',n:6},a(22),{kind:'junk',n:1}]}
+  });
 })(window.ES);

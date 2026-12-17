@@ -1,0 +1,38 @@
+{
+  "pass": true,
+  "version": "12.0.0",
+  "schema": 3,
+  "counts": {
+    "cards": 137,
+    "relics": 56,
+    "events": 35,
+    "enemies": 33,
+    "characters": 3,
+    "schema": 3
+  },
+  "checks": {
+    "newRuleAssertions": true,
+    "contentRegistration": true,
+    "seedDeterminism": true,
+    "weeklySeedStable": true,
+    "legacyV1ThroughV11Migration": true,
+    "optionalCodexMigration": true,
+    "weeklyFuelledTurnsPreserved": true,
+    "codexProgressAndMilestones": true,
+    "milestoneToastAndIdempotence": true
+  },
+  "selftests": {
+    "engine": {
+      "passed": 78,
+      "total": 78
+    },
+    "cards": {
+      "passed": 15,
+      "total": 15
+    },
+    "depth": {
+      "passed": 32,
+      "total": 32
+    }
+  }
+}

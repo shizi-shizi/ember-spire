@@ -96,6 +96,7 @@
   const isPoisonCard=!!(card&&card.effects&&card.effects.some(e=>['poison','poisonDouble','venom','toxicstrike'].includes(e.kind)));
   if(active&&event==='burn'&&cardType==='攻击')b.attackFuelTurn=b.turn;
   const recovered=Array.isArray(context.cards)?context.cards:[];
+  if(active&&event==='recover'&&recovered.length)b.recoveryTurn=b.turn;
   const conditions={
    firstTurn:()=>active&&b.turn===1,
    firstRecovery:()=>active&&event==='recover'&&recovered.length>0&&b.returnclaspTurn!==b.turn,
@@ -105,6 +106,8 @@
    secondBurn:()=>active&&b.burnsThisTurn===2,
    firstEmberSpend:()=>active&&event==='play'&&Number(context.spentEmber)>0&&b.embersieveTurn!==b.turn,
    afterFuelConversion:()=>active&&event==='burn'&&b.fuelledConversionTurn===b.turn&&b.fuelReturnTurn!==b.turn,
+   recoveredConversion:()=>active&&event==='play'&&Number(context.spentEmber)>0&&b.recoveryTurn===b.turn&&b.salvagescaleTurn!==b.turn,
+   carriedFuelConversion:()=>active&&event==='turn'&&b.turn>1&&b.fuelledConversionTurn===b.turn-1&&b.carriedEmber>0,
    firstVenomFuel:()=>active&&event==='burn'&&E.cards[card?.id]?.arch==='poison'&&b.pressTurn!==b.turn,
    firstGuardFuel:()=>active&&event==='burn'&&E.cards[card?.id]?.arch==='guard'&&!E.cards[card.id].neutral&&b.loomTurn!==b.turn,
    thirdCard:()=>active&&b.played%3===0,
@@ -149,7 +152,7 @@
     }
    }
   }
-  if(active){if(consumed.has('firstTemperedBattle'))b.hundredfoldUsed=true;if(consumed.has('firstRecovery'))b.returnclaspTurn=b.turn;if(consumed.has('attackFuelToEmber'))b.emberloomTurn=b.turn;if(consumed.has('firstPoisonRecovery'))b.mouldwickTurn=b.turn;if(consumed.has('firstEmberSpend'))b.embersieveTurn=b.turn;if(consumed.has('afterFuelConversion'))b.fuelReturnTurn=b.turn;if(consumed.has('empoweredPlay'))b.empoweredPlayTurn=b.turn;}
+  if(active){if(consumed.has('firstTemperedBattle'))b.hundredfoldUsed=true;if(consumed.has('firstRecovery'))b.returnclaspTurn=b.turn;if(consumed.has('attackFuelToEmber'))b.emberloomTurn=b.turn;if(consumed.has('firstPoisonRecovery'))b.mouldwickTurn=b.turn;if(consumed.has('firstEmberSpend'))b.embersieveTurn=b.turn;if(consumed.has('afterFuelConversion'))b.fuelReturnTurn=b.turn;if(consumed.has('empoweredPlay'))b.empoweredPlayTurn=b.turn;if(consumed.has('recoveredConversion')){b.salvagescaleTurn=b.turn;proc(r,'拾灰秤');}if(consumed.has('carriedFuelConversion'))proc(r,'封火匣');}
   if(event==='play'&&active&&card&&card.type==='技能')b.firstSkill=true;
   if(event==='start'&&active&&r.reserveEmber){b.ember=Math.min(12,b.ember+r.reserveEmber);r.reserveEmber=0;}
   if(active)depthTrigger(r,event,context,cardType);

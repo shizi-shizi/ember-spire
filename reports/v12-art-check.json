@@ -1,0 +1,231 @@
+{
+  "created": "2026-12-17T08:35:11.383Z",
+  "browser": "160.0.8195.19",
+  "shots": [
+    {
+      "edition": "check",
+      "name": "menu",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "file": "shots/v12-art/check/menu-667.png",
+      "bytes": 376346,
+      "sha256": "33d8d4e1b7b6d54ac7bb215ee92d4b6e17f90d307b6ebc71dc6f132decda5785"
+    },
+    {
+      "edition": "check",
+      "name": "combat",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "file": "shots/v12-art/check/combat-667.png",
+      "bytes": 327630,
+      "sha256": "e472fad3c5b4a2ffc4a7233f594a18dc24fa78c8a30c5d8a7b5904f724bc01bb"
+    },
+    {
+      "edition": "check",
+      "name": "hand2",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "file": "shots/v12-art/check/hand2-667.png",
+      "bytes": 335074,
+      "sha256": "2bdf50d3fe37f7724292772e9aed17391e9c27b841979871d5bbe3d70805ffc0"
+    },
+    {
+      "edition": "check",
+      "name": "reward",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "file": "shots/v12-art/check/reward-667.png",
+      "bytes": 405726,
+      "sha256": "ca26b4ab100078326ef7b0caf2f93f5bcbe05cbfd863e05cddb0e6459fda3194"
+    },
+    {
+      "edition": "check",
+      "name": "shop",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "file": "shots/v12-art/check/shop-667.png",
+      "bytes": 393364,
+      "sha256": "c447b8f5b10008dadab84d1d54f1e5c0c6431b1e5ab0de50ca633c752ab8b591"
+    },
+    {
+      "edition": "check",
+      "name": "chest",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "file": "shots/v12-art/check/chest-667.png",
+      "bytes": 375897,
+      "sha256": "4385b359a0d298531f99dfcc3c6087c8cff476df06a4b122303269134843a7f3"
+    },
+    {
+      "edition": "check",
+      "name": "menu",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "file": "shots/v12-art/check/menu-844.png",
+      "bytes": 480492,
+      "sha256": "fdc36bbac1ab4ccc074f1950d7fd2d09307b503037c7a96942d407e40f7a0dc8"
+    },
+    {
+      "edition": "check",
+      "name": "combat",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "file": "shots/v12-art/check/combat-844.png",
+      "bytes": 412565,
+      "sha256": "bce4b23eb62f07897720120dcfb27296566114ce7c84b7aa8c66950628c8e830"
+    },
+    {
+      "edition": "check",
+      "name": "hand2",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "file": "shots/v12-art/check/hand2-844.png",
+      "bytes": 418527,
+      "sha256": "fe964714f6b1535631c45b959ffc199523ae0d71285f12e11221984fda79b117"
+    },
+    {
+      "edition": "check",
+      "name": "reward",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "file": "shots/v12-art/check/reward-844.png",
+      "bytes": 505425,
+      "sha256": "39ae455bf5c247afb3b93253f43f27006c7df3aa388017a76df4b67d66a36427"
+    },
+    {
+      "edition": "check",
+      "name": "shop",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "file": "shots/v12-art/check/shop-844.png",
+      "bytes": 489786,
+      "sha256": "45f9155a3d02f9e5e0260bf2e9f502920ada789fa6eb838ac9e266b5749b2127"
+    },
+    {
+      "edition": "check",
+      "name": "chest",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "file": "shots/v12-art/check/chest-844.png",
+      "bytes": 488929,
+      "sha256": "516b35cbd7d7148d5e61e3522b7fb3a801f07a840662fe1e31c54c820d077222"
+    },
+    {
+      "edition": "check",
+      "name": "combat",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "file": "shots/v12-art/check/combat-390.png",
+      "bytes": 387065,
+      "sha256": "4d3bae928c2bf4aaf0da175f243642643b0bd8e95fcdfb3b84da8ae72b74c36c"
+    },
+    {
+      "edition": "check",
+      "name": "resumed",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "file": "shots/v12-art/check/resumed-390.png",
+      "bytes": 409641,
+      "sha256": "90e0aa01503ed03125dadc061e4034dccea3782d84abf03d4fd087355cd34d54"
+    },
+    {
+      "edition": "check",
+      "name": "menu",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "file": "shots/v12-art/check/menu-1440.png",
+      "bytes": 1700576,
+      "sha256": "ee6c58e28b9e437e2d281a50c0982c08b226ee78b2ef2934fc2100ad259312ac"
+    },
+    {
+      "edition": "check",
+      "name": "combat",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "file": "shots/v12-art/check/combat-1440.png",
+      "bytes": 1330755,
+      "sha256": "6922845bfafaeaa2c8d28d055ee19cb1258c3f540a2dbb8f6a53a9b9dccb8486"
+    },
+    {
+      "edition": "check",
+      "name": "hand2",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "file": "shots/v12-art/check/hand2-1440.png",
+      "bytes": 1335301,
+      "sha256": "ce04c1b6a272745febb5b29fceee6890bd49030733e123f14b51834fff6c1ad5"
+    },
+    {
+      "edition": "check",
+      "name": "reward",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "file": "shots/v12-art/check/reward-1440.png",
+      "bytes": 1731381,
+      "sha256": "d8d06cd68f045a4865282f6abc5e6395f7c131c90211ef68437ac299acd54623"
+    },
+    {
+      "edition": "check",
+      "name": "shop",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "file": "shots/v12-art/check/shop-1440.png",
+      "bytes": 1733176,
+      "sha256": "93322922b4114d2de228f983db1e19caf36ac4fae4435cd98b3adb27ec969525"
+    },
+    {
+      "edition": "check",
+      "name": "chest",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "file": "shots/v12-art/check/chest-1440.png",
+      "bytes": 1769706,
+      "sha256": "da02b398052d09976227e41520f88d7b82f0e0216e192397aa89f868b3b8388a"
+    }
+  ],
+  "errors": [],
+  "external": [],
+  "failed": [],
+  "rotation": true,
+  "resume": true
+}

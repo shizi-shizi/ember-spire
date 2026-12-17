@@ -163,7 +163,17 @@
  v11('ashrake','拾薪断',1,'攻击','ember','普通',[f('damagePerBurn',2,1),f('emberStrike',4,2,{cap:2,factor:2})],{tags:['燃牌','余烬','转化','攻击'],art:'ember-lantern'});
  v11('kilnveil','回炉成垒',1,'技能','guard','稀有',[f('recoverBurn',1,0),f('emberBlock',4,2,{cap:2,factor:2})],{tags:['回收','燃牌','余烬','转化','格挡'],art:'guard-knot'});
  E.cardKeywords.kilnLoop={name:'窑火回炼',one:'本回合先燃牌，再用余烬转化；之后再次燃牌可触发回炼收益。',detail:'窑心铭在本场每回合首次满足“本回合已燃牌，且转化牌至少消耗1余烬”时，额外获得3格挡并抽1张牌。拾薪断会按本回合已燃牌数造成伤害，再消耗至多2余烬攻击。回炉成垒先回收最近燃牌，再将至多2余烬转为格挡。持有回薪扣时，完成一次燃牌后的转化后，再燃牌会额外返还1余烬；每回合限一次。烈燃、回燃、精英词缀与幕间立约仍按原规则结算。'};
- const effectTags={ember:'余烬',damageEmber:'余烬',emberturn:'余烬',burn:'灼烧',burnstrike:'燃牌',afterglow:'燃牌',blockPerBurn:'燃牌',poison:'中毒',poisonDouble:'中毒',venom:'中毒',toxicstrike:'中毒',damagePoison:'中毒',blockPerPoison:'中毒',block:'格挡',retain:'保留格挡',retaliate:'反伤',thorns:'反伤',dex:'敏捷',draw:'抽牌',drawturn:'抽牌',vulnerable:'易伤'};
+ // v12：把一次转化拆成“输出 / 续航”的主动节拍；脉冲只在本牌实际消耗余烬时触发。
+ const v12=(id,name,cost,type,arch,rarity,effects,meta)=>add(id,name,cost,type,arch,rarity,effects,Object.assign({v12Card:true,rewardWeight:1.08},meta||{}));
+ v12('emberpulse','烬脉回声',1,'攻击','ember','普通',[f('emberStrike',3,2,{cap:2,factor:2}),f('emberPulse',1,1)],{tags:['余烬','转化','回环','抽牌'],art:'ember-lantern'});
+ v12('cinderloom','灰烬织盾',1,'技能','guard','普通',[f('emberBlock',3,2,{cap:2,factor:2}),f('emberPulse',1,1)],{tags:['余烬','转化','回环','格挡'],art:'guard-knot'});
+ v12('ashweave','余温织谱',1,'能力','ember','稀有',[f('afterglow',1,1),f('emberturn',1,1)],{tags:['燃牌','余烬','回环','持续'],art:'ember-seal'});
+ v12('returnflame','回焰拾薪',0,'技能','ember','稀有',[f('recoverBurn',1,0),f('chainEmber',1,1)],{tags:['回收','连燃','余烬','回环'],art:'ember-seal'});
+ v12('cinderkey','窑门钥牌',1,'技能','guard','普通',[f('block',4,2),f('recoverBurn',1,0),f('ember',1,1)],{tags:['回收','燃牌','余烬','格挡'],art:'guard-knot'});
+ v12('emberrake','烬痕反刃',1,'攻击','ember','普通',[f('damagePerBurn',3,1),f('emberStrike',2,1,{cap:1,factor:4})],{tags:['燃牌','余烬','转化','攻击'],art:'ember-lantern'});
+ E.cardKeywords.emberPulse={name:'余烬脉冲',one:'以普通或烈燃打出，本牌实际转化至少1余烬后，获得1能量并按牌面抽牌。',detail:'烬脉回声与灰烬织盾实际转化余烬后，获得1能量并抽1张牌，升级后抽2张。烈燃支付的2余烬不算转化消耗；以回燃打出时，脉冲不触发，回燃自身的回收与抽1张照常。能量返还始终为1，脉冲抽牌也不受烈燃加倍。'};
+ E.cardKeywords.v12Loop={name:'回环节拍',one:'燃牌换取转化资源，再在脉冲、回收与留烬之间安排下一步。',detail:'烬脉回声与灰烬织盾以普通或烈燃打出并实际转化余烬后，返还1能量并抽牌。余温织谱连接首燃抽牌与下回合添薪；回焰拾薪把最近燃牌送回弃牌，连燃后再添余烬。拾灰秤奖励先回收再转化；封火匣奖励完成回炼后留住至少1余烬过回合。全部转化仍受牌面上限限制。'};
+ const effectTags={ember:'余烬',damageEmber:'余烬',emberturn:'余烬',emberPulse:'回环',burn:'灼烧',burnstrike:'燃牌',afterglow:'燃牌',blockPerBurn:'燃牌',poison:'中毒',poisonDouble:'中毒',venom:'中毒',toxicstrike:'中毒',damagePoison:'中毒',blockPerPoison:'中毒',block:'格挡',retain:'保留格挡',retaliate:'反伤',thorns:'反伤',dex:'敏捷',draw:'抽牌',drawturn:'抽牌',vulnerable:'易伤'};
  Object.values(E.cards).forEach(c=>{
   c.archetypeTag=c.archetypeTag||(c.arch==='ember'?'焚忆':c.arch==='poison'?'幽毒':'铁誓');
   if(!c.tags)c.tags=[...new Set(c.effects.map(e=>effectTags[e.kind]).filter(Boolean))];

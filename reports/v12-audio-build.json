@@ -1,0 +1,17 @@
+{
+  "format": "lossless-deflate-base85",
+  "output": "shots/v12-audio/.single-check.html",
+  "bytes": 4715937,
+  "sha256": "1194d210b798c69c5fa795588edf0a743145bd06c620cad33d3b1d5cf6588d96",
+  "uniqueAssets": 208,
+  "aliases": 21,
+  "assetBytes": 3410862,
+  "sourceJsBytes": 991028,
+  "sourceCssBytes": 199666,
+  "imageTransform": "none; embedded asset bytes match originals exactly",
+  "portraitWidth": null,
+  "encodedAssetBytes": 4263940,
+  "sourceJsPackedBytes": 348974,
+  "sourceCssPackedBytes": 65108,
+  "runtimeBytes": 6898
+}

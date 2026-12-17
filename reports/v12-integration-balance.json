@@ -1,0 +1,436 @@
+{
+  "version": "12.0.0",
+  "schema": 3,
+  "baseline": {
+    "version": "11.0.0",
+    "runs": 1200,
+    "wins": 339,
+    "clearRate": 28.25
+  },
+  "policy": "普通难度，沿用 lane 内 v11 贪心战斗、路线与奖励策略，扩展余烬脉冲主动燃牌和 v12 事件选择；每次塔主立约按指定构筑流派选择。出现率仅代表此策略。",
+  "seedSequence": "(i*7919+12345) >>> 0, characters[i%3], archetypes[floor(i/3)%3]",
+  "runs": 1200,
+  "wins": 409,
+  "clearRate": 34.08,
+  "firstThreeSurvival": 100,
+  "characters": {
+    "warden": {
+      "runs": 400,
+      "wins": 134,
+      "clearRate": 33.5
+    },
+    "herbalist": {
+      "runs": 400,
+      "wins": 152,
+      "clearRate": 38
+    },
+    "lamplighter": {
+      "runs": 400,
+      "wins": 123,
+      "clearRate": 30.75
+    }
+  },
+  "heroSpreadPP": 7.25,
+  "archetypes": {
+    "ember": {
+      "runs": 402,
+      "wins": 127,
+      "clearRate": 31.59
+    },
+    "poison": {
+      "runs": 399,
+      "wins": 126,
+      "clearRate": 31.58
+    },
+    "guard": {
+      "runs": 399,
+      "wins": 156,
+      "clearRate": 39.1
+    }
+  },
+  "crossBreakdown": {
+    "warden": {
+      "ember": {
+        "runs": 134,
+        "wins": 34,
+        "clearRate": 25.37
+      },
+      "poison": {
+        "runs": 133,
+        "wins": 41,
+        "clearRate": 30.83
+      },
+      "guard": {
+        "runs": 133,
+        "wins": 59,
+        "clearRate": 44.36
+      }
+    },
+    "herbalist": {
+      "ember": {
+        "runs": 134,
+        "wins": 54,
+        "clearRate": 40.3
+      },
+      "poison": {
+        "runs": 133,
+        "wins": 44,
+        "clearRate": 33.08
+      },
+      "guard": {
+        "runs": 133,
+        "wins": 54,
+        "clearRate": 40.6
+      }
+    },
+    "lamplighter": {
+      "ember": {
+        "runs": 134,
+        "wins": 39,
+        "clearRate": 29.1
+      },
+      "poison": {
+        "runs": 133,
+        "wins": 41,
+        "clearRate": 30.83
+      },
+      "guard": {
+        "runs": 133,
+        "wins": 43,
+        "clearRate": 32.33
+      }
+    }
+  },
+  "meanTurns": 51.42,
+  "meanBattles": 11.57,
+  "meanBurns": 64.78,
+  "meanConversions": 15.28,
+  "meanFuelledConversions": 3.78,
+  "meanFuelledTurns": 3.32,
+  "meanEmpowers": 10.77,
+  "meanRekindles": 2.15,
+  "meanRecovered": 12.84,
+  "affixes": {
+    "elite": {
+      "nodes": 4766,
+      "encounters": 1961,
+      "counts": {
+        "briar": {
+          "shown": 703,
+          "encountered": 293,
+          "encounterPercent": 14.94
+        },
+        "hourglass": {
+          "shown": 684,
+          "encountered": 280,
+          "encounterPercent": 14.28
+        },
+        "levy": {
+          "shown": 654,
+          "encountered": 273,
+          "encounterPercent": 13.92
+        },
+        "fireveil": {
+          "shown": 687,
+          "encountered": 286,
+          "encounterPercent": 14.58
+        },
+        "cinderseal": {
+          "shown": 699,
+          "encountered": 289,
+          "encounterPercent": 14.74
+        },
+        "mirror": {
+          "shown": 640,
+          "encountered": 263,
+          "encounterPercent": 13.41
+        },
+        "tithe": {
+          "shown": 699,
+          "encountered": 277,
+          "encounterPercent": 14.13
+        }
+      }
+    },
+    "boss": {
+      "nodes": 2383,
+      "encounters": 2356,
+      "counts": {
+        "briar": {
+          "shown": 616,
+          "encountered": 606,
+          "encounterPercent": 25.72
+        },
+        "hourglass": {
+          "shown": 603,
+          "encountered": 600,
+          "encounterPercent": 25.47
+        },
+        "levy": {
+          "shown": 584,
+          "encountered": 578,
+          "encounterPercent": 24.53
+        },
+        "fireveil": {
+          "shown": 580,
+          "encountered": 572,
+          "encounterPercent": 24.28
+        }
+      }
+    }
+  },
+  "boons": {
+    "wildfire": {
+      "offered": 1183,
+      "picked": 394,
+      "pickPercent": 33.31,
+      "runs": 394,
+      "wins": 127,
+      "clearRate": 32.23,
+      "meanBurns": 64.75,
+      "meanRecovered": 12.95
+    },
+    "graft": {
+      "offered": 1183,
+      "picked": 398,
+      "pickPercent": 33.64,
+      "runs": 398,
+      "wins": 126,
+      "clearRate": 31.66,
+      "meanBurns": 63.85,
+      "meanRecovered": 11.8
+    },
+    "rampart": {
+      "offered": 1183,
+      "picked": 391,
+      "pickPercent": 33.05,
+      "runs": 391,
+      "wins": 156,
+      "clearRate": 39.9,
+      "meanBurns": 67.57,
+      "meanRecovered": 14.19
+    },
+    "torch": {
+      "offered": 446,
+      "picked": 138,
+      "pickPercent": 30.94,
+      "runs": 138,
+      "wins": 127,
+      "clearRate": 92.03,
+      "meanBurns": 76.31,
+      "meanRecovered": 16.21
+    },
+    "distill": {
+      "offered": 446,
+      "picked": 135,
+      "pickPercent": 30.27,
+      "runs": 135,
+      "wins": 126,
+      "clearRate": 93.33,
+      "meanBurns": 75.74,
+      "meanRecovered": 15.51
+    },
+    "ironveil": {
+      "offered": 446,
+      "picked": 173,
+      "pickPercent": 38.79,
+      "runs": 173,
+      "wins": 156,
+      "clearRate": 90.17,
+      "meanBurns": 76.45,
+      "meanRecovered": 17.1
+    }
+  },
+  "newContent": {
+    "cards": {
+      "emberpulse": {
+        "offers": 262,
+        "offerSlots": 40413,
+        "offerPercent": 0.65,
+        "deckCopies": 188,
+        "runsWithCopy": 176,
+        "plays": 2365
+      },
+      "cinderloom": {
+        "offers": 275,
+        "offerSlots": 40413,
+        "offerPercent": 0.68,
+        "deckCopies": 263,
+        "runsWithCopy": 232,
+        "plays": 2415
+      },
+      "ashweave": {
+        "offers": 281,
+        "offerSlots": 40413,
+        "offerPercent": 0.7,
+        "deckCopies": 99,
+        "runsWithCopy": 92,
+        "plays": 698
+      },
+      "returnflame": {
+        "offers": 302,
+        "offerSlots": 40413,
+        "offerPercent": 0.75,
+        "deckCopies": 31,
+        "runsWithCopy": 31,
+        "plays": 390
+      },
+      "cinderkey": {
+        "offers": 291,
+        "offerSlots": 40413,
+        "offerPercent": 0.72,
+        "deckCopies": 77,
+        "runsWithCopy": 73,
+        "plays": 634
+      },
+      "emberrake": {
+        "offers": 285,
+        "offerSlots": 40413,
+        "offerPercent": 0.71,
+        "deckCopies": 163,
+        "runsWithCopy": 157,
+        "plays": 1504
+      }
+    },
+    "relics": {
+      "salvagescale": {
+        "ownedRuns": 182,
+        "triggers": 372
+      },
+      "embercasket": {
+        "ownedRuns": 304,
+        "triggers": 417
+      }
+    },
+    "events": {
+      "pulseforge": {
+        "visits": 179,
+        "selectedChoices": {
+          "emberpulse": 57,
+          "gold+ember": 67,
+          "cinderloom": 55
+        }
+      },
+      "sealedember": {
+        "visits": 184,
+        "selectedChoices": {
+          "salvagescale": 29,
+          "returnflame": 9,
+          "embercasket": 146
+        }
+      }
+    },
+    "enemies": {
+      "kilnlistener": {
+        "encounters": 523,
+        "runs": 440,
+        "mechanicTriggers": 48
+      },
+      "ashlock": {
+        "encounters": 90,
+        "runs": 85,
+        "mechanicTriggers": 23
+      }
+    },
+    "route": {
+      "meanBurns": 64.78,
+      "meanConversions": 15.28,
+      "meanFuelledTurns": 3.32,
+      "meanRekindles": 2.15,
+      "meanEmpowers": 10.77,
+      "kilnEchoTriggers": 393,
+      "emberPulseTriggers": 4322,
+      "salvageScaleTriggers": 372,
+      "emberCasketTriggers": 417
+    }
+  },
+  "finale": {
+    "runs": 446,
+    "wins": 409,
+    "clearRate": 91.7
+  },
+  "links": {
+    "stoke": {
+      "name": "添薪",
+      "runsActive": 1029,
+      "triggers": 1942
+    },
+    "culture": {
+      "name": "养孢",
+      "runsActive": 360,
+      "triggers": 495
+    },
+    "forge": {
+      "name": "叠甲",
+      "runsActive": 554,
+      "triggers": 4973
+    },
+    "fume": {
+      "name": "毒烟",
+      "runsActive": 903,
+      "triggers": 8105
+    },
+    "temper": {
+      "name": "热铸",
+      "runsActive": 956,
+      "triggers": 8672
+    },
+    "antidote": {
+      "name": "药盾",
+      "runsActive": 743,
+      "triggers": 1864
+    }
+  },
+  "rares": {
+    "phoenixquill": {
+      "runsOwned": 159,
+      "triggers": 1647
+    },
+    "venompress": {
+      "runsOwned": 147,
+      "triggers": 751
+    },
+    "ironloom": {
+      "runsOwned": 152,
+      "triggers": 2036
+    },
+    "retortseal": {
+      "runsOwned": 306,
+      "triggers": 573
+    }
+  },
+  "deaths": {
+    "失忆灯灵": 43,
+    "忘川织母": 616,
+    "中毒": 35,
+    "纸人军": 9,
+    "忘川织母 · 反伤": 23,
+    "荆冠女史": 5,
+    "荆冠女史 · 反伤": 8,
+    "斩灯将": 14,
+    "织灰娘": 3,
+    "无面炉主": 10,
+    "折影客": 1,
+    "斩灯将 · 反伤": 4,
+    "灰约书吏": 6,
+    "百裂瓷偶": 2,
+    "无面炉主 · 反伤": 7,
+    "沉香兽": 3,
+    "灼烧爆发": 2
+  },
+  "timeouts": 0,
+  "checks": {
+    "withinClearRateTarget": true,
+    "zeroTimeouts": true,
+    "heroSpreadUnder15PP": true,
+    "allAffixesMet": true,
+    "allBoonsPicked": true,
+    "allNewCardsOfferedAndPicked": true,
+    "allNewCardsPlayed": true,
+    "bothNewEventsSeen": true,
+    "bothNewEnemiesMet": true,
+    "newPulseRouteUsed": true,
+    "newRelicEffectsUsed": true,
+    "newEnemyMechanicsUsed": true
+  }
+}

@@ -1,0 +1,31 @@
+'use strict';
+const fs=require('node:fs'),crypto=require('node:crypto'),assert=require('node:assert/strict');
+const E=require('../tests/harness.cjs')();
+const hash=file=>crypto.createHash('sha256').update(fs.readFileSync(file)).digest('hex');
+const tests=[['engine',E.selftest()],['cards',E.cardEngineSelftest()],['depth',E.depthSelftest()]];
+for(const [name,result] of tests)assert(result.pass,name+': '+JSON.stringify(result.checks.filter(x=>!x.pass)));
+const counts={cards:Object.keys(E.cards).length,relics:Object.keys(E.relics).length,events:E.events.length,enemies:Object.keys(E.enemies).length,characters:Object.keys(E.characters).length,schema:E.SAVE_VERSION};
+assert.equal(E.VERSION,'12.0.0');assert.deepEqual(counts,{cards:137,relics:56,events:35,enemies:33,characters:3,schema:3});
+assert(E.cards.kilnscript.kilnEcho&&E.cardKeywords.kilnLoop&&E.cardKeywords.emberPulse&&E.cardKeywords.v12Loop);
+assert(E.relics.salvagescale.hooks.some(h=>h.when==='recoveredConversion')&&E.relics.embercasket.hooks.some(h=>h.when==='carriedFuelConversion'));
+assert(E.events.some(e=>e.id==='pulseforge')&&E.events.some(e=>e.id==='sealedember'));assert(E.enemies.kilnlistener&&!E.enemies.kilnlistener.elite&&E.enemies.ashlock?.elite);
+const seedA=E.newRun('warden',110011,['herbalist','firepack','poisonpack','guardpack'],0),seedB=E.newRun('warden',110011,['herbalist','firepack','poisonpack','guardpack'],0);
+assert.deepEqual(seedA.map,seedB.map);assert.equal(seedA.rng,seedB.rng);
+const weekKey='2026-12-14',weeklyA=E.newRun('warden',E.weeklySeed(weekKey),[],0,{type:'weekly',weekKey}),weeklyB=E.newRun('lamplighter',E.weeklySeed(weekKey),[],0,{type:'weekly',weekKey});
+assert.equal(weeklyA.seed,weeklyB.seed);assert.deepEqual(weeklyA.map,weeklyB.map);
+const legacyVersions=['v1','v2','v2.1','v3','v4','v5','v6','v7','v8','v9','v10','v11'];
+const schemaOf=source=>source==='v1'?1:source==='v2'||source==='v2.1'?2:3;
+const schemaMigrations=[];
+for(const [i,source] of legacyVersions.entries()){
+ const schema=schemaOf(source),legacy=E.newRun('warden',120020+i,[]);legacy.version=source==='v2.1'?2.1:Number(source.slice(1));legacy.saveVersion=schema;delete legacy.codexSeen;delete legacy.stats.conversions;delete legacy.stats.fuelledConversions;delete legacy.stats.fuelledTurns;if(schema<=2)delete legacy.challenge;
+ const migrated=E.migrateSave(legacy);assert(migrated&&E.validSave(migrated),'schema '+source+' migration');
+ assert.equal(migrated.codexSeen.enemies.length,0);assert.equal(migrated.stats.fuelledTurns,0);schemaMigrations.push({source,sourceSchema:schema,schema:migrated.saveVersion,valid:true});
+}
+E.store.set('meta',{shards:25,unlocks:[],weeklyRecords:[{weekKey,seed:E.weeklySeed(weekKey),attempts:3,wins:1,bestAct:2,bestFloor:4,latestResult:'won',latestCharacter:'warden',fuelledTurns:7}]});const oldMeta=E.loadMeta();assert.equal(oldMeta.codex.cards.length,0);assert.equal(E.codexProgress(oldMeta.codex).cards.total,137);assert.equal(oldMeta.weeklyRecords[0].fuelledTurns,7);
+const meta=oldMeta,tracked=E.newRun('warden',110030,[]);tracked.deck=[E.card(tracked,'emberpulse')];tracked.relics=['salvagescale','embercasket'];tracked.eventsSeen=['pulseforge','sealedember'];tracked.codexSeen.enemies=['kilnlistener','ashlock'];tracked.stats.conversions=4;tracked.stats.fuelledTurns=10;
+const codexDelta=E.recordCodex(tracked,meta);assert.equal(codexDelta.new.cards,1);assert.equal(codexDelta.new.relics,2);assert.equal(codexDelta.new.events,2);assert.equal(codexDelta.new.enemies,2);assert(meta.codex.milestones.includes('tenFuelLoops'));
+E.store.set('meta',meta);const reloadedMeta=E.loadMeta(),progress=E.depthProgress(reloadedMeta);assert.equal(reloadedMeta.codex.fuelledTurns,10);assert(reloadedMeta.codex.cards.includes('emberpulse'));assert.equal(progress.weekly.fuelledTurns,7);assert.equal(progress.weekly.attempts,3);
+const toastMessages=[];E.UI={toast:message=>toastMessages.push(message)};E.store.set('meta',{});const toastMeta=E.loadMeta(),toastRun=E.newRun('warden',110031,[]);toastRun.phase='lost';toastRun.deathCause='verification';toastRun.stats.battles=1;toastRun.stats.fuelledTurns=1;E.settle(toastRun,toastMeta);assert.deepEqual(toastMessages,['成就达成 · 初识回炼']);const repeated=E.newRun('warden',110032,[]);repeated.phase='lost';repeated.stats.fuelledTurns=1;E.settle(repeated,toastMeta);assert.equal(toastMessages.length,1);
+const report={version:E.VERSION,saveSchema:E.SAVE_VERSION,counts,pass:true,selftests:Object.fromEntries(tests.map(([name,result])=>[name,{passed:result.checks.filter(c=>c.pass).length,total:result.checks.length}])),checks:{newRuleAssertions:true,contentRegistration:true,seedDeterminism:true,weeklySeedStable:true,legacyV1ThroughV11Migration:schemaMigrations.length===12&&schemaMigrations.every(x=>x.valid),optionalCodexMigration:true,weeklyFuelledTurnsPreserved:true,codexProgressAndMilestones:true,milestoneToastAndIdempotence:true},schemaMigrations,codexProgress:E.codexProgress(reloadedMeta.codex),depthProgress:progress,milestoneToast:{messages:toastMessages,repeatSettlementSilent:toastMessages.length===1},inputHashes:Object.fromEntries(['js/core.js','js/data/cards.js','js/data/relics.js','js/data/events.js','js/data/enemies.js','js/cards.js','js/relics.js','js/map.js','js/storage.js','js/combat.js','js/enemies.js','js/ai.js'].map(file=>[file,hash(file)]))};
+fs.mkdirSync('reports',{recursive:true});fs.writeFileSync('reports/v12-depth-engine.json',JSON.stringify(report,null,2)+'\n');
+console.log(JSON.stringify({pass:report.pass,version:report.version,schema:report.saveSchema,counts,checks:report.checks,selftests:report.selftests},null,2));

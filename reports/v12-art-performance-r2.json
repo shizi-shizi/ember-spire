@@ -1,0 +1,444 @@
+{
+  "test": "v12-art integrated combat",
+  "browser": "160.0.8195.19",
+  "created": "2026-12-17T08:04:52.868Z",
+  "method": "Headless Chromium with background timer, renderer and occlusion throttling disabled; file://, touch, DPR 1, live audio. Each mode samples 5.2 s. Frame intervals come from consecutive requestAnimationFrame timestamps; separate wall-clock gaps use performance.now(), and callbackCount retains the raw callback total. FX triggers are spaced 550 ms apart. Uses shipped styles and scene composites.",
+  "ablations": {
+    "optimized": ""
+  },
+  "results": [
+    {
+      "width": 844,
+      "height": 390,
+      "ablation": "optimized",
+      "mode": "idle",
+      "actions": [],
+      "peak": 0,
+      "music": "battle",
+      "unmuted": true,
+      "quality": {
+        "tier": "full",
+        "ambientFps": 60,
+        "particleScale": 1,
+        "reason": "sustained-recovery",
+        "ambientTarget": 18,
+        "ambientParticles": 17
+      },
+      "runningAnimations": 22,
+      "callbackCount": 314,
+      "rafMs": {
+        "n": 313,
+        "mean": 16.666,
+        "p50": 16.7,
+        "p95": 16.8,
+        "p99": 16.8,
+        "max": 16.8
+      },
+      "wallMs": {
+        "n": 313,
+        "mean": 16.666,
+        "p50": 16.7,
+        "p95": 16.9,
+        "p99": 17.6,
+        "max": 19.4
+      },
+      "handlerMs": null
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "ablation": "optimized",
+      "mode": "fx",
+      "actions": [
+        116.5,
+        666.6,
+        1216.6,
+        1766.5,
+        2316.5,
+        2866.5,
+        3416.5,
+        3966.4,
+        4516.4
+      ],
+      "peak": 32,
+      "music": "battle",
+      "unmuted": true,
+      "quality": {
+        "tier": "full",
+        "ambientFps": 60,
+        "particleScale": 1,
+        "reason": "sustained-recovery",
+        "ambientTarget": 18,
+        "ambientParticles": 18
+      },
+      "runningAnimations": 27,
+      "callbackCount": 311,
+      "rafMs": {
+        "n": 310,
+        "mean": 16.827,
+        "p50": 16.7,
+        "p95": 16.8,
+        "p99": 16.8,
+        "max": 50.1
+      },
+      "wallMs": {
+        "n": 310,
+        "mean": 16.827,
+        "p50": 16.7,
+        "p95": 17.9,
+        "p99": 25,
+        "max": 52.7
+      },
+      "handlerMs": {
+        "n": 9,
+        "mean": 12.8,
+        "p50": 11,
+        "p95": 22.7,
+        "p99": 22.7,
+        "max": 22.7
+      }
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "ablation": "optimized",
+      "mode": "chain",
+      "actions": [
+        100,
+        666.6,
+        1216.6,
+        1766.6,
+        2316.6,
+        2866.6,
+        3416.6,
+        3966.5,
+        4516.5
+      ],
+      "peak": 32,
+      "music": "battle",
+      "unmuted": true,
+      "quality": {
+        "tier": "full",
+        "ambientFps": 60,
+        "particleScale": 1,
+        "reason": "sustained-recovery",
+        "ambientTarget": 18,
+        "ambientParticles": 18
+      },
+      "runningAnimations": 27,
+      "callbackCount": 310,
+      "rafMs": {
+        "n": 309,
+        "mean": 16.882,
+        "p50": 16.7,
+        "p95": 16.8,
+        "p99": 33.3,
+        "max": 33.4
+      },
+      "wallMs": {
+        "n": 309,
+        "mean": 16.882,
+        "p50": 16.7,
+        "p95": 18.9,
+        "p99": 30.6,
+        "max": 47.9
+      },
+      "handlerMs": {
+        "n": 9,
+        "mean": 13.6,
+        "p50": 13.1,
+        "p95": 18.4,
+        "p99": 18.4,
+        "max": 18.4
+      }
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "ablation": "optimized",
+      "mode": "render",
+      "actions": [
+        100,
+        650,
+        1216.6,
+        1750,
+        2316.6,
+        2866.6,
+        3433.2,
+        3966.5,
+        4516.5
+      ],
+      "peak": 31,
+      "music": "battle",
+      "unmuted": true,
+      "quality": {
+        "tier": "full",
+        "ambientFps": 60,
+        "particleScale": 1,
+        "reason": "sustained-recovery",
+        "ambientTarget": 18,
+        "ambientParticles": 18
+      },
+      "runningAnimations": 27,
+      "callbackCount": 290,
+      "rafMs": {
+        "n": 289,
+        "mean": 18.05,
+        "p50": 16.7,
+        "p95": 33.3,
+        "p99": 49.9,
+        "max": 66.7
+      },
+      "wallMs": {
+        "n": 289,
+        "mean": 18.051,
+        "p50": 16.7,
+        "p95": 28.3,
+        "p99": 56.3,
+        "max": 66.1
+      },
+      "handlerMs": {
+        "n": 9,
+        "mean": 16.967,
+        "p50": 15.7,
+        "p95": 25.9,
+        "p99": 25.9,
+        "max": 25.9
+      }
+    },
+    {
+      "width": 667,
+      "height": 375,
+      "ablation": "optimized",
+      "mode": "idle",
+      "actions": [],
+      "peak": 0,
+      "music": "battle",
+      "unmuted": true,
+      "quality": {
+        "tier": "full",
+        "ambientFps": 60,
+        "particleScale": 1,
+        "reason": "sustained-recovery",
+        "ambientTarget": 18,
+        "ambientParticles": 18
+      },
+      "runningAnimations": 23,
+      "callbackCount": 314,
+      "rafMs": {
+        "n": 313,
+        "mean": 16.666,
+        "p50": 16.7,
+        "p95": 16.8,
+        "p99": 16.8,
+        "max": 16.8
+      },
+      "wallMs": {
+        "n": 313,
+        "mean": 16.665,
+        "p50": 16.7,
+        "p95": 17,
+        "p99": 18.8,
+        "max": 27
+      },
+      "handlerMs": null
+    },
+    {
+      "width": 667,
+      "height": 375,
+      "ablation": "optimized",
+      "mode": "fx",
+      "actions": [
+        116.7,
+        666.6,
+        1216.7,
+        1750,
+        2316.5,
+        2866.5,
+        3416.5,
+        3966.5,
+        4516.4
+      ],
+      "peak": 30,
+      "music": "battle",
+      "unmuted": true,
+      "quality": {
+        "tier": "full",
+        "ambientFps": 60,
+        "particleScale": 1,
+        "reason": "sustained-recovery",
+        "ambientTarget": 18,
+        "ambientParticles": 18
+      },
+      "runningAnimations": 27,
+      "callbackCount": 309,
+      "rafMs": {
+        "n": 308,
+        "mean": 16.936,
+        "p50": 16.7,
+        "p95": 16.8,
+        "p99": 33.3,
+        "max": 33.4
+      },
+      "wallMs": {
+        "n": 308,
+        "mean": 16.945,
+        "p50": 16.7,
+        "p95": 19.3,
+        "p99": 34.2,
+        "max": 57.4
+      },
+      "handlerMs": {
+        "n": 9,
+        "mean": 10.944,
+        "p50": 8.1,
+        "p95": 22.4,
+        "p99": 22.4,
+        "max": 22.4
+      }
+    },
+    {
+      "width": 667,
+      "height": 375,
+      "ablation": "optimized",
+      "mode": "chain",
+      "actions": [
+        100,
+        666.6,
+        1216.5,
+        1766.6,
+        2316.6,
+        2866.5,
+        3416.5,
+        3966.4,
+        4516.4
+      ],
+      "peak": 33,
+      "music": "battle",
+      "unmuted": true,
+      "quality": {
+        "tier": "full",
+        "ambientFps": 60,
+        "particleScale": 1,
+        "reason": "sustained-recovery",
+        "ambientTarget": 18,
+        "ambientParticles": 18
+      },
+      "runningAnimations": 28,
+      "callbackCount": 314,
+      "rafMs": {
+        "n": 313,
+        "mean": 16.666,
+        "p50": 16.7,
+        "p95": 16.7,
+        "p99": 16.8,
+        "max": 16.8
+      },
+      "wallMs": {
+        "n": 313,
+        "mean": 16.666,
+        "p50": 16.7,
+        "p95": 18.1,
+        "p99": 21.2,
+        "max": 24.9
+      },
+      "handlerMs": {
+        "n": 9,
+        "mean": 13.556,
+        "p50": 13.1,
+        "p95": 18.2,
+        "p99": 18.2,
+        "max": 18.2
+      }
+    },
+    {
+      "width": 667,
+      "height": 375,
+      "ablation": "optimized",
+      "mode": "render",
+      "actions": [
+        116.7,
+        666.6,
+        1216.6,
+        1766.6,
+        2316.5,
+        2866.5,
+        3416.5,
+        3966.5,
+        4516.5
+      ],
+      "peak": 31,
+      "music": "battle",
+      "unmuted": true,
+      "quality": {
+        "tier": "full",
+        "ambientFps": 60,
+        "particleScale": 1,
+        "reason": "sustained-recovery",
+        "ambientTarget": 18,
+        "ambientParticles": 18
+      },
+      "runningAnimations": 29,
+      "callbackCount": 293,
+      "rafMs": {
+        "n": 292,
+        "mean": 17.864,
+        "p50": 16.7,
+        "p95": 16.8,
+        "p99": 50,
+        "max": 83.3
+      },
+      "wallMs": {
+        "n": 292,
+        "mean": 17.864,
+        "p50": 16.7,
+        "p95": 28.2,
+        "p99": 54.1,
+        "max": 76.1
+      },
+      "handlerMs": {
+        "n": 9,
+        "mean": 15.522,
+        "p50": 13.7,
+        "p95": 23.3,
+        "p99": 23.3,
+        "max": 23.3
+      }
+    }
+  ],
+  "errors": [],
+  "external": [],
+  "failed": [],
+  "frameBudget": {
+    "targetP95Ms": 17,
+    "optimized": {
+      "cases": 8,
+      "allWithinP95": false,
+      "p95ByViewport": {
+        "667": {
+          "idle": 16.8,
+          "fx": 16.8,
+          "chain": 16.7,
+          "render": 16.8
+        },
+        "844": {
+          "idle": 16.8,
+          "fx": 16.8,
+          "chain": 16.8,
+          "render": 33.3
+        }
+      }
+    }
+  },
+  "pass": false,
+  "sha256": {
+    "index.html": "1307b069cd2069a5f7edb194819a63e749b788fcb8e7109f680cb42596664541",
+    "js/audio.js": "64bea67c59660398f80227ffb384849b5fbf594c9f877de7177ad0a0fab8639e",
+    "js/fx.js": "d247b02320fd5d1cfa0cebc0bdbe5e55faed83940828fbc8823fba749039d0f9",
+    "css/style.css": "8c880344da095f5816511ace8b4b03d9da10b6358b172acdf40987ef754a43f3",
+    "js/ui.js": "85a341fcd51fd9faf4fbc91abbf47ea82475b2177b64ea99984cb3cb450f6e8a",
+    "assets/scenes/combat-composite-act1.webp": "0afc3ce5bf8c20b2f57996489bca585b2261a83623506a050e8da46a2c989a44",
+    "assets/scenes/combat-composite-act2.webp": "a9a5bf7f25aaf80571a6914f56eb0a8aa1862f4efb3f403e93f634e1d5482c6d",
+    "tools/v12-art-perf.cjs": "9385025f4c68858599b0e136c961708c43e69ad249942fb6312f6ed38dfcfe44"
+  }
+}

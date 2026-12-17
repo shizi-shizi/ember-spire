@@ -1,0 +1,252 @@
+{
+  "created": "2026-12-17T13:19:52.373Z",
+  "browser": "160.0.8195.19",
+  "captures": [
+    {
+      "edition": "before",
+      "width": 667,
+      "height": 375,
+      "scene": "combat",
+      "file": "shots/v12-integrate/before-667x375-combat.png",
+      "bytes": 310942,
+      "sha256": "6ad3c6c3837313c4c6f764da16008ed2299688933db295d00846c2234b7577ec",
+      "layout": {
+        "viewport": [
+          667,
+          375
+        ],
+        "body": [
+          667,
+          375
+        ],
+        "app": [
+          667,
+          375
+        ],
+        "screen": {
+          "x": 0,
+          "y": 36,
+          "width": 667,
+          "height": 339,
+          "top": 36,
+          "right": 667,
+          "bottom": 375,
+          "left": 0
+        },
+        "portrait": true
+      }
+    },
+    {
+      "edition": "before",
+      "width": 844,
+      "height": 390,
+      "scene": "combat",
+      "file": "shots/v12-integrate/before-844x390-combat.png",
+      "bytes": 385827,
+      "sha256": "3d815f4de28842b1b5127262dc03ff49ed9774f7e5f380461d45c0ce3614bffd",
+      "layout": {
+        "viewport": [
+          844,
+          390
+        ],
+        "body": [
+          844,
+          390
+        ],
+        "app": [
+          844,
+          390
+        ],
+        "screen": {
+          "x": 0,
+          "y": 36,
+          "width": 844,
+          "height": 354,
+          "top": 36,
+          "right": 844,
+          "bottom": 390,
+          "left": 0
+        },
+        "portrait": true
+      }
+    },
+    {
+      "edition": "before",
+      "width": 1440,
+      "height": 900,
+      "scene": "combat",
+      "file": "shots/v12-integrate/before-1440x900-combat.png",
+      "bytes": 1229330,
+      "sha256": "b05102bbd10c91d0ef6fe843333242da8c482f04619748571e626ebc3b943b6c",
+      "layout": {
+        "viewport": [
+          1440,
+          900
+        ],
+        "body": [
+          1440,
+          900
+        ],
+        "app": [
+          1440,
+          900
+        ],
+        "screen": {
+          "x": 0,
+          "y": 58,
+          "width": 1440,
+          "height": 842,
+          "top": 58,
+          "right": 1440,
+          "bottom": 900,
+          "left": 0
+        },
+        "portrait": true
+      }
+    },
+    {
+      "edition": "after",
+      "width": 667,
+      "height": 375,
+      "scene": "combat",
+      "file": "shots/v12-integrate/after-667x375-combat.png",
+      "bytes": 328862,
+      "sha256": "66e1dc267f779a9bf5006ae7891ba0d0e61000d1ea904317cdcd2b19fd311d08",
+      "layout": {
+        "viewport": [
+          667,
+          375
+        ],
+        "body": [
+          667,
+          375
+        ],
+        "app": [
+          667,
+          375
+        ],
+        "screen": {
+          "x": 0,
+          "y": 36,
+          "width": 667,
+          "height": 339,
+          "top": 36,
+          "right": 667,
+          "bottom": 375,
+          "left": 0
+        },
+        "portrait": true
+      }
+    },
+    {
+      "edition": "after",
+      "width": 844,
+      "height": 390,
+      "scene": "combat",
+      "file": "shots/v12-integrate/after-844x390-combat.png",
+      "bytes": 407227,
+      "sha256": "423b5bb851ac86a7f29db316fe52b664c141c495bae42650bbc94b2452b157e1",
+      "layout": {
+        "viewport": [
+          844,
+          390
+        ],
+        "body": [
+          844,
+          390
+        ],
+        "app": [
+          844,
+          390
+        ],
+        "screen": {
+          "x": 0,
+          "y": 36,
+          "width": 844,
+          "height": 354,
+          "top": 36,
+          "right": 844,
+          "bottom": 390,
+          "left": 0
+        },
+        "portrait": true
+      }
+    },
+    {
+      "edition": "after",
+      "width": 1440,
+      "height": 900,
+      "scene": "combat",
+      "file": "shots/v12-integrate/after-1440x900-combat.png",
+      "bytes": 1252689,
+      "sha256": "51b60bcb506dfb847782e195c87a6f9f0942098d6bc5fc4e62172c61fe2db2ab",
+      "layout": {
+        "viewport": [
+          1440,
+          900
+        ],
+        "body": [
+          1440,
+          900
+        ],
+        "app": [
+          1440,
+          900
+        ],
+        "screen": {
+          "x": 0,
+          "y": 58,
+          "width": 1440,
+          "height": 842,
+          "top": 58,
+          "right": 1440,
+          "bottom": 900,
+          "left": 0
+        },
+        "portrait": true
+      }
+    }
+  ],
+  "orientation": [
+    {
+      "edition": "before",
+      "width": 390,
+      "height": 844,
+      "guideVisible": true,
+      "appInert": true,
+      "turnBefore": 1,
+      "turnAfterSpace": 1,
+      "inputPaused": true,
+      "file": "shots/v12-integrate/before-390x844-portrait.png",
+      "sha256": "4d3bae928c2bf4aaf0da175f243642643b0bd8e95fcdfb3b84da8ae72b74c36c",
+      "restored": {
+        "turn": 1,
+        "combat": true
+      },
+      "restoredScreenshot": "shots/v12-integrate/before-844x390-restored.png",
+      "restoredSha256": "4f4bf96b4f7c1acd0b72e83fef5bb40e97c3f25c219fa34b2aac78cc8aaf33a6"
+    },
+    {
+      "edition": "after",
+      "width": 390,
+      "height": 844,
+      "guideVisible": true,
+      "appInert": true,
+      "turnBefore": 1,
+      "turnAfterSpace": 1,
+      "inputPaused": true,
+      "file": "shots/v12-integrate/after-390x844-portrait.png",
+      "sha256": "4d3bae928c2bf4aaf0da175f243642643b0bd8e95fcdfb3b84da8ae72b74c36c",
+      "restored": {
+        "turn": 1,
+        "combat": true
+      },
+      "restoredScreenshot": "shots/v12-integrate/after-844x390-restored.png",
+      "restoredSha256": "df58bd2e63cb8658c02789213e99f47bf173d77544bd8ed7145c18064edd408d"
+    }
+  ],
+  "errors": [],
+  "external": [],
+  "failed": [],
+  "pass": true
+}

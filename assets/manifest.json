@@ -2758,9 +2758,159 @@
       "technique": "Original deterministic Python/Pillow/NumPy compositing: three depth haze planes, diffuse court, lamp-key bridge, perspective stone treads and near balustrades; no new external assets",
       "sourceSHA256": "069b54a9d40d79128db5b5386ef25f5b8420a701c8cab4bf474096934be3e533",
       "source": "assets/scenes/act2-art5.webp"
+    },
+    {
+      "id": "cards.v12.kilnscript",
+      "path": "assets/cards/v12/kilnscript.svg",
+      "purpose": "窑心铭 · 三环篆火",
+      "version": "12.0.0",
+      "author": "Ember Spire project",
+      "license": "original-project-art",
+      "sha256": "89e897f52febe7228149635e65d22b6743639e3e1b5b53a0beafb6db37d50ca9",
+      "bytes": 2802,
+      "source": "tools/v12-art.py"
+    },
+    {
+      "id": "cards.v12.ashrake",
+      "path": "assets/cards/v12/ashrake.svg",
+      "purpose": "拾薪断 · 破薪",
+      "version": "12.0.0",
+      "author": "Ember Spire project",
+      "license": "original-project-art",
+      "sha256": "11aa9d60c483ba5b62b97545626714f96105aa6863625ca9f237f893e8aa7e98",
+      "bytes": 2575,
+      "source": "tools/v12-art.py"
+    },
+    {
+      "id": "cards.v12.kilnveil",
+      "path": "assets/cards/v12/kilnveil.svg",
+      "purpose": "回炉成垒 · 炉关",
+      "version": "12.0.0",
+      "author": "Ember Spire project",
+      "license": "original-project-art",
+      "sha256": "c8a44fd62b9f9ea0b24f685aec7a38164f1d2ca71ecf31f2644904147563e480",
+      "bytes": 2704,
+      "source": "tools/v12-art.py"
+    },
+    {
+      "id": "cards.v12.emberstrike",
+      "path": "assets/cards/v12/emberstrike.svg",
+      "purpose": "烬潮穿炉 · 潮刃",
+      "version": "12.0.0",
+      "author": "Ember Spire project",
+      "license": "original-project-art",
+      "sha256": "6af673a3ee0b96062ca86cc6c4a446b7e0f960dbd14ef400edd17b775b1dbcb5",
+      "bytes": 2539,
+      "source": "tools/v12-art.py"
+    },
+    {
+      "id": "cards.v12.cinderward",
+      "path": "assets/cards/v12/cinderward.svg",
+      "purpose": "余烬折甲 · 迸裂",
+      "version": "12.0.0",
+      "author": "Ember Spire project",
+      "license": "original-project-art",
+      "sha256": "a8d29852ca57f97b5ba5a4e714197431f6ec466c69a2c346d7f40176e6d7ae63",
+      "bytes": 2263,
+      "source": "tools/v12-art.py"
+    },
+    {
+      "id": "icons.v12.embersieve",
+      "path": "assets/icons/v12/embersieve.svg",
+      "purpose": "余烬回环",
+      "version": "12.0.0",
+      "author": "Ember Spire project",
+      "license": "original-project-art",
+      "sha256": "ccd32511aaeba7d96a2b9fcbd70327f22b4abbf9d62e480c0d1cf32b955ed587",
+      "bytes": 258,
+      "source": "tools/v12-art.py"
+    },
+    {
+      "id": "icons.v12.retortseal",
+      "path": "assets/icons/v12/retortseal.svg",
+      "purpose": "回薪扣",
+      "version": "12.0.0",
+      "author": "Ember Spire project",
+      "license": "original-project-art",
+      "sha256": "8725759307fa9f6f93fe2f207f704167d6742f644acd8fb23a827b74352da7f0",
+      "bytes": 261,
+      "source": "tools/v12-art.py"
+    },
+    {
+      "id": "icons.v12.ironloom",
+      "path": "assets/icons/v12/ironloom.svg",
+      "purpose": "铸誓机",
+      "version": "12.0.0",
+      "author": "Ember Spire project",
+      "license": "original-project-art",
+      "sha256": "7b7276dd3e7a737244b00a8c257c9993f18dc0d788aa67434f97987b7c268446",
+      "bytes": 246,
+      "source": "tools/v12-art.py"
+    },
+    {
+      "id": "icons.v12.venompress",
+      "path": "assets/icons/v12/venompress.svg",
+      "purpose": "百毒瓮",
+      "version": "12.0.0",
+      "author": "Ember Spire project",
+      "license": "original-project-art",
+      "sha256": "eedd0dce192c0909555694a93bb54f1a1b50b39ec1192b6071ac8d94f47ca3b8",
+      "bytes": 248,
+      "source": "tools/v12-art.py"
+    },
+    {
+      "id": "icons.v12.phoenixquill",
+      "path": "assets/icons/v12/phoenixquill.svg",
+      "purpose": "还魂笔",
+      "version": "12.0.0",
+      "author": "Ember Spire project",
+      "license": "original-project-art",
+      "sha256": "36f2dd717d574e142007103a4a6edbaef0511f581f8b79d975ba0bd859a0c502",
+      "bytes": 248,
+      "source": "tools/v12-art.py"
+    },
+    {
+      "id": "scenes.v12.coffer",
+      "path": "assets/scenes/v12/coffer.svg",
+      "purpose": "灯匣 · 炉心未熄",
+      "version": "12.0.0",
+      "author": "Ember Spire project",
+      "license": "original-project-art",
+      "sha256": "ca8d2bde99802616e85b9bf00473aff2679426b90fda2d01d813e395484766b8",
+      "bytes": 4699,
+      "source": "tools/v12-art.py"
+    },
+    {
+      "id": "scenes.v12.shore",
+      "path": "assets/scenes/v12/shore.svg",
+      "purpose": "渡口 · 前景芦石",
+      "version": "12.0.0",
+      "author": "Ember Spire project",
+      "license": "original-project-art",
+      "sha256": "3987696e5002179591bb10eb23827114c264e2bb3212f595b96e50083fe52717",
+      "bytes": 4259,
+      "source": "tools/v12-art.py"
+    },
+    {
+      "id": "actors.v12.cinderwinder",
+      "path": "assets/actors/v12/cinderwinder.svg",
+      "purpose": "搬灰窑卒 · 斗笠、炉绳与朱符",
+      "version": "12.0.0",
+      "author": "Ember Spire project",
+      "license": "original-project-art",
+      "sha256": "0667e6ca331267abbf7f74f4df56965959b2fe2fe0f2b28dced1904390dde925",
+      "bytes": 31629,
+      "source": "tools/v12-art.py",
+      "derivedFrom": "assets/portraits-ai/kiln.webp",
+      "sourceSHA256": "dd85fc75523ee8eefb9a62eddd966bacdd79aa50aee1f9c7e753c9e5ba95c52b",
+      "dimensions": [
+        416,
+        832
+      ],
+      "technique": "Pillow relighting, procedural straw, braided sash and talismans composited into embedded 176x352 WebP"
     }
   ],
-  "assetCount": 217,
+  "assetCount": 242,
   "generatedArt": [
     {
       "id": "portraits-ai.warden",
@@ -3285,7 +3435,7 @@
       "source": "assets/scenes/act2-art5.webp"
     }
   ],
-  "artRevision": "11.0.0-art-r3",
+  "artRevision": "12.0.0-art-r3",
   "embeddedArt": [
     {
       "id": "v10.fibre",

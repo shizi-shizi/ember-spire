@@ -1,0 +1,451 @@
+{
+  "created": "2026-12-17T07:41:22.964Z",
+  "browser": "160.0.8195.19",
+  "shots": [
+    {
+      "edition": "preview",
+      "name": "menu",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "file": "shots/v12-art/preview/menu-667.png",
+      "bytes": 376285,
+      "sha256": "e6936018aee2c48e6d66a4108fc909da8188e7974ea20c363a2a7f5a4be7ae17"
+    },
+    {
+      "edition": "preview",
+      "name": "combat",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "file": "shots/v12-art/preview/combat-667.png",
+      "bytes": 328448,
+      "sha256": "b1410640132ce5df08320398a652ad8c5990c81de28a9de5fbed13fb8fcd362c"
+    },
+    {
+      "edition": "preview",
+      "name": "hand2",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "file": "shots/v12-art/preview/hand2-667.png",
+      "bytes": 334653,
+      "sha256": "7217314376a356d34f2bdcd501da6148f934eeb8d2042c7648e6185a213e8ae4"
+    },
+    {
+      "edition": "preview",
+      "name": "reward",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "file": "shots/v12-art/preview/reward-667.png",
+      "bytes": 403153,
+      "sha256": "092134224fc52f52b8c1fbe05727899bb50630b90f2e6bed52fac81d98f2dfaa"
+    },
+    {
+      "edition": "preview",
+      "name": "chest",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "file": "shots/v12-art/preview/chest-667.png",
+      "bytes": 375505,
+      "sha256": "e4e7d5d138c714c88e800d7cac7f33603f1c7b5b41c23a3f47f98bda7ed5753f"
+    },
+    {
+      "edition": "preview",
+      "name": "shop",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "file": "shots/v12-art/preview/shop-667.png",
+      "bytes": 393695,
+      "sha256": "99b03e0cd3736bc9f74660eb70fe2710dd4ee47c020621535167091bde7196a4"
+    },
+    {
+      "edition": "preview",
+      "name": "map",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "file": "shots/v12-art/preview/map-667.png",
+      "bytes": 390806,
+      "sha256": "bf750c0d9f0515cbe79e8aa70e2de910b2ede339657c808b37ebe1814273adf7"
+    },
+    {
+      "edition": "preview",
+      "name": "map2",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "file": "shots/v12-art/preview/map2-667.png",
+      "bytes": 396066,
+      "sha256": "c5022e638edcfb46f1d128973179292ccbf461fdbdf08683c4ec648ad3f30df1"
+    },
+    {
+      "edition": "preview",
+      "name": "codex",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "file": "shots/v12-art/preview/codex-667.png",
+      "bytes": 268972,
+      "sha256": "9f3f34ec92edb889d79273ab28c54bd51e02a503d5bbab02a2774e7e3372dde8"
+    },
+    {
+      "edition": "preview",
+      "name": "relics",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "file": "shots/v12-art/preview/relics-667.png",
+      "bytes": 240312,
+      "sha256": "143d66ddcef039fe92104921f81a71426865af78c62d7bb4654d3bfa587d6eab"
+    },
+    {
+      "edition": "preview",
+      "name": "achievements",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "file": "shots/v12-art/preview/achievements-667.png",
+      "bytes": 320476,
+      "sha256": "2235ae239bafb341b89d28ccf4616822071187fbfccfbb731434468df5d8b0c8"
+    },
+    {
+      "edition": "preview",
+      "name": "victory",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "file": "shots/v12-art/preview/victory-667.png",
+      "bytes": 315243,
+      "sha256": "8a844b555140e7c1bfb64664ad8137a4b1750acc6476ddeb73380392ca0356e0"
+    },
+    {
+      "edition": "preview",
+      "name": "defeat",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "file": "shots/v12-art/preview/defeat-667.png",
+      "bytes": 306688,
+      "sha256": "f54a643e1b206b1ff198707a1a0cf335cdd2b1e23aabb83cd057954be94422c9"
+    },
+    {
+      "edition": "preview",
+      "name": "menu",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "file": "shots/v12-art/preview/menu-844.png",
+      "bytes": 480432,
+      "sha256": "985be45df3be02661393a4741cc37d902abbeba30b342510d5a843d759e8c0e2"
+    },
+    {
+      "edition": "preview",
+      "name": "combat",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "file": "shots/v12-art/preview/combat-844.png",
+      "bytes": 410284,
+      "sha256": "cd0237e528d3b5f32f7dd024bbe40e81548783e84b6af5a910131621d4de6bcc"
+    },
+    {
+      "edition": "preview",
+      "name": "hand2",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "file": "shots/v12-art/preview/hand2-844.png",
+      "bytes": 415468,
+      "sha256": "454c3f35bf203ec9c35fa6280f73e43d5d2e6f96b9f46b6cb0953f4cd2f41801"
+    },
+    {
+      "edition": "preview",
+      "name": "reward",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "file": "shots/v12-art/preview/reward-844.png",
+      "bytes": 510082,
+      "sha256": "b72833a727e8ed6febfe8b105fd0f0e79d5f644f066ef170b099701b5b569d53"
+    },
+    {
+      "edition": "preview",
+      "name": "chest",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "file": "shots/v12-art/preview/chest-844.png",
+      "bytes": 488568,
+      "sha256": "f3394733c47186342cf67607141245e82bef32d78fa649afb3f0c3d5428cc2f6"
+    },
+    {
+      "edition": "preview",
+      "name": "shop",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "file": "shots/v12-art/preview/shop-844.png",
+      "bytes": 489363,
+      "sha256": "fdd647d4c8fe4500dfc955afd66f2868ac42167e91f29d7e288441bb5d3d1a0a"
+    },
+    {
+      "edition": "preview",
+      "name": "map",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "file": "shots/v12-art/preview/map-844.png",
+      "bytes": 503931,
+      "sha256": "9a6fd79446dcfd794a60b0aad35869a0d87e497595017da65853ede223903238"
+    },
+    {
+      "edition": "preview",
+      "name": "map2",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "file": "shots/v12-art/preview/map2-844.png",
+      "bytes": 510481,
+      "sha256": "a48ea2a455d3c6f598d098d0f5cf1bfd23adfad1262a0e18cd6bf67c8c7b0b4e"
+    },
+    {
+      "edition": "preview",
+      "name": "codex",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "file": "shots/v12-art/preview/codex-844.png",
+      "bytes": 359079,
+      "sha256": "4dee14a9d2ee041ab08a81eb3d33700cc714444cb0f535c398e74aec7ffaa44e"
+    },
+    {
+      "edition": "preview",
+      "name": "relics",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "file": "shots/v12-art/preview/relics-844.png",
+      "bytes": 285890,
+      "sha256": "4afc438dc0d58673777a6326894dfae753d84dffcf3c2415b4ce9e61a20de1dd"
+    },
+    {
+      "edition": "preview",
+      "name": "achievements",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "file": "shots/v12-art/preview/achievements-844.png",
+      "bytes": 421385,
+      "sha256": "c9e80b50655df04ec9f878d37d747c637728a49e90730d1d19b65ef1a64f48f2"
+    },
+    {
+      "edition": "preview",
+      "name": "victory",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "file": "shots/v12-art/preview/victory-844.png",
+      "bytes": 410896,
+      "sha256": "7744b23cd15f102d5eb41a72caa54bafd5f86f1581cada403703399c745667ce"
+    },
+    {
+      "edition": "preview",
+      "name": "defeat",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "file": "shots/v12-art/preview/defeat-844.png",
+      "bytes": 396633,
+      "sha256": "930721b90d47ce049abc60e1aecc95b7b9b8b86d358474b2494d3124c212eee4"
+    },
+    {
+      "edition": "preview",
+      "name": "combat",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "file": "shots/v12-art/preview/combat-390.png",
+      "bytes": 387065,
+      "sha256": "4d3bae928c2bf4aaf0da175f243642643b0bd8e95fcdfb3b84da8ae72b74c36c"
+    },
+    {
+      "edition": "preview",
+      "name": "menu",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "file": "shots/v12-art/preview/menu-1440.png",
+      "bytes": 1700576,
+      "sha256": "ee6c58e28b9e437e2d281a50c0982c08b226ee78b2ef2934fc2100ad259312ac"
+    },
+    {
+      "edition": "preview",
+      "name": "combat",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "file": "shots/v12-art/preview/combat-1440.png",
+      "bytes": 1290716,
+      "sha256": "8e284a9b4e6def1dc932b4e6d6f742bc6ec139e4f2dc3b6a54304ea26aaab857"
+    },
+    {
+      "edition": "preview",
+      "name": "hand2",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "file": "shots/v12-art/preview/hand2-1440.png",
+      "bytes": 1296230,
+      "sha256": "7bb5e7022f41447f275fc7f2d0a6f56ac9f18ac933340100122c44e0138701b7"
+    },
+    {
+      "edition": "preview",
+      "name": "reward",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "file": "shots/v12-art/preview/reward-1440.png",
+      "bytes": 1738306,
+      "sha256": "e34268a6174bdbc682c224276e9d619c710e278dcadf5b999645b342984b8ac8"
+    },
+    {
+      "edition": "preview",
+      "name": "chest",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "file": "shots/v12-art/preview/chest-1440.png",
+      "bytes": 1768504,
+      "sha256": "707c366fb5c652b57968f3859fe6d6ec6bfec6edf4bd7bc9545fc1ce14631fa2"
+    },
+    {
+      "edition": "preview",
+      "name": "shop",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "file": "shots/v12-art/preview/shop-1440.png",
+      "bytes": 1732067,
+      "sha256": "543016da201035e002dbd351876bc15694b99b7d27a0d2228392b445bce9c74c"
+    },
+    {
+      "edition": "preview",
+      "name": "map",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "file": "shots/v12-art/preview/map-1440.png",
+      "bytes": 1816611,
+      "sha256": "93e50e246b47e5bd6c8f48ee1012fc3147c53c5fd0f802e99dc87c2806df8a5b"
+    },
+    {
+      "edition": "preview",
+      "name": "map2",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "file": "shots/v12-art/preview/map2-1440.png",
+      "bytes": 1831727,
+      "sha256": "5a9414f483d2ea0d7c4c2a32e5f84d33fc43275c24c9b5bba998b03022acebe0"
+    },
+    {
+      "edition": "preview",
+      "name": "codex",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "file": "shots/v12-art/preview/codex-1440.png",
+      "bytes": 1094995,
+      "sha256": "d3a9ae7c70c18dcb359cafdbfe34dfd06b448d9b38c9f89eef888ec52fcd2c45"
+    },
+    {
+      "edition": "preview",
+      "name": "relics",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "file": "shots/v12-art/preview/relics-1440.png",
+      "bytes": 600691,
+      "sha256": "e6f17d8562b19a500189a81c52519c889d6ee4f275af41f8f9e3854a037fdb20"
+    },
+    {
+      "edition": "preview",
+      "name": "achievements",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "file": "shots/v12-art/preview/achievements-1440.png",
+      "bytes": 1539216,
+      "sha256": "0061639d687151505c1f49430fe8c9f811f1ce664870d65bf8768c287e69fbf2"
+    },
+    {
+      "edition": "preview",
+      "name": "victory",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "file": "shots/v12-art/preview/victory-1440.png",
+      "bytes": 1465007,
+      "sha256": "94ecfa5d81b45c5f2388e8fdac90f0c63973c181e0822080a7619b55880fb129"
+    },
+    {
+      "edition": "preview",
+      "name": "defeat",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "file": "shots/v12-art/preview/defeat-1440.png",
+      "bytes": 1404849,
+      "sha256": "5867d68cd1858880e97cc705ec4009d5246368c74d2b33d2d89af9140334184b"
+    }
+  ],
+  "errors": [],
+  "external": [],
+  "failed": [],
+  "rotation": true,
+  "resume": true
+}

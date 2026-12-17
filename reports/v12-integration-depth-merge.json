@@ -1,0 +1,794 @@
+{
+  "version": "12.0.0",
+  "lane": "depth",
+  "baseline": "c5b0ffe",
+  "created": "2026-12-17T12:52:29.033010+00:00",
+  "files": [
+    {
+      "file": "js/ai.js",
+      "source": {
+        "bytes": 12335,
+        "sha256": "2d14536cfe531fd7bb7ad2e6cba39828444854a271b48db02ea583b2921d3a55"
+      },
+      "current": {
+        "bytes": 12335,
+        "sha256": "2d14536cfe531fd7bb7ad2e6cba39828444854a271b48db02ea583b2921d3a55"
+      },
+      "baseline": {
+        "bytes": 11174,
+        "sha256": "0902cfe043836d4f2cbb0c400239721d6478c9a1d8bb412f22d75bf15ebcce81"
+      },
+      "sameAsBaseline": false
+    },
+    {
+      "file": "js/cards.js",
+      "source": {
+        "bytes": 31399,
+        "sha256": "d87e0cf17701240b74d2576a331daa0dfc8d1725e66965e8269a90c665a87dbd"
+      },
+      "current": {
+        "bytes": 31399,
+        "sha256": "d87e0cf17701240b74d2576a331daa0dfc8d1725e66965e8269a90c665a87dbd"
+      },
+      "baseline": {
+        "bytes": 25358,
+        "sha256": "04e9e466cde884135fe18061b59ddf0dddac58dc083e3eed172d29c7a1b6e954"
+      },
+      "sameAsBaseline": false
+    },
+    {
+      "file": "js/combat.js",
+      "source": {
+        "bytes": 15305,
+        "sha256": "ed23f47291aa795fc8b2c8244991d12865bdea91432559d832e5ea4c074a0507"
+      },
+      "current": {
+        "bytes": 15305,
+        "sha256": "ed23f47291aa795fc8b2c8244991d12865bdea91432559d832e5ea4c074a0507"
+      },
+      "baseline": {
+        "bytes": 14936,
+        "sha256": "78282a71fa83faf6a886720ff29545c3e9f6bd9aacefbcc9537093b42c0f7488"
+      },
+      "sameAsBaseline": false
+    },
+    {
+      "file": "js/core.js",
+      "source": {
+        "bytes": 3105,
+        "sha256": "8fd666a8742a3d204acf15120a5d6f1fc9a8bb4b43e470c978902910cba4e97b"
+      },
+      "current": {
+        "bytes": 3105,
+        "sha256": "8fd666a8742a3d204acf15120a5d6f1fc9a8bb4b43e470c978902910cba4e97b"
+      },
+      "baseline": {
+        "bytes": 3105,
+        "sha256": "06e607f5d5e571812ff09bfa0ebf94d6e8128cbd180f33ba5308d06bb7a606b5"
+      },
+      "sameAsBaseline": false
+    },
+    {
+      "file": "js/data/cards.js",
+      "source": {
+        "bytes": 23458,
+        "sha256": "e065659f853d85711f9b4a2937707e485d016f544b6414b7ce345eb7be2c8941"
+      },
+      "current": {
+        "bytes": 23458,
+        "sha256": "e065659f853d85711f9b4a2937707e485d016f544b6414b7ce345eb7be2c8941"
+      },
+      "baseline": {
+        "bytes": 21142,
+        "sha256": "76974f2bd34e75eb38cfdfaeee12ab595709950fed5b30914684951f0e7e2a48"
+      },
+      "sameAsBaseline": false
+    },
+    {
+      "file": "js/data/characters.js",
+      "source": {
+        "bytes": 2040,
+        "sha256": "a971b507e1fa76aac9ced22f4f75cb85adb2d589b36bf4815921ab3d2168f5b5"
+      },
+      "current": {
+        "bytes": 2040,
+        "sha256": "a971b507e1fa76aac9ced22f4f75cb85adb2d589b36bf4815921ab3d2168f5b5"
+      },
+      "baseline": {
+        "bytes": 2040,
+        "sha256": "71481cc644aab3ebf75f0f46acea93f8f4136e0aedf61625b5a1d69a6e062dc3"
+      },
+      "sameAsBaseline": false
+    },
+    {
+      "file": "js/data/enemies.js",
+      "source": {
+        "bytes": 10501,
+        "sha256": "b1f4d8aab52070bb2e3a569a61f8fd4749f4365488ab629a59f052aeeadd0d18"
+      },
+      "current": {
+        "bytes": 10501,
+        "sha256": "b1f4d8aab52070bb2e3a569a61f8fd4749f4365488ab629a59f052aeeadd0d18"
+      },
+      "baseline": {
+        "bytes": 9250,
+        "sha256": "a5a3e5d95129ef9e30aae29b73023a1d6b01498f06d2e51edefd12b11b121155"
+      },
+      "sameAsBaseline": false
+    },
+    {
+      "file": "js/data/events.js",
+      "source": {
+        "bytes": 17532,
+        "sha256": "373c6628daf3d395b05c7fb4f7dfba56a5187fa0f8c090df1d1c3f0544f2b650"
+      },
+      "current": {
+        "bytes": 17532,
+        "sha256": "373c6628daf3d395b05c7fb4f7dfba56a5187fa0f8c090df1d1c3f0544f2b650"
+      },
+      "baseline": {
+        "bytes": 16222,
+        "sha256": "422d443ceef99b9cc0b15d2bb1998d205421d0095071394d65d8a7d9751967d5"
+      },
+      "sameAsBaseline": false
+    },
+    {
+      "file": "js/data/relics.js",
+      "source": {
+        "bytes": 12059,
+        "sha256": "9ca26424f2843e2d4e063200f67ce7f2eeada295fde65841e279106e8cdd8414"
+      },
+      "current": {
+        "bytes": 12059,
+        "sha256": "9ca26424f2843e2d4e063200f67ce7f2eeada295fde65841e279106e8cdd8414"
+      },
+      "baseline": {
+        "bytes": 11412,
+        "sha256": "d0595cb83538fafdb1cf0f67c10657c88bbc25e1e06f9be0ac26bd9e411892c0"
+      },
+      "sameAsBaseline": false
+    },
+    {
+      "file": "js/enemies.js",
+      "source": {
+        "bytes": 5293,
+        "sha256": "8a81dcb25f9e53b7b9dae15226b1846716040112ad5066ed6f503797ba379f6c"
+      },
+      "current": {
+        "bytes": 5293,
+        "sha256": "8a81dcb25f9e53b7b9dae15226b1846716040112ad5066ed6f503797ba379f6c"
+      },
+      "baseline": {
+        "bytes": 4565,
+        "sha256": "d1056594bbf79d170d9debe749859e4428214ed8d644cfb906594360ee716914"
+      },
+      "sameAsBaseline": false
+    },
+    {
+      "file": "js/relics.js",
+      "source": {
+        "bytes": 8750,
+        "sha256": "72fda8c3441c908cd606d60dc8fb444f6eb088b0b56a9eb7f27a8ff24619eaa0"
+      },
+      "current": {
+        "bytes": 8750,
+        "sha256": "72fda8c3441c908cd606d60dc8fb444f6eb088b0b56a9eb7f27a8ff24619eaa0"
+      },
+      "baseline": {
+        "bytes": 8278,
+        "sha256": "802e294d2ce1953485a2f793c19480f4747c76cddec19d841dfd64f7520e186a"
+      },
+      "sameAsBaseline": false
+    },
+    {
+      "file": "js/storage.js",
+      "source": {
+        "bytes": 18086,
+        "sha256": "b096fa534c5810cf63259364bae9a4b1565b90a4b5fc4c7f8d292499abf22b51"
+      },
+      "current": {
+        "bytes": 18086,
+        "sha256": "b096fa534c5810cf63259364bae9a4b1565b90a4b5fc4c7f8d292499abf22b51"
+      },
+      "baseline": {
+        "bytes": 16119,
+        "sha256": "74fe5b26075aca4c42670cd1aed219f5b39c0156bd3176cd4a13d3addd058be3"
+      },
+      "sameAsBaseline": false
+    }
+  ],
+  "copiedEvidence": {
+    "tools": [
+      {
+        "file": "tools/v12-depth-engine.cjs",
+        "source": {
+          "bytes": 5623,
+          "sha256": "b1ce313c14c10ce092dcf41c3163d3e80d3a508d86565d4a035fc5ead792136d"
+        },
+        "current": {
+          "bytes": 5623,
+          "sha256": "b1ce313c14c10ce092dcf41c3163d3e80d3a508d86565d4a035fc5ead792136d"
+        },
+        "matches": true
+      },
+      {
+        "file": "tools/v12-depth-offline.cjs",
+        "source": {
+          "bytes": 15554,
+          "sha256": "5c53564998e1bc5298f51d92c2e10916a7102b83c71407aff4d2d448f41e7252"
+        },
+        "current": {
+          "bytes": 15554,
+          "sha256": "5c53564998e1bc5298f51d92c2e10916a7102b83c71407aff4d2d448f41e7252"
+        },
+        "matches": true
+      },
+      {
+        "file": "tools/v12-depth-simulate.cjs",
+        "source": {
+          "bytes": 10827,
+          "sha256": "fb23ce0e1f54def6997751bc5bbce05a7814be74e2846ad1e2a322f7b1912042"
+        },
+        "current": {
+          "bytes": 10827,
+          "sha256": "fb23ce0e1f54def6997751bc5bbce05a7814be74e2846ad1e2a322f7b1912042"
+        },
+        "matches": true
+      }
+    ],
+    "reports": [
+      {
+        "file": "reports/v12-depth-balance.json",
+        "source": {
+          "bytes": 2269048,
+          "sha256": "800bde37ce8b4e209aa0b6d41afd3d52d3e3279169cc216a5b8dcb82df5b6e04"
+        },
+        "current": {
+          "bytes": 2269048,
+          "sha256": "800bde37ce8b4e209aa0b6d41afd3d52d3e3279169cc216a5b8dcb82df5b6e04"
+        },
+        "matches": true
+      },
+      {
+        "file": "reports/v12-depth-build.json",
+        "source": {
+          "bytes": 539,
+          "sha256": "d22c6a8a29a67634aa76be952894e94bf24da3799f48b83279bd3dfc4bfd4f9f"
+        },
+        "current": {
+          "bytes": 539,
+          "sha256": "d22c6a8a29a67634aa76be952894e94bf24da3799f48b83279bd3dfc4bfd4f9f"
+        },
+        "matches": true
+      },
+      {
+        "file": "reports/v12-depth-engine.json",
+        "source": {
+          "bytes": 4488,
+          "sha256": "a67a34880e7029fe368e6efb28ba4d6cfde24fbff35b78a0d4c797f3e01ed478"
+        },
+        "current": {
+          "bytes": 4488,
+          "sha256": "a67a34880e7029fe368e6efb28ba4d6cfde24fbff35b78a0d4c797f3e01ed478"
+        },
+        "matches": true
+      },
+      {
+        "file": "reports/v12-depth-offline.json",
+        "source": {
+          "bytes": 45095,
+          "sha256": "32d0f2b2b4a244a92a3c415ac2c4f43a3170ff891a9a56ba421c9edc5a819ef7"
+        },
+        "current": {
+          "bytes": 45095,
+          "sha256": "32d0f2b2b4a244a92a3c415ac2c4f43a3170ff891a9a56ba421c9edc5a819ef7"
+        },
+        "matches": true
+      },
+      {
+        "file": "reports/v12-depth-ownership.json",
+        "source": {
+          "bytes": 42485,
+          "sha256": "fe93d4b18a7aaced10fe44792004c8e47433022f2ba315b0deb4a48226e93f12"
+        },
+        "current": {
+          "bytes": 42485,
+          "sha256": "fe93d4b18a7aaced10fe44792004c8e47433022f2ba315b0deb4a48226e93f12"
+        },
+        "matches": true
+      }
+    ],
+    "shots": [
+      {
+        "file": "shots/v12-depth/ember-spire-single.html",
+        "source": {
+          "bytes": 4718973,
+          "sha256": "f1f3ef8790efbbdafe4b8e788d864a8a100545e2352dfe62097eee8edde2eea2"
+        },
+        "current": {
+          "bytes": 4718973,
+          "sha256": "f1f3ef8790efbbdafe4b8e788d864a8a100545e2352dfe62097eee8edde2eea2"
+        },
+        "matches": true
+      },
+      {
+        "file": "shots/v12-depth/folder-boss.png",
+        "source": {
+          "bytes": 422758,
+          "sha256": "6070bd2ec81def7a1afb7c53ece72019c2043e0a6910707e0a5508c15de8b2ae"
+        },
+        "current": {
+          "bytes": 422758,
+          "sha256": "6070bd2ec81def7a1afb7c53ece72019c2043e0a6910707e0a5508c15de8b2ae"
+        },
+        "matches": true
+      },
+      {
+        "file": "shots/v12-depth/folder-card-ashweave.png",
+        "source": {
+          "bytes": 281734,
+          "sha256": "3c1397e4594b1bfa83bea9b5b0418c4f2b4afd902b9e8590afcce4d12c177512"
+        },
+        "current": {
+          "bytes": 281734,
+          "sha256": "3c1397e4594b1bfa83bea9b5b0418c4f2b4afd902b9e8590afcce4d12c177512"
+        },
+        "matches": true
+      },
+      {
+        "file": "shots/v12-depth/folder-card-cinderkey.png",
+        "source": {
+          "bytes": 281706,
+          "sha256": "4bcfb6026e04bfdede9fb8f9a1b8b02d320da78382c69f9872bda00f671ffac6"
+        },
+        "current": {
+          "bytes": 281706,
+          "sha256": "4bcfb6026e04bfdede9fb8f9a1b8b02d320da78382c69f9872bda00f671ffac6"
+        },
+        "matches": true
+      },
+      {
+        "file": "shots/v12-depth/folder-card-cinderloom.png",
+        "source": {
+          "bytes": 310868,
+          "sha256": "87869d5a623fa6b16c612f6018b7a0699da3280a83bc79981bd403af02a4543a"
+        },
+        "current": {
+          "bytes": 310868,
+          "sha256": "87869d5a623fa6b16c612f6018b7a0699da3280a83bc79981bd403af02a4543a"
+        },
+        "matches": true
+      },
+      {
+        "file": "shots/v12-depth/folder-card-emberpulse.png",
+        "source": {
+          "bytes": 310673,
+          "sha256": "915b5e9ba7271f4ba3e5357b1751697b6c9f02b57799bd8b611cd957d8c7437d"
+        },
+        "current": {
+          "bytes": 310673,
+          "sha256": "915b5e9ba7271f4ba3e5357b1751697b6c9f02b57799bd8b611cd957d8c7437d"
+        },
+        "matches": true
+      },
+      {
+        "file": "shots/v12-depth/folder-card-emberrake.png",
+        "source": {
+          "bytes": 305659,
+          "sha256": "d645ea6ca13ffa5f272f6267f047e68628ffa91a2432a1e09689e98e2b82e916"
+        },
+        "current": {
+          "bytes": 305659,
+          "sha256": "d645ea6ca13ffa5f272f6267f047e68628ffa91a2432a1e09689e98e2b82e916"
+        },
+        "matches": true
+      },
+      {
+        "file": "shots/v12-depth/folder-card-returnflame.png",
+        "source": {
+          "bytes": 299823,
+          "sha256": "494a7f40f0faf861d872970826717a75ab1fafe9b81568afccca92716e74d74a"
+        },
+        "current": {
+          "bytes": 299823,
+          "sha256": "494a7f40f0faf861d872970826717a75ab1fafe9b81568afccca92716e74d74a"
+        },
+        "matches": true
+      },
+      {
+        "file": "shots/v12-depth/folder-choice1.png",
+        "source": {
+          "bytes": 487792,
+          "sha256": "78cc62b301ab7d297868fdb981428af902b1aa7f56faf544fb9d18cf130d2707"
+        },
+        "current": {
+          "bytes": 487792,
+          "sha256": "78cc62b301ab7d297868fdb981428af902b1aa7f56faf544fb9d18cf130d2707"
+        },
+        "matches": true
+      },
+      {
+        "file": "shots/v12-depth/folder-choice2.png",
+        "source": {
+          "bytes": 391195,
+          "sha256": "3310b6013f64dd0edc9c6dee59943da164a36e4c42af3b0583f007af4cece37a"
+        },
+        "current": {
+          "bytes": 391195,
+          "sha256": "3310b6013f64dd0edc9c6dee59943da164a36e4c42af3b0583f007af4cece37a"
+        },
+        "matches": true
+      },
+      {
+        "file": "shots/v12-depth/folder-codex-progress.png",
+        "source": {
+          "bytes": 229776,
+          "sha256": "5e3bc9ce4de2140ffd1a5e7197c27a53526e90cbfbf0f519d833b3e17c05eeb6"
+        },
+        "current": {
+          "bytes": 229776,
+          "sha256": "5e3bc9ce4de2140ffd1a5e7197c27a53526e90cbfbf0f519d833b3e17c05eeb6"
+        },
+        "matches": true
+      },
+      {
+        "file": "shots/v12-depth/folder-enemy-ashlock.png",
+        "source": {
+          "bytes": 251560,
+          "sha256": "deda35ecd764fe5c2f7d5600afd6191bcb14b7908133a6ad05771d9933dfd286"
+        },
+        "current": {
+          "bytes": 251560,
+          "sha256": "deda35ecd764fe5c2f7d5600afd6191bcb14b7908133a6ad05771d9933dfd286"
+        },
+        "matches": true
+      },
+      {
+        "file": "shots/v12-depth/folder-enemy-kilnlistener.png",
+        "source": {
+          "bytes": 258092,
+          "sha256": "c39c436ccbe304df7df3bf658e5fe9c601b205822ec1545a3cf5128338af2ae1"
+        },
+        "current": {
+          "bytes": 258092,
+          "sha256": "c39c436ccbe304df7df3bf658e5fe9c601b205822ec1545a3cf5128338af2ae1"
+        },
+        "matches": true
+      },
+      {
+        "file": "shots/v12-depth/folder-event-pulseforge.png",
+        "source": {
+          "bytes": 489988,
+          "sha256": "e77e96a4e8f264c8b70f0c4dc49f65528b87cc1de457cb542da9e3723d189d69"
+        },
+        "current": {
+          "bytes": 489988,
+          "sha256": "e77e96a4e8f264c8b70f0c4dc49f65528b87cc1de457cb542da9e3723d189d69"
+        },
+        "matches": true
+      },
+      {
+        "file": "shots/v12-depth/folder-event-sealedember.png",
+        "source": {
+          "bytes": 489288,
+          "sha256": "8333076fa32dd574fb45a02a7f2e8a75291817ef0f8f2da638254d9570f8b71f"
+        },
+        "current": {
+          "bytes": 489288,
+          "sha256": "8333076fa32dd574fb45a02a7f2e8a75291817ef0f8f2da638254d9570f8b71f"
+        },
+        "matches": true
+      },
+      {
+        "file": "shots/v12-depth/folder-finale.png",
+        "source": {
+          "bytes": 333983,
+          "sha256": "ca0b06b7f74a0e2db3ac6fd5acebb6a4d169e72b46cc3ba7c339b0b993a2723c"
+        },
+        "current": {
+          "bytes": 333983,
+          "sha256": "ca0b06b7f74a0e2db3ac6fd5acebb6a4d169e72b46cc3ba7c339b0b993a2723c"
+        },
+        "matches": true
+      },
+      {
+        "file": "shots/v12-depth/folder-milestone-toast.png",
+        "source": {
+          "bytes": 479854,
+          "sha256": "2612de77cc21c54f710efbd2c2022aa2465296561eeaa743837c994578322d70"
+        },
+        "current": {
+          "bytes": 479854,
+          "sha256": "2612de77cc21c54f710efbd2c2022aa2465296561eeaa743837c994578322d70"
+        },
+        "matches": true
+      },
+      {
+        "file": "shots/v12-depth/folder-relic-embercasket.png",
+        "source": {
+          "bytes": 249944,
+          "sha256": "2c9f9163c54b6b059c9c4f7a73a2e60d6da98a4b0e637d1444299b78c3c59012"
+        },
+        "current": {
+          "bytes": 249944,
+          "sha256": "2c9f9163c54b6b059c9c4f7a73a2e60d6da98a4b0e637d1444299b78c3c59012"
+        },
+        "matches": true
+      },
+      {
+        "file": "shots/v12-depth/folder-relic-salvagescale.png",
+        "source": {
+          "bytes": 237065,
+          "sha256": "da05e574ce5a7f7c5c039a8f2ef0fa925e3e376ebf58228db3876bb890827f74"
+        },
+        "current": {
+          "bytes": 237065,
+          "sha256": "da05e574ce5a7f7c5c039a8f2ef0fa925e3e376ebf58228db3876bb890827f74"
+        },
+        "matches": true
+      },
+      {
+        "file": "shots/v12-depth/folder-weekly-progress.png",
+        "source": {
+          "bytes": 418888,
+          "sha256": "03c9fd3b91af4b67e76fdd0a0acd1f374445f68fbd38658ef70bfe2690703a1d"
+        },
+        "current": {
+          "bytes": 418888,
+          "sha256": "03c9fd3b91af4b67e76fdd0a0acd1f374445f68fbd38658ef70bfe2690703a1d"
+        },
+        "matches": true
+      },
+      {
+        "file": "shots/v12-depth/single-boss.png",
+        "source": {
+          "bytes": 422758,
+          "sha256": "6070bd2ec81def7a1afb7c53ece72019c2043e0a6910707e0a5508c15de8b2ae"
+        },
+        "current": {
+          "bytes": 422758,
+          "sha256": "6070bd2ec81def7a1afb7c53ece72019c2043e0a6910707e0a5508c15de8b2ae"
+        },
+        "matches": true
+      },
+      {
+        "file": "shots/v12-depth/single-card-ashweave.png",
+        "source": {
+          "bytes": 281734,
+          "sha256": "3c1397e4594b1bfa83bea9b5b0418c4f2b4afd902b9e8590afcce4d12c177512"
+        },
+        "current": {
+          "bytes": 281734,
+          "sha256": "3c1397e4594b1bfa83bea9b5b0418c4f2b4afd902b9e8590afcce4d12c177512"
+        },
+        "matches": true
+      },
+      {
+        "file": "shots/v12-depth/single-card-cinderkey.png",
+        "source": {
+          "bytes": 281706,
+          "sha256": "4bcfb6026e04bfdede9fb8f9a1b8b02d320da78382c69f9872bda00f671ffac6"
+        },
+        "current": {
+          "bytes": 281706,
+          "sha256": "4bcfb6026e04bfdede9fb8f9a1b8b02d320da78382c69f9872bda00f671ffac6"
+        },
+        "matches": true
+      },
+      {
+        "file": "shots/v12-depth/single-card-cinderloom.png",
+        "source": {
+          "bytes": 310868,
+          "sha256": "87869d5a623fa6b16c612f6018b7a0699da3280a83bc79981bd403af02a4543a"
+        },
+        "current": {
+          "bytes": 310868,
+          "sha256": "87869d5a623fa6b16c612f6018b7a0699da3280a83bc79981bd403af02a4543a"
+        },
+        "matches": true
+      },
+      {
+        "file": "shots/v12-depth/single-card-emberpulse.png",
+        "source": {
+          "bytes": 310673,
+          "sha256": "915b5e9ba7271f4ba3e5357b1751697b6c9f02b57799bd8b611cd957d8c7437d"
+        },
+        "current": {
+          "bytes": 310673,
+          "sha256": "915b5e9ba7271f4ba3e5357b1751697b6c9f02b57799bd8b611cd957d8c7437d"
+        },
+        "matches": true
+      },
+      {
+        "file": "shots/v12-depth/single-card-emberrake.png",
+        "source": {
+          "bytes": 305659,
+          "sha256": "d645ea6ca13ffa5f272f6267f047e68628ffa91a2432a1e09689e98e2b82e916"
+        },
+        "current": {
+          "bytes": 305659,
+          "sha256": "d645ea6ca13ffa5f272f6267f047e68628ffa91a2432a1e09689e98e2b82e916"
+        },
+        "matches": true
+      },
+      {
+        "file": "shots/v12-depth/single-card-returnflame.png",
+        "source": {
+          "bytes": 299823,
+          "sha256": "494a7f40f0faf861d872970826717a75ab1fafe9b81568afccca92716e74d74a"
+        },
+        "current": {
+          "bytes": 299823,
+          "sha256": "494a7f40f0faf861d872970826717a75ab1fafe9b81568afccca92716e74d74a"
+        },
+        "matches": true
+      },
+      {
+        "file": "shots/v12-depth/single-choice1.png",
+        "source": {
+          "bytes": 487792,
+          "sha256": "78cc62b301ab7d297868fdb981428af902b1aa7f56faf544fb9d18cf130d2707"
+        },
+        "current": {
+          "bytes": 487792,
+          "sha256": "78cc62b301ab7d297868fdb981428af902b1aa7f56faf544fb9d18cf130d2707"
+        },
+        "matches": true
+      },
+      {
+        "file": "shots/v12-depth/single-choice2.png",
+        "source": {
+          "bytes": 395674,
+          "sha256": "8ef46d66e2072a5d938a5f15ff8aa3b97afd6c7ff085344904a69a679ff9c428"
+        },
+        "current": {
+          "bytes": 395674,
+          "sha256": "8ef46d66e2072a5d938a5f15ff8aa3b97afd6c7ff085344904a69a679ff9c428"
+        },
+        "matches": true
+      },
+      {
+        "file": "shots/v12-depth/single-codex-progress.png",
+        "source": {
+          "bytes": 229776,
+          "sha256": "5e3bc9ce4de2140ffd1a5e7197c27a53526e90cbfbf0f519d833b3e17c05eeb6"
+        },
+        "current": {
+          "bytes": 229776,
+          "sha256": "5e3bc9ce4de2140ffd1a5e7197c27a53526e90cbfbf0f519d833b3e17c05eeb6"
+        },
+        "matches": true
+      },
+      {
+        "file": "shots/v12-depth/single-enemy-ashlock.png",
+        "source": {
+          "bytes": 251560,
+          "sha256": "deda35ecd764fe5c2f7d5600afd6191bcb14b7908133a6ad05771d9933dfd286"
+        },
+        "current": {
+          "bytes": 251560,
+          "sha256": "deda35ecd764fe5c2f7d5600afd6191bcb14b7908133a6ad05771d9933dfd286"
+        },
+        "matches": true
+      },
+      {
+        "file": "shots/v12-depth/single-enemy-kilnlistener.png",
+        "source": {
+          "bytes": 258093,
+          "sha256": "a5bf5b6d040dd5ed1444981a72b54ef3f097e33cc8f53810d6fb318ff404b81d"
+        },
+        "current": {
+          "bytes": 258093,
+          "sha256": "a5bf5b6d040dd5ed1444981a72b54ef3f097e33cc8f53810d6fb318ff404b81d"
+        },
+        "matches": true
+      },
+      {
+        "file": "shots/v12-depth/single-event-pulseforge.png",
+        "source": {
+          "bytes": 489988,
+          "sha256": "e77e96a4e8f264c8b70f0c4dc49f65528b87cc1de457cb542da9e3723d189d69"
+        },
+        "current": {
+          "bytes": 489988,
+          "sha256": "e77e96a4e8f264c8b70f0c4dc49f65528b87cc1de457cb542da9e3723d189d69"
+        },
+        "matches": true
+      },
+      {
+        "file": "shots/v12-depth/single-event-sealedember.png",
+        "source": {
+          "bytes": 489288,
+          "sha256": "8333076fa32dd574fb45a02a7f2e8a75291817ef0f8f2da638254d9570f8b71f"
+        },
+        "current": {
+          "bytes": 489288,
+          "sha256": "8333076fa32dd574fb45a02a7f2e8a75291817ef0f8f2da638254d9570f8b71f"
+        },
+        "matches": true
+      },
+      {
+        "file": "shots/v12-depth/single-finale.png",
+        "source": {
+          "bytes": 333983,
+          "sha256": "ca0b06b7f74a0e2db3ac6fd5acebb6a4d169e72b46cc3ba7c339b0b993a2723c"
+        },
+        "current": {
+          "bytes": 333983,
+          "sha256": "ca0b06b7f74a0e2db3ac6fd5acebb6a4d169e72b46cc3ba7c339b0b993a2723c"
+        },
+        "matches": true
+      },
+      {
+        "file": "shots/v12-depth/single-milestone-toast.png",
+        "source": {
+          "bytes": 479854,
+          "sha256": "2612de77cc21c54f710efbd2c2022aa2465296561eeaa743837c994578322d70"
+        },
+        "current": {
+          "bytes": 479854,
+          "sha256": "2612de77cc21c54f710efbd2c2022aa2465296561eeaa743837c994578322d70"
+        },
+        "matches": true
+      },
+      {
+        "file": "shots/v12-depth/single-relic-embercasket.png",
+        "source": {
+          "bytes": 249905,
+          "sha256": "9bfdcd76e6af78663fb6aec8f664791d7ce703a127963d73fb7c3092891e3bee"
+        },
+        "current": {
+          "bytes": 249905,
+          "sha256": "9bfdcd76e6af78663fb6aec8f664791d7ce703a127963d73fb7c3092891e3bee"
+        },
+        "matches": true
+      },
+      {
+        "file": "shots/v12-depth/single-relic-salvagescale.png",
+        "source": {
+          "bytes": 237065,
+          "sha256": "da05e574ce5a7f7c5c039a8f2ef0fa925e3e376ebf58228db3876bb890827f74"
+        },
+        "current": {
+          "bytes": 237065,
+          "sha256": "da05e574ce5a7f7c5c039a8f2ef0fa925e3e376ebf58228db3876bb890827f74"
+        },
+        "matches": true
+      },
+      {
+        "file": "shots/v12-depth/single-weekly-progress.png",
+        "source": {
+          "bytes": 418888,
+          "sha256": "03c9fd3b91af4b67e76fdd0a0acd1f374445f68fbd38658ef70bfe2690703a1d"
+        },
+        "current": {
+          "bytes": 418888,
+          "sha256": "03c9fd3b91af4b67e76fdd0a0acd1f374445f68fbd38658ef70bfe2690703a1d"
+        },
+        "matches": true
+      }
+    ]
+  },
+  "hooksApplied": [
+    "schema remains 3; optional fields get defaults through migration",
+    "glossary follows .glossary-body/.glossary-entry and data-glossary keys",
+    "weekly challenge follows data-action=weekly and weeklyStart:<character>",
+    "milestone messages use existing E.UI.toast only",
+    "retained existing burn/ember/transmute/recovery event signals",
+    "no changes to UI, FX, audio, CSS, assets, build.py, or historical versions"
+  ],
+  "conflicts": [],
+  "verification": {
+    "engineSelftest": "pass, engine 78/78, cards 15/15, depth 32/32",
+    "contentCounts": {
+      "cards": 137,
+      "relics": 56,
+      "events": 35,
+      "enemies": 33,
+      "characters": 3,
+      "saveSchema": 3
+    },
+    "syntax": "12/12 depth-owned runtime JS files passed node --check",
+    "balance": "1200 runs, 409 wins, 34.08%, timeouts 0; every simulator check true"
+  }
+}

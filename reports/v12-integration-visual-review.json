@@ -1,0 +1,154 @@
+{
+  "created": "2026-12-17T14:14:17.440550+00:00",
+  "status": "pass",
+  "browser": "160.0.8195.19",
+  "method": "Direct visual review of each v11/v12 comparison at 667x375, 844x390 and 1440x900, plus v11/v12 390x844 portrait guidance and restored 844x390 combat screenshots; dimensions, SHA-256, layout extents and pause/recovery assertions were checked against capture evidence.",
+  "reviewerFindings": [
+    "No card, enemy, controls, status labels, toast, or HUD collisions were visible at any reviewed viewport.",
+    "At 667x375, all five cards and the end-turn control remain visible.",
+    "At 844x390 and 1440x900, combat scene, enemy intent/health, and card controls fit within the viewport.",
+    "Portrait orientation displays the rotation prompt over an inert app; Space leaves the turn unchanged. Returning to 844x390 hides the prompt and restores the same combat turn."
+  ],
+  "captures": [
+    {
+      "edition": "before",
+      "viewport": [
+        667,
+        375
+      ],
+      "screenshot": "shots/v12-integrate/before-667x375-combat.png",
+      "sha256": "6ad3c6c3837313c4c6f764da16008ed2299688933db295d00846c2234b7577ec",
+      "bodyAndAppMatchViewport": true,
+      "screenBottom": 375,
+      "rotationOverlayHiddenInLandscape": true
+    },
+    {
+      "edition": "before",
+      "viewport": [
+        844,
+        390
+      ],
+      "screenshot": "shots/v12-integrate/before-844x390-combat.png",
+      "sha256": "3d815f4de28842b1b5127262dc03ff49ed9774f7e5f380461d45c0ce3614bffd",
+      "bodyAndAppMatchViewport": true,
+      "screenBottom": 390,
+      "rotationOverlayHiddenInLandscape": true
+    },
+    {
+      "edition": "before",
+      "viewport": [
+        1440,
+        900
+      ],
+      "screenshot": "shots/v12-integrate/before-1440x900-combat.png",
+      "sha256": "b05102bbd10c91d0ef6fe843333242da8c482f04619748571e626ebc3b943b6c",
+      "bodyAndAppMatchViewport": true,
+      "screenBottom": 900,
+      "rotationOverlayHiddenInLandscape": true
+    },
+    {
+      "edition": "after",
+      "viewport": [
+        667,
+        375
+      ],
+      "screenshot": "shots/v12-integrate/after-667x375-combat.png",
+      "sha256": "66e1dc267f779a9bf5006ae7891ba0d0e61000d1ea904317cdcd2b19fd311d08",
+      "bodyAndAppMatchViewport": true,
+      "screenBottom": 375,
+      "rotationOverlayHiddenInLandscape": true
+    },
+    {
+      "edition": "after",
+      "viewport": [
+        844,
+        390
+      ],
+      "screenshot": "shots/v12-integrate/after-844x390-combat.png",
+      "sha256": "423b5bb851ac86a7f29db316fe52b664c141c495bae42650bbc94b2452b157e1",
+      "bodyAndAppMatchViewport": true,
+      "screenBottom": 390,
+      "rotationOverlayHiddenInLandscape": true
+    },
+    {
+      "edition": "after",
+      "viewport": [
+        1440,
+        900
+      ],
+      "screenshot": "shots/v12-integrate/after-1440x900-combat.png",
+      "sha256": "51b60bcb506dfb847782e195c87a6f9f0942098d6bc5fc4e62172c61fe2db2ab",
+      "bodyAndAppMatchViewport": true,
+      "screenBottom": 900,
+      "rotationOverlayHiddenInLandscape": true
+    }
+  ],
+  "portraitRecovery": [
+    {
+      "edition": "before",
+      "portraitScreenshot": "shots/v12-integrate/before-390x844-portrait.png",
+      "sha256": "4d3bae928c2bf4aaf0da175f243642643b0bd8e95fcdfb3b84da8ae72b74c36c",
+      "viewport": [
+        390,
+        844
+      ],
+      "guideVisible": true,
+      "appInert": true,
+      "SpaceDoesNotAdvanceTurn": true,
+      "landscapeRestored": "shots/v12-integrate/before-844x390-restored.png",
+      "landscapeSha256": "4f4bf96b4f7c1acd0b72e83fef5bb40e97c3f25c219fa34b2aac78cc8aaf33a6",
+      "restoredCombatInteractive": true
+    },
+    {
+      "edition": "after",
+      "portraitScreenshot": "shots/v12-integrate/after-390x844-portrait.png",
+      "sha256": "4d3bae928c2bf4aaf0da175f243642643b0bd8e95fcdfb3b84da8ae72b74c36c",
+      "viewport": [
+        390,
+        844
+      ],
+      "guideVisible": true,
+      "appInert": true,
+      "SpaceDoesNotAdvanceTurn": true,
+      "landscapeRestored": "shots/v12-integrate/after-844x390-restored.png",
+      "landscapeSha256": "df58bd2e63cb8658c02789213e99f47bf173d77544bd8ed7145c18064edd408d",
+      "restoredCombatInteractive": true
+    }
+  ],
+  "comparisons": [
+    {
+      "file": "shots/v12-integrate/compare-667x375.png",
+      "pixelSize": [
+        1358,
+        423
+      ],
+      "sha256": "59cc65762c67bc9f967d50728a72a7222487977ea12e32fa1a7b3e46769dee92",
+      "left": "v11",
+      "right": "v12"
+    },
+    {
+      "file": "shots/v12-integrate/compare-844x390.png",
+      "pixelSize": [
+        1712,
+        438
+      ],
+      "sha256": "ade093082b82e872396845d0bd4bf6afca8d90f059497ecc1c559a8b7b1f71f4",
+      "left": "v11",
+      "right": "v12"
+    },
+    {
+      "file": "shots/v12-integrate/compare-1440x900.png",
+      "pixelSize": [
+        2904,
+        948
+      ],
+      "sha256": "1ce312890f2a8b0fbbc40078785ba8fb4280cc755e2726d969a139c0adc67513",
+      "left": "v11",
+      "right": "v12"
+    }
+  ],
+  "errors": [],
+  "external": [],
+  "failed": [],
+  "pass": true
+}
