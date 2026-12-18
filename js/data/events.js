@@ -53,6 +53,11 @@
    {name:'沿账页刻一记回声',desc:'失去5生命，获得「环焰回声」',effects:[{kind:'loseHp',n:5},{kind:'addCard',id:'loopflare'}]},
    {name:'把炭芯嵌进刻盘',desc:'支付32金铢，获得遗物「回环炭芯」',cost:32,effects:[{kind:'relic',id:'loopcinder'}]},
    {name:'合上账页养火',desc:'回复10生命，升级1张牌',effects:[{kind:'heal',n:10},{kind:'upgrade',n:1}]}
+  ]},
+  {id:'turningstitch',v14Event:true,name:'回声缝页',text:'一张灰页被缝回账簿，针脚绕过先后两道火痕。「先取回，再送火；或先送火，再取回。顺序要由你决定。」',choices:[
+   {name:'按脉冲后收束',desc:'失去4生命，获得「回脉账笺」',effects:[{kind:'loseHp',n:4},{kind:'addCard',id:'pulseledger'}]},
+   {name:'以旧痕换新签',desc:'支付30金铢，获得遗物「燃痕签」',cost:30,effects:[{kind:'relic',id:'cinderstamp'}]},
+   {name:'把灰页留作坐垫',desc:'回复10生命，升级1张牌',effects:[{kind:'heal',n:10},{kind:'upgrade',n:1}]}
   ]}
  );
 

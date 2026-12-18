@@ -1,0 +1,15 @@
+[
+  {
+    "file": "js/fx.js",
+    "reason": "audio.scene consumes codex/stat/relic increments but FX formerly called it only on music changes; call its idempotent API on every afterRender before battle.fx.splice(0).",
+    "contract": "FX queue type/fields/order unchanged; audio owns deduplication"
+  },
+  {
+    "file": "js/fx.js",
+    "reason": "Depth adds 脉回初见 and 十回脉归; extend milestone visual routing and correct pulse label; retain reduced-motion handling."
+  },
+  {
+    "file": "tools/v14-fx-offline.cjs",
+    "reason": "Test the shipping dist single file instead of lane snapshot."
+  }
+]

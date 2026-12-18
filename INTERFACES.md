@@ -1,5 +1,19 @@
-# 《烬塔》v13 整合接口契约
+# 《烬塔》v14 整合接口契约
 
+
+## v14 整合补充（2026-12-18）
+
+- 产品 `E.VERSION=14.0.0`，存档仍为 `SAVE_VERSION=3`，沿用 `emberspire.*`；内容143牌、60遗物、38事件（35可收集、3条件立约）、36敌人、3角色。v1–v13（含v2.1）旧档迁移不改变种子、RNG、地图或战斗。
+- depth 所有权为规则与数据；art 为 assets、CSS、UI表现；FX 为 `js/fx.js`；audio 为 `js/audio.js`。来源和最终文件哈希见 `reports/v14-integration-*-merge.json` 及 `v14-integration-depth.json`，跨线修复见 `v14-integration-fixes.json`。
+- `pulseledger` 使用 `recoverAfterPulse`，顺序为先燃牌→实际转化脉冲→回收；`ashreturn` 使用已有 `recoverBurn`，支持先燃牌→先回收→转化脉冲。烈燃/回燃支付、普通移除均不算实际转化或燃牌回收。`cinderstamp` 奖励先回收再脉冲，每回合一次；`loopauditor` 复用 `onDepthPulse` / `onDepthRecover`；事件 `turningstitch` 沿用 choices/cost/effects。
+- 可选字段 `run.stats.pulseReturns`、`meta.codex.pulseReturns`、`weeklyRecords[].pulseReturns` 缺省为0，周结算以 weekKey 幂等累计。UI仍读 `E.depthProgress(meta)` / `E.cardKeywords.depthProgress`，当前周与历史 `.weekly-trace .week-tally`、结算和复盘展示脉回。六个进度里程碑包含 `firstPulseReturn` / `tenPulseReturns`（脉回初见/十回脉归）。
+- 四张回环牌、三枚遗物、两事件、两敌人使用11件独立v14 SVG；新内容卡牌 `pulseledger` / `ashreturn` 显式复用 guard-knot / ember-lantern，`loopauditor` 复用scribe。所有143张牌的基础/升级286形态均需解码，图鉴计数动态取数据总量。
+- FX继续使用原队列类型和字段，出牌/燃牌/弃牌在旧DOM上调用，重绘后消费队列。地图离开/抵达、奖励领取、升级/淬炼使用现有action；toast六项机制里程碑进入专属印记。临时FX上限96，full/balanced/economy调整环境粒子，减少动态关闭常驻及非必要动画，保留规则和状态文字。
+- **音频消费顺序：** 每次 `E.fx.afterRender(run)` 在 `battle.fx.splice(0)` 之前调用幂等 `E.audio.scene(music)`，即使音乐场景未改变也处理状态/图鉴增量。音频自行按战斗对象、回合和已见里程碑去重。新增 hooks 为 `pulseMilestone`、`rekindleMilestone`、`contentReveal`、`pulseBell`、`loopCinder`、`ashDial`；`cinderstamp` 沿用 `relicTrigger`。两项脉回里程碑和结算 `pulseReturns` 映射到 pulseMilestone。
+- 三角色对位动机、精英/Boss独立层、炉火/风/钟环境层均本地Web Audio合成。scene接受menu/map/shop/event/battle/combat/elite/boss/lowHP/victory/settlement/result；未解锁、静音、未知cue和后端不可用均安全返回。volume/muted/reducedDynamics沿用设置键和可信手势解锁。
+- 竖屏390×844显示引导并对app/overlay设置inert、阻止结算；横屏恢复同一战斗。`versions/v14.html` 与dist单文件逐字节一致；v1–v13历史版本不可覆写。离线、迁移、图像及性能证据索引见STATUS。
+
+以下保留v13及更早版本接口；版本数字与行为以本节为准。
 
 ## v13 整合补充（2026-12-17）
 

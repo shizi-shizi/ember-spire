@@ -1,0 +1,288 @@
+{
+  "sha256": "9d24ab7b0eece0a41d8502dd6c87aae96e968196b42f225dadf99a3dadc4678b",
+  "errors": [],
+  "external": [],
+  "failed": [],
+  "cases": [
+    {
+      "width": 667,
+      "height": 375,
+      "steps": [
+        {
+          "label": "initial",
+          "valid": true,
+          "turn": 1,
+          "hp": 88,
+          "block": 0,
+          "energy": 3,
+          "hand": 5,
+          "enemies": [
+            51,
+            48
+          ]
+        },
+        {
+          "label": "retarget",
+          "valid": true,
+          "turn": 1,
+          "hp": 88,
+          "block": 0,
+          "energy": 3,
+          "hand": 5,
+          "enemies": [
+            51,
+            48
+          ]
+        },
+        {
+          "label": "burn",
+          "valid": true,
+          "turn": 1,
+          "hp": 88,
+          "block": 6,
+          "energy": 3,
+          "hand": 4,
+          "enemies": [
+            51,
+            48
+          ]
+        },
+        {
+          "label": "attack",
+          "valid": true,
+          "turn": 1,
+          "hp": 88,
+          "block": 6,
+          "energy": 3,
+          "hand": 4,
+          "enemies": [
+            51,
+            43
+          ]
+        },
+        {
+          "label": "guard",
+          "valid": true,
+          "turn": 1,
+          "hp": 88,
+          "block": 9,
+          "energy": 2,
+          "hand": 3,
+          "enemies": [
+            51,
+            43
+          ]
+        },
+        {
+          "label": "end after rotate",
+          "valid": true,
+          "turn": 2,
+          "hp": 88,
+          "block": 0,
+          "energy": 3,
+          "hand": 5,
+          "enemies": [
+            51,
+            43
+          ]
+        }
+      ],
+      "tabs": true,
+      "collection": {
+        "enemy": 36,
+        "relic": 60,
+        "card": 143,
+        "event": 38
+      }
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "steps": [
+        {
+          "label": "initial",
+          "valid": true,
+          "turn": 1,
+          "hp": 88,
+          "block": 0,
+          "energy": 3,
+          "hand": 5,
+          "enemies": [
+            51,
+            48
+          ]
+        },
+        {
+          "label": "retarget",
+          "valid": true,
+          "turn": 1,
+          "hp": 88,
+          "block": 0,
+          "energy": 3,
+          "hand": 5,
+          "enemies": [
+            51,
+            48
+          ]
+        },
+        {
+          "label": "burn",
+          "valid": true,
+          "turn": 1,
+          "hp": 88,
+          "block": 6,
+          "energy": 3,
+          "hand": 4,
+          "enemies": [
+            51,
+            48
+          ]
+        },
+        {
+          "label": "attack",
+          "valid": true,
+          "turn": 1,
+          "hp": 88,
+          "block": 6,
+          "energy": 3,
+          "hand": 4,
+          "enemies": [
+            51,
+            43
+          ]
+        },
+        {
+          "label": "guard",
+          "valid": true,
+          "turn": 1,
+          "hp": 88,
+          "block": 9,
+          "energy": 2,
+          "hand": 3,
+          "enemies": [
+            51,
+            43
+          ]
+        },
+        {
+          "label": "end after rotate",
+          "valid": true,
+          "turn": 2,
+          "hp": 88,
+          "block": 0,
+          "energy": 3,
+          "hand": 5,
+          "enemies": [
+            51,
+            43
+          ]
+        }
+      ],
+      "tabs": true,
+      "collection": {
+        "enemy": 36,
+        "relic": 60,
+        "card": 143,
+        "event": 38
+      },
+      "art": {
+        "forms": 286,
+        "decodedDistinct": 129,
+        "missing": []
+      }
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "steps": [
+        {
+          "label": "initial",
+          "valid": true,
+          "turn": 1,
+          "hp": 88,
+          "block": 0,
+          "energy": 3,
+          "hand": 5,
+          "enemies": [
+            51,
+            48
+          ]
+        },
+        {
+          "label": "retarget",
+          "valid": true,
+          "turn": 1,
+          "hp": 88,
+          "block": 0,
+          "energy": 3,
+          "hand": 5,
+          "enemies": [
+            51,
+            48
+          ]
+        },
+        {
+          "label": "burn",
+          "valid": true,
+          "turn": 1,
+          "hp": 88,
+          "block": 6,
+          "energy": 3,
+          "hand": 4,
+          "enemies": [
+            51,
+            48
+          ]
+        },
+        {
+          "label": "attack",
+          "valid": true,
+          "turn": 1,
+          "hp": 88,
+          "block": 6,
+          "energy": 3,
+          "hand": 4,
+          "enemies": [
+            51,
+            43
+          ]
+        },
+        {
+          "label": "guard",
+          "valid": true,
+          "turn": 1,
+          "hp": 88,
+          "block": 9,
+          "energy": 2,
+          "hand": 3,
+          "enemies": [
+            51,
+            43
+          ]
+        },
+        {
+          "label": "end after rotate",
+          "valid": true,
+          "turn": 2,
+          "hp": 88,
+          "block": 0,
+          "energy": 3,
+          "hand": 5,
+          "enemies": [
+            51,
+            43
+          ]
+        }
+      ],
+      "tabs": true,
+      "collection": {
+        "enemy": 36,
+        "relic": 60,
+        "card": 143,
+        "event": 38
+      }
+    }
+  ],
+  "pass": true,
+  "browser": "160.0.8195.19"
+}

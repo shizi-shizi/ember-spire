@@ -180,6 +180,11 @@
  v13('cinderorbit','灰烬回轨',1,'技能','guard','普通',[f('recoverBurn',1,0),f('emberBlock',2,2,{cap:1,factor:2}),f('emberPulse',1,1),f('pulseEcho',1,0)],{tags:['回收','转化','脉冲','回环','格挡'],art:'guard-knot'});
  v13('ashloop','灰环借页',1,'技能','guard','普通',[f('draw',1,1),f('recoverBurn',1,0),f('pulseEcho',1,1)],{neutral:true,faction:'colorless',archetypeTag:'无色',displayArch:'colorless',tags:['无色','回收','脉冲','回环'],art:'guard-knot'});
  E.cardKeywords.pulseLoop={name:'脉冲回环',one:'本回合先燃牌，再以余烬脉冲转化；下一次燃牌可得到回环回馈。',detail:'脉火编绳与带有“脉冲回环”的牌会记住本场的回环准备。先燃牌，再让转化牌实际消耗至少1余烬并触发余烬脉冲，下一次燃牌额外获得1余烬并抽1张牌；每回合只触发一次。若没有先燃牌，脉冲仍按牌面正常返能量与抽牌，但不会启动回环回馈。烈燃支付的2余烬、回燃支付与正常能力牌移除都不算实际转化。'};
+ // v14：让脉冲后的回收与回收后的脉冲成为两种可选择的收束顺序。
+ const v14=(id,name,cost,type,arch,rarity,effects,meta)=>add(id,name,cost,type,arch,rarity,effects,Object.assign({v14Card:true,rewardWeight:.88},meta||{}));
+ v14('pulseledger','回脉账笺',1,'技能','guard','稀有',[f('emberBlock',2,1,{cap:1,factor:2}),f('emberPulse',1,0),f('recoverAfterPulse',1,0)],{tags:['燃牌','回收','余烬','转化','脉冲','回环'],art:'guard-knot'});
+ v14('ashreturn','灰序回函',1,'攻击','ember','普通',[f('recoverBurn',1,0),f('emberStrike',3,2,{cap:1,factor:3}),f('emberPulse',1,0)],{tags:['燃牌','回收','余烬','转化','脉冲'],art:'ember-lantern',rewardWeight:.92});
+ E.cardKeywords.pulseReturn={name:'脉回收束',one:'本回合先燃牌，再实际转化余烬触发脉冲，之后首次成功回收燃牌额外获得2格挡。',detail:'“先燃 → 实际转化并触发余烬脉冲 → 成功回收燃牌”完成后，本回合首次回收额外获得2格挡，并记作一次脉回。只统计实际回收的燃牌；烈燃或回燃的支付本身不算转化，能力牌正常移除也不算回收。回脉账笺按“转化、脉冲、回收”排列；灰序回函按“回收、转化、脉冲”排列，可配合燃痕签选择先后顺序。'};
  const effectTags={ember:'余烬',damageEmber:'余烬',emberturn:'余烬',emberPulse:'回环',pulseEcho:'回环',burn:'灼烧',burnstrike:'燃牌',afterglow:'燃牌',blockPerBurn:'燃牌',poison:'中毒',poisonDouble:'中毒',venom:'中毒',toxicstrike:'中毒',damagePoison:'中毒',blockPerPoison:'中毒',block:'格挡',retain:'保留格挡',retaliate:'反伤',thorns:'反伤',dex:'敏捷',draw:'抽牌',drawturn:'抽牌',vulnerable:'易伤'};
  Object.values(E.cards).forEach(c=>{
   c.archetypeTag=c.archetypeTag||(c.arch==='ember'?'焚忆':c.arch==='poison'?'幽毒':'铁誓');

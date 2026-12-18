@@ -1,5 +1,13 @@
 # Changelog
 
+## 14.0.0 · v14 — 2026-12-18
+
+- Added 回脉账笺 and 灰序回函 for two burn/pulse/recovery orders, 燃痕签, 回声缝页, and 回账灯吏. Totals are 143 cards, 60 relics, 38 events, 36 enemies, and three characters. Save schema remains 3.
+- Added pulse-return milestones and counters to the codex, current and historical weekly records, results, and recaps. Existing v1–v13 saves keep their seed and remain playable.
+- Added 11 independent loop illustrations and refined map routes, grounded actors, card materials, shops, achievements, and results. Extended card, reward, route, milestone, and settlement FX with reduced-motion support.
+- Added character counterpoint, elite/Boss layers, ambience, and progress/relic audio cues. Fixed the integration order so cues are consumed before FX drains the queue, including repeated renders within the same music scene; cue deduplication remains intact.
+- Verified 84 engine, 19 card, and 34 depth checks, 265 manifest assets, and 1,200 fixed-seed runs: 407 wins (33.92%), zero timeouts. The single file, migration, four-size visual, offline, audio, and frame-budget evidence is indexed in [STATUS.md](STATUS.md).
+
 ## 13.0.0 · v13 — 2026-12-17
 
 - Added four pulse-loop cards, three relics, two events, and two enemies. The release contains 141 cards, 59 relics, 37 events, 35 enemies, and three characters while retaining save schema 3.

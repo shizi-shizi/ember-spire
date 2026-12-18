@@ -1,7 +1,7 @@
 (function(E){
  'use strict';
  // Public coverage registry mirrors the switch below plus hero status effects.
- E.combatEffectKinds=Object.freeze(['damage','damageEmber','damagePoison','damageBlock','damagePerBurn','emberStrike','emberBlock','emberPulse','pulseEcho','block','blockPerBurn','blockPerPoison','poisonDouble','poison','burn','weak','vulnerable','draw','energy','ember','heal','selfhurt','venom','emberturn','drawturn','burnstrike','afterglow','ritual','toxicstrike','comboshield','retaliate','retain','cleanse','thorns','strength','dex','regen','recoverBurn','chainEmber','empowerDraw']);
+ E.combatEffectKinds=Object.freeze(['damage','damageEmber','damagePoison','damageBlock','damagePerBurn','emberStrike','emberBlock','emberPulse','pulseEcho','block','blockPerBurn','blockPerPoison','poisonDouble','poison','burn','weak','vulnerable','draw','energy','ember','heal','selfhurt','venom','emberturn','drawturn','burnstrike','afterglow','ritual','toxicstrike','comboshield','retaliate','retain','cleanse','thorns','strength','dex','regen','recoverBurn','recoverAfterPulse','chainEmber','empowerDraw']);
  E.statusNames.dex='敏捷';E.statusNames.chargedDamage='蓄力';E.statusNames.retain='保留格挡';
  E.statusIcons.chargedDamage='⌛';E.statusIcons.retain='⬡';
  Object.assign(E.statusHelp,{
@@ -42,12 +42,12 @@
   b.fx.push({target:'hero',n:taken,type:'damage',attack:!!attack,source:source&&source.uid});return taken;
  };
  E.startBattle=(r,ids)=>{
-  r.phase='battle';r.battle={enemies:ids.map((id,i)=>E.makeEnemy(r,id,i)),hand:[],draw:E.shuffle(r,r.deck.map(E.clone)),discard:[],exhaust:[],energy:3,ember:0,block:0,status:{},turn:0,powers:{},burnsThisTurn:0,burnsTotal:0,played:0,empower:false,log:[],fx:[],poisonAppliedThisTurn:false,jadejarUsed:false,burnAppliedThisTurn:false,mirrorplateUsed:false,firstSkill:false,previousBurns:0,burnedUids:[],rekindledThisTurn:false,pulseReadyTurn:0,pulseEchoArmedTurn:0,pulseEchoBurnTurn:0,pulsebellTurn:0,loopcinderTurn:0,ashdialTurn:0};
+  r.phase='battle';r.battle={enemies:ids.map((id,i)=>E.makeEnemy(r,id,i)),hand:[],draw:E.shuffle(r,r.deck.map(E.clone)),discard:[],exhaust:[],energy:3,ember:0,block:0,status:{},turn:0,powers:{},burnsThisTurn:0,burnsTotal:0,played:0,empower:false,log:[],fx:[],poisonAppliedThisTurn:false,jadejarUsed:false,burnAppliedThisTurn:false,mirrorplateUsed:false,firstSkill:false,previousBurns:0,burnedUids:[],rekindledThisTurn:false,pulseReadyTurn:0,pulseEchoArmedTurn:0,pulseEchoBurnTurn:0,pulsebellTurn:0,loopcinderTurn:0,ashdialTurn:0,fuelledPulseTurn:0,fuelledRecoveryTurn:0,recoveredFuelPulseTurn:0,pulseReturnTurn:0,cinderstampTurn:0};
   E.trigger(r,'start');E.playerTurn(r);
  };
  E.playerTurn=r=>{
   r.battle.carriedEmber=r.battle.ember;
-  const b=r.battle;b.turn++;r.stats.turns++;const keep=(b.status.retain||0)+(E.has(r,'wardknot')?4:0);b.block=Math.min(b.block,keep);b.energy=3;b.burnsThisTurn=0;b.played=0;b.attacksThisTurn=0;b.empower=false;b.rekindledThisTurn=false;b.firstSkill=false;b.poisonAppliedThisTurn=false;b.burnAppliedThisTurn=false;b.mirrorplateUsed=false;b.pulseReadyTurn=0;b.pulseEchoArmedTurn=0;b.pulseEchoBurnTurn=0;b.pulsebellTurn=0;b.loopcinderTurn=0;b.ashdialTurn=0;
+  const b=r.battle;b.turn++;r.stats.turns++;const keep=(b.status.retain||0)+(E.has(r,'wardknot')?4:0);b.block=Math.min(b.block,keep);b.energy=3;b.burnsThisTurn=0;b.played=0;b.attacksThisTurn=0;b.empower=false;b.rekindledThisTurn=false;b.firstSkill=false;b.poisonAppliedThisTurn=false;b.burnAppliedThisTurn=false;b.mirrorplateUsed=false;b.pulseReadyTurn=0;b.pulseEchoArmedTurn=0;b.pulseEchoBurnTurn=0;b.pulsebellTurn=0;b.loopcinderTurn=0;b.ashdialTurn=0;b.fuelledPulseTurn=0;b.fuelledRecoveryTurn=0;b.recoveredFuelPulseTurn=0;b.pulseReturnTurn=0;b.cinderstampTurn=0;
   if(b.status.poison>0){const n=E.loseHp(r,b.status.poison,'中毒');b.fx.push({type:'poison',target:'hero',n});b.status.poison--;}
   if(b.status.regen>0){const before=r.hp;r.hp=Math.min(r.maxHp,r.hp+b.status.regen);b.fx.push({type:'heal',target:'hero',n:r.hp-before});b.status.regen--;}
   if(b.status.ritual)b.status.strength=(b.status.strength||0)+b.status.ritual;
@@ -63,7 +63,7 @@
  E.canRekindle=r=>{const b=r.battle;return !!(b&&r.phase==='battle'&&b.ember>=2&&!b.rekindledThisTurn&&(b.burnedUids||[]).some(uid=>b.exhaust.some(c=>c.uid===uid)));};
  E.recoverBurn=(r,n)=>{const b=r.battle;if(!b)return [];const recovered=[];b.burnedUids=b.burnedUids||[];
   while(recovered.length<Math.max(0,Math.floor(n))&&b.burnedUids.length){const uid=b.burnedUids.pop(),i=b.exhaust.findIndex(c=>c.uid===uid);if(i<0)continue;const card=b.exhaust.splice(i,1)[0];b.discard.push(card);recovered.push(card);}
-  if(recovered.length){if(r.char==='warden'&&b.wardenRecoverTurn!==b.turn){b.wardenRecoverTurn=b.turn;b.ember=Math.min(12,b.ember+2);b.fx.push({type:'ember',target:'hero',n:'+2 余温'});}r.stats.recovered=(r.stats.recovered||0)+recovered.length;if(E.onDepthRecover)E.onDepthRecover(r);E.trigger(r,'recover',{cards:recovered});b.fx.push({type:'status',target:'hero',n:'回收 '+recovered.length});E.log(r,'回收 '+recovered.map(c=>E.cards[c.id].name).join('、')+'至弃牌堆');}return recovered;
+  if(recovered.length){if(r.char==='warden'&&b.wardenRecoverTurn!==b.turn){b.wardenRecoverTurn=b.turn;b.ember=Math.min(12,b.ember+2);b.fx.push({type:'ember',target:'hero',n:'+2 余温'});}r.stats.recovered=(r.stats.recovered||0)+recovered.length;if(b.fuelledPulseTurn!==b.turn)b.fuelledRecoveryTurn=b.turn;if(E.onDepthRecover)E.onDepthRecover(r);if(b.fuelledPulseTurn===b.turn&&b.pulseReturnTurn!==b.turn){b.pulseReturnTurn=b.turn;r.stats.pulseReturns=(r.stats.pulseReturns||0)+1;E.block(r,2);b.fx.push({type:'status',target:'hero',n:'脉回收束'});E.log(r,'脉回收束 · 回收燃牌获得2格挡');}E.trigger(r,'recover',{cards:recovered,pulseReturn:b.pulseReturnTurn===b.turn});b.fx.push({type:'status',target:'hero',n:'回收 '+recovered.length});E.log(r,'回收 '+recovered.map(c=>E.cards[c.id].name).join('、')+'至弃牌堆');}return recovered;
  };
  E.burnCard=(r,uid)=>{if(r.phase!=='battle')return false;const b=r.battle,i=b.hand.findIndex(c=>c.uid===uid);if(i<0)return false;const c=b.hand.splice(i,1)[0];b.exhaust.push(c);(b.burnedUids||(b.burnedUids=[])).push(c.uid);b.ember=Math.min(12,b.ember+1);r.stats.burns++;b.burnsTotal++;b.burnsThisTurn++;
   if(E.onVariantBurn)E.onVariantBurn(r,c);if(r.char==='warden'&&b.burnsThisTurn===1)E.block(r,6);if(b.powers.burnstrike){const e=pickTarget(r);if(e)E.hitEnemy(r,e,b.powers.burnstrike,false);}if(b.powers.afterglow&&b.burnsThisTurn===1)E.draw(r,b.powers.afterglow);
@@ -75,7 +75,7 @@
   if(mode){b.ember-=2;r.stats.empowers=(r.stats.empowers||0)+1;}if(mode==='rekindle'){b.rekindledThisTurn=true;r.stats.rekindles=(r.stats.rekindles||0)+1;}
   b.empower=false;b.energy-=c.cost;b.hand.splice(i,1);b.fx=[];b.effectTier=mode?'ember':'small';b.played++;
   if(E.onVariantPlay)E.onVariantPlay(r,c,{mode,empowered:!!mode});if(mode==='rekindle')E.recoverBurn(r,1);
-  const targets=eff=>eff.all?live(b):(enemy?[enemy]:[]);let spentEmber=0,pulseDraw=0;
+  const targets=eff=>eff.all?live(b):(enemy?[enemy]:[]);let spentEmber=0,pulseDraw=0,recoverAfterPulse=0;
   for(const eff of c.effects){const n=eff.n,ts=targets(eff);switch(eff.kind){
    case'damage':for(const e of ts){for(let hit=0;hit<(eff.hits||1);hit++){E.hitEnemy(r,e,n*amp,true);if(b.powers.toxicstrike)E.applyStatus(r,e,'poison',b.powers.toxicstrike);if(e.hp<=0)break;}}break;
    case'damagePerBurn':ts.forEach(e=>E.hitEnemy(r,e,b.burnsThisTurn*n*amp,true));break;
@@ -90,13 +90,13 @@
    case'blockPerPoison':E.block(r,live(b).reduce((sum,e)=>sum+(e.status.poison||0),0)*n*amp);break;
    case'poisonDouble':ts.forEach(e=>{e.status.poison=(e.status.poison||0)*n;});break;
    case'poison':case'burn':case'weak':case'vulnerable':ts.forEach(e=>E.applyStatus(r,e,eff.kind,n*((eff.kind==='poison'||eff.kind==='burn')?amp:1)));break;
-   case'recoverBurn':E.recoverBurn(r,n);break;case'chainEmber':if(b.burnsThisTurn>=2)b.ember=Math.min(12,b.ember+n);break;case'empowerDraw':if(mode)E.draw(r,n);break;
+   case'recoverBurn':E.recoverBurn(r,n);break;case'recoverAfterPulse':recoverAfterPulse=Math.max(recoverAfterPulse,n);break;case'chainEmber':if(b.burnsThisTurn>=2)b.ember=Math.min(12,b.ember+n);break;case'empowerDraw':if(mode)E.draw(r,n);break;
    case'draw':E.draw(r,n);break;case'energy':b.energy+=n;break;case'ember':b.ember=Math.min(12,b.ember+n);break;case'heal':{const before=r.hp;r.hp=Math.min(r.maxHp,r.hp+n);b.fx.push({type:'heal',target:'hero',n:r.hp-before});break;}case'selfhurt':E.loseHp(r,n,'记忆代价');break;
    case'venom':b.powers.venom=(b.powers.venom||0)+n;break;case'emberturn':b.powers.emberturn=(b.powers.emberturn||0)+n;break;case'drawturn':b.powers.drawturn=(b.powers.drawturn||0)+n;break;case'burnstrike':b.powers.burnstrike=(b.powers.burnstrike||0)+n;break;case'afterglow':b.powers.afterglow=(b.powers.afterglow||0)+n;break;case'ritual':b.status.ritual=(b.status.ritual||0)+n;break;case'toxicstrike':b.powers.toxicstrike=(b.powers.toxicstrike||0)+n;break;case'comboshield':b.powers.comboshield=(b.powers.comboshield||0)+n;break;case'retaliate':b.powers.retaliate=(b.powers.retaliate||0)+n;break;case'retain':b.status.retain=Math.max(b.status.retain||0,n);break;case'cleanse':{let left=n;for(const s of ['weak','vulnerable','poison','burn'])if(left>0&&(b.status[s]||0)>0){b.status[s]=0;left--;}break;}
    default:b.status[eff.kind]=(b.status[eff.kind]||0)+n;
   }}
   if(spentEmber>0&&E.onDepthConversion)E.onDepthConversion(r);
-  let pulseTriggered=false;if(pulseDraw>0&&spentEmber>0&&mode!=='rekindle'){pulseTriggered=true;b.energy++;E.draw(r,pulseDraw);b.pulseReadyTurn=b.turn;if(b.powers.pulseEcho&&b.burnsThisTurn>0)b.pulseEchoArmedTurn=b.turn;r.stats.pulseTriggers=(r.stats.pulseTriggers||0)+1;b.fx.push({type:'status',target:'hero',n:'余烬脉冲'});if(E.onDepthPulse)E.onDepthPulse(r,{spentEmber,pulseDraw,mode});}
+  let pulseTriggered=false;if(pulseDraw>0&&spentEmber>0&&mode!=='rekindle'){pulseTriggered=true;b.energy++;E.draw(r,pulseDraw);b.pulseReadyTurn=b.turn;if(b.burnsThisTurn>0){b.fuelledPulseTurn=b.turn;if(b.fuelledRecoveryTurn===b.turn)b.recoveredFuelPulseTurn=b.turn;}if(b.powers.pulseEcho&&b.burnsThisTurn>0)b.pulseEchoArmedTurn=b.turn;r.stats.pulseTriggers=(r.stats.pulseTriggers||0)+1;b.fx.push({type:'status',target:'hero',n:'余烬脉冲'});if(E.onDepthPulse)E.onDepthPulse(r,{spentEmber,pulseDraw,mode});}if(recoverAfterPulse>0)E.recoverBurn(r,recoverAfterPulse);
   (c.type==='能力'?b.exhaust:b.discard).push(card);if(c.type==='攻击')b.attacksThisTurn++;if(c.type==='攻击'&&b.powers.comboshield&&b.attacksThisTurn%3===0)E.block(r,b.powers.comboshield);if(mode==='rekindle')E.draw(r,1);E.trigger(r,'play',{card:c,mode,spentEmber,pulseTriggered});E.log(r,'打出 '+c.name+(mode==='flare'?' · 烈燃':mode==='rekindle'?' · 回燃':''));E.checkBattle(r);return true;
  };
  E.ultimate=r=>{const b=r.battle;if(r.phase!=='battle'||b.ember<6)return false;b.ember-=6;b.fx=[];b.effectTier='ultimate';b.fx.push({type:'ultimate',target:'hero',n:'绝式'});if(r.char==='herbalist'){live(b).forEach(e=>{E.applyStatus(r,e,'poison',8);E.applyStatus(r,e,'weak',2);});E.block(r,16);E.log(r,'百草归墟');}else{live(b).forEach(e=>E.hitEnemy(r,e,24,true));E.block(r,12);E.log(r,'万灯归烬');}E.trigger(r,'ultimate');E.checkBattle(r);return true;};

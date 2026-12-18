@@ -1,0 +1,11 @@
+{
+  "test": "v14-fx moments and interaction snapshots",
+  "created": "2026-12-18T01:39:04.752Z",
+  "browser": "160.0.8195.19",
+  "viewports": [],
+  "errors": [],
+  "external": [],
+  "failed": [],
+  "pass": false,
+  "failure": "page.waitForFunction: Timeout 1000ms exceeded.\n    at moment (/home/hatch/workspace/goals/goal/files/roguelike/tools/v14-fx-shots.cjs:33:26)\n    at async runViewport (/home/hatch/workspace/goals/goal/files/roguelike/tools/v14-fx-shots.cjs:74:126)\n    at async /home/hatch/workspace/goals/goal/files/roguelike/tools/v14-fx-shots.cjs:81:272"
+}

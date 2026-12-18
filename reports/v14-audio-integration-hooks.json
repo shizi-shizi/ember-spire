@@ -1,0 +1,100 @@
+{
+  "test": "integration-hooks",
+  "file": "index.html",
+  "browser": "160.0.8195.19",
+  "created": "2026-12-18T01:35:36.738Z",
+  "sha256": {
+    "index.html": "1307b069cd2069a5f7edb194819a63e749b788fcb8e7109f680cb42596664541",
+    "js/audio.js": "6f01dde0b2fc4b440d7d71e2aa99bd288f547b64090c7b2089e87127aabe55a3",
+    "js/fx.js": "516ff031030c1f11b71a8ff76b9548393e3a96896acb6df7a8b71dd03cdcac0f",
+    "tools/v14-audio-lab.cjs": "1efc59ed0736829eec087b304e62401f797ed57a3186bd546b0e15d10d466ff2",
+    "tools/v14-integration-audio-hooks.cjs": "9b0d1344a537a049df4ed9a5ff8f53c38f0b3e27a3d68b12ca289ac143e84ccf"
+  },
+  "external": [],
+  "failed": [],
+  "errors": [],
+  "pass": true,
+  "checks": {
+    "first": {
+      "pulseBell": 1,
+      "loopCinder": 1,
+      "ashDial": 1,
+      "relicTrigger": 1
+    },
+    "repeated": {
+      "pulseBell": 1,
+      "loopCinder": 1,
+      "ashDial": 1,
+      "relicTrigger": 1
+    },
+    "nextBattle": {
+      "pulseBell": 2,
+      "loopCinder": 2,
+      "ashDial": 2,
+      "relicTrigger": 2
+    },
+    "queueConsumed": true,
+    "progress": [
+      {
+        "id": "firstPulseReturn",
+        "kinds": [
+          "pulseMilestone"
+        ],
+        "repeated": 0
+      },
+      {
+        "id": "tenPulseReturns",
+        "kinds": [
+          "pulseMilestone"
+        ],
+        "repeated": 0
+      },
+      {
+        "id": "firstPulseLoop",
+        "kinds": [
+          "pulseMilestone"
+        ],
+        "repeated": 0
+      },
+      {
+        "id": "firstFuelLoop",
+        "kinds": [
+          "rekindleMilestone"
+        ],
+        "repeated": 0
+      }
+    ],
+    "reveal": [
+      "contentReveal"
+    ],
+    "revealRepeated": 0,
+    "settlement": [
+      "pulseMilestone",
+      "rekindleMilestone",
+      "contentReveal"
+    ],
+    "settlementRepeated": 0,
+    "counts": {
+      "cards": 143,
+      "relics": 60,
+      "events": 38,
+      "enemies": 36
+    },
+    "hooks": {
+      "pulseMilestone": "pulseMilestone",
+      "rekindleMilestone": "rekindleMilestone",
+      "contentReveal": "contentReveal",
+      "pulseBell": "pulseBell",
+      "loopCinder": "loopCinder",
+      "ashDial": "ashDial"
+    }
+  },
+  "backendFailure": {
+    "scenario": "audio API backend unavailable after page load",
+    "start": false,
+    "unknown": false,
+    "known": false,
+    "scene": "battle",
+    "backend": "silent"
+  }
+}

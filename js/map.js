@@ -140,7 +140,7 @@
   const c=E.characters[char];if(!c)throw new Error('Unknown character: '+char);
   const level=Math.max(0,Math.min(5,Math.floor(Number(difficulty)||0))),runSeed=E.seedValue(seed,Date.now());
   const weekly=challenge&&challenge.type==='weekly'&&typeof challenge.weekKey==='string'?{type:'weekly',weekKey:challenge.weekKey,seed:runSeed}:null;
-  const r={version:E.SAVE_VERSION,saveVersion:E.SAVE_VERSION,char,seed:runSeed,rng:runSeed,serial:0,hp:c.hp,maxHp:c.hp,gold:90,deck:[],relics:[char==='herbalist'?'jadejar':'emberpin'],act:1,floor:-1,lane:1,phase:'map',battle:null,map:[],unlocks:(unlocks||[]).slice(),difficulty:level,challenge:weekly,stats:{damage:0,burns:0,turns:0,battles:0,kills:0,poisonKills:0,conversions:0,fuelledConversions:0,fuelledTurns:0,pulseTriggers:0,pulseLoops:0},reward:null,eventsSeen:[],codexSeen:{enemies:[]},removals:0,deathCause:'',started:Date.now(),noDamageBossClears:0,bossDamageTaken:false};
+  const r={version:E.SAVE_VERSION,saveVersion:E.SAVE_VERSION,char,seed:runSeed,rng:runSeed,serial:0,hp:c.hp,maxHp:c.hp,gold:90,deck:[],relics:[char==='herbalist'?'jadejar':'emberpin'],act:1,floor:-1,lane:1,phase:'map',battle:null,map:[],unlocks:(unlocks||[]).slice(),difficulty:level,challenge:weekly,stats:{damage:0,burns:0,turns:0,battles:0,kills:0,poisonKills:0,conversions:0,fuelledConversions:0,fuelledTurns:0,pulseTriggers:0,pulseLoops:0,pulseReturns:0},reward:null,eventsSeen:[],codexSeen:{enemies:[]},removals:0,deathCause:'',started:Date.now(),noDamageBossClears:0,bossDamageTaken:false};
   r.deck=c.deck.map(id=>E.card(r,id));if(level>=5)r.deck.push(E.card(r,'debris'));
   if(r.unlocks.includes('heirloom')&&!E.has(r,'bloodwax'))r.relics.push('bloodwax');if(r.unlocks.includes('provisions'))r.gold+=25;r.map=E.generateMap(r);return r;
  };

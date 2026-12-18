@@ -3104,9 +3104,189 @@
       "technique": "Local project portrait, original painted costume, bronze and lighting, embedded transparent WebP",
       "derivedFrom": "assets/portraits-ai/archivist.webp",
       "sourceSHA256": "c303ea7b80419902b273004d36c9795c5060cfc5b6d1050408cf287d7a02f50a"
+    },
+    {
+      "id": "icons.v14.pulsebell",
+      "path": "assets/icons/v14/pulsebell.svg",
+      "purpose": "脉鸣铃",
+      "version": "14.0.0-art",
+      "author": "Ember Spire project",
+      "license": "original-project-art",
+      "sha256": "050259da347d3b269fddcd158905b47accd0e245d76eeb9577e3c04f0abe9109",
+      "bytes": 725,
+      "dimensions": [
+        64,
+        64
+      ],
+      "source": "tools/v14-art-assets.py",
+      "technique": "Original vector paths and deterministic engraving"
+    },
+    {
+      "id": "icons.v14.loopcinder",
+      "path": "assets/icons/v14/loopcinder.svg",
+      "purpose": "回环炭芯",
+      "version": "14.0.0-art",
+      "author": "Ember Spire project",
+      "license": "original-project-art",
+      "sha256": "3d148fc09e6e3bd85ff3e50cfcb27cc34538b4079f7ecea0b2cc4079c8357843",
+      "bytes": 645,
+      "dimensions": [
+        64,
+        64
+      ],
+      "source": "tools/v14-art-assets.py",
+      "technique": "Original vector paths and deterministic engraving"
+    },
+    {
+      "id": "icons.v14.ashdial",
+      "path": "assets/icons/v14/ashdial.svg",
+      "purpose": "灰脉刻盘",
+      "version": "14.0.0-art",
+      "author": "Ember Spire project",
+      "license": "original-project-art",
+      "sha256": "79d4f070a020e3eeb5c2bf06058159ff856f11cec5cd6199afbde93365ef8919",
+      "bytes": 696,
+      "dimensions": [
+        64,
+        64
+      ],
+      "source": "tools/v14-art-assets.py",
+      "technique": "Original vector paths and deterministic engraving"
+    },
+    {
+      "id": "cards.v14.pulsebraid",
+      "path": "assets/cards/v14/pulsebraid.svg",
+      "purpose": "脉火编绳 · 双股缚火",
+      "version": "14.0.0-art",
+      "author": "Ember Spire project",
+      "license": "original-project-art",
+      "sha256": "397378165b884a3cc30f876f780e681146df543ace37abe49c072fa9806453e4",
+      "bytes": 2400,
+      "dimensions": [
+        320,
+        168
+      ],
+      "source": "tools/v14-art-assets.py",
+      "technique": "Original vector paths and deterministic engraving"
+    },
+    {
+      "id": "cards.v14.loopflare",
+      "path": "assets/cards/v14/loopflare.svg",
+      "purpose": "环焰回声 · 破环弧刃",
+      "version": "14.0.0-art",
+      "author": "Ember Spire project",
+      "license": "original-project-art",
+      "sha256": "5af117bea5e1c8e948001f51f3bdb72517a73fb3502a839052828891e2af2017",
+      "bytes": 1738,
+      "dimensions": [
+        320,
+        168
+      ],
+      "source": "tools/v14-art-assets.py",
+      "technique": "Original vector paths and deterministic engraving"
+    },
+    {
+      "id": "cards.v14.cinderorbit",
+      "path": "assets/cards/v14/cinderorbit.svg",
+      "purpose": "灰烬回轨 · 星轨圆盾",
+      "version": "14.0.0-art",
+      "author": "Ember Spire project",
+      "license": "original-project-art",
+      "sha256": "b608aef324a860f1cd4401009d017d83cd83d9d54bb7b074d17c10352452f89e",
+      "bytes": 1870,
+      "dimensions": [
+        320,
+        168
+      ],
+      "source": "tools/v14-art-assets.py",
+      "technique": "Original vector paths and deterministic engraving"
+    },
+    {
+      "id": "cards.v14.ashloop",
+      "path": "assets/cards/v14/ashloop.svg",
+      "purpose": "灰环借页 · 朱羽翻书",
+      "version": "14.0.0-art",
+      "author": "Ember Spire project",
+      "license": "original-project-art",
+      "sha256": "f398f6a5cb1a6bcea84f15c0d5c1b8f535d615ae522e4d6e9175971661c7f065",
+      "bytes": 1853,
+      "dimensions": [
+        320,
+        168
+      ],
+      "source": "tools/v14-art-assets.py",
+      "technique": "Original vector paths and deterministic engraving"
+    },
+    {
+      "id": "scenes.v14.pulsechoir",
+      "path": "assets/scenes/v14/pulsechoir.svg",
+      "purpose": "脉环谣 · 灰炉三铃",
+      "version": "14.0.0-art",
+      "author": "Ember Spire project",
+      "license": "original-project-art",
+      "sha256": "34fcab7650d821771544008cc2f14ecb428820d59f6d0a2412bdae5901e77247",
+      "bytes": 4181,
+      "dimensions": [
+        480,
+        480
+      ],
+      "source": "tools/v14-art-assets.py",
+      "technique": "Original vector paths and deterministic engraving"
+    },
+    {
+      "id": "scenes.v14.loopledger",
+      "path": "assets/scenes/v14/loopledger.svg",
+      "purpose": "回环账页 · 未合的墨迹",
+      "version": "14.0.0-art",
+      "author": "Ember Spire project",
+      "license": "original-project-art",
+      "sha256": "4661607892f52d0fee6ff7eea8a5d266ec4643df4e54960eda322a8f7a1521c6",
+      "bytes": 3730,
+      "dimensions": [
+        480,
+        480
+      ],
+      "source": "tools/v14-art-assets.py",
+      "technique": "Original vector paths and deterministic engraving"
+    },
+    {
+      "id": "actors.v14.pulsewisp",
+      "path": "assets/actors/v14/pulsewisp.svg",
+      "purpose": "脉灯妖 · 垂铃与引魂幡",
+      "version": "14.0.0-art",
+      "author": "Ember Spire project",
+      "license": "original-project-art",
+      "sha256": "d2e9c3f30f66b93f68aa0212b65fea3237b29ea98c2dd6f762330e70d923e63e",
+      "bytes": 16797,
+      "dimensions": [
+        420,
+        600
+      ],
+      "source": "tools/v14-art-assets.py",
+      "technique": "Project portrait, Pillow recolour, drawn costume and lighting, embedded WebP",
+      "derivedFrom": "assets/portraits-ai/wisp.webp",
+      "sourceSHA256": "ce8ed5c23b5113811206a65e18963a7619d763528eaa95da7f976472159ce9be"
+    },
+    {
+      "id": "actors.v14.loopwarden",
+      "path": "assets/actors/v14/loopwarden.svg",
+      "purpose": "回环守门人 · 玄甲与门环重盾",
+      "version": "14.0.0-art",
+      "author": "Ember Spire project",
+      "license": "original-project-art",
+      "sha256": "326704f1f15da17a171fb9f3f4ac1d54c62743e95c879c1bc8508fab6db38881",
+      "bytes": 19501,
+      "dimensions": [
+        420,
+        600
+      ],
+      "source": "tools/v14-art-assets.py",
+      "technique": "Project portrait, Pillow recolour, drawn costume and lighting, embedded WebP",
+      "derivedFrom": "assets/portraits-ai/rust.webp",
+      "sourceSHA256": "f3a734611679d6cfb805e9c8d44d747d9d5f74fe9c0f46cc544c34a9c5a31abe"
     }
   ],
-  "assetCount": 254,
+  "assetCount": 265,
   "generatedArt": [
     {
       "id": "portraits-ai.warden",
@@ -3631,7 +3811,7 @@
       "source": "assets/scenes/act2-art5.webp"
     }
   ],
-  "artRevision": "13.0.0-art-r2",
+  "artRevision": "14.0.0-art-r1",
   "embeddedArt": [
     {
       "id": "v10.fibre",

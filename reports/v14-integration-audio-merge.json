@@ -1,0 +1,56 @@
+{
+  "owner": "audio",
+  "files": [
+    {
+      "file": "js/audio.js",
+      "source": "/home/hatch/workspace/goals/goal/hidden_files/work/lanes/v14-audio/js/audio.js",
+      "beforeSha256": "184fa018446b0570bc14935522ee5d824b3206eab262edb662203e20940ed88e",
+      "sourceSha256": "fd09baf9527503b722f6ae2633215775dd74a85d3f16dd6aa546da9cf060a297",
+      "targetSha256": "6f01dde0b2fc4b440d7d71e2aa99bd288f547b64090c7b2089e87127aabe55a3",
+      "bytes": 46307,
+      "integrationAdapted": true
+    },
+    {
+      "file": "tools/v14-audio-lab.cjs",
+      "source": "/home/hatch/workspace/goals/goal/hidden_files/work/lanes/v14-audio/tools/v14-audio-lab.cjs",
+      "beforeSha256": null,
+      "sourceSha256": "1efc59ed0736829eec087b304e62401f797ed57a3186bd546b0e15d10d466ff2",
+      "targetSha256": "1efc59ed0736829eec087b304e62401f797ed57a3186bd546b0e15d10d466ff2",
+      "bytes": 2152,
+      "integrationAdapted": false
+    },
+    {
+      "file": "tools/v14-audio-measure.cjs",
+      "source": "/home/hatch/workspace/goals/goal/hidden_files/work/lanes/v14-audio/tools/v14-audio-measure.cjs",
+      "beforeSha256": null,
+      "sourceSha256": "228e2dbbf2dd1a25c11baa46766e18a56ba2431e947927ef708b723cd9021102",
+      "targetSha256": "228e2dbbf2dd1a25c11baa46766e18a56ba2431e947927ef708b723cd9021102",
+      "bytes": 13194,
+      "integrationAdapted": false
+    },
+    {
+      "file": "tools/v14-audio-offline.cjs",
+      "source": "/home/hatch/workspace/goals/goal/hidden_files/work/lanes/v14-audio/tools/v14-audio-offline.cjs",
+      "beforeSha256": null,
+      "sourceSha256": "2412cb039130b40dd8fffe0e1fd41f09ec6d49bd5afd615b84d07df18e3eb11b",
+      "targetSha256": "a76b28070d2e718f29c8abad0af9db4e6b65980c8d21fc9f85968a7ad24580ea",
+      "bytes": 5266,
+      "integrationAdapted": true
+    },
+    {
+      "file": "tools/v14-audio-shots.cjs",
+      "source": "/home/hatch/workspace/goals/goal/hidden_files/work/lanes/v14-audio/tools/v14-audio-shots.cjs",
+      "beforeSha256": null,
+      "sourceSha256": "8fea0590af421a0a83a3166ecaf1ca5479a7f57a8bec4ffd9b201d142941daeb",
+      "targetSha256": "8fea0590af421a0a83a3166ecaf1ca5479a7f57a8bec4ffd9b201d142941daeb",
+      "bytes": 3141,
+      "integrationAdapted": false
+    }
+  ],
+  "integrationChanges": [
+    "audio.js recognizes firstPulseReturn/tenPulseReturns via pulseMilestone and pulseReturns settlement fallback",
+    "audio.js recognizes turningstitch/cinderstamp in settlement contentReveal fallback",
+    "v14-audio-offline.cjs accepts supplied release single without rebuilding/removing it",
+    "New v14-integration-audio-hooks.cjs verifies actual render order, per-battle/per-turn de-duplication, same-scene codex deltas, new pulse-return milestones and backend failure"
+  ]
+}

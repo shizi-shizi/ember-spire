@@ -1,0 +1,265 @@
+{
+  "created": "2026-12-18T03:48:44.606917+00:00",
+  "criterion": "3 consecutive 3-second samples: no Chromium, busy cores <0.36, pressure avg10 <=2, normalized load <=0.35",
+  "runs": [
+    {
+      "case": "fx",
+      "wait": [
+        {
+          "utc": "2026-12-18T03:48:47.617595+00:00",
+          "load": [
+            0.41943359375,
+            0.5126953125,
+            0.2490234375
+          ],
+          "logicalCpus": 4,
+          "affinityCpus": 4,
+          "pressure": "some avg10=1.21 avg60=2.22 avg300=2.51 total=14014169\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0",
+          "pressure10": 1.21,
+          "browsers": 0,
+          "busyTicks": 15316,
+          "busyCores": 0.35,
+          "quiet": true
+        },
+        {
+          "utc": "2026-12-18T03:48:50.633166+00:00",
+          "load": [
+            0.3857421875,
+            0.50390625,
+            0.24755859375
+          ],
+          "logicalCpus": 4,
+          "affinityCpus": 4,
+          "pressure": "some avg10=1.11 avg60=2.14 avg300=2.49 total=14098283\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0",
+          "pressure10": 1.11,
+          "browsers": 0,
+          "busyTicks": 15411,
+          "busyCores": 0.315,
+          "quiet": true
+        },
+        {
+          "utc": "2026-12-18T03:48:53.639413+00:00",
+          "load": [
+            0.3857421875,
+            0.50390625,
+            0.24755859375
+          ],
+          "logicalCpus": 4,
+          "affinityCpus": 4,
+          "pressure": "some avg10=1.63 avg60=2.20 avg300=2.50 total=14106489\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0",
+          "pressure10": 1.63,
+          "browsers": 0,
+          "busyTicks": 15482,
+          "busyCores": 0.236,
+          "quiet": true
+        }
+      ],
+      "start": {
+        "utc": "2026-12-18T03:48:53.644309+00:00",
+        "load": [
+          0.3857421875,
+          0.50390625,
+          0.24755859375
+        ],
+        "logicalCpus": 4,
+        "affinityCpus": 4,
+        "pressure": "some avg10=1.63 avg60=2.20 avg300=2.50 total=14106627\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0",
+        "pressure10": 1.63,
+        "browsers": 0,
+        "busyTicks": 15482
+      },
+      "end": {
+        "utc": "2026-12-18T03:50:05.666353+00:00",
+        "load": [
+          0.46630859375,
+          0.49658203125,
+          0.26611328125
+        ],
+        "logicalCpus": 4,
+        "affinityCpus": 4,
+        "pressure": "some avg10=1.24 avg60=2.05 avg300=2.43 total=16061388\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0",
+        "pressure10": 1.24,
+        "browsers": 0,
+        "busyTicks": 19358
+      },
+      "exitCode": 0,
+      "report": "reports/v14-fx-performance.json",
+      "rafP95Max": 16.8,
+      "wallP95Max": 17.2,
+      "pass": true
+    },
+    {
+      "case": "art-base",
+      "wait": [
+        {
+          "utc": "2026-12-18T03:50:08.687113+00:00",
+          "load": [
+            0.46630859375,
+            0.49658203125,
+            0.26611328125
+          ],
+          "logicalCpus": 4,
+          "affinityCpus": 4,
+          "pressure": "some avg10=0.98 avg60=1.95 avg300=2.40 total=16069180\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0",
+          "pressure10": 0.98,
+          "browsers": 0,
+          "busyTicks": 19404,
+          "busyCores": 0.147,
+          "quiet": true
+        },
+        {
+          "utc": "2026-12-18T03:50:11.694526+00:00",
+          "load": [
+            0.58935546875,
+            0.52197265625,
+            0.27587890625
+          ],
+          "logicalCpus": 4,
+          "affinityCpus": 4,
+          "pressure": "some avg10=0.80 avg60=1.88 avg300=2.39 total=16148344\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0",
+          "pressure10": 0.8,
+          "browsers": 0,
+          "busyTicks": 19511,
+          "busyCores": 0.356,
+          "quiet": true
+        },
+        {
+          "utc": "2026-12-18T03:50:14.701173+00:00",
+          "load": [
+            0.58935546875,
+            0.52197265625,
+            0.27587890625
+          ],
+          "logicalCpus": 4,
+          "affinityCpus": 4,
+          "pressure": "some avg10=0.98 avg60=1.86 avg300=2.37 total=16153572\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0",
+          "pressure10": 0.98,
+          "browsers": 0,
+          "busyTicks": 19552,
+          "busyCores": 0.136,
+          "quiet": true
+        }
+      ],
+      "start": {
+        "utc": "2026-12-18T03:50:14.706883+00:00",
+        "load": [
+          0.58935546875,
+          0.52197265625,
+          0.27587890625
+        ],
+        "logicalCpus": 4,
+        "affinityCpus": 4,
+        "pressure": "some avg10=0.98 avg60=1.86 avg300=2.37 total=16153711\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0",
+        "pressure10": 0.98,
+        "browsers": 0,
+        "busyTicks": 19552
+      },
+      "end": {
+        "utc": "2026-12-18T03:51:12.267637+00:00",
+        "load": [
+          0.3525390625,
+          0.4814453125,
+          0.27490234375
+        ],
+        "logicalCpus": 4,
+        "affinityCpus": 4,
+        "pressure": "some avg10=0.83 avg60=1.51 avg300=2.20 total=17342292\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0",
+        "pressure10": 0.83,
+        "browsers": 0,
+        "busyTicks": 22296
+      },
+      "exitCode": 0,
+      "report": "reports/v14-art-performance.json",
+      "rafP95Max": 16.8,
+      "wallP95Max": 16.9,
+      "pass": true
+    },
+    {
+      "case": "art-pulse",
+      "wait": [
+        {
+          "utc": "2026-12-18T03:51:15.284558+00:00",
+          "load": [
+            0.3525390625,
+            0.4814453125,
+            0.27490234375
+          ],
+          "logicalCpus": 4,
+          "affinityCpus": 4,
+          "pressure": "some avg10=0.68 avg60=1.46 avg300=2.19 total=17354299\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0",
+          "pressure10": 0.68,
+          "browsers": 0,
+          "busyTicks": 22359,
+          "busyCores": 0.207,
+          "quiet": true
+        },
+        {
+          "utc": "2026-12-18T03:51:18.291282+00:00",
+          "load": [
+            0.32421875,
+            0.47314453125,
+            0.27294921875
+          ],
+          "logicalCpus": 4,
+          "affinityCpus": 4,
+          "pressure": "some avg10=0.45 avg60=1.36 avg300=2.16 total=17363565\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0",
+          "pressure10": 0.45,
+          "browsers": 0,
+          "busyTicks": 22407,
+          "busyCores": 0.16,
+          "quiet": true
+        },
+        {
+          "utc": "2026-12-18T03:51:21.297990+00:00",
+          "load": [
+            0.2978515625,
+            0.46484375,
+            0.27099609375
+          ],
+          "logicalCpus": 4,
+          "affinityCpus": 4,
+          "pressure": "some avg10=0.37 avg60=1.32 avg300=2.14 total=17375050\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0",
+          "pressure10": 0.37,
+          "browsers": 0,
+          "busyTicks": 22436,
+          "busyCores": 0.096,
+          "quiet": true
+        }
+      ],
+      "start": {
+        "utc": "2026-12-18T03:51:21.303167+00:00",
+        "load": [
+          0.2978515625,
+          0.46484375,
+          0.27099609375
+        ],
+        "logicalCpus": 4,
+        "affinityCpus": 4,
+        "pressure": "some avg10=0.37 avg60=1.32 avg300=2.14 total=17375152\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0",
+        "pressure10": 0.37,
+        "browsers": 0,
+        "busyTicks": 22436
+      },
+      "end": {
+        "utc": "2026-12-18T03:52:19.043158+00:00",
+        "load": [
+          0.59228515625,
+          0.52197265625,
+          0.30029296875
+        ],
+        "logicalCpus": 4,
+        "affinityCpus": 4,
+        "pressure": "some avg10=0.48 avg60=1.38 avg300=2.05 total=18723096\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0",
+        "pressure10": 0.48,
+        "browsers": 0,
+        "busyTicks": 25367
+      },
+      "exitCode": 0,
+      "report": "reports/v14-art-performance-pulse.json",
+      "rafP95Max": 16.8,
+      "wallP95Max": 16.9,
+      "pass": true
+    }
+  ],
+  "pass": true
+}

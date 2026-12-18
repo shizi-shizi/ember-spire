@@ -1,0 +1,233 @@
+{
+  "version": "14.0.0",
+  "saveSchema": 3,
+  "counts": {
+    "cards": 143,
+    "relics": 60,
+    "events": 38,
+    "codexEvents": 35,
+    "enemies": 36,
+    "characters": 3,
+    "schema": 3
+  },
+  "pass": true,
+  "selftests": {
+    "engine": {
+      "passed": 84,
+      "total": 84
+    },
+    "cards": {
+      "passed": 19,
+      "total": 19
+    },
+    "depth": {
+      "passed": 34,
+      "total": 34
+    }
+  },
+  "checks": {
+    "v14ContentCounts": true,
+    "bidirectionalPulseReturn": true,
+    "nonFuelledPulseExcluded": true,
+    "cinderstampOrderAndLimit": true,
+    "loopAuditorDebtCleared": true,
+    "legacyV1ThroughV13Migration": true,
+    "battleSaveDefaults": true,
+    "seedDeterminism": true,
+    "weeklySeedStable": true,
+    "weeklyPulseReturnsMigration": true,
+    "codexMilestoneAndToast": true,
+    "weeklyPulseReturnProgress": true,
+    "weeklySettlementIdempotent": true
+  },
+  "schemaMigrations": [
+    {
+      "source": "v1",
+      "schema": 3,
+      "valid": true,
+      "pulseReturnsDefaulted": true
+    },
+    {
+      "source": "v2",
+      "schema": 3,
+      "valid": true,
+      "pulseReturnsDefaulted": true
+    },
+    {
+      "source": "v2.1",
+      "schema": 3,
+      "valid": true,
+      "pulseReturnsDefaulted": true
+    },
+    {
+      "source": "v3",
+      "schema": 3,
+      "valid": true,
+      "pulseReturnsDefaulted": true
+    },
+    {
+      "source": "v4",
+      "schema": 3,
+      "valid": true,
+      "pulseReturnsDefaulted": true
+    },
+    {
+      "source": "v5",
+      "schema": 3,
+      "valid": true,
+      "pulseReturnsDefaulted": true
+    },
+    {
+      "source": "v6",
+      "schema": 3,
+      "valid": true,
+      "pulseReturnsDefaulted": true
+    },
+    {
+      "source": "v7",
+      "schema": 3,
+      "valid": true,
+      "pulseReturnsDefaulted": true
+    },
+    {
+      "source": "v8",
+      "schema": 3,
+      "valid": true,
+      "pulseReturnsDefaulted": true
+    },
+    {
+      "source": "v9",
+      "schema": 3,
+      "valid": true,
+      "pulseReturnsDefaulted": true
+    },
+    {
+      "source": "v10",
+      "schema": 3,
+      "valid": true,
+      "pulseReturnsDefaulted": true
+    },
+    {
+      "source": "v11",
+      "schema": 3,
+      "valid": true,
+      "pulseReturnsDefaulted": true
+    },
+    {
+      "source": "v12",
+      "schema": 3,
+      "valid": true,
+      "pulseReturnsDefaulted": true
+    },
+    {
+      "source": "v13",
+      "schema": 3,
+      "valid": true,
+      "pulseReturnsDefaulted": true
+    }
+  ],
+  "weeklyProgress": {
+    "codex": {
+      "cards": {
+        "found": 9,
+        "total": 143
+      },
+      "relics": {
+        "found": 1,
+        "total": 60
+      },
+      "events": {
+        "found": 0,
+        "total": 35
+      },
+      "enemies": {
+        "found": 0,
+        "total": 36
+      },
+      "fuelledTurns": 2,
+      "fuelledGoal": 10,
+      "pulseTriggers": 0,
+      "pulseLoops": 1,
+      "pulseReturns": 1,
+      "pulseGoal": 10,
+      "pulseReturnGoal": 10,
+      "milestones": [
+        "firstFuelLoop",
+        "firstPulseLoop",
+        "firstPulseReturn"
+      ]
+    },
+    "milestones": [
+      {
+        "id": "firstFuelLoop",
+        "name": "初识回炼",
+        "goal": 1,
+        "current": 1,
+        "done": true
+      },
+      {
+        "id": "tenFuelLoops",
+        "name": "十次续火",
+        "goal": 10,
+        "current": 2,
+        "done": false
+      },
+      {
+        "id": "firstPulseLoop",
+        "name": "脉环初鸣",
+        "goal": 1,
+        "current": 1,
+        "done": true
+      },
+      {
+        "id": "tenPulseLoops",
+        "name": "十次回声",
+        "goal": 10,
+        "current": 1,
+        "done": false
+      },
+      {
+        "id": "firstPulseReturn",
+        "name": "脉回初见",
+        "goal": 1,
+        "current": 1,
+        "done": true
+      },
+      {
+        "id": "tenPulseReturns",
+        "name": "十回脉归",
+        "goal": 10,
+        "current": 1,
+        "done": false
+      }
+    ],
+    "weekly": {
+      "weekKey": "2026-12-14",
+      "seed": 1673439572,
+      "attempts": 3,
+      "wins": 1,
+      "bestAct": 2,
+      "bestFloor": 5,
+      "fuelledTurns": 6,
+      "pulseLoops": 3,
+      "pulseReturns": 1
+    }
+  },
+  "milestoneToast": [
+    "成就达成 · 初识回炼、脉环初鸣、脉回初见"
+  ],
+  "inputHashes": {
+    "js/core.js": "0b3cec732bf3cffb5aa99c08c6e5d8ffad000791eb8362a45fd132edb7fe5203",
+    "js/data/cards.js": "6353965c9e4dcfa19d1d11939a660fb1452453f10e1859a50c34a6fdb8b13a31",
+    "js/data/relics.js": "bfd4d441eff5141a8538d3ea948d63721e16b274894d69965e7c731cacc1bb1e",
+    "js/data/events.js": "bdeccc5d99d475d7566a12fde32f0935db6eb4b0c4314064617af390e15dd158",
+    "js/data/enemies.js": "63fb12e802785a308bdd9560a445b97f18c81502049a088a86c1e456d3beaeef",
+    "js/cards.js": "2bcc6114d4f897ce4e950c8d4aab143c249f23641e86e7cd2f39e39afc5a27e5",
+    "js/relics.js": "14d2f910068a2665483ef74f507ce83ef9023cc87f4e1ad40a784b0bc5960a9c",
+    "js/map.js": "1129db7eb0892915b4bee381ebb6f3042fc82f56404da491041b897693383675",
+    "js/storage.js": "29fc3533394b1222ce44a139cd2e1baa7b54000bc678ac958af87009c4c43729",
+    "js/combat.js": "2d25f5fe0e176cfaffabfaa8f9f1ff49c226d1a9cce83a9c1ce9c2873ec6242e",
+    "js/enemies.js": "1f40aebc8609a899d0e76e2d44b309738d34842d7143fad8cc731c57dca3d8a9",
+    "js/ai.js": "84915668cde4074659b695b40755bef1fff76f6f8d0e32d902ae0413f52a8002"
+  }
+}

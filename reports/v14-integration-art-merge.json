@@ -1,0 +1,196 @@
+{
+  "baseline": "9ba3ec8",
+  "files": [
+    {
+      "path": "assets/manifest.json",
+      "source": "/home/hatch/workspace/goals/goal/hidden_files/work/lanes/v14-art/assets/manifest.json",
+      "sourceSHA256": "c051940f770660acb52943903d1c6bfe60e921af964a1a9e46908f16a1754a37",
+      "targetSHA256": "c051940f770660acb52943903d1c6bfe60e921af964a1a9e46908f16a1754a37",
+      "baselineSHA256": "f8f484159c0600c811ae666339a6b8be410b08eb9862f2e98a4ab7d7bee9ec09",
+      "bytes": 165577
+    },
+    {
+      "path": "assets/actors/v14/pulsewisp.svg",
+      "source": "/home/hatch/workspace/goals/goal/hidden_files/work/lanes/v14-art/assets/actors/v14/pulsewisp.svg",
+      "sourceSHA256": "d2e9c3f30f66b93f68aa0212b65fea3237b29ea98c2dd6f762330e70d923e63e",
+      "targetSHA256": "d2e9c3f30f66b93f68aa0212b65fea3237b29ea98c2dd6f762330e70d923e63e",
+      "baselineSHA256": null,
+      "bytes": 16797
+    },
+    {
+      "path": "assets/actors/v14/loopwarden.svg",
+      "source": "/home/hatch/workspace/goals/goal/hidden_files/work/lanes/v14-art/assets/actors/v14/loopwarden.svg",
+      "sourceSHA256": "326704f1f15da17a171fb9f3f4ac1d54c62743e95c879c1bc8508fab6db38881",
+      "targetSHA256": "326704f1f15da17a171fb9f3f4ac1d54c62743e95c879c1bc8508fab6db38881",
+      "baselineSHA256": null,
+      "bytes": 19501
+    },
+    {
+      "path": "assets/cards/v14/pulsebraid.svg",
+      "source": "/home/hatch/workspace/goals/goal/hidden_files/work/lanes/v14-art/assets/cards/v14/pulsebraid.svg",
+      "sourceSHA256": "397378165b884a3cc30f876f780e681146df543ace37abe49c072fa9806453e4",
+      "targetSHA256": "397378165b884a3cc30f876f780e681146df543ace37abe49c072fa9806453e4",
+      "baselineSHA256": null,
+      "bytes": 2400
+    },
+    {
+      "path": "assets/cards/v14/loopflare.svg",
+      "source": "/home/hatch/workspace/goals/goal/hidden_files/work/lanes/v14-art/assets/cards/v14/loopflare.svg",
+      "sourceSHA256": "5af117bea5e1c8e948001f51f3bdb72517a73fb3502a839052828891e2af2017",
+      "targetSHA256": "5af117bea5e1c8e948001f51f3bdb72517a73fb3502a839052828891e2af2017",
+      "baselineSHA256": null,
+      "bytes": 1738
+    },
+    {
+      "path": "assets/cards/v14/cinderorbit.svg",
+      "source": "/home/hatch/workspace/goals/goal/hidden_files/work/lanes/v14-art/assets/cards/v14/cinderorbit.svg",
+      "sourceSHA256": "b608aef324a860f1cd4401009d017d83cd83d9d54bb7b074d17c10352452f89e",
+      "targetSHA256": "b608aef324a860f1cd4401009d017d83cd83d9d54bb7b074d17c10352452f89e",
+      "baselineSHA256": null,
+      "bytes": 1870
+    },
+    {
+      "path": "assets/cards/v14/ashloop.svg",
+      "source": "/home/hatch/workspace/goals/goal/hidden_files/work/lanes/v14-art/assets/cards/v14/ashloop.svg",
+      "sourceSHA256": "f398f6a5cb1a6bcea84f15c0d5c1b8f535d615ae522e4d6e9175971661c7f065",
+      "targetSHA256": "f398f6a5cb1a6bcea84f15c0d5c1b8f535d615ae522e4d6e9175971661c7f065",
+      "baselineSHA256": null,
+      "bytes": 1853
+    },
+    {
+      "path": "assets/icons/v14/pulsebell.svg",
+      "source": "/home/hatch/workspace/goals/goal/hidden_files/work/lanes/v14-art/assets/icons/v14/pulsebell.svg",
+      "sourceSHA256": "050259da347d3b269fddcd158905b47accd0e245d76eeb9577e3c04f0abe9109",
+      "targetSHA256": "050259da347d3b269fddcd158905b47accd0e245d76eeb9577e3c04f0abe9109",
+      "baselineSHA256": null,
+      "bytes": 725
+    },
+    {
+      "path": "assets/icons/v14/loopcinder.svg",
+      "source": "/home/hatch/workspace/goals/goal/hidden_files/work/lanes/v14-art/assets/icons/v14/loopcinder.svg",
+      "sourceSHA256": "3d148fc09e6e3bd85ff3e50cfcb27cc34538b4079f7ecea0b2cc4079c8357843",
+      "targetSHA256": "3d148fc09e6e3bd85ff3e50cfcb27cc34538b4079f7ecea0b2cc4079c8357843",
+      "baselineSHA256": null,
+      "bytes": 645
+    },
+    {
+      "path": "assets/icons/v14/ashdial.svg",
+      "source": "/home/hatch/workspace/goals/goal/hidden_files/work/lanes/v14-art/assets/icons/v14/ashdial.svg",
+      "sourceSHA256": "79d4f070a020e3eeb5c2bf06058159ff856f11cec5cd6199afbde93365ef8919",
+      "targetSHA256": "79d4f070a020e3eeb5c2bf06058159ff856f11cec5cd6199afbde93365ef8919",
+      "baselineSHA256": null,
+      "bytes": 696
+    },
+    {
+      "path": "assets/scenes/v14/pulsechoir.svg",
+      "source": "/home/hatch/workspace/goals/goal/hidden_files/work/lanes/v14-art/assets/scenes/v14/pulsechoir.svg",
+      "sourceSHA256": "34fcab7650d821771544008cc2f14ecb428820d59f6d0a2412bdae5901e77247",
+      "targetSHA256": "34fcab7650d821771544008cc2f14ecb428820d59f6d0a2412bdae5901e77247",
+      "baselineSHA256": null,
+      "bytes": 4181
+    },
+    {
+      "path": "assets/scenes/v14/loopledger.svg",
+      "source": "/home/hatch/workspace/goals/goal/hidden_files/work/lanes/v14-art/assets/scenes/v14/loopledger.svg",
+      "sourceSHA256": "4661607892f52d0fee6ff7eea8a5d266ec4643df4e54960eda322a8f7a1521c6",
+      "targetSHA256": "4661607892f52d0fee6ff7eea8a5d266ec4643df4e54960eda322a8f7a1521c6",
+      "baselineSHA256": null,
+      "bytes": 3730
+    },
+    {
+      "path": "css/style.css",
+      "source": "/home/hatch/workspace/goals/goal/hidden_files/work/lanes/v14-art/css/style.css",
+      "sourceSHA256": "9b562a64abaa14e9b2318601ece8f9a5cfb3793edf4d08bd6a2e98b34dc15a12",
+      "targetSHA256": "8ba007a304af6bf124338f4bb18a0b2ef219ecc942dfd03c31bfce58beb835df",
+      "baselineSHA256": "813ed3b59db1193688dffdbdbe78be037086754a1ef75e50befc79736142a032",
+      "bytes": 254271
+    },
+    {
+      "path": "js/ui.js",
+      "source": "/home/hatch/workspace/goals/goal/hidden_files/work/lanes/v14-art/js/ui.js",
+      "sourceSHA256": "7357d60fad6916a67af8406e02776b2ac1b3e12a22f16efdc47144ef03ed634f",
+      "targetSHA256": "b51b1ce21cf6493e3ad27e4c94cfe50139d197652832d9a678fcdce50ec30d89",
+      "baselineSHA256": "facc096c60a300ac9e07c3b0e1c4c140fcf4392a8762061b86eed6279a78e6a3",
+      "bytes": 89978
+    },
+    {
+      "path": "tools/v14-art-shots.cjs",
+      "source": "/home/hatch/workspace/goals/goal/hidden_files/work/lanes/v14-art/tools/v14-art-shots.cjs",
+      "sourceSHA256": "c7147c357f9d1a7b0ff12b8e73167499804ae2299d24dd45ad62d433c8d4117f",
+      "targetSHA256": "c7147c357f9d1a7b0ff12b8e73167499804ae2299d24dd45ad62d433c8d4117f",
+      "baselineSHA256": null,
+      "bytes": 9671
+    },
+    {
+      "path": "tools/v14-art-review.py",
+      "source": "/home/hatch/workspace/goals/goal/hidden_files/work/lanes/v14-art/tools/v14-art-review.py",
+      "sourceSHA256": "ea9677cb3de1029bbed7a7f58e60af80c737d213e3bab5bd92a1bdacb49c91d8",
+      "targetSHA256": "ea9677cb3de1029bbed7a7f58e60af80c737d213e3bab5bd92a1bdacb49c91d8",
+      "baselineSHA256": null,
+      "bytes": 1895
+    },
+    {
+      "path": "tools/v14-art-balance.cjs",
+      "source": "/home/hatch/workspace/goals/goal/hidden_files/work/lanes/v14-art/tools/v14-art-balance.cjs",
+      "sourceSHA256": "355d04742586c05f607eee29654b28d15a6fc042e4125636ec28928374fd4bba",
+      "targetSHA256": "355d04742586c05f607eee29654b28d15a6fc042e4125636ec28928374fd4bba",
+      "baselineSHA256": null,
+      "bytes": 12868
+    },
+    {
+      "path": "tools/v14-art-assets.py",
+      "source": "/home/hatch/workspace/goals/goal/hidden_files/work/lanes/v14-art/tools/v14-art-assets.py",
+      "sourceSHA256": "c74466069d76f810444d7f88798ea789f7cc0d204e928079c71579834a2abe82",
+      "targetSHA256": "c74466069d76f810444d7f88798ea789f7cc0d204e928079c71579834a2abe82",
+      "baselineSHA256": null,
+      "bytes": 14164
+    },
+    {
+      "path": "tools/v14-art-engine.cjs",
+      "source": "/home/hatch/workspace/goals/goal/hidden_files/work/lanes/v14-art/tools/v14-art-engine.cjs",
+      "sourceSHA256": "7c8a66b5bcba40217a8e8c377ccb99b79b61e28c7bacf45e2bd262ee4b3fc18c",
+      "targetSHA256": "7c8a66b5bcba40217a8e8c377ccb99b79b61e28c7bacf45e2bd262ee4b3fc18c",
+      "baselineSHA256": null,
+      "bytes": 6857
+    },
+    {
+      "path": "tools/v14-art-offline.cjs",
+      "source": "/home/hatch/workspace/goals/goal/hidden_files/work/lanes/v14-art/tools/v14-art-offline.cjs",
+      "sourceSHA256": "2f75404cc7f689f9f112ad1fa5ec7e5c60f2009902974f9dc21ca7661d0ec4b3",
+      "targetSHA256": "2f75404cc7f689f9f112ad1fa5ec7e5c60f2009902974f9dc21ca7661d0ec4b3",
+      "baselineSHA256": null,
+      "bytes": 12627
+    },
+    {
+      "path": "tools/v14-art-interaction.cjs",
+      "source": "/home/hatch/workspace/goals/goal/hidden_files/work/lanes/v14-art/tools/v14-art-interaction.cjs",
+      "sourceSHA256": "5de149631a616016298af9631f34c6bad128184cf8de606d0687b92710f05e1d",
+      "targetSHA256": "5de149631a616016298af9631f34c6bad128184cf8de606d0687b92710f05e1d",
+      "baselineSHA256": null,
+      "bytes": 7520
+    },
+    {
+      "path": "tools/v14-art-perf.cjs",
+      "source": "/home/hatch/workspace/goals/goal/hidden_files/work/lanes/v14-art/tools/v14-art-perf.cjs",
+      "sourceSHA256": "74f16c3a68f6320e837b0bfbf62dc238979873ae2c3ec9ef074ea6d268cfe17d",
+      "targetSHA256": "74f16c3a68f6320e837b0bfbf62dc238979873ae2c3ec9ef074ea6d268cfe17d",
+      "baselineSHA256": null,
+      "bytes": 8227
+    },
+    {
+      "path": "tools/v14-art-audit.cjs",
+      "source": "/home/hatch/workspace/goals/goal/hidden_files/work/lanes/v14-art/tools/v14-art-audit.cjs",
+      "sourceSHA256": "df83f51cf9206593893428ea1a9c23d1fb76a6e42b57a114e4d840d001fc2549",
+      "targetSHA256": "df83f51cf9206593893428ea1a9c23d1fb76a6e42b57a114e4d840d001fc2549",
+      "baselineSHA256": null,
+      "bytes": 6481
+    }
+  ],
+  "integrationChanges": [
+    "UI: pulseReturns in weekly tally, previous weeks and settlement; new depth cards/events featured first.",
+    "CSS: eight result counters and six milestones preserve all existing effects.",
+    "CSS: three weekly counters, each retaining readable labels and units.",
+    "UI: replay/history recap line includes pulseReturns if nonzero; old recaps remain compatible.",
+    "UI/CSS: explicit pulseledger/ashreturn card surface aliases and concise card-face text preserve full inspection/aria rules."
+  ]
+}

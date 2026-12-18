@@ -111,6 +111,7 @@
    pulseConversion:()=>active&&event==='play'&&context.pulseTriggered&&b.pulsebellTurn!==b.turn,
    afterPulse:()=>active&&event==='burn'&&b.pulseReadyTurn===b.turn&&b.loopcinderTurn!==b.turn,
    recoveredPulse:()=>active&&event==='play'&&context.pulseTriggered&&b.recoveryTurn===b.turn&&b.ashdialTurn!==b.turn,
+   recoveredFuelPulse:()=>active&&event==='play'&&context.pulseTriggered&&b.recoveredFuelPulseTurn===b.turn&&b.cinderstampTurn!==b.turn,
    firstVenomFuel:()=>active&&event==='burn'&&E.cards[card?.id]?.arch==='poison'&&b.pressTurn!==b.turn,
    firstGuardFuel:()=>active&&event==='burn'&&E.cards[card?.id]?.arch==='guard'&&!E.cards[card.id].neutral&&b.loomTurn!==b.turn,
    thirdCard:()=>active&&b.played%3===0,
@@ -156,7 +157,7 @@
     }
    }
   }
-  if(active){if(consumed.has('firstTemperedBattle'))b.hundredfoldUsed=true;if(consumed.has('firstRecovery'))b.returnclaspTurn=b.turn;if(consumed.has('attackFuelToEmber'))b.emberloomTurn=b.turn;if(consumed.has('firstPoisonRecovery'))b.mouldwickTurn=b.turn;if(consumed.has('firstEmberSpend'))b.embersieveTurn=b.turn;if(consumed.has('afterFuelConversion'))b.fuelReturnTurn=b.turn;if(consumed.has('empoweredPlay'))b.empoweredPlayTurn=b.turn;if(consumed.has('recoveredConversion')){b.salvagescaleTurn=b.turn;proc(r,'拾灰秤');}if(consumed.has('carriedFuelConversion'))proc(r,'封火匣');if(consumed.has('afterPulse')){b.loopcinderTurn=b.turn;proc(r,'回环炭芯');}if(consumed.has('recoveredPulse'))b.ashdialTurn=b.turn;}
+  if(active){if(consumed.has('firstTemperedBattle'))b.hundredfoldUsed=true;if(consumed.has('firstRecovery'))b.returnclaspTurn=b.turn;if(consumed.has('attackFuelToEmber'))b.emberloomTurn=b.turn;if(consumed.has('firstPoisonRecovery'))b.mouldwickTurn=b.turn;if(consumed.has('firstEmberSpend'))b.embersieveTurn=b.turn;if(consumed.has('afterFuelConversion'))b.fuelReturnTurn=b.turn;if(consumed.has('empoweredPlay'))b.empoweredPlayTurn=b.turn;if(consumed.has('recoveredConversion')){b.salvagescaleTurn=b.turn;proc(r,'拾灰秤');}if(consumed.has('carriedFuelConversion'))proc(r,'封火匣');if(consumed.has('afterPulse')){b.loopcinderTurn=b.turn;proc(r,'回环炭芯');}if(consumed.has('recoveredPulse'))b.ashdialTurn=b.turn;if(consumed.has('recoveredFuelPulse')){b.cinderstampTurn=b.turn;proc(r,'燃痕签');}}
   if(event==='play'&&active&&card&&card.type==='技能')b.firstSkill=true;
   if(event==='start'&&active&&r.reserveEmber){b.ember=Math.min(12,b.ember+r.reserveEmber);r.reserveEmber=0;}
   if(active)depthTrigger(r,event,context,cardType);

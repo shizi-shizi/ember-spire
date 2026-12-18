@@ -1,0 +1,1032 @@
+{
+  "baseline": "9ba3ec8",
+  "sync": "complete",
+  "files": [
+    {
+      "path": "js/ai.js",
+      "owner": "depth",
+      "baselineSHA256": "623c12022b4b5b0b5e3c3a72b315aee6990b5009ea657080ab3765f7589237d8",
+      "laneSHA256": "84915668cde4074659b695b40755bef1fff76f6f8d0e32d902ae0413f52a8002",
+      "finalSHA256": "84915668cde4074659b695b40755bef1fff76f6f8d0e32d902ae0413f52a8002",
+      "bytes": 12881
+    },
+    {
+      "path": "js/cards.js",
+      "owner": "depth",
+      "baselineSHA256": "fdbec4940fc22f110070288e367bd75911a37b52ba69f02c9c9602cb39d9dca5",
+      "laneSHA256": "2bcc6114d4f897ce4e950c8d4aab143c249f23641e86e7cd2f39e39afc5a27e5",
+      "finalSHA256": "2bcc6114d4f897ce4e950c8d4aab143c249f23641e86e7cd2f39e39afc5a27e5",
+      "bytes": 35725
+    },
+    {
+      "path": "js/combat.js",
+      "owner": "depth",
+      "baselineSHA256": "aa72f47ec99a6834d4d7f20354a3c7073f4a54f720aab556f5183cbcf1d6b796",
+      "laneSHA256": "2d25f5fe0e176cfaffabfaa8f9f1ff49c226d1a9cce83a9c1ce9c2873ec6242e",
+      "finalSHA256": "2d25f5fe0e176cfaffabfaa8f9f1ff49c226d1a9cce83a9c1ce9c2873ec6242e",
+      "bytes": 17075
+    },
+    {
+      "path": "js/core.js",
+      "owner": "depth",
+      "baselineSHA256": "ac1e4453e5be7e5b0174f0e3c1e0901d1381d7eb9ca38e639a62f5f8b613e1ab",
+      "laneSHA256": "0b3cec732bf3cffb5aa99c08c6e5d8ffad000791eb8362a45fd132edb7fe5203",
+      "finalSHA256": "0b3cec732bf3cffb5aa99c08c6e5d8ffad000791eb8362a45fd132edb7fe5203",
+      "bytes": 3105
+    },
+    {
+      "path": "js/data/cards.js",
+      "owner": "depth",
+      "baselineSHA256": "a27d513481b1a1616291b53f3912777f718c183a0ba8622358e25d4b0e603926",
+      "laneSHA256": "6353965c9e4dcfa19d1d11939a660fb1452453f10e1859a50c34a6fdb8b13a31",
+      "finalSHA256": "6353965c9e4dcfa19d1d11939a660fb1452453f10e1859a50c34a6fdb8b13a31",
+      "bytes": 26479
+    },
+    {
+      "path": "js/data/enemies.js",
+      "owner": "depth",
+      "baselineSHA256": "63aff88e451010a4ace019d3d7e263c0f0596cb83fb819dc9e20454786f5c7f7",
+      "laneSHA256": "63fb12e802785a308bdd9560a445b97f18c81502049a088a86c1e456d3beaeef",
+      "finalSHA256": "63fb12e802785a308bdd9560a445b97f18c81502049a088a86c1e456d3beaeef",
+      "bytes": 12239
+    },
+    {
+      "path": "js/data/events.js",
+      "owner": "depth",
+      "baselineSHA256": "9b4bff583e671100c5c83e9b753c8493db7b3347bee5bb0e2859d45fa39050d9",
+      "laneSHA256": "bdeccc5d99d475d7566a12fde32f0935db6eb4b0c4314064617af390e15dd158",
+      "finalSHA256": "bdeccc5d99d475d7566a12fde32f0935db6eb4b0c4314064617af390e15dd158",
+      "bytes": 19409
+    },
+    {
+      "path": "js/data/relics.js",
+      "owner": "depth",
+      "baselineSHA256": "9266ca1164f380ac8f838500d5c051d6337e5dacb28892bbad39c931cc7074a6",
+      "laneSHA256": "bfd4d441eff5141a8538d3ea948d63721e16b274894d69965e7c731cacc1bb1e",
+      "finalSHA256": "bfd4d441eff5141a8538d3ea948d63721e16b274894d69965e7c731cacc1bb1e",
+      "bytes": 13182
+    },
+    {
+      "path": "js/enemies.js",
+      "owner": "depth",
+      "baselineSHA256": "324938dde00238662586013796c904691c1219931d3cee82cf14cffd2cd29066",
+      "laneSHA256": "1f40aebc8609a899d0e76e2d44b309738d34842d7143fad8cc731c57dca3d8a9",
+      "finalSHA256": "1f40aebc8609a899d0e76e2d44b309738d34842d7143fad8cc731c57dca3d8a9",
+      "bytes": 6734
+    },
+    {
+      "path": "js/map.js",
+      "owner": "depth",
+      "baselineSHA256": "e2b4be1d3f94bd7f5310814b43e41615a32a0bb759aaebde35e9c5ef3c99a0ec",
+      "laneSHA256": "1129db7eb0892915b4bee381ebb6f3042fc82f56404da491041b897693383675",
+      "finalSHA256": "1129db7eb0892915b4bee381ebb6f3042fc82f56404da491041b897693383675",
+      "bytes": 10685
+    },
+    {
+      "path": "js/relics.js",
+      "owner": "depth",
+      "baselineSHA256": "973ee0551a1fa062ae31aa89780d4a0e5e1f699e03e8f631ae20127951d2308a",
+      "laneSHA256": "14d2f910068a2665483ef74f507ce83ef9023cc87f4e1ad40a784b0bc5960a9c",
+      "finalSHA256": "14d2f910068a2665483ef74f507ce83ef9023cc87f4e1ad40a784b0bc5960a9c",
+      "bytes": 9568
+    },
+    {
+      "path": "js/storage.js",
+      "owner": "depth",
+      "baselineSHA256": "e9577458b282902db778483d3f5709c4cc662d397ebb51740a8a5e2221c92f21",
+      "laneSHA256": "29fc3533394b1222ce44a139cd2e1baa7b54000bc678ac958af87009c4c43729",
+      "finalSHA256": "29fc3533394b1222ce44a139cd2e1baa7b54000bc678ac958af87009c4c43729",
+      "bytes": 20698
+    },
+    {
+      "path": "tools/v14-depth-engine.cjs",
+      "owner": "depth",
+      "laneSHA256": "b5d91e1b9a41531c0438ec6c2669f49c107efd4e6b6f7d5491184825f673b514",
+      "finalSHA256": "b5d91e1b9a41531c0438ec6c2669f49c107efd4e6b6f7d5491184825f673b514",
+      "bytes": 6540
+    },
+    {
+      "path": "tools/v14-depth-offline.cjs",
+      "owner": "depth",
+      "laneSHA256": "9d92bbc052a25e8ed901683c5f6d949613365ab9fd3e7b61a6cac5ef20e323c5",
+      "finalSHA256": "9d92bbc052a25e8ed901683c5f6d949613365ab9fd3e7b61a6cac5ef20e323c5",
+      "bytes": 12973
+    },
+    {
+      "path": "tools/v14-depth-simulate.cjs",
+      "owner": "depth",
+      "laneSHA256": "0d6eca7e7b4053719b9c8f2aa0f18e3f73304ca9b1e924dcbfa65faafc830eb2",
+      "finalSHA256": "0d6eca7e7b4053719b9c8f2aa0f18e3f73304ca9b1e924dcbfa65faafc830eb2",
+      "bytes": 14040
+    }
+  ],
+  "validation": "passed",
+  "engine": {
+    "command": [
+      "node",
+      "tools/v14-depth-engine.cjs"
+    ],
+    "exitCode": 0,
+    "seconds": 1.794,
+    "log": "shots/v14-depth/engine.log",
+    "output": "{\n  \"pass\": true,\n  \"version\": \"14.0.0\",\n  \"schema\": 3,\n  \"counts\": {\n    \"cards\": 143,\n    \"relics\": 60,\n    \"events\": 38,\n    \"codexEvents\": 35,\n    \"enemies\": 36,\n    \"characters\": 3,\n    \"schema\": 3\n  },\n  \"checks\": {\n    \"v14ContentCounts\": true,\n    \"bidirectionalPulseReturn\": true,\n    \"nonFuelledPulseExcluded\": true,\n    \"cinderstampOrderAndLimit\": true,\n    \"loopAuditorDebtCleared\": true,\n    \"legacyV1ThroughV13Migration\": true,\n    \"battleSaveDefaults\": true,\n    \"seedDeterminism\": true,\n    \"weeklySeedStable\": true,\n    \"weeklyPulseReturnsMigration\": true,\n    \"codexMilestoneAndToast\": true,\n    \"weeklyPulseReturnProgress\": true,\n    \"weeklySettlementIdempotent\": true\n  },\n  \"selftests\": {\n    \"engine\": {\n      \"passed\": 84,\n      \"total\": 84\n    },\n    \"cards\": {\n      \"passed\": 19,\n      \"total\": 19\n    },\n    \"depth\": {\n      \"passed\": 34,\n      \"total\": 34\n    }\n  }\n}\n"
+  },
+  "syntax": {
+    "passed": 15,
+    "total": 15,
+    "results": [
+      {
+        "path": "js/ai.js",
+        "exitCode": 0,
+        "error": ""
+      },
+      {
+        "path": "js/cards.js",
+        "exitCode": 0,
+        "error": ""
+      },
+      {
+        "path": "js/combat.js",
+        "exitCode": 0,
+        "error": ""
+      },
+      {
+        "path": "js/core.js",
+        "exitCode": 0,
+        "error": ""
+      },
+      {
+        "path": "js/data/cards.js",
+        "exitCode": 0,
+        "error": ""
+      },
+      {
+        "path": "js/data/enemies.js",
+        "exitCode": 0,
+        "error": ""
+      },
+      {
+        "path": "js/data/events.js",
+        "exitCode": 0,
+        "error": ""
+      },
+      {
+        "path": "js/data/relics.js",
+        "exitCode": 0,
+        "error": ""
+      },
+      {
+        "path": "js/enemies.js",
+        "exitCode": 0,
+        "error": ""
+      },
+      {
+        "path": "js/map.js",
+        "exitCode": 0,
+        "error": ""
+      },
+      {
+        "path": "js/relics.js",
+        "exitCode": 0,
+        "error": ""
+      },
+      {
+        "path": "js/storage.js",
+        "exitCode": 0,
+        "error": ""
+      },
+      {
+        "path": "tools/v14-depth-engine.cjs",
+        "exitCode": 0,
+        "error": ""
+      },
+      {
+        "path": "tools/v14-depth-offline.cjs",
+        "exitCode": 0,
+        "error": ""
+      },
+      {
+        "path": "tools/v14-depth-simulate.cjs",
+        "exitCode": 0,
+        "error": ""
+      }
+    ]
+  },
+  "balance": {
+    "command": [
+      "node",
+      "tools/v14-depth-simulate.cjs",
+      "1200"
+    ],
+    "exitCode": 0,
+    "seconds": 163.589,
+    "log": "shots/v14-depth/balance.log",
+    "output": "kPercent\": 33.36,\n      \"runs\": 395,\n      \"wins\": 113,\n      \"clearRate\": 28.61,\n      \"meanBurns\": 64.5,\n      \"meanRecovered\": 18.73\n    },\n    \"graft\": {\n      \"offered\": 1184,\n      \"picked\": 397,\n      \"pickPercent\": 33.53,\n      \"runs\": 397,\n      \"wins\": 125,\n      \"clearRate\": 31.49,\n      \"meanBurns\": 61.37,\n      \"meanRecovered\": 16.75\n    },\n    \"rampart\": {\n      \"offered\": 1184,\n      \"picked\": 392,\n      \"pickPercent\": 33.11,\n      \"runs\": 392,\n      \"wins\": 169,\n      \"clearRate\": 43.11,\n      \"meanBurns\": 69.8,\n      \"meanRecovered\": 22.33\n    },\n    \"torch\": {\n      \"offered\": 445,\n      \"picked\": 131,\n      \"pickPercent\": 29.44,\n      \"runs\": 131,\n      \"wins\": 113,\n      \"clearRate\": 86.26,\n      \"meanBurns\": 75.21,\n      \"meanRecovered\": 24.3\n    },\n    \"distill\": {\n      \"offered\": 445,\n      \"picked\": 132,\n      \"pickPercent\": 29.66,\n      \"runs\": 132,\n      \"wins\": 125,\n      \"clearRate\": 94.7,\n      \"meanBurns\": 76.03,\n      \"meanRecovered\": 22.07\n    },\n    \"ironveil\": {\n      \"offered\": 445,\n      \"picked\": 182,\n      \"pickPercent\": 40.9,\n      \"runs\": 182,\n      \"wins\": 169,\n      \"clearRate\": 92.86,\n      \"meanBurns\": 79.49,\n      \"meanRecovered\": 27.76\n    }\n  },\n  \"newContent\": {\n    \"cards\": {\n      \"emberpulse\": {\n        \"offers\": 256,\n        \"offerSlots\": 40365,\n        \"offerPercent\": 0.63,\n        \"deckCopies\": 174,\n        \"runsWithCopy\": 163,\n        \"plays\": 2022\n      },\n      \"cinderloom\": {\n        \"offers\": 297,\n        \"offerSlots\": 40365,\n        \"offerPercent\": 0.74,\n        \"deckCopies\": 267,\n        \"runsWithCopy\": 243,\n        \"plays\": 2358\n      },\n      \"ashweave\": {\n        \"offers\": 275,\n        \"offerSlots\": 40365,\n        \"offerPercent\": 0.68,\n        \"deckCopies\": 79,\n        \"runsWithCopy\": 75,\n        \"plays\": 579\n      },\n      \"returnflame\": {\n        \"offers\": 266,\n        \"offerSlots\": 40365,\n        \"offerPercent\": 0.66,\n        \"deckCopies\": 31,\n        \"runsWithCopy\": 31,\n        \"plays\": 438\n      },\n      \"cinderkey\": {\n        \"offers\": 246,\n        \"offerSlots\": 40365,\n        \"offerPercent\": 0.61,\n        \"deckCopies\": 70,\n        \"runsWithCopy\": 69,\n        \"plays\": 596\n      },\n      \"emberrake\": {\n        \"offers\": 293,\n        \"offerSlots\": 40365,\n        \"offerPercent\": 0.73,\n        \"deckCopies\": 143,\n        \"runsWithCopy\": 135,\n        \"plays\": 1535\n      },\n      \"pulsebraid\": {\n        \"offers\": 241,\n        \"offerSlots\": 40365,\n        \"offerPercent\": 0.6,\n        \"deckCopies\": 144,\n        \"runsWithCopy\": 135,\n        \"plays\": 853\n      },\n      \"loopflare\": {\n        \"offers\": 242,\n        \"offerSlots\": 40365,\n        \"offerPercent\": 0.6,\n        \"deckCopies\": 317,\n        \"runsWithCopy\": 288,\n        \"plays\": 3683\n      },\n      \"cinderorbit\": {\n        \"offers\": 234,\n        \"offerSlots\": 40365,\n        \"offerPercent\": 0.58,\n        \"deckCopies\": 266,\n        \"runsWithCopy\": 240,\n        \"plays\": 3499\n      },\n      \"ashloop\": {\n        \"offers\": 249,\n        \"offerSlots\": 40365,\n        \"offerPercent\": 0.62,\n        \"deckCopies\": 180,\n        \"runsWithCopy\": 168,\n        \"plays\": 1403\n      },\n      \"pulseledger\": {\n        \"offers\": 223,\n        \"offerSlots\": 40365,\n        \"offerPercent\": 0.55,\n        \"deckCopies\": 323,\n        \"runsWithCopy\": 306,\n        \"plays\": 3165\n      },\n      \"ashreturn\": {\n        \"offers\": 238,\n        \"offerSlots\": 40365,\n        \"offerPercent\": 0.59,\n        \"deckCopies\": 194,\n        \"runsWithCopy\": 178,\n        \"plays\": 2118\n      }\n    },\n    \"relics\": {\n      \"salvagescale\": {\n        \"ownedRuns\": 161,\n        \"triggers\": 748\n      },\n      \"embercasket\": {\n        \"ownedRuns\": 300,\n        \"triggers\": 661\n      },\n      \"pulsebell\": {\n        \"ownedRuns\": 253,\n        \"triggers\": 1617\n      },\n      \"loopcinder\": {\n        \"ownedRuns\": 243,\n        \"triggers\": 2346\n      },\n      \"ashdial\": {\n        \"ownedRuns\": 212,\n        \"triggers\": 918\n      },\n      \"cinderstamp\": {\n        \"ownedRuns\": 173,\n        \"triggers\": 310\n      }\n    },\n    \"events\": {\n      \"pulseforge\": {\n        \"visits\": 184,\n        \"selectedChoices\": {\n          \"cinderloom\": 61,\n          \"emberpulse\": 58,\n          \"gold+ember\": 65\n        }\n      },\n      \"sealedember\": {\n        \"visits\": 178,\n        \"selectedChoices\": {\n          \"embercasket\": 147,\n          \"returnflame\": 10,\n          \"salvagescale\": 21\n        }\n      },\n      \"pulsechoir\": {\n        \"visits\": 190,\n        \"selectedChoices\": {\n          \"pulsebell\": 116,\n          \"pulsebraid\": 62,\n          \"gold+ember\": 12\n        }\n      },\n      \"loopledger\": {\n        \"visits\": 194,\n        \"selectedChoices\": {\n          \"loopcinder\": 120,\n          \"loopflare\": 53,\n          \"gold+ember\": 21\n        }\n      },\n      \"turningstitch\": {\n        \"visits\": 184,\n        \"selectedChoices\": {\n          \"pulseledger\": 154,\n          \"cinderstamp\": 26,\n          \"gold+ember\": 4\n        }\n      }\n    },\n    \"enemies\": {\n      \"kilnlistener\": {\n        \"encounters\": 486,\n        \"runs\": 416,\n        \"mechanicTriggers\": 54,\n        \"pulseClears\": 52\n      },\n      \"ashlock\": {\n        \"encounters\": 74,\n        \"runs\": 73,\n        \"mechanicTriggers\": 34,\n        \"pulseClears\": 52\n      },\n      \"pulsewisp\": {\n        \"encounters\": 494,\n        \"runs\": 419,\n        \"mechanicTriggers\": 93,\n        \"pulseClears\": 52\n      },\n      \"loopwarden\": {\n        \"encounters\": 91,\n        \"runs\": 88,\n        \"mechanicTriggers\": 47,\n        \"pulseClears\": 52\n      },\n      \"loopauditor\": {\n        \"encounters\": 585,\n        \"runs\": 478,\n        \"mechanicTriggers\": 485,\n        \"pulseClears\": 52\n      }\n    },\n    \"route\": {\n      \"meanBurns\": 64.66,\n      \"meanConversions\": 22.53,\n      \"meanFuelledTurns\": 5.32,\n      \"meanPulseLoops\": 0.73,\n      \"meanPulseReturns\": 1.18,\n      \"meanRekindles\": 1.54,\n      \"meanEmpowers\": 10.09,\n      \"kilnEchoTriggers\": 514,\n      \"emberPulseTriggers\": 14182,\n      \"pulseLoopTriggers\": 882,\n      \"salvageScaleTriggers\": 748,\n      \"emberCasketTriggers\": 661,\n      \"pulseBellTriggers\": 1617,\n      \"loopCinderTriggers\": 2346,\n      \"ashdialTriggers\": 918,\n      \"pulseReturns\": 1421,\n      \"cinderstampTriggers\": 310,\n      \"loopAuditorPulses\": 485,\n      \"loopAuditorClears\": 52\n    }\n  },\n  \"finale\": {\n    \"runs\": 445,\n    \"wins\": 407,\n    \"clearRate\": 91.46\n  },\n  \"links\": {\n    \"stoke\": {\n      \"name\": \"添薪\",\n      \"runsActive\": 1100,\n      \"triggers\": 2508\n    },\n    \"culture\": {\n      \"name\": \"养孢\",\n      \"runsActive\": 386,\n      \"triggers\": 658\n    },\n    \"forge\": {\n      \"name\": \"叠甲\",\n      \"runsActive\": 450,\n      \"triggers\": 3910\n    },\n    \"fume\": {\n      \"name\": \"毒烟\",\n      \"runsActive\": 873,\n      \"triggers\": 7769\n    },\n    \"temper\": {\n      \"name\": \"热铸\",\n      \"runsActive\": 929,\n      \"triggers\": 11278\n    },\n    \"antidote\": {\n      \"name\": \"药盾\",\n      \"runsActive\": 685,\n      \"triggers\": 1789\n    }\n  },\n  \"rares\": {\n    \"phoenixquill\": {\n      \"runsOwned\": 133,\n      \"triggers\": 1388\n    },\n    \"venompress\": {\n      \"runsOwned\": 149,\n      \"triggers\": 787\n    },\n    \"ironloom\": {\n      \"runsOwned\": 143,\n      \"triggers\": 2034\n    },\n    \"retortseal\": {\n      \"runsOwned\": 274,\n      \"triggers\": 949\n    }\n  },\n  \"deaths\": {\n    \"失忆灯灵\": 55,\n    \"忘川织母\": 580,\n    \"忘川织母 · 反伤\": 29,\n    \"斩灯将\": 9,\n    \"荆冠女史 · 反伤\": 10,\n    \"沉香兽\": 3,\n    \"纸人军\": 10,\n    \"中毒\": 44,\n    \"灼烧爆发\": 6,\n    \"灰约书吏\": 4,\n    \"沉船翁\": 6,\n    \"荆冠女史\": 5,\n    \"无面炉主\": 10,\n    \"红线傀\": 3,\n    \"斩灯将 · 反伤\": 6,\n    \"借火账吏\": 1,\n    \"百裂瓷偶\": 3,\n    \"无面炉主 · 反伤\": 5,\n    \"回账灯吏\": 1,\n    \"折影客\": 2,\n    \"沉香兽 · 反伤\": 1\n  },\n  \"timeouts\": 0,\n  \"checks\": {\n    \"withinClearRateTarget\": true,\n    \"zeroTimeouts\": true,\n    \"heroSpreadUnder15PP\": true,\n    \"allAffixesMet\": true,\n    \"allBoonsPicked\": true,\n    \"allNewCardsOfferedAndPicked\": true,\n    \"allNewCardsPlayed\": true,\n    \"bothNewEventsSeen\": true,\n    \"bothNewEnemiesMet\": true,\n    \"newPulseRouteUsed\": true,\n    \"newRelicEffectsUsed\": true,\n    \"newEnemyMechanicsUsed\": true\n  }\n}\nSimulated 200/1200\nSimulated 400/1200\nSimulated 600/1200\nSimulated 800/1200\nSimulated 1000/1200\nSimulated 1200/1200\n"
+  },
+  "engineResults": {
+    "version": "14.0.0",
+    "saveSchema": 3,
+    "counts": {
+      "cards": 143,
+      "relics": 60,
+      "events": 38,
+      "codexEvents": 35,
+      "enemies": 36,
+      "characters": 3,
+      "schema": 3
+    },
+    "pass": true,
+    "selftests": {
+      "engine": {
+        "passed": 84,
+        "total": 84
+      },
+      "cards": {
+        "passed": 19,
+        "total": 19
+      },
+      "depth": {
+        "passed": 34,
+        "total": 34
+      }
+    },
+    "checks": {
+      "v14ContentCounts": true,
+      "bidirectionalPulseReturn": true,
+      "nonFuelledPulseExcluded": true,
+      "cinderstampOrderAndLimit": true,
+      "loopAuditorDebtCleared": true,
+      "legacyV1ThroughV13Migration": true,
+      "battleSaveDefaults": true,
+      "seedDeterminism": true,
+      "weeklySeedStable": true,
+      "weeklyPulseReturnsMigration": true,
+      "codexMilestoneAndToast": true,
+      "weeklyPulseReturnProgress": true,
+      "weeklySettlementIdempotent": true
+    },
+    "schemaMigrations": [
+      {
+        "source": "v1",
+        "schema": 3,
+        "valid": true,
+        "pulseReturnsDefaulted": true
+      },
+      {
+        "source": "v2",
+        "schema": 3,
+        "valid": true,
+        "pulseReturnsDefaulted": true
+      },
+      {
+        "source": "v2.1",
+        "schema": 3,
+        "valid": true,
+        "pulseReturnsDefaulted": true
+      },
+      {
+        "source": "v3",
+        "schema": 3,
+        "valid": true,
+        "pulseReturnsDefaulted": true
+      },
+      {
+        "source": "v4",
+        "schema": 3,
+        "valid": true,
+        "pulseReturnsDefaulted": true
+      },
+      {
+        "source": "v5",
+        "schema": 3,
+        "valid": true,
+        "pulseReturnsDefaulted": true
+      },
+      {
+        "source": "v6",
+        "schema": 3,
+        "valid": true,
+        "pulseReturnsDefaulted": true
+      },
+      {
+        "source": "v7",
+        "schema": 3,
+        "valid": true,
+        "pulseReturnsDefaulted": true
+      },
+      {
+        "source": "v8",
+        "schema": 3,
+        "valid": true,
+        "pulseReturnsDefaulted": true
+      },
+      {
+        "source": "v9",
+        "schema": 3,
+        "valid": true,
+        "pulseReturnsDefaulted": true
+      },
+      {
+        "source": "v10",
+        "schema": 3,
+        "valid": true,
+        "pulseReturnsDefaulted": true
+      },
+      {
+        "source": "v11",
+        "schema": 3,
+        "valid": true,
+        "pulseReturnsDefaulted": true
+      },
+      {
+        "source": "v12",
+        "schema": 3,
+        "valid": true,
+        "pulseReturnsDefaulted": true
+      },
+      {
+        "source": "v13",
+        "schema": 3,
+        "valid": true,
+        "pulseReturnsDefaulted": true
+      }
+    ],
+    "weeklyProgress": {
+      "codex": {
+        "cards": {
+          "found": 9,
+          "total": 143
+        },
+        "relics": {
+          "found": 1,
+          "total": 60
+        },
+        "events": {
+          "found": 0,
+          "total": 35
+        },
+        "enemies": {
+          "found": 0,
+          "total": 36
+        },
+        "fuelledTurns": 2,
+        "fuelledGoal": 10,
+        "pulseTriggers": 0,
+        "pulseLoops": 1,
+        "pulseReturns": 1,
+        "pulseGoal": 10,
+        "pulseReturnGoal": 10,
+        "milestones": [
+          "firstFuelLoop",
+          "firstPulseLoop",
+          "firstPulseReturn"
+        ]
+      },
+      "milestones": [
+        {
+          "id": "firstFuelLoop",
+          "name": "初识回炼",
+          "goal": 1,
+          "current": 1,
+          "done": true
+        },
+        {
+          "id": "tenFuelLoops",
+          "name": "十次续火",
+          "goal": 10,
+          "current": 2,
+          "done": false
+        },
+        {
+          "id": "firstPulseLoop",
+          "name": "脉环初鸣",
+          "goal": 1,
+          "current": 1,
+          "done": true
+        },
+        {
+          "id": "tenPulseLoops",
+          "name": "十次回声",
+          "goal": 10,
+          "current": 1,
+          "done": false
+        },
+        {
+          "id": "firstPulseReturn",
+          "name": "脉回初见",
+          "goal": 1,
+          "current": 1,
+          "done": true
+        },
+        {
+          "id": "tenPulseReturns",
+          "name": "十回脉归",
+          "goal": 10,
+          "current": 1,
+          "done": false
+        }
+      ],
+      "weekly": {
+        "weekKey": "2026-12-14",
+        "seed": 1673439572,
+        "attempts": 3,
+        "wins": 1,
+        "bestAct": 2,
+        "bestFloor": 5,
+        "fuelledTurns": 6,
+        "pulseLoops": 3,
+        "pulseReturns": 1
+      }
+    },
+    "milestoneToast": [
+      "成就达成 · 初识回炼、脉环初鸣、脉回初见"
+    ],
+    "inputHashes": {
+      "js/core.js": "0b3cec732bf3cffb5aa99c08c6e5d8ffad000791eb8362a45fd132edb7fe5203",
+      "js/data/cards.js": "6353965c9e4dcfa19d1d11939a660fb1452453f10e1859a50c34a6fdb8b13a31",
+      "js/data/relics.js": "bfd4d441eff5141a8538d3ea948d63721e16b274894d69965e7c731cacc1bb1e",
+      "js/data/events.js": "bdeccc5d99d475d7566a12fde32f0935db6eb4b0c4314064617af390e15dd158",
+      "js/data/enemies.js": "63fb12e802785a308bdd9560a445b97f18c81502049a088a86c1e456d3beaeef",
+      "js/cards.js": "2bcc6114d4f897ce4e950c8d4aab143c249f23641e86e7cd2f39e39afc5a27e5",
+      "js/relics.js": "14d2f910068a2665483ef74f507ce83ef9023cc87f4e1ad40a784b0bc5960a9c",
+      "js/map.js": "1129db7eb0892915b4bee381ebb6f3042fc82f56404da491041b897693383675",
+      "js/storage.js": "29fc3533394b1222ce44a139cd2e1baa7b54000bc678ac958af87009c4c43729",
+      "js/combat.js": "2d25f5fe0e176cfaffabfaa8f9f1ff49c226d1a9cce83a9c1ce9c2873ec6242e",
+      "js/enemies.js": "1f40aebc8609a899d0e76e2d44b309738d34842d7143fad8cc731c57dca3d8a9",
+      "js/ai.js": "84915668cde4074659b695b40755bef1fff76f6f8d0e32d902ae0413f52a8002"
+    }
+  },
+  "balanceResults": {
+    "version": "14.0.0",
+    "schema": 3,
+    "baseline": {
+      "version": "13.0.0",
+      "runs": 1200,
+      "wins": 374,
+      "clearRate": 31.17
+    },
+    "policy": "普通难度，沿用 lane 内贪心战斗、路线与奖励策略；新增内容以低权重进入奖励，事件按构筑流派选择，脉回只在先燃牌、实际转化触发脉冲后成功回收时计入。出现率与强度只代表此贪心策略。",
+    "seedSequence": "(i*7919+12345) >>> 0, characters[i%3], archetypes[floor(i/3)%3]",
+    "runs": 1200,
+    "wins": 407,
+    "clearRate": 33.92,
+    "firstThreeSurvival": 100,
+    "characters": {
+      "warden": {
+        "runs": 400,
+        "wins": 131,
+        "clearRate": 32.75
+      },
+      "herbalist": {
+        "runs": 400,
+        "wins": 154,
+        "clearRate": 38.5
+      },
+      "lamplighter": {
+        "runs": 400,
+        "wins": 122,
+        "clearRate": 30.5
+      }
+    },
+    "heroSpreadPP": 8,
+    "archetypes": {
+      "ember": {
+        "runs": 402,
+        "wins": 113,
+        "clearRate": 28.11
+      },
+      "poison": {
+        "runs": 399,
+        "wins": 125,
+        "clearRate": 31.33
+      },
+      "guard": {
+        "runs": 399,
+        "wins": 169,
+        "clearRate": 42.36
+      }
+    },
+    "crossBreakdown": {
+      "warden": {
+        "ember": {
+          "runs": 134,
+          "wins": 32,
+          "clearRate": 23.88
+        },
+        "poison": {
+          "runs": 133,
+          "wins": 43,
+          "clearRate": 32.33
+        },
+        "guard": {
+          "runs": 133,
+          "wins": 56,
+          "clearRate": 42.11
+        }
+      },
+      "herbalist": {
+        "ember": {
+          "runs": 134,
+          "wins": 44,
+          "clearRate": 32.84
+        },
+        "poison": {
+          "runs": 133,
+          "wins": 45,
+          "clearRate": 33.83
+        },
+        "guard": {
+          "runs": 133,
+          "wins": 65,
+          "clearRate": 48.87
+        }
+      },
+      "lamplighter": {
+        "ember": {
+          "runs": 134,
+          "wins": 37,
+          "clearRate": 27.61
+        },
+        "poison": {
+          "runs": 133,
+          "wins": 37,
+          "clearRate": 27.82
+        },
+        "guard": {
+          "runs": 133,
+          "wins": 48,
+          "clearRate": 36.09
+        }
+      }
+    },
+    "meanTurns": 50.93,
+    "meanBattles": 11.55,
+    "meanBurns": 64.66,
+    "meanConversions": 22.53,
+    "meanFuelledConversions": 6.9,
+    "meanFuelledTurns": 5.32,
+    "meanPulseLoops": 0.73,
+    "meanEmpowers": 10.09,
+    "meanRekindles": 1.54,
+    "meanRecovered": 19.05,
+    "affixes": {
+      "elite": {
+        "nodes": 4768,
+        "encounters": 2013,
+        "counts": {
+          "briar": {
+            "shown": 695,
+            "encountered": 295,
+            "encounterPercent": 14.65
+          },
+          "hourglass": {
+            "shown": 687,
+            "encountered": 273,
+            "encounterPercent": 13.56
+          },
+          "levy": {
+            "shown": 655,
+            "encountered": 283,
+            "encounterPercent": 14.06
+          },
+          "fireveil": {
+            "shown": 691,
+            "encountered": 301,
+            "encounterPercent": 14.95
+          },
+          "cinderseal": {
+            "shown": 695,
+            "encountered": 301,
+            "encounterPercent": 14.95
+          },
+          "mirror": {
+            "shown": 643,
+            "encountered": 267,
+            "encounterPercent": 13.26
+          },
+          "tithe": {
+            "shown": 702,
+            "encountered": 293,
+            "encounterPercent": 14.56
+          }
+        }
+      },
+      "boss": {
+        "nodes": 2384,
+        "encounters": 2345,
+        "counts": {
+          "briar": {
+            "shown": 617,
+            "encountered": 610,
+            "encounterPercent": 26.01
+          },
+          "hourglass": {
+            "shown": 604,
+            "encountered": 597,
+            "encounterPercent": 25.46
+          },
+          "levy": {
+            "shown": 585,
+            "encountered": 574,
+            "encounterPercent": 24.48
+          },
+          "fireveil": {
+            "shown": 578,
+            "encountered": 564,
+            "encounterPercent": 24.05
+          }
+        }
+      }
+    },
+    "boons": {
+      "wildfire": {
+        "offered": 1184,
+        "picked": 395,
+        "pickPercent": 33.36,
+        "runs": 395,
+        "wins": 113,
+        "clearRate": 28.61,
+        "meanBurns": 64.5,
+        "meanRecovered": 18.73
+      },
+      "graft": {
+        "offered": 1184,
+        "picked": 397,
+        "pickPercent": 33.53,
+        "runs": 397,
+        "wins": 125,
+        "clearRate": 31.49,
+        "meanBurns": 61.37,
+        "meanRecovered": 16.75
+      },
+      "rampart": {
+        "offered": 1184,
+        "picked": 392,
+        "pickPercent": 33.11,
+        "runs": 392,
+        "wins": 169,
+        "clearRate": 43.11,
+        "meanBurns": 69.8,
+        "meanRecovered": 22.33
+      },
+      "torch": {
+        "offered": 445,
+        "picked": 131,
+        "pickPercent": 29.44,
+        "runs": 131,
+        "wins": 113,
+        "clearRate": 86.26,
+        "meanBurns": 75.21,
+        "meanRecovered": 24.3
+      },
+      "distill": {
+        "offered": 445,
+        "picked": 132,
+        "pickPercent": 29.66,
+        "runs": 132,
+        "wins": 125,
+        "clearRate": 94.7,
+        "meanBurns": 76.03,
+        "meanRecovered": 22.07
+      },
+      "ironveil": {
+        "offered": 445,
+        "picked": 182,
+        "pickPercent": 40.9,
+        "runs": 182,
+        "wins": 169,
+        "clearRate": 92.86,
+        "meanBurns": 79.49,
+        "meanRecovered": 27.76
+      }
+    },
+    "newContent": {
+      "cards": {
+        "emberpulse": {
+          "offers": 256,
+          "offerSlots": 40365,
+          "offerPercent": 0.63,
+          "deckCopies": 174,
+          "runsWithCopy": 163,
+          "plays": 2022
+        },
+        "cinderloom": {
+          "offers": 297,
+          "offerSlots": 40365,
+          "offerPercent": 0.74,
+          "deckCopies": 267,
+          "runsWithCopy": 243,
+          "plays": 2358
+        },
+        "ashweave": {
+          "offers": 275,
+          "offerSlots": 40365,
+          "offerPercent": 0.68,
+          "deckCopies": 79,
+          "runsWithCopy": 75,
+          "plays": 579
+        },
+        "returnflame": {
+          "offers": 266,
+          "offerSlots": 40365,
+          "offerPercent": 0.66,
+          "deckCopies": 31,
+          "runsWithCopy": 31,
+          "plays": 438
+        },
+        "cinderkey": {
+          "offers": 246,
+          "offerSlots": 40365,
+          "offerPercent": 0.61,
+          "deckCopies": 70,
+          "runsWithCopy": 69,
+          "plays": 596
+        },
+        "emberrake": {
+          "offers": 293,
+          "offerSlots": 40365,
+          "offerPercent": 0.73,
+          "deckCopies": 143,
+          "runsWithCopy": 135,
+          "plays": 1535
+        },
+        "pulsebraid": {
+          "offers": 241,
+          "offerSlots": 40365,
+          "offerPercent": 0.6,
+          "deckCopies": 144,
+          "runsWithCopy": 135,
+          "plays": 853
+        },
+        "loopflare": {
+          "offers": 242,
+          "offerSlots": 40365,
+          "offerPercent": 0.6,
+          "deckCopies": 317,
+          "runsWithCopy": 288,
+          "plays": 3683
+        },
+        "cinderorbit": {
+          "offers": 234,
+          "offerSlots": 40365,
+          "offerPercent": 0.58,
+          "deckCopies": 266,
+          "runsWithCopy": 240,
+          "plays": 3499
+        },
+        "ashloop": {
+          "offers": 249,
+          "offerSlots": 40365,
+          "offerPercent": 0.62,
+          "deckCopies": 180,
+          "runsWithCopy": 168,
+          "plays": 1403
+        },
+        "pulseledger": {
+          "offers": 223,
+          "offerSlots": 40365,
+          "offerPercent": 0.55,
+          "deckCopies": 323,
+          "runsWithCopy": 306,
+          "plays": 3165
+        },
+        "ashreturn": {
+          "offers": 238,
+          "offerSlots": 40365,
+          "offerPercent": 0.59,
+          "deckCopies": 194,
+          "runsWithCopy": 178,
+          "plays": 2118
+        }
+      },
+      "relics": {
+        "salvagescale": {
+          "ownedRuns": 161,
+          "triggers": 748
+        },
+        "embercasket": {
+          "ownedRuns": 300,
+          "triggers": 661
+        },
+        "pulsebell": {
+          "ownedRuns": 253,
+          "triggers": 1617
+        },
+        "loopcinder": {
+          "ownedRuns": 243,
+          "triggers": 2346
+        },
+        "ashdial": {
+          "ownedRuns": 212,
+          "triggers": 918
+        },
+        "cinderstamp": {
+          "ownedRuns": 173,
+          "triggers": 310
+        }
+      },
+      "events": {
+        "pulseforge": {
+          "visits": 184,
+          "selectedChoices": {
+            "cinderloom": 61,
+            "emberpulse": 58,
+            "gold+ember": 65
+          }
+        },
+        "sealedember": {
+          "visits": 178,
+          "selectedChoices": {
+            "embercasket": 147,
+            "returnflame": 10,
+            "salvagescale": 21
+          }
+        },
+        "pulsechoir": {
+          "visits": 190,
+          "selectedChoices": {
+            "pulsebell": 116,
+            "pulsebraid": 62,
+            "gold+ember": 12
+          }
+        },
+        "loopledger": {
+          "visits": 194,
+          "selectedChoices": {
+            "loopcinder": 120,
+            "loopflare": 53,
+            "gold+ember": 21
+          }
+        },
+        "turningstitch": {
+          "visits": 184,
+          "selectedChoices": {
+            "pulseledger": 154,
+            "cinderstamp": 26,
+            "gold+ember": 4
+          }
+        }
+      },
+      "enemies": {
+        "kilnlistener": {
+          "encounters": 486,
+          "runs": 416,
+          "mechanicTriggers": 54,
+          "pulseClears": 52
+        },
+        "ashlock": {
+          "encounters": 74,
+          "runs": 73,
+          "mechanicTriggers": 34,
+          "pulseClears": 52
+        },
+        "pulsewisp": {
+          "encounters": 494,
+          "runs": 419,
+          "mechanicTriggers": 93,
+          "pulseClears": 52
+        },
+        "loopwarden": {
+          "encounters": 91,
+          "runs": 88,
+          "mechanicTriggers": 47,
+          "pulseClears": 52
+        },
+        "loopauditor": {
+          "encounters": 585,
+          "runs": 478,
+          "mechanicTriggers": 485,
+          "pulseClears": 52
+        }
+      },
+      "route": {
+        "meanBurns": 64.66,
+        "meanConversions": 22.53,
+        "meanFuelledTurns": 5.32,
+        "meanPulseLoops": 0.73,
+        "meanPulseReturns": 1.18,
+        "meanRekindles": 1.54,
+        "meanEmpowers": 10.09,
+        "kilnEchoTriggers": 514,
+        "emberPulseTriggers": 14182,
+        "pulseLoopTriggers": 882,
+        "salvageScaleTriggers": 748,
+        "emberCasketTriggers": 661,
+        "pulseBellTriggers": 1617,
+        "loopCinderTriggers": 2346,
+        "ashdialTriggers": 918,
+        "pulseReturns": 1421,
+        "cinderstampTriggers": 310,
+        "loopAuditorPulses": 485,
+        "loopAuditorClears": 52
+      }
+    },
+    "finale": {
+      "runs": 445,
+      "wins": 407,
+      "clearRate": 91.46
+    },
+    "links": {
+      "stoke": {
+        "name": "添薪",
+        "runsActive": 1100,
+        "triggers": 2508
+      },
+      "culture": {
+        "name": "养孢",
+        "runsActive": 386,
+        "triggers": 658
+      },
+      "forge": {
+        "name": "叠甲",
+        "runsActive": 450,
+        "triggers": 3910
+      },
+      "fume": {
+        "name": "毒烟",
+        "runsActive": 873,
+        "triggers": 7769
+      },
+      "temper": {
+        "name": "热铸",
+        "runsActive": 929,
+        "triggers": 11278
+      },
+      "antidote": {
+        "name": "药盾",
+        "runsActive": 685,
+        "triggers": 1789
+      }
+    },
+    "rares": {
+      "phoenixquill": {
+        "runsOwned": 133,
+        "triggers": 1388
+      },
+      "venompress": {
+        "runsOwned": 149,
+        "triggers": 787
+      },
+      "ironloom": {
+        "runsOwned": 143,
+        "triggers": 2034
+      },
+      "retortseal": {
+        "runsOwned": 274,
+        "triggers": 949
+      }
+    },
+    "deaths": {
+      "失忆灯灵": 55,
+      "忘川织母": 580,
+      "忘川织母 · 反伤": 29,
+      "斩灯将": 9,
+      "荆冠女史 · 反伤": 10,
+      "沉香兽": 3,
+      "纸人军": 10,
+      "中毒": 44,
+      "灼烧爆发": 6,
+      "灰约书吏": 4,
+      "沉船翁": 6,
+      "荆冠女史": 5,
+      "无面炉主": 10,
+      "红线傀": 3,
+      "斩灯将 · 反伤": 6,
+      "借火账吏": 1,
+      "百裂瓷偶": 3,
+      "无面炉主 · 反伤": 5,
+      "回账灯吏": 1,
+      "折影客": 2,
+      "沉香兽 · 反伤": 1
+    },
+    "timeouts": 0,
+    "checks": {
+      "withinClearRateTarget": true,
+      "zeroTimeouts": true,
+      "heroSpreadUnder15PP": true,
+      "allAffixesMet": true,
+      "allBoonsPicked": true,
+      "allNewCardsOfferedAndPicked": true,
+      "allNewCardsPlayed": true,
+      "bothNewEventsSeen": true,
+      "bothNewEnemiesMet": true,
+      "newPulseRouteUsed": true,
+      "newRelicEffectsUsed": true,
+      "newEnemyMechanicsUsed": true
+    }
+  },
+  "browserMigration": "pending integration build",
+  "integrationHooks": {
+    "weeklyUI": "Add pulseReturns to .weekly-trace .week-tally",
+    "fields": [
+      "run.stats.pulseReturns",
+      "meta.codex.pulseReturns",
+      "weeklyRecords[].pulseReturns"
+    ],
+    "milestones": [
+      "firstPulseReturn / 脉回初见",
+      "tenPulseReturns / 十回脉归"
+    ],
+    "ruleChangesRequired": false
+  }
+}

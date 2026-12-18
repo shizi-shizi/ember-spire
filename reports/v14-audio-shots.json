@@ -1,0 +1,34 @@
+{
+  "test": "audio-settings-shot",
+  "created": "2026-12-18T01:37:20.332Z",
+  "viewport": {
+    "width": 844,
+    "height": 390
+  },
+  "external": [],
+  "failed": [],
+  "errors": [],
+  "pass": true,
+  "browser": "160.0.8195.19",
+  "shot": {
+    "file": "shots/v14-audio/settings-844x390.png",
+    "details": {
+      "title": "设置 · 灯火暂歇",
+      "volume": "0.72",
+      "value": "72%",
+      "controls": [
+        "⛶",
+        "关闭 ×",
+        "♫ 开",
+        "自动全屏：开",
+        "继续旅程",
+        "玩法手札",
+        "状态图鉴",
+        "重看新手引导",
+        "回到主菜单"
+      ]
+    },
+    "bytes": 120839,
+    "sha256": "7b883e392d577251dc06feee7d257e6565bf2c680fb1a4af84a9a3a7045c8272"
+  }
+}

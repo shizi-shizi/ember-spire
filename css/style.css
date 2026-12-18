@@ -1821,21 +1821,21 @@ body:has(.result-stats) #toast.visible{transform:translateY(0)}
 .card[data-card-id="cinderkey"]{--card-illustration:url('../assets/cards/v13/cinderkey.svg');--plate-fit:100% var(--rules-top);--plate-offset:15%}
 .card[data-card-id="ashweave"]{--card-illustration:url('../assets/cards/v13/ashweave.svg');--plate-fit:100% var(--rules-top);--plate-offset:15%}
 .card[data-card-id="returnflame"]{--card-illustration:url('../assets/cards/v13/returnflame.svg');--plate-fit:100% var(--rules-top);--plate-offset:15%}
-/* v13 depth cards share the closest commissioned card illustration. */
-.card[data-card-id="pulsebraid"]{--card-illustration:url('../assets/cards/v13/emberpulse.svg');--plate-fit:100% var(--rules-top);--plate-offset:15%}
-.card[data-card-id="loopflare"]{--card-illustration:url('../assets/cards/v13/returnflame.svg');--plate-fit:100% var(--rules-top);--plate-offset:15%}
-.card[data-card-id="cinderorbit"]{--card-illustration:url('../assets/cards/v13/cinderloom.svg');--plate-fit:100% var(--rules-top);--plate-offset:15%}
-.card[data-card-id="ashloop"]{--card-illustration:url('../assets/cards/v13/ashweave.svg');--plate-fit:100% var(--rules-top);--plate-offset:15%}
+/* Dedicated pulse loop plates, also used by the codex. */
+.card[data-card-id="pulsebraid"]{--card-illustration:url('../assets/cards/v14/pulsebraid.svg');--plate-fit:100% auto;--plate-offset:10%}
+.card[data-card-id="loopflare"]{--card-illustration:url('../assets/cards/v14/loopflare.svg');--plate-fit:100% auto;--plate-offset:10%}
+.card[data-card-id="cinderorbit"]{--card-illustration:url('../assets/cards/v14/cinderorbit.svg');--plate-fit:100% auto;--plate-offset:10%}
+.card[data-card-id="ashloop"]{--card-illustration:url('../assets/cards/v14/ashloop.svg');--plate-fit:100% auto;--plate-offset:10%}
 [data-glossary="relic:salvagescale"],[data-stock="salvagescale"]{--single-stamp:url('../assets/icons/v13/salvagescale.svg')}
 [data-glossary="relic:embercasket"],[data-stock="embercasket"]{--single-stamp:url('../assets/icons/v13/embercasket.svg')}
 :is(.shop-screen,.modal) [data-stock]:is([data-stock="salvagescale"],[data-stock="embercasket"]){--seal:var(--single-stamp) center / 92% no-repeat #3d2720;--seal-ink:transparent;--seal-content:""}
 :is(.battle-relic,.relic-entry,.glossary-entry)[data-glossary]:is([data-glossary$=":salvagescale"],[data-glossary$=":embercasket"]){--relic-art:none}
 
 /* The two event plates are complete square compositions, including the light source. */
-.node-screen.scene:is([data-plate="pulseforge"],[data-plate="sealedember"]) .node-illustration>img{
+.node-screen.scene:is([data-plate="pulseforge"],[data-plate="sealedember"],[data-plate="pulsechoir"],[data-plate="loopledger"]) .node-illustration>img{
  content:normal;object-fit:contain;mask-image:radial-gradient(ellipse closest-side,#000 65%,transparent 101%)
 }
-.node-screen.scene:is([data-plate="pulseforge"],[data-plate="sealedember"]) .node-illustration:after{
+.node-screen.scene:is([data-plate="pulseforge"],[data-plate="sealedember"],[data-plate="pulsechoir"],[data-plate="loopledger"]) .node-illustration:after{
  background:var(--fibre),radial-gradient(ellipse at center,transparent 38%,#07171d96)
 }
 /* Collection leaves and a two-column index. The header is outside the scroll pane. */
@@ -2015,7 +2015,7 @@ body:has(.result-stats) #toast.visible{transform:translateY(0)}
  .node-screen .chest-find p{font-size:11px}
 }
 /* Closing illustration and ledger. No second stats query or change to settlement. */
-.result.scene:has(.result-stats) .result-stats{grid-template-columns:repeat(6,minmax(0,1fr))}
+.result.scene:has(.result-stats) .result-stats{grid-template-columns:repeat(7,minmax(0,1fr))}
 .result.scene:has(.result-stats) .stat{min-width:0}
 .result.scene:has(.result-stats) .stat small{letter-spacing:.03em;white-space:nowrap}
 .result-stats .stat:nth-child(5){background:linear-gradient(155deg,#2361579e,#172b2c)}
@@ -2115,3 +2115,237 @@ body:has(.result-stats) #toast.visible{transform:translateY(0)}
 .glossary-list [data-glossary="v12Loop"]{--status-icon:url('../assets/icons/v13/embercasket.svg')}
 .glossary-list [data-glossary="weekly"]{--status-icon:url('../assets/icons/v7/ember.svg')}
 .glossary-list [data-glossary="depthProgress"]{--status-icon:url('../assets/icons/v13/salvagescale.svg')}
+
+/* v14 · three dies struck into the same bronze. */
+[data-glossary="relic:pulsebell"],[data-stock="pulsebell"]{--single-stamp:url('../assets/icons/v14/pulsebell.svg')}
+[data-glossary="relic:loopcinder"],[data-stock="loopcinder"]{--single-stamp:url('../assets/icons/v14/loopcinder.svg')}
+[data-glossary="relic:ashdial"],[data-stock="ashdial"]{--single-stamp:url('../assets/icons/v14/ashdial.svg')}
+:is(.battle-relic,.relic-entry,.glossary-entry):is([data-glossary="relic:pulsebell"],[data-glossary="relic:loopcinder"],[data-glossary="relic:ashdial"]){--relic-art:none}
+:is(.shop-screen,.modal) :is([data-stock="pulsebell"],[data-stock="loopcinder"],[data-stock="ashdial"]){
+ --seal:var(--single-stamp) center / 90% no-repeat #32251b;--seal-ink:transparent;--seal-content:""
+}
+.glossary-list [data-glossary="pulseLoop"]{--status-icon:url('../assets/icons/v14/loopcinder.svg')}
+
+/* Weekly totals and the corresponding run counters always carry their units. */
+.weekly-trace .week-tally{
+ display:flex;justify-content:space-evenly;width:27%;min-width:150px;gap:3px;border:0;
+ background:none;font-variant-numeric:tabular-nums
+}
+.weekly-trace .week-tally .stat{
+ flex:1;align-items:center;padding:3px 0;gap:2px;
+ border-block:1px solid #b48c5e8a;background:var(--fibre),radial-gradient(ellipse at 50% 100%,#99603778,transparent),#0b1b21;
+ box-shadow:inset 0 0 0 2px #061317,0 3px 5px #071619a3
+}
+.weekly-trace .week-tally small{color:#ebdcc2;font:500 var(--note-size)/1.3 var(--sans);letter-spacing:.08em}
+.weekly-trace .week-tally .cycle-fuel b{color:#a3dece}
+.weekly-trace .week-tally .cycle-pulse,.result-stats .stat.cycle-pulse{
+ background:var(--fibre),var(--halo) center/90% auto no-repeat,radial-gradient(ellipse at 50% 95%,#a44423,#482923 76%);
+ border-color:#da8b51b3
+}
+.result-stats .stat.cycle-pulse b{color:#ffcd80}
+.result-stats .stat:last-child{background:var(--fibre),linear-gradient(130deg,#a77233,#674123 70%);box-shadow:inset 0 0 0 2px #edbf7645}
+.result-stats .stat:last-child small,.result-stats .stat:last-child b{color:#fff0c1}
+.result-stats .stat b{font-variant-numeric:tabular-nums}
+.result.scene:has(.result-stats)>.journey-line{color:#fbce8f;letter-spacing:.06em}
+@media(min-height:521px){
+ .result.scene:has(.result-stats)>.result-stats+.muted{font-size:clamp(12px,1.6vh,17px)}
+ .result.scene:has(.result-stats) .stat{padding-block:clamp(13px,2.9vh,30px)}
+}
+@media(max-height:520px){
+ .result.scene:has(.result-stats) .stat b{font-size:clamp(17px,2.9vw,22px)}
+ .weekly-trace .week-tally b{font-size:22px!important}
+}
+@media(prefers-reduced-motion:no-preference){
+ .result-stats .stat.cycle-pulse b{animation-delay:.12s}
+ .result-stats .stat:last-child b{animation-delay:.18s}
+}
+
+/* The four mileposts share one baseline even at a width of 667px. */
+.honours .kiln-trail{
+ display:grid;grid-template-columns:.66fr repeat(4,minmax(0,1fr));gap:clamp(6px,1.5vw,16px);
+ padding-inline:1.5%;background:var(--fibre),linear-gradient(100deg,#512c20,#172a30 50%,#0c1e24)
+}
+.honours .kiln-trail b{max-width:3.2em;text-align:center;line-height:1.3;text-wrap:balance}
+.honours .kiln-trail span{display:grid;grid-template-columns:1fr auto;align-items:center;gap:5px 1px;white-space:nowrap}
+.honours .kiln-trail em{font:600 var(--copy-size)/1.3 var(--serif)}
+.honours .kiln-trail .lit:before{content:none}
+.honours .kiln-trail small{font:500 var(--note-size)/1 var(--sans);font-variant-numeric:tabular-nums}
+.honours .kiln-trail progress{width:100%;margin:0;grid-area:2/1/3/-1;height:7px}
+.honours .kiln-trail span:nth-of-type(-n+2) progress::-webkit-progress-value{background:linear-gradient(90deg,#396f6b,#a8e2cc)}
+.honours .kiln-trail .lit progress{box-shadow:0 0 7px #ffb45d42}
+.honours .unlock-grid [data-locked="false"]{
+ background:var(--fibre),var(--halo) -14px center/100px auto no-repeat,linear-gradient(107deg,#83391f,#47291f 32%,#1c2d2f 95%);
+ border-color:#d59a55;box-shadow:var(--inlay),inset 3px 0 #e09949
+}
+.honours .unlock-grid [data-locked="false"]:before{box-shadow:0 0 0 3px #311d16,0 0 0 4px #ba854b,0 3px 10px #0b1417}
+.honours .unlock-grid [data-locked="true"]{border-style:solid;border-color:#637c7778}
+.modal .glossary-list .leaf:has(.sighted){
+ background:var(--fibre),linear-gradient(116deg,#1a3334,#403225 84%,#674022);
+ border-color:#ce945f;box-shadow:inset 0 0 0 2px #110e0e80
+}
+.modal .glossary-list .leaf:has(.sighted) .sighted{color:#ffe498;right:7px;top:7px}
+.modal .glossary-list .leaf:not(:has(.sighted)) .swatch{opacity:.8}
+.modal .glossary-list .leaf:has(.swatch){border-inline-start:2px solid #a1b5af}
+.modal .glossary-list .leaf:has(.rare){border-inline-start-color:#88dbcd}
+.modal .glossary-list .leaf:has(.legendary){border-inline-start-color:#ffca73}
+.modal .glossary-list .leaf:hover,.modal .glossary-list .leaf:focus-visible{border-color:#f6cd8a}
+.modal .glossary-list .leaf .swatch{mask-image:linear-gradient(90deg,#000 79%,transparent)}
+@media(min-height:600px){
+ .modal .glossary-list .glossary-entry.leaf{--thumb:clamp(95px,12vw,155px)}
+}
+
+/* Gilded inlays on the branches one can actually take. */
+.map-screen .map-row .map-connections{fill:none;overflow:visible}
+.map-screen .map-row .map-connections g{fill:none}
+.map-screen .map-connections .route-bed{fill:none;opacity:.35;transform:translateY(3px)}
+.map-screen .map-connections polygon{fill:#ffe9aa;stroke:#5a321b;stroke-width:1;paint-order:stroke;stroke-linejoin:round}
+.map-screen .map-connections .route-taken polygon{fill:#92e3cf;stroke:#123a37}
+.map-screen .map-row .map-connections path[data-route="next"]{stroke:#ffda83;stroke-width:3.6;stroke-dasharray:11 4 2 4}
+.map-screen .map-row .map-connections path[data-route="branch"]{stroke:#9fb9af;stroke-width:1.35;stroke-dasharray:1 4;opacity:.49}
+.map-screen .map-row:has(.reachable):before{
+ border:0;inset:-18px -4% 2%;
+ background:radial-gradient(ellipse at 50% 37%,#c36d3540,transparent 68%)
+}
+.map-screen .map-row .map-node:not(.done,.reachable){
+ background:var(--fibre),linear-gradient(140deg,#b2ad89 1%,#4d5c56 17%,#122832 49%,#071820 65%,#304041);
+ box-shadow:inset 0 -3px #051216,0 0 0 2px #0e1b1e,0 0 0 3px #67756f7d,0 5px 7px #010a0e
+}
+.map-screen .map-node:not(.done,.reachable):before{background:radial-gradient(ellipse at 45% 24%,#36494b,#091e26 89%);border-color:#aab29b91}
+.map-screen .map-row .map-node.reachable{
+ background:conic-gradient(from 31deg,#ffdc92,#8c441d,#ffbb5f,#c75c20,#ffdb81,#853614,#ffdc92);
+ box-shadow:inset 0 0 0 1px #411b0d,0 0 0 2px #281812,0 0 0 3px #ffcc6e,0 4px 0 3px #5d321e,0 6px 15px 5px #c4612659
+}
+.map-screen .map-node.reachable:before{
+ inset:2px;border:1px solid #ffdf99;
+ background:radial-gradient(ellipse at 55% 100%,#df7333,#822b15 48%,#3b1e16);
+ box-shadow:inset 0 0 0 2px #532017
+}
+.map-screen .map-node>span{position:relative;z-index:1}
+.map-screen .map-node.reachable small{
+ background:linear-gradient(110deg,#361c16,#77351d,#301b17);
+ border-block:1px solid #ae6c37;line-height:1.18;letter-spacing:.05em;top:calc(100% + 7px)
+}
+.map-screen .map-node.reachable:is(:hover,:focus-visible):before{background:radial-gradient(#ca6529,#872719)}
+.map-screen .map-row .map-node.done{box-shadow:inset 0 -3px #0b2626,0 0 0 2px #091c20,0 0 0 3px #7ebfb196,0 5px 7px #07151c}
+.map-screen .map-row .map-node.done:after{z-index:2;box-shadow:0 0 0 1px #173333}
+.map-screen .map-node.done small{border-bottom:1px solid #60998e}
+
+/* Edge of the ford: a dark heel, warm falloff on the left and cold reflected water. */
+.combat.scene .combatant .portrait{
+ --ground:radial-gradient(ellipse 24% 3.7% at 50% 96%,#010509 30%,#06151afa 60%,transparent),
+ radial-gradient(ellipse 42% 7% at 54% 95%,#061114dc,transparent);
+ --mist:#8fbab66b;--wick:#ff9c4d70;--reeds:75%
+}
+.combat.scene.act2 .combatant .portrait{--mist:#6a9cabc9;--wick:#eda8556b;--reeds:58%}
+.combat.scene .combatant .portrait:before,.combat.scene.act2 .combatant .portrait:before{
+ inset:auto -7% -2%;height:29%;
+ background:url('../assets/scenes/v12/shore.svg') center bottom/85% var(--reeds) no-repeat,
+ radial-gradient(ellipse 24% 14% at 50% 85%,#051014df,transparent),
+ radial-gradient(ellipse 42% 22% at 55% 74%,var(--mist),transparent),
+ radial-gradient(ellipse 22% 59% at 72% 42%,var(--wick),transparent),
+ radial-gradient(ellipse 35% 32% at 30% 65%,#96c0bd61,transparent);
+ mask-image:linear-gradient(90deg,transparent 5%,#000 36% 68%,transparent 96%)
+}
+.combat.scene .hero .portrait:before{transform:scaleX(-1)}
+.combat.scene .enemy:nth-child(even) .portrait:before{background-position:30% bottom,center,center,15% bottom,center;--reeds:49%}
+.combat.scene .enemy[data-portrait="pulsewisp"] .portrait{
+ background:var(--ground),radial-gradient(ellipse 31% 38% at 49% 59%,#f3964999,transparent),
+ radial-gradient(ellipse 45% 42% at 48% 32%,#76d2bf62,transparent)
+}
+.combat.scene .enemy[data-portrait="loopwarden"] .portrait{
+ background:var(--ground),radial-gradient(ellipse 37% 46% at 65% 45%,#ed99426b,transparent),
+ radial-gradient(ellipse 42% 35% at 35% 56%,#addaca69,transparent)
+}
+@media(max-height:650px){
+ .combat.scene .enemy-line:not(:has(.enemy:nth-child(3))) .enemy[data-portrait="loopwarden"] .intent{left:94%}
+ .combat.scene .enemy-line:not(:has(.enemy:nth-child(3))) .enemy[data-portrait="pulsewisp"] .intent{left:87%;font-size:10px}
+ .combat.scene .enemy-line:not(:has(.enemy:nth-child(3))) .enemy[data-portrait="pulsewisp"] .portrait>img{scale:.89}
+}
+
+/* Stamped corners, notched headband and full-width plates. */
+.card:is(.common,.rare,.legendary):not(.swatch) .card-head{
+ background:linear-gradient(90deg,#031017aa,#05141bcc 65%,transparent);text-shadow:0 1px 2px #02090c
+}
+.card:is(.common,.rare,.legendary) .card-foot{border-block-start:1px solid color-mix(in srgb,var(--rarity-metal) 52%,transparent)}
+.card.rare:not(.swatch):before{box-shadow:inset 0 1px #cbfff1aa,inset 0 -2px #18504f,inset 0 0 8px #398b8259}
+.card.legendary:not(.swatch):before{box-shadow:inset 0 1px #ffefb8,inset 0 -2px #96502b,inset 0 0 10px #de962662}
+.card:is(.common,.rare,.legendary) .card-art small{
+ color:var(--rarity-metal);background:linear-gradient(115deg,#081820f7,#081820bb);border-left:2px solid currentColor
+}
+.card:is(.common,.rare,.legendary) .card-art{
+ box-shadow:inset 0 2px 1px #fff2c752,inset 0 -3px #02111491,inset 0 0 12px #050e158c
+}
+@media(max-height:450px){
+ .hand .card:has(.pulse-face){--rules-top:46%}
+ .hand .card:has(.pulse-face) p{font-size:10px;letter-spacing:-.22px;padding-inline:1px}
+}
+
+/* The prize rises out of a lit seam. Reuse its inventory stamp, including on touch. */
+.node-screen[data-plate="chest"] .chest-emblem{
+ position:absolute;z-index:2;left:50%;top:19%;width:min(19%,17vh);aspect-ratio:1;
+ translate:-50% -50%;border-radius:50%;border:2px solid #ffcb78;pointer-events:none;
+ background:var(--single-stamp,url('../assets/icons/v7/ritual.svg')) center/67% no-repeat,
+ var(--halo) center/105% auto no-repeat,radial-gradient(#a5481c,#351e16 68%);
+ box-shadow:inset 0 0 0 3px #49231c,0 0 0 3px #492720,0 0 0 4px #ffd374,0 0 23px 6px #ffbe5778
+}
+.chest-emblem:before,.chest-emblem:after{
+ content:"";position:absolute;top:48%;right:114%;width:83%;height:1px;
+ background:linear-gradient(90deg,transparent,#ffce77);box-shadow:0 3px 8px #fea440
+}
+.chest-emblem:after{left:114%;transform:scaleX(-1)}
+.node-screen[data-plate="chest"] .chest-find{
+ background:var(--fibre),radial-gradient(ellipse at 6% 50%,#ae532b70,transparent 33%),linear-gradient(105deg,#432d22,#0f2228);
+ border-inline-start:2px solid #f7cc83
+}
+.shop-screen .shop-items article{
+ --shelf:#aba784;border:0;box-shadow:0 5px 7px #040d11a8;
+ background:linear-gradient(#c48b5066,#68432c) center bottom/100% 22% no-repeat
+}
+.shop-screen .shop-items article:has(.rare){--shelf:#84c8bc}
+.shop-screen .shop-items article:has(.legendary){--shelf:#f8b35d}
+.shop-screen .shop-items article>button:enabled{
+ border:1px solid #c3955c;border-top-color:var(--shelf);border-radius:1px;
+ background:var(--fibre),linear-gradient(115deg,#542919,#73381e 17%,#39261d 65%,#654026);
+ box-shadow:inset 0 0 0 2px #231914b0,inset 0 3px 0 #f1cb924d;
+ color:#ffde9b;font-variant-numeric:tabular-nums;letter-spacing:.04em
+}
+.shop-screen .shop-items article>button:enabled:is(:hover,:focus-visible){background:var(--fibre),linear-gradient(#985032,#54291b)}
+.shop-screen .shop-relics>.choice{box-shadow:inset 0 0 0 2px #06101487,0 3px 5px #050f16}
+.shop-screen .shop-relics [data-stock] i{border-radius:50%;border-color:#ffcb82}
+.reward-screen .reward-choice{
+ border-inline:1px solid color-mix(in srgb,var(--trim) 42%,#0a161c);
+ background:var(--fibre),linear-gradient(135deg,var(--trim) 4%,transparent 5%) top left/100% 100% no-repeat,
+ radial-gradient(ellipse at 50% 14%,color-mix(in srgb,var(--trim) 30%,transparent),transparent 72%),linear-gradient(#142730e0,#0d1c23f7 71%,#352519)
+}
+.reward-screen .reward-choice .reward-synergy b{letter-spacing:.11em}
+.reward-screen .reward-choice:has(.rare)>.outline{background:var(--fibre),linear-gradient(115deg,#528c80,#bbe9d1 38%,#8ebea4 68%,#649584);border-color:#a9e6d8}
+.reward-screen .reward-choice:has(.legendary)>.outline{background:var(--fibre),linear-gradient(115deg,#ad6333,#ffe2a0,#e59842);border-color:#ffe1a6}
+@media(prefers-reduced-motion:no-preference){
+ .chest-emblem{animation:lift-prize .68s cubic-bezier(.2,.76,.21,1.1) both}
+ @keyframes lift-prize{
+  0%,14%{opacity:0;transform:translateY(120%) scale(.52)}
+  68%{opacity:1;transform:translateY(-8%) scale(1.06)}
+  100%{opacity:1;transform:none}
+ }
+}
+
+.folio-nav button:not([data-glossary-tab="status"]){position:relative}
+.folio-nav button:not([data-glossary-tab="status"]):after{
+ content:"";position:absolute;inset:auto 1px 0;height:2px;pointer-events:none;
+ background:linear-gradient(90deg,#ffcf77 var(--collected,0%),#b7a57529 0)
+}
+.modal .glossary-list{scrollbar-color:#b89259 #0d1a21;scrollbar-width:thin}
+
+/* v14 integration: optional depth progress shares the existing bronze counters. */
+.result.scene:has(.result-stats) .result-stats{grid-template-columns:repeat(8,minmax(0,1fr))}
+.weekly-trace .week-tally .cycle-return,.result-stats .stat.cycle-return{background:var(--fibre),linear-gradient(135deg,#31555cbd,#13292f)}
+.weekly-trace .week-tally .cycle-return b,.result-stats .stat.cycle-return b{color:#d5ece1}
+.honours .kiln-trail{grid-template-columns:4.3em repeat(3,minmax(0,1fr))}
+.honours .kiln-trail>b{grid-row:span 2;align-self:center;max-width:4em}
+@media(min-width:1100px){.honours .kiln-trail{grid-template-columns:5em repeat(6,minmax(0,1fr))}.honours .kiln-trail>b{grid-row:auto}}
+
+.weekly-trace .week-tally{width:34%;min-width:225px}.weekly-trace .week-tally small{white-space:nowrap}
+
+/* Explicit v14 depth aliases retain the authored card plates in the full card surface. */
+.card[data-card-id="pulseledger"]{--card-illustration:url('../assets/cards/guard-knot.svg')}
+.card[data-card-id="ashreturn"]{--card-illustration:url('../assets/cards/ember-lantern.svg')}

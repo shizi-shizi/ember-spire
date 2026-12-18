@@ -1,0 +1,1041 @@
+{
+  "created": "2026-12-18T01:36:35.925219+00:00",
+  "javascript": [
+    {
+      "file": "js/core.js",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "js/cards.js",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "js/enemies.js",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "js/combat.js",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "js/storage.js",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "js/audio.js",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "js/ui.js",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "js/events.js",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "js/relics.js",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "js/map.js",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "js/fx.js",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "js/ai.js",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "js/autotest.js",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "js/data/cards.js",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "js/data/characters.js",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "js/data/enemies.js",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "js/data/relics.js",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "js/data/events.js",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tools/v6-evidence.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tools/v6-fx-evidence.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tools/v7-art-evidence.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tools/v7-card-art.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tools/v7-art-performance.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tools/v7-card-contact.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tools/v7-perf-package-runtime.js",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tools/v7-perf-package-check.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tools/v7-perf-package-proof.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tools/v7-perf-trace.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tools/v7-perf-visual.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tools/v7-perf-io.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tools/v7-perf-portrait-proof.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tools/v8-content-browser.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tools/v8-content-engine.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tools/v8-content-fullscreen.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tools/v8-content-legacy.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tools/v8-content-simulate.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tools/v8-fx-browser.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tools/v8-fx-perf.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tools/v8-fx-smoke.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tools/v8-fx-verify.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tools/v8-merge-regression.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tools/v8-merge-acceptance.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tools/v8-merge-legacy.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tools/v8-merge-hooks.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tools/v8-merge-contracts.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tools/v8-merge-retention.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tools/v9-art-check.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tools/v9-art.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tools/v9-art-package.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tools/v9-depth-simulate.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tools/v9-depth-verify.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tools/v9-depth-engine.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tools/v9-audio-lab.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tools/v9-audio-measure.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tools/v9-audio-frames.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tools/v9-audio-states.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tools/v9-audio-shots.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tools/v9-audio-ablation.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tools/v9-perf-probe.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tools/v9-perf-probe-run.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tools/v9-perf-iterations.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tools/v9-capture-scene-composites.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tools/v9-perf-composite-experiment.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tools/v9-integration-shots.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tools/v9-controls.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tools/v9-depth-offline.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tools/v10-art-shots.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tools/v10-fx-shots.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tools/v10-fx-perf.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tools/v10-fx-offline.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tools/v10-fx-browser.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tools/v10-fx-perf-baseline.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tools/v10-fx-settings.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tools/v10-depth-simulate.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tools/v10-depth-engine.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tools/v10-depth-offline.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tools/v10-depth-seeds.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tools/v10-audio-lab.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tools/v10-audio-measure.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tools/v10-audio-states.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tools/v10-audio-offline.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tools/v10-audio-shots.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tools/v10-integration-check.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tools/v11-fx-offline.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tools/v11-fx-perf.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tools/v11-fx-shots.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tools/v11-depth-engine.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tools/v11-depth-offline.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tools/v11-depth-simulate.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tools/v11-audio-lab.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tools/v11-audio-measure.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tools/v11-audio-offline.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tools/v11-audio-shots.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tools/v12-fx-offline.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tools/v12-fx-perf.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tools/v12-fx-shots.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tools/v12-depth-engine.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tools/v12-depth-offline.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tools/v12-depth-simulate.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tools/v12-audio-lab.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tools/v12-audio-measure.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tools/v12-audio-offline.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tools/v12-audio-shots.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tools/v12-art-balance.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tools/v12-art-interaction.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tools/v12-art-perf.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tools/v12-art-shots.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tools/v12-art-verify-engine.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tools/v12-art-verify-offline.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tools/v12-art-verify-static.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tools/v12-integration-static.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tools/v12-integration-shots.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tools/v12-integration-legacy.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tools/v12-integration-fx-offline.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tools/v12-integration-audio-offline.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tools/v13-art-shots.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tools/v13-art-balance.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tools/v13-art-engine.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tools/v13-art-legacy.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tools/v13-art-perf.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tools/v13-art-interaction.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tools/v13-art-audit.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tools/v13-fx-shots.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tools/v13-fx-perf.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tools/v13-fx-offline.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tools/v13-depth-simulate.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tools/v13-depth-engine.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tools/v13-depth-offline.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tools/v13-depth-static.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tools/v13-audio-offline.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tools/v13-audio-lab.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tools/v13-audio-measure.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tools/v13-audio-shots.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tools/v14-depth-engine.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tools/v14-depth-offline.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tools/v14-depth-simulate.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tools/v14-audio-lab.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tools/v14-audio-measure.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tools/v14-audio-offline.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tools/v14-audio-shots.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tools/v14-art-shots.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tools/v14-art-balance.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tools/v14-art-engine.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tools/v14-art-offline.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tools/v14-art-interaction.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tools/v14-art-perf.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tools/v14-art-audit.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tools/v14-fx-legacy.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tools/v14-fx-offline.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tools/v14-fx-perf.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tools/v14-fx-shots.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tools/v14-integration-audio-hooks.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tools/v14-integration-art-shots.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tools/v14-integration-art-audit.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tools/v14-integration-art-interaction.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tests/harness.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tests/engine.test.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tests/browser.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tests/simulate.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tests/round3-screenshots.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tests/robustness.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tests/assets.test.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tests/rapid-touch.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tests/audio-measure.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tests/v4-acceptance.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tests/simulate-v5.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tests/v5-acceptance.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tests/v5-integration.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tests/v5-performance.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tests/v6-performance.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tests/v6-acceptance.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tests/v7-depth-world.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tests/v7-depth-cards.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tests/v7-depth-simulate.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tests/v7-depth-browser.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tests/v7-depth-integration.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tests/v7-depth-legacy.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tests/v7-depth-fullscreen.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tests/v7-depth-ai.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tests/v7-perf-fx.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tests/v7-perf.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tests/v7-perf-smoke.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tests/v7-acceptance.cjs",
+      "code": 0,
+      "error": ""
+    },
+    {
+      "file": "tests/v7-merge-hooks.cjs",
+      "code": 0,
+      "error": ""
+    }
+  ],
+  "python": [
+    {
+      "file": "build.py",
+      "pass": true
+    },
+    {
+      "file": "tools/matte_portraits.py",
+      "pass": true
+    },
+    {
+      "file": "tools/update_v6_manifest.py",
+      "pass": true
+    },
+    {
+      "file": "tools/v6-matte-proof.py",
+      "pass": true
+    },
+    {
+      "file": "tools/v7-icons.py",
+      "pass": true
+    },
+    {
+      "file": "tools/v7-scene-art.py",
+      "pass": true
+    },
+    {
+      "file": "tools/v7-art-contact.py",
+      "pass": true
+    },
+    {
+      "file": "tools/v7-assemble-art.py",
+      "pass": true
+    },
+    {
+      "file": "tools/v7-art-audit.py",
+      "pass": true
+    },
+    {
+      "file": "tools/v7-merge-audit.py",
+      "pass": true
+    },
+    {
+      "file": "tools/v8-merge-run.py",
+      "pass": true
+    },
+    {
+      "file": "tools/v8-merge-audit.py",
+      "pass": true
+    },
+    {
+      "file": "tools/v8-merge-contact.py",
+      "pass": true
+    },
+    {
+      "file": "tools/v9-art-sheets.py",
+      "pass": true
+    },
+    {
+      "file": "tools/v9-plates.py",
+      "pass": true
+    },
+    {
+      "file": "tools/v10-art.py",
+      "pass": true
+    },
+    {
+      "file": "tools/v12-art-review.py",
+      "pass": true
+    },
+    {
+      "file": "tools/v12-art.py",
+      "pass": true
+    },
+    {
+      "file": "tools/v13-art-review.py",
+      "pass": true
+    },
+    {
+      "file": "tools/v13-art-assets.py",
+      "pass": true
+    },
+    {
+      "file": "tools/v13-art-static.py",
+      "pass": true
+    },
+    {
+      "file": "tools/v13-art-run-perf.py",
+      "pass": true
+    },
+    {
+      "file": "tools/v14-art-review.py",
+      "pass": true
+    },
+    {
+      "file": "tools/v14-art-assets.py",
+      "pass": true
+    },
+    {
+      "file": "tools/v14-integration-art-review.py",
+      "pass": true
+    },
+    {
+      "file": "tools/v14-integration-perf.py",
+      "pass": true
+    },
+    {
+      "file": "tools/v14-integration-art-run.py",
+      "pass": true
+    }
+  ],
+  "tests": {
+    "exitCode": 0,
+    "stdout": "PASS 265 manifest hashes: 230 SVG + 35 WebP; nested references local; all 28 portraits and card art registered.\n\u2714 tests/assets.test.cjs (2512.083444ms)\n{\n  \"version\": \"14.0.0\",\n  \"pass\": true,\n  \"checks\": [\n    {\n      \"name\": \"\u786e\u5b9a\u6027\u5730\u56fe\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"\u53cc\u5e55\u8def\u7ebf\u540412\u5c42\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"\u9996\u5c42\u53ef\u8fbe\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"\u5185\u5bb9\u4e0b\u9650\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"\u89d2\u8272\u521d\u59cb\u724c\u7ec4\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"\u4e09\u6761\u6784\u7b51\u5747\u6709\u591a\u5957\u72ec\u7acb\u724c\u56fe\",\n      \"pass\": true,\n      \"detail\": {\n        \"ember\": [\n          \"ember-seal\",\n          \"ember-lantern\"\n        ],\n        \"poison\": [\n          \"poison-lotus\",\n          \"poison-moth\"\n        ],\n        \"guard\": [\n          \"guard-mirror\",\n          \"guard-knot\"\n        ]\n      }\n    },\n    {\n      \"name\": \"\u6bcf\u5f20\u724c\u6548\u679c\u6587\u6848\u5b58\u5728\",\n      \"pass\": true,\n      \"detail\": []\n    },\n    {\n      \"name\": \"\u9752\u7389\u86ca\u4ec5\u5f3a\u5316\u6bcf\u573a\u6218\u6597\u7684\u9996\u6b21\u65bd\u6bd2\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"\u707c\u70e7\u5728\u654c\u4eba\u884c\u52a8\u540e\u7206\u53d1\u5e76\u5148\u524a\u683c\u6321\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"\u4e2d\u6bd2\u5728\u654c\u4eba\u884c\u52a8\u524d\u65e0\u89c6\u683c\u6321\u4e14\u53ea\u8870\u51cf\u4e00\u5c42\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"\u73a9\u5bb6\u53d7\u5230\u707c\u70e7\u540e\u6709\u5b8c\u6574\u56de\u5408\u5e94\u5bf9\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"\u73a9\u5bb6\u683c\u6321\u53ef\u62b5\u6d88\u56de\u5408\u672b\u707c\u70e7\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"\u4e09\u6d41\u6d3e\u5206\u652f\u6dec\u70bc\u4f1a\u751f\u6210\u4e0d\u540c\u6548\u679c\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"\u707c\u70e7\u548c\u4e2d\u6bd2\u724c\u9762\u89c4\u5219\u6709\u660e\u786e\u533a\u5206\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"\u5361\u724c\u6548\u679c\u5747\u7531\u89c4\u5219\u539f\u8bed\u8986\u76d6\",\n      \"pass\": true,\n      \"detail\": []\n    },\n    {\n      \"name\": \"\u6218\u6597\u62bd5\u5f20\u724c\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"\u71c3\u724c\u751f\u6210\u4f59\u70ec\u5e76\u79fb\u51fa\u5faa\u73af\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"\u591a\u6bb5\u4f24\u5bb3\u7ed3\u7b97\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"\u654c\u65b9\u4e2d\u6bd2\u7ed3\u7b97\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"\u5730\u56fe\u6218\u6597/\u5956\u52b1\u95ed\u73af\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"\u4e8b\u4ef6\u6570\u636e\u53ef\u9009\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"\u4e8b\u4ef6\u6548\u679c\u8fd4\u56de\u5730\u56fe\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"\u5546\u5e97\u5e93\u5b58\u4e0e\u5220\u724c\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"\u7b2c\u4e00\u5e55Boss\u8f6c\u5165\u5e55\u95f4\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"\u7b2c\u4e8c\u5e55Boss\u53ef\u7ed3\u7b97\u80dc\u5229\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"\u5b58\u6863\u8bfb\u5199\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"v2\u5c40\u5185\u5b58\u6863\u53ef\u6062\u590d\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"v1\u5c40\u5185\u5b58\u6863\u8fc1\u79fb\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"\u635f\u574f\u5b58\u6863\u5b89\u5168\u56de\u9000\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"v5\u724c\u6c60\u6570\u91cf\u4e0e\u6d41\u6d3e\u5206\u5e03\",\n      \"pass\": true,\n      \"detail\": {\n        \"ember\": 9,\n        \"poison\": 9,\n        \"guard\": 9,\n        \"neutral\": 10\n      }\n    },\n    {\n      \"name\": \"\u6bcf\u5f20v5\u724c\u5347\u7ea7\u6539\u53d8\u6548\u679c\u6570\u503c\",\n      \"pass\": true,\n      \"detail\": []\n    },\n    {\n      \"name\": \"\u65b0\u724c\u542b\u5148\u5929\u3001\u7559\u624b\u4e0e\u71c3\u724c\u8bcd\u6761\u6570\u636e\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"v10\u4f59\u70ec\u8f6c\u5316\u724c\u4e0e\u5347\u7ea7\u767b\u8bb0\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"v11\u56de\u70bc\u724c\u767b\u8bb0\u4e14\u5347\u7ea7\u6539\u53d8\u724c\u9762\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"\u71c3\u724c\u540e\u4f59\u70ec\u8f6c\u5316\u89e6\u53d1\u7a91\u5fc3\u94ed\u4e0e\u56de\u85aa\u6263\",\n      \"pass\": true,\n      \"detail\": {\n        \"ember\": 2,\n        \"block\": 9,\n        \"fuelledTurns\": 1\n      }\n    },\n    {\n      \"name\": \"v12\u516d\u5f20\u65b0\u724c\u3001\u8109\u51b2\u548c\u56de\u73af\u56fe\u9274\u767b\u8bb0\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"v13\u56db\u5f20\u95ed\u73af\u724c\u4e0e\u5f52\u56de\u5173\u952e\u8bcd\u767b\u8bb0\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"v14\u53cc\u5411\u8109\u56de\u724c\u4e0e\u5173\u952e\u8bcd\u767b\u8bb0\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"\u8109\u51b2\u95ed\u73af\u6309\u5148\u71c3\u3001\u8f6c\u5316\u3001\u518d\u71c3\u987a\u5e8f\u53ea\u8bb0\u4e00\u6b21\",\n      \"pass\": true,\n      \"detail\": {\n        \"pulseTriggers\": 1,\n        \"pulseLoops\": 1,\n        \"ember\": 3,\n        \"block\": 11\n      }\n    },\n    {\n      \"name\": \"\u8109\u56de\u987a\u5e8f\uff1a\u8109\u51b2\u540e\u56de\u6536\u5f972\u683c\u6321\uff0c\u56de\u6536\u540e\u8109\u51b2\u89e6\u53d1\u71c3\u75d5\u7b7e\",\n      \"pass\": true,\n      \"detail\": {\n        \"after\": {\n          \"pulseReturns\": 1,\n          \"block\": 6\n        },\n        \"before\": {\n          \"pulseReturns\": 0,\n          \"cinderstampTurn\": 1\n        }\n      }\n    },\n    {\n      \"name\": \"\u4f59\u70ec\u8109\u51b2\u6309\u5b9e\u9645\u8f6c\u5316\u89e6\u53d1\uff1b\u70c8\u71c3\u652f\u4ed8\u4e0e\u56de\u71c3\u4e0d\u8ba1\",\n      \"pass\": true,\n      \"detail\": {\n        \"normalPulse\": true,\n        \"noEmberPulse\": true,\n        \"flarePaymentExcluded\": true,\n        \"flareConversionCounts\": true,\n        \"rekindleExcludesPulse\": true\n      }\n    },\n    {\n      \"name\": \"\u62fe\u7070\u79e4\u987b\u5148\u56de\u6536\u518d\u8f6c\u5316\u4e14\u6bcf\u56de\u5408\u9650\u4e00\u6b21\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"\u5c01\u706b\u5323\u53ea\u5956\u52b1\u4e0a\u56de\u5408\u56de\u70bc\u540e\u5e26\u5165\u7684\u4f59\u70ec\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"\u52a0\u6743\u5956\u52b1\u65e0\u91cd\u590d\u4e14\u65b0\u724c\u6743\u91cd\u751f\u6548\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"\u5148\u5929\u724c\u8fdb\u5165\u6218\u6597\u8d77\u624b\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"\u7559\u624b\u724c\u4fdd\u7559\u81f3\u4e0b\u4e00\u56de\u5408\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"\u711a\u5c3d\u724c\u9010\u5f20\u89e6\u53d1\u71c3\u724c\u5e76\u6253\u51fa\u672c\u724c\",\n      \"pass\": true,\n      \"detail\": {\n        \"burns\": 4,\n        \"exhaust\": 4\n      }\n    },\n    {\n      \"name\": \"\u711a\u724c\u89e6\u53d1\u81f4\u6b7b\u88ab\u52a8\u65f6\u5148\u5b8c\u6210\u711a\u5c3d\u724c\u7ed3\u7b97\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"\u8346\u8863 \u00b7 \u71c3\u724c\u89e3\u9664\uff0c\u6b21\u56de\u5408\u91cd\u62ab\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"\u50ac\u6f0f \u00b7 \u56de\u6536\u63a8\u8fdf\u66b4\u6012\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"\u7eb8\u7a0e \u00b7 \u7b2c\u4e09\u5f20\u6dfb\u6b8b\u5fc6\uff0c\u71c3\u6280\u80fd\u514d\u7a0e\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"\u9694\u706b \u00b7 \u5148\u71c3\u724c\u518d\u65bd\u52a0\u707c\u70e7\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"\u7cbe\u82f1\u4e0e\u5854\u4e3b\u8bcd\u7f00\u56fa\u5b9a\u79cd\u5b50\u9884\u544a\u4e14\u4e0d\u6d88\u8017\u8def\u7ebf\u968f\u673a\u6570\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"\u8346\u8863 \u00b7 \u8fdb\u9636III\u52a0\u539a\uff0c\u8fdb\u9636V\u987b\u71c3\u653b\u51fb\u62c6\u9664\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"\u50ac\u6f0f \u00b7 \u8fdb\u9636III\u589e\u529b\uff0c\u8fdb\u9636V\u7f29\u77ed\u5012\u8ba1\u65f6\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"\u7eb8\u7a0e \u00b7 \u8fdb\u9636III\u52a0\u76fe\uff0c\u8fdb\u9636V\u63d0\u524d\u6536\u7a0e\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"\u9694\u706b \u00b7 \u8fdb\u9636III\u5ef6\u957f\u5c01\u706b\uff0c\u8fdb\u9636V\u9700\u8981\u8fde\u71c3\u4e24\u5f20\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"\u8fd8\u9b42\u7b14 \u00b7 \u7b2c\u4e8c\u71c3\u81ea\u52a8\u56de\u6536\u5e76\u8fd4\u80fd\u91cf\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"\u767e\u6bd2\u74ee \u00b7 \u5df2\u4e2d\u6bd2\u76ee\u6807\u52a0\u4e94\u5c42\uff0c\u6bcf\u56de\u5408\u4e00\u6b21\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"\u94f8\u8a93\u673a \u00b7 \u683c\u6321\u4e00\u534a\u8f6c\u4f24\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"\u6dfb\u85aa \u00b7 \u71c3\u540e\u70c8\u71c3\u4ec5\u62bd\u4e00\u6b21\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"\u517b\u5b62 \u00b7 \u9996\u6b21\u56de\u6536\u5e7d\u6bd2\u724c\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"\u53e0\u7532 \u00b7 \u7b2c\u4e8c\u71c3\u683c\u6321\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"\u6bd2\u70df \u00b7 \u7b2c\u4e8c\u71c3\u70b9\u71c3\u4e2d\u6bd2\u76ee\u6807\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"\u70ed\u94f8 \u00b7 \u6bcf\u56de\u5408\u4ec5\u9996\u6b21\u56de\u6536\u5f97\u683c\u6321\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"\u836f\u76fe \u00b7 \u9996\u71c3\u6280\u80fd\u4e14\u6709\u6bd2\u654c\u53ef\u6d88\u707c\u70e7\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"\u91ce\u706b \u00b7 \u8fde\u71c3\u62bd\u724c\u8fd4\u80fd\u91cf\uff0c\u56de\u6536\u53e0\u707c\u70e7\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"\u5ac1\u6bd2 \u00b7 \u9996\u71c3\u65bd\u6bd2\uff0c\u70c8\u71c3\u53cd\u566c\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"\u5f52\u5792 \u00b7 \u9996\u56de\u5408\u6263\u80fd\u91cf\uff0c\u9996\u6b21\u56de\u6536\u653b\u5b88\u517c\u5907\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"\u98de\u70ec \u00b7 \u71c3\u724c\u4f24\u654c\uff0c\u4f59\u70ec\u4e0d\u8de8\u56de\u5408\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"\u917f\u9b42 \u00b7 \u56de\u71c3\u65bd\u6bd2\uff0c\u70c8\u71c3\u707c\u8eab\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"\u62ab\u7532 \u00b7 \u964d\u80fd\u91cf\uff0c\u9996\u71c3\u6280\u80fd\u63d0\u4f9b\u683c\u6321\u548c\u53cd\u4f24\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"\u4f59\u70ec\u8f6c\u5316 \u00b7 \u70c8\u71c3\u52a0\u500d\u8f93\u51fa\uff0c\u6d88\u8017\u4e0a\u9650\u4e0d\u53d8\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"\u4f59\u70ec\u56de\u73af \u00b7 \u9996\u6b21\u8f6c\u5316\u8fd4\u70ec\u4e14\u6bcf\u56de\u5408\u91cd\u7f6e\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"\u7a91\u5fc3\u8d26\u9875 \u00b7 \u5361\u724c\u4e0e\u9057\u7269\u953b\u9020\u9009\u9879\u5747\u53ef\u7ed3\u7b97\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"\u5b88\u7089\u76d1 \u00b7 \u707c\u70e7\u540e\u84c4\u529b\u7684\u7cbe\u82f1\u8f6e\u8f6c\u53ef\u7ed3\u7b97\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"\u542c\u7089\u7ae5 \u00b7 \u5b9e\u9645\u4f59\u70ec\u8f6c\u5316\u5378\u53bb\u81f3\u591a6\u84c4\u529b\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"\u9501\u7070\u53f8\u5e93 \u00b7 \u6bcf\u56de\u5408\u9996\u6b21\u56de\u6536\u71c3\u724c\u62c6\u53bb\u81f3\u591a8\u683c\u6321\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"\u6c88\u70ec \u00b7 \u6bcf\u56de\u5408\u9996\u6b21\u71c3\u724c\u83b7\u5f976\u683c\u6321\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"\u4e24\u62cd\u4e4b\u95f4\u4e0e\u5bc4\u5230\u660e\u591c\u7684\u706b \u00b7 \u65b0\u4e8b\u4ef6\u9009\u9879\u53ef\u7ed3\u7b97\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"v13\u8109\u706f\u5996\u4e0e\u56de\u73af\u5b88\u95e8\u4eba\u54cd\u5e94\u8109\u51b2\u65f6\u673a\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"v13\u8109\u73af\u8c23\u4e0e\u56de\u73af\u8d26\u9875\u4e8b\u4ef6\u53ef\u7ed3\u7b97\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"\u963f\u70db\u6bcf\u56de\u5408\u9996\u6b21\u71c3\u724c\u83b7\u5f97\u989d\u5916\u4f59\u70ec\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"\u963f\u70db\u7edd\u5f0f\u707c\u70e7\u865a\u5f31\u4e0e\u683c\u6321\u7ed3\u7b97\",\n      \"pass\": true\n    }\n  ]\n}\n\u2714 tests/engine.test.cjs (1892.658193ms)\n\u2139 tests 2\n\u2139 suites 0\n\u2139 pass 2\n\u2139 fail 0\n\u2139 cancelled 0\n\u2139 skipped 0\n\u2139 todo 0\n\u2139 duration_ms 2681.807637\n",
+    "stderr": ""
+  },
+  "pass": true
+}
