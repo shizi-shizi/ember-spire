@@ -62,7 +62,7 @@
  const keywordPattern=new RegExp(keywordKeys.map(x=>x[0]).sort((a,b)=>b.length-a.length).join('|'),'g');
  function linkedText(value){return E.escape(value).replace(keywordPattern,word=>{const entry=keywordKeys.find(x=>x[0]===word);return '<button class="keyword keyword-link" data-keyword="'+entry[1]+'" data-glossary="'+entry[1]+'" >'+word+'</button>';});}
  // Art-only views of saved collection data. No discovery or unlock writes.
- const eventPlate=id=>['pulsechoir','loopledger'].includes(id)?'scenes/v14/'+id:['pulseforge','sealedember'].includes(id)?'scenes/v13/'+id:'scenes/event';
+ const eventPlate=id=>['pulsechoir','loopledger','pulseforge','sealedember'].includes(id)?'scenes/v15/'+id+'-object':'scenes/event';
  const eventLeaf=id=>{
   if(['pulsechoir','loopledger','pulseforge','sealedember','ferry'].includes(id))return eventPlate(id);
   const signs={well:'regen',mural:'ritual',merchant:'shop',garden:'poison',mirror:'guard',bell:'charge',letter:'junk',sword:'attack',moths:'summon',coin:'chest',tea:'rest',nameweaver:'boss',kilnheart:'ember',debtcollector:'weak',wispbasket:'summon',paperwake:'junk',bridalveil:'ritual',wreckbell:'charge',snakemedicine:'poison',blankbell:'buff',mapfold:'event',emberarchive:'chest',fuelcontract:'burn',ashmarket:'shop',cinderchoir:'summon',kilnreply:'ember',afterfire:'burn',kilnVow:'boss',loomVow:'elite'};

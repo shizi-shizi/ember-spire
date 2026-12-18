@@ -1,0 +1,104 @@
+{
+  "created": "2026-12-18T06:49:37.405Z",
+  "shots": [
+    {
+      "edition": "before",
+      "char": "herbalist",
+      "width": 667,
+      "height": 375,
+      "file": "shots/v15-art/edge/before-herbalist-667.png",
+      "outside": []
+    },
+    {
+      "edition": "before",
+      "char": "lamplighter",
+      "width": 667,
+      "height": 375,
+      "file": "shots/v15-art/edge/before-lamplighter-667.png",
+      "outside": []
+    },
+    {
+      "edition": "before",
+      "char": "herbalist",
+      "width": 844,
+      "height": 390,
+      "file": "shots/v15-art/edge/before-herbalist-844.png",
+      "outside": []
+    },
+    {
+      "edition": "before",
+      "char": "lamplighter",
+      "width": 844,
+      "height": 390,
+      "file": "shots/v15-art/edge/before-lamplighter-844.png",
+      "outside": []
+    },
+    {
+      "edition": "before",
+      "char": "herbalist",
+      "width": 1440,
+      "height": 900,
+      "file": "shots/v15-art/edge/before-herbalist-1440.png",
+      "outside": []
+    },
+    {
+      "edition": "before",
+      "char": "lamplighter",
+      "width": 1440,
+      "height": 900,
+      "file": "shots/v15-art/edge/before-lamplighter-1440.png",
+      "outside": []
+    },
+    {
+      "edition": "after",
+      "char": "herbalist",
+      "width": 667,
+      "height": 375,
+      "file": "shots/v15-art/edge/after-herbalist-667.png",
+      "outside": []
+    },
+    {
+      "edition": "after",
+      "char": "lamplighter",
+      "width": 667,
+      "height": 375,
+      "file": "shots/v15-art/edge/after-lamplighter-667.png",
+      "outside": []
+    },
+    {
+      "edition": "after",
+      "char": "herbalist",
+      "width": 844,
+      "height": 390,
+      "file": "shots/v15-art/edge/after-herbalist-844.png",
+      "outside": []
+    },
+    {
+      "edition": "after",
+      "char": "lamplighter",
+      "width": 844,
+      "height": 390,
+      "file": "shots/v15-art/edge/after-lamplighter-844.png",
+      "outside": []
+    },
+    {
+      "edition": "after",
+      "char": "herbalist",
+      "width": 1440,
+      "height": 900,
+      "file": "shots/v15-art/edge/after-herbalist-1440.png",
+      "outside": []
+    },
+    {
+      "edition": "after",
+      "char": "lamplighter",
+      "width": 1440,
+      "height": 900,
+      "file": "shots/v15-art/edge/after-lamplighter-1440.png",
+      "outside": []
+    }
+  ],
+  "errors": [],
+  "external": [],
+  "pass": true
+}

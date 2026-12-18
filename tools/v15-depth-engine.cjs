@@ -1,0 +1,41 @@
+'use strict';
+const fs=require('node:fs'),crypto=require('node:crypto'),assert=require('node:assert/strict');
+const E=require('../tests/harness.cjs')();
+const hash=file=>crypto.createHash('sha256').update(fs.readFileSync(file)).digest('hex');
+const tests={engine:E.selftest(),cards:E.cardEngineSelftest(),depth:E.depthSelftest()};
+for(const [name,result] of Object.entries(tests))assert(result.pass,name+': '+JSON.stringify(result.checks.filter(x=>!x.pass)));
+const counts={cards:Object.keys(E.cards).length,relics:Object.keys(E.relics).length,events:E.events.length,codexEvents:E.events.filter(e=>!e.requiresFlag).length,enemies:Object.keys(E.enemies).length,characters:Object.keys(E.characters).length,schema:E.SAVE_VERSION};
+assert.equal(E.VERSION,'15.0.0');
+assert.deepEqual(counts,{cards:149,relics:63,events:40,codexEvents:37,enemies:38,characters:3,schema:3});
+assert.equal(Object.values(E.cards).filter(c=>c.v15Card).length,6);
+assert.equal(Object.values(E.relics).filter(r=>['pulsefuse','returncounter','wickrelay'].includes(r.id)).length,3);
+assert(E.events.some(e=>e.id==='pulseweave'&&e.v15Event)&&E.events.some(e=>e.id==='ashcrossing'&&e.v15Event));
+assert(E.enemies.pulseherald?.v15Enemy&&E.enemies.cinderregistrar?.v15Enemy);
+const legacyVersions=['v1','v2','v2.1','v3','v4','v5','v6','v7','v8','v9','v10','v11','v12','v13','v14'];
+const schemaOf=source=>source==='v1'?1:source==='v2'||source==='v2.1'?2:3;
+const schemaMigrations=[];
+for(const [i,source] of legacyVersions.entries()){
+ const schema=schemaOf(source),raw=E.newRun('warden',150001+i,[]);
+ raw.version=source==='v2.1'?2.1:Number(source.slice(1));raw.saveVersion=schema;
+ delete raw.stats.pulseReturns;if(schema<=2)delete raw.challenge;
+ const migrated=E.migrateSave(raw);assert(migrated&&E.validSave(migrated),'migration '+source);
+ assert.equal(migrated.saveVersion,3);assert.equal(migrated.stats.pulseReturns,0);
+ schemaMigrations.push({source,schema:migrated.saveVersion,valid:true,pulseReturnsDefaulted:true});
+}
+const battleSave=E.newRun('warden',150050,[]);battleSave.current={type:'fight'};E.startBattle(battleSave,['cinderregistrar']);
+delete battleSave.battle.recoveryCounterTurn;const migratedBattle=E.migrateSave(battleSave);assert(E.validSave(migratedBattle));assert.equal(migratedBattle.battle.recoveryCounterTurn,0);
+function fight(seed,relics=[],enemy='sentry',char='warden'){const r=E.newRun(char,seed,[]);r.current={type:enemy==='cinderregistrar'?'elite':'fight'};r.relics=relics;E.startBattle(r,[enemy]);const b=r.battle,e=b.enemies[0];e.hp=e.maxHp=500;return {r,b,e};}
+const fuse=fight(150060,['pulsefuse'],'sentry','herbalist');fuse.e.status.poison=2;fuse.b.ember=1;fuse.b.hand=[E.card(fuse.r,'greenstitch')];assert(E.playCard(fuse.r,fuse.b.hand[0].uid,fuse.e.uid));assert.equal(fuse.e.status.poison,6);
+const counter=fight(150061,['returncounter','wickrelay']);counter.b.hand=[E.card(counter.r,'cut')];assert(E.burnCard(counter.r,counter.b.hand[0].uid));counter.b.ember=1;counter.b.hand=[E.card(counter.r,'pulseledger')];assert(E.playCard(counter.r,counter.b.hand[0].uid,counter.e.uid));assert.equal(counter.b.recoveryCounterTurn,counter.b.turn);
+const herald=fight(150062,[],'pulseherald');herald.b.ember=1;herald.b.hand=[E.card(herald.r,'emberpulse')];assert(E.playCard(herald.r,herald.b.hand[0].uid,herald.e.uid));assert.equal(herald.e.status.chargedDamage,3);
+const registrar=fight(150063,[],'cinderregistrar');registrar.e.block=12;registrar.b.hand=[E.card(registrar.r,'cut')];assert(E.burnCard(registrar.r,registrar.b.hand[0].uid));registrar.b.ember=1;registrar.b.hand=[E.card(registrar.r,'pulseledger')];assert(E.playCard(registrar.r,registrar.b.hand[0].uid,registrar.e.uid));assert.equal(registrar.e.block,5);
+const seedA=E.newRun('warden',150070,[]),seedB=E.newRun('warden',150070,[]);assert.deepEqual(seedA.map,seedB.map);assert.equal(seedA.rng,seedB.rng);
+const weekKey='2026-12-14',weeklyA=E.newRun('warden',E.weeklySeed(weekKey),[],0,{type:'weekly',weekKey}),weeklyB=E.newRun('lamplighter',E.weeklySeed(weekKey),[],0,{type:'weekly',weekKey});assert.equal(weeklyA.seed,weeklyB.seed);assert.deepEqual(weeklyA.map,weeklyB.map);
+E.store.set('meta',{shards:25,unlocks:[],weeklyRecords:[{weekKey,seed:E.weeklySeed(weekKey),attempts:2,wins:1,bestAct:2,bestFloor:5,latestResult:'won',latestCharacter:'warden',fuelledTurns:4,pulseLoops:2}]});
+const oldMeta=E.loadMeta();assert.equal(oldMeta.weeklyRecords[0].pulseReturns,0);assert.equal(oldMeta.codex.pulseReturns,0);
+const run=E.newRun('warden',150080,[],0,{type:'weekly',weekKey});run.phase='lost';run.deathCause='verification';run.stats.battles=1;run.stats.fuelledTurns=2;run.stats.pulseLoops=1;run.stats.pulseReturns=1;
+const toast=[];E.UI={toast:message=>toast.push(message)};E.settle(run,oldMeta);const settled=E.loadMeta();assert.equal(settled.codex.pulseReturns,1);assert(settled.codex.milestones.includes('firstPulseReturn'));assert.equal(settled.weeklyRecords[0].attempts,3);assert.equal(settled.weeklyRecords[0].pulseReturns,1);assert.equal(E.depthProgress(settled).weekly.pulseReturns,1);assert(E.depthProgress(settled).nextGoal);
+assert.equal(E.settle(run,settled),0);assert.equal(E.loadMeta().weeklyRecords[0].attempts,3,'weekly settlement remains idempotent');
+const report={version:E.VERSION,saveSchema:E.SAVE_VERSION,counts,pass:true,selftests:Object.fromEntries(Object.entries(tests).map(([name,result])=>[name,{passed:result.checks.filter(c=>c.pass).length,total:result.checks.length}])),checks:{v15ContentCounts:true,rolePools:true,pulseFuse:true,returnCounter:true,wickRelay:true,pulseHerald:true,cinderRegistrar:true,legacyV1ThroughV14Migration:schemaMigrations.length===15&&schemaMigrations.every(x=>x.valid),battleSaveDefaults:true,seedDeterminism:true,weeklySeedStable:true,weeklyPulseReturnsMigration:true,codexMilestoneAndToast:true,weeklyProgressAndNextGoal:true,weeklySettlementIdempotent:true},schemaMigrations,weeklyProgress:E.depthProgress(settled),milestoneToast:toast,inputHashes:Object.fromEntries(['js/core.js','js/data/cards.js','js/data/relics.js','js/data/events.js','js/data/enemies.js','js/cards.js','js/relics.js','js/map.js','js/storage.js','js/combat.js','js/enemies.js','js/ai.js'].map(file=>[file,hash(file)]))};
+fs.mkdirSync('reports',{recursive:true});fs.writeFileSync('reports/v15-depth-engine.json',JSON.stringify(report,null,2)+'\n');
+console.log(JSON.stringify({pass:report.pass,version:report.version,schema:report.saveSchema,counts,checks:report.checks,selftests:report.selftests},null,2));

@@ -144,7 +144,7 @@
   r.deck=c.deck.map(id=>E.card(r,id));if(level>=5)r.deck.push(E.card(r,'debris'));
   if(r.unlocks.includes('heirloom')&&!E.has(r,'bloodwax'))r.relics.push('bloodwax');if(r.unlocks.includes('provisions'))r.gold+=25;r.map=E.generateMap(r);return r;
  };
- E.cardPool=r=>Object.keys(E.cards).filter(id=>!['初始','废牌'].includes(E.cards[id].rarity)&&(!E.cards[id].unlock||r.unlocks.includes(E.cards[id].unlock)));
+ E.cardPool=r=>Object.keys(E.cards).filter(id=>{const card=E.cards[id];return !['初始','废牌'].includes(card.rarity)&&(!card.character&&(!card.unlock||r.unlocks.includes(card.unlock))||card.character===r.char);});
  E.visit=(r,id)=>{const n=r.map.flat().find(v=>v.id===id);if(!n||!E.canVisit(r,n)||r.phase!=='map')return false;r.floor=n.row;r.lane=n.lane;n.done=true;r.current=n;r.phase=n.type;r.shop=null;r.event=null;r.chest=null;
   if(['fight','elite','boss'].includes(n.type)){if(n.type==='boss'){r.bossDamageTaken=false;r.bossClearRecorded=false;}const pool=Object.values(E.enemies).filter(e=>e.act===r.act&&!e.boss&&(n.type==='elite'?e.elite:!e.elite)&&e.id!=='wisp').map(e=>e.id);const ids=[n.type==='boss'?(r.act===1?'kiln':'empress'):E.pick(r,pool)];if(n.type==='fight'&&r.floor>=4&&E.rand(r)<.25)ids.push(E.pick(r,pool));E.startBattle(r,ids);r.codexSeen=r.codexSeen||{enemies:[]};r.codexSeen.enemies.push(...ids.filter(enemyId=>!r.codexSeen.enemies.includes(enemyId)));if(ids.length>1)r.battle.enemies.forEach(e=>{e.hp=e.maxHp=Math.ceil(e.maxHp*.7);});}
   else if(n.type==='shop')E.createShop(r);else if(n.type==='event')E.chooseEvent(r);else if(n.type==='chest')r.chest=E.randomRelic(r);else if(n.type==='rest'&&E.has(r,'nightseed'))r.hp=Math.min(r.maxHp,r.hp+3);return true;

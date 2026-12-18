@@ -3284,9 +3284,95 @@
       "technique": "Project portrait, Pillow recolour, drawn costume and lighting, embedded WebP",
       "derivedFrom": "assets/portraits-ai/rust.webp",
       "sourceSHA256": "f3a734611679d6cfb805e9c8d44d747d9d5f74fe9c0f46cc544c34a9c5a31abe"
+    },
+    {
+      "id": "scenes.v15-art-ground",
+      "path": "assets/scenes/v15-art-ground.svg",
+      "purpose": "v15 original procedural theatre ground",
+      "version": "15.0.0-art",
+      "author": "Ember Spire project",
+      "license": "original-project-art",
+      "source": "tools/v15-art-stage.py; original SVG geometry; no external assets",
+      "sha256": "6ba86257ec7332adf7d5a35a2c14c6d251ab816cecdfb8633efbf42481b0906a"
+    },
+    {
+      "id": "scenes.v15-art-apse",
+      "path": "assets/scenes/v15-art-apse.svg",
+      "purpose": "v15 original procedural boss architectural apse",
+      "version": "15.0.0-art",
+      "author": "Ember Spire project",
+      "license": "original-project-art",
+      "source": "tools/v15-art-stage.py; original SVG geometry; no external assets",
+      "sha256": "9f4b5a8d8432c9205a430d9132a113302f49c1881bd5c9f424dc1c29f699bb9a"
+    },
+    {
+      "id": "scenes.v15.memory-shrine",
+      "path": "assets/scenes/v15/memory-shrine.svg",
+      "purpose": "Original roofed ritual courtyard and stone altar; backdrop for memory event plates",
+      "version": "15.0.0-art",
+      "author": "Ember Spire project — procedural original",
+      "license": "original-project-art",
+      "sha256": "ff4900072f98ee7165ad5c0af9e846bfd6f940a75cb3ec7c24054410530e179d",
+      "bytes": 16807,
+      "source": "tools/v15-art-narrative.py; deterministic original SVG paths, gradients and seeded linework; no external assets"
+    },
+    {
+      "id": "scenes.v15.forgotten-ford",
+      "path": "assets/scenes/v15/forgotten-ford.svg",
+      "purpose": "Original ink-cut ferry crossing, causeway and distant court; act transition and map landmark",
+      "version": "15.0.0-art",
+      "author": "Ember Spire project — procedural original",
+      "license": "original-project-art",
+      "sha256": "de1e4d19cd02f46639a2a07da8443eda769fb734ba06bebb4bc720a85a0ba0a1",
+      "bytes": 24690,
+      "source": "tools/v15-art-narrative.py; deterministic original SVG paths, gradients and seeded linework; no external assets"
+    },
+    {
+      "id": "scenes.v15.pulseforge-object",
+      "path": "assets/scenes/v15/pulseforge-object.svg",
+      "purpose": "Transparent pulseforge object, with scene-matched brass and no medallion or inset backdrop",
+      "version": "15.0.0-art",
+      "author": "Ember Spire project — original procedural geometry",
+      "license": "original-project-art",
+      "source": "tools/v15-art-objects.py; isolates and grades project-original assets/scenes/v13/pulseforge.svg; original sourceSHA256 5efc02716d4de2bdea96b4e0bc95cabb73b42795c2f702647016e5d36f5c4781",
+      "sha256": "e5e9c0cb48e4ac0099716d51cb7d9849c0635180e7dc95be9fd1d64372e1766e",
+      "bytes": 3544
+    },
+    {
+      "id": "scenes.v15.sealedember-object",
+      "path": "assets/scenes/v15/sealedember-object.svg",
+      "purpose": "Transparent sealedember object, with scene-matched brass and no medallion or inset backdrop",
+      "version": "15.0.0-art",
+      "author": "Ember Spire project — original procedural geometry",
+      "license": "original-project-art",
+      "source": "tools/v15-art-objects.py; isolates and grades project-original assets/scenes/v13/sealedember.svg; original sourceSHA256 dfb69883e72486c38b4c8fb17674cf8196c76758c2f037db43561f902c406c90",
+      "sha256": "93060fb93d7f3df4a08204a4264cfc0fe0321ef33d3f46154d184dabdaa47500",
+      "bytes": 2083
+    },
+    {
+      "id": "scenes.v15.pulsechoir-object",
+      "path": "assets/scenes/v15/pulsechoir-object.svg",
+      "purpose": "Transparent pulsechoir object, with scene-matched brass and no medallion or inset backdrop",
+      "version": "15.0.0-art",
+      "author": "Ember Spire project — original procedural geometry",
+      "license": "original-project-art",
+      "source": "tools/v15-art-objects.py; isolates and grades project-original assets/scenes/v14/pulsechoir.svg; original sourceSHA256 34fcab7650d821771544008cc2f14ecb428820d59f6d0a2412bdae5901e77247",
+      "sha256": "d0e03dbb6efb9a761490ee175b072dffa9e451056c5c1f992063fe4f57e38c8a",
+      "bytes": 2416
+    },
+    {
+      "id": "scenes.v15.loopledger-object",
+      "path": "assets/scenes/v15/loopledger-object.svg",
+      "purpose": "Transparent loopledger object, with scene-matched brass and no medallion or inset backdrop",
+      "version": "15.0.0-art",
+      "author": "Ember Spire project — original procedural geometry",
+      "license": "original-project-art",
+      "source": "tools/v15-art-objects.py; isolates and grades project-original assets/scenes/v14/loopledger.svg; original sourceSHA256 4661607892f52d0fee6ff7eea8a5d266ec4643df4e54960eda322a8f7a1521c6",
+      "sha256": "d3594801408d9da72a319b981fba3d3ade15af2d3d29e958e9e6c84ebdd5921b",
+      "bytes": 2293
     }
   ],
-  "assetCount": 265,
+  "assetCount": 273,
   "generatedArt": [
     {
       "id": "portraits-ai.warden",
@@ -3811,7 +3897,7 @@
       "source": "assets/scenes/act2-art5.webp"
     }
   ],
-  "artRevision": "14.0.0-art-r1",
+  "artRevision": "15.0.0-art-r6",
   "embeddedArt": [
     {
       "id": "v10.fibre",

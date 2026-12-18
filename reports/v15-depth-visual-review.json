@@ -1,0 +1,258 @@
+{
+  "version": "15.0.0",
+  "viewport": {
+    "width": 844,
+    "height": 390
+  },
+  "formats": {
+    "folder": 14,
+    "single": 14
+  },
+  "pass": true,
+  "manualReview": {
+    "model": "jarvis gpt-6.1-sol max",
+    "reviewedAt": "2026-12-18T06:06:41.617116+00:00",
+    "contact": "shots/v15-depth/v15-depth-contact.png",
+    "reviewedGroups": [
+      "4 V15 cards",
+      "3 V15 relics",
+      "2 V15 enemies",
+      "2 V15 events",
+      "weekly progress",
+      "codex progress",
+      "milestone toast"
+    ],
+    "observations": [
+      "all captures are 844x390",
+      "folder and single views show the same intended content",
+      "modal borders, title bars, body copy, buttons and return controls remain inside the viewport",
+      "no blank capture, broken image, clipped primary subject, horizontal overflow, or obstructed action control observed"
+    ]
+  },
+  "shots": [
+    {
+      "format": "folder",
+      "path": "shots/v15-depth/folder-card-cinderhandoff.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 328014,
+      "sha256": "439995487008ccbb1d8c4b29330b5a73588363f24924cb255f1c5fdd3a625c56"
+    },
+    {
+      "format": "folder",
+      "path": "shots/v15-depth/folder-card-emberhinge.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 334038,
+      "sha256": "94020a1a49e4c645902218e4a454926ca53bc82661d75e74a2413adab4d941ed"
+    },
+    {
+      "format": "folder",
+      "path": "shots/v15-depth/folder-card-greenstitch.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 334700,
+      "sha256": "759d50fb91272db5e2fb3f06a2286b9c6aa6994f31ef2ecb6db66178fd153af7"
+    },
+    {
+      "format": "folder",
+      "path": "shots/v15-depth/folder-card-wickchorus.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 327123,
+      "sha256": "7aea4d0480decb3b4ccb6395e02a2c4e1bdd81beb6b6d14968966d822418f678"
+    },
+    {
+      "format": "folder",
+      "path": "shots/v15-depth/folder-codex-progress.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 268062,
+      "sha256": "13b3b8631afed4df10be7485f6665062bb8beb34f206d9c203571a8eb7a98616"
+    },
+    {
+      "format": "folder",
+      "path": "shots/v15-depth/folder-enemy-cinderregistrar.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 234713,
+      "sha256": "e713709b2ae36c8d65b68015287e398ba3a24f5a6b0f487c6ae8209d25c153f2"
+    },
+    {
+      "format": "folder",
+      "path": "shots/v15-depth/folder-enemy-pulseherald.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 226395,
+      "sha256": "aabe2004c95544009e5aef62246306615bd121e0a0fe47b1ea05e24d8411572b"
+    },
+    {
+      "format": "folder",
+      "path": "shots/v15-depth/folder-event-ashcrossing.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 491383,
+      "sha256": "34dd0756120663fecad1a1bda9252e380358a6f5b35212c0561d69f0d7696128"
+    },
+    {
+      "format": "folder",
+      "path": "shots/v15-depth/folder-event-pulseweave.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 489722,
+      "sha256": "205a8033d22d9dcdc21d631e0615eb70796e8cf1b9dedaab4800862543943431"
+    },
+    {
+      "format": "folder",
+      "path": "shots/v15-depth/folder-milestone-toast.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 475714,
+      "sha256": "ddebf7c5ff7c470de97ec0432e952769b924dad3ad73c72c06f1abedfbfb8889"
+    },
+    {
+      "format": "folder",
+      "path": "shots/v15-depth/folder-relic-pulsefuse.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 219441,
+      "sha256": "80d5cf5318edf4bf77f976f16f9f0ffa0f7b731ffeb541b11def0f4e57da162a"
+    },
+    {
+      "format": "folder",
+      "path": "shots/v15-depth/folder-relic-returncounter.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 219937,
+      "sha256": "32f03ecbfff7f75ac9ef0145fea9b4a06529358c35b4c52a79d581633b716a82"
+    },
+    {
+      "format": "folder",
+      "path": "shots/v15-depth/folder-relic-wickrelay.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 219560,
+      "sha256": "00e9dd17bf80ae1f74a94045f399cbf1cab9b244079e1e36c217c955345fd11a"
+    },
+    {
+      "format": "folder",
+      "path": "shots/v15-depth/folder-weekly-progress.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 489919,
+      "sha256": "8f7902b8e1acbb1376eb638354111db6dd14b569a34f0efe36cd4039529eb0ca"
+    },
+    {
+      "format": "single",
+      "path": "shots/v15-depth/single-card-cinderhandoff.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 328014,
+      "sha256": "439995487008ccbb1d8c4b29330b5a73588363f24924cb255f1c5fdd3a625c56"
+    },
+    {
+      "format": "single",
+      "path": "shots/v15-depth/single-card-emberhinge.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 334038,
+      "sha256": "94020a1a49e4c645902218e4a454926ca53bc82661d75e74a2413adab4d941ed"
+    },
+    {
+      "format": "single",
+      "path": "shots/v15-depth/single-card-greenstitch.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 334700,
+      "sha256": "759d50fb91272db5e2fb3f06a2286b9c6aa6994f31ef2ecb6db66178fd153af7"
+    },
+    {
+      "format": "single",
+      "path": "shots/v15-depth/single-card-wickchorus.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 327123,
+      "sha256": "7aea4d0480decb3b4ccb6395e02a2c4e1bdd81beb6b6d14968966d822418f678"
+    },
+    {
+      "format": "single",
+      "path": "shots/v15-depth/single-codex-progress.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 268062,
+      "sha256": "13b3b8631afed4df10be7485f6665062bb8beb34f206d9c203571a8eb7a98616"
+    },
+    {
+      "format": "single",
+      "path": "shots/v15-depth/single-enemy-cinderregistrar.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 234713,
+      "sha256": "e713709b2ae36c8d65b68015287e398ba3a24f5a6b0f487c6ae8209d25c153f2"
+    },
+    {
+      "format": "single",
+      "path": "shots/v15-depth/single-enemy-pulseherald.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 226395,
+      "sha256": "aabe2004c95544009e5aef62246306615bd121e0a0fe47b1ea05e24d8411572b"
+    },
+    {
+      "format": "single",
+      "path": "shots/v15-depth/single-event-ashcrossing.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 491383,
+      "sha256": "34dd0756120663fecad1a1bda9252e380358a6f5b35212c0561d69f0d7696128"
+    },
+    {
+      "format": "single",
+      "path": "shots/v15-depth/single-event-pulseweave.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 489722,
+      "sha256": "205a8033d22d9dcdc21d631e0615eb70796e8cf1b9dedaab4800862543943431"
+    },
+    {
+      "format": "single",
+      "path": "shots/v15-depth/single-milestone-toast.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 475714,
+      "sha256": "ddebf7c5ff7c470de97ec0432e952769b924dad3ad73c72c06f1abedfbfb8889"
+    },
+    {
+      "format": "single",
+      "path": "shots/v15-depth/single-relic-pulsefuse.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 219441,
+      "sha256": "80d5cf5318edf4bf77f976f16f9f0ffa0f7b731ffeb541b11def0f4e57da162a"
+    },
+    {
+      "format": "single",
+      "path": "shots/v15-depth/single-relic-returncounter.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 219937,
+      "sha256": "32f03ecbfff7f75ac9ef0145fea9b4a06529358c35b4c52a79d581633b716a82"
+    },
+    {
+      "format": "single",
+      "path": "shots/v15-depth/single-relic-wickrelay.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 219560,
+      "sha256": "00e9dd17bf80ae1f74a94045f399cbf1cab9b244079e1e36c217c955345fd11a"
+    },
+    {
+      "format": "single",
+      "path": "shots/v15-depth/single-weekly-progress.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 489919,
+      "sha256": "8f7902b8e1acbb1376eb638354111db6dd14b569a34f0efe36cd4039529eb0ca"
+    }
+  ]
+}

@@ -1,0 +1,974 @@
+{
+  "created": "2026-12-18T07:21:38.348505+00:00",
+  "round": "r7",
+  "modelDispatchLabel": "jarvis gpt-6.1-sol max",
+  "baseline": "v14 f52dd4e / 14.0.0",
+  "reviewBasis": "Manually inspected every before/after pair in four viewport contact sheets. Re-opened the final 667x375 hand and trio shots at full size after adjusting intent-label placement. Manually inspected the 15 final authored event screenshots across the three landscape viewports.",
+  "pass": true,
+  "pairCount": 50,
+  "pairReviews": [
+    {
+      "scene": "menu",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "before": "shots/v15-art/before/menu-667.png",
+      "after": "shots/v15-art/after/menu-667.png",
+      "manualReview": "pass",
+      "clipping": false,
+      "occlusion": false,
+      "overflow": false,
+      "stickerLikeMismatch": false
+    },
+    {
+      "scene": "combat",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "before": "shots/v15-art/before/combat-667.png",
+      "after": "shots/v15-art/after/combat-667.png",
+      "manualReview": "pass",
+      "clipping": false,
+      "occlusion": false,
+      "overflow": false,
+      "stickerLikeMismatch": false
+    },
+    {
+      "scene": "hand",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "before": "shots/v15-art/before/hand-667.png",
+      "after": "shots/v15-art/after/hand-667.png",
+      "manualReview": "pass",
+      "clipping": false,
+      "occlusion": false,
+      "overflow": false,
+      "stickerLikeMismatch": false
+    },
+    {
+      "scene": "hand2",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "before": "shots/v15-art/before/hand2-667.png",
+      "after": "shots/v15-art/after/hand2-667.png",
+      "manualReview": "pass",
+      "clipping": false,
+      "occlusion": false,
+      "overflow": false,
+      "stickerLikeMismatch": false
+    },
+    {
+      "scene": "boss",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "before": "shots/v15-art/before/boss-667.png",
+      "after": "shots/v15-art/after/boss-667.png",
+      "manualReview": "pass",
+      "clipping": false,
+      "occlusion": false,
+      "overflow": false,
+      "stickerLikeMismatch": false
+    },
+    {
+      "scene": "boss2",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "before": "shots/v15-art/before/boss2-667.png",
+      "after": "shots/v15-art/after/boss2-667.png",
+      "manualReview": "pass",
+      "clipping": false,
+      "occlusion": false,
+      "overflow": false,
+      "stickerLikeMismatch": false
+    },
+    {
+      "scene": "trio",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "before": "shots/v15-art/before/trio-667.png",
+      "after": "shots/v15-art/after/trio-667.png",
+      "manualReview": "pass",
+      "clipping": false,
+      "occlusion": false,
+      "overflow": false,
+      "stickerLikeMismatch": false
+    },
+    {
+      "scene": "map",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "before": "shots/v15-art/before/map-667.png",
+      "after": "shots/v15-art/after/map-667.png",
+      "manualReview": "pass",
+      "clipping": false,
+      "occlusion": false,
+      "overflow": false,
+      "stickerLikeMismatch": false
+    },
+    {
+      "scene": "map2",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "before": "shots/v15-art/before/map2-667.png",
+      "after": "shots/v15-art/after/map2-667.png",
+      "manualReview": "pass",
+      "clipping": false,
+      "occlusion": false,
+      "overflow": false,
+      "stickerLikeMismatch": false
+    },
+    {
+      "scene": "interlude",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "before": "shots/v15-art/before/interlude-667.png",
+      "after": "shots/v15-art/after/interlude-667.png",
+      "manualReview": "pass",
+      "clipping": false,
+      "occlusion": false,
+      "overflow": false,
+      "stickerLikeMismatch": false
+    },
+    {
+      "scene": "event",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "before": "shots/v15-art/before/event-667.png",
+      "after": "shots/v15-art/after/event-667.png",
+      "manualReview": "pass",
+      "clipping": false,
+      "occlusion": false,
+      "overflow": false,
+      "stickerLikeMismatch": false
+    },
+    {
+      "scene": "event2",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "before": "shots/v15-art/before/event2-667.png",
+      "after": "shots/v15-art/after/event2-667.png",
+      "manualReview": "pass",
+      "clipping": false,
+      "occlusion": false,
+      "overflow": false,
+      "stickerLikeMismatch": false
+    },
+    {
+      "scene": "shop",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "before": "shots/v15-art/before/shop-667.png",
+      "after": "shots/v15-art/after/shop-667.png",
+      "manualReview": "pass",
+      "clipping": false,
+      "occlusion": false,
+      "overflow": false,
+      "stickerLikeMismatch": false
+    },
+    {
+      "scene": "reward",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "before": "shots/v15-art/before/reward-667.png",
+      "after": "shots/v15-art/after/reward-667.png",
+      "manualReview": "pass",
+      "clipping": false,
+      "occlusion": false,
+      "overflow": false,
+      "stickerLikeMismatch": false
+    },
+    {
+      "scene": "victory",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "before": "shots/v15-art/before/victory-667.png",
+      "after": "shots/v15-art/after/victory-667.png",
+      "manualReview": "pass",
+      "clipping": false,
+      "occlusion": false,
+      "overflow": false,
+      "stickerLikeMismatch": false
+    },
+    {
+      "scene": "defeat",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "before": "shots/v15-art/before/defeat-667.png",
+      "after": "shots/v15-art/after/defeat-667.png",
+      "manualReview": "pass",
+      "clipping": false,
+      "occlusion": false,
+      "overflow": false,
+      "stickerLikeMismatch": false
+    },
+    {
+      "scene": "menu",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "before": "shots/v15-art/before/menu-844.png",
+      "after": "shots/v15-art/after/menu-844.png",
+      "manualReview": "pass",
+      "clipping": false,
+      "occlusion": false,
+      "overflow": false,
+      "stickerLikeMismatch": false
+    },
+    {
+      "scene": "combat",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "before": "shots/v15-art/before/combat-844.png",
+      "after": "shots/v15-art/after/combat-844.png",
+      "manualReview": "pass",
+      "clipping": false,
+      "occlusion": false,
+      "overflow": false,
+      "stickerLikeMismatch": false
+    },
+    {
+      "scene": "hand",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "before": "shots/v15-art/before/hand-844.png",
+      "after": "shots/v15-art/after/hand-844.png",
+      "manualReview": "pass",
+      "clipping": false,
+      "occlusion": false,
+      "overflow": false,
+      "stickerLikeMismatch": false
+    },
+    {
+      "scene": "hand2",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "before": "shots/v15-art/before/hand2-844.png",
+      "after": "shots/v15-art/after/hand2-844.png",
+      "manualReview": "pass",
+      "clipping": false,
+      "occlusion": false,
+      "overflow": false,
+      "stickerLikeMismatch": false
+    },
+    {
+      "scene": "boss",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "before": "shots/v15-art/before/boss-844.png",
+      "after": "shots/v15-art/after/boss-844.png",
+      "manualReview": "pass",
+      "clipping": false,
+      "occlusion": false,
+      "overflow": false,
+      "stickerLikeMismatch": false
+    },
+    {
+      "scene": "boss2",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "before": "shots/v15-art/before/boss2-844.png",
+      "after": "shots/v15-art/after/boss2-844.png",
+      "manualReview": "pass",
+      "clipping": false,
+      "occlusion": false,
+      "overflow": false,
+      "stickerLikeMismatch": false
+    },
+    {
+      "scene": "trio",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "before": "shots/v15-art/before/trio-844.png",
+      "after": "shots/v15-art/after/trio-844.png",
+      "manualReview": "pass",
+      "clipping": false,
+      "occlusion": false,
+      "overflow": false,
+      "stickerLikeMismatch": false
+    },
+    {
+      "scene": "map",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "before": "shots/v15-art/before/map-844.png",
+      "after": "shots/v15-art/after/map-844.png",
+      "manualReview": "pass",
+      "clipping": false,
+      "occlusion": false,
+      "overflow": false,
+      "stickerLikeMismatch": false
+    },
+    {
+      "scene": "map2",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "before": "shots/v15-art/before/map2-844.png",
+      "after": "shots/v15-art/after/map2-844.png",
+      "manualReview": "pass",
+      "clipping": false,
+      "occlusion": false,
+      "overflow": false,
+      "stickerLikeMismatch": false
+    },
+    {
+      "scene": "interlude",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "before": "shots/v15-art/before/interlude-844.png",
+      "after": "shots/v15-art/after/interlude-844.png",
+      "manualReview": "pass",
+      "clipping": false,
+      "occlusion": false,
+      "overflow": false,
+      "stickerLikeMismatch": false
+    },
+    {
+      "scene": "event",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "before": "shots/v15-art/before/event-844.png",
+      "after": "shots/v15-art/after/event-844.png",
+      "manualReview": "pass",
+      "clipping": false,
+      "occlusion": false,
+      "overflow": false,
+      "stickerLikeMismatch": false
+    },
+    {
+      "scene": "event2",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "before": "shots/v15-art/before/event2-844.png",
+      "after": "shots/v15-art/after/event2-844.png",
+      "manualReview": "pass",
+      "clipping": false,
+      "occlusion": false,
+      "overflow": false,
+      "stickerLikeMismatch": false
+    },
+    {
+      "scene": "shop",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "before": "shots/v15-art/before/shop-844.png",
+      "after": "shots/v15-art/after/shop-844.png",
+      "manualReview": "pass",
+      "clipping": false,
+      "occlusion": false,
+      "overflow": false,
+      "stickerLikeMismatch": false
+    },
+    {
+      "scene": "reward",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "before": "shots/v15-art/before/reward-844.png",
+      "after": "shots/v15-art/after/reward-844.png",
+      "manualReview": "pass",
+      "clipping": false,
+      "occlusion": false,
+      "overflow": false,
+      "stickerLikeMismatch": false
+    },
+    {
+      "scene": "victory",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "before": "shots/v15-art/before/victory-844.png",
+      "after": "shots/v15-art/after/victory-844.png",
+      "manualReview": "pass",
+      "clipping": false,
+      "occlusion": false,
+      "overflow": false,
+      "stickerLikeMismatch": false
+    },
+    {
+      "scene": "defeat",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "before": "shots/v15-art/before/defeat-844.png",
+      "after": "shots/v15-art/after/defeat-844.png",
+      "manualReview": "pass",
+      "clipping": false,
+      "occlusion": false,
+      "overflow": false,
+      "stickerLikeMismatch": false
+    },
+    {
+      "scene": "combat",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "before": "shots/v15-art/before/combat-390.png",
+      "after": "shots/v15-art/after/combat-390.png",
+      "manualReview": "pass",
+      "clipping": false,
+      "occlusion": false,
+      "overflow": false,
+      "stickerLikeMismatch": false
+    },
+    {
+      "scene": "resumed",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "before": "shots/v15-art/before/resumed-390.png",
+      "after": "shots/v15-art/after/resumed-390.png",
+      "manualReview": "pass",
+      "clipping": false,
+      "occlusion": false,
+      "overflow": false,
+      "stickerLikeMismatch": false
+    },
+    {
+      "scene": "menu",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "before": "shots/v15-art/before/menu-1440.png",
+      "after": "shots/v15-art/after/menu-1440.png",
+      "manualReview": "pass",
+      "clipping": false,
+      "occlusion": false,
+      "overflow": false,
+      "stickerLikeMismatch": false
+    },
+    {
+      "scene": "combat",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "before": "shots/v15-art/before/combat-1440.png",
+      "after": "shots/v15-art/after/combat-1440.png",
+      "manualReview": "pass",
+      "clipping": false,
+      "occlusion": false,
+      "overflow": false,
+      "stickerLikeMismatch": false
+    },
+    {
+      "scene": "hand",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "before": "shots/v15-art/before/hand-1440.png",
+      "after": "shots/v15-art/after/hand-1440.png",
+      "manualReview": "pass",
+      "clipping": false,
+      "occlusion": false,
+      "overflow": false,
+      "stickerLikeMismatch": false
+    },
+    {
+      "scene": "hand2",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "before": "shots/v15-art/before/hand2-1440.png",
+      "after": "shots/v15-art/after/hand2-1440.png",
+      "manualReview": "pass",
+      "clipping": false,
+      "occlusion": false,
+      "overflow": false,
+      "stickerLikeMismatch": false
+    },
+    {
+      "scene": "boss",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "before": "shots/v15-art/before/boss-1440.png",
+      "after": "shots/v15-art/after/boss-1440.png",
+      "manualReview": "pass",
+      "clipping": false,
+      "occlusion": false,
+      "overflow": false,
+      "stickerLikeMismatch": false
+    },
+    {
+      "scene": "boss2",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "before": "shots/v15-art/before/boss2-1440.png",
+      "after": "shots/v15-art/after/boss2-1440.png",
+      "manualReview": "pass",
+      "clipping": false,
+      "occlusion": false,
+      "overflow": false,
+      "stickerLikeMismatch": false
+    },
+    {
+      "scene": "trio",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "before": "shots/v15-art/before/trio-1440.png",
+      "after": "shots/v15-art/after/trio-1440.png",
+      "manualReview": "pass",
+      "clipping": false,
+      "occlusion": false,
+      "overflow": false,
+      "stickerLikeMismatch": false
+    },
+    {
+      "scene": "map",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "before": "shots/v15-art/before/map-1440.png",
+      "after": "shots/v15-art/after/map-1440.png",
+      "manualReview": "pass",
+      "clipping": false,
+      "occlusion": false,
+      "overflow": false,
+      "stickerLikeMismatch": false
+    },
+    {
+      "scene": "map2",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "before": "shots/v15-art/before/map2-1440.png",
+      "after": "shots/v15-art/after/map2-1440.png",
+      "manualReview": "pass",
+      "clipping": false,
+      "occlusion": false,
+      "overflow": false,
+      "stickerLikeMismatch": false
+    },
+    {
+      "scene": "interlude",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "before": "shots/v15-art/before/interlude-1440.png",
+      "after": "shots/v15-art/after/interlude-1440.png",
+      "manualReview": "pass",
+      "clipping": false,
+      "occlusion": false,
+      "overflow": false,
+      "stickerLikeMismatch": false
+    },
+    {
+      "scene": "event",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "before": "shots/v15-art/before/event-1440.png",
+      "after": "shots/v15-art/after/event-1440.png",
+      "manualReview": "pass",
+      "clipping": false,
+      "occlusion": false,
+      "overflow": false,
+      "stickerLikeMismatch": false
+    },
+    {
+      "scene": "event2",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "before": "shots/v15-art/before/event2-1440.png",
+      "after": "shots/v15-art/after/event2-1440.png",
+      "manualReview": "pass",
+      "clipping": false,
+      "occlusion": false,
+      "overflow": false,
+      "stickerLikeMismatch": false
+    },
+    {
+      "scene": "shop",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "before": "shots/v15-art/before/shop-1440.png",
+      "after": "shots/v15-art/after/shop-1440.png",
+      "manualReview": "pass",
+      "clipping": false,
+      "occlusion": false,
+      "overflow": false,
+      "stickerLikeMismatch": false
+    },
+    {
+      "scene": "reward",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "before": "shots/v15-art/before/reward-1440.png",
+      "after": "shots/v15-art/after/reward-1440.png",
+      "manualReview": "pass",
+      "clipping": false,
+      "occlusion": false,
+      "overflow": false,
+      "stickerLikeMismatch": false
+    },
+    {
+      "scene": "victory",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "before": "shots/v15-art/before/victory-1440.png",
+      "after": "shots/v15-art/after/victory-1440.png",
+      "manualReview": "pass",
+      "clipping": false,
+      "occlusion": false,
+      "overflow": false,
+      "stickerLikeMismatch": false
+    },
+    {
+      "scene": "defeat",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "before": "shots/v15-art/before/defeat-1440.png",
+      "after": "shots/v15-art/after/defeat-1440.png",
+      "manualReview": "pass",
+      "clipping": false,
+      "occlusion": false,
+      "overflow": false,
+      "stickerLikeMismatch": false
+    }
+  ],
+  "narrativeShotCount": 15,
+  "narrativeReviews": [
+    {
+      "id": "ferry",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "file": "shots/v15-art/narrative-final/ferry-667.png",
+      "choices": 3,
+      "issues": [],
+      "horizontalOverflow": 0,
+      "manualReview": "pass",
+      "clipping": false,
+      "occlusion": false,
+      "overflow": false,
+      "stickerLikeMismatch": false
+    },
+    {
+      "id": "pulseforge",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "file": "shots/v15-art/narrative-final/pulseforge-667.png",
+      "choices": 3,
+      "issues": [],
+      "horizontalOverflow": 0,
+      "manualReview": "pass",
+      "clipping": false,
+      "occlusion": false,
+      "overflow": false,
+      "stickerLikeMismatch": false
+    },
+    {
+      "id": "sealedember",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "file": "shots/v15-art/narrative-final/sealedember-667.png",
+      "choices": 3,
+      "issues": [],
+      "horizontalOverflow": 0,
+      "manualReview": "pass",
+      "clipping": false,
+      "occlusion": false,
+      "overflow": false,
+      "stickerLikeMismatch": false
+    },
+    {
+      "id": "pulsechoir",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "file": "shots/v15-art/narrative-final/pulsechoir-667.png",
+      "choices": 3,
+      "issues": [],
+      "horizontalOverflow": 0,
+      "manualReview": "pass",
+      "clipping": false,
+      "occlusion": false,
+      "overflow": false,
+      "stickerLikeMismatch": false
+    },
+    {
+      "id": "loopledger",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "file": "shots/v15-art/narrative-final/loopledger-667.png",
+      "choices": 3,
+      "issues": [],
+      "horizontalOverflow": 0,
+      "manualReview": "pass",
+      "clipping": false,
+      "occlusion": false,
+      "overflow": false,
+      "stickerLikeMismatch": false
+    },
+    {
+      "id": "ferry",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "file": "shots/v15-art/narrative-final/ferry-844.png",
+      "choices": 3,
+      "issues": [],
+      "horizontalOverflow": 0,
+      "manualReview": "pass",
+      "clipping": false,
+      "occlusion": false,
+      "overflow": false,
+      "stickerLikeMismatch": false
+    },
+    {
+      "id": "pulseforge",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "file": "shots/v15-art/narrative-final/pulseforge-844.png",
+      "choices": 3,
+      "issues": [],
+      "horizontalOverflow": 0,
+      "manualReview": "pass",
+      "clipping": false,
+      "occlusion": false,
+      "overflow": false,
+      "stickerLikeMismatch": false
+    },
+    {
+      "id": "sealedember",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "file": "shots/v15-art/narrative-final/sealedember-844.png",
+      "choices": 3,
+      "issues": [],
+      "horizontalOverflow": 0,
+      "manualReview": "pass",
+      "clipping": false,
+      "occlusion": false,
+      "overflow": false,
+      "stickerLikeMismatch": false
+    },
+    {
+      "id": "pulsechoir",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "file": "shots/v15-art/narrative-final/pulsechoir-844.png",
+      "choices": 3,
+      "issues": [],
+      "horizontalOverflow": 0,
+      "manualReview": "pass",
+      "clipping": false,
+      "occlusion": false,
+      "overflow": false,
+      "stickerLikeMismatch": false
+    },
+    {
+      "id": "loopledger",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "file": "shots/v15-art/narrative-final/loopledger-844.png",
+      "choices": 3,
+      "issues": [],
+      "horizontalOverflow": 0,
+      "manualReview": "pass",
+      "clipping": false,
+      "occlusion": false,
+      "overflow": false,
+      "stickerLikeMismatch": false
+    },
+    {
+      "id": "ferry",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "file": "shots/v15-art/narrative-final/ferry-1440.png",
+      "choices": 3,
+      "issues": [],
+      "horizontalOverflow": 0,
+      "manualReview": "pass",
+      "clipping": false,
+      "occlusion": false,
+      "overflow": false,
+      "stickerLikeMismatch": false
+    },
+    {
+      "id": "pulseforge",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "file": "shots/v15-art/narrative-final/pulseforge-1440.png",
+      "choices": 3,
+      "issues": [],
+      "horizontalOverflow": 0,
+      "manualReview": "pass",
+      "clipping": false,
+      "occlusion": false,
+      "overflow": false,
+      "stickerLikeMismatch": false
+    },
+    {
+      "id": "sealedember",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "file": "shots/v15-art/narrative-final/sealedember-1440.png",
+      "choices": 3,
+      "issues": [],
+      "horizontalOverflow": 0,
+      "manualReview": "pass",
+      "clipping": false,
+      "occlusion": false,
+      "overflow": false,
+      "stickerLikeMismatch": false
+    },
+    {
+      "id": "pulsechoir",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "file": "shots/v15-art/narrative-final/pulsechoir-1440.png",
+      "choices": 3,
+      "issues": [],
+      "horizontalOverflow": 0,
+      "manualReview": "pass",
+      "clipping": false,
+      "occlusion": false,
+      "overflow": false,
+      "stickerLikeMismatch": false
+    },
+    {
+      "id": "loopledger",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "file": "shots/v15-art/narrative-final/loopledger-1440.png",
+      "choices": 3,
+      "issues": [],
+      "horizontalOverflow": 0,
+      "manualReview": "pass",
+      "clipping": false,
+      "occlusion": false,
+      "overflow": false,
+      "stickerLikeMismatch": false
+    }
+  ],
+  "automatedEvidence": {
+    "screenshotAudit": "reports/v15-art-screenshot-audit.json",
+    "auditedControls": 702,
+    "narrativeAudit": "reports/v15-art-narrative-audit.json",
+    "eventStates": 114,
+    "eventIssues": 0,
+    "maxHorizontalOverflow": 0
+  },
+  "findingResolved": {
+    "viewports": [
+      "667x375"
+    ],
+    "scenes": [
+      "hand",
+      "trio"
+    ],
+    "issue": "Intent labels overlapped adjacent enemy image hit boxes at the right edge.",
+    "change": "Moved non-boss enemy intent labels to left:65% in narrow landscape CSS.",
+    "after": "No after screenshot layout hit remains; all labels remain readable and aligned with their owners."
+  }
+}

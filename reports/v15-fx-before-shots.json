@@ -1,0 +1,1362 @@
+{
+  "test": "v14-fx moments and interaction snapshots",
+  "created": "2026-12-18T00:53:46.624Z",
+  "browser": "160.0.8195.19",
+  "viewports": [
+    {
+      "width": 844,
+      "height": 390,
+      "shots": [
+        {
+          "name": "ember-sieve-loop",
+          "file": "shots/v14-fx/844x390-ember-sieve-loop.png",
+          "bytes": 382217,
+          "sha256": "8ca2188c1f65db8f2ed751fb80ecbae317270a6ad7a41c53386b7fe64870f55a",
+          "details": {
+            "proc": "余烬回环",
+            "metrics": {
+              "encounter": 1,
+              "status": 1,
+              "emberSieveProc": 1
+            }
+          },
+          "evidence": {
+            "fx": [
+              "lantern-pulse",
+              "ember-sieve-loop",
+              "ember-loop-return",
+              "ember-sieve-loop-label"
+            ],
+            "flights": [],
+            "labels": [],
+            "scene": "combat scene act1"
+          }
+        },
+        {
+          "name": "retort-seal-return",
+          "file": "shots/v14-fx/844x390-retort-seal-return.png",
+          "bytes": 382326,
+          "sha256": "6c8e5da57ca81fb41e273abce8eb33e84561c9574fdaa70787c57463d9fcc80d",
+          "details": {
+            "proc": "回薪扣",
+            "metrics": {
+              "encounter": 1,
+              "status": 1,
+              "retortSealProc": 1
+            }
+          },
+          "evidence": {
+            "fx": [
+              "lantern-pulse",
+              "retort-return",
+              "retort-return-label"
+            ],
+            "flights": [],
+            "labels": [],
+            "scene": "combat scene act1"
+          }
+        },
+        {
+          "name": "kiln-loop-echo",
+          "file": "shots/v14-fx/844x390-kiln-loop-echo.png",
+          "bytes": 414471,
+          "sha256": "c122b2f8fc9e0083e417dda22f9f0497d05440771d0e410df508b712e230254d",
+          "details": {
+            "proc": "窑火回炼",
+            "metrics": {
+              "encounter": 1,
+              "status": 1,
+              "kilnLoopProc": 1
+            }
+          },
+          "evidence": {
+            "fx": [
+              "lantern-pulse",
+              "kiln-echo",
+              "kiln-echo-shield",
+              "kiln-echo-label"
+            ],
+            "flights": [],
+            "labels": [],
+            "scene": "combat scene act1"
+          }
+        },
+        {
+          "name": "salvage-scale",
+          "file": "shots/v14-fx/844x390-salvage-scale.png",
+          "bytes": 383629,
+          "sha256": "9b672a450ae81cff62d96f418d343e80c291373bbfa8cd7dc9421019169a01b9",
+          "details": {
+            "proc": "拾灰秤",
+            "metrics": {
+              "encounter": 1,
+              "status": 1,
+              "salvageScaleProc": 1
+            }
+          },
+          "evidence": {
+            "fx": [
+              "lantern-pulse",
+              "salvage-scale",
+              "salvage-scale-source",
+              "salvage-scale-shield",
+              "salvage-scale-label"
+            ],
+            "flights": [],
+            "labels": [],
+            "scene": "combat scene act1"
+          }
+        },
+        {
+          "name": "ember-casket",
+          "file": "shots/v14-fx/844x390-ember-casket.png",
+          "bytes": 418667,
+          "sha256": "e2e2cf8ea32f8e02bed23bc9aa0ff3a7c6475b2a2b0105f8c584ed06772779fb",
+          "details": {
+            "proc": "封火匣",
+            "metrics": {
+              "encounter": 1,
+              "status": 1,
+              "emberCasketProc": 1
+            }
+          },
+          "evidence": {
+            "fx": [
+              "lantern-pulse",
+              "ember-casket",
+              "casket-source",
+              "casket-shield",
+              "ember-casket-label"
+            ],
+            "flights": [],
+            "labels": [],
+            "scene": "combat scene act1"
+          }
+        },
+        {
+          "name": "pulse-loop",
+          "file": "shots/v14-fx/844x390-pulse-loop.png",
+          "bytes": 382467,
+          "sha256": "e666205d67106f4d8a8f6ddc2ba09e8a2fe482600ceaf8c822af94aabced09bb",
+          "details": {
+            "proc": "脉冲回环",
+            "metrics": {
+              "encounter": 1,
+              "status": 1,
+              "pulseLoop": 1
+            }
+          },
+          "evidence": {
+            "fx": [
+              "lantern-pulse",
+              "pulse-loop-echo",
+              "pulse-loop-return",
+              "pulse-loop-echo-label"
+            ],
+            "flights": [],
+            "labels": [],
+            "scene": "combat scene act1"
+          }
+        },
+        {
+          "name": "pulse-bell",
+          "file": "shots/v14-fx/844x390-pulse-bell.png",
+          "bytes": 385657,
+          "sha256": "29ea885567c3ea8bb9e74026bf0b0b3bdba4d122bfe6536866a233fd0b61d3a8",
+          "details": {
+            "proc": "脉鸣铃",
+            "metrics": {
+              "encounter": 1,
+              "status": 1,
+              "pulseBellProc": 1
+            }
+          },
+          "evidence": {
+            "fx": [
+              "lantern-pulse",
+              "pulsebell-return",
+              "pulsebell-wave",
+              "pulsebell-wave",
+              "pulsebell-return-label"
+            ],
+            "flights": [],
+            "labels": [],
+            "scene": "combat scene act1"
+          }
+        },
+        {
+          "name": "loop-cinder",
+          "file": "shots/v14-fx/844x390-loop-cinder.png",
+          "bytes": 384403,
+          "sha256": "cf2b7a0779fa7b71ce57b35890b9b803b23d81c9e5a0acbf49cb88387f6fb369",
+          "details": {
+            "proc": "回环炭芯",
+            "metrics": {
+              "encounter": 1,
+              "status": 1,
+              "loopcinderProc": 1
+            }
+          },
+          "evidence": {
+            "fx": [
+              "lantern-pulse",
+              "loopcinder-return",
+              "loopcinder-core",
+              "loopcinder-shield",
+              "loopcinder-return-label"
+            ],
+            "flights": [],
+            "labels": [],
+            "scene": "combat scene act1"
+          }
+        },
+        {
+          "name": "ember-pulse",
+          "file": "shots/v14-fx/844x390-ember-pulse.png",
+          "bytes": 384233,
+          "sha256": "21658d757062a3d4baebcbdbea2e296dffd59b7824b8e2e0e71d51323db12eb7",
+          "details": {
+            "proc": "余烬脉冲",
+            "metrics": {
+              "encounter": 1,
+              "status": 1,
+              "emberPulse": 1
+            }
+          },
+          "evidence": {
+            "fx": [
+              "lantern-pulse",
+              "ember-pulse-source",
+              "ember-pulse-wave",
+              "ember-pulse-label"
+            ],
+            "flights": [],
+            "labels": [],
+            "scene": "combat scene act1"
+          }
+        },
+        {
+          "name": "ashdial-pulse",
+          "file": "shots/v14-fx/844x390-ashdial-pulse.png",
+          "bytes": 442554,
+          "sha256": "bd0da3aef45add32c3c0f55383998c8a94f7a8ff84b4540d4555641bb30156c9",
+          "details": {
+            "recoveredPulse": true,
+            "metrics": {
+              "encounter": 1,
+              "cardPlay": 1,
+              "cardFlight": 1,
+              "status": 1,
+              "emberPulse": 1,
+              "ashdialProc": 1
+            }
+          },
+          "evidence": {
+            "fx": [
+              "lantern-pulse",
+              "ember-pulse-source",
+              "ember-pulse-wave",
+              "ember-pulse-label",
+              "ashdial-pulse",
+              "ashdial-recovery",
+              "ashdial-pulse-label"
+            ],
+            "flights": [
+              "card ember common flying-card fx-card-play v8-flight"
+            ],
+            "labels": [],
+            "scene": "combat scene act1"
+          }
+        },
+        {
+          "name": "three-hit-cadence",
+          "file": "shots/v14-fx/844x390-three-hit-cadence.png",
+          "bytes": 415972,
+          "sha256": "30d9bb5fc21c05a5e452acc4f09b81e9d52d5c136aaca1cee2503ae011ca940e",
+          "details": {
+            "hits": 3,
+            "configuredGapMs": [
+              99,
+              127
+            ]
+          },
+          "evidence": {
+            "labels": [
+              {
+                "opacity": 1,
+                "rect": {
+                  "width": 23.984375,
+                  "height": 26
+                }
+              },
+              {
+                "opacity": 1,
+                "rect": {
+                  "width": 24.243408203125,
+                  "height": 26.127029418945312
+                }
+              },
+              {
+                "opacity": 1,
+                "rect": {
+                  "width": 26.547637939453125,
+                  "height": 29.737319946289062
+                }
+              }
+            ],
+            "metrics": {
+              "encounter": 1,
+              "damage": 3,
+              "anticipation": 1,
+              "impact": 3,
+              "hitStop": 3,
+              "comboBeat": 2
+            }
+          }
+        },
+        {
+          "name": "card-play-flight",
+          "file": "shots/v14-fx/844x390-card-play-flight.png",
+          "bytes": 382236,
+          "sha256": "56c7a5cafbe3890ca2f91b5c3375106d748fb177ef51a522d2e310ad1dfa6cdd",
+          "details": {
+            "uid": "c8",
+            "target": "e1",
+            "playFlights": 1,
+            "frozenAtMs": 105
+          },
+          "evidence": {
+            "fx": [
+              "status-aura",
+              "lantern-pulse",
+              "status-stack",
+              "slash",
+              "impact-anticipation",
+              "fire",
+              "burn-ring",
+              "lantern-pulse",
+              "impact-core",
+              "white-flash"
+            ],
+            "flights": [
+              "card ember common flying-card fx-card-play v8-flight"
+            ],
+            "labels": [],
+            "scene": "combat scene act1"
+          }
+        },
+        {
+          "name": "card-draw-curve",
+          "file": "shots/v14-fx/844x390-card-draw-curve.png",
+          "bytes": 356958,
+          "sha256": "b0f332e6fc671ce5f1dd8945858594dca339bb0d6d3761d2ddebdb87692c052c",
+          "details": {
+            "uid": "c8",
+            "drawFlights": 2
+          },
+          "evidence": {
+            "fx": [
+              "lantern-pulse"
+            ],
+            "flights": [],
+            "labels": [],
+            "scene": "combat scene act1"
+          }
+        },
+        {
+          "name": "card-discard-curve",
+          "file": "shots/v14-fx/844x390-card-discard-curve.png",
+          "bytes": 385717,
+          "sha256": "35a291562d453e0092ab9e8df0164502a3a123f53e7fa208926a00a9d3e7c97d",
+          "details": {
+            "uid": "c8",
+            "discardFlights": 1
+          },
+          "evidence": {
+            "fx": [
+              "lantern-pulse"
+            ],
+            "flights": [
+              "card ember common flying-card fx-card-discard v8-flight"
+            ],
+            "labels": [],
+            "scene": "combat scene act1"
+          }
+        },
+        {
+          "name": "card-target-lock",
+          "file": "shots/v14-fx/844x390-card-target-lock.png",
+          "bytes": 412013,
+          "sha256": "df3b5df0d5a3f0c2bc9f952ccee2cc90aec3246be8d2dcf2f107caa4aea9da94",
+          "details": {
+            "targetLocks": 1,
+            "dragTrails": 5
+          },
+          "evidence": {
+            "fx": [
+              "card-drag",
+              "target-lock"
+            ],
+            "flights": [],
+            "labels": [],
+            "scene": "combat scene act1"
+          }
+        },
+        {
+          "name": "map-path-arrival",
+          "file": "shots/v14-fx/844x390-map-path-arrival.png",
+          "bytes": 401434,
+          "sha256": "7158b71494fc12a2c0537da63c10ace3996e244b6b97927e789d89a427efcc80",
+          "details": {
+            "floor": 0,
+            "travel": 1,
+            "waypoints": 2
+          },
+          "evidence": {
+            "fx": [
+              "waypoint-leave",
+              "waypoint-arrive",
+              "waypoint-arrive"
+            ],
+            "flights": [],
+            "labels": [],
+            "scene": "map-screen scene act1 scene-enter-v5"
+          }
+        },
+        {
+          "name": "map-travel-arrival",
+          "file": "shots/v14-fx/844x390-map-travel-arrival.png",
+          "bytes": 366735,
+          "sha256": "feefb1652422d83f0204b1e3ddbff69379da417ea59a48d0acaa94559df039da",
+          "details": {
+            "phase": "rest",
+            "mapTravelFlight": 1,
+            "metrics": {
+              "mapTravel": 1,
+              "nodeArrival": 1,
+              "mapTravelFlight": 1
+            }
+          },
+          "evidence": {
+            "fx": [
+              "waypoint-leave",
+              "waypoint-arrive",
+              "waypoint-arrive",
+              "map-travel-arrival"
+            ],
+            "flights": [],
+            "labels": [],
+            "scene": "node-screen scene"
+          }
+        },
+        {
+          "name": "weekly-ember-trail",
+          "file": "shots/v14-fx/844x390-weekly-ember-trail.png",
+          "bytes": 404415,
+          "sha256": "0a11e0dda282e3a80f9faa8d6f3a8f0312d2a0cb235068c4bd9ae60c75305bed",
+          "details": {
+            "challenge": {
+              "type": "weekly",
+              "weekKey": "2026-12-14",
+              "seed": 1673439572
+            },
+            "weeklyTrail": 1,
+            "waypoints": 2
+          },
+          "evidence": {
+            "fx": [
+              "weekly-trail-node",
+              "weekly-trail-node",
+              "weekly-trail-start",
+              "waypoint-leave",
+              "waypoint-arrive",
+              "waypoint-arrive"
+            ],
+            "flights": [],
+            "labels": [],
+            "scene": "map-screen scene act1"
+          }
+        },
+        {
+          "name": "touch-feedback",
+          "file": "shots/v14-fx/844x390-touch-feedback.png",
+          "bytes": 504102,
+          "sha256": "b44bda92692c68b06bbb2a325f723c1a3d97ac4e2c47499f8a3abab13f1d3d96",
+          "details": {
+            "touchFeedback": 1,
+            "touchResponses": 1
+          },
+          "evidence": {
+            "fx": [
+              "waypoint-leave",
+              "waypoint-arrive",
+              "waypoint-arrive",
+              "touch-response"
+            ],
+            "flights": [],
+            "labels": [],
+            "scene": "map-screen scene act1"
+          }
+        },
+        {
+          "name": "node-entry",
+          "file": "shots/v14-fx/844x390-node-entry.png",
+          "bytes": 361647,
+          "sha256": "f3348ca59a66f71940a39750fe1e6a4104b25d8c8a1689e76f5ef957e598e7d5",
+          "details": {
+            "phase": "rest",
+            "arrival": 1,
+            "options": 3,
+            "scene": "node-screen scene scene-enter-v5"
+          },
+          "evidence": {
+            "fx": [],
+            "flights": [],
+            "labels": [],
+            "scene": "node-screen scene"
+          }
+        },
+        {
+          "name": "reward-claim",
+          "file": "shots/v14-fx/844x390-reward-claim.png",
+          "bytes": 481452,
+          "sha256": "b1c97fd02e0a8e14b24a4de180e2493edebc35be254042cc5dbbb761d575e85d",
+          "details": {
+            "rewardClaims": 1,
+            "phase": "reward",
+            "metrics": {
+              "reward": 1,
+              "rewardClaim": 1,
+              "rewardPick": 1
+            }
+          },
+          "evidence": {
+            "fx": [
+              "choice-pick",
+              "reward-claim",
+              "reward-claim-label"
+            ],
+            "flights": [],
+            "labels": [],
+            "scene": "reward-screen scene"
+          }
+        },
+        {
+          "name": "upgrade-confirm",
+          "file": "shots/v14-fx/844x390-upgrade-confirm.png",
+          "bytes": 311150,
+          "sha256": "b553cc82c3ca3bff94cf4400a4c6aea69ea564c13ac7583dd78e0e774c63cc9f",
+          "details": {
+            "upgradePicks": 2,
+            "phase": "rest",
+            "metrics": {
+              "nodeArrival": 1,
+              "upgradePick": 2,
+              "nodePick": 2
+            }
+          },
+          "evidence": {
+            "fx": [
+              "choice-pick",
+              "upgrade-pick",
+              "upgrade-label",
+              "choice-pick",
+              "upgrade-pick",
+              "upgrade-label"
+            ],
+            "flights": [],
+            "labels": [],
+            "scene": "node-screen scene"
+          }
+        },
+        {
+          "name": "achievement-unlock",
+          "file": "shots/v14-fx/844x390-achievement-unlock.png",
+          "bytes": 400322,
+          "sha256": "e7852f10b45dd9d3a2aff04b1bae6a262ec46d4aabb9ef7c897ce4bc3b3c1b55",
+          "details": {
+            "metrics": {
+              "encounter": 2,
+              "draw": 6,
+              "achievementUnlock": 1
+            },
+            "toast": "成就达成 · 烬线留痕"
+          },
+          "evidence": {
+            "fx": [
+              "achievement-unlock",
+              "achievement-unlock-label"
+            ],
+            "flights": [],
+            "labels": [],
+            "scene": "combat scene act1"
+          }
+        },
+        {
+          "name": "rekindle-milestone",
+          "file": "shots/v14-fx/844x390-rekindle-milestone.png",
+          "bytes": 421418,
+          "sha256": "e23e73b9f39b6a353ebcbc24231be5f7880946a13d6710af85558204f0486326",
+          "details": {
+            "metrics": {
+              "encounter": 1,
+              "rekindleMilestone": 1
+            },
+            "toast": "成就达成 · 脉环初鸣"
+          },
+          "evidence": {
+            "fx": [
+              "lantern-pulse",
+              "rekindle-milestone-seal",
+              "rekindle-milestone-label"
+            ],
+            "flights": [],
+            "labels": [],
+            "scene": "combat scene act1"
+          }
+        },
+        {
+          "name": "victory-result",
+          "file": "shots/v14-fx/844x390-victory-result.png",
+          "bytes": 401292,
+          "sha256": "2075b84e7a64999d791eae63fa48a10778b2c997e06511ca6be08fdb421b3234",
+          "details": {
+            "phase": "won",
+            "resultReveals": 1
+          },
+          "evidence": {
+            "fx": [
+              "lantern-pulse",
+              "dawn-seal"
+            ],
+            "flights": [],
+            "labels": [],
+            "scene": "result scene result-victory"
+          }
+        },
+        {
+          "name": "defeat-result",
+          "file": "shots/v14-fx/844x390-defeat-result.png",
+          "bytes": 392817,
+          "sha256": "2df30d34ba19023a7e6553c6ebc0d95aa30844bc676884d21838b6ca5ce1fd29",
+          "details": {
+            "phase": "lost",
+            "resultReveals": 1
+          },
+          "evidence": {
+            "fx": [
+              "lantern-pulse",
+              "ember-seal"
+            ],
+            "flights": [],
+            "labels": [],
+            "scene": "result scene result-defeat scene-enter-v5"
+          }
+        }
+      ],
+      "quality": {
+        "quality": {
+          "tier": "economy",
+          "ambientFps": 20,
+          "particleScale": 0.12,
+          "transientScale": 0.45,
+          "reason": "sustained-low-fps",
+          "ambientTarget": 2,
+          "ambientParticles": 2
+        },
+        "backend": {
+          "animation": "native",
+          "particles": "compositor",
+          "reduced": false
+        },
+        "metrics": {
+          "encounter": 1,
+          "resultReveal": 1,
+          "defeat": 1
+        }
+      }
+    },
+    {
+      "width": 667,
+      "height": 375,
+      "shots": [
+        {
+          "name": "ember-sieve-loop",
+          "file": "shots/v14-fx/667x375-ember-sieve-loop.png",
+          "bytes": 307359,
+          "sha256": "5ebbd1ef2b6b47df356739e5690659a85b0ed0afab367f40d730361b2a3f6665",
+          "details": {
+            "proc": "余烬回环",
+            "metrics": {
+              "encounter": 1,
+              "status": 1,
+              "emberSieveProc": 1
+            }
+          },
+          "evidence": {
+            "fx": [
+              "lantern-pulse",
+              "ember-sieve-loop",
+              "ember-loop-return",
+              "ember-sieve-loop-label"
+            ],
+            "flights": [],
+            "labels": [],
+            "scene": "combat scene act1"
+          }
+        },
+        {
+          "name": "retort-seal-return",
+          "file": "shots/v14-fx/667x375-retort-seal-return.png",
+          "bytes": 326763,
+          "sha256": "84b85390a9950cf7643bca23bae299f6c4c89eab24edd3a38d498131460dbd10",
+          "details": {
+            "proc": "回薪扣",
+            "metrics": {
+              "encounter": 1,
+              "status": 1,
+              "retortSealProc": 1
+            }
+          },
+          "evidence": {
+            "fx": [
+              "lantern-pulse",
+              "retort-return",
+              "retort-return-label"
+            ],
+            "flights": [],
+            "labels": [],
+            "scene": "combat scene act1"
+          }
+        },
+        {
+          "name": "kiln-loop-echo",
+          "file": "shots/v14-fx/667x375-kiln-loop-echo.png",
+          "bytes": 309509,
+          "sha256": "213d5aca4bafaf14fad7046aaa998441a74ab4d3fb32c806584f293ad67aa1f4",
+          "details": {
+            "proc": "窑火回炼",
+            "metrics": {
+              "encounter": 1,
+              "status": 1,
+              "kilnLoopProc": 1
+            }
+          },
+          "evidence": {
+            "fx": [
+              "lantern-pulse",
+              "kiln-echo",
+              "kiln-echo-shield",
+              "kiln-echo-label"
+            ],
+            "flights": [],
+            "labels": [],
+            "scene": "combat scene act1"
+          }
+        },
+        {
+          "name": "salvage-scale",
+          "file": "shots/v14-fx/667x375-salvage-scale.png",
+          "bytes": 310294,
+          "sha256": "71d7009738e726e3549532f305e0677e7e5b66bc1ac5cc42f9c88aaa1ca21624",
+          "details": {
+            "proc": "拾灰秤",
+            "metrics": {
+              "encounter": 1,
+              "status": 1,
+              "salvageScaleProc": 1
+            }
+          },
+          "evidence": {
+            "fx": [
+              "lantern-pulse",
+              "salvage-scale",
+              "salvage-scale-source",
+              "salvage-scale-shield",
+              "salvage-scale-label"
+            ],
+            "flights": [],
+            "labels": [],
+            "scene": "combat scene act1"
+          }
+        },
+        {
+          "name": "ember-casket",
+          "file": "shots/v14-fx/667x375-ember-casket.png",
+          "bytes": 323248,
+          "sha256": "12fcb72674b1f3e48157e00a54ae32027696d2737cb03bfd0b3f0571a5a7ef05",
+          "details": {
+            "proc": "封火匣",
+            "metrics": {
+              "encounter": 1,
+              "status": 1,
+              "emberCasketProc": 1
+            }
+          },
+          "evidence": {
+            "fx": [
+              "lantern-pulse",
+              "ember-casket",
+              "casket-source",
+              "casket-shield",
+              "ember-casket-label"
+            ],
+            "flights": [],
+            "labels": [],
+            "scene": "combat scene act1"
+          }
+        },
+        {
+          "name": "pulse-loop",
+          "file": "shots/v14-fx/667x375-pulse-loop.png",
+          "bytes": 307702,
+          "sha256": "3c94aa0dc3578507a9e90afb5094d28733279866656244d0a9f937c8a35b8fdf",
+          "details": {
+            "proc": "脉冲回环",
+            "metrics": {
+              "encounter": 1,
+              "status": 1,
+              "pulseLoop": 1
+            }
+          },
+          "evidence": {
+            "fx": [
+              "lantern-pulse",
+              "pulse-loop-echo",
+              "pulse-loop-return",
+              "pulse-loop-echo-label"
+            ],
+            "flights": [],
+            "labels": [],
+            "scene": "combat scene act1"
+          }
+        },
+        {
+          "name": "pulse-bell",
+          "file": "shots/v14-fx/667x375-pulse-bell.png",
+          "bytes": 333578,
+          "sha256": "658a0b9e0e87a293b2e930ea9c2cb2eff3917e34a2fd0d914d11d29344192161",
+          "details": {
+            "proc": "脉鸣铃",
+            "metrics": {
+              "encounter": 1,
+              "status": 1,
+              "pulseBellProc": 1
+            }
+          },
+          "evidence": {
+            "fx": [
+              "lantern-pulse",
+              "pulsebell-return",
+              "pulsebell-wave",
+              "pulsebell-wave",
+              "pulsebell-return-label"
+            ],
+            "flights": [],
+            "labels": [],
+            "scene": "combat scene act1"
+          }
+        },
+        {
+          "name": "loop-cinder",
+          "file": "shots/v14-fx/667x375-loop-cinder.png",
+          "bytes": 323889,
+          "sha256": "f7ae61c428db2b3449973b49715480c6ab1761de1557c221420c7942ae05ff02",
+          "details": {
+            "proc": "回环炭芯",
+            "metrics": {
+              "encounter": 1,
+              "status": 1,
+              "loopcinderProc": 1
+            }
+          },
+          "evidence": {
+            "fx": [
+              "lantern-pulse",
+              "loopcinder-return",
+              "loopcinder-core",
+              "loopcinder-shield",
+              "loopcinder-return-label"
+            ],
+            "flights": [],
+            "labels": [],
+            "scene": "combat scene act1"
+          }
+        },
+        {
+          "name": "ember-pulse",
+          "file": "shots/v14-fx/667x375-ember-pulse.png",
+          "bytes": 331484,
+          "sha256": "733200101a5439fef1c3062b92140c27f353777e34e2afd905623a04296d0504",
+          "details": {
+            "proc": "余烬脉冲",
+            "metrics": {
+              "encounter": 1,
+              "status": 1,
+              "emberPulse": 1
+            }
+          },
+          "evidence": {
+            "fx": [
+              "lantern-pulse",
+              "ember-pulse-source",
+              "ember-pulse-wave",
+              "ember-pulse-label"
+            ],
+            "flights": [],
+            "labels": [],
+            "scene": "combat scene act1"
+          }
+        },
+        {
+          "name": "ashdial-pulse",
+          "file": "shots/v14-fx/667x375-ashdial-pulse.png",
+          "bytes": 349672,
+          "sha256": "41c8e1b7feee68601a8c2fd0bdb8a8a86a4122179c53aabdf89e36c83e92783e",
+          "details": {
+            "recoveredPulse": true,
+            "metrics": {
+              "encounter": 1,
+              "cardPlay": 1,
+              "cardFlight": 1,
+              "status": 1,
+              "emberPulse": 1,
+              "ashdialProc": 1
+            }
+          },
+          "evidence": {
+            "fx": [
+              "lantern-pulse",
+              "ember-pulse-source",
+              "ember-pulse-wave",
+              "ember-pulse-label",
+              "ashdial-pulse",
+              "ashdial-recovery",
+              "ashdial-pulse-label"
+            ],
+            "flights": [
+              "card ember common flying-card fx-card-play v8-flight"
+            ],
+            "labels": [],
+            "scene": "combat scene act1"
+          }
+        },
+        {
+          "name": "three-hit-cadence",
+          "file": "shots/v14-fx/667x375-three-hit-cadence.png",
+          "bytes": 333367,
+          "sha256": "ecf3fff9aee6ac805bd56e1b46195a23a882cb107c2db10e5bc77ac5e7e90550",
+          "details": {
+            "hits": 3,
+            "configuredGapMs": [
+              99,
+              127
+            ]
+          },
+          "evidence": {
+            "labels": [
+              {
+                "opacity": 1,
+                "rect": {
+                  "width": 23.984375,
+                  "height": 26
+                }
+              },
+              {
+                "opacity": 1,
+                "rect": {
+                  "width": 23.786956787109375,
+                  "height": 27.081275939941406
+                }
+              },
+              {
+                "opacity": 1,
+                "rect": {
+                  "width": 26.3680419921875,
+                  "height": 29.291946411132812
+                }
+              }
+            ],
+            "metrics": {
+              "encounter": 1,
+              "damage": 3,
+              "anticipation": 1,
+              "impact": 3,
+              "hitStop": 3,
+              "comboBeat": 2
+            }
+          }
+        },
+        {
+          "name": "card-play-flight",
+          "file": "shots/v14-fx/667x375-card-play-flight.png",
+          "bytes": 290822,
+          "sha256": "a3f9a29e2e4b8a7f2cf2006ce12197a47bee0db2f6d62f531470d67fe03dd81c",
+          "details": {
+            "uid": "c8",
+            "target": "e1",
+            "playFlights": 1,
+            "frozenAtMs": 105
+          },
+          "evidence": {
+            "fx": [
+              "status-aura",
+              "lantern-pulse",
+              "status-stack",
+              "slash",
+              "impact-anticipation",
+              "fire",
+              "burn-ring",
+              "lantern-pulse",
+              "impact-core",
+              "shockwave",
+              "white-flash"
+            ],
+            "flights": [
+              "card ember common flying-card fx-card-play v8-flight"
+            ],
+            "labels": [],
+            "scene": "combat scene act1"
+          }
+        },
+        {
+          "name": "card-draw-curve",
+          "file": "shots/v14-fx/667x375-card-draw-curve.png",
+          "bytes": 288871,
+          "sha256": "f4cfc3a2685352e5630b67950da2dc612d2e45f1909f10adf23cb2e552dd8866",
+          "details": {
+            "uid": "c8",
+            "drawFlights": 2
+          },
+          "evidence": {
+            "fx": [
+              "lantern-pulse"
+            ],
+            "flights": [],
+            "labels": [],
+            "scene": "combat scene act1"
+          }
+        },
+        {
+          "name": "card-discard-curve",
+          "file": "shots/v14-fx/667x375-card-discard-curve.png",
+          "bytes": 333005,
+          "sha256": "cc6f729712fabdfec7ccf8bb848bac2bf60462a17c99f3738b5e3ac8cc212e24",
+          "details": {
+            "uid": "c8",
+            "discardFlights": 1
+          },
+          "evidence": {
+            "fx": [
+              "lantern-pulse"
+            ],
+            "flights": [
+              "card ember common flying-card fx-card-discard v8-flight"
+            ],
+            "labels": [],
+            "scene": "combat scene act1"
+          }
+        },
+        {
+          "name": "card-target-lock",
+          "file": "shots/v14-fx/667x375-card-target-lock.png",
+          "bytes": 327278,
+          "sha256": "de7f4cd0cb5e8a7a1eba5d4db419cad165ae25a2eeac2463b358af27d6cf672e",
+          "details": {
+            "targetLocks": 1,
+            "dragTrails": 4
+          },
+          "evidence": {
+            "fx": [
+              "card-drag",
+              "target-lock"
+            ],
+            "flights": [],
+            "labels": [],
+            "scene": "combat scene act1"
+          }
+        },
+        {
+          "name": "map-path-arrival",
+          "file": "shots/v14-fx/667x375-map-path-arrival.png",
+          "bytes": 321662,
+          "sha256": "c921d8247fb45035faaba3a3557508076fc73333b3c0f30023165c2bc235da23",
+          "details": {
+            "floor": 0,
+            "travel": 1,
+            "waypoints": 2
+          },
+          "evidence": {
+            "fx": [
+              "waypoint-leave",
+              "waypoint-arrive",
+              "waypoint-arrive"
+            ],
+            "flights": [],
+            "labels": [],
+            "scene": "map-screen scene act1"
+          }
+        },
+        {
+          "name": "map-travel-arrival",
+          "file": "shots/v14-fx/667x375-map-travel-arrival.png",
+          "bytes": 286881,
+          "sha256": "5ac7929c376a0f0d879a57aa118b42fceaafa221bdc64c59120a4e92ab792401",
+          "details": {
+            "phase": "rest",
+            "mapTravelFlight": 1,
+            "metrics": {
+              "mapTravel": 1,
+              "nodeArrival": 1,
+              "mapTravelFlight": 1
+            }
+          },
+          "evidence": {
+            "fx": [
+              "waypoint-leave",
+              "waypoint-arrive",
+              "waypoint-arrive",
+              "map-travel-arrival"
+            ],
+            "flights": [],
+            "labels": [],
+            "scene": "node-screen scene"
+          }
+        },
+        {
+          "name": "weekly-ember-trail",
+          "file": "shots/v14-fx/667x375-weekly-ember-trail.png",
+          "bytes": 324525,
+          "sha256": "49aa72f9df41beec0ac4b39499096c75109cc05a9befedf2293928bf7c94c776",
+          "details": {
+            "challenge": {
+              "type": "weekly",
+              "weekKey": "2026-12-14",
+              "seed": 1673439572
+            },
+            "weeklyTrail": 1,
+            "waypoints": 2
+          },
+          "evidence": {
+            "fx": [
+              "weekly-trail-node",
+              "weekly-trail-node",
+              "weekly-trail-start",
+              "waypoint-leave",
+              "waypoint-arrive",
+              "waypoint-arrive"
+            ],
+            "flights": [],
+            "labels": [],
+            "scene": "map-screen scene act1"
+          }
+        },
+        {
+          "name": "touch-feedback",
+          "file": "shots/v14-fx/667x375-touch-feedback.png",
+          "bytes": 390184,
+          "sha256": "d3c139ef39405f97dbd35a3cf68cd64277b7a9c885269e703ac2b13ae0fbafe9",
+          "details": {
+            "touchFeedback": 1,
+            "touchResponses": 1
+          },
+          "evidence": {
+            "fx": [
+              "waypoint-leave",
+              "waypoint-arrive",
+              "waypoint-arrive",
+              "touch-response"
+            ],
+            "flights": [],
+            "labels": [],
+            "scene": "map-screen scene act1"
+          }
+        },
+        {
+          "name": "node-entry",
+          "file": "shots/v14-fx/667x375-node-entry.png",
+          "bytes": 319220,
+          "sha256": "deca75e1faeb7e982ddee6d90f5ed6ea9e80957a6821bedc4646af1ef6c6fb6f",
+          "details": {
+            "phase": "rest",
+            "arrival": 1,
+            "options": 3,
+            "scene": "node-screen scene scene-enter-v5"
+          },
+          "evidence": {
+            "fx": [],
+            "flights": [],
+            "labels": [],
+            "scene": "node-screen scene scene-enter-v5"
+          }
+        },
+        {
+          "name": "reward-claim",
+          "file": "shots/v14-fx/667x375-reward-claim.png",
+          "bytes": 381696,
+          "sha256": "caf6c65725fad09c85f6615128a28915ff7801beecb0eb6bb6c411c17c6ce990",
+          "details": {
+            "rewardClaims": 1,
+            "phase": "reward",
+            "metrics": {
+              "reward": 1,
+              "rewardClaim": 1,
+              "rewardPick": 1
+            }
+          },
+          "evidence": {
+            "fx": [
+              "choice-pick",
+              "reward-claim",
+              "reward-claim-label"
+            ],
+            "flights": [],
+            "labels": [],
+            "scene": "reward-screen scene"
+          }
+        },
+        {
+          "name": "upgrade-confirm",
+          "file": "shots/v14-fx/667x375-upgrade-confirm.png",
+          "bytes": 250501,
+          "sha256": "139ba3b2160335b15247c78718c98e5ba1af2482fb99d4d1a3921d2b5dc66847",
+          "details": {
+            "upgradePicks": 2,
+            "phase": "rest",
+            "metrics": {
+              "nodeArrival": 1,
+              "upgradePick": 2,
+              "nodePick": 2
+            }
+          },
+          "evidence": {
+            "fx": [
+              "choice-pick",
+              "upgrade-pick",
+              "upgrade-label",
+              "choice-pick",
+              "upgrade-pick",
+              "upgrade-label"
+            ],
+            "flights": [],
+            "labels": [],
+            "scene": "node-screen scene"
+          }
+        },
+        {
+          "name": "achievement-unlock",
+          "file": "shots/v14-fx/667x375-achievement-unlock.png",
+          "bytes": 328474,
+          "sha256": "ce885c46ea815ffa479e70bc41f165f7dab9ab9f37f4947c89227b855dfe1d9f",
+          "details": {
+            "metrics": {
+              "encounter": 2,
+              "draw": 6,
+              "achievementUnlock": 1
+            },
+            "toast": "成就达成 · 烬线留痕"
+          },
+          "evidence": {
+            "fx": [
+              "achievement-unlock",
+              "achievement-unlock-label"
+            ],
+            "flights": [],
+            "labels": [],
+            "scene": "combat scene act1"
+          }
+        },
+        {
+          "name": "rekindle-milestone",
+          "file": "shots/v14-fx/667x375-rekindle-milestone.png",
+          "bytes": 309129,
+          "sha256": "b8fc3f0980a1f296ed78fc3f0365a543bde0f9e94ffed178094afaba5c9da5ec",
+          "details": {
+            "metrics": {
+              "encounter": 1,
+              "rekindleMilestone": 1
+            },
+            "toast": "成就达成 · 脉环初鸣"
+          },
+          "evidence": {
+            "fx": [
+              "lantern-pulse",
+              "rekindle-milestone-seal",
+              "rekindle-milestone-label"
+            ],
+            "flights": [],
+            "labels": [],
+            "scene": "combat scene act1"
+          }
+        },
+        {
+          "name": "victory-result",
+          "file": "shots/v14-fx/667x375-victory-result.png",
+          "bytes": 380439,
+          "sha256": "5220d2469b8c7924f1ae21a67924ac4e7e0fff7ac6c84a17448ff1ef4ab22247",
+          "details": {
+            "phase": "won",
+            "resultReveals": 1
+          },
+          "evidence": {
+            "fx": [
+              "lantern-pulse",
+              "dawn-seal"
+            ],
+            "flights": [],
+            "labels": [],
+            "scene": "result scene result-victory"
+          }
+        },
+        {
+          "name": "defeat-result",
+          "file": "shots/v14-fx/667x375-defeat-result.png",
+          "bytes": 319437,
+          "sha256": "8ec3253112a35bb96db3330ddee2f0f436260167418d2ae42fc31d7b78b2b70e",
+          "details": {
+            "phase": "lost",
+            "resultReveals": 1
+          },
+          "evidence": {
+            "fx": [
+              "lantern-pulse",
+              "ember-seal"
+            ],
+            "flights": [],
+            "labels": [],
+            "scene": "result scene result-defeat"
+          }
+        }
+      ],
+      "quality": {
+        "quality": {
+          "tier": "economy",
+          "ambientFps": 20,
+          "particleScale": 0.12,
+          "transientScale": 0.45,
+          "reason": "sustained-low-fps",
+          "ambientTarget": 2,
+          "ambientParticles": 2
+        },
+        "backend": {
+          "animation": "native",
+          "particles": "compositor",
+          "reduced": false
+        },
+        "metrics": {
+          "encounter": 1,
+          "resultReveal": 1,
+          "defeat": 1
+        }
+      }
+    }
+  ],
+  "errors": [],
+  "external": [],
+  "failed": [],
+  "pass": true,
+  "sha256": {
+    "js/fx.js": "afc859999e0d20a1adef88fd7b4b7a3b394ae20ee4bd51dd1790795b6d386af0",
+    "tools/v14-fx-shots.cjs": "c3872748a30d4d775d1f8c3ed9f26149dc6f9f9dfaf4d000176c5384239758b0"
+  }
+}

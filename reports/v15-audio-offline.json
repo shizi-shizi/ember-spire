@@ -1,0 +1,197 @@
+{
+  "test": "v15-audio-offline-settings-legacy",
+  "created": "2026-12-18T17:19:31.653Z",
+  "sourceSha256": {
+    "index.html": "1307b069cd2069a5f7edb194819a63e749b788fcb8e7109f680cb42596664541",
+    "js/audio.js": "436f1cecc855f1cc93817777912d4f71c4aa3101bb51b6448ff464e7867f8bfc"
+  },
+  "external": [],
+  "failed": [],
+  "errors": [],
+  "cases": [
+    {
+      "label": "folder",
+      "file": "index.html",
+      "sha256": "1307b069cd2069a5f7edb194819a63e749b788fcb8e7109f680cb42596664541",
+      "before": {
+        "audio": true,
+        "scene": "menu",
+        "started": false,
+        "run": false
+      },
+      "unlock": {
+        "started": true,
+        "backend": "native",
+        "external": []
+      },
+      "sceneBeforeCodex": "menu",
+      "codexScene": {
+        "during": "codex",
+        "base": "menu"
+      },
+      "uiCalls": [
+        {
+          "kind": "uiHover",
+          "accepted": true
+        },
+        {
+          "kind": "uiSelect",
+          "accepted": true
+        },
+        {
+          "kind": "uiClick",
+          "accepted": false
+        },
+        {
+          "kind": "uiCancel",
+          "accepted": true
+        },
+        {
+          "kind": "uiClick",
+          "accepted": false
+        },
+        {
+          "kind": "uiCancel",
+          "accepted": false
+        },
+        {
+          "kind": "uiError",
+          "accepted": true
+        }
+      ],
+      "persisted": {
+        "muted": true,
+        "volume": 0.36,
+        "reducedDynamics": true
+      },
+      "muteGuard": {
+        "muted": true,
+        "sfxAccepted": false
+      },
+      "afterReload": {
+        "volume": 0.36,
+        "muted": true,
+        "reducedDynamics": true
+      },
+      "legacy": [
+        {
+          "sourceVersion": 1,
+          "loaded": {
+            "saveVersion": 3,
+            "seed": 930001,
+            "phase": "map",
+            "valid": true
+          },
+          "sourceBytes": 3023
+        },
+        {
+          "sourceVersion": 2,
+          "loaded": {
+            "saveVersion": 3,
+            "seed": 930002,
+            "phase": "map",
+            "valid": true
+          },
+          "sourceBytes": 3113
+        }
+      ],
+      "externalRequests": 0
+    },
+    {
+      "label": "single",
+      "file": "versions/v15.html",
+      "sha256": "f90f5544f2c42a5b620cfa1d5145017d9e2f139141fbd848e5fea53159cc7ec6",
+      "before": {
+        "audio": true,
+        "scene": "menu",
+        "started": false,
+        "run": false
+      },
+      "unlock": {
+        "started": true,
+        "backend": "native",
+        "external": []
+      },
+      "sceneBeforeCodex": "menu",
+      "codexScene": {
+        "during": "codex",
+        "base": "menu"
+      },
+      "uiCalls": [
+        {
+          "kind": "uiHover",
+          "accepted": true
+        },
+        {
+          "kind": "uiSelect",
+          "accepted": true
+        },
+        {
+          "kind": "uiClick",
+          "accepted": false
+        },
+        {
+          "kind": "uiCancel",
+          "accepted": true
+        },
+        {
+          "kind": "uiClick",
+          "accepted": false
+        },
+        {
+          "kind": "uiCancel",
+          "accepted": false
+        },
+        {
+          "kind": "uiError",
+          "accepted": true
+        }
+      ],
+      "persisted": {
+        "muted": true,
+        "volume": 0.36,
+        "reducedDynamics": true
+      },
+      "muteGuard": {
+        "muted": true,
+        "sfxAccepted": false
+      },
+      "afterReload": {
+        "volume": 0.36,
+        "muted": true,
+        "reducedDynamics": true
+      },
+      "legacy": [
+        {
+          "sourceVersion": 1,
+          "loaded": {
+            "saveVersion": 3,
+            "seed": 930001,
+            "phase": "map",
+            "valid": true
+          },
+          "sourceBytes": 3023
+        },
+        {
+          "sourceVersion": 2,
+          "loaded": {
+            "saveVersion": 3,
+            "seed": 930002,
+            "phase": "map",
+            "valid": true
+          },
+          "sourceBytes": 3113
+        }
+      ],
+      "externalRequests": 0
+    }
+  ],
+  "pass": true,
+  "build": {
+    "file": "versions/v15.html",
+    "bytes": 5075685,
+    "sha256": "f90f5544f2c42a5b620cfa1d5145017d9e2f139141fbd848e5fea53159cc7ec6",
+    "suppliedArtifact": true
+  },
+  "browser": "160.0.8195.19"
+}

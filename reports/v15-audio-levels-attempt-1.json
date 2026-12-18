@@ -1,0 +1,19 @@
+{
+  "test": "levels",
+  "file": "index.html",
+  "browser": "160.0.8195.19",
+  "created": "2026-12-18T04:36:31.866Z",
+  "sha256": {
+    "index.html": "1307b069cd2069a5f7edb194819a63e749b788fcb8e7109f680cb42596664541",
+    "js/audio.js": "bd5f7ff77f5cc428ed7df2d48c9dc86c25b602e77017f37d14750e899f4bf0d5",
+    "js/fx.js": "516ff031030c1f11b71a8ff76b9548393e3a96896acb6df7a8b71dd03cdcac0f",
+    "tools/v15-audio-lab.cjs": "ea5f262856b8719a9805524caf2f1c9a23dcf656caeda2e1c97af172cde4bc38",
+    "tools/v15-audio-measure.cjs": "1708fb34d674dc20abf815448d15f227c1b9582d7300eeb06b8c1c47e5d2135d"
+  },
+  "external": [],
+  "failed": [],
+  "errors": [],
+  "pass": false,
+  "failure": "page.evaluate: Target page, context or browser has been closed\n    at /home/hatch/workspace/goals/goal/hidden_files/work/lanes/v15-audio/tools/v15-audio-measure.cjs:7:23\n    at async lab (/home/hatch/workspace/goals/goal/hidden_files/work/lanes/v15-audio/tools/v15-audio-lab.cjs:25:3)",
+  "attempt": "resource-interrupted retry before metrics; page closed by Chromium"
+}

@@ -1,0 +1,95 @@
+{
+  "baseline": "versions/v14.html",
+  "sizes": [
+    [
+      667,
+      375
+    ],
+    [
+      844,
+      390
+    ],
+    [
+      390,
+      844
+    ],
+    [
+      1440,
+      900
+    ]
+  ],
+  "issues": [
+    {
+      "id": "presence",
+      "before": "桌面战斗主体偏小，横向空场太多",
+      "fix": "增加桌面立绘尺寸与两敌阵列占地，保留FX变换通道",
+      "status": "in_progress"
+    },
+    {
+      "id": "ground",
+      "before": "每个角色脚下重复草片像独立贴纸",
+      "fix": "统一石阶前景、局部接触影与同源暖雾",
+      "status": "in_progress"
+    },
+    {
+      "id": "boss",
+      "before": "两幕Boss与普通战背景差异弱",
+      "fix": "原创祭坛拱龛，炉光/冷月两套静态氛围",
+      "status": "in_progress"
+    },
+    {
+      "id": "hand",
+      "before": "手牌规则区拥挤，桌面牌面占比小",
+      "fix": "桌面放大牌面，小屏清理框内留白并统一三种金属",
+      "status": "in_progress"
+    },
+    {
+      "id": "hud",
+      "before": "能量/血量/攻击数值不够突出",
+      "fix": "等宽高对比数字、能量金属盘、HP深底描边",
+      "status": "in_progress"
+    },
+    {
+      "id": "event",
+      "before": "事件插画是巨大发光符号，选项扁平",
+      "fix": "原创仪式场景承托插画、纸页式选项编号与明暗",
+      "status": "in_progress"
+    },
+    {
+      "id": "interlude",
+      "before": "幕间纯黑文字缺少旅程连续感",
+      "fix": "原创渡口远塔图与地图第二幕共享场景",
+      "status": "in_progress"
+    }
+  ],
+  "benchmarkChecklist": [
+    {
+      "principle": "1 统一色板",
+      "implementation": "深青灰石阶/拱龛与冷暖雾；暖金能量、朱砂目标；普通/稀有/传奇为锡灰/玉青/暖金"
+    },
+    {
+      "principle": "2 背景后退",
+      "implementation": "现有低饱和远景保留；桌面角色加大，Boss静态焦点光与外缘暗角"
+    },
+    {
+      "principle": "3 边缘绘景与接地",
+      "implementation": "取消每个脚下重复草片，静态接触影与局部雾；整片透视石岸承托主体"
+    },
+    {
+      "principle": "4 全屏统一层",
+      "implementation": "保留v14胶片/材质/暗角公共层；叙事新增场景沿用同一色板"
+    },
+    {
+      "principle": "5 UI材质与稀有度",
+      "implementation": "锡灰/玉青/暖金边框、升级下沿；满幅牌图及纸纹底；小屏血量数字与能量盘"
+    },
+    {
+      "principle": "6 Juice timing",
+      "implementation": "保留已有FX前摇/爆发/收势与reduced-motion；本线不改js/fx.js，不新增常驻动画；CSS独立scale保留FX transform"
+    },
+    {
+      "principle": "7 手机截图自检",
+      "implementation": "四尺寸50组before/after，战斗/两幕Boss/三敌/地图/事件/幕间/商店/结算覆盖，最终逐图复核"
+    }
+  ]
+}

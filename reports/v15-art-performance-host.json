@@ -1,0 +1,109 @@
+{
+  "created": "2026-12-18T17:40:28.695941+00:00",
+  "criterion": "3 consecutive 3-second samples: no Chromium, busy cores <0.36, pressure avg10 <=2, normalized load <=0.35",
+  "runs": [
+    {
+      "case": "art-base",
+      "wait": [
+        {
+          "utc": "2026-12-18T17:40:31.707747+00:00",
+          "load": [
+            0.564453125,
+            0.890625,
+            1.22705078125
+          ],
+          "logicalCpus": 4,
+          "affinityCpus": 4,
+          "pressure": "some avg10=0.27 avg60=0.81 avg300=5.01 total=375575905\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0",
+          "pressure10": 0.27,
+          "browsers": 0,
+          "busyTicks": 576733,
+          "busyCores": 0.36,
+          "quiet": false
+        },
+        {
+          "utc": "2026-12-18T17:40:34.714831+00:00",
+          "load": [
+            0.51904296875,
+            0.87548828125,
+            1.22021484375
+          ],
+          "logicalCpus": 4,
+          "affinityCpus": 4,
+          "pressure": "some avg10=0.22 avg60=0.79 avg300=4.98 total=375583746\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0",
+          "pressure10": 0.22,
+          "browsers": 0,
+          "busyTicks": 576789,
+          "busyCores": 0.186,
+          "quiet": true
+        },
+        {
+          "utc": "2026-12-18T17:40:37.721553+00:00",
+          "load": [
+            0.47705078125,
+            0.86083984375,
+            1.21337890625
+          ],
+          "logicalCpus": 4,
+          "affinityCpus": 4,
+          "pressure": "some avg10=0.15 avg60=0.74 avg300=4.91 total=375598016\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0",
+          "pressure10": 0.15,
+          "browsers": 0,
+          "busyTicks": 576851,
+          "busyCores": 0.206,
+          "quiet": true
+        },
+        {
+          "utc": "2026-12-18T17:40:40.728050+00:00",
+          "load": [
+            0.47705078125,
+            0.86083984375,
+            1.21337890625
+          ],
+          "logicalCpus": 4,
+          "affinityCpus": 4,
+          "pressure": "some avg10=0.12 avg60=0.71 avg300=4.88 total=375611078\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0",
+          "pressure10": 0.12,
+          "browsers": 0,
+          "busyTicks": 576918,
+          "busyCores": 0.223,
+          "quiet": true
+        }
+      ],
+      "start": {
+        "utc": "2026-12-18T17:40:40.733178+00:00",
+        "load": [
+          0.47705078125,
+          0.86083984375,
+          1.21337890625
+        ],
+        "logicalCpus": 4,
+        "affinityCpus": 4,
+        "pressure": "some avg10=0.12 avg60=0.71 avg300=4.88 total=375611116\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0",
+        "pressure10": 0.12,
+        "browsers": 0,
+        "busyTicks": 576918
+      },
+      "end": {
+        "utc": "2026-12-18T17:42:06.817242+00:00",
+        "load": [
+          0.9404296875,
+          0.923828125,
+          1.201171875
+        ],
+        "logicalCpus": 4,
+        "affinityCpus": 4,
+        "pressure": "some avg10=10.12 avg60=3.77 avg300=4.63 total=379778483\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0",
+        "pressure10": 10.12,
+        "browsers": 0,
+        "busyTicks": 584596
+      },
+      "exitCode": 1,
+      "report": "reports/v15-art-performance.json",
+      "rafP95Max": 66.7,
+      "wallP95Max": 69.8,
+      "pass": false,
+      "archive": "reports/v15-art-performance-attempt-1797615726.json"
+    }
+  ]
+}

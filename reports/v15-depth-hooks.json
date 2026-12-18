@@ -1,0 +1,35 @@
+{
+  "version": "15.0.0",
+  "pass": true,
+  "checks": {
+    "uiGlossaryEntry": true,
+    "uiDepthProgress": true,
+    "storageNextGoal": true,
+    "storageMilestoneToast": true,
+    "uiV15DataGeneric": true,
+    "fxExistingQueueTypes": true,
+    "fxNoNewQueueType": true,
+    "audioProgressHooks": true,
+    "audioRelicFallback": true,
+    "v15CardFlag": true,
+    "v15RelicHooks": true,
+    "v15EventFlag": true,
+    "v15EnemyFlag": true,
+    "noExternalHookDeclaration": true
+  },
+  "contract": {
+    "ui": "V15 cards/relics/events/enemies are consumed by generic glossary data-glossary/glossary-entry views; E.depthProgress(meta) supplies milestone progress and storage supplies the next goal; E.UI.toast carries milestone feedback.",
+    "fx": "V15 rules emit existing status, ember and block queue events; E.fx.afterRender consumes the queue. No V15-specific FX queue type or DOM contract is added.",
+    "audio": "Scene selection remains E.audio.scene via afterRender; codex additions and weekly/milestone signals use existing contentReveal, weeklyChallenge, pulseMilestone and rekindleMilestone hooks; V15 relics use existing relicTrigger fallback or existing pulse relic cues.",
+    "art": "No CSS/assets/fx ownership change is required. Generic card, relic, enemy and event renderers reuse existing portraits, icons and modal structure; eventLeaf falls back to the existing event icon plate."
+  },
+  "evidence": {
+    "ui": "js/ui.js:63,71,82,87-100,435",
+    "storage": "js/storage.js:74-75,106",
+    "fx": "js/fx.js:631-660,665-673",
+    "audio": "js/audio.js:501-519,521-555,616",
+    "data": "js/data/cards.js:190; js/data/relics.js:102-108; js/data/events.js:65-74; js/data/enemies.js:53-54"
+  },
+  "reviewedAt": "2026-12-18T06:10:48.846192+00:00",
+  "model": "jarvis gpt-6.1-sol max"
+}

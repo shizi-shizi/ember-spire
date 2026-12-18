@@ -1,0 +1,121 @@
+/* v15 ART — warm light from the ford, cool architecture behind the actors.
+   Static scenery only. Independent scale leaves all FX transform hooks intact. */
+.combat.scene .battlefield{position:relative}
+.combat.scene .battlefield:before{
+ content:"";display:block;position:absolute;inset:auto 0 18px;height:23%;z-index:0;pointer-events:none;
+ background:url('../assets/scenes/v15-art-ground.svg') center bottom/100% 100% no-repeat;opacity:.64;border:0;filter:none;mask-image:radial-gradient(ellipse 55% 120% at 50% 90%,#000 55%,transparent 100%)
+}
+.combat.scene .combatant .portrait{
+ --ground:radial-gradient(ellipse 28% 3% at 50% 98%,#01070c 15%,#030b10ea 51%,transparent 100%),radial-gradient(ellipse 42% 8% at 53% 96%,#061318b8,transparent 90%);
+ background:var(--ground),radial-gradient(ellipse 44% 37% at 31% 75%,#e6a46620,transparent 82%);
+}
+.combat.scene .combatant .portrait:before,.combat.scene.act2 .combatant .portrait:before{
+ inset:auto -12% -2%;height:23%;transform:none;mask-image:none;
+ background:radial-gradient(ellipse 35% 12% at 50% 92%,#020b10db,transparent 90%),radial-gradient(ellipse 44% 25% at 53% 84%,#a3b7ae47,transparent 90%),radial-gradient(ellipse 19% 45% at 29% 50%,#dfaa6333,transparent 92%);
+}
+.combat.scene.act2 .combatant .portrait:before{opacity:.84}
+.combat.scene .enemy:nth-child(even) .portrait:before{background-position:center}
+.combat.scene .hero .portrait:before{transform:none}
+.combat.scene .enemy.targeted .portrait:after{height:16%;opacity:.72}
+.combat.scene .hp-track{height:16px;border-color:#b59e76;background:#07131b;box-shadow:0 0 0 1px #030b10,inset 0 1px #02090d}
+.combat.scene .hp-track>span{font:700 12px/14px var(--sans);font-variant-numeric:tabular-nums;letter-spacing:.4px;color:#fff5db;text-shadow:-1px 0 #061018,1px 0 #061018,0 1px #061018,0 -1px #061018}
+.combat.scene .hero .hp-track>i{background:linear-gradient(#b6d3b4,#719c8d 30%,#3c665e)}
+.combat.scene .intent{font-variant-numeric:tabular-nums;font-weight:750;letter-spacing:.03em;border-radius:2px}
+.combat.scene .entity-name{color:#f0dbb7;letter-spacing:.08em}
+.combat.scene.boss-battle:after{
+ background:radial-gradient(ellipse 30% 64% at 66% 44%,#d28a472d,transparent 76%),linear-gradient(90deg,#020c1466,transparent 24% 72%,#020c1480),linear-gradient(#020a143d,transparent 65%);
+}
+.combat.scene.boss-battle.act2:after{
+ background:radial-gradient(ellipse 34% 66% at 66% 43%,#79aaa837,transparent 76%),linear-gradient(90deg,#020c1477,transparent 24% 72%,#020c1480),linear-gradient(#020a145c,transparent 65%);
+}
+.combat.scene.boss-battle .enemy:before{
+ inset:-23% -38% 22px;opacity:.93;border:0;pointer-events:none;
+ background:url('../assets/scenes/v15-art-apse.svg') center bottom/100% 100% no-repeat;
+}
+.combat.scene.boss-battle .enemy .entity-name{background:linear-gradient(90deg,transparent,#432b23e8 20% 80%,transparent);border-color:#c49c60;color:#ffe1a4}
+.combat.scene.boss-battle.act2 .enemy .entity-name{background:linear-gradient(90deg,transparent,#243e40ec 20% 80%,transparent)}
+.combat.scene.boss-battle .enemy .hp-track{height:18px;border-color:#edc67f;box-shadow:0 0 0 1px #09171a,0 0 0 2px #a2814c55}
+.combat.scene.boss-battle .enemy .hp-track>span{line-height:16px}
+.combat.scene .hand-zone{
+ border-top:1px solid #bea275;box-shadow:0 -1px #0b171e,0 -8px 18px #06101875,inset 0 2px #d5bd7e16;
+ background:var(--fibre),radial-gradient(ellipse at 44% 0,#34434869,transparent 70%),linear-gradient(#14252d,#08161d 68%);
+}
+.combat.scene .resources{border-right:1px solid #8b9c8a32;padding-right:7px;justify-content:center}
+.combat.scene .energy-orb{
+ color:#fff0bd;border:1px solid #d4b981;border-radius:50%;font-weight:800;font-variant-numeric:tabular-nums;
+ background:radial-gradient(circle at 36% 23%,#ba9757,#655030 41%,#292b27 74%);
+ box-shadow:inset 0 0 0 2px #1a2529,inset 0 0 0 3px #a99360,0 2px 4px #020a10;
+ text-shadow:0 2px #49351c;
+}
+.combat.scene .ember-count{color:#f1b079;font-weight:750;font-variant-numeric:tabular-nums}
+.combat.scene .energy-orb small,.combat.scene .ember-count small{color:#d9d8be;letter-spacing:.02em;text-shadow:0 1px #050e14;font-weight:500}
+.card:is(.common,.rare,.legendary):not(.swatch){border-color:var(--rarity-metal);border-radius:3px;box-shadow:0 5px 8px #020a10bc,inset 0 0 0 1px #06151c}
+.card.common{--rarity-metal:#bec9bc;--alloy:#6c7a70}.card.rare{--rarity-metal:#98d9c9;--alloy:#407b73}.card.legendary{--rarity-metal:#f3ce89;--alloy:#a0713d}
+.card:is(.common,.rare,.legendary):not(.swatch) .card-head{background:linear-gradient(105deg,#08151bef,#0a171bc2 78%,#0a171b16);color:#f7edce}
+.card:is(.common,.rare,.legendary):not(.swatch):before{inset:2px;border-color:#d4cba82a;border-top-color:var(--rarity-metal);border-bottom-color:var(--alloy);box-shadow:inset 0 1px #f5e9bd55,inset 0 -1px var(--alloy);background:linear-gradient(135deg,var(--rarity-metal) 0 16%,transparent 19%) left top/15px 15px no-repeat,linear-gradient(-45deg,var(--rarity-metal) 0 16%,transparent 19%) right bottom/15px 15px no-repeat}
+.card.rare:not(.swatch):before{border-inline-color:#8ac8ba70}.card.legendary:not(.swatch):before{border-style:double;border-width:3px 1px}
+.card.upgraded:not(.swatch):before{border-bottom:2px solid #d1deb4}
+.card .card-head .cost{font-variant-numeric:tabular-nums;font-weight:850;color:#12242a;text-shadow:0 1px #fff8d1a6}
+.combat.scene .combat-actions .end-button{font-weight:800;letter-spacing:.05em}
+@media(min-height:650px) and (min-width:960px){
+ .combat.scene .battlefield{padding:16px 8% 8px;grid-template-columns:31% 69%}
+ .combat.scene .hero{width:220px;max-width:240px}
+ .combat.scene .enemy{width:245px;max-width:280px}
+ .combat.scene .enemy-line{gap:48px}
+ .combat.scene .hero .portrait{height:clamp(235px,31vh,325px)}
+ .combat.scene .enemy .portrait{height:clamp(260px,34vh,360px)}
+ .combat.scene.boss-battle .enemy{width:335px;max-width:335px}
+ .combat.scene.boss-battle .enemy .portrait{height:clamp(300px,41vh,420px)}
+ .combat.scene.boss-battle .enemy .portrait>img{scale:1.08 1}
+ .combat.scene .enemy-line:has(.enemy:nth-child(3)){gap:25px}
+ .combat.scene .enemy-line:has(.enemy:nth-child(3)) .enemy{width:195px}
+ .combat.scene .enemy-line:has(.enemy:nth-child(3)) .portrait{height:280px}
+ .combat.scene .enemy .intent{top:0!important;left:65%;transform:translate(-50%,-100%);font-size:14px;min-height:29px;padding-block:5px}
+ .combat.scene.boss-battle .enemy .intent{top:8%!important;left:94%}
+ .combat.scene .hand-zone{height:254px;grid-template-columns:87px minmax(0,1fr) 165px;padding:0 22px 9px;gap:18px}
+ .combat.scene .hand{gap:14px;padding-top:16px}
+ .combat.scene .hand .card{width:166px;flex-basis:166px;max-width:176px;height:219px;--rules-top:55%}
+ .combat.scene .hand .card p{font-size:14px;line-height:1.42}
+ .combat.scene .hand .card-head{font-size:15px}
+ .combat.scene .energy-orb{width:58px;height:58px;font-size:34px}
+ .combat.scene .energy-orb small,.combat.scene .ember-count small{font-size:10px}
+ .combat.scene .ember-count{font-size:27px}
+ .combat.scene .combat-actions button{min-height:35px;font-size:13px}
+}
+@media(max-height:510px) and (orientation:landscape){
+ .combat.scene .hp-track{height:13px}
+ .combat.scene .hp-track>span{font-size:10px;line-height:11px;letter-spacing:.25px}
+ .combat.scene.boss-battle .enemy .hp-track{height:14px}
+ .combat.scene.boss-battle .enemy .hp-track>span{line-height:12px}
+ .combat.scene .entity-name{font-size:10px;height:15px;line-height:13px}
+ .combat.scene .battlefield{padding-bottom:1px}
+ .combat.scene .battlefield:before{height:25%;bottom:20px}
+ .combat.scene .resources{padding-right:3px;gap:7px}
+ .combat.scene .energy-orb{width:36px;height:36px;font-size:23px}
+ .combat.scene .energy-orb small,.combat.scene .ember-count small{font-size:8px;line-height:1.2}
+ .combat.scene .hand .card-head{font-size:10px;letter-spacing:-.2px}
+ .combat.scene .hand .card p{font-size:10px;line-height:1.2;padding-inline:3px}
+ .combat.scene .hand .card:has(.pulse-face) p{font-size:10px;letter-spacing:-.2px}
+ .combat.scene .hand .card .card-foot{font-size:7px;line-height:1.1}
+ .combat.scene .combat-actions button{font-size:10px;line-height:1.2}
+ .combat.scene .combat-actions .end-button{font-size:11px}
+ .combat.scene.boss-battle .enemy:before{inset:-17% -26% 23px}
+ .combat.scene .enemy .intent{font-size:11px}
+}
+@media(max-width:700px) and (orientation:landscape){
+ .combat.scene .hand-zone{grid-template-columns:41px minmax(0,1fr) 100px;gap:4px;padding-inline:6px}
+ .combat.scene .hand{gap:5px;padding-inline:2px}
+ .combat.scene .hand .card{min-width:86px}
+ .combat.scene .combat-actions button{font-size:9px}
+ .combat.scene .combat-actions .end-button{font-size:10px}
+ .combat.scene .hand .card-head{font-size:9px}
+  .combat.scene:not(.boss-battle) .enemy .intent{left:65%!important}
+}
+
+@media(max-height:510px) and (orientation:landscape){
+ .combat.scene.boss-battle .enemy .intent{top:18px!important;left:92%;translate:0 0}
+}
+
+@media(max-width:700px) and (max-height:510px) and (orientation:landscape){
+ .combat.scene.boss-battle .enemy .intent{top:50px!important}
+}

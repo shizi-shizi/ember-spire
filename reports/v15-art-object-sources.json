@@ -1,0 +1,52 @@
+{
+  "source": "tools/v15-art-objects.py",
+  "externalAssets": false,
+  "assets": [
+    {
+      "id": "scenes.v15.pulseforge-object",
+      "path": "assets/scenes/v15/pulseforge-object.svg",
+      "purpose": "Transparent pulseforge object, with scene-matched brass and no medallion or inset backdrop",
+      "version": "15.0.0-art",
+      "author": "Ember Spire project — original procedural geometry",
+      "license": "original-project-art",
+      "source": "tools/v15-art-objects.py; isolates and grades project-original assets/scenes/v13/pulseforge.svg; original sourceSHA256 5efc02716d4de2bdea96b4e0bc95cabb73b42795c2f702647016e5d36f5c4781",
+      "sha256": "e5e9c0cb48e4ac0099716d51cb7d9849c0635180e7dc95be9fd1d64372e1766e",
+      "bytes": 3544
+    },
+    {
+      "id": "scenes.v15.sealedember-object",
+      "path": "assets/scenes/v15/sealedember-object.svg",
+      "purpose": "Transparent sealedember object, with scene-matched brass and no medallion or inset backdrop",
+      "version": "15.0.0-art",
+      "author": "Ember Spire project — original procedural geometry",
+      "license": "original-project-art",
+      "source": "tools/v15-art-objects.py; isolates and grades project-original assets/scenes/v13/sealedember.svg; original sourceSHA256 dfb69883e72486c38b4c8fb17674cf8196c76758c2f037db43561f902c406c90",
+      "sha256": "93060fb93d7f3df4a08204a4264cfc0fe0321ef33d3f46154d184dabdaa47500",
+      "bytes": 2083
+    },
+    {
+      "id": "scenes.v15.pulsechoir-object",
+      "path": "assets/scenes/v15/pulsechoir-object.svg",
+      "purpose": "Transparent pulsechoir object, with scene-matched brass and no medallion or inset backdrop",
+      "version": "15.0.0-art",
+      "author": "Ember Spire project — original procedural geometry",
+      "license": "original-project-art",
+      "source": "tools/v15-art-objects.py; isolates and grades project-original assets/scenes/v14/pulsechoir.svg; original sourceSHA256 34fcab7650d821771544008cc2f14ecb428820d59f6d0a2412bdae5901e77247",
+      "sha256": "d0e03dbb6efb9a761490ee175b072dffa9e451056c5c1f992063fe4f57e38c8a",
+      "bytes": 2416
+    },
+    {
+      "id": "scenes.v15.loopledger-object",
+      "path": "assets/scenes/v15/loopledger-object.svg",
+      "purpose": "Transparent loopledger object, with scene-matched brass and no medallion or inset backdrop",
+      "version": "15.0.0-art",
+      "author": "Ember Spire project — original procedural geometry",
+      "license": "original-project-art",
+      "source": "tools/v15-art-objects.py; isolates and grades project-original assets/scenes/v14/loopledger.svg; original sourceSHA256 4661607892f52d0fee6ff7eea8a5d266ec4643df4e54960eda322a8f7a1521c6",
+      "sha256": "d3594801408d9da72a319b981fba3d3ade15af2d3d29e958e9e6c84ebdd5921b",
+      "bytes": 2293
+    }
+  ],
+  "totalBytes": 10336,
+  "reason": "Final screenshot review found inset plate rectangles and luminous medallions floating above the altar. Retain the original subject geometry as transparent, subdued objects."
+}

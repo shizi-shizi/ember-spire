@@ -42,7 +42,7 @@
   b.fx.push({target:'hero',n:taken,type:'damage',attack:!!attack,source:source&&source.uid});return taken;
  };
  E.startBattle=(r,ids)=>{
-  r.phase='battle';r.battle={enemies:ids.map((id,i)=>E.makeEnemy(r,id,i)),hand:[],draw:E.shuffle(r,r.deck.map(E.clone)),discard:[],exhaust:[],energy:3,ember:0,block:0,status:{},turn:0,powers:{},burnsThisTurn:0,burnsTotal:0,played:0,empower:false,log:[],fx:[],poisonAppliedThisTurn:false,jadejarUsed:false,burnAppliedThisTurn:false,mirrorplateUsed:false,firstSkill:false,previousBurns:0,burnedUids:[],rekindledThisTurn:false,pulseReadyTurn:0,pulseEchoArmedTurn:0,pulseEchoBurnTurn:0,pulsebellTurn:0,loopcinderTurn:0,ashdialTurn:0,fuelledPulseTurn:0,fuelledRecoveryTurn:0,recoveredFuelPulseTurn:0,pulseReturnTurn:0,cinderstampTurn:0};
+  r.phase='battle';r.battle={enemies:ids.map((id,i)=>E.makeEnemy(r,id,i)),hand:[],draw:E.shuffle(r,r.deck.map(E.clone)),discard:[],exhaust:[],energy:3,ember:0,block:0,status:{},turn:0,powers:{},burnsThisTurn:0,burnsTotal:0,played:0,empower:false,log:[],fx:[],poisonAppliedThisTurn:false,jadejarUsed:false,burnAppliedThisTurn:false,mirrorplateUsed:false,firstSkill:false,previousBurns:0,burnedUids:[],rekindledThisTurn:false,pulseReadyTurn:0,pulseEchoArmedTurn:0,pulseEchoBurnTurn:0,pulsebellTurn:0,loopcinderTurn:0,ashdialTurn:0,fuelledPulseTurn:0,fuelledRecoveryTurn:0,recoveredFuelPulseTurn:0,pulseReturnTurn:0,cinderstampTurn:0,recoveryCounterTurn:0,pulsefuseTurn:0,returnCounterTurn:0,wickRelayTurn:0};
   E.trigger(r,'start');E.playerTurn(r);
  };
  E.playerTurn=r=>{

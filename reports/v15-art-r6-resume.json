@@ -1,0 +1,90 @@
+{
+  "created": "2026-12-18T05:11:11.161592+00:00",
+  "round": "r6",
+  "modelDispatchLabel": "jarvis gpt-6.1-sol max",
+  "modelLabelSource": "user-provided runtime dispatch label",
+  "priorInterruptions": [
+    "r5 turn interrupted",
+    "r3 gpt-6-astra quota interrupted",
+    "12zx gpt-6.3-astra unavailable"
+  ],
+  "reused": [
+    {
+      "path": "assets/scenes/v15/memory-shrine.svg",
+      "bytes": 16807,
+      "sha256": "ff4900072f98ee7165ad5c0af9e846bfd6f940a75cb3ec7c24054410530e179d"
+    },
+    {
+      "path": "assets/scenes/v15/forgotten-ford.svg",
+      "bytes": 24690,
+      "sha256": "de1e4d19cd02f46639a2a07da8443eda769fb734ba06bebb4bc720a85a0ba0a1"
+    },
+    {
+      "path": "tools/v15-art-shots.cjs",
+      "bytes": 9846,
+      "sha256": "772ba0e0f100ceacbb178a9bb52ce52dc4a9bd72f915af20a10fb4457de52f30"
+    },
+    {
+      "path": "tools/v15-art-review.py",
+      "bytes": 1921,
+      "sha256": "1ee1c2b9ae7acba694563b6af70eafd782b9520ad0bda42dbb5fa0dd7d176af9"
+    },
+    {
+      "path": "tools/v15-art-verify.cjs",
+      "bytes": 13419,
+      "sha256": "ce11e18a700f77c6aa30763784e8ad025fea137b5be49fe2c5eebd8106843067"
+    },
+    {
+      "path": "tools/v15-art-stage.py",
+      "bytes": 3203,
+      "sha256": "4d6b995bb78c38398000ac1bfbd450bef49c76980b137c6a71a31d89355f1fcd"
+    },
+    {
+      "path": "tools/v15-art-combat.css",
+      "bytes": 8614,
+      "sha256": "b88aeb4f2aeccca013bd26dc5e203cd697a979cd21ceb5ccb7abb423caedcf16"
+    },
+    {
+      "path": "tools/v15-art-perf.cjs",
+      "bytes": 8429,
+      "sha256": "a0b0f5d0610e31ba32e957da0e6712d096f899802215ca38a883352705b460e2"
+    },
+    {
+      "path": "tools/v15-art-run-perf.py",
+      "bytes": 3331,
+      "sha256": "539a746994b03e88f06cbc407311fba6fe551ca8670156f5d842ebac0d6fd41c"
+    },
+    {
+      "path": "tools/v15-art-narrative.py",
+      "bytes": 16420,
+      "sha256": "fd72c4e9adcf1afb371589cdbc59b2fbf8b95028097c5eae059e9d3be2151c41"
+    },
+    {
+      "path": "tools/v15-art-narrative.css",
+      "bytes": 6496,
+      "sha256": "4a41b5c783431f52509901f2d02a5927d8f0c214be66cde6050626ebbfd853a8"
+    },
+    {
+      "path": "tools/v15-art-package-review.py",
+      "bytes": 4324,
+      "sha256": "3fca16d5a6d5b782de711a307c28929fe2db03787c6c3f0a5ad343982bcb45ce"
+    },
+    {
+      "path": "tools/v15-art-edge-shots.cjs",
+      "bytes": 2244,
+      "sha256": "47873fc963e7ec3be4d90cd5c7f94c6f59b26da686e13af60909835685ea703b"
+    }
+  ],
+  "existingScreenshots": {
+    "before": 50,
+    "draft": 26,
+    "narrativePreview": 12
+  },
+  "remaining": [
+    "integrate narrative CSS and asset registry",
+    "final four-size paired review",
+    "folder and single validation",
+    "uncontested serial performance",
+    "final checkpoint and merge hooks"
+  ]
+}

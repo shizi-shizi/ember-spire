@@ -1,0 +1,508 @@
+{
+  "baseline": "v14 f52dd4e / 14.0.0",
+  "paired": [
+    {
+      "scene": "menu",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "before": "shots/v15-art/before/menu-667.png",
+      "after": "shots/v15-art/after/menu-667.png",
+      "changed": true
+    },
+    {
+      "scene": "combat",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "before": "shots/v15-art/before/combat-667.png",
+      "after": "shots/v15-art/after/combat-667.png",
+      "changed": true
+    },
+    {
+      "scene": "hand",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "before": "shots/v15-art/before/hand-667.png",
+      "after": "shots/v15-art/after/hand-667.png",
+      "changed": true
+    },
+    {
+      "scene": "hand2",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "before": "shots/v15-art/before/hand2-667.png",
+      "after": "shots/v15-art/after/hand2-667.png",
+      "changed": true
+    },
+    {
+      "scene": "boss",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "before": "shots/v15-art/before/boss-667.png",
+      "after": "shots/v15-art/after/boss-667.png",
+      "changed": true
+    },
+    {
+      "scene": "boss2",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "before": "shots/v15-art/before/boss2-667.png",
+      "after": "shots/v15-art/after/boss2-667.png",
+      "changed": true
+    },
+    {
+      "scene": "trio",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "before": "shots/v15-art/before/trio-667.png",
+      "after": "shots/v15-art/after/trio-667.png",
+      "changed": true
+    },
+    {
+      "scene": "map",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "before": "shots/v15-art/before/map-667.png",
+      "after": "shots/v15-art/after/map-667.png",
+      "changed": true
+    },
+    {
+      "scene": "map2",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "before": "shots/v15-art/before/map2-667.png",
+      "after": "shots/v15-art/after/map2-667.png",
+      "changed": true
+    },
+    {
+      "scene": "interlude",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "before": "shots/v15-art/before/interlude-667.png",
+      "after": "shots/v15-art/after/interlude-667.png",
+      "changed": true
+    },
+    {
+      "scene": "event",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "before": "shots/v15-art/before/event-667.png",
+      "after": "shots/v15-art/after/event-667.png",
+      "changed": true
+    },
+    {
+      "scene": "event2",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "before": "shots/v15-art/before/event2-667.png",
+      "after": "shots/v15-art/after/event2-667.png",
+      "changed": true
+    },
+    {
+      "scene": "shop",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "before": "shots/v15-art/before/shop-667.png",
+      "after": "shots/v15-art/after/shop-667.png",
+      "changed": true
+    },
+    {
+      "scene": "reward",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "before": "shots/v15-art/before/reward-667.png",
+      "after": "shots/v15-art/after/reward-667.png",
+      "changed": true
+    },
+    {
+      "scene": "victory",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "before": "shots/v15-art/before/victory-667.png",
+      "after": "shots/v15-art/after/victory-667.png",
+      "changed": true
+    },
+    {
+      "scene": "defeat",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "before": "shots/v15-art/before/defeat-667.png",
+      "after": "shots/v15-art/after/defeat-667.png",
+      "changed": true
+    },
+    {
+      "scene": "menu",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "before": "shots/v15-art/before/menu-844.png",
+      "after": "shots/v15-art/after/menu-844.png",
+      "changed": true
+    },
+    {
+      "scene": "combat",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "before": "shots/v15-art/before/combat-844.png",
+      "after": "shots/v15-art/after/combat-844.png",
+      "changed": true
+    },
+    {
+      "scene": "hand",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "before": "shots/v15-art/before/hand-844.png",
+      "after": "shots/v15-art/after/hand-844.png",
+      "changed": true
+    },
+    {
+      "scene": "hand2",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "before": "shots/v15-art/before/hand2-844.png",
+      "after": "shots/v15-art/after/hand2-844.png",
+      "changed": true
+    },
+    {
+      "scene": "boss",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "before": "shots/v15-art/before/boss-844.png",
+      "after": "shots/v15-art/after/boss-844.png",
+      "changed": true
+    },
+    {
+      "scene": "boss2",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "before": "shots/v15-art/before/boss2-844.png",
+      "after": "shots/v15-art/after/boss2-844.png",
+      "changed": true
+    },
+    {
+      "scene": "trio",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "before": "shots/v15-art/before/trio-844.png",
+      "after": "shots/v15-art/after/trio-844.png",
+      "changed": true
+    },
+    {
+      "scene": "map",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "before": "shots/v15-art/before/map-844.png",
+      "after": "shots/v15-art/after/map-844.png",
+      "changed": true
+    },
+    {
+      "scene": "map2",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "before": "shots/v15-art/before/map2-844.png",
+      "after": "shots/v15-art/after/map2-844.png",
+      "changed": true
+    },
+    {
+      "scene": "interlude",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "before": "shots/v15-art/before/interlude-844.png",
+      "after": "shots/v15-art/after/interlude-844.png",
+      "changed": true
+    },
+    {
+      "scene": "event",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "before": "shots/v15-art/before/event-844.png",
+      "after": "shots/v15-art/after/event-844.png",
+      "changed": true
+    },
+    {
+      "scene": "event2",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "before": "shots/v15-art/before/event2-844.png",
+      "after": "shots/v15-art/after/event2-844.png",
+      "changed": true
+    },
+    {
+      "scene": "shop",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "before": "shots/v15-art/before/shop-844.png",
+      "after": "shots/v15-art/after/shop-844.png",
+      "changed": true
+    },
+    {
+      "scene": "reward",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "before": "shots/v15-art/before/reward-844.png",
+      "after": "shots/v15-art/after/reward-844.png",
+      "changed": true
+    },
+    {
+      "scene": "victory",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "before": "shots/v15-art/before/victory-844.png",
+      "after": "shots/v15-art/after/victory-844.png",
+      "changed": true
+    },
+    {
+      "scene": "defeat",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "before": "shots/v15-art/before/defeat-844.png",
+      "after": "shots/v15-art/after/defeat-844.png",
+      "changed": true
+    },
+    {
+      "scene": "combat",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "before": "shots/v15-art/before/combat-390.png",
+      "after": "shots/v15-art/after/combat-390.png",
+      "changed": false
+    },
+    {
+      "scene": "resumed",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "before": "shots/v15-art/before/resumed-390.png",
+      "after": "shots/v15-art/after/resumed-390.png",
+      "changed": true
+    },
+    {
+      "scene": "menu",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "before": "shots/v15-art/before/menu-1440.png",
+      "after": "shots/v15-art/after/menu-1440.png",
+      "changed": false
+    },
+    {
+      "scene": "combat",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "before": "shots/v15-art/before/combat-1440.png",
+      "after": "shots/v15-art/after/combat-1440.png",
+      "changed": true
+    },
+    {
+      "scene": "hand",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "before": "shots/v15-art/before/hand-1440.png",
+      "after": "shots/v15-art/after/hand-1440.png",
+      "changed": true
+    },
+    {
+      "scene": "hand2",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "before": "shots/v15-art/before/hand2-1440.png",
+      "after": "shots/v15-art/after/hand2-1440.png",
+      "changed": true
+    },
+    {
+      "scene": "boss",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "before": "shots/v15-art/before/boss-1440.png",
+      "after": "shots/v15-art/after/boss-1440.png",
+      "changed": true
+    },
+    {
+      "scene": "boss2",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "before": "shots/v15-art/before/boss2-1440.png",
+      "after": "shots/v15-art/after/boss2-1440.png",
+      "changed": true
+    },
+    {
+      "scene": "trio",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "before": "shots/v15-art/before/trio-1440.png",
+      "after": "shots/v15-art/after/trio-1440.png",
+      "changed": true
+    },
+    {
+      "scene": "map",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "before": "shots/v15-art/before/map-1440.png",
+      "after": "shots/v15-art/after/map-1440.png",
+      "changed": false
+    },
+    {
+      "scene": "map2",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "before": "shots/v15-art/before/map2-1440.png",
+      "after": "shots/v15-art/after/map2-1440.png",
+      "changed": true
+    },
+    {
+      "scene": "interlude",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "before": "shots/v15-art/before/interlude-1440.png",
+      "after": "shots/v15-art/after/interlude-1440.png",
+      "changed": true
+    },
+    {
+      "scene": "event",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "before": "shots/v15-art/before/event-1440.png",
+      "after": "shots/v15-art/after/event-1440.png",
+      "changed": true
+    },
+    {
+      "scene": "event2",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "before": "shots/v15-art/before/event2-1440.png",
+      "after": "shots/v15-art/after/event2-1440.png",
+      "changed": true
+    },
+    {
+      "scene": "shop",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "before": "shots/v15-art/before/shop-1440.png",
+      "after": "shots/v15-art/after/shop-1440.png",
+      "changed": true
+    },
+    {
+      "scene": "reward",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "before": "shots/v15-art/before/reward-1440.png",
+      "after": "shots/v15-art/after/reward-1440.png",
+      "changed": true
+    },
+    {
+      "scene": "victory",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "before": "shots/v15-art/before/victory-1440.png",
+      "after": "shots/v15-art/after/victory-1440.png",
+      "changed": true
+    },
+    {
+      "scene": "defeat",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "before": "shots/v15-art/before/defeat-1440.png",
+      "after": "shots/v15-art/after/defeat-1440.png",
+      "changed": true
+    }
+  ],
+  "auditedControls": 702,
+  "errors": [],
+  "pass": true
+}

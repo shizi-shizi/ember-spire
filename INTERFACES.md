@@ -1,5 +1,15 @@
-# 《烬塔》v14 整合接口契约
+# 《烬塔》整合接口契约
 
+## v15 整合补充（2026-12-18）
+
+- 产品 `E.VERSION=15.0.0`，存档 schema 仍为3，继续使用 `emberspire.*`。内容149牌、63遗物、40事件（37项图鉴事件、3项条件立约）、38敌人、3角色；v1–v14存档迁移后保持原种子并可继续游玩。
+- `E.depthProgress(meta)` 汇总图鉴、V15角色牌发现数、六项燃牌/脉冲/脉回里程碑，以及当前周挑战进度和下一目标。旧档缺少 `codex.pulseReturns`、`milestones`、周计数字段时按0或空数组读取并迁移为schema 3。
+- 六张新牌为 `emberhinge`、`cinderhandoff`、`greenstitch`、`venomreturn`、`wickchorus`、`lampcoda`；新增遗物 `pulsefuse`、`returncounter`、`wickrelay`，事件 `pulseweave`、`ashcrossing`，敌人 `pulseherald`、`cinderregistrar`。新内容沿用既有卡牌效果、遗物钩子、事件 choices/cost/effects、敌人 pattern 与图鉴接口。
+- `E.audio.scene('codex')` 表示图鉴音乐；`archive`、`collection`、`glossary` 兼容规范为 `codex`，关闭图鉴恢复先前场景。`E.audio.hooks` / `E.audio.sfx` 新增 `uiHover`、`uiSelect`、`uiCancel`、`uiError`；沿用 Web Audio 合成、首次可信输入解锁、静音/音量/减少动态设置和既有存储键。
+- `E.fx.potionUse(source,target,label)` 是药水视觉/音频扩展钩子，源与目标接受 DOM 元素或矩形，标签可省略。当前无药水玩法调用方；它不新增战斗队列类型，也不改变 `E.fx.afterRender(run)` 消费顺序。常规卡牌/燃牌/弃牌与深度进度继续通过现有 FX 队列和 `E.UI.toast`。
+- 发布单文件 `versions/v15.html` 与 `dist/ember-spire-single.html` 逐字节一致；历史检查点不可覆写。逐文件所有权、合并钩子与验收证据见 `reports/v15-integration-merge.json`、`reports/v15-integration-summary.json` 与 `STATUS.md`。
+
+以下保留v14及更早版本接口；当前数字与行为以本节为准。
 
 ## v14 整合补充（2026-12-18）
 

@@ -1,0 +1,90 @@
+/* v15 narrative plates: the memory is an object inside a place. */
+.node-screen.scene:has([data-action^="event:"])>section{
+ background:var(--fibre),linear-gradient(118deg,#23383af5,#10252bf7 63%,#0b1f26fb);
+ border-color:#a78f6394;border-top-color:#ddbf87;box-shadow:inset 0 0 0 3px #081a2080,0 12px 22px #030b10a6
+}
+.node-screen.scene:has([data-action^="event:"]) h1{color:#f0d2a0;letter-spacing:.1em;text-shadow:0 2px 4px #071219}
+.node-screen.scene:has([data-action^="event:"]) .node-options>.choice{
+ border:0;border-block-end:1px solid #61797188;border-inline-start:2px solid #94744f;
+ border-radius:0;background:linear-gradient(100deg,#7652342b,#132a3099 44%,#0c202780);
+ box-shadow:inset 0 1px #bfaf7c14;min-height:3.6em;padding-inline-end:.9em
+}
+.node-screen.scene:has([data-action^="event:"]) .node-options>.choice:before{
+ border-radius:2px;background:#192e32;border-color:#9f8757;box-shadow:inset 0 0 0 2px #07191c;color:#e6c589
+}
+.node-screen.scene:has([data-action^="event:"]) .choice b{line-height:1.3;color:#efd6a9}
+.node-screen.scene:has([data-action^="event:"]) .choice small{line-height:1.45;color:#d4ddd2}
+.node-screen.scene:has([data-action^="event:"]) .node-options>.choice:enabled:is(:hover,:focus-visible){
+ background:linear-gradient(100deg,#765234bb,#193038 75%);border-inline-start-color:#ffd293
+}
+.node-screen.scene:is([data-plate="pulseforge"],[data-plate="sealedember"],[data-plate="pulsechoir"],[data-plate="loopledger"]) .node-illustration{
+ background:url('../assets/scenes/v15/memory-shrine.svg') center/auto 100% no-repeat;
+ mask-image:linear-gradient(90deg,#000 83%,transparent 100%)
+}
+.node-screen.scene:is([data-plate="pulseforge"],[data-plate="sealedember"],[data-plate="pulsechoir"],[data-plate="loopledger"]) .node-illustration>img{
+ position:absolute;z-index:1;left:17%;top:19%;width:66%;height:55%;padding:0;object-fit:contain;object-position:center;
+ mask-image:radial-gradient(ellipse 65% 62% at 50% 48%,#000 45%,#000d 68%,transparent 95%);opacity:.94;filter:none
+}
+.node-screen.scene:is([data-plate="pulseforge"],[data-plate="sealedember"],[data-plate="pulsechoir"],[data-plate="loopledger"]) .node-illustration:before{
+ inset:0;background:linear-gradient(90deg,#05131a33,transparent 35%,#07171f35);backdrop-filter:none;z-index:0
+}
+.node-screen.scene:is([data-plate="pulseforge"],[data-plate="sealedember"],[data-plate="pulsechoir"],[data-plate="loopledger"]) .node-illustration:after{
+ content:"";position:absolute;inset:0;z-index:2;pointer-events:none;border:0;
+ background:var(--fibre),radial-gradient(ellipse 23% 2% at 50% 74%,#050f17aa,transparent),linear-gradient(0deg,#07151c3d,transparent 30% 80%,#07151c28)
+}
+/* The same distant gate becomes the chapter landmark on the map. */
+.map-screen.act2 .map-note{
+ background-image:linear-gradient(#06151e20,#0b20253d 58%,#091b24 92%),url('../assets/scenes/v15/forgotten-ford.svg');
+ background-position:center,56% center;background-size:100% 100%,auto 100%;background-repeat:no-repeat
+}
+.map-screen.act2 .map-copy{border-top-color:#ddbd85;background:var(--fibre),linear-gradient(145deg,#314b4bdc,#0d2530f5 65%)}
+/* A quiet illustrated crossing; the player advances with the existing button. */
+.result.scene.interlude{
+ position:relative;isolation:isolate;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;
+ text-align:left;padding:5vh 6vw 5vh 54%;gap:14px;overflow:auto;
+ background:#0b202a url('../assets/scenes/v15/forgotten-ford.svg') center/cover no-repeat
+}
+.result.scene.interlude:before{
+ content:"";position:absolute;inset:0;z-index:0;pointer-events:none;opacity:1;mix-blend-mode:normal;
+ background:linear-gradient(90deg,transparent 24%,#091c2420 44%,#081b24de 67%,#06171ee6),linear-gradient(0deg,#06151b8f,transparent 40% 85%,#05161c59)
+}
+.result.scene.interlude:after{content:none}
+.result.scene.interlude>*{position:relative;z-index:1;flex:none;max-width:100%}
+.result.scene.interlude>.seal{
+ width:52px;min-height:58px;box-sizing:border-box;padding:8px 5px;margin:0 0 3px;color:#e1b984;border-color:#b28b5f;
+ background:linear-gradient(130deg,#382a21dd,#142b31bb);font-size:14px;line-height:1.35;letter-spacing:2px;text-align:center;box-shadow:inset 0 0 0 3px #071820b3
+}
+.result.scene.interlude>.eyebrow{color:#b8c8ba;font-size:10px;letter-spacing:.2em;margin:0}
+.result.scene.interlude h1{
+ margin:0;color:#f0ddba;font-size:clamp(23px,2.65vw,40px);line-height:1.65;letter-spacing:.08em;
+ max-width:580px;padding:0;text-wrap:balance;text-shadow:0 2px 5px #061018
+}
+.result.scene.interlude>.muted{color:#c4d0c4;font-size:clamp(11px,1.05vw,15px);line-height:1.85;margin:0 0 6px;max-width:540px}
+.result.scene.interlude>.primary{min-height:43px;padding:10px 24px;font-weight:700;border-color:#efd198;box-shadow:inset 0 0 0 2px #60422f66,0 4px 8px #051319}
+.result.scene.interlude>.text-button{color:#c3cbb9;padding:5px 0;min-height:27px;font-size:12px}
+.result.scene.interlude [data-action="fullscreenToggle"]{position:absolute;right:18px;top:16px;min-height:30px;max-width:42px}
+@media(max-height:450px) and (orientation:landscape){
+ .node-screen.scene:has([data-action^="event:"])>section{padding:12px 5%;height:94%}
+ .node-screen.scene:has([data-action^="event:"]) .node-options>.choice{min-height:44px;padding-block:4px;gap:1px}
+ .node-screen.scene:has([data-action^="event:"]) .node-options{gap:5px;margin-top:7px}
+ .node-screen.scene:has([data-action^="event:"]) .choice small{font-size:10px;line-height:1.35}
+ .node-screen.scene:has([data-action^="event:"]) .choice b{font-size:12px}
+ .node-screen.scene:has([data-action^="event:"]) .node-scroll>p:not(.eyebrow){font-size:11px;line-height:1.45}
+ .result.scene.interlude{padding:20px 5% 18px 52%;gap:8px;background-position:47% center}
+ .result.scene.interlude>.seal{width:39px;min-height:42px;font-size:10px;padding:5px 3px;margin-bottom:1px}
+ .result.scene.interlude>.eyebrow{font-size:8px;letter-spacing:.14em}
+ .result.scene.interlude h1{font-size:clamp(19px,2.8vw,25px);line-height:1.55;letter-spacing:.045em}
+ .result.scene.interlude>.muted{font-size:11px;line-height:1.6;margin-bottom:3px}
+ .result.scene.interlude>.primary{min-height:35px;padding:7px 14px;font-size:11px}
+ .result.scene.interlude>.text-button{min-height:24px;font-size:10px}
+ .result.scene.interlude [data-action="fullscreenToggle"]{right:12px;top:10px}
+}
+
+/* The ledger rests on the altar; the chime retains its hanging silhouette. */
+.node-screen.scene[data-plate="loopledger"] .node-illustration>img{top:31%;height:55%}
+
+/* r6: remove the inset medallion plates; retain the authored object silhouettes. */
+.node-screen.scene:is([data-plate="pulseforge"],[data-plate="sealedember"],[data-plate="pulsechoir"],[data-plate="loopledger"]) .node-illustration>img{
+ top:34%;left:12%;width:76%;height:58%;mask-image:none;opacity:.95
+}
+.node-screen.scene[data-plate="pulsechoir"] .node-illustration>img{top:5%;left:6%;width:88%;height:76%}

@@ -1,0 +1,167 @@
+{
+  "scope": "narrative presentation only; no gameplay or save changes",
+  "source": "tools/v15-art-narrative.py; deterministic hand-authored paths and seeded linework",
+  "externalAssets": false,
+  "assets": [
+    {
+      "id": "scenes.v15.memory-shrine",
+      "path": "assets/scenes/v15/memory-shrine.svg",
+      "purpose": "Original roofed ritual courtyard and stone altar; backdrop for memory event plates",
+      "version": "15-art-r3",
+      "author": "Ember Spire project — procedural original",
+      "license": "original-project-art",
+      "sha256": "ff4900072f98ee7165ad5c0af9e846bfd6f940a75cb3ec7c24054410530e179d",
+      "bytes": 16807
+    },
+    {
+      "id": "scenes.v15.forgotten-ford",
+      "path": "assets/scenes/v15/forgotten-ford.svg",
+      "purpose": "Original ink-cut ferry crossing, causeway and distant court; act transition and map landmark",
+      "version": "15-art-r3",
+      "author": "Ember Spire project — procedural original",
+      "license": "original-project-art",
+      "sha256": "de1e4d19cd02f46639a2a07da8443eda769fb734ba06bebb4bc720a85a0ba0a1",
+      "bytes": 24690
+    }
+  ],
+  "totalBytes": 41497,
+  "hooks": [
+    ".node-screen[data-plate] .node-illustration",
+    "[data-action^=\"event:\"]",
+    ".result.scene.interlude",
+    ".map-screen.act2 .map-note"
+  ],
+  "notes": [
+    "Four authored object plates (pulseforge, sealedember, pulsechoir, loopledger) become objects on a common stone altar.",
+    "All event choices retain their original actions, descriptions and disabled conditions.",
+    "The act-II map and transition reuse exactly the same ford illustration.",
+    "No new animation, runtime filter or JS hook."
+  ],
+  "preview": {
+    "method": "Headless Chromium; offline file://; original folder and injected narrative CSS; each image decoded before capture. These previews precede the final loopledger grounding adjustment.",
+    "shots": [
+      {
+        "name": "event",
+        "width": 667,
+        "height": 375,
+        "file": "shots/v15-art/narrative-preview/event-667.png",
+        "controlsOutside": 0,
+        "controlsObscured": 0,
+        "horizontalOverflow": 0
+      },
+      {
+        "name": "event2",
+        "width": 667,
+        "height": 375,
+        "file": "shots/v15-art/narrative-preview/event2-667.png",
+        "controlsOutside": 0,
+        "controlsObscured": 0,
+        "horizontalOverflow": 0
+      },
+      {
+        "name": "interlude",
+        "width": 667,
+        "height": 375,
+        "file": "shots/v15-art/narrative-preview/interlude-667.png",
+        "controlsOutside": 0,
+        "controlsObscured": 0,
+        "horizontalOverflow": 0
+      },
+      {
+        "name": "map2",
+        "width": 667,
+        "height": 375,
+        "file": "shots/v15-art/narrative-preview/map2-667.png",
+        "controlsOutside": 0,
+        "controlsObscured": 0,
+        "horizontalOverflow": 0
+      },
+      {
+        "name": "event",
+        "width": 844,
+        "height": 390,
+        "file": "shots/v15-art/narrative-preview/event-844.png",
+        "controlsOutside": 0,
+        "controlsObscured": 0,
+        "horizontalOverflow": 0
+      },
+      {
+        "name": "event2",
+        "width": 844,
+        "height": 390,
+        "file": "shots/v15-art/narrative-preview/event2-844.png",
+        "controlsOutside": 0,
+        "controlsObscured": 0,
+        "horizontalOverflow": 0
+      },
+      {
+        "name": "interlude",
+        "width": 844,
+        "height": 390,
+        "file": "shots/v15-art/narrative-preview/interlude-844.png",
+        "controlsOutside": 0,
+        "controlsObscured": 0,
+        "horizontalOverflow": 0
+      },
+      {
+        "name": "map2",
+        "width": 844,
+        "height": 390,
+        "file": "shots/v15-art/narrative-preview/map2-844.png",
+        "controlsOutside": 0,
+        "controlsObscured": 0,
+        "horizontalOverflow": 0
+      },
+      {
+        "name": "event",
+        "width": 1440,
+        "height": 900,
+        "file": "shots/v15-art/narrative-preview/event-1440.png",
+        "controlsOutside": 0,
+        "controlsObscured": 0,
+        "horizontalOverflow": 0
+      },
+      {
+        "name": "event2",
+        "width": 1440,
+        "height": 900,
+        "file": "shots/v15-art/narrative-preview/event2-1440.png",
+        "controlsOutside": 0,
+        "controlsObscured": 0,
+        "horizontalOverflow": 0
+      },
+      {
+        "name": "interlude",
+        "width": 1440,
+        "height": 900,
+        "file": "shots/v15-art/narrative-preview/interlude-1440.png",
+        "controlsOutside": 0,
+        "controlsObscured": 0,
+        "horizontalOverflow": 0
+      },
+      {
+        "name": "map2",
+        "width": 1440,
+        "height": 900,
+        "file": "shots/v15-art/narrative-preview/map2-1440.png",
+        "controlsOutside": 0,
+        "controlsObscured": 0,
+        "horizontalOverflow": 0
+      }
+    ],
+    "errors": [],
+    "external": [],
+    "failed": [],
+    "review": "667 contact inspected; final loopledger top changed from 19% to 31% to place the book on the altar; the hanging chime remains at 19%. Initial previews include transient achievement toast; final integrated captures must await toast dismissal."
+  },
+  "postReview": {
+    "loopledgerTop": "31%",
+    "otherPlateTop": "19%",
+    "finalIntegratedScreenshotPending": true
+  },
+  "sourceChecks": {
+    "pythonAST": true,
+    "svgXML": true,
+    "previewStageExtraction": "function body matched through its closing brace, independent of main-module guard"
+  }
+}

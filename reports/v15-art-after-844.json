@@ -1,0 +1,283 @@
+{
+  "created": "2026-12-18T06:48:15.036Z",
+  "browser": "160.0.8195.19",
+  "shots": [
+    {
+      "edition": "after",
+      "name": "menu",
+      "layout": {
+        "checked": 0,
+        "outside": [],
+        "hits": [],
+        "overflow": []
+      },
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "file": "shots/v15-art/after/menu-844.png",
+      "bytes": 480488,
+      "sha256": "9e523694aec4dd102b284d6c9544e49c64cde9ccb31f70ba5fa64b92a5fd0785"
+    },
+    {
+      "edition": "after",
+      "name": "combat",
+      "layout": {
+        "checked": 20,
+        "outside": [],
+        "hits": [],
+        "overflow": []
+      },
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "file": "shots/v15-art/after/combat-844.png",
+      "bytes": 421634,
+      "sha256": "a6d00cfa5a2838d3478fb8ffd94c4772522fa853d7d62637a0501912885e2275"
+    },
+    {
+      "edition": "after",
+      "name": "hand",
+      "layout": {
+        "checked": 24,
+        "outside": [],
+        "hits": [],
+        "overflow": []
+      },
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "file": "shots/v15-art/after/hand-844.png",
+      "bytes": 441669,
+      "sha256": "6d68e556a30641742406326c914cc1d17e3e1aaeb4a2e81c4c0e7c87047ad509"
+    },
+    {
+      "edition": "after",
+      "name": "hand2",
+      "layout": {
+        "checked": 24,
+        "outside": [],
+        "hits": [],
+        "overflow": []
+      },
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "file": "shots/v15-art/after/hand2-844.png",
+      "bytes": 432373,
+      "sha256": "bc53458db8ec023fecce4d53c7b5bbebc307077f59bdab0eab399a883b07d15d"
+    },
+    {
+      "edition": "after",
+      "name": "boss",
+      "layout": {
+        "checked": 23,
+        "outside": [],
+        "hits": [],
+        "overflow": []
+      },
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "file": "shots/v15-art/after/boss-844.png",
+      "bytes": 449251,
+      "sha256": "6939911ce853fcd849f6bfae249e465d9c71a926a723a40ccd01ed058760a45e"
+    },
+    {
+      "edition": "after",
+      "name": "boss2",
+      "layout": {
+        "checked": 23,
+        "outside": [],
+        "hits": [],
+        "overflow": []
+      },
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "file": "shots/v15-art/after/boss2-844.png",
+      "bytes": 443755,
+      "sha256": "f846b8b2817cf504f2ea9dd3b2f9ae9b7185b5fccde3b8986de49e0a52fc0a57"
+    },
+    {
+      "edition": "after",
+      "name": "trio",
+      "layout": {
+        "checked": 25,
+        "outside": [],
+        "hits": [],
+        "overflow": []
+      },
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "file": "shots/v15-art/after/trio-844.png",
+      "bytes": 441091,
+      "sha256": "e31276e3eeedd6ef7e0c0f1ce724c156b5f41262d62c70a9a28f46299a980ae7"
+    },
+    {
+      "edition": "after",
+      "name": "map",
+      "layout": {
+        "checked": 11,
+        "outside": [],
+        "hits": [],
+        "overflow": []
+      },
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "file": "shots/v15-art/after/map-844.png",
+      "bytes": 513160,
+      "sha256": "c745ba8abe75e6d5995b6d0766aaa1f5584aa849c6aff0dad8317e79bd8d58a9"
+    },
+    {
+      "edition": "after",
+      "name": "map2",
+      "layout": {
+        "checked": 11,
+        "outside": [],
+        "hits": [],
+        "overflow": []
+      },
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "file": "shots/v15-art/after/map2-844.png",
+      "bytes": 513071,
+      "sha256": "2d1e4db848f12c53010289414ebecb1ce4ae702e11ed02833b3377da3081adbd"
+    },
+    {
+      "edition": "after",
+      "name": "interlude",
+      "layout": {
+        "checked": 3,
+        "outside": [],
+        "hits": [],
+        "overflow": []
+      },
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "file": "shots/v15-art/after/interlude-844.png",
+      "bytes": 241265,
+      "sha256": "b02c4f145568e87752929755910b73487088af36a7b8cb36875fbe2462cefc97"
+    },
+    {
+      "edition": "after",
+      "name": "event",
+      "layout": {
+        "checked": 12,
+        "outside": [],
+        "hits": [],
+        "overflow": []
+      },
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "file": "shots/v15-art/after/event-844.png",
+      "bytes": 479041,
+      "sha256": "b70f2706b51d0051047e555b3f7cc237517a1d1a3c8619bbc731cead027cc65d"
+    },
+    {
+      "edition": "after",
+      "name": "event2",
+      "layout": {
+        "checked": 12,
+        "outside": [],
+        "hits": [],
+        "overflow": []
+      },
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "file": "shots/v15-art/after/event2-844.png",
+      "bytes": 481436,
+      "sha256": "e213545d7e4b889ac2bf4cbecb5eaf106fc0053948e6a9297b05506eca385c58"
+    },
+    {
+      "edition": "after",
+      "name": "shop",
+      "layout": {
+        "checked": 14,
+        "outside": [],
+        "hits": [],
+        "overflow": []
+      },
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "file": "shots/v15-art/after/shop-844.png",
+      "bytes": 501018,
+      "sha256": "cd98615180d5a9719aca9f81744d0d601a17224bdb1f14f882cd72b8a00cfd0f"
+    },
+    {
+      "edition": "after",
+      "name": "reward",
+      "layout": {
+        "checked": 11,
+        "outside": [],
+        "hits": [],
+        "overflow": []
+      },
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "file": "shots/v15-art/after/reward-844.png",
+      "bytes": 497732,
+      "sha256": "2e5c8300af1109f5bbcf2bac0454796a9eaba023d575f5130839988f496246a2"
+    },
+    {
+      "edition": "after",
+      "name": "victory",
+      "layout": {
+        "checked": 7,
+        "outside": [],
+        "hits": [],
+        "overflow": []
+      },
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "file": "shots/v15-art/after/victory-844.png",
+      "bytes": 542223,
+      "sha256": "96726260c586fa8a32258941a2254136546c1e3f77c9da122490706e2e68d20d"
+    },
+    {
+      "edition": "after",
+      "name": "defeat",
+      "layout": {
+        "checked": 7,
+        "outside": [],
+        "hits": [],
+        "overflow": []
+      },
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "file": "shots/v15-art/after/defeat-844.png",
+      "bytes": 532258,
+      "sha256": "aabfda656080bc326828e0b78910ec1b3bdd6887c503f828bec790b3080fdcff"
+    }
+  ],
+  "errors": [],
+  "external": [],
+  "failed": [],
+  "input": "shots/v15-art/ember-spire-single.html",
+  "sha256": "0ec4a59c6811aa2aab239be95879fa3808e13c0c5a227b873b3db03025ef4ae7"
+}

@@ -1,0 +1,1219 @@
+{
+  "test": "V15 integrated visual review",
+  "created": "2026-12-18T17:30:17.911Z",
+  "pass": true,
+  "baseline": {
+    "version": "14.0.0",
+    "file": "versions/v14.html",
+    "sha256": "9d24ab7b0eece0a41d8502dd6c87aae96e968196b42f225dadf99a3dadc4678b"
+  },
+  "candidate": {
+    "version": "15.0.0",
+    "file": "versions/v15.html",
+    "sha256": "f90f5544f2c42a5b620cfa1d5145017d9e2f139141fbd848e5fea53159cc7ec6"
+  },
+  "pairedScenes": 50,
+  "v15ScreenshotCount": 50,
+  "v15ViewportCounts": {
+    "390x844": 1,
+    "667x375": 16,
+    "844x390": 17,
+    "1440x900": 16
+  },
+  "automatedLayoutAudit": {
+    "checkedScreens": 50,
+    "issues": 0,
+    "overflow": 0,
+    "outside": 0,
+    "coveredTargets": 0
+  },
+  "browser": {
+    "version": "160.0.8195.19",
+    "pageErrors": 0,
+    "externalRequests": 0,
+    "failedRequests": 0
+  },
+  "portrait": {
+    "viewport": "390x844",
+    "rotationGuideShown": true,
+    "appAndOverlayInert": true,
+    "inputBlocked": true,
+    "landscapeRecoverySameBattle": true
+  },
+  "manualReview": {
+    "completed": true,
+    "method": "Viewed all 50 matched v14/v15 scene pairs across three landscape sizes plus portrait and resumed landscape; checked supplied depth contact sheet. No visible clipping, control overlap, or scene composition defect found.",
+    "contactSheets": [
+      "shots/v15-art/review/paired-1440-1.jpg",
+      "shots/v15-art/review/paired-1440-2.jpg",
+      "shots/v15-art/review/paired-1440-3.jpg",
+      "shots/v15-art/review/paired-1440-4.jpg",
+      "shots/v15-art/review/paired-667-1.jpg",
+      "shots/v15-art/review/paired-667-2.jpg",
+      "shots/v15-art/review/paired-667-3.jpg",
+      "shots/v15-art/review/paired-667-4.jpg",
+      "shots/v15-art/review/paired-844-1.jpg",
+      "shots/v15-art/review/paired-844-2.jpg",
+      "shots/v15-art/review/paired-844-3.jpg",
+      "shots/v15-art/review/paired-844-4.jpg",
+      "shots/v15-art/review/paired-combat-390.jpg",
+      "shots/v15-art/review/paired-resumed-390.jpg"
+    ]
+  },
+  "shotsReports": {
+    "before": "reports/v15-art-before.json",
+    "after": "reports/v15-integration-art-shots-after.json"
+  },
+  "pairs": [
+    {
+      "scene": "boss",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "v14": "shots/v15-art/before/boss-667.png",
+      "v15": "shots/v15-art/after/boss-667.png",
+      "layoutChecks": {
+        "v14": {
+          "checked": 15,
+          "outside": [],
+          "hits": [],
+          "overflow": []
+        },
+        "v15": {
+          "checked": 23,
+          "outside": [],
+          "hits": [],
+          "overflow": []
+        }
+      }
+    },
+    {
+      "scene": "boss",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "v14": "shots/v15-art/before/boss-844.png",
+      "v15": "shots/v15-art/after/boss-844.png",
+      "layoutChecks": {
+        "v14": {
+          "checked": 15,
+          "outside": [],
+          "hits": [],
+          "overflow": []
+        },
+        "v15": {
+          "checked": 23,
+          "outside": [],
+          "hits": [],
+          "overflow": []
+        }
+      }
+    },
+    {
+      "scene": "boss",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "v14": "shots/v15-art/before/boss-1440.png",
+      "v15": "shots/v15-art/after/boss-1440.png",
+      "layoutChecks": {
+        "v14": {
+          "checked": 15,
+          "outside": [],
+          "hits": [],
+          "overflow": []
+        },
+        "v15": {
+          "checked": 23,
+          "outside": [],
+          "hits": [],
+          "overflow": []
+        }
+      }
+    },
+    {
+      "scene": "boss2",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "v14": "shots/v15-art/before/boss2-667.png",
+      "v15": "shots/v15-art/after/boss2-667.png",
+      "layoutChecks": {
+        "v14": {
+          "checked": 15,
+          "outside": [],
+          "hits": [],
+          "overflow": []
+        },
+        "v15": {
+          "checked": 23,
+          "outside": [],
+          "hits": [],
+          "overflow": []
+        }
+      }
+    },
+    {
+      "scene": "boss2",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "v14": "shots/v15-art/before/boss2-844.png",
+      "v15": "shots/v15-art/after/boss2-844.png",
+      "layoutChecks": {
+        "v14": {
+          "checked": 15,
+          "outside": [],
+          "hits": [],
+          "overflow": []
+        },
+        "v15": {
+          "checked": 23,
+          "outside": [],
+          "hits": [],
+          "overflow": []
+        }
+      }
+    },
+    {
+      "scene": "boss2",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "v14": "shots/v15-art/before/boss2-1440.png",
+      "v15": "shots/v15-art/after/boss2-1440.png",
+      "layoutChecks": {
+        "v14": {
+          "checked": 15,
+          "outside": [],
+          "hits": [],
+          "overflow": []
+        },
+        "v15": {
+          "checked": 23,
+          "outside": [],
+          "hits": [],
+          "overflow": []
+        }
+      }
+    },
+    {
+      "scene": "combat",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "v14": "shots/v15-art/before/combat-390.png",
+      "v15": "shots/v15-art/after/combat-390.png",
+      "layoutChecks": {
+        "v14": {
+          "checked": 1,
+          "outside": [],
+          "hits": [],
+          "overflow": []
+        },
+        "v15": {
+          "checked": 1,
+          "outside": [],
+          "hits": [],
+          "overflow": []
+        }
+      }
+    },
+    {
+      "scene": "combat",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "v14": "shots/v15-art/before/combat-667.png",
+      "v15": "shots/v15-art/after/combat-667.png",
+      "layoutChecks": {
+        "v14": {
+          "checked": 12,
+          "outside": [],
+          "hits": [],
+          "overflow": []
+        },
+        "v15": {
+          "checked": 20,
+          "outside": [],
+          "hits": [],
+          "overflow": []
+        }
+      }
+    },
+    {
+      "scene": "combat",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "v14": "shots/v15-art/before/combat-844.png",
+      "v15": "shots/v15-art/after/combat-844.png",
+      "layoutChecks": {
+        "v14": {
+          "checked": 12,
+          "outside": [],
+          "hits": [],
+          "overflow": []
+        },
+        "v15": {
+          "checked": 20,
+          "outside": [],
+          "hits": [],
+          "overflow": []
+        }
+      }
+    },
+    {
+      "scene": "combat",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "v14": "shots/v15-art/before/combat-1440.png",
+      "v15": "shots/v15-art/after/combat-1440.png",
+      "layoutChecks": {
+        "v14": {
+          "checked": 12,
+          "outside": [],
+          "hits": [],
+          "overflow": []
+        },
+        "v15": {
+          "checked": 20,
+          "outside": [],
+          "hits": [],
+          "overflow": []
+        }
+      }
+    },
+    {
+      "scene": "defeat",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "v14": "shots/v15-art/before/defeat-667.png",
+      "v15": "shots/v15-art/after/defeat-667.png",
+      "layoutChecks": {
+        "v14": {
+          "checked": 7,
+          "outside": [],
+          "hits": [],
+          "overflow": []
+        },
+        "v15": {
+          "checked": 7,
+          "outside": [],
+          "hits": [],
+          "overflow": []
+        }
+      }
+    },
+    {
+      "scene": "defeat",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "v14": "shots/v15-art/before/defeat-844.png",
+      "v15": "shots/v15-art/after/defeat-844.png",
+      "layoutChecks": {
+        "v14": {
+          "checked": 7,
+          "outside": [],
+          "hits": [],
+          "overflow": []
+        },
+        "v15": {
+          "checked": 7,
+          "outside": [],
+          "hits": [],
+          "overflow": []
+        }
+      }
+    },
+    {
+      "scene": "defeat",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "v14": "shots/v15-art/before/defeat-1440.png",
+      "v15": "shots/v15-art/after/defeat-1440.png",
+      "layoutChecks": {
+        "v14": {
+          "checked": 7,
+          "outside": [],
+          "hits": [],
+          "overflow": []
+        },
+        "v15": {
+          "checked": 7,
+          "outside": [],
+          "hits": [],
+          "overflow": []
+        }
+      }
+    },
+    {
+      "scene": "event",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "v14": "shots/v15-art/before/event-667.png",
+      "v15": "shots/v15-art/after/event-667.png",
+      "layoutChecks": {
+        "v14": {
+          "checked": 4,
+          "outside": [],
+          "hits": [],
+          "overflow": []
+        },
+        "v15": {
+          "checked": 12,
+          "outside": [],
+          "hits": [],
+          "overflow": []
+        }
+      }
+    },
+    {
+      "scene": "event",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "v14": "shots/v15-art/before/event-844.png",
+      "v15": "shots/v15-art/after/event-844.png",
+      "layoutChecks": {
+        "v14": {
+          "checked": 4,
+          "outside": [],
+          "hits": [],
+          "overflow": []
+        },
+        "v15": {
+          "checked": 12,
+          "outside": [],
+          "hits": [],
+          "overflow": []
+        }
+      }
+    },
+    {
+      "scene": "event",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "v14": "shots/v15-art/before/event-1440.png",
+      "v15": "shots/v15-art/after/event-1440.png",
+      "layoutChecks": {
+        "v14": {
+          "checked": 4,
+          "outside": [],
+          "hits": [],
+          "overflow": []
+        },
+        "v15": {
+          "checked": 12,
+          "outside": [],
+          "hits": [],
+          "overflow": []
+        }
+      }
+    },
+    {
+      "scene": "event2",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "v14": "shots/v15-art/before/event2-667.png",
+      "v15": "shots/v15-art/after/event2-667.png",
+      "layoutChecks": {
+        "v14": {
+          "checked": 4,
+          "outside": [],
+          "hits": [],
+          "overflow": []
+        },
+        "v15": {
+          "checked": 12,
+          "outside": [],
+          "hits": [],
+          "overflow": []
+        }
+      }
+    },
+    {
+      "scene": "event2",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "v14": "shots/v15-art/before/event2-844.png",
+      "v15": "shots/v15-art/after/event2-844.png",
+      "layoutChecks": {
+        "v14": {
+          "checked": 4,
+          "outside": [],
+          "hits": [],
+          "overflow": []
+        },
+        "v15": {
+          "checked": 12,
+          "outside": [],
+          "hits": [],
+          "overflow": []
+        }
+      }
+    },
+    {
+      "scene": "event2",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "v14": "shots/v15-art/before/event2-1440.png",
+      "v15": "shots/v15-art/after/event2-1440.png",
+      "layoutChecks": {
+        "v14": {
+          "checked": 4,
+          "outside": [],
+          "hits": [],
+          "overflow": []
+        },
+        "v15": {
+          "checked": 12,
+          "outside": [],
+          "hits": [],
+          "overflow": []
+        }
+      }
+    },
+    {
+      "scene": "hand",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "v14": "shots/v15-art/before/hand-667.png",
+      "v15": "shots/v15-art/after/hand-667.png",
+      "layoutChecks": {
+        "v14": {
+          "checked": 16,
+          "outside": [],
+          "hits": [],
+          "overflow": []
+        },
+        "v15": {
+          "checked": 24,
+          "outside": [],
+          "hits": [],
+          "overflow": []
+        }
+      }
+    },
+    {
+      "scene": "hand",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "v14": "shots/v15-art/before/hand-844.png",
+      "v15": "shots/v15-art/after/hand-844.png",
+      "layoutChecks": {
+        "v14": {
+          "checked": 16,
+          "outside": [],
+          "hits": [],
+          "overflow": []
+        },
+        "v15": {
+          "checked": 24,
+          "outside": [],
+          "hits": [],
+          "overflow": []
+        }
+      }
+    },
+    {
+      "scene": "hand",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "v14": "shots/v15-art/before/hand-1440.png",
+      "v15": "shots/v15-art/after/hand-1440.png",
+      "layoutChecks": {
+        "v14": {
+          "checked": 16,
+          "outside": [],
+          "hits": [],
+          "overflow": []
+        },
+        "v15": {
+          "checked": 24,
+          "outside": [],
+          "hits": [],
+          "overflow": []
+        }
+      }
+    },
+    {
+      "scene": "hand2",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "v14": "shots/v15-art/before/hand2-667.png",
+      "v15": "shots/v15-art/after/hand2-667.png",
+      "layoutChecks": {
+        "v14": {
+          "checked": 16,
+          "outside": [],
+          "hits": [],
+          "overflow": []
+        },
+        "v15": {
+          "checked": 24,
+          "outside": [],
+          "hits": [],
+          "overflow": []
+        }
+      }
+    },
+    {
+      "scene": "hand2",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "v14": "shots/v15-art/before/hand2-844.png",
+      "v15": "shots/v15-art/after/hand2-844.png",
+      "layoutChecks": {
+        "v14": {
+          "checked": 16,
+          "outside": [],
+          "hits": [],
+          "overflow": []
+        },
+        "v15": {
+          "checked": 24,
+          "outside": [],
+          "hits": [],
+          "overflow": []
+        }
+      }
+    },
+    {
+      "scene": "hand2",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "v14": "shots/v15-art/before/hand2-1440.png",
+      "v15": "shots/v15-art/after/hand2-1440.png",
+      "layoutChecks": {
+        "v14": {
+          "checked": 16,
+          "outside": [],
+          "hits": [],
+          "overflow": []
+        },
+        "v15": {
+          "checked": 24,
+          "outside": [],
+          "hits": [],
+          "overflow": []
+        }
+      }
+    },
+    {
+      "scene": "interlude",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "v14": "shots/v15-art/before/interlude-667.png",
+      "v15": "shots/v15-art/after/interlude-667.png",
+      "layoutChecks": {
+        "v14": {
+          "checked": 0,
+          "outside": [],
+          "hits": [],
+          "overflow": []
+        },
+        "v15": {
+          "checked": 3,
+          "outside": [],
+          "hits": [],
+          "overflow": []
+        }
+      }
+    },
+    {
+      "scene": "interlude",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "v14": "shots/v15-art/before/interlude-844.png",
+      "v15": "shots/v15-art/after/interlude-844.png",
+      "layoutChecks": {
+        "v14": {
+          "checked": 0,
+          "outside": [],
+          "hits": [],
+          "overflow": []
+        },
+        "v15": {
+          "checked": 3,
+          "outside": [],
+          "hits": [],
+          "overflow": []
+        }
+      }
+    },
+    {
+      "scene": "interlude",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "v14": "shots/v15-art/before/interlude-1440.png",
+      "v15": "shots/v15-art/after/interlude-1440.png",
+      "layoutChecks": {
+        "v14": {
+          "checked": 0,
+          "outside": [],
+          "hits": [],
+          "overflow": []
+        },
+        "v15": {
+          "checked": 3,
+          "outside": [],
+          "hits": [],
+          "overflow": []
+        }
+      }
+    },
+    {
+      "scene": "map",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "v14": "shots/v15-art/before/map-667.png",
+      "v15": "shots/v15-art/after/map-667.png",
+      "layoutChecks": {
+        "v14": {
+          "checked": 3,
+          "outside": [],
+          "hits": [],
+          "overflow": []
+        },
+        "v15": {
+          "checked": 11,
+          "outside": [],
+          "hits": [],
+          "overflow": []
+        }
+      }
+    },
+    {
+      "scene": "map",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "v14": "shots/v15-art/before/map-844.png",
+      "v15": "shots/v15-art/after/map-844.png",
+      "layoutChecks": {
+        "v14": {
+          "checked": 3,
+          "outside": [],
+          "hits": [],
+          "overflow": []
+        },
+        "v15": {
+          "checked": 11,
+          "outside": [],
+          "hits": [],
+          "overflow": []
+        }
+      }
+    },
+    {
+      "scene": "map",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "v14": "shots/v15-art/before/map-1440.png",
+      "v15": "shots/v15-art/after/map-1440.png",
+      "layoutChecks": {
+        "v14": {
+          "checked": 3,
+          "outside": [],
+          "hits": [],
+          "overflow": []
+        },
+        "v15": {
+          "checked": 11,
+          "outside": [],
+          "hits": [],
+          "overflow": []
+        }
+      }
+    },
+    {
+      "scene": "map2",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "v14": "shots/v15-art/before/map2-667.png",
+      "v15": "shots/v15-art/after/map2-667.png",
+      "layoutChecks": {
+        "v14": {
+          "checked": 3,
+          "outside": [],
+          "hits": [],
+          "overflow": []
+        },
+        "v15": {
+          "checked": 11,
+          "outside": [],
+          "hits": [],
+          "overflow": []
+        }
+      }
+    },
+    {
+      "scene": "map2",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "v14": "shots/v15-art/before/map2-844.png",
+      "v15": "shots/v15-art/after/map2-844.png",
+      "layoutChecks": {
+        "v14": {
+          "checked": 3,
+          "outside": [],
+          "hits": [],
+          "overflow": []
+        },
+        "v15": {
+          "checked": 11,
+          "outside": [],
+          "hits": [],
+          "overflow": []
+        }
+      }
+    },
+    {
+      "scene": "map2",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "v14": "shots/v15-art/before/map2-1440.png",
+      "v15": "shots/v15-art/after/map2-1440.png",
+      "layoutChecks": {
+        "v14": {
+          "checked": 3,
+          "outside": [],
+          "hits": [],
+          "overflow": []
+        },
+        "v15": {
+          "checked": 11,
+          "outside": [],
+          "hits": [],
+          "overflow": []
+        }
+      }
+    },
+    {
+      "scene": "menu",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "v14": "shots/v15-art/before/menu-667.png",
+      "v15": "shots/v15-art/after/menu-667.png",
+      "layoutChecks": {
+        "v14": {
+          "checked": 0,
+          "outside": [],
+          "hits": [],
+          "overflow": []
+        },
+        "v15": {
+          "checked": 0,
+          "outside": [],
+          "hits": [],
+          "overflow": []
+        }
+      }
+    },
+    {
+      "scene": "menu",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "v14": "shots/v15-art/before/menu-844.png",
+      "v15": "shots/v15-art/after/menu-844.png",
+      "layoutChecks": {
+        "v14": {
+          "checked": 0,
+          "outside": [],
+          "hits": [],
+          "overflow": []
+        },
+        "v15": {
+          "checked": 0,
+          "outside": [],
+          "hits": [],
+          "overflow": []
+        }
+      }
+    },
+    {
+      "scene": "menu",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "v14": "shots/v15-art/before/menu-1440.png",
+      "v15": "shots/v15-art/after/menu-1440.png",
+      "layoutChecks": {
+        "v14": {
+          "checked": 0,
+          "outside": [],
+          "hits": [],
+          "overflow": []
+        },
+        "v15": {
+          "checked": 0,
+          "outside": [],
+          "hits": [],
+          "overflow": []
+        }
+      }
+    },
+    {
+      "scene": "resumed",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "v14": "shots/v15-art/before/resumed-390.png",
+      "v15": "shots/v15-art/after/resumed-390.png",
+      "layoutChecks": {
+        "v14": {
+          "checked": 12,
+          "outside": [],
+          "hits": [],
+          "overflow": []
+        },
+        "v15": {
+          "checked": 20,
+          "outside": [],
+          "hits": [],
+          "overflow": []
+        }
+      }
+    },
+    {
+      "scene": "reward",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "v14": "shots/v15-art/before/reward-667.png",
+      "v15": "shots/v15-art/after/reward-667.png",
+      "layoutChecks": {
+        "v14": {
+          "checked": 3,
+          "outside": [],
+          "hits": [],
+          "overflow": []
+        },
+        "v15": {
+          "checked": 11,
+          "outside": [],
+          "hits": [],
+          "overflow": []
+        }
+      }
+    },
+    {
+      "scene": "reward",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "v14": "shots/v15-art/before/reward-844.png",
+      "v15": "shots/v15-art/after/reward-844.png",
+      "layoutChecks": {
+        "v14": {
+          "checked": 3,
+          "outside": [],
+          "hits": [],
+          "overflow": []
+        },
+        "v15": {
+          "checked": 11,
+          "outside": [],
+          "hits": [],
+          "overflow": []
+        }
+      }
+    },
+    {
+      "scene": "reward",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "v14": "shots/v15-art/before/reward-1440.png",
+      "v15": "shots/v15-art/after/reward-1440.png",
+      "layoutChecks": {
+        "v14": {
+          "checked": 3,
+          "outside": [],
+          "hits": [],
+          "overflow": []
+        },
+        "v15": {
+          "checked": 11,
+          "outside": [],
+          "hits": [],
+          "overflow": []
+        }
+      }
+    },
+    {
+      "scene": "shop",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "v14": "shots/v15-art/before/shop-667.png",
+      "v15": "shots/v15-art/after/shop-667.png",
+      "layoutChecks": {
+        "v14": {
+          "checked": 6,
+          "outside": [],
+          "hits": [],
+          "overflow": []
+        },
+        "v15": {
+          "checked": 14,
+          "outside": [],
+          "hits": [],
+          "overflow": []
+        }
+      }
+    },
+    {
+      "scene": "shop",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "v14": "shots/v15-art/before/shop-844.png",
+      "v15": "shots/v15-art/after/shop-844.png",
+      "layoutChecks": {
+        "v14": {
+          "checked": 6,
+          "outside": [],
+          "hits": [],
+          "overflow": []
+        },
+        "v15": {
+          "checked": 14,
+          "outside": [],
+          "hits": [],
+          "overflow": []
+        }
+      }
+    },
+    {
+      "scene": "shop",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "v14": "shots/v15-art/before/shop-1440.png",
+      "v15": "shots/v15-art/after/shop-1440.png",
+      "layoutChecks": {
+        "v14": {
+          "checked": 6,
+          "outside": [],
+          "hits": [],
+          "overflow": []
+        },
+        "v15": {
+          "checked": 14,
+          "outside": [],
+          "hits": [],
+          "overflow": []
+        }
+      }
+    },
+    {
+      "scene": "trio",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "v14": "shots/v15-art/before/trio-667.png",
+      "v15": "shots/v15-art/after/trio-667.png",
+      "layoutChecks": {
+        "v14": {
+          "checked": 17,
+          "outside": [],
+          "hits": [],
+          "overflow": []
+        },
+        "v15": {
+          "checked": 25,
+          "outside": [],
+          "hits": [],
+          "overflow": []
+        }
+      }
+    },
+    {
+      "scene": "trio",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "v14": "shots/v15-art/before/trio-844.png",
+      "v15": "shots/v15-art/after/trio-844.png",
+      "layoutChecks": {
+        "v14": {
+          "checked": 17,
+          "outside": [],
+          "hits": [],
+          "overflow": []
+        },
+        "v15": {
+          "checked": 25,
+          "outside": [],
+          "hits": [],
+          "overflow": []
+        }
+      }
+    },
+    {
+      "scene": "trio",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "v14": "shots/v15-art/before/trio-1440.png",
+      "v15": "shots/v15-art/after/trio-1440.png",
+      "layoutChecks": {
+        "v14": {
+          "checked": 17,
+          "outside": [],
+          "hits": [],
+          "overflow": []
+        },
+        "v15": {
+          "checked": 25,
+          "outside": [],
+          "hits": [],
+          "overflow": []
+        }
+      }
+    },
+    {
+      "scene": "victory",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "v14": "shots/v15-art/before/victory-667.png",
+      "v15": "shots/v15-art/after/victory-667.png",
+      "layoutChecks": {
+        "v14": {
+          "checked": 7,
+          "outside": [],
+          "hits": [],
+          "overflow": []
+        },
+        "v15": {
+          "checked": 7,
+          "outside": [],
+          "hits": [],
+          "overflow": []
+        }
+      }
+    },
+    {
+      "scene": "victory",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "v14": "shots/v15-art/before/victory-844.png",
+      "v15": "shots/v15-art/after/victory-844.png",
+      "layoutChecks": {
+        "v14": {
+          "checked": 7,
+          "outside": [],
+          "hits": [],
+          "overflow": []
+        },
+        "v15": {
+          "checked": 7,
+          "outside": [],
+          "hits": [],
+          "overflow": []
+        }
+      }
+    },
+    {
+      "scene": "victory",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "v14": "shots/v15-art/before/victory-1440.png",
+      "v15": "shots/v15-art/after/victory-1440.png",
+      "layoutChecks": {
+        "v14": {
+          "checked": 7,
+          "outside": [],
+          "hits": [],
+          "overflow": []
+        },
+        "v15": {
+          "checked": 7,
+          "outside": [],
+          "hits": [],
+          "overflow": []
+        }
+      }
+    }
+  ]
+}

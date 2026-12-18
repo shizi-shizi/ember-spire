@@ -1,0 +1,247 @@
+{
+  "version": "15.0.0",
+  "saveSchema": 3,
+  "counts": {
+    "cards": 149,
+    "relics": 63,
+    "events": 40,
+    "codexEvents": 37,
+    "enemies": 38,
+    "characters": 3,
+    "schema": 3
+  },
+  "pass": true,
+  "selftests": {
+    "engine": {
+      "passed": 90,
+      "total": 90
+    },
+    "cards": {
+      "passed": 20,
+      "total": 20
+    },
+    "depth": {
+      "passed": 39,
+      "total": 39
+    }
+  },
+  "checks": {
+    "v15ContentCounts": true,
+    "rolePools": true,
+    "pulseFuse": true,
+    "returnCounter": true,
+    "wickRelay": true,
+    "pulseHerald": true,
+    "cinderRegistrar": true,
+    "legacyV1ThroughV14Migration": true,
+    "battleSaveDefaults": true,
+    "seedDeterminism": true,
+    "weeklySeedStable": true,
+    "weeklyPulseReturnsMigration": true,
+    "codexMilestoneAndToast": true,
+    "weeklyProgressAndNextGoal": true,
+    "weeklySettlementIdempotent": true
+  },
+  "schemaMigrations": [
+    {
+      "source": "v1",
+      "schema": 3,
+      "valid": true,
+      "pulseReturnsDefaulted": true
+    },
+    {
+      "source": "v2",
+      "schema": 3,
+      "valid": true,
+      "pulseReturnsDefaulted": true
+    },
+    {
+      "source": "v2.1",
+      "schema": 3,
+      "valid": true,
+      "pulseReturnsDefaulted": true
+    },
+    {
+      "source": "v3",
+      "schema": 3,
+      "valid": true,
+      "pulseReturnsDefaulted": true
+    },
+    {
+      "source": "v4",
+      "schema": 3,
+      "valid": true,
+      "pulseReturnsDefaulted": true
+    },
+    {
+      "source": "v5",
+      "schema": 3,
+      "valid": true,
+      "pulseReturnsDefaulted": true
+    },
+    {
+      "source": "v6",
+      "schema": 3,
+      "valid": true,
+      "pulseReturnsDefaulted": true
+    },
+    {
+      "source": "v7",
+      "schema": 3,
+      "valid": true,
+      "pulseReturnsDefaulted": true
+    },
+    {
+      "source": "v8",
+      "schema": 3,
+      "valid": true,
+      "pulseReturnsDefaulted": true
+    },
+    {
+      "source": "v9",
+      "schema": 3,
+      "valid": true,
+      "pulseReturnsDefaulted": true
+    },
+    {
+      "source": "v10",
+      "schema": 3,
+      "valid": true,
+      "pulseReturnsDefaulted": true
+    },
+    {
+      "source": "v11",
+      "schema": 3,
+      "valid": true,
+      "pulseReturnsDefaulted": true
+    },
+    {
+      "source": "v12",
+      "schema": 3,
+      "valid": true,
+      "pulseReturnsDefaulted": true
+    },
+    {
+      "source": "v13",
+      "schema": 3,
+      "valid": true,
+      "pulseReturnsDefaulted": true
+    },
+    {
+      "source": "v14",
+      "schema": 3,
+      "valid": true,
+      "pulseReturnsDefaulted": true
+    }
+  ],
+  "weeklyProgress": {
+    "codex": {
+      "cards": {
+        "found": 9,
+        "total": 149
+      },
+      "relics": {
+        "found": 1,
+        "total": 63
+      },
+      "events": {
+        "found": 0,
+        "total": 37
+      },
+      "enemies": {
+        "found": 0,
+        "total": 38
+      },
+      "v15": {
+        "found": 0,
+        "total": 6
+      },
+      "fuelledTurns": 2,
+      "fuelledGoal": 10,
+      "pulseTriggers": 0,
+      "pulseLoops": 1,
+      "pulseReturns": 1,
+      "pulseGoal": 10,
+      "pulseReturnGoal": 10,
+      "milestones": [
+        "firstFuelLoop",
+        "firstPulseLoop",
+        "firstPulseReturn"
+      ]
+    },
+    "milestones": [
+      {
+        "id": "firstFuelLoop",
+        "name": "初识回炼",
+        "goal": 1,
+        "current": 1,
+        "done": true
+      },
+      {
+        "id": "tenFuelLoops",
+        "name": "十次续火",
+        "goal": 10,
+        "current": 2,
+        "done": false
+      },
+      {
+        "id": "firstPulseLoop",
+        "name": "脉环初鸣",
+        "goal": 1,
+        "current": 1,
+        "done": true
+      },
+      {
+        "id": "tenPulseLoops",
+        "name": "十次回声",
+        "goal": 10,
+        "current": 1,
+        "done": false
+      },
+      {
+        "id": "firstPulseReturn",
+        "name": "脉回初见",
+        "goal": 1,
+        "current": 1,
+        "done": true
+      },
+      {
+        "id": "tenPulseReturns",
+        "name": "十回脉归",
+        "goal": 10,
+        "current": 1,
+        "done": false
+      }
+    ],
+    "nextGoal": "再发现1张V15角色牌（0/6）",
+    "weekly": {
+      "weekKey": "2026-12-14",
+      "seed": 1673439572,
+      "attempts": 3,
+      "wins": 1,
+      "bestAct": 2,
+      "bestFloor": 5,
+      "fuelledTurns": 6,
+      "pulseLoops": 3,
+      "pulseReturns": 1,
+      "nextGoal": "本周目标：再前进到第12层"
+    }
+  },
+  "milestoneToast": [
+    "成就达成 · 初识回炼、脉环初鸣、脉回初见"
+  ],
+  "inputHashes": {
+    "js/core.js": "6ece0128d9ecd9759b0db2f7d6f100984584026492e5a4bdeb23ecf8be8b7f4e",
+    "js/data/cards.js": "056c9a4924c4f5caed09c9dda8e89c5979c39fff0f70c1a459aec6ff098e79e3",
+    "js/data/relics.js": "15c7e3bbacb0d1434842687e00546931a8090cf42cf51fdafafe6593e1467f5a",
+    "js/data/events.js": "65608ecd7df97dad566ee01b8c9876fbbf5a67675bc678f1391f519cae4d0ad3",
+    "js/data/enemies.js": "146f0a6d5f1f8c02216bfdf270837c5c6699410a74a6301659e7d602842274b3",
+    "js/cards.js": "861f3b8c9fb36433a588af5e56aa958c6062ebf2502682ef810e16a49d8c39f2",
+    "js/relics.js": "004abd24d27ff63e45a33ab32690ce20bbe141127cfe3f4babf16a7e9665741c",
+    "js/map.js": "b526bc6d8ee1cffc0ec9698e3db45a6b988307820c8570c27fc38d7906a68a68",
+    "js/storage.js": "e2565c3f2197c10f27b3778a9eb1b957b543d90789d61108b1f48f8c77a40427",
+    "js/combat.js": "ae0ab532e76c2436855bb7e34ab4347e919cef018c4595447cb8e20ad9f9c9cc",
+    "js/enemies.js": "23f835e1a56bf6ac9ed85f4a01d80f9f340a8dfd8291298727d7cb48b8cdeb2a",
+    "js/ai.js": "c45bb95441ed385a60ed45d92687c1cb6df9bd368938a787dc75e1e808e75fa4"
+  }
+}

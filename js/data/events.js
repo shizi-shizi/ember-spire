@@ -61,6 +61,19 @@
   ]}
  );
 
+ E.events.push(
+  {id:'pulseweave',v15Event:true,name:'三拍织炉',text:'炉匠把三根线分别系在你的手腕、牌堆和炉门上：「先舍，才有余；先送，才有回；最后那一下，决定火会不会回来。」',choices:[
+   {name:'把线缝进护甲',desc:'失去4生命，获得「灰脉铰链」',effects:[{kind:'loseHp',n:4},{kind:'addCard',id:'emberhinge'}]},
+   {name:'接上脉火熔丝',desc:'支付30金铢，获得遗物「脉火熔丝」',cost:30,effects:[{kind:'relic',id:'pulsefuse'}]},
+   {name:'先收一寸炉温',desc:'回复9生命，并为下一战储存1余烬',effects:[{kind:'heal',n:9},{kind:'ember',n:1}]}
+  ]},
+  {id:'ashcrossing',v15Event:true,name:'灰桥回身',text:'桥面只剩一条窄缝，燃过的牌在桥下打着旋。守桥人说：「要带它回来，就得先让它离手；要让脉声响，就得留一枚余烬。」',choices:[
+   {name:'把毒针抛过桥',desc:'失去4生命，获得「青脉缝甲」',effects:[{kind:'loseHp',n:4},{kind:'addCard',id:'greenstitch'}]},
+   {name:'挂上回收计数扣',desc:'支付28金铢，获得遗物「回收计数扣」',cost:28,effects:[{kind:'relic',id:'returncounter'}]},
+   {name:'拆桥取灰',desc:'移除1张「残忆」；若没有残忆则回复6生命',effects:[{kind:'removeCard',id:'debris',healIfMissing:6}]}
+  ]}
+ );
+
  // Reserved events use the normal three-button screen. They are never
  // eligible at a random node and do not count as visits or consume RNG.
  E.boonEvents=[

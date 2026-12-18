@@ -1,0 +1,12 @@
+{
+  "created": "2026-12-18T07:13:56.582350+00:00",
+  "pid": 44438,
+  "command": [
+    "python3",
+    "tools/v15-art-run-perf.py"
+  ],
+  "log": "reports/v15-art-performance-background.log",
+  "status": "terminated",
+  "reason": "stale r7 background marker; pid no longer exists; superseded by reports/v15-art-performance-host.json attempt (art-base blocked after 600 seconds)",
+  "ended": "2026-12-18T16:47:06Z"
+}

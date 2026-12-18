@@ -1,0 +1,415 @@
+{
+  "test": "v15-fx existing before screenshot artifact audit",
+  "created": "2026-12-18T06:30:10.927Z",
+  "method": "Inventory and PNG integrity check of existing shots/v15-fx/before files; screenshots were not recaptured.",
+  "directory": "shots/v15-fx/before",
+  "countsByViewport": {
+    "667x375": 26,
+    "844x390": 26
+  },
+  "total": 52,
+  "invalidImages": [],
+  "pairedShotNameCounts": {
+    "844": 26,
+    "667": 26
+  },
+  "afterOnlyNewMoments": {
+    "844": [
+      "block-break",
+      "burn-settlement",
+      "critical-hit",
+      "low-health-warning",
+      "phase-transition",
+      "poison-settlement",
+      "potion-use",
+      "shuffle-return"
+    ],
+    "667": [
+      "block-break",
+      "burn-settlement",
+      "critical-hit",
+      "low-health-warning",
+      "phase-transition",
+      "poison-settlement",
+      "potion-use",
+      "shuffle-return"
+    ]
+  },
+  "priorReport": {
+    "file": "reports/v15-fx-before-shots.json",
+    "pass": true,
+    "recordedImagePrefix": [
+      "shots/v14-fx"
+    ],
+    "actualImageDirectoryExists": false,
+    "matchesOnDiskArtifacts": false,
+    "note": "The prior report references shots/v14-fx/ and its captured hashes do not match the stored shots/v15-fx/before/ artifacts; this audit documents the existing artifact inventory without recapture."
+  },
+  "files": [
+    {
+      "file": "shots/v15-fx/before/667x375-achievement-unlock.png",
+      "width": 667,
+      "height": 375,
+      "bytes": 329073,
+      "sha256": "21c07103e5e9ba91f446cdcd926e2d82f2cd5407b2a9e5da518a52a10719f25c"
+    },
+    {
+      "file": "shots/v15-fx/before/667x375-ashdial-pulse.png",
+      "width": 667,
+      "height": 375,
+      "bytes": 347928,
+      "sha256": "b50280c22d56e70429991a9193a3ef297bce68036d7d0a60610d8c14fe9d9d2d"
+    },
+    {
+      "file": "shots/v15-fx/before/667x375-card-discard-curve.png",
+      "width": 667,
+      "height": 375,
+      "bytes": 325328,
+      "sha256": "8029f2a1ed2e47848b97976ad1ca23f6a1d5a16ffe1a74b4a765d28317d0c88e"
+    },
+    {
+      "file": "shots/v15-fx/before/667x375-card-draw-curve.png",
+      "width": 667,
+      "height": 375,
+      "bytes": 289296,
+      "sha256": "46583a58ff2135f0174ec63dee53ed12ade9f35adaad76c088efd13837879293"
+    },
+    {
+      "file": "shots/v15-fx/before/667x375-card-play-flight.png",
+      "width": 667,
+      "height": 375,
+      "bytes": 312142,
+      "sha256": "19c889496ec7aaa0a61b87b9d4f03e2f79cd94e55825d3223cae95afd02a2273"
+    },
+    {
+      "file": "shots/v15-fx/before/667x375-card-target-lock.png",
+      "width": 667,
+      "height": 375,
+      "bytes": 329113,
+      "sha256": "36fb9492dde7f1881664fd441f107ae8aca0b74ba8c01cc63bf3784bdc4104b7"
+    },
+    {
+      "file": "shots/v15-fx/before/667x375-defeat-result.png",
+      "width": 667,
+      "height": 375,
+      "bytes": 318696,
+      "sha256": "c76385cfe9e29ea50b21188a4883cdc1eabae95712be40837784ffe29eda8f90"
+    },
+    {
+      "file": "shots/v15-fx/before/667x375-ember-casket.png",
+      "width": 667,
+      "height": 375,
+      "bytes": 328173,
+      "sha256": "50af4f1ad455b0215ab315dc728da2c0a5d879db4512dc359f8a576fdbe15ea7"
+    },
+    {
+      "file": "shots/v15-fx/before/667x375-ember-pulse.png",
+      "width": 667,
+      "height": 375,
+      "bytes": 329534,
+      "sha256": "62203a44b66422a59b2427c57cb7af1e525bd679a152f53c3e34c985c7950e68"
+    },
+    {
+      "file": "shots/v15-fx/before/667x375-ember-sieve-loop.png",
+      "width": 667,
+      "height": 375,
+      "bytes": 320818,
+      "sha256": "0f6fb5f9f98b1bcfce5413af38a55c78a0ceab654b036debc0e706b4559d46e5"
+    },
+    {
+      "file": "shots/v15-fx/before/667x375-kiln-loop-echo.png",
+      "width": 667,
+      "height": 375,
+      "bytes": 323654,
+      "sha256": "dbe101eb6bf26562aab1bedc6f08e563dcfb2600bcf055c5f58883984807f8e9"
+    },
+    {
+      "file": "shots/v15-fx/before/667x375-loop-cinder.png",
+      "width": 667,
+      "height": 375,
+      "bytes": 331362,
+      "sha256": "093929cf8906e7d13d7044ffe4a2c4c09b7da3e8fc17c45289149f681834b7ee"
+    },
+    {
+      "file": "shots/v15-fx/before/667x375-map-path-arrival.png",
+      "width": 667,
+      "height": 375,
+      "bytes": 347859,
+      "sha256": "88c28e3987004112df538d0acf49b7f1a278830e51bd6ad8bbfdab6230b23a18"
+    },
+    {
+      "file": "shots/v15-fx/before/667x375-map-travel-arrival.png",
+      "width": 667,
+      "height": 375,
+      "bytes": 319232,
+      "sha256": "3179a582aa537b156c002b9b7dc990a1166866e50031abc3de429f15aaf1f06e"
+    },
+    {
+      "file": "shots/v15-fx/before/667x375-node-entry.png",
+      "width": 667,
+      "height": 375,
+      "bytes": 345901,
+      "sha256": "264c9a80d209729d9143997753af40c339b6f9d8e7b4f7b8fad6e0827a9e9a01"
+    },
+    {
+      "file": "shots/v15-fx/before/667x375-pulse-bell.png",
+      "width": 667,
+      "height": 375,
+      "bytes": 324935,
+      "sha256": "22cbedb110d3d1bb6dc34fed9e701cfcf039a6cf88e96c0702e2f8e420544fb2"
+    },
+    {
+      "file": "shots/v15-fx/before/667x375-pulse-loop.png",
+      "width": 667,
+      "height": 375,
+      "bytes": 322718,
+      "sha256": "9f196be62ef14d924a158494871510bd1cf75bc355177405881e8139cce9b49e"
+    },
+    {
+      "file": "shots/v15-fx/before/667x375-rekindle-milestone.png",
+      "width": 667,
+      "height": 375,
+      "bytes": 326856,
+      "sha256": "b74393237646a845424dde927589c74080d08886225179e82752c49693aa6845"
+    },
+    {
+      "file": "shots/v15-fx/before/667x375-retort-seal-return.png",
+      "width": 667,
+      "height": 375,
+      "bytes": 323446,
+      "sha256": "d6dc920b57d8eff32968905ed79471cfb25427d1fd9377699dfc5065de7c0b37"
+    },
+    {
+      "file": "shots/v15-fx/before/667x375-reward-claim.png",
+      "width": 667,
+      "height": 375,
+      "bytes": 380085,
+      "sha256": "75710ba8f0ed9d9382ae115bcb2915d81cb63336f7d8877a2e2fb9e2ccd484ad"
+    },
+    {
+      "file": "shots/v15-fx/before/667x375-salvage-scale.png",
+      "width": 667,
+      "height": 375,
+      "bytes": 330665,
+      "sha256": "ce7f638c84926962834f80e0601b07e0151b0c9378263f0f345c057fa8b21cc1"
+    },
+    {
+      "file": "shots/v15-fx/before/667x375-three-hit-cadence.png",
+      "width": 667,
+      "height": 375,
+      "bytes": 335459,
+      "sha256": "98f6e22bb0a6ebddbab2757c9965968318c34526458e85e0c446929f2cd11ba5"
+    },
+    {
+      "file": "shots/v15-fx/before/667x375-touch-feedback.png",
+      "width": 667,
+      "height": 375,
+      "bytes": 392455,
+      "sha256": "229e52b62d8b3aa76631aeea9faf8704965f5d63baa4196f13c765fe235e3918"
+    },
+    {
+      "file": "shots/v15-fx/before/667x375-upgrade-confirm.png",
+      "width": 667,
+      "height": 375,
+      "bytes": 253415,
+      "sha256": "4f823950d59c01a01e2d675cfcd6e3cb82db8e3eef6d24d73589d84aa582e5e2"
+    },
+    {
+      "file": "shots/v15-fx/before/667x375-victory-result.png",
+      "width": 667,
+      "height": 375,
+      "bytes": 371602,
+      "sha256": "2eb332cc40848b3b96a2f2d181c36fa5fefcc78f29cc3330d23d2843558c554c"
+    },
+    {
+      "file": "shots/v15-fx/before/667x375-weekly-ember-trail.png",
+      "width": 667,
+      "height": 375,
+      "bytes": 345753,
+      "sha256": "f4fecf783613e00eaa0a1c1a172ef17f4e92fcc98183f267eb5f45facafb307e"
+    },
+    {
+      "file": "shots/v15-fx/before/844x390-achievement-unlock.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 402992,
+      "sha256": "3e81bb1a7769ba48a13837e89dd1517b2eb69101083b89699b097c5ecac80757"
+    },
+    {
+      "file": "shots/v15-fx/before/844x390-ashdial-pulse.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 443407,
+      "sha256": "27cba54598f6a51de1036bf8f3f71cb8a6ff4270d086f8185f351b4e94118cd2"
+    },
+    {
+      "file": "shots/v15-fx/before/844x390-card-discard-curve.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 386766,
+      "sha256": "9258c8c65958a6b0fb7165ce5dc43012972fbff6eb47a3f6d488de027f3839d7"
+    },
+    {
+      "file": "shots/v15-fx/before/844x390-card-draw-curve.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 379528,
+      "sha256": "1949273ff81ea41279fc1e0535589dab1ef54314e8cb62118c94689128c97153"
+    },
+    {
+      "file": "shots/v15-fx/before/844x390-card-play-flight.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 376942,
+      "sha256": "9e7bd7ea923c8bdd2bed14099873f1f3d03be446cfec1489e22fb87e6ccdfb42"
+    },
+    {
+      "file": "shots/v15-fx/before/844x390-card-target-lock.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 414787,
+      "sha256": "f185787c9a3b8981bd26fa0c609dba6df14762f800fffe6463ba2641a17672d6"
+    },
+    {
+      "file": "shots/v15-fx/before/844x390-defeat-result.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 442728,
+      "sha256": "b611c7742e4a9432c116f0acf52503f3235d6f1400f0ba3e5c1d3c3672a8d7e6"
+    },
+    {
+      "file": "shots/v15-fx/before/844x390-ember-casket.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 418627,
+      "sha256": "1e9a7af23a2233452e43930d4dbc4bbb33d709a519e1431bc72a2120d8e47773"
+    },
+    {
+      "file": "shots/v15-fx/before/844x390-ember-pulse.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 415533,
+      "sha256": "98387ddbea7d94d8d793c488e1684b77d8b2e165cd0f4f277c63a4e936a1f889"
+    },
+    {
+      "file": "shots/v15-fx/before/844x390-ember-sieve-loop.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 413628,
+      "sha256": "e0aa1ecfd3ae6ca89953665a08c4f8f75a87f5b3aed0a93fd996453360381205"
+    },
+    {
+      "file": "shots/v15-fx/before/844x390-kiln-loop-echo.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 405612,
+      "sha256": "dd81b9badd550f0bdf9ca93f2ff20d4c7c109fc4b26c59b6487a2c8323663da0"
+    },
+    {
+      "file": "shots/v15-fx/before/844x390-loop-cinder.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 411875,
+      "sha256": "482fb6565e5dcf2b4472f20c464a25b7c700d8f6ed055f92cfbe8cc797cd341e"
+    },
+    {
+      "file": "shots/v15-fx/before/844x390-map-path-arrival.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 443436,
+      "sha256": "5208583a612e588eb81b2d0af9a2336433bb7d6743e89659688c3e1a0263b8e4"
+    },
+    {
+      "file": "shots/v15-fx/before/844x390-map-travel-arrival.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 412190,
+      "sha256": "18d76c56aea2a5b663bbef8888a42f32ad653f4911921dfa9d012b04cdccb886"
+    },
+    {
+      "file": "shots/v15-fx/before/844x390-node-entry.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 407530,
+      "sha256": "01c1bbdb44bd83fc8786c687de8987a59ef820e61649dcd0037980b5a9314408"
+    },
+    {
+      "file": "shots/v15-fx/before/844x390-pulse-bell.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 405878,
+      "sha256": "2779ce34b219954f2d002c467cc7790297549bf51074a641811d938aa0189b89"
+    },
+    {
+      "file": "shots/v15-fx/before/844x390-pulse-loop.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 406499,
+      "sha256": "5cb406c222b2d61cdcbd21b3a2c64110273ab03aa5ed407c7fa4bd208869cbea"
+    },
+    {
+      "file": "shots/v15-fx/before/844x390-rekindle-milestone.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 414322,
+      "sha256": "1a74c552336ebdd8bb4b93c7b0137cbf678a257176a67653eeda2bcfb419d7f9"
+    },
+    {
+      "file": "shots/v15-fx/before/844x390-retort-seal-return.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 409934,
+      "sha256": "f6eef8d0fbacd8c5811bb413c0a590c908e15c07ab7e800d45ce8afda8cab4cd"
+    },
+    {
+      "file": "shots/v15-fx/before/844x390-reward-claim.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 481822,
+      "sha256": "89c734e5ffd7a0a36b2d289301fc9a29477012462c1b7eebaed964b226c35ae1"
+    },
+    {
+      "file": "shots/v15-fx/before/844x390-salvage-scale.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 416444,
+      "sha256": "8b74fb4b73959ca87e661375c2e3fc086eb385e75143a179ce1aef0a50fd24b8"
+    },
+    {
+      "file": "shots/v15-fx/before/844x390-three-hit-cadence.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 418302,
+      "sha256": "007df73a6b85de7950ba70a4bcf4d7b809a2ce02243377be4d63415e283d2ba6"
+    },
+    {
+      "file": "shots/v15-fx/before/844x390-touch-feedback.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 489673,
+      "sha256": "224201f7b3dedf88ace541144ba0a7bcbce368585eba1414c5952cf8a60744f2"
+    },
+    {
+      "file": "shots/v15-fx/before/844x390-upgrade-confirm.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 319152,
+      "sha256": "9f0908477fccda5f898bab763b1952eab58952d2c85da01fb21c137b6d53db50"
+    },
+    {
+      "file": "shots/v15-fx/before/844x390-victory-result.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 436952,
+      "sha256": "b4d91d3bd76005c112accf1ca5d2e62ac3aaf1ecb155321f27c3adf7a254f7d8"
+    },
+    {
+      "file": "shots/v15-fx/before/844x390-weekly-ember-trail.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 436449,
+      "sha256": "b9324df3e33a179ade5cd0e9e994741117bb0306d74688dadbeaf6624aa6af01"
+    }
+  ],
+  "pass": true
+}

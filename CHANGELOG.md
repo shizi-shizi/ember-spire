@@ -1,5 +1,12 @@
 # Changelog
 
+## 15.0.0 · v15 — 2026-12-18
+
+- Added six cards, three relics, two events, and two enemies. The release contains 149 cards, 63 relics, 40 events, 38 enemies, and three characters; save schema remains 3. Saves from v1–v14 migrate and continue.
+- Added V15 card discovery and fuel/pulse/return milestones to codex, weekly progress, and recaps. Extended music scenes and synthesized cues for codex and UI actions, and completed the art and FX lanes’ new presentation pass.
+- Verified 90 engine, 20 card, and 39 depth checks, 273 manifest assets, and 1,200 fixed-seed runs: 418 wins (34.83%), zero timeouts. The 5,075,685-byte single file matches `dist/ember-spire-single.html` byte for byte. Screenshot, migration, offline, and audio evidence is indexed in [STATUS.md](STATUS.md).
+- Model record: the requested `12zx gpt-6.3-astra xhigh` dispatch returned paused. Integration and art execution used `gpt-6-astra ultra` / `jarvis gpt-6-astra ultra`; FX and depth used `jarvis gpt-6.1-sol max`. The audio lane did not record its model. The coordinating runtime did not expose a more specific served model ID.
+
 ## 14.0.0 · v14 — 2026-12-18
 
 - Added 回脉账笺 and 灰序回函 for two burn/pulse/recovery orders, 燃痕签, 回声缝页, and 回账灯吏. Totals are 143 cards, 60 relics, 38 events, 36 enemies, and three characters. Save schema remains 3.

@@ -1,0 +1,119 @@
+{
+  "created": "2026-12-18T05:32:40.236053+00:00",
+  "pass": true,
+  "pythonSyntax": [
+    "build.py",
+    "tools/matte_portraits.py",
+    "tools/update_v6_manifest.py",
+    "tools/v10-art.py",
+    "tools/v12-art-review.py",
+    "tools/v12-art.py",
+    "tools/v13-art-assets.py",
+    "tools/v13-art-review.py",
+    "tools/v13-art-run-perf.py",
+    "tools/v13-art-static.py",
+    "tools/v14-art-assets.py",
+    "tools/v14-art-review.py",
+    "tools/v14-integration-art-review.py",
+    "tools/v14-integration-art-run.py",
+    "tools/v14-integration-perf.py",
+    "tools/v6-matte-proof.py",
+    "tools/v7-art-audit.py",
+    "tools/v7-art-contact.py",
+    "tools/v7-assemble-art.py",
+    "tools/v7-icons.py",
+    "tools/v7-merge-audit.py",
+    "tools/v7-scene-art.py",
+    "tools/v8-merge-audit.py",
+    "tools/v8-merge-contact.py",
+    "tools/v8-merge-run.py",
+    "tools/v9-art-sheets.py",
+    "tools/v9-plates.py",
+    "tools/v15-art-review.py",
+    "tools/v15-art-stage.py",
+    "tools/v15-art-run-perf.py",
+    "tools/v15-art-narrative.py",
+    "tools/v15-art-package-review.py",
+    "tools/v15-art-objects.py",
+    "tools/v15-art-final-capture.py",
+    "tools/v15-art-r6-final-run.py",
+    "assets/generate_art.py",
+    "assets/generate_expansion.py"
+  ],
+  "newAssets": [
+    {
+      "path": "assets/scenes/v15-art-ground.svg",
+      "bytes": 1210,
+      "sha256": "6ba86257ec7332adf7d5a35a2c14c6d251ab816cecdfb8633efbf42481b0906a",
+      "registeredHashMatches": true,
+      "source": "tools/v15-art-stage.py; original SVG geometry; no external assets",
+      "license": "original-project-art"
+    },
+    {
+      "path": "assets/scenes/v15-art-apse.svg",
+      "bytes": 1766,
+      "sha256": "9f4b5a8d8432c9205a430d9132a113302f49c1881bd5c9f424dc1c29f699bb9a",
+      "registeredHashMatches": true,
+      "source": "tools/v15-art-stage.py; original SVG geometry; no external assets",
+      "license": "original-project-art"
+    },
+    {
+      "path": "assets/scenes/v15/memory-shrine.svg",
+      "bytes": 16807,
+      "sha256": "ff4900072f98ee7165ad5c0af9e846bfd6f940a75cb3ec7c24054410530e179d",
+      "registeredHashMatches": true,
+      "source": "tools/v15-art-narrative.py; deterministic original SVG paths, gradients and seeded linework; no external assets",
+      "license": "original-project-art"
+    },
+    {
+      "path": "assets/scenes/v15/forgotten-ford.svg",
+      "bytes": 24690,
+      "sha256": "de1e4d19cd02f46639a2a07da8443eda769fb734ba06bebb4bc720a85a0ba0a1",
+      "registeredHashMatches": true,
+      "source": "tools/v15-art-narrative.py; deterministic original SVG paths, gradients and seeded linework; no external assets",
+      "license": "original-project-art"
+    },
+    {
+      "path": "assets/scenes/v15/pulseforge-object.svg",
+      "bytes": 3544,
+      "sha256": "e5e9c0cb48e4ac0099716d51cb7d9849c0635180e7dc95be9fd1d64372e1766e",
+      "registeredHashMatches": true,
+      "source": "tools/v15-art-objects.py; isolates and grades project-original assets/scenes/v13/pulseforge.svg; original sourceSHA256 5efc02716d4de2bdea96b4e0bc95cabb73b42795c2f702647016e5d36f5c4781",
+      "license": "original-project-art"
+    },
+    {
+      "path": "assets/scenes/v15/sealedember-object.svg",
+      "bytes": 2083,
+      "sha256": "93060fb93d7f3df4a08204a4264cfc0fe0321ef33d3f46154d184dabdaa47500",
+      "registeredHashMatches": true,
+      "source": "tools/v15-art-objects.py; isolates and grades project-original assets/scenes/v13/sealedember.svg; original sourceSHA256 dfb69883e72486c38b4c8fb17674cf8196c76758c2f037db43561f902c406c90",
+      "license": "original-project-art"
+    },
+    {
+      "path": "assets/scenes/v15/pulsechoir-object.svg",
+      "bytes": 2416,
+      "sha256": "d0e03dbb6efb9a761490ee175b072dffa9e451056c5c1f992063fe4f57e38c8a",
+      "registeredHashMatches": true,
+      "source": "tools/v15-art-objects.py; isolates and grades project-original assets/scenes/v14/pulsechoir.svg; original sourceSHA256 34fcab7650d821771544008cc2f14ecb428820d59f6d0a2412bdae5901e77247",
+      "license": "original-project-art"
+    },
+    {
+      "path": "assets/scenes/v15/loopledger-object.svg",
+      "bytes": 2293,
+      "sha256": "d3594801408d9da72a319b981fba3d3ade15af2d3d29e958e9e6c84ebdd5921b",
+      "registeredHashMatches": true,
+      "source": "tools/v15-art-objects.py; isolates and grades project-original assets/scenes/v14/loopledger.svg; original sourceSHA256 4661607892f52d0fee6ff7eea8a5d266ec4643df4e54960eda322a8f7a1521c6",
+      "license": "original-project-art"
+    }
+  ],
+  "errors": [],
+  "manifestCount": 273,
+  "objectsReproducible": true,
+  "baselineChanged": [
+    "js/ui.js",
+    "css/style.css",
+    "assets/manifest.json"
+  ],
+  "protectedUnchanged": true,
+  "newAssetBytes": 54809
+}

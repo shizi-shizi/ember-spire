@@ -1,0 +1,54 @@
+{
+  "created": "2026-12-18T06:47:52.406499+00:00",
+  "steps": [
+    {
+      "name": "build",
+      "start": "2026-12-18T06:47:52.406535+00:00",
+      "log": "reports/v15-art-final-build.log",
+      "exitCode": 0,
+      "end": "2026-12-18T06:47:54.165770+00:00"
+    },
+    {
+      "name": "screenshots",
+      "start": "2026-12-18T06:47:54.166243+00:00",
+      "log": "reports/v15-art-final-screenshots.log",
+      "exitCode": 0,
+      "end": "2026-12-18T06:49:23.449062+00:00"
+    },
+    {
+      "name": "pairs",
+      "start": "2026-12-18T06:49:23.449652+00:00",
+      "log": "reports/v15-art-final-pairs.log",
+      "exitCode": 0,
+      "end": "2026-12-18T06:49:36.422433+00:00"
+    },
+    {
+      "name": "screenshot-audit",
+      "start": "2026-12-18T06:49:36.422976+00:00",
+      "log": "reports/v15-art-final-screenshot-audit.log",
+      "exitCode": 0,
+      "end": "2026-12-18T06:49:36.814938+00:00"
+    },
+    {
+      "name": "edge-shots",
+      "start": "2026-12-18T06:49:36.815459+00:00",
+      "log": "reports/v15-art-final-edge-shots.log",
+      "exitCode": 0,
+      "end": "2026-12-18T06:49:54.457780+00:00"
+    },
+    {
+      "name": "narrative-audit",
+      "start": "2026-12-18T06:49:54.458213+00:00",
+      "log": "reports/v15-art-final-narrative-audit.log",
+      "exitCode": 0,
+      "end": "2026-12-18T06:50:21.035668+00:00"
+    },
+    {
+      "name": "validation",
+      "start": "2026-12-18T06:50:21.036173+00:00",
+      "log": "reports/v15-art-final-validation.log",
+      "exitCode": 0,
+      "end": "2026-12-18T06:52:16.456268+00:00"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "created": "2026-12-18T06:48:33.509Z",
+  "browser": "160.0.8195.19",
+  "shots": [
+    {
+      "edition": "after",
+      "name": "combat",
+      "layout": {
+        "checked": 1,
+        "outside": [],
+        "hits": [],
+        "overflow": []
+      },
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "file": "shots/v15-art/after/combat-390.png",
+      "bytes": 387065,
+      "sha256": "4d3bae928c2bf4aaf0da175f243642643b0bd8e95fcdfb3b84da8ae72b74c36c"
+    },
+    {
+      "edition": "after",
+      "name": "resumed",
+      "layout": {
+        "checked": 20,
+        "outside": [],
+        "hits": [],
+        "overflow": []
+      },
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "file": "shots/v15-art/after/resumed-390.png",
+      "bytes": 419764,
+      "sha256": "6428a6087bb051eed8a789cb2f23a8608ec06a5c897fb361d8780725457e19c7"
+    }
+  ],
+  "errors": [],
+  "external": [],
+  "failed": [],
+  "input": "shots/v15-art/ember-spire-single.html",
+  "sha256": "0ec4a59c6811aa2aab239be95879fa3808e13c0c5a227b873b3db03025ef4ae7",
+  "rotation": true,
+  "portraitBlocked": true,
+  "resume": true
+}

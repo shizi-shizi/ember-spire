@@ -1,0 +1,197 @@
+{
+  "created": "2026-12-18T16:48:10.952627+00:00",
+  "round": "r27",
+  "modelDispatchLabel": "jarvis gpt-6-astra ultra",
+  "fallbackContext": "12zx 403; jarvis gpt-6.3astra paused; inherited r7 artifacts generated under jarvis gpt-6.1-sol max",
+  "baseline": "v14 f52dd4e / 14.0.0",
+  "visual": {
+    "pass": true,
+    "source": "reports/v15-art-r7-visual-review.json",
+    "pairCount": 50,
+    "pairCountsByViewport": {
+      "667x375": 16,
+      "844x390": 17,
+      "390x844": 1,
+      "1440x900": 16
+    },
+    "narrativeShotCount": 15,
+    "narrativePass": true,
+    "automatedEvidence": {
+      "screenshotAudit": "reports/v15-art-screenshot-audit.json",
+      "auditedControls": 702,
+      "narrativeAudit": "reports/v15-art-narrative-audit.json",
+      "eventStates": 114,
+      "eventIssues": 0,
+      "maxHorizontalOverflow": 0
+    },
+    "afterReports": [
+      "reports/v15-art-after-667.json",
+      "reports/v15-art-after-844.json",
+      "reports/v15-art-after-390.json",
+      "reports/v15-art-after-1440.json"
+    ],
+    "manualContactSheets": [
+      "shots/v15-art/after-667.jpg",
+      "shots/v15-art/after-844.jpg",
+      "shots/v15-art/after-390.jpg",
+      "shots/v15-art/after-1440.jpg"
+    ],
+    "residualIssuesFixed": {
+      "viewports": [
+        "667x375"
+      ],
+      "scenes": [
+        "hand",
+        "trio"
+      ],
+      "issue": "Intent labels overlapped adjacent enemy image hit boxes at the right edge.",
+      "change": "Moved non-boss enemy intent labels to left:65% in narrow landscape CSS.",
+      "after": "No after screenshot layout hit remains; all labels remain readable and aligned with their owners."
+    }
+  },
+  "validation": {
+    "pass": true,
+    "syntaxFiles": 189,
+    "existingTests": [
+      "tests/assets.test.cjs",
+      "tests/engine.test.cjs"
+    ],
+    "selftests": {
+      "engine": {
+        "pass": true,
+        "passed": 84,
+        "total": 84
+      },
+      "cards": {
+        "pass": true,
+        "passed": 19,
+        "total": 19
+      },
+      "depth": {
+        "pass": true,
+        "passed": 34,
+        "total": 34
+      }
+    },
+    "folderAndSingle": [
+      [
+        "folder",
+        "index.html",
+        {
+          "engine": {
+            "pass": true,
+            "passed": 82,
+            "total": 82
+          },
+          "cards": {
+            "pass": true,
+            "passed": 19,
+            "total": 19
+          },
+          "depth": {
+            "pass": true,
+            "passed": 34,
+            "total": 34
+          }
+        }
+      ],
+      [
+        "single",
+        "shots/v15-art/ember-spire-single.html",
+        {
+          "engine": {
+            "pass": true,
+            "passed": 82,
+            "total": 82
+          },
+          "cards": {
+            "pass": true,
+            "passed": 19,
+            "total": 19
+          },
+          "depth": {
+            "pass": true,
+            "passed": 34,
+            "total": 34
+          }
+        }
+      ]
+    ],
+    "legacyCases": 60,
+    "legacyAllValid": true,
+    "offlineExternalRequests": 0,
+    "browserFailures": 0,
+    "rotation": {
+      "portraitBlocked": true,
+      "rotation": true,
+      "resume": true
+    }
+  },
+  "assets": {
+    "pass": true,
+    "manifestCount": 273,
+    "externalAssets": false,
+    "newAssetBytes": 54809,
+    "objectsReproducible": true,
+    "registeredHashesAllMatch": true,
+    "sourceReport": "reports/v15-art-object-sources.json",
+    "sourceCheckReport": "reports/v15-art-source-check.json"
+  },
+  "package": {
+    "singleFile": "shots/v15-art/ember-spire-single.html",
+    "bytes": 5067005,
+    "baselineBytes": 4993220,
+    "deltaBytes": 73785,
+    "deltaPercent": 1.478,
+    "sha256": "0ec4a59c6811aa2aab239be95879fa3808e13c0c5a227b873b3db03025ef4ae7",
+    "uniqueAssets": 252,
+    "aliases": 21
+  },
+  "performance": {
+    "criterion": "3 consecutive 3-second samples: no Chromium, busy cores <0.36, pressure avg10 <=2, normalized load <=0.35",
+    "source": "reports/v15-art-performance-host.json",
+    "blocked": true,
+    "pass": false,
+    "reason": "No uncontested host window in 600 seconds; another lane PID 15165 node tools/sim.js kept the host contested. No rAF base/pulse/boss reports were generated.",
+    "runs": [
+      {
+        "case": "art-base",
+        "samples": 200,
+        "error": "No uncontested host window in 600 seconds",
+        "quietSamples": 0,
+        "tail": [
+          {
+            "utc": "2026-12-18T16:47:00.928502+00:00",
+            "busyCores": 1.943,
+            "pressure10": 11.32,
+            "browsers": 0,
+            "quiet": false
+          },
+          {
+            "utc": "2026-12-18T16:47:03.943077+00:00",
+            "busyCores": 1.441,
+            "pressure10": 8.36,
+            "browsers": 0,
+            "quiet": false
+          },
+          {
+            "utc": "2026-12-18T16:47:06.953485+00:00",
+            "busyCores": 1.227,
+            "pressure10": 6.84,
+            "browsers": 0,
+            "quiet": false
+          }
+        ],
+        "rafReportGenerated": false,
+        "pass": false
+      }
+    ]
+  },
+  "mergeHooks": [
+    "保持现有 DOM、data-act、data-entity、data-card-id 与 FX 接口。",
+    "表现层改动集中在 css/style.css、js/ui.js 与 assets/manifest.json；不改规则数值、存档 schema、音频逻辑、js/fx.js。",
+    "新增资产均为程序化原创 SVG/WebP，来源与 hash 登记在 assets/manifest.json、reports/v15-art-source-check.json、reports/v15-art-object-sources.json。",
+    "主版本号与最终版本检查点由整合线生成；本 lane 不覆写 versions/v14.html。"
+  ],
+  "ready": true
+}
