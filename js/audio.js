@@ -629,7 +629,7 @@
    try{
     const key=sfxAlias[kind]||String(kind),now=ctx.currentTime;
     // Merge same-frame area hits and the UI + FX ultimate pair. Keep real volleys.
-    const uiAction=key==='uiClick'||key==='uiSelect'||key==='uiCancel'||key==='uiError',family=uiAction?'ui-action':key;
+    const uiAction=key==='uiClick'||key==='uiSelect'||key==='uiCancel'||key==='uiError',family=key==='uiError'?'ui-error':uiAction?'ui-action':key;
     const gap=uiAction?.052:key==='uiHover'?.075:key==='ultimate'?.18:.032;
     if(now-(lastCue.get(family)??-1)<gap)return false;
     if(!scheduleSfx(ctx,sfxBus,key,now+.005,null,undefined,options))return false;

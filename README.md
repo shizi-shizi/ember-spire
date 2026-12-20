@@ -2,9 +2,9 @@
 
 An original offline Chinese deckbuilding roguelike about a tower powered by burned memories. Choose a route through two acts, build around three card traditions, and decide which memories to keep, burn, or recover.
 
-**v15 · 15.0.0** adds six cards, three relics, two events, and two enemies. The release contains 149 cards, 63 relics, 40 events, 38 enemies, and three characters while retaining save schema 3. It adds V15 card progress, return-chain milestones, richer synthesized music and interface cues, and a new visual pass. Saves from v1–v14 remain playable.
+**v16 · 16.0.0** adds six character cards, two relics, two events, and two enemies. The release contains 155 cards, 65 relics, 42 events, 40 enemies, and three characters while retaining save schema 3. It adds V16 discovery progress and pulse-return combinations, refines scene materials and effect timing, caches particle drawing, and keeps error cues distinct from cancellation. Saves from v1–v15 remain playable.
 
-[Play in your browser](https://shizi-shizi.github.io/ember-spire/) · [Open the v15 single file](https://shizi-shizi.github.io/ember-spire/versions/v15.html)
+[Play in your browser](https://shizi-shizi.github.io/ember-spire/) · [Open the v16 single file](https://shizi-shizi.github.io/ember-spire/versions/v16.html)
 
 ![Combat in the first act, with enemy intents and five playable cards](docs/screenshots/v9-battle-844x390.webp)
 
@@ -12,9 +12,9 @@ An original offline Chinese deckbuilding roguelike about a tower powered by burn
 
 ## Play
 
-For offline play, open `index.html` with the project folders beside it, or save and open just [versions/v15.html](versions/v15.html). The single file is byte-identical to `dist/ember-spire-single.html`. Saves and preferences stay in your browser. For an existing save, use the same browser profile and site or local file location. Browser storage for `file://` URLs varies by browser.
+For offline play, open `index.html` with the project folders beside it, or save and open just [versions/v16.html](versions/v16.html). The single file is byte-identical to `dist/ember-spire-single.html`. Saves and preferences stay in your browser. For an existing save, use the same browser profile and site or local file location. Browser storage for `file://` URLs varies by browser.
 
-Each act has 12 floors. The game includes **149 cards, three characters, 38 enemies, 63 relics, and 40 events**. Ascension I–V unlocks progressively. The latest 20 runs retain seeds and build recaps.
+Each act has 12 floors. The game includes **155 cards, three characters, 40 enemies, 65 relics, and 42 events**. Ascension I–V unlocks progressively. The latest 20 runs retain seeds and build recaps.
 
 ## Controls and weekly play
 
@@ -35,21 +35,25 @@ Run from the project root with Python 3 and Node.js. The build uses lossless DEF
 
     node tests/engine.test.cjs
     node tests/assets.test.cjs
-    python3 build.py --output dist/ember-spire-single.html --report reports/v15-integration-build.json
-    cp dist/ember-spire-single.html versions/v15.html
-    cmp dist/ember-spire-single.html versions/v15.html
+    python3 build.py --output dist/ember-spire-single.html --report reports/v16-integration-build.json
+    cp dist/ember-spire-single.html versions/v16.html
+    cmp dist/ember-spire-single.html versions/v16.html
 
 The browser checks use Playwright with Chromium installed under the local test environment. Set it up once with `npm install --prefix .tools playwright` and `.tools/node_modules/.bin/playwright install chromium`.
 
-    node tools/v15-depth-engine.cjs
-    node tools/v15-depth-simulate.cjs 1200
-    node tools/v15-depth-offline.cjs
-    ART_REPORT=reports/v15-integration-art-shots-after.json node tools/v15-art-shots.cjs after versions/v15.html
-    python3 tools/v15-art-run-perf.py
+    node tools/v16-depth-engine.cjs
+    node tools/v16-depth-simulate.cjs 1200
+    ART_VALIDATE_REPORT=reports/v16-integration-browser.json node tools/v16-art-validate.cjs integration versions/v16.html
+    ART_REPORT=reports/v16-integration-art-shots.json node tools/v16-art-shots.cjs after versions/v16.html
+    python3 tools/v16-art-pixel-audit.py reports/v16-integration-art-pixel-audit.json
+    ART_PERF_REPORT=reports/v16-integration-performance.json node tools/v16-art-perf.cjs after versions/v16.html
+    node tools/v16-audio-offline.cjs versions/v16.html
+    node tools/v16-audio-measure.cjs
+    node tools/v16-audio-measure.cjs versions/v16.html
 
-Release evidence is indexed in [STATUS.md](STATUS.md): engine and asset checks, legacy migration and continued play in both editions, offline request checks, paired before/after screenshots, portrait pause and recovery, audio measurements, and serial frame measurements with host load and CPU pressure recorded.
+Release evidence is indexed in [STATUS.md](STATUS.md): engine and asset checks, legacy migration and continued play in both editions, offline request checks, programmatically audited screenshots, portrait pause and recovery, audio measurements, and serial frame measurements with host load and CPU pressure recorded.
 
-The [fixed-seed simulation](reports/v15-depth-balance.json) cleared **418 of 1,200 runs (34.83%)** with zero timeouts. The 25–45% target applies to this scripted policy. [FX measurements](reports/v15-fx-performance.json) and [art measurements](reports/v15-art-performance.json) cover idle, effects, chain, and full-render samples. Frame figures come from the test host, not a physical phone. The [single-file audio report](reports/v15-audio-levels-single.json) measures synthesized audio; no subjective listening test was performed.
+The [fixed-seed simulation](reports/v16-depth-balance.json) cleared **444 of 1,200 runs (37.00%)** with zero timeouts. The 25–45% target applies to this scripted policy. [Final single-file frame measurements](reports/v16-integration-performance.json) cover idle, effects, chain, and full-render samples. Frame figures come from the test host, not a physical phone. The [single-file audio report](reports/v16-audio-levels-single.json) measures synthesized audio; no subjective listening test was performed.
 
 ## Credits and licenses
 
@@ -61,4 +65,4 @@ No project-wide reuse license has been assigned. Rules, writing, original SVG ar
 | tsParticles | 4.6.0 | MIT | Local particle library with compositor fallback |
 | Tone.js | 15.1.22 | MIT | Legacy library for compatibility with native Web Audio playback |
 
-Runtime files and notices are bundled locally. See [`vendor/LICENSES.md`](vendor/LICENSES.md). No runtime library was added for v14.
+Runtime files and notices are bundled locally. See [`vendor/LICENSES.md`](vendor/LICENSES.md). No runtime library was added for v16.

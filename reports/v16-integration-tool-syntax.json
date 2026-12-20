@@ -1,0 +1,13 @@
+{
+  "pass": true,
+  "files": [
+    "tools/v16-art-validate.cjs",
+    "tools/v16-art-presentation.cjs",
+    "tools/v16-art-perf.cjs",
+    "tools/v16-audio-lab.cjs",
+    "tools/v16-fx-offline.cjs",
+    "tools/v16-depth-offline.cjs",
+    "tools/v16-depth-simulate.cjs"
+  ],
+  "reason": "Only helpers adjusted after Step 3; gameplay sources retain the Step 3 syntax/test evidence."
+}

@@ -2566,3 +2566,56 @@ body:has(.result-stats) #toast.visible{transform:translateY(0)}
 @media(max-width:700px) and (orientation:landscape){
  .combat.scene:not(.boss-battle) .enemy .intent{left:65%!important}
 }
+
+/* v16 ART: static lacquer and shared light. Authored plates keep their alpha;
+   moving actors never cause a backdrop or full-scene blend to be re-filtered. */
+.scene:is(.map-screen,.node-screen,.reward-screen):not(.combat):before{
+ z-index:0;mix-blend-mode:normal;opacity:1;
+ background:linear-gradient(155deg,#102b3540,transparent 38%,#e29d5e0b 73%,transparent),radial-gradient(ellipse at 50% 46%,transparent 49%,#030c1359)
+}
+.map-screen.scene>:is(.map-copy,.map-scroll,.map-note),
+.node-screen.scene>section,.reward-screen.scene>*{position:relative;z-index:1}
+.scene:is(.map-screen,.node-screen,.reward-screen):after{mix-blend-mode:normal;opacity:.09}
+.combat.scene .battle-relics{
+ backdrop-filter:none;background:linear-gradient(#20343a,#10232b)!important;
+ border:1px solid #ac946480;box-shadow:inset 0 1px #f1d7a325,0 2px 3px #020b1070
+}
+#overlay .modal-backdrop{
+ backdrop-filter:none;
+ background:radial-gradient(ellipse at 50% 35%,#20363ae8,#061219f5 76%)
+}
+#overlay .modal header{
+ backdrop-filter:none;background:var(--fibre),linear-gradient(#21353a,#12252c);
+ box-shadow:0 1px #b69c6b80,inset 0 1px #e6c88e1c
+}
+.node-screen.scene .node-illustration:before{
+ backdrop-filter:none;
+ background:radial-gradient(ellipse 37% 4% at 48% 80%,#030b12a6,transparent 96%),radial-gradient(ellipse at 47% 64%,#e3a46127,transparent 65%)
+}
+.map-screen.scene .map-note{filter:none}
+.map-screen.scene .map-copy{border-inline-end-color:#a891645e}
+.map-screen.scene .map-copy h1{color:#f0d3a2;text-shadow:0 2px #07171d}
+.map-screen.scene .map-node.reachable{border-color:#edca8c;box-shadow:0 0 0 2px #12272b,inset 0 0 0 1px #f4dba356,0 2px 4px #020c12}
+.result.scene:is(.result-victory,.result-defeat) .journey-hero{filter:none}
+.result.scene.result-defeat .journey-hero{opacity:.76}
+.result.scene.result-victory:after{
+ mix-blend-mode:normal;opacity:1;
+ background:radial-gradient(ellipse 22% 54% at 23% 49%,#e9a35a16,transparent 83%),linear-gradient(90deg,transparent 38%,#07182029 55%);z-index:0
+}
+.result.scene.result-defeat:after{
+ mix-blend-mode:normal;opacity:1;
+ background:linear-gradient(90deg,#09263257,transparent 44%),radial-gradient(ellipse at 21% 52%,transparent 25%,#06131b45 72%);z-index:0
+}
+/* The FX quality sheet is appended later. These static art layers must keep
+   filter:none at every tier; transforms, cues and timings remain FX-owned. */
+html[data-ember-quality] .combat.scene .battlefield:before,
+html[data-ember-quality] .combat.scene .battlefield:after,
+html[data-ember-quality] .combat.scene .combatant .portrait:before{filter:none}
+@media(max-height:510px) and (orientation:landscape){
+ .combat.scene .hand .card{--name-size:10px;--foot-size:8px}
+ .combat.scene .hand .card-head{font-size:10px;letter-spacing:0;padding-inline:3px}
+ .combat.scene .hand .card .card-foot{font-size:8px;line-height:1.15;letter-spacing:-.15px}
+ .combat.scene .hand .card:not(.swatch):before{inset:2px;box-shadow:none;background:none;border-inline-width:1px}
+}
+/* Desktop ambient particles are a full viewport canvas/tsParticles surface. The authored combat composite already carries the ember atmosphere; removing this decorative surface avoids a second large raster pass at 1440px. */
+@media(min-width:901px){#ember-particles,#native-embers{display:none!important}}

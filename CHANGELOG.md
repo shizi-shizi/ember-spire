@@ -1,5 +1,12 @@
 # Changelog
 
+## 16.0.0 · v16 — 2026-12-20
+
+- Added six character cards, two relics, two events, and two enemies. Totals are 155 cards, 65 relics, 42 events, 40 enemies, and three characters; save schema remains 3. V16 discovery progress keeps the earlier discoveries and milestones, and v1–v15 saves migrate and continue.
+- Refined scene materials, card and modal layout, particle caching, and combat effect timing. Audio error cues use a separate deduplication group so a nearby cancellation cannot swallow them; synthesis and settings remain local.
+- Verified 94 engine, 20 card, and 43 depth checks and 1,200 fixed-seed runs: 444 wins (37.00%), zero timeouts. Both editions decode all 310 card forms and pass 64 legacy map/battle continuations. Final build, offline, programmatic screenshot, audio, and frame-budget evidence is indexed in [STATUS.md](STATUS.md).
+- Integration R3 used `jarvis gpt-6-astra ultra` and stopped on its daily quota ($20.18/$20.00, EXIT:1). R4 resumed the unfinished verification and release with `jarvis gpt-6.1-sol max` under the user's relay rule.
+
 ## 15.0.0 · v15 — 2026-12-18
 
 - Added six cards, three relics, two events, and two enemies. The release contains 149 cards, 63 relics, 40 events, 38 enemies, and three characters; save schema remains 3. Saves from v1–v14 migrate and continue.

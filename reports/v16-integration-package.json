@@ -1,0 +1,22 @@
+{
+  "created": "2026-12-20T17:38:18.465202+00:00",
+  "pass": true,
+  "artifacts": [
+    {
+      "file": "dist/ember-spire-single.html",
+      "bytes": 5082010,
+      "sha256": "225a5688340b17532f89b9f0b287856b2f912c7af74670d3bcbbe49df4e4cd91"
+    },
+    {
+      "file": "versions/v16.html",
+      "bytes": 5082010,
+      "sha256": "225a5688340b17532f89b9f0b287856b2f912c7af74670d3bcbbe49df4e4cd91"
+    },
+    {
+      "file": "shots/v16-art/ember-spire-single.html",
+      "bytes": 5082010,
+      "sha256": "225a5688340b17532f89b9f0b287856b2f912c7af74670d3bcbbe49df4e4cd91"
+    }
+  ],
+  "imagePolicy": "No screenshots opened or attached; binary decoding and DOM geometry only."
+}

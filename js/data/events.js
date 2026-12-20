@@ -34,6 +34,16 @@
  {id:'kilnledger',name:'窑心账页',text:'炉膛里压着一页尚未冷却的账纸。每一道墨痕都指向被你留下的余烬。',choices:[{name:'铸一柄烬潮短刃',desc:'失去5生命，加入「烬潮穿炉」',effects:[{"kind":"loseHp","n":5},{"kind":"addCard","id":"emberstrike"}]},{name:'买下余烬回环',desc:'支付30金铢，获得遗物「余烬回环」',cost:30,effects:[{"kind":"relic","id":"embersieve"}]},{name:'把账页封进炉壁',desc:'回复10生命，放弃本页的锻造机会',effects:[{"kind":"heal","n":10}]}]}
  ];
  E.events.push(
+  {id:'v16cinderarchive',v16Event:true,name:'灰脉档案',text:'档案员把燃过的牌按脉声排成一列。「脉冲响起之后，空出来的手才知道该接住什么。」',choices:[
+   {name:'照着次序练一遍',desc:'失去4生命，获得「灰脉扣环」',effects:[{kind:'loseHp',n:4},{kind:'addCard',id:'cinderbrace'}]},
+   {name:'买下脉回锚',desc:'支付30金铢，获得遗物「脉回锚」',cost:30,effects:[{kind:'relic',id:'pulseanchor'}]},
+   {name:'封存档案',desc:'回复10生命',effects:[{kind:'heal',n:10}]}
+  ]},
+  {id:'v16greenwick',v16Event:true,name:'青芯借火',text:'青蛊医师把一片青叶放在余烬上。叶脉亮起时，毒与火都没有消失，只换了去处。',choices:[
+   {name:'以青叶引脉',desc:'获得并升级「青锈织脉」',effects:[{kind:'addCard',id:'verdigrisloom',up:true}]},
+   {name:'留下续芯图',desc:'失去5生命，获得遗物「灰烬账页」',effects:[{kind:'loseHp',n:5},{kind:'relic',id:'ashledger'}]},
+   {name:'取一剂解药',desc:'回复12生命',effects:[{kind:'heal',n:12}]}
+  ]},
   {id:'pulseforge',v12Event:true,name:'两拍之间',text:'锻匠没有抬头，只让你听炉中的两声轻响。「一声把火送出去，一声把手空出来。缺了哪声，都走不远。」',choices:[
    {name:'学第一拍：借火回击',desc:'失去4生命，获得「烬脉回声」',effects:[{kind:'loseHp',n:4},{kind:'addCard',id:'emberpulse'}]},
    {name:'学第二拍：留手护身',desc:'支付25金铢，获得并升级「灰烬织盾」',cost:25,effects:[{kind:'addCard',id:'cinderloom',up:true}]},

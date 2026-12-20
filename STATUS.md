@@ -1,27 +1,27 @@
-# 《烬塔 EMBER SPIRE》v15 整合验收
+# 《烬塔 EMBER SPIRE》v16 整合验收
 
-状态：FINAL: ready · 15.0.0 · 基线 `f52dd4e` / 14.0.0
+状态：FINAL: ready · 16.0.0 · 基线 a10f1be / 15.0.0
 
-[网页版](https://shizi-shizi.github.io/ember-spire/) · [单文件](versions/v15.html) · [更新说明](CHANGELOG.md) · [接口约定](INTERFACES.md)
+[网页版](https://shizi-shizi.github.io/ember-spire/) · [单文件](versions/v16.html) · [更新说明](CHANGELOG.md) · [接口约定](INTERFACES.md)
 
 ## 发布内容
 
-- 共149张牌、63件遗物、40个事件（37项图鉴事件、3项条件立约）、38种敌人与3位角色；存档 schema 保持3。v1–v14存档迁移后保留种子并可继续游玩。资产 manifest 共273项。
-- 新增六张牌、三件遗物、两件事件与两种敌人；加入V15角色牌发现进度及燃牌、脉冲、脉回里程碑。更新场景美术、FX、合成音乐与图鉴/UI提示。
-- `versions/v15.html` 与 `dist/ember-spire-single.html` 逐字节一致：5,075,685 bytes，SHA-256 `f90f5544f2c42a5b620cfa1d5145017d9e2f139141fbd848e5fea53159cc7ec6`。构建包含252个唯一资源与21个兼容别名；报告见[构建](reports/v15-integration-build.json)与[包体一致性](reports/v15-integration-package.json)。
-- 四线按所有权逐文件核对并合并461个文件，合计221,901,512 bytes；跨线钩子逐条复核，无文件所有权冲突。记录见[合并清单](reports/v15-integration-merge.json)。
+- 共155张牌、65件遗物、42个事件（39项图鉴事件、3项条件立约）、40种敌人与3位角色；存档 schema 保持3。v1–v15存档迁移后保留进度并可继续游玩。资产 manifest 为273项。
+- 新增六张角色牌、两件遗物、两项事件与两种敌人；加入V16角色牌发现进度、脉回遗物和图鉴目标。更新场景材质、粒子缓存、战斗效果节奏和合成音频UI提示。
+- versions/v16.html、dist/ember-spire-single.html 与截图采集用单文件逐字节一致：5,082,010 bytes，SHA-256 225a5688340b17532f89b9f0b287856b2f912c7af74670d3bcbbe49df4e4cd91。构建含252个唯一资源与21个兼容别名；见[构建](reports/v16-integration-build.json)和[包体一致性](reports/v16-integration-package.json)。
 
 ## 验证
 
-- 203个 JavaScript 与37个 Python 语法检查通过；现有测试2/2通过；273项资产检查通过。引擎90/90、卡牌20/20、深度39/39自检通过。详见[语法](reports/v15-integration-syntax.json)、[深度自检](reports/v15-depth-engine.json)。
-- 固定种子模拟1,200局，418胜，通关率34.83%，超时0，符合25–45%目标。守塔人35.50%、药师41.25%、灯吏27.75%；结果代表脚本策略，见[平衡模拟](reports/v15-depth-balance.json)。
-- v1–v14旧档在文件夹版和单文件版共74个迁移/继续游玩目标通过；页面错误、外网请求、失败请求均为0。FX离线检查8/8通过；音频离线解锁、设置持久化与旧档检查通过。见[深度离线](reports/v15-depth-offline.json)、[FX离线](reports/v15-fx-offline.json)、[音频离线](reports/v15-audio-offline.json)。
-- 文件夹版和单文件版音频均以48 kHz双声道测量：11个场景、110组有向转场、42个SFX、24个独立cue特征通过；场景RMS跨度2.078 dB，最大1秒转场步进2.5594 dB，峰值/RMS/频谱/循环/压力断言通过。未做主观试听。见[文件夹版](reports/v15-audio-levels.json)与[单文件版](reports/v15-audio-levels-single.json)。
-- 对照v14基线人工查看50组成对画面，覆盖667×375、844×390、1440×900、390×844竖屏及旋转恢复；没有看到裁切、遮挡或溢出。自动布局问题、页面错误、外网与失败请求均为0。见[整合视觉审查](reports/v15-integration-art-review.json)，截图报告为[基线](reports/v15-art-before.json)和[最终单文件](reports/v15-integration-art-shots-after.json)。实际截图保存在忽略目录 `shots/`。
+- Step 3 Node/Python语法、现有测试2/2及资产检查均通过；引擎94/94、卡牌20/20、深度43/43。R4额外调整的7个验证工具Node语法均通过。详见[引擎报告](reports/v16-depth-engine.json)与[工具语法](reports/v16-integration-tool-syntax.json)。
+- 固定种子模拟1,200局，444胜，通关率37.00%，超时0，符合25–45%目标；守塔人35.50%、药师43.75%、灯吏31.75%。结果代表脚本策略，见[平衡报告](reports/v16-depth-balance.json)。
+- 文件夹版与单文件版均通过离线检查，v1–v15共64个地图/战斗旧档迁移并继续游玩；310种基础/升级牌面形态均解码。8/8 FX组合通过，页面错误、外网请求和失败请求均为0。见[浏览器与旧档](reports/v16-integration-browser.json)、[FX离线](reports/v16-fx-offline.json)和[音频设置/旧档](reports/v16-audio-offline.json)。
+- 两种版本音频都以48 kHz双声道通过测量：各11个场景、110组有向转场、42个cue、24个独立cue特征；场景RMS跨度2.078 dB，最大1秒转场步进2.5594 dB。峰值、RMS、频谱、循环和压力断言通过；没有主观试听。[文件夹版](reports/v16-audio-levels.json) · [单文件版](reports/v16-audio-levels-single.json)。
+- 50张单文件截图覆盖667×375、844×390、1440×900及390×844竖屏。程序化PNG解码/像素审计、尺寸、哈希与保存的几何检查通过；交互元素越界、命中遮挡、横向溢出均为0，卡名/页脚没有裁切。手牌简略规则保留既有截行，310种卡面均可打开完整、不截行的规则详情。竖屏输入暂停且旋转后恢复。未把截图打开或交给模型；截图路径供监督者复核。见[采集与几何](reports/v16-integration-art-shots.json)、[像素数据](reports/v16-integration-art-pixel-audit.json)和[卡牌/弹窗几何](reports/v16-integration-presentation-single.json)。
 
 ## 帧预算
 
-目标为最终整合单文件 requestAnimationFrame p95≤17 ms；本次结果未达标（报告 `pass:false`）。各尺寸取四种场景中的最大 p95：667×375 raf 16.8 ms、wall 18.8 ms；844×390 raf 16.7 ms、wall 16.9 ms；1440×900 raf 66.7 ms、wall 69.8 ms。1440×900 的 FX、chain、render 分别明显超出目标。测量运行在共享4核主机上，负载/pressure有波动：门控采样 load 1分钟值约0.48–0.56、pressure some avg10 0.12–0.27，busy cores 0.186–0.360；测量前后 load averages 从0.48/0.86/1.21升至0.94/0.92/1.20，pressure some avg10 从0.10升至10.12。主机负载是结果的环境因素，但不改变未达标结论。详见[帧预算报告](reports/v15-art-performance.json)与[主机记录](reports/v15-art-performance-host.json)。
+最终单文件在4核共享主机的安静门控后串行测量；13个视口/模式用例全部满足 requestAnimationFrame p95≤17 ms，最大16.8 ms。四尺寸idle及三种横屏尺寸下FX、chain、full-render均通过；包括实时音频和动画。安静门控连续3次记录busy cores <0.6、CPU PSI avg10≤2、归一化1分钟load≤0.35。浏览器运行期间wall-clock p95个别高于17 ms（最高24.1 ms），原始时间、压力、load和wall值均留在[完整性能报告](reports/v16-integration-performance.json)；验收目标是rAF间隔p95。
+
 ## 模型记录
 
-请求的 `12zx gpt-6.3-astra xhigh` 调度返回 paused，按降级链执行。整合/合并运行实际为 `jarvis gpt-6-astra ultra`；美术 r27 为 `jarvis gpt-6-astra ultra`，其 r7 视觉审阅继承 `jarvis gpt-6.1-sol max`；FX与深度为 `jarvis gpt-6.1-sol max`。音频线未记录实际模型；协调运行环境未公开更具体的 serving ID。 r10 实际使用 `jarvis gpt-6-astra ultra`（jarvis sol 配额零点后仍返回 403，ttapi 余额不足）；r3–r5/r7 的 `jarvis gpt-6-astra ultra` 运行中断，r6 的 sol 配额 403 未启动，`12zx gpt-6.3-astra` 调度 paused。
+R3实际使用 jarvis gpt-6-astra ultra，在Step 3后因Astra日配额耗尽（$20.18/$20.00，EXIT:1）停止。按用户转接规则，R4由 jarvis gpt-6.1-sol max 接手，仅完成剩余集成验证与发布，没有重做已完成内容。

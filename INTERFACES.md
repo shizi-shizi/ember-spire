@@ -1,5 +1,16 @@
 # 《烬塔》整合接口契约
 
+## v16 整合补充（2026-12-20）
+
+- 产品 `E.VERSION=16.0.0`，`SAVE_VERSION=3`，存储键继续使用 `emberspire.*`。内容155牌、65遗物、42事件（39项图鉴事件、3项条件立约）、40敌人、3角色。v1–v15（含v2.1）地图/战斗档迁移后保留种子、RNG、地图和挑战，并可继续操作。
+- 新牌 `cinderbrace`、`emberrelay`、`verdigrisloom`、`venomsplice`、`wickturn`、`cinderchorus` 每角色两张，使用 `v16Card` / `v16Route` 登记，沿用现有规则原语。新增遗物 `pulseanchor`、`ashledger`，事件 `v16cinderarchive`、`v16greenwick`，敌人 `cinderarchivist`、`returnscribe`，沿用既有遗物、事件、敌人与图鉴钩子。
+- `E.codexProgress()` 增加 `v16: {found,total}`，仍保留 `v15`；`E.depthProgress(meta).nextGoal` 优先提示V16角色牌发现数。已有燃牌/脉冲/脉回字段缺省值与六项里程碑、周种子和幂等结算规则继续适用。
+- FX 继续使用已有队列字段、DOM选择器与质量档；卡牌/燃牌/弃牌在重绘前调用，`E.fx.afterRender(run)` 在重绘后消费队列。音频场景及cue处理在FX队列清空前运行。缓存粒子贴图和对象不改变玩法信号或 reduced-motion 行为。
+- Web Audio 保持本地合成及既有设置；`uiError` 使用独立去重域，避免被相邻 `uiCancel` 吞掉。旧 `uiClick` 继续与语义UI提示音合并，不增加外部资源或存储字段。
+- `versions/v16.html` 与 `dist/ember-spire-single.html` 必须逐字节一致。历史检查点保持原样；最终验证与发布记录见 `STATUS.md` 和 `reports/v16-integration-*.json`。
+
+以下保留v15及更早版本接口；当前数字与行为以v16节为准。
+
 ## v15 整合补充（2026-12-18）
 
 - 产品 `E.VERSION=15.0.0`，存档 schema 仍为3，继续使用 `emberspire.*`。内容149牌、63遗物、40事件（37项图鉴事件、3项条件立约）、38敌人、3角色；v1–v14存档迁移后保持原种子并可继续游玩。
