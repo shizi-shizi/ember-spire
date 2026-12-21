@@ -1,0 +1,2400 @@
+{
+  "source": "versions/v17.html",
+  "offline": true,
+  "archives": [
+    {
+      "label": "v1",
+      "artifact": "versions/v1.html",
+      "sourceVersion": "1.0",
+      "sourceSaveVersion": null,
+      "sourceEnemy": "moth",
+      "nativeHand": [
+        "ashwall",
+        "guard",
+        "cut",
+        "cut",
+        "kindle"
+      ],
+      "nativeValid": null,
+      "before": {
+        "phase": "battle",
+        "seed": 771701,
+        "saveVersion": 3,
+        "button": true
+      },
+      "after": {
+        "phase": "battle",
+        "seed": 771701,
+        "saveVersion": 3,
+        "burnedId": "ashwall",
+        "burned": true,
+        "burns": 1,
+        "activeFight": true
+      }
+    },
+    {
+      "label": "v2.1",
+      "artifact": "versions/v2.1.html",
+      "sourceVersion": "2.1.0",
+      "sourceSaveVersion": 2,
+      "sourceEnemy": "moth",
+      "nativeHand": [
+        "cut",
+        "cleave",
+        "guard",
+        "ashwall",
+        "cut"
+      ],
+      "nativeValid": true,
+      "before": {
+        "phase": "battle",
+        "seed": 771702,
+        "saveVersion": 3,
+        "button": true
+      },
+      "after": {
+        "phase": "battle",
+        "seed": 771702,
+        "saveVersion": 3,
+        "burnedId": "cut",
+        "burned": true,
+        "burns": 1,
+        "activeFight": true
+      }
+    },
+    {
+      "label": "v16",
+      "artifact": "versions/v16.html",
+      "sourceVersion": "16.0.0",
+      "sourceSaveVersion": 3,
+      "sourceEnemy": "moth",
+      "nativeHand": [
+        "spark",
+        "kindle",
+        "firstspark",
+        "cut",
+        "ashwall"
+      ],
+      "nativeValid": true,
+      "before": {
+        "phase": "battle",
+        "seed": 771703,
+        "saveVersion": 3,
+        "button": true
+      },
+      "after": {
+        "phase": "battle",
+        "seed": 771703,
+        "saveVersion": 3,
+        "burnedId": "spark",
+        "burned": true,
+        "burns": 1,
+        "activeFight": true
+      }
+    }
+  ],
+  "geometry": [
+    {
+      "enemyId": "ashroamer",
+      "enemy": "ashroamer",
+      "name": "灰线游灯",
+      "cards": [
+        "pulsecleaver",
+        "venomspindle",
+        "pulsevenom",
+        "wickwitness",
+        "cinderreprise",
+        "oathsalvage"
+      ],
+      "width": 667,
+      "height": 375,
+      "initial": {
+        "viewport": [
+          667,
+          375
+        ],
+        "document": [
+          667,
+          375
+        ],
+        "gate": {
+          "visible": false,
+          "inert": false
+        },
+        "nodes": {
+          ".topbar": [
+            {
+              "x": 0,
+              "y": 0,
+              "right": 667,
+              "bottom": 36,
+              "width": 667,
+              "height": 36
+            }
+          ],
+          ".battle-caption": [
+            {
+              "x": 0,
+              "y": 36,
+              "right": 667,
+              "bottom": 56,
+              "width": 667,
+              "height": 20
+            }
+          ],
+          ".battlefield": [
+            {
+              "x": 0,
+              "y": 56,
+              "right": 667,
+              "bottom": 225,
+              "width": 667,
+              "height": 169
+            }
+          ],
+          ".hero": [
+            {
+              "x": 63.13,
+              "y": 73,
+              "right": 187.13,
+              "bottom": 224,
+              "width": 124,
+              "height": 151
+            }
+          ],
+          ".enemy": [
+            {
+              "x": 327.33,
+              "y": 55,
+              "right": 473.33,
+              "bottom": 224,
+              "width": 146,
+              "height": 169
+            }
+          ],
+          ".intent": [
+            {
+              "x": 360.38,
+              "y": 63.25,
+              "right": 484.06,
+              "bottom": 86,
+              "width": 123.69,
+              "height": 22.75
+            }
+          ],
+          ".battle-hint": [
+            {
+              "x": 0,
+              "y": 225,
+              "right": 667,
+              "bottom": 245,
+              "width": 667,
+              "height": 20
+            }
+          ],
+          ".hand-zone": [
+            {
+              "x": 0,
+              "y": 245,
+              "right": 667,
+              "bottom": 375,
+              "width": 667,
+              "height": 130
+            }
+          ],
+          ".hand": [
+            {
+              "x": 51,
+              "y": 246,
+              "right": 557,
+              "bottom": 370,
+              "width": 506,
+              "height": 124
+            }
+          ],
+          ".combat-actions": [
+            {
+              "x": 561,
+              "y": 246,
+              "right": 661,
+              "bottom": 370,
+              "width": 100,
+              "height": 124
+            }
+          ]
+        },
+        "cards": [
+          {
+            "id": "pulsecleaver",
+            "labelComplete": true,
+            "rect": {
+              "x": 53,
+              "y": 255,
+              "right": 148.38,
+              "bottom": 366,
+              "width": 95.38,
+              "height": 111
+            }
+          },
+          {
+            "id": "venomspindle",
+            "labelComplete": true,
+            "rect": {
+              "x": 153.38,
+              "y": 255,
+              "right": 248.75,
+              "bottom": 366,
+              "width": 95.38,
+              "height": 111
+            }
+          },
+          {
+            "id": "pulsevenom",
+            "labelComplete": true,
+            "rect": {
+              "x": 253.75,
+              "y": 255,
+              "right": 349.13,
+              "bottom": 366,
+              "width": 95.38,
+              "height": 111
+            }
+          },
+          {
+            "id": "wickwitness",
+            "labelComplete": true,
+            "rect": {
+              "x": 354.13,
+              "y": 255,
+              "right": 449.5,
+              "bottom": 366,
+              "width": 95.38,
+              "height": 111
+            }
+          },
+          {
+            "id": "cinderreprise",
+            "labelComplete": true,
+            "rect": {
+              "x": 454.5,
+              "y": 255,
+              "right": 549.88,
+              "bottom": 366,
+              "width": 95.38,
+              "height": 111
+            }
+          },
+          {
+            "id": "oathsalvage",
+            "labelComplete": true,
+            "rect": {
+              "x": 554.88,
+              "y": 255,
+              "right": 650.25,
+              "bottom": 366,
+              "width": 95.38,
+              "height": 111
+            }
+          }
+        ]
+      },
+      "cardScroll": [
+        {
+          "id": "pulsecleaver",
+          "insideHand": true,
+          "insideViewport": true,
+          "rect": [
+            53,
+            148.38
+          ],
+          "clip": [
+            51,
+            557
+          ]
+        },
+        {
+          "id": "venomspindle",
+          "insideHand": true,
+          "insideViewport": true,
+          "rect": [
+            153.38,
+            248.75
+          ],
+          "clip": [
+            51,
+            557
+          ]
+        },
+        {
+          "id": "pulsevenom",
+          "insideHand": true,
+          "insideViewport": true,
+          "rect": [
+            253.75,
+            349.13
+          ],
+          "clip": [
+            51,
+            557
+          ]
+        },
+        {
+          "id": "wickwitness",
+          "insideHand": true,
+          "insideViewport": true,
+          "rect": [
+            259.13,
+            354.5
+          ],
+          "clip": [
+            51,
+            557
+          ]
+        },
+        {
+          "id": "cinderreprise",
+          "insideHand": true,
+          "insideViewport": true,
+          "rect": [
+            359.5,
+            454.88
+          ],
+          "clip": [
+            51,
+            557
+          ]
+        },
+        {
+          "id": "oathsalvage",
+          "insideHand": true,
+          "insideViewport": true,
+          "rect": [
+            459.88,
+            555.25
+          ],
+          "clip": [
+            51,
+            557
+          ]
+        }
+      ]
+    },
+    {
+      "enemyId": "ashroamer",
+      "enemy": "ashroamer",
+      "name": "灰线游灯",
+      "cards": [
+        "pulsecleaver",
+        "venomspindle",
+        "pulsevenom",
+        "wickwitness",
+        "cinderreprise",
+        "oathsalvage"
+      ],
+      "width": 844,
+      "height": 390,
+      "initial": {
+        "viewport": [
+          844,
+          390
+        ],
+        "document": [
+          844,
+          390
+        ],
+        "gate": {
+          "visible": false,
+          "inert": false
+        },
+        "nodes": {
+          ".topbar": [
+            {
+              "x": 0,
+              "y": 0,
+              "right": 844,
+              "bottom": 36,
+              "width": 844,
+              "height": 36
+            }
+          ],
+          ".battle-caption": [
+            {
+              "x": 0,
+              "y": 36,
+              "right": 844,
+              "bottom": 56,
+              "width": 844,
+              "height": 20
+            }
+          ],
+          ".battlefield": [
+            {
+              "x": 0,
+              "y": 56,
+              "right": 844,
+              "bottom": 240,
+              "width": 844,
+              "height": 184
+            }
+          ],
+          ".hero": [
+            {
+              "x": 108.44,
+              "y": 80,
+              "right": 253.44,
+              "bottom": 239,
+              "width": 145,
+              "height": 159
+            }
+          ],
+          ".enemy": [
+            {
+              "x": 452.41,
+              "y": 60,
+              "right": 617.41,
+              "bottom": 239,
+              "width": 165,
+              "height": 179
+            }
+          ],
+          ".intent": [
+            {
+              "x": 527.5,
+              "y": 68,
+              "right": 651.19,
+              "bottom": 90.75,
+              "width": 123.69,
+              "height": 22.75
+            }
+          ],
+          ".battle-hint": [
+            {
+              "x": 0,
+              "y": 240,
+              "right": 844,
+              "bottom": 260,
+              "width": 844,
+              "height": 20
+            }
+          ],
+          ".hand-zone": [
+            {
+              "x": 0,
+              "y": 260,
+              "right": 844,
+              "bottom": 390,
+              "width": 844,
+              "height": 130
+            }
+          ],
+          ".hand": [
+            {
+              "x": 66,
+              "y": 261,
+              "right": 708,
+              "bottom": 385,
+              "width": 642,
+              "height": 124
+            }
+          ],
+          ".combat-actions": [
+            {
+              "x": 715,
+              "y": 261,
+              "right": 834,
+              "bottom": 385,
+              "width": 119,
+              "height": 124
+            }
+          ]
+        },
+        "cards": [
+          {
+            "id": "pulsecleaver",
+            "labelComplete": true,
+            "rect": {
+              "x": 72,
+              "y": 270,
+              "right": 188,
+              "bottom": 381,
+              "width": 116,
+              "height": 111
+            }
+          },
+          {
+            "id": "venomspindle",
+            "labelComplete": true,
+            "rect": {
+              "x": 197,
+              "y": 270,
+              "right": 313,
+              "bottom": 381,
+              "width": 116,
+              "height": 111
+            }
+          },
+          {
+            "id": "pulsevenom",
+            "labelComplete": true,
+            "rect": {
+              "x": 322,
+              "y": 270,
+              "right": 438,
+              "bottom": 381,
+              "width": 116,
+              "height": 111
+            }
+          },
+          {
+            "id": "wickwitness",
+            "labelComplete": true,
+            "rect": {
+              "x": 447,
+              "y": 270,
+              "right": 563,
+              "bottom": 381,
+              "width": 116,
+              "height": 111
+            }
+          },
+          {
+            "id": "cinderreprise",
+            "labelComplete": true,
+            "rect": {
+              "x": 572,
+              "y": 270,
+              "right": 688,
+              "bottom": 381,
+              "width": 116,
+              "height": 111
+            }
+          },
+          {
+            "id": "oathsalvage",
+            "labelComplete": true,
+            "rect": {
+              "x": 697,
+              "y": 270,
+              "right": 813,
+              "bottom": 381,
+              "width": 116,
+              "height": 111
+            }
+          }
+        ]
+      },
+      "cardScroll": [
+        {
+          "id": "pulsecleaver",
+          "insideHand": true,
+          "insideViewport": true,
+          "rect": [
+            72,
+            188
+          ],
+          "clip": [
+            66,
+            708
+          ]
+        },
+        {
+          "id": "venomspindle",
+          "insideHand": true,
+          "insideViewport": true,
+          "rect": [
+            197,
+            313
+          ],
+          "clip": [
+            66,
+            708
+          ]
+        },
+        {
+          "id": "pulsevenom",
+          "insideHand": true,
+          "insideViewport": true,
+          "rect": [
+            322,
+            438
+          ],
+          "clip": [
+            66,
+            708
+          ]
+        },
+        {
+          "id": "wickwitness",
+          "insideHand": true,
+          "insideViewport": true,
+          "rect": [
+            336,
+            452
+          ],
+          "clip": [
+            66,
+            708
+          ]
+        },
+        {
+          "id": "cinderreprise",
+          "insideHand": true,
+          "insideViewport": true,
+          "rect": [
+            461,
+            577
+          ],
+          "clip": [
+            66,
+            708
+          ]
+        },
+        {
+          "id": "oathsalvage",
+          "insideHand": true,
+          "insideViewport": true,
+          "rect": [
+            586,
+            702
+          ],
+          "clip": [
+            66,
+            708
+          ]
+        }
+      ]
+    },
+    {
+      "enemyId": "ashroamer",
+      "enemy": "ashroamer",
+      "name": "灰线游灯",
+      "cards": [
+        "pulsecleaver",
+        "venomspindle",
+        "pulsevenom",
+        "wickwitness",
+        "cinderreprise",
+        "oathsalvage"
+      ],
+      "width": 1440,
+      "height": 900,
+      "initial": {
+        "viewport": [
+          1440,
+          900
+        ],
+        "document": [
+          1440,
+          900
+        ],
+        "gate": {
+          "visible": false,
+          "inert": false
+        },
+        "nodes": {
+          ".topbar": [
+            {
+              "x": 0,
+              "y": 0,
+              "right": 1440,
+              "bottom": 58,
+              "width": 1440,
+              "height": 58
+            }
+          ],
+          ".battle-caption": [
+            {
+              "x": 0,
+              "y": 58,
+              "right": 1440,
+              "bottom": 99,
+              "width": 1440,
+              "height": 41
+            }
+          ],
+          ".battlefield": [
+            {
+              "x": 0,
+              "y": 99,
+              "right": 1440,
+              "bottom": 603,
+              "width": 1440,
+              "height": 504
+            }
+          ],
+          ".hero": [
+            {
+              "x": 192.67,
+              "y": 252,
+              "right": 412.67,
+              "bottom": 595,
+              "width": 220,
+              "height": 343
+            }
+          ],
+          ".enemy": [
+            {
+              "x": 778.05,
+              "y": 225,
+              "right": 1023.05,
+              "bottom": 595,
+              "width": 245,
+              "height": 370
+            }
+          ],
+          ".intent": [
+            {
+              "x": 834.41,
+              "y": 113.11,
+              "right": 991.18,
+              "bottom": 143.61,
+              "width": 156.77,
+              "height": 30.5
+            }
+          ],
+          ".battle-hint": [
+            {
+              "x": 0,
+              "y": 603,
+              "right": 1440,
+              "bottom": 646,
+              "width": 1440,
+              "height": 43
+            }
+          ],
+          ".hand-zone": [
+            {
+              "x": 0,
+              "y": 646,
+              "right": 1440,
+              "bottom": 900,
+              "width": 1440,
+              "height": 254
+            }
+          ],
+          ".hand": [
+            {
+              "x": 127,
+              "y": 647,
+              "right": 1235,
+              "bottom": 891,
+              "width": 1108,
+              "height": 244
+            }
+          ],
+          ".combat-actions": [
+            {
+              "x": 1253,
+              "y": 647,
+              "right": 1418,
+              "bottom": 891,
+              "width": 165,
+              "height": 244
+            }
+          ]
+        },
+        "cards": [
+          {
+            "id": "pulsecleaver",
+            "labelComplete": true,
+            "rect": {
+              "x": 133,
+              "y": 666,
+              "right": 299,
+              "bottom": 885,
+              "width": 166,
+              "height": 219
+            }
+          },
+          {
+            "id": "venomspindle",
+            "labelComplete": true,
+            "rect": {
+              "x": 313,
+              "y": 666,
+              "right": 479,
+              "bottom": 885,
+              "width": 166,
+              "height": 219
+            }
+          },
+          {
+            "id": "pulsevenom",
+            "labelComplete": true,
+            "rect": {
+              "x": 493,
+              "y": 666,
+              "right": 659,
+              "bottom": 885,
+              "width": 166,
+              "height": 219
+            }
+          },
+          {
+            "id": "wickwitness",
+            "labelComplete": true,
+            "rect": {
+              "x": 673,
+              "y": 666,
+              "right": 839,
+              "bottom": 885,
+              "width": 166,
+              "height": 219
+            }
+          },
+          {
+            "id": "cinderreprise",
+            "labelComplete": true,
+            "rect": {
+              "x": 853,
+              "y": 666,
+              "right": 1019,
+              "bottom": 885,
+              "width": 166,
+              "height": 219
+            }
+          },
+          {
+            "id": "oathsalvage",
+            "labelComplete": true,
+            "rect": {
+              "x": 1033,
+              "y": 666,
+              "right": 1199,
+              "bottom": 885,
+              "width": 166,
+              "height": 219
+            }
+          }
+        ]
+      },
+      "cardScroll": [
+        {
+          "id": "pulsecleaver",
+          "insideHand": true,
+          "insideViewport": true,
+          "rect": [
+            133,
+            299
+          ],
+          "clip": [
+            127,
+            1235
+          ]
+        },
+        {
+          "id": "venomspindle",
+          "insideHand": true,
+          "insideViewport": true,
+          "rect": [
+            313,
+            479
+          ],
+          "clip": [
+            127,
+            1235
+          ]
+        },
+        {
+          "id": "pulsevenom",
+          "insideHand": true,
+          "insideViewport": true,
+          "rect": [
+            493,
+            659
+          ],
+          "clip": [
+            127,
+            1235
+          ]
+        },
+        {
+          "id": "wickwitness",
+          "insideHand": true,
+          "insideViewport": true,
+          "rect": [
+            673,
+            839
+          ],
+          "clip": [
+            127,
+            1235
+          ]
+        },
+        {
+          "id": "cinderreprise",
+          "insideHand": true,
+          "insideViewport": true,
+          "rect": [
+            853,
+            1019
+          ],
+          "clip": [
+            127,
+            1235
+          ]
+        },
+        {
+          "id": "oathsalvage",
+          "insideHand": true,
+          "insideViewport": true,
+          "rect": [
+            1033,
+            1199
+          ],
+          "clip": [
+            127,
+            1235
+          ]
+        }
+      ]
+    },
+    {
+      "enemyId": "ashroamer",
+      "enemy": "ashroamer",
+      "name": "灰线游灯",
+      "cards": [
+        "pulsecleaver",
+        "venomspindle",
+        "pulsevenom",
+        "wickwitness",
+        "cinderreprise",
+        "oathsalvage"
+      ],
+      "width": 390,
+      "height": 844,
+      "initial": {
+        "viewport": [
+          390,
+          844
+        ],
+        "document": [
+          390,
+          844
+        ],
+        "gate": {
+          "visible": true,
+          "inert": true
+        },
+        "nodes": {
+          ".topbar": [
+            {
+              "x": 0,
+              "y": 0,
+              "right": 390,
+              "bottom": 85,
+              "width": 390,
+              "height": 85
+            }
+          ],
+          ".battle-caption": [
+            {
+              "x": 0,
+              "y": 85,
+              "right": 390,
+              "bottom": 134,
+              "width": 390,
+              "height": 49
+            }
+          ],
+          ".battlefield": [
+            {
+              "x": 0,
+              "y": 134,
+              "right": 390,
+              "bottom": 563.13,
+              "width": 390,
+              "height": 429.13
+            }
+          ],
+          ".hero": [
+            {
+              "x": 1.27,
+              "y": 283.13,
+              "right": 171.27,
+              "bottom": 558.13,
+              "width": 170,
+              "height": 275
+            }
+          ],
+          ".enemy": [
+            {
+              "x": 151.16,
+              "y": 249.38,
+              "right": 341.16,
+              "bottom": 558.13,
+              "width": 190,
+              "height": 308.75
+            }
+          ],
+          ".intent": [
+            {
+              "x": 239.15,
+              "y": 257.38,
+              "right": 378.54,
+              "bottom": 283.38,
+              "width": 139.39,
+              "height": 26
+            }
+          ],
+          ".battle-hint": [
+            {
+              "x": 0,
+              "y": 563.13,
+              "right": 390,
+              "bottom": 607,
+              "width": 390,
+              "height": 43.88
+            }
+          ],
+          ".hand-zone": [
+            {
+              "x": 0,
+              "y": 607,
+              "right": 390,
+              "bottom": 822,
+              "width": 390,
+              "height": 215
+            }
+          ],
+          ".hand": [
+            {
+              "x": 53,
+              "y": 616,
+              "right": 288,
+              "bottom": 814,
+              "width": 235,
+              "height": 198
+            }
+          ],
+          ".combat-actions": [
+            {
+              "x": 293,
+              "y": 616,
+              "right": 385,
+              "bottom": 814,
+              "width": 92,
+              "height": 198
+            }
+          ]
+        },
+        "cards": [
+          {
+            "id": "pulsecleaver",
+            "labelComplete": true,
+            "rect": {
+              "x": 59,
+              "y": 636,
+              "right": 203,
+              "bottom": 808,
+              "width": 144,
+              "height": 172
+            }
+          },
+          {
+            "id": "venomspindle",
+            "labelComplete": true,
+            "rect": {
+              "x": 212,
+              "y": 636,
+              "right": 356,
+              "bottom": 808,
+              "width": 144,
+              "height": 172
+            }
+          },
+          {
+            "id": "pulsevenom",
+            "labelComplete": true,
+            "rect": {
+              "x": 365,
+              "y": 636,
+              "right": 509,
+              "bottom": 808,
+              "width": 144,
+              "height": 172
+            }
+          },
+          {
+            "id": "wickwitness",
+            "labelComplete": true,
+            "rect": {
+              "x": 518,
+              "y": 636,
+              "right": 662,
+              "bottom": 808,
+              "width": 144,
+              "height": 172
+            }
+          },
+          {
+            "id": "cinderreprise",
+            "labelComplete": true,
+            "rect": {
+              "x": 671,
+              "y": 636,
+              "right": 815,
+              "bottom": 808,
+              "width": 144,
+              "height": 172
+            }
+          },
+          {
+            "id": "oathsalvage",
+            "labelComplete": true,
+            "rect": {
+              "x": 824,
+              "y": 636,
+              "right": 968,
+              "bottom": 808,
+              "width": 144,
+              "height": 172
+            }
+          }
+        ]
+      },
+      "cardScroll": [
+        {
+          "id": "pulsecleaver",
+          "insideHand": true,
+          "insideViewport": true,
+          "rect": [
+            59,
+            203
+          ],
+          "clip": [
+            53,
+            288
+          ]
+        },
+        {
+          "id": "venomspindle",
+          "insideHand": true,
+          "insideViewport": true,
+          "rect": [
+            98,
+            242
+          ],
+          "clip": [
+            53,
+            288
+          ]
+        },
+        {
+          "id": "pulsevenom",
+          "insideHand": true,
+          "insideViewport": true,
+          "rect": [
+            98,
+            242
+          ],
+          "clip": [
+            53,
+            288
+          ]
+        },
+        {
+          "id": "wickwitness",
+          "insideHand": true,
+          "insideViewport": true,
+          "rect": [
+            98,
+            242
+          ],
+          "clip": [
+            53,
+            288
+          ]
+        },
+        {
+          "id": "cinderreprise",
+          "insideHand": true,
+          "insideViewport": true,
+          "rect": [
+            98,
+            242
+          ],
+          "clip": [
+            53,
+            288
+          ]
+        },
+        {
+          "id": "oathsalvage",
+          "insideHand": true,
+          "insideViewport": true,
+          "rect": [
+            138,
+            282
+          ],
+          "clip": [
+            53,
+            288
+          ]
+        }
+      ],
+      "rotationRecovery": {
+        "viewport": [
+          844,
+          390
+        ],
+        "gateHidden": true,
+        "appActive": true,
+        "documentWidth": 844
+      }
+    },
+    {
+      "enemyId": "returnwarden",
+      "enemy": "returnwarden",
+      "name": "回页征收官",
+      "cards": [
+        "pulsecleaver",
+        "venomspindle",
+        "pulsevenom",
+        "wickwitness",
+        "cinderreprise",
+        "oathsalvage"
+      ],
+      "width": 667,
+      "height": 375,
+      "initial": {
+        "viewport": [
+          667,
+          375
+        ],
+        "document": [
+          667,
+          375
+        ],
+        "gate": {
+          "visible": false,
+          "inert": false
+        },
+        "nodes": {
+          ".topbar": [
+            {
+              "x": 0,
+              "y": 0,
+              "right": 667,
+              "bottom": 36,
+              "width": 667,
+              "height": 36
+            }
+          ],
+          ".battle-caption": [
+            {
+              "x": 0,
+              "y": 36,
+              "right": 667,
+              "bottom": 56,
+              "width": 667,
+              "height": 20
+            }
+          ],
+          ".battlefield": [
+            {
+              "x": 0,
+              "y": 56,
+              "right": 667,
+              "bottom": 225,
+              "width": 667,
+              "height": 169
+            }
+          ],
+          ".hero": [
+            {
+              "x": 63.13,
+              "y": 73,
+              "right": 187.13,
+              "bottom": 224,
+              "width": 124,
+              "height": 151
+            }
+          ],
+          ".enemy": [
+            {
+              "x": 327.33,
+              "y": 55,
+              "right": 473.33,
+              "bottom": 224,
+              "width": 146,
+              "height": 169
+            }
+          ],
+          ".intent": [
+            {
+              "x": 383.19,
+              "y": 63.25,
+              "right": 461.25,
+              "bottom": 86,
+              "width": 78.06,
+              "height": 22.75
+            }
+          ],
+          ".battle-hint": [
+            {
+              "x": 0,
+              "y": 225,
+              "right": 667,
+              "bottom": 245,
+              "width": 667,
+              "height": 20
+            }
+          ],
+          ".hand-zone": [
+            {
+              "x": 0,
+              "y": 245,
+              "right": 667,
+              "bottom": 375,
+              "width": 667,
+              "height": 130
+            }
+          ],
+          ".hand": [
+            {
+              "x": 51,
+              "y": 246,
+              "right": 557,
+              "bottom": 370,
+              "width": 506,
+              "height": 124
+            }
+          ],
+          ".combat-actions": [
+            {
+              "x": 561,
+              "y": 246,
+              "right": 661,
+              "bottom": 370,
+              "width": 100,
+              "height": 124
+            }
+          ]
+        },
+        "cards": [
+          {
+            "id": "pulsecleaver",
+            "labelComplete": true,
+            "rect": {
+              "x": 53,
+              "y": 255,
+              "right": 148.38,
+              "bottom": 366,
+              "width": 95.38,
+              "height": 111
+            }
+          },
+          {
+            "id": "venomspindle",
+            "labelComplete": true,
+            "rect": {
+              "x": 153.38,
+              "y": 255,
+              "right": 248.75,
+              "bottom": 366,
+              "width": 95.38,
+              "height": 111
+            }
+          },
+          {
+            "id": "pulsevenom",
+            "labelComplete": true,
+            "rect": {
+              "x": 253.75,
+              "y": 255,
+              "right": 349.13,
+              "bottom": 366,
+              "width": 95.38,
+              "height": 111
+            }
+          },
+          {
+            "id": "wickwitness",
+            "labelComplete": true,
+            "rect": {
+              "x": 354.13,
+              "y": 255,
+              "right": 449.5,
+              "bottom": 366,
+              "width": 95.38,
+              "height": 111
+            }
+          },
+          {
+            "id": "cinderreprise",
+            "labelComplete": true,
+            "rect": {
+              "x": 454.5,
+              "y": 255,
+              "right": 549.88,
+              "bottom": 366,
+              "width": 95.38,
+              "height": 111
+            }
+          },
+          {
+            "id": "oathsalvage",
+            "labelComplete": true,
+            "rect": {
+              "x": 554.88,
+              "y": 255,
+              "right": 650.25,
+              "bottom": 366,
+              "width": 95.38,
+              "height": 111
+            }
+          }
+        ]
+      },
+      "cardScroll": [
+        {
+          "id": "pulsecleaver",
+          "insideHand": true,
+          "insideViewport": true,
+          "rect": [
+            53,
+            148.38
+          ],
+          "clip": [
+            51,
+            557
+          ]
+        },
+        {
+          "id": "venomspindle",
+          "insideHand": true,
+          "insideViewport": true,
+          "rect": [
+            153.38,
+            248.75
+          ],
+          "clip": [
+            51,
+            557
+          ]
+        },
+        {
+          "id": "pulsevenom",
+          "insideHand": true,
+          "insideViewport": true,
+          "rect": [
+            253.75,
+            349.13
+          ],
+          "clip": [
+            51,
+            557
+          ]
+        },
+        {
+          "id": "wickwitness",
+          "insideHand": true,
+          "insideViewport": true,
+          "rect": [
+            259.13,
+            354.5
+          ],
+          "clip": [
+            51,
+            557
+          ]
+        },
+        {
+          "id": "cinderreprise",
+          "insideHand": true,
+          "insideViewport": true,
+          "rect": [
+            359.5,
+            454.88
+          ],
+          "clip": [
+            51,
+            557
+          ]
+        },
+        {
+          "id": "oathsalvage",
+          "insideHand": true,
+          "insideViewport": true,
+          "rect": [
+            459.88,
+            555.25
+          ],
+          "clip": [
+            51,
+            557
+          ]
+        }
+      ]
+    },
+    {
+      "enemyId": "returnwarden",
+      "enemy": "returnwarden",
+      "name": "回页征收官",
+      "cards": [
+        "pulsecleaver",
+        "venomspindle",
+        "pulsevenom",
+        "wickwitness",
+        "cinderreprise",
+        "oathsalvage"
+      ],
+      "width": 844,
+      "height": 390,
+      "initial": {
+        "viewport": [
+          844,
+          390
+        ],
+        "document": [
+          844,
+          390
+        ],
+        "gate": {
+          "visible": false,
+          "inert": false
+        },
+        "nodes": {
+          ".topbar": [
+            {
+              "x": 0,
+              "y": 0,
+              "right": 844,
+              "bottom": 36,
+              "width": 844,
+              "height": 36
+            }
+          ],
+          ".battle-caption": [
+            {
+              "x": 0,
+              "y": 36,
+              "right": 844,
+              "bottom": 56,
+              "width": 844,
+              "height": 20
+            }
+          ],
+          ".battlefield": [
+            {
+              "x": 0,
+              "y": 56,
+              "right": 844,
+              "bottom": 240,
+              "width": 844,
+              "height": 184
+            }
+          ],
+          ".hero": [
+            {
+              "x": 108.44,
+              "y": 80,
+              "right": 253.44,
+              "bottom": 239,
+              "width": 145,
+              "height": 159
+            }
+          ],
+          ".enemy": [
+            {
+              "x": 452.41,
+              "y": 60,
+              "right": 617.41,
+              "bottom": 239,
+              "width": 165,
+              "height": 179
+            }
+          ],
+          ".intent": [
+            {
+              "x": 550.31,
+              "y": 68,
+              "right": 628.38,
+              "bottom": 90.75,
+              "width": 78.06,
+              "height": 22.75
+            }
+          ],
+          ".battle-hint": [
+            {
+              "x": 0,
+              "y": 240,
+              "right": 844,
+              "bottom": 260,
+              "width": 844,
+              "height": 20
+            }
+          ],
+          ".hand-zone": [
+            {
+              "x": 0,
+              "y": 260,
+              "right": 844,
+              "bottom": 390,
+              "width": 844,
+              "height": 130
+            }
+          ],
+          ".hand": [
+            {
+              "x": 66,
+              "y": 261,
+              "right": 708,
+              "bottom": 385,
+              "width": 642,
+              "height": 124
+            }
+          ],
+          ".combat-actions": [
+            {
+              "x": 715,
+              "y": 261,
+              "right": 834,
+              "bottom": 385,
+              "width": 119,
+              "height": 124
+            }
+          ]
+        },
+        "cards": [
+          {
+            "id": "pulsecleaver",
+            "labelComplete": true,
+            "rect": {
+              "x": 72,
+              "y": 270,
+              "right": 188,
+              "bottom": 381,
+              "width": 116,
+              "height": 111
+            }
+          },
+          {
+            "id": "venomspindle",
+            "labelComplete": true,
+            "rect": {
+              "x": 197,
+              "y": 270,
+              "right": 313,
+              "bottom": 381,
+              "width": 116,
+              "height": 111
+            }
+          },
+          {
+            "id": "pulsevenom",
+            "labelComplete": true,
+            "rect": {
+              "x": 322,
+              "y": 270,
+              "right": 438,
+              "bottom": 381,
+              "width": 116,
+              "height": 111
+            }
+          },
+          {
+            "id": "wickwitness",
+            "labelComplete": true,
+            "rect": {
+              "x": 447,
+              "y": 270,
+              "right": 563,
+              "bottom": 381,
+              "width": 116,
+              "height": 111
+            }
+          },
+          {
+            "id": "cinderreprise",
+            "labelComplete": true,
+            "rect": {
+              "x": 572,
+              "y": 270,
+              "right": 688,
+              "bottom": 381,
+              "width": 116,
+              "height": 111
+            }
+          },
+          {
+            "id": "oathsalvage",
+            "labelComplete": true,
+            "rect": {
+              "x": 697,
+              "y": 270,
+              "right": 813,
+              "bottom": 381,
+              "width": 116,
+              "height": 111
+            }
+          }
+        ]
+      },
+      "cardScroll": [
+        {
+          "id": "pulsecleaver",
+          "insideHand": true,
+          "insideViewport": true,
+          "rect": [
+            72,
+            188
+          ],
+          "clip": [
+            66,
+            708
+          ]
+        },
+        {
+          "id": "venomspindle",
+          "insideHand": true,
+          "insideViewport": true,
+          "rect": [
+            197,
+            313
+          ],
+          "clip": [
+            66,
+            708
+          ]
+        },
+        {
+          "id": "pulsevenom",
+          "insideHand": true,
+          "insideViewport": true,
+          "rect": [
+            322,
+            438
+          ],
+          "clip": [
+            66,
+            708
+          ]
+        },
+        {
+          "id": "wickwitness",
+          "insideHand": true,
+          "insideViewport": true,
+          "rect": [
+            336,
+            452
+          ],
+          "clip": [
+            66,
+            708
+          ]
+        },
+        {
+          "id": "cinderreprise",
+          "insideHand": true,
+          "insideViewport": true,
+          "rect": [
+            461,
+            577
+          ],
+          "clip": [
+            66,
+            708
+          ]
+        },
+        {
+          "id": "oathsalvage",
+          "insideHand": true,
+          "insideViewport": true,
+          "rect": [
+            586,
+            702
+          ],
+          "clip": [
+            66,
+            708
+          ]
+        }
+      ]
+    },
+    {
+      "enemyId": "returnwarden",
+      "enemy": "returnwarden",
+      "name": "回页征收官",
+      "cards": [
+        "pulsecleaver",
+        "venomspindle",
+        "pulsevenom",
+        "wickwitness",
+        "cinderreprise",
+        "oathsalvage"
+      ],
+      "width": 1440,
+      "height": 900,
+      "initial": {
+        "viewport": [
+          1440,
+          900
+        ],
+        "document": [
+          1440,
+          900
+        ],
+        "gate": {
+          "visible": false,
+          "inert": false
+        },
+        "nodes": {
+          ".topbar": [
+            {
+              "x": 0,
+              "y": 0,
+              "right": 1440,
+              "bottom": 58,
+              "width": 1440,
+              "height": 58
+            }
+          ],
+          ".battle-caption": [
+            {
+              "x": 0,
+              "y": 58,
+              "right": 1440,
+              "bottom": 99,
+              "width": 1440,
+              "height": 41
+            }
+          ],
+          ".battlefield": [
+            {
+              "x": 0,
+              "y": 99,
+              "right": 1440,
+              "bottom": 603,
+              "width": 1440,
+              "height": 504
+            }
+          ],
+          ".hero": [
+            {
+              "x": 192.67,
+              "y": 252,
+              "right": 412.67,
+              "bottom": 595,
+              "width": 220,
+              "height": 343
+            }
+          ],
+          ".enemy": [
+            {
+              "x": 778.05,
+              "y": 225,
+              "right": 1023.05,
+              "bottom": 595,
+              "width": 245,
+              "height": 370
+            }
+          ],
+          ".intent": [
+            {
+              "x": 863.45,
+              "y": 113.11,
+              "right": 962.14,
+              "bottom": 143.61,
+              "width": 98.69,
+              "height": 30.5
+            }
+          ],
+          ".battle-hint": [
+            {
+              "x": 0,
+              "y": 603,
+              "right": 1440,
+              "bottom": 646,
+              "width": 1440,
+              "height": 43
+            }
+          ],
+          ".hand-zone": [
+            {
+              "x": 0,
+              "y": 646,
+              "right": 1440,
+              "bottom": 900,
+              "width": 1440,
+              "height": 254
+            }
+          ],
+          ".hand": [
+            {
+              "x": 127,
+              "y": 647,
+              "right": 1235,
+              "bottom": 891,
+              "width": 1108,
+              "height": 244
+            }
+          ],
+          ".combat-actions": [
+            {
+              "x": 1253,
+              "y": 647,
+              "right": 1418,
+              "bottom": 891,
+              "width": 165,
+              "height": 244
+            }
+          ]
+        },
+        "cards": [
+          {
+            "id": "pulsecleaver",
+            "labelComplete": true,
+            "rect": {
+              "x": 133,
+              "y": 666,
+              "right": 299,
+              "bottom": 885,
+              "width": 166,
+              "height": 219
+            }
+          },
+          {
+            "id": "venomspindle",
+            "labelComplete": true,
+            "rect": {
+              "x": 313,
+              "y": 666,
+              "right": 479,
+              "bottom": 885,
+              "width": 166,
+              "height": 219
+            }
+          },
+          {
+            "id": "pulsevenom",
+            "labelComplete": true,
+            "rect": {
+              "x": 493,
+              "y": 666,
+              "right": 659,
+              "bottom": 885,
+              "width": 166,
+              "height": 219
+            }
+          },
+          {
+            "id": "wickwitness",
+            "labelComplete": true,
+            "rect": {
+              "x": 673,
+              "y": 666,
+              "right": 839,
+              "bottom": 885,
+              "width": 166,
+              "height": 219
+            }
+          },
+          {
+            "id": "cinderreprise",
+            "labelComplete": true,
+            "rect": {
+              "x": 853,
+              "y": 666,
+              "right": 1019,
+              "bottom": 885,
+              "width": 166,
+              "height": 219
+            }
+          },
+          {
+            "id": "oathsalvage",
+            "labelComplete": true,
+            "rect": {
+              "x": 1033,
+              "y": 666,
+              "right": 1199,
+              "bottom": 885,
+              "width": 166,
+              "height": 219
+            }
+          }
+        ]
+      },
+      "cardScroll": [
+        {
+          "id": "pulsecleaver",
+          "insideHand": true,
+          "insideViewport": true,
+          "rect": [
+            133,
+            299
+          ],
+          "clip": [
+            127,
+            1235
+          ]
+        },
+        {
+          "id": "venomspindle",
+          "insideHand": true,
+          "insideViewport": true,
+          "rect": [
+            313,
+            479
+          ],
+          "clip": [
+            127,
+            1235
+          ]
+        },
+        {
+          "id": "pulsevenom",
+          "insideHand": true,
+          "insideViewport": true,
+          "rect": [
+            493,
+            659
+          ],
+          "clip": [
+            127,
+            1235
+          ]
+        },
+        {
+          "id": "wickwitness",
+          "insideHand": true,
+          "insideViewport": true,
+          "rect": [
+            673,
+            839
+          ],
+          "clip": [
+            127,
+            1235
+          ]
+        },
+        {
+          "id": "cinderreprise",
+          "insideHand": true,
+          "insideViewport": true,
+          "rect": [
+            853,
+            1019
+          ],
+          "clip": [
+            127,
+            1235
+          ]
+        },
+        {
+          "id": "oathsalvage",
+          "insideHand": true,
+          "insideViewport": true,
+          "rect": [
+            1033,
+            1199
+          ],
+          "clip": [
+            127,
+            1235
+          ]
+        }
+      ]
+    },
+    {
+      "enemyId": "returnwarden",
+      "enemy": "returnwarden",
+      "name": "回页征收官",
+      "cards": [
+        "pulsecleaver",
+        "venomspindle",
+        "pulsevenom",
+        "wickwitness",
+        "cinderreprise",
+        "oathsalvage"
+      ],
+      "width": 390,
+      "height": 844,
+      "initial": {
+        "viewport": [
+          390,
+          844
+        ],
+        "document": [
+          390,
+          844
+        ],
+        "gate": {
+          "visible": true,
+          "inert": true
+        },
+        "nodes": {
+          ".topbar": [
+            {
+              "x": 0,
+              "y": 0,
+              "right": 390,
+              "bottom": 85,
+              "width": 390,
+              "height": 85
+            }
+          ],
+          ".battle-caption": [
+            {
+              "x": 0,
+              "y": 85,
+              "right": 390,
+              "bottom": 134,
+              "width": 390,
+              "height": 49
+            }
+          ],
+          ".battlefield": [
+            {
+              "x": 0,
+              "y": 134,
+              "right": 390,
+              "bottom": 563.13,
+              "width": 390,
+              "height": 429.13
+            }
+          ],
+          ".hero": [
+            {
+              "x": 1.27,
+              "y": 283.13,
+              "right": 171.27,
+              "bottom": 558.13,
+              "width": 170,
+              "height": 275
+            }
+          ],
+          ".enemy": [
+            {
+              "x": 151.16,
+              "y": 249.38,
+              "right": 341.16,
+              "bottom": 558.13,
+              "width": 190,
+              "height": 308.75
+            }
+          ],
+          ".intent": [
+            {
+              "x": 264.04,
+              "y": 257.38,
+              "right": 353.65,
+              "bottom": 283.38,
+              "width": 89.61,
+              "height": 26
+            }
+          ],
+          ".battle-hint": [
+            {
+              "x": 0,
+              "y": 563.13,
+              "right": 390,
+              "bottom": 607,
+              "width": 390,
+              "height": 43.88
+            }
+          ],
+          ".hand-zone": [
+            {
+              "x": 0,
+              "y": 607,
+              "right": 390,
+              "bottom": 822,
+              "width": 390,
+              "height": 215
+            }
+          ],
+          ".hand": [
+            {
+              "x": 53,
+              "y": 616,
+              "right": 288,
+              "bottom": 814,
+              "width": 235,
+              "height": 198
+            }
+          ],
+          ".combat-actions": [
+            {
+              "x": 293,
+              "y": 616,
+              "right": 385,
+              "bottom": 814,
+              "width": 92,
+              "height": 198
+            }
+          ]
+        },
+        "cards": [
+          {
+            "id": "pulsecleaver",
+            "labelComplete": true,
+            "rect": {
+              "x": 59,
+              "y": 636,
+              "right": 203,
+              "bottom": 808,
+              "width": 144,
+              "height": 172
+            }
+          },
+          {
+            "id": "venomspindle",
+            "labelComplete": true,
+            "rect": {
+              "x": 212,
+              "y": 636,
+              "right": 356,
+              "bottom": 808,
+              "width": 144,
+              "height": 172
+            }
+          },
+          {
+            "id": "pulsevenom",
+            "labelComplete": true,
+            "rect": {
+              "x": 365,
+              "y": 636,
+              "right": 509,
+              "bottom": 808,
+              "width": 144,
+              "height": 172
+            }
+          },
+          {
+            "id": "wickwitness",
+            "labelComplete": true,
+            "rect": {
+              "x": 518,
+              "y": 636,
+              "right": 662,
+              "bottom": 808,
+              "width": 144,
+              "height": 172
+            }
+          },
+          {
+            "id": "cinderreprise",
+            "labelComplete": true,
+            "rect": {
+              "x": 671,
+              "y": 636,
+              "right": 815,
+              "bottom": 808,
+              "width": 144,
+              "height": 172
+            }
+          },
+          {
+            "id": "oathsalvage",
+            "labelComplete": true,
+            "rect": {
+              "x": 824,
+              "y": 636,
+              "right": 968,
+              "bottom": 808,
+              "width": 144,
+              "height": 172
+            }
+          }
+        ]
+      },
+      "cardScroll": [
+        {
+          "id": "pulsecleaver",
+          "insideHand": true,
+          "insideViewport": true,
+          "rect": [
+            59,
+            203
+          ],
+          "clip": [
+            53,
+            288
+          ]
+        },
+        {
+          "id": "venomspindle",
+          "insideHand": true,
+          "insideViewport": true,
+          "rect": [
+            98,
+            242
+          ],
+          "clip": [
+            53,
+            288
+          ]
+        },
+        {
+          "id": "pulsevenom",
+          "insideHand": true,
+          "insideViewport": true,
+          "rect": [
+            98,
+            242
+          ],
+          "clip": [
+            53,
+            288
+          ]
+        },
+        {
+          "id": "wickwitness",
+          "insideHand": true,
+          "insideViewport": true,
+          "rect": [
+            98,
+            242
+          ],
+          "clip": [
+            53,
+            288
+          ]
+        },
+        {
+          "id": "cinderreprise",
+          "insideHand": true,
+          "insideViewport": true,
+          "rect": [
+            98,
+            242
+          ],
+          "clip": [
+            53,
+            288
+          ]
+        },
+        {
+          "id": "oathsalvage",
+          "insideHand": true,
+          "insideViewport": true,
+          "rect": [
+            138,
+            282
+          ],
+          "clip": [
+            53,
+            288
+          ]
+        }
+      ],
+      "rotationRecovery": {
+        "viewport": [
+          844,
+          390
+        ],
+        "gateHidden": true,
+        "appActive": true,
+        "documentWidth": 844
+      }
+    }
+  ],
+  "errors": [],
+  "external": [],
+  "failed": [],
+  "pass": true
+}

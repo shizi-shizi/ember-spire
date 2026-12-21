@@ -1,0 +1,99 @@
+{
+  "test": "v17-audio-pixel-audit",
+  "phase": "before",
+  "method": "Pillow PNG decode, dimensions, byte size, RGB variance and luma entropy; no image viewing",
+  "visualReview": "PENDING supervisor review; numerical evidence is not a visual-quality claim",
+  "shots": [
+    {
+      "file": "shots/v17-audio/before/combat-1440x900.png",
+      "bytes": 1298911,
+      "width": 1440,
+      "height": 900,
+      "varianceRGB": [
+        1527.7619181025752,
+        1033.7917392395382,
+        736.5500502380254
+      ],
+      "meanRGB": [
+        42.91017361111111,
+        54.81985956790123,
+        57.34425385802469
+      ],
+      "lumaEntropyBits": 6.505641174030056,
+      "nonblank": true
+    },
+    {
+      "file": "shots/v17-audio/before/combat-390x844.png",
+      "bytes": 387065,
+      "width": 390,
+      "height": 844,
+      "varianceRGB": [
+        512.6290440509123,
+        262.87861384870337,
+        177.9982305667466
+      ],
+      "meanRGB": [
+        20.913027099283024,
+        35.15300157977883,
+        41.94547940211447
+      ],
+      "lumaEntropyBits": 5.221518010827288,
+      "nonblank": true
+    },
+    {
+      "file": "shots/v17-audio/before/combat-667x375.png",
+      "bytes": 338859,
+      "width": 667,
+      "height": 375,
+      "varianceRGB": [
+        2374.369659457344,
+        1607.493648046126,
+        1036.996952336026
+      ],
+      "meanRGB": [
+        52.262840579710144,
+        61.670468765617194,
+        61.02570714642679
+      ],
+      "lumaEntropyBits": 6.797545902811876,
+      "nonblank": true
+    },
+    {
+      "file": "shots/v17-audio/before/combat-844x390.png",
+      "bytes": 423680,
+      "width": 844,
+      "height": 390,
+      "varianceRGB": [
+        2138.862174519765,
+        1438.6442168763622,
+        941.3763415646634
+      ],
+      "meanRGB": [
+        49.11611070603961,
+        58.14539737513671,
+        57.61941001336736
+      ],
+      "lumaEntropyBits": 6.680967512582042,
+      "nonblank": true
+    },
+    {
+      "file": "shots/v17-audio/before/resumed-844x390.png",
+      "bytes": 425156,
+      "width": 844,
+      "height": 390,
+      "varianceRGB": [
+        2132.8768358768943,
+        1429.403614319416,
+        930.1045572080492
+      ],
+      "meanRGB": [
+        48.91699781261393,
+        58.05534694373557,
+        57.66135617936566
+      ],
+      "lumaEntropyBits": 6.675573601440033,
+      "nonblank": true
+    }
+  ],
+  "pass": true
+}

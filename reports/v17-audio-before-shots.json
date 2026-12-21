@@ -1,0 +1,120 @@
+{
+  "test": "v17-audio-four-size-shots",
+  "phase": "before",
+  "input": "index.html",
+  "created": "2026-12-20T18:21:52.706Z",
+  "imageInputsUsed": false,
+  "visualReview": "PENDING supervisor review; numerical audit only",
+  "shots": [
+    {
+      "label": "667x375",
+      "kind": "combat",
+      "file": "shots/v17-audio/before/combat-667x375.png",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "bytes": 338859,
+      "sha256": "3c6e641437b9cc68ed9e6ff6e1bc16bfb29765671d3d652488fe03545de6292b",
+      "layout": {
+        "checked": 20,
+        "outside": 0,
+        "overflow": 0,
+        "innerWidth": 667,
+        "innerHeight": 375,
+        "rotationVisible": false
+      }
+    },
+    {
+      "label": "844x390",
+      "kind": "combat",
+      "file": "shots/v17-audio/before/combat-844x390.png",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "bytes": 423680,
+      "sha256": "7b85f07f1a0668d5c3e3e947ebd6c4861c4219be34ad5df32df2108ab67dd4f0",
+      "layout": {
+        "checked": 20,
+        "outside": 0,
+        "overflow": 0,
+        "innerWidth": 844,
+        "innerHeight": 390,
+        "rotationVisible": false
+      }
+    },
+    {
+      "label": "1440x900",
+      "kind": "combat",
+      "file": "shots/v17-audio/before/combat-1440x900.png",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "bytes": 1298911,
+      "sha256": "643e6f7766530f4d8891403a6a4ce23689388794bd2ccb86e6168a7285440348",
+      "layout": {
+        "checked": 20,
+        "outside": 0,
+        "overflow": 0,
+        "innerWidth": 1440,
+        "innerHeight": 900,
+        "rotationVisible": false
+      }
+    },
+    {
+      "label": "390x844",
+      "kind": "combat",
+      "file": "shots/v17-audio/before/combat-390x844.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "bytes": 387065,
+      "sha256": "4d3bae928c2bf4aaf0da175f243642643b0bd8e95fcdfb3b84da8ae72b74c36c",
+      "layout": {
+        "checked": 1,
+        "outside": 0,
+        "overflow": 2,
+        "innerWidth": 390,
+        "innerHeight": 844,
+        "rotationVisible": true
+      }
+    },
+    {
+      "label": "390x844->844x390",
+      "kind": "rotation-recovery",
+      "file": "shots/v17-audio/before/resumed-844x390.png",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "bytes": 425156,
+      "sha256": "f910975dc5fe9db78ff932532d3a23d91cf506ed02c148f51cbf2fb5247bb641",
+      "portraitLayout": {
+        "checked": 1,
+        "outside": 0,
+        "overflow": 2,
+        "innerWidth": 390,
+        "innerHeight": 844,
+        "rotationVisible": true
+      },
+      "layout": {
+        "checked": 20,
+        "outside": 0,
+        "overflow": 0,
+        "innerWidth": 844,
+        "innerHeight": 390,
+        "rotationVisible": false
+      },
+      "recovered": true
+    }
+  ],
+  "errors": [],
+  "external": [],
+  "failed": [],
+  "pass": true,
+  "browser": "160.0.8195.19",
+  "completed": "2026-12-20T18:21:59.610Z"
+}

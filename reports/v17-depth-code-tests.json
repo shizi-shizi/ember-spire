@@ -1,0 +1,197 @@
+{
+  "step": "syntax-and-existing-tests",
+  "pass": false,
+  "syntaxCount": 21,
+  "testsCount": 6,
+  "checks": [
+    {
+      "kind": "syntax",
+      "file": "js/ai.js",
+      "pass": true,
+      "returnCode": 0,
+      "output": ""
+    },
+    {
+      "kind": "syntax",
+      "file": "js/audio.js",
+      "pass": true,
+      "returnCode": 0,
+      "output": ""
+    },
+    {
+      "kind": "syntax",
+      "file": "js/autotest.js",
+      "pass": true,
+      "returnCode": 0,
+      "output": ""
+    },
+    {
+      "kind": "syntax",
+      "file": "js/cards.js",
+      "pass": true,
+      "returnCode": 0,
+      "output": ""
+    },
+    {
+      "kind": "syntax",
+      "file": "js/combat.js",
+      "pass": true,
+      "returnCode": 0,
+      "output": ""
+    },
+    {
+      "kind": "syntax",
+      "file": "js/core.js",
+      "pass": true,
+      "returnCode": 0,
+      "output": ""
+    },
+    {
+      "kind": "syntax",
+      "file": "js/data/cards.js",
+      "pass": true,
+      "returnCode": 0,
+      "output": ""
+    },
+    {
+      "kind": "syntax",
+      "file": "js/data/characters.js",
+      "pass": true,
+      "returnCode": 0,
+      "output": ""
+    },
+    {
+      "kind": "syntax",
+      "file": "js/data/enemies.js",
+      "pass": true,
+      "returnCode": 0,
+      "output": ""
+    },
+    {
+      "kind": "syntax",
+      "file": "js/data/events.js",
+      "pass": true,
+      "returnCode": 0,
+      "output": ""
+    },
+    {
+      "kind": "syntax",
+      "file": "js/data/relics.js",
+      "pass": true,
+      "returnCode": 0,
+      "output": ""
+    },
+    {
+      "kind": "syntax",
+      "file": "js/enemies.js",
+      "pass": true,
+      "returnCode": 0,
+      "output": ""
+    },
+    {
+      "kind": "syntax",
+      "file": "js/events.js",
+      "pass": true,
+      "returnCode": 0,
+      "output": ""
+    },
+    {
+      "kind": "syntax",
+      "file": "js/fx.js",
+      "pass": true,
+      "returnCode": 0,
+      "output": ""
+    },
+    {
+      "kind": "syntax",
+      "file": "js/map.js",
+      "pass": true,
+      "returnCode": 0,
+      "output": ""
+    },
+    {
+      "kind": "syntax",
+      "file": "js/relics.js",
+      "pass": true,
+      "returnCode": 0,
+      "output": ""
+    },
+    {
+      "kind": "syntax",
+      "file": "js/storage.js",
+      "pass": true,
+      "returnCode": 0,
+      "output": ""
+    },
+    {
+      "kind": "syntax",
+      "file": "js/ui.js",
+      "pass": true,
+      "returnCode": 0,
+      "output": ""
+    },
+    {
+      "kind": "syntax",
+      "file": "tools/v17-depth-capture.cjs",
+      "pass": true,
+      "returnCode": 0,
+      "output": ""
+    },
+    {
+      "kind": "syntax",
+      "file": "tools/v17-depth-simulate.cjs",
+      "pass": true,
+      "returnCode": 0,
+      "output": ""
+    },
+    {
+      "kind": "syntax",
+      "file": "tools/v17-depth-png-audit.py",
+      "pass": true,
+      "returnCode": 0,
+      "output": ""
+    },
+    {
+      "kind": "test",
+      "file": "tests/engine.test.cjs",
+      "pass": false,
+      "returnCode": 1,
+      "output": " · 首次回收幽毒牌\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"叠甲 · 第二燃格挡\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"毒烟 · 第二燃点燃中毒目标\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"热铸 · 每回合仅首次回收得格挡\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"药盾 · 首燃技能且有毒敌可消灼烧\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"野火 · 连燃抽牌返能量，回收叠灼烧\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"嫁毒 · 首燃施毒，烈燃反噬\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"归垒 · 首回合扣能量，首次回收攻守兼备\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"飞烬 · 燃牌伤敌，余烬不跨回合\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"酿魂 · 回燃施毒，烈燃灼身\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"披甲 · 降能量，首燃技能提供格挡和反伤\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"余烬转化 · 烈燃加倍输出，消耗上限不变\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"余烬回环 · 首次转化返烬且每回合重置\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"窑心账页 · 卡牌与遗物锻造选项均可结算\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"守炉监 · 灼烧后蓄力的精英轮转可结算\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"听炉童 · 实际余烬转化卸去至多6蓄力\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"锁灰司库 · 每回合首次回收燃牌拆去至多8格挡\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"沈烬 · 每回合首次燃牌获得6格挡\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"两拍之间与寄到明夜的火 · 新事件选项可结算\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"v13脉灯妖与回环守门人响应脉冲时机\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"v13脉环谣与回环账页事件可结算\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"v15角色牌池与三途回火顺序可用\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"v15脉火熔丝在实际脉冲后续毒\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"v15回收计数扣与续芯接线只在顺序完成后触发\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"v15听脉使与回收簿官响应脉冲回收顺序\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"v15三拍织炉与灰桥回身事件可结算\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"v16三角色新牌池与牌面登记\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"v16新遗物响应脉回与余烬消耗\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"v16游魂与精英响应脉冲回收次序\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"v16灰脉档案与青芯借火选择可结算\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"v17三角色六张新牌登记并隔离奖励池\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"v17燃脉护符与回页羽签只奖励完整脉回\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"v17灰线游灯和回页征收官按燃脉回序反应\",\n      \"pass\": false\n    },\n    {\n      \"name\": \"v17图鉴进度和下一目标兼容旧字段\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"阿烛每回合首次燃牌获得额外余烬\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"阿烛绝式灼烧虚弱与格挡结算\",\n      \"pass\": true\n    }\n  ]\n}\n"
+    },
+    {
+      "kind": "test",
+      "file": "tests/assets.test.cjs",
+      "pass": true,
+      "returnCode": 0,
+      "output": "PASS 273 manifest hashes: 238 SVG + 35 WebP; nested references local; all 28 portraits and card art registered.\n"
+    },
+    {
+      "kind": "test",
+      "file": "tests/v7-depth-cards.cjs",
+      "pass": false,
+      "returnCode": 1,
+      "output": "node:assert:152\n  throw new AssertionError(obj);\n  ^\n\nAssertionError [ERR_ASSERTION]: Expected values to be strictly equal:\n\n161 !== 114\n\n    at /home/hatch/workspace/goals/goal/hidden_files/work/lanes/v17-depth/tests/v7-depth-cards.cjs:11:9\n    at check (/home/hatch/workspace/goals/goal/hidden_files/work/lanes/v17-depth/tests/v7-depth-cards.cjs:4:25)\n    at Object.<anonymous> (/home/hatch/workspace/goals/goal/hidden_files/work/lanes/v17-depth/tests/v7-depth-cards.cjs:9:1)\n    at Module._compile (node:internal/modules/cjs/loader:1929:14)\n    at Object..js (node:internal/modules/cjs/loader:2060:10)\n    at Module.load (node:internal/modules/cjs/loader:1651:32)\n    at Module._load (node:internal/modules/cjs/loader:1443:12)\n    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)\n    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:154:5)\n    at node:internal/main/run_main_module:33:47 {\n  generatedMessage: true,\n  code: 'ERR_ASSERTION',\n  actual: 161,\n  expected: 114,\n  operator: 'strictEqual',\n  diff: 'simple'\n}\n\nNode.js v24.22.1\n"
+    },
+    {
+      "kind": "test",
+      "file": "tests/v7-depth-world.cjs",
+      "pass": false,
+      "returnCode": 1,
+      "output": "node:assert:152\n  throw new AssertionError(obj);\n  ^\n\nAssertionError [ERR_ASSERTION]: Expected values to be strictly equal:\n\n7 !== 3\n\n    at /home/hatch/workspace/goals/goal/hidden_files/work/lanes/v17-depth/tests/v7-depth-world.cjs:11:59\n    at check (/home/hatch/workspace/goals/goal/hidden_files/work/lanes/v17-depth/tests/v7-depth-world.cjs:4:25)\n    at Object.<anonymous> (/home/hatch/workspace/goals/goal/hidden_files/work/lanes/v17-depth/tests/v7-depth-world.cjs:11:1)\n    at Module._compile (node:internal/modules/cjs/loader:1929:14)\n    at Object..js (node:internal/modules/cjs/loader:2060:10)\n    at Module.load (node:internal/modules/cjs/loader:1651:32)\n    at Module._load (node:internal/modules/cjs/loader:1443:12)\n    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)\n    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:154:5)\n    at node:internal/main/run_main_module:33:47 {\n  generatedMessage: true,\n  code: 'ERR_ASSERTION',\n  actual: 7,\n  expected: 3,\n  operator: 'strictEqual',\n  diff: 'simple'\n}\n\nNode.js v24.22.1\n"
+    },
+    {
+      "kind": "test",
+      "file": "tests/v7-depth-ai.cjs",
+      "pass": false,
+      "returnCode": 1,
+      "output": "node:assert:152\n  throw new AssertionError(obj);\n  ^\n\nAssertionError [ERR_ASSERTION]: Expected values to be strictly equal:\n\n6 !== 3\n\n    at /home/hatch/workspace/goals/goal/hidden_files/work/lanes/v17-depth/tests/v7-depth-ai.cjs:6:349\n    at check (/home/hatch/workspace/goals/goal/hidden_files/work/lanes/v17-depth/tests/v7-depth-ai.cjs:4:35)\n    at Object.<anonymous> (/home/hatch/workspace/goals/goal/hidden_files/work/lanes/v17-depth/tests/v7-depth-ai.cjs:6:1)\n    at Module._compile (node:internal/modules/cjs/loader:1929:14)\n    at Object..js (node:internal/modules/cjs/loader:2060:10)\n    at Module.load (node:internal/modules/cjs/loader:1651:32)\n    at Module._load (node:internal/modules/cjs/loader:1443:12)\n    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)\n    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:154:5)\n    at node:internal/main/run_main_module:33:47 {\n  generatedMessage: true,\n  code: 'ERR_ASSERTION',\n  actual: 6,\n  expected: 3,\n  operator: 'strictEqual',\n  diff: 'simple'\n}\n\nNode.js v24.22.1\n"
+    },
+    {
+      "kind": "test",
+      "file": "tests/v7-depth-integration.cjs",
+      "pass": false,
+      "returnCode": 1,
+      "output": "node:assert:152\n  throw new AssertionError(obj);\n  ^\n\nAssertionError [ERR_ASSERTION]: Expected values to be strictly equal:\n\n161 !== 114\n\n    at /home/hatch/workspace/goals/goal/hidden_files/work/lanes/v17-depth/tests/v5-integration.cjs:6:60\n    at check (/home/hatch/workspace/goals/goal/hidden_files/work/lanes/v17-depth/tests/v5-integration.cjs:3:41)\n    at Object.<anonymous> (/home/hatch/workspace/goals/goal/hidden_files/work/lanes/v17-depth/tests/v5-integration.cjs:6:1)\n    at Module._compile (node:internal/modules/cjs/loader:1929:14)\n    at /home/hatch/workspace/goals/goal/hidden_files/work/lanes/v17-depth/tests/v7-depth-integration.cjs:17:444\n    at check (/home/hatch/workspace/goals/goal/hidden_files/work/lanes/v17-depth/tests/v7-depth-integration.cjs:3:41)\n    at Object.<anonymous> (/home/hatch/workspace/goals/goal/hidden_files/work/lanes/v17-depth/tests/v7-depth-integration.cjs:17:1)\n    at Module._compile (node:internal/modules/cjs/loader:1929:14)\n    at Object..js (node:internal/modules/cjs/loader:2060:10)\n    at Module.load (node:internal/modules/cjs/loader:1651:32) {\n  generatedMessage: true,\n  code: 'ERR_ASSERTION',\n  actual: 161,\n  expected: 114,\n  operator: 'strictEqual',\n  diff: 'simple'\n}\n\nNode.js v24.22.1\n"
+    }
+  ]
+}

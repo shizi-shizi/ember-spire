@@ -1,0 +1,3918 @@
+{
+  "created": "2026-12-21T17:11:30.149685+00:00",
+  "method": "JSON geometry and Pillow pixel statistics only; no screenshot displayed or attached",
+  "checks": {
+    "shotCoverage": {
+      "expected": 50,
+      "found": 50,
+      "missing": [],
+      "pass": true
+    },
+    "geometryAndFiles": {
+      "checkedScreens": 50,
+      "failures": [],
+      "pass": true
+    },
+    "pixelDecode": {
+      "afterImages": 50,
+      "bad": [],
+      "pass": true
+    },
+    "browserIsolation": {
+      "pageErrors": [],
+      "externalRequests": [],
+      "failedRequests": [],
+      "portraitBlocked": true,
+      "rotation": true,
+      "resume": true,
+      "pass": true
+    },
+    "sha256Input": "47d13366a8434faacc90f1a0a901db33c9b077f7c0929c983cdc4b903bac2d5c",
+    "costlyComputedEffects": {
+      "samples": 396,
+      "records": [
+        {
+          "name": "menu",
+          "viewport": {
+            "width": 667,
+            "height": 375
+          },
+          "effects": [
+            {
+              "tag": "IMG",
+              "cls": "",
+              "pseudo": null,
+              "filter": "saturate(0.6) brightness(0.64)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 250125
+            }
+          ]
+        },
+        {
+          "name": "combat",
+          "viewport": {
+            "width": 667,
+            "height": 375
+          },
+          "effects": [
+            {
+              "tag": "I",
+              "cls": "",
+              "pseudo": null,
+              "filter": "none",
+              "backdrop": "none",
+              "blend": "screen",
+              "area": 50544
+            },
+            {
+              "tag": "I",
+              "cls": "",
+              "pseudo": null,
+              "filter": "none",
+              "backdrop": "none",
+              "blend": "screen",
+              "area": 42469
+            },
+            {
+              "tag": "IMG",
+              "cls": "",
+              "pseudo": null,
+              "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 11255
+            },
+            {
+              "tag": "IMG",
+              "cls": "",
+              "pseudo": null,
+              "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 10717
+            },
+            {
+              "tag": "IMG",
+              "cls": "",
+              "pseudo": null,
+              "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 10178
+            },
+            {
+              "tag": "IMG",
+              "cls": "",
+              "pseudo": null,
+              "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 10717
+            },
+            {
+              "tag": "IMG",
+              "cls": "",
+              "pseudo": null,
+              "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 11255
+            }
+          ]
+        },
+        {
+          "name": "hand",
+          "viewport": {
+            "width": 667,
+            "height": 375
+          },
+          "effects": [
+            {
+              "tag": "I",
+              "cls": "",
+              "pseudo": null,
+              "filter": "none",
+              "backdrop": "none",
+              "blend": "screen",
+              "area": 50544
+            },
+            {
+              "tag": "I",
+              "cls": "",
+              "pseudo": null,
+              "filter": "none",
+              "backdrop": "none",
+              "blend": "screen",
+              "area": 42469
+            },
+            {
+              "tag": "I",
+              "cls": "v10-status-aura",
+              "pseudo": null,
+              "filter": "blur(3px)",
+              "backdrop": "none",
+              "blend": "screen",
+              "area": 10600
+            },
+            {
+              "tag": "I",
+              "cls": "v10-status-aura",
+              "pseudo": null,
+              "filter": "blur(3px)",
+              "backdrop": "none",
+              "blend": "screen",
+              "area": 14794
+            },
+            {
+              "tag": "IMG",
+              "cls": "pulse-face",
+              "pseudo": null,
+              "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 11150
+            },
+            {
+              "tag": "IMG",
+              "cls": "pulse-face",
+              "pseudo": null,
+              "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 10717
+            },
+            {
+              "tag": "IMG",
+              "cls": "pulse-face",
+              "pseudo": null,
+              "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 10085
+            },
+            {
+              "tag": "IMG",
+              "cls": "pulse-face",
+              "pseudo": null,
+              "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 10717
+            },
+            {
+              "tag": "IMG",
+              "cls": "pulse-face",
+              "pseudo": null,
+              "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 11255
+            }
+          ]
+        },
+        {
+          "name": "hand2",
+          "viewport": {
+            "width": 667,
+            "height": 375
+          },
+          "effects": [
+            {
+              "tag": "I",
+              "cls": "",
+              "pseudo": null,
+              "filter": "none",
+              "backdrop": "none",
+              "blend": "screen",
+              "area": 50544
+            },
+            {
+              "tag": "I",
+              "cls": "",
+              "pseudo": null,
+              "filter": "none",
+              "backdrop": "none",
+              "blend": "screen",
+              "area": 42469
+            },
+            {
+              "tag": "I",
+              "cls": "v10-status-aura",
+              "pseudo": null,
+              "filter": "blur(3px)",
+              "backdrop": "none",
+              "blend": "screen",
+              "area": 10600
+            },
+            {
+              "tag": "I",
+              "cls": "v10-status-aura",
+              "pseudo": null,
+              "filter": "blur(3px)",
+              "backdrop": "none",
+              "blend": "screen",
+              "area": 14794
+            },
+            {
+              "tag": "IMG",
+              "cls": "pulse-face",
+              "pseudo": null,
+              "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 11150
+            },
+            {
+              "tag": "IMG",
+              "cls": "pulse-face",
+              "pseudo": null,
+              "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 10717
+            },
+            {
+              "tag": "IMG",
+              "cls": "pulse-face",
+              "pseudo": null,
+              "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 10085
+            },
+            {
+              "tag": "IMG",
+              "cls": "pulse-face",
+              "pseudo": null,
+              "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 10717
+            },
+            {
+              "tag": "IMG",
+              "cls": "pulse-face",
+              "pseudo": null,
+              "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 11255
+            }
+          ]
+        },
+        {
+          "name": "boss",
+          "viewport": {
+            "width": 667,
+            "height": 375
+          },
+          "effects": [
+            {
+              "tag": "I",
+              "cls": "",
+              "pseudo": null,
+              "filter": "none",
+              "backdrop": "none",
+              "blend": "screen",
+              "area": 50544
+            },
+            {
+              "tag": "I",
+              "cls": "",
+              "pseudo": null,
+              "filter": "none",
+              "backdrop": "none",
+              "blend": "screen",
+              "area": 42469
+            },
+            {
+              "tag": "I",
+              "cls": "v10-status-aura",
+              "pseudo": null,
+              "filter": "blur(3px)",
+              "backdrop": "none",
+              "blend": "screen",
+              "area": 10600
+            },
+            {
+              "tag": "I",
+              "cls": "v10-status-aura",
+              "pseudo": null,
+              "filter": "blur(3px)",
+              "backdrop": "none",
+              "blend": "screen",
+              "area": 22785
+            },
+            {
+              "tag": "IMG",
+              "cls": "pulse-face",
+              "pseudo": null,
+              "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 11150
+            },
+            {
+              "tag": "IMG",
+              "cls": "pulse-face",
+              "pseudo": null,
+              "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 10717
+            },
+            {
+              "tag": "IMG",
+              "cls": "pulse-face",
+              "pseudo": null,
+              "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 10085
+            },
+            {
+              "tag": "IMG",
+              "cls": "pulse-face",
+              "pseudo": null,
+              "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 10717
+            },
+            {
+              "tag": "IMG",
+              "cls": "pulse-face",
+              "pseudo": null,
+              "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 11255
+            }
+          ]
+        },
+        {
+          "name": "boss2",
+          "viewport": {
+            "width": 667,
+            "height": 375
+          },
+          "effects": [
+            {
+              "tag": "I",
+              "cls": "",
+              "pseudo": null,
+              "filter": "none",
+              "backdrop": "none",
+              "blend": "screen",
+              "area": 50544
+            },
+            {
+              "tag": "I",
+              "cls": "",
+              "pseudo": null,
+              "filter": "none",
+              "backdrop": "none",
+              "blend": "screen",
+              "area": 42469
+            },
+            {
+              "tag": "I",
+              "cls": "v10-status-aura",
+              "pseudo": null,
+              "filter": "blur(3px)",
+              "backdrop": "none",
+              "blend": "screen",
+              "area": 10600
+            },
+            {
+              "tag": "I",
+              "cls": "v10-status-aura",
+              "pseudo": null,
+              "filter": "blur(3px)",
+              "backdrop": "none",
+              "blend": "screen",
+              "area": 22785
+            },
+            {
+              "tag": "IMG",
+              "cls": "pulse-face",
+              "pseudo": null,
+              "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 11150
+            },
+            {
+              "tag": "IMG",
+              "cls": "pulse-face",
+              "pseudo": null,
+              "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 10717
+            },
+            {
+              "tag": "IMG",
+              "cls": "pulse-face",
+              "pseudo": null,
+              "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 10085
+            },
+            {
+              "tag": "IMG",
+              "cls": "pulse-face",
+              "pseudo": null,
+              "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 10717
+            },
+            {
+              "tag": "IMG",
+              "cls": "pulse-face",
+              "pseudo": null,
+              "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 11255
+            }
+          ]
+        },
+        {
+          "name": "trio",
+          "viewport": {
+            "width": 667,
+            "height": 375
+          },
+          "effects": [
+            {
+              "tag": "I",
+              "cls": "",
+              "pseudo": null,
+              "filter": "none",
+              "backdrop": "none",
+              "blend": "screen",
+              "area": 50544
+            },
+            {
+              "tag": "I",
+              "cls": "",
+              "pseudo": null,
+              "filter": "none",
+              "backdrop": "none",
+              "blend": "screen",
+              "area": 42469
+            },
+            {
+              "tag": "I",
+              "cls": "v10-status-aura",
+              "pseudo": null,
+              "filter": "blur(3px)",
+              "backdrop": "none",
+              "blend": "screen",
+              "area": 10600
+            },
+            {
+              "tag": "I",
+              "cls": "v10-status-aura",
+              "pseudo": null,
+              "filter": "blur(3px)",
+              "backdrop": "none",
+              "blend": "screen",
+              "area": 9468
+            },
+            {
+              "tag": "IMG",
+              "cls": "pulse-face",
+              "pseudo": null,
+              "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 11150
+            },
+            {
+              "tag": "IMG",
+              "cls": "pulse-face",
+              "pseudo": null,
+              "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 10717
+            },
+            {
+              "tag": "IMG",
+              "cls": "pulse-face",
+              "pseudo": null,
+              "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 10085
+            },
+            {
+              "tag": "IMG",
+              "cls": "pulse-face",
+              "pseudo": null,
+              "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 10717
+            },
+            {
+              "tag": "IMG",
+              "cls": "pulse-face",
+              "pseudo": null,
+              "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 11255
+            }
+          ]
+        },
+        {
+          "name": "map",
+          "viewport": {
+            "width": 667,
+            "height": 375
+          },
+          "effects": [
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 1444
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 1444
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 1444
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 1444
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 1444
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 1444
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 1444
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 1444
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 1444
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 1444
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 1444
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 1444
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 1444
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 1444
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 1444
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 1444
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 1296
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 1296
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 1296
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 1444
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 1444
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 1444
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 1444
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 1444
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 1444
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 1444
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 1444
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 1444
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 1444
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 1444
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 1444
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 1444
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 1444
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 1444
+            }
+          ]
+        },
+        {
+          "name": "map2",
+          "viewport": {
+            "width": 667,
+            "height": 375
+          },
+          "effects": [
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 1444
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 1444
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 1444
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 1444
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 1444
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 1444
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 1444
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 1444
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 1444
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 1444
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 1444
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 1444
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 1444
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 1444
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 1444
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 1444
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 1296
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 1296
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 1296
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 1444
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 1444
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 1444
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 1444
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 1444
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 1444
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 1444
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 1444
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 1444
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 1444
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 1444
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 1444
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 1444
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 1444
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 1444
+            }
+          ]
+        },
+        {
+          "name": "shop",
+          "viewport": {
+            "width": 667,
+            "height": 375
+          },
+          "effects": [
+            {
+              "tag": "IMG",
+              "cls": "",
+              "pseudo": null,
+              "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 16818
+            },
+            {
+              "tag": "IMG",
+              "cls": "pulse-face",
+              "pseudo": null,
+              "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 16820
+            },
+            {
+              "tag": "IMG",
+              "cls": "pulse-face",
+              "pseudo": null,
+              "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 16818
+            }
+          ]
+        },
+        {
+          "name": "reward",
+          "viewport": {
+            "width": 667,
+            "height": 375
+          },
+          "effects": [
+            {
+              "tag": "IMG",
+              "cls": "pulse-face",
+              "pseudo": null,
+              "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 26252
+            },
+            {
+              "tag": "IMG",
+              "cls": "pulse-face",
+              "pseudo": null,
+              "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 26255
+            },
+            {
+              "tag": "IMG",
+              "cls": "pulse-face",
+              "pseudo": null,
+              "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 26255
+            }
+          ]
+        },
+        {
+          "name": "menu",
+          "viewport": {
+            "width": 844,
+            "height": 390
+          },
+          "effects": [
+            {
+              "tag": "IMG",
+              "cls": "",
+              "pseudo": null,
+              "filter": "saturate(0.6) brightness(0.64)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 329160
+            }
+          ]
+        },
+        {
+          "name": "combat",
+          "viewport": {
+            "width": 844,
+            "height": 390
+          },
+          "effects": [
+            {
+              "tag": "I",
+              "cls": "",
+              "pseudo": null,
+              "filter": "none",
+              "backdrop": "none",
+              "blend": "screen",
+              "area": 66781
+            },
+            {
+              "tag": "I",
+              "cls": "",
+              "pseudo": null,
+              "filter": "none",
+              "backdrop": "none",
+              "blend": "screen",
+              "area": 56117
+            },
+            {
+              "tag": "IMG",
+              "cls": "",
+              "pseudo": null,
+              "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 13726
+            },
+            {
+              "tag": "IMG",
+              "cls": "",
+              "pseudo": null,
+              "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 13077
+            },
+            {
+              "tag": "IMG",
+              "cls": "",
+              "pseudo": null,
+              "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 12426
+            },
+            {
+              "tag": "IMG",
+              "cls": "",
+              "pseudo": null,
+              "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 13077
+            },
+            {
+              "tag": "IMG",
+              "cls": "",
+              "pseudo": null,
+              "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 13726
+            }
+          ]
+        },
+        {
+          "name": "hand",
+          "viewport": {
+            "width": 844,
+            "height": 390
+          },
+          "effects": [
+            {
+              "tag": "I",
+              "cls": "",
+              "pseudo": null,
+              "filter": "none",
+              "backdrop": "none",
+              "blend": "screen",
+              "area": 66781
+            },
+            {
+              "tag": "I",
+              "cls": "",
+              "pseudo": null,
+              "filter": "none",
+              "backdrop": "none",
+              "blend": "screen",
+              "area": 56117
+            },
+            {
+              "tag": "I",
+              "cls": "v10-status-aura",
+              "pseudo": null,
+              "filter": "blur(3px)",
+              "backdrop": "none",
+              "blend": "screen",
+              "area": 11109
+            },
+            {
+              "tag": "I",
+              "cls": "v10-status-aura",
+              "pseudo": null,
+              "filter": "blur(3px)",
+              "backdrop": "none",
+              "blend": "screen",
+              "area": 14821
+            },
+            {
+              "tag": "IMG",
+              "cls": "pulse-face",
+              "pseudo": null,
+              "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 13601
+            },
+            {
+              "tag": "IMG",
+              "cls": "pulse-face",
+              "pseudo": null,
+              "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 13077
+            },
+            {
+              "tag": "IMG",
+              "cls": "pulse-face",
+              "pseudo": null,
+              "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 12312
+            },
+            {
+              "tag": "IMG",
+              "cls": "pulse-face",
+              "pseudo": null,
+              "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 13077
+            },
+            {
+              "tag": "IMG",
+              "cls": "pulse-face",
+              "pseudo": null,
+              "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 13726
+            }
+          ]
+        },
+        {
+          "name": "hand2",
+          "viewport": {
+            "width": 844,
+            "height": 390
+          },
+          "effects": [
+            {
+              "tag": "I",
+              "cls": "",
+              "pseudo": null,
+              "filter": "none",
+              "backdrop": "none",
+              "blend": "screen",
+              "area": 66781
+            },
+            {
+              "tag": "I",
+              "cls": "",
+              "pseudo": null,
+              "filter": "none",
+              "backdrop": "none",
+              "blend": "screen",
+              "area": 56117
+            },
+            {
+              "tag": "I",
+              "cls": "v10-status-aura",
+              "pseudo": null,
+              "filter": "blur(3px)",
+              "backdrop": "none",
+              "blend": "screen",
+              "area": 11109
+            },
+            {
+              "tag": "I",
+              "cls": "v10-status-aura",
+              "pseudo": null,
+              "filter": "blur(3px)",
+              "backdrop": "none",
+              "blend": "screen",
+              "area": 14821
+            },
+            {
+              "tag": "IMG",
+              "cls": "pulse-face",
+              "pseudo": null,
+              "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 13601
+            },
+            {
+              "tag": "IMG",
+              "cls": "pulse-face",
+              "pseudo": null,
+              "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 13077
+            },
+            {
+              "tag": "IMG",
+              "cls": "pulse-face",
+              "pseudo": null,
+              "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 12312
+            },
+            {
+              "tag": "IMG",
+              "cls": "pulse-face",
+              "pseudo": null,
+              "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 13077
+            },
+            {
+              "tag": "IMG",
+              "cls": "pulse-face",
+              "pseudo": null,
+              "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 13726
+            }
+          ]
+        },
+        {
+          "name": "boss",
+          "viewport": {
+            "width": 844,
+            "height": 390
+          },
+          "effects": [
+            {
+              "tag": "I",
+              "cls": "",
+              "pseudo": null,
+              "filter": "none",
+              "backdrop": "none",
+              "blend": "screen",
+              "area": 66781
+            },
+            {
+              "tag": "I",
+              "cls": "",
+              "pseudo": null,
+              "filter": "none",
+              "backdrop": "none",
+              "blend": "screen",
+              "area": 56117
+            },
+            {
+              "tag": "I",
+              "cls": "v10-status-aura",
+              "pseudo": null,
+              "filter": "blur(3px)",
+              "backdrop": "none",
+              "blend": "screen",
+              "area": 11109
+            },
+            {
+              "tag": "I",
+              "cls": "v10-status-aura",
+              "pseudo": null,
+              "filter": "blur(3px)",
+              "backdrop": "none",
+              "blend": "screen",
+              "area": 23461
+            },
+            {
+              "tag": "IMG",
+              "cls": "pulse-face",
+              "pseudo": null,
+              "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 13601
+            },
+            {
+              "tag": "IMG",
+              "cls": "pulse-face",
+              "pseudo": null,
+              "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 13077
+            },
+            {
+              "tag": "IMG",
+              "cls": "pulse-face",
+              "pseudo": null,
+              "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 12312
+            },
+            {
+              "tag": "IMG",
+              "cls": "pulse-face",
+              "pseudo": null,
+              "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 13077
+            },
+            {
+              "tag": "IMG",
+              "cls": "pulse-face",
+              "pseudo": null,
+              "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 13726
+            }
+          ]
+        },
+        {
+          "name": "boss2",
+          "viewport": {
+            "width": 844,
+            "height": 390
+          },
+          "effects": [
+            {
+              "tag": "I",
+              "cls": "",
+              "pseudo": null,
+              "filter": "none",
+              "backdrop": "none",
+              "blend": "screen",
+              "area": 66781
+            },
+            {
+              "tag": "I",
+              "cls": "",
+              "pseudo": null,
+              "filter": "none",
+              "backdrop": "none",
+              "blend": "screen",
+              "area": 56117
+            },
+            {
+              "tag": "I",
+              "cls": "v10-status-aura",
+              "pseudo": null,
+              "filter": "blur(3px)",
+              "backdrop": "none",
+              "blend": "screen",
+              "area": 11109
+            },
+            {
+              "tag": "I",
+              "cls": "v10-status-aura",
+              "pseudo": null,
+              "filter": "blur(3px)",
+              "backdrop": "none",
+              "blend": "screen",
+              "area": 23461
+            },
+            {
+              "tag": "IMG",
+              "cls": "pulse-face",
+              "pseudo": null,
+              "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 13601
+            },
+            {
+              "tag": "IMG",
+              "cls": "pulse-face",
+              "pseudo": null,
+              "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 13077
+            },
+            {
+              "tag": "IMG",
+              "cls": "pulse-face",
+              "pseudo": null,
+              "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 12312
+            },
+            {
+              "tag": "IMG",
+              "cls": "pulse-face",
+              "pseudo": null,
+              "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 13077
+            },
+            {
+              "tag": "IMG",
+              "cls": "pulse-face",
+              "pseudo": null,
+              "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 13726
+            }
+          ]
+        },
+        {
+          "name": "trio",
+          "viewport": {
+            "width": 844,
+            "height": 390
+          },
+          "effects": [
+            {
+              "tag": "I",
+              "cls": "",
+              "pseudo": null,
+              "filter": "none",
+              "backdrop": "none",
+              "blend": "screen",
+              "area": 66781
+            },
+            {
+              "tag": "I",
+              "cls": "",
+              "pseudo": null,
+              "filter": "none",
+              "backdrop": "none",
+              "blend": "screen",
+              "area": 56117
+            },
+            {
+              "tag": "I",
+              "cls": "v10-status-aura",
+              "pseudo": null,
+              "filter": "blur(3px)",
+              "backdrop": "none",
+              "blend": "screen",
+              "area": 11109
+            },
+            {
+              "tag": "I",
+              "cls": "v10-status-aura",
+              "pseudo": null,
+              "filter": "blur(3px)",
+              "backdrop": "none",
+              "blend": "screen",
+              "area": 9010
+            },
+            {
+              "tag": "IMG",
+              "cls": "pulse-face",
+              "pseudo": null,
+              "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 13601
+            },
+            {
+              "tag": "IMG",
+              "cls": "pulse-face",
+              "pseudo": null,
+              "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 13077
+            },
+            {
+              "tag": "IMG",
+              "cls": "pulse-face",
+              "pseudo": null,
+              "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 12312
+            },
+            {
+              "tag": "IMG",
+              "cls": "pulse-face",
+              "pseudo": null,
+              "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 13077
+            },
+            {
+              "tag": "IMG",
+              "cls": "pulse-face",
+              "pseudo": null,
+              "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 13726
+            }
+          ]
+        },
+        {
+          "name": "map",
+          "viewport": {
+            "width": 844,
+            "height": 390
+          },
+          "effects": [
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 1444
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 1444
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 1444
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 1444
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 1444
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 1444
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 1444
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 1444
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 1444
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 1444
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 1444
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 1444
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 1444
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 1444
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 1444
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 1444
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 1296
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 1296
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 1296
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 1444
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 1444
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 1444
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 1444
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 1444
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 1444
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 1444
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 1444
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 1444
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 1444
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 1444
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 1444
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 1444
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 1444
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 1444
+            }
+          ]
+        },
+        {
+          "name": "map2",
+          "viewport": {
+            "width": 844,
+            "height": 390
+          },
+          "effects": [
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 1444
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 1444
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 1444
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 1444
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 1444
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 1444
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 1444
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 1444
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 1444
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 1444
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 1444
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 1444
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 1444
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 1444
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 1444
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 1444
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 1296
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 1296
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 1296
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 1444
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 1444
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 1444
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 1444
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 1444
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 1444
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 1444
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 1444
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 1444
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 1444
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 1444
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 1444
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 1444
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 1444
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 1444
+            }
+          ]
+        },
+        {
+          "name": "shop",
+          "viewport": {
+            "width": 844,
+            "height": 390
+          },
+          "effects": [
+            {
+              "tag": "IMG",
+              "cls": "",
+              "pseudo": null,
+              "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 21252
+            },
+            {
+              "tag": "IMG",
+              "cls": "pulse-face",
+              "pseudo": null,
+              "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 21252
+            },
+            {
+              "tag": "IMG",
+              "cls": "pulse-face",
+              "pseudo": null,
+              "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 21252
+            }
+          ]
+        },
+        {
+          "name": "reward",
+          "viewport": {
+            "width": 844,
+            "height": 390
+          },
+          "effects": [
+            {
+              "tag": "IMG",
+              "cls": "pulse-face",
+              "pseudo": null,
+              "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 31930
+            },
+            {
+              "tag": "IMG",
+              "cls": "pulse-face",
+              "pseudo": null,
+              "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 31930
+            },
+            {
+              "tag": "IMG",
+              "cls": "pulse-face",
+              "pseudo": null,
+              "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 31930
+            }
+          ]
+        },
+        {
+          "name": "combat",
+          "viewport": {
+            "width": 390,
+            "height": 844
+          },
+          "effects": [
+            {
+              "tag": "I",
+              "cls": "",
+              "pseudo": null,
+              "filter": "none",
+              "backdrop": "none",
+              "blend": "screen",
+              "area": 64246
+            },
+            {
+              "tag": "I",
+              "cls": "",
+              "pseudo": null,
+              "filter": "none",
+              "backdrop": "none",
+              "blend": "screen",
+              "area": 53985
+            },
+            {
+              "tag": "DIV",
+              "cls": "combat-ambient",
+              "pseudo": "::before",
+              "filter": "saturate(0.48) brightness(0.5)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 287430
+            },
+            {
+              "tag": "IMG",
+              "cls": "",
+              "pseudo": null,
+              "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 26704
+            },
+            {
+              "tag": "IMG",
+              "cls": "",
+              "pseudo": null,
+              "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 25424
+            },
+            {
+              "tag": "IMG",
+              "cls": "",
+              "pseudo": null,
+              "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 24140
+            },
+            {
+              "tag": "IMG",
+              "cls": "",
+              "pseudo": null,
+              "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 25424
+            },
+            {
+              "tag": "IMG",
+              "cls": "",
+              "pseudo": null,
+              "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 26704
+            }
+          ]
+        },
+        {
+          "name": "resumed",
+          "viewport": {
+            "width": 844,
+            "height": 390
+          },
+          "effects": [
+            {
+              "tag": "I",
+              "cls": "",
+              "pseudo": null,
+              "filter": "none",
+              "backdrop": "none",
+              "blend": "screen",
+              "area": 66781
+            },
+            {
+              "tag": "I",
+              "cls": "",
+              "pseudo": null,
+              "filter": "none",
+              "backdrop": "none",
+              "blend": "screen",
+              "area": 56117
+            },
+            {
+              "tag": "IMG",
+              "cls": "",
+              "pseudo": null,
+              "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 13726
+            },
+            {
+              "tag": "IMG",
+              "cls": "",
+              "pseudo": null,
+              "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 13077
+            },
+            {
+              "tag": "IMG",
+              "cls": "",
+              "pseudo": null,
+              "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 12426
+            },
+            {
+              "tag": "IMG",
+              "cls": "",
+              "pseudo": null,
+              "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 13077
+            },
+            {
+              "tag": "IMG",
+              "cls": "",
+              "pseudo": null,
+              "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 13726
+            }
+          ]
+        },
+        {
+          "name": "menu",
+          "viewport": {
+            "width": 1440,
+            "height": 900
+          },
+          "effects": [
+            {
+              "tag": "IMG",
+              "cls": "",
+              "pseudo": null,
+              "filter": "saturate(0.6) brightness(0.64)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 1296000
+            }
+          ]
+        },
+        {
+          "name": "combat",
+          "viewport": {
+            "width": 1440,
+            "height": 900
+          },
+          "effects": [
+            {
+              "tag": "I",
+              "cls": "",
+              "pseudo": null,
+              "filter": "none",
+              "backdrop": "none",
+              "blend": "screen",
+              "area": 271030
+            },
+            {
+              "tag": "I",
+              "cls": "",
+              "pseudo": null,
+              "filter": "none",
+              "backdrop": "none",
+              "blend": "screen",
+              "area": 227738
+            },
+            {
+              "tag": "IMG",
+              "cls": "",
+              "pseudo": null,
+              "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 39455
+            },
+            {
+              "tag": "IMG",
+              "cls": "",
+              "pseudo": null,
+              "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 37524
+            },
+            {
+              "tag": "IMG",
+              "cls": "",
+              "pseudo": null,
+              "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 35588
+            },
+            {
+              "tag": "IMG",
+              "cls": "",
+              "pseudo": null,
+              "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 37524
+            },
+            {
+              "tag": "IMG",
+              "cls": "",
+              "pseudo": null,
+              "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 39455
+            }
+          ]
+        },
+        {
+          "name": "hand",
+          "viewport": {
+            "width": 1440,
+            "height": 900
+          },
+          "effects": [
+            {
+              "tag": "I",
+              "cls": "",
+              "pseudo": null,
+              "filter": "none",
+              "backdrop": "none",
+              "blend": "screen",
+              "area": 271030
+            },
+            {
+              "tag": "I",
+              "cls": "",
+              "pseudo": null,
+              "filter": "none",
+              "backdrop": "none",
+              "blend": "screen",
+              "area": 227738
+            },
+            {
+              "tag": "I",
+              "cls": "v10-status-aura",
+              "pseudo": null,
+              "filter": "blur(3px)",
+              "backdrop": "none",
+              "blend": "screen",
+              "area": 40537
+            },
+            {
+              "tag": "I",
+              "cls": "v10-status-aura",
+              "pseudo": null,
+              "filter": "blur(3px)",
+              "backdrop": "none",
+              "blend": "screen",
+              "area": 49508
+            },
+            {
+              "tag": "IMG",
+              "cls": "pulse-face",
+              "pseudo": null,
+              "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 39268
+            },
+            {
+              "tag": "IMG",
+              "cls": "pulse-face",
+              "pseudo": null,
+              "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 37524
+            },
+            {
+              "tag": "IMG",
+              "cls": "pulse-face",
+              "pseudo": null,
+              "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 35424
+            },
+            {
+              "tag": "IMG",
+              "cls": "pulse-face",
+              "pseudo": null,
+              "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 37524
+            },
+            {
+              "tag": "IMG",
+              "cls": "pulse-face",
+              "pseudo": null,
+              "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 39455
+            }
+          ]
+        },
+        {
+          "name": "hand2",
+          "viewport": {
+            "width": 1440,
+            "height": 900
+          },
+          "effects": [
+            {
+              "tag": "I",
+              "cls": "",
+              "pseudo": null,
+              "filter": "none",
+              "backdrop": "none",
+              "blend": "screen",
+              "area": 271030
+            },
+            {
+              "tag": "I",
+              "cls": "",
+              "pseudo": null,
+              "filter": "none",
+              "backdrop": "none",
+              "blend": "screen",
+              "area": 227738
+            },
+            {
+              "tag": "I",
+              "cls": "v10-status-aura",
+              "pseudo": null,
+              "filter": "blur(3px)",
+              "backdrop": "none",
+              "blend": "screen",
+              "area": 40537
+            },
+            {
+              "tag": "I",
+              "cls": "v10-status-aura",
+              "pseudo": null,
+              "filter": "blur(3px)",
+              "backdrop": "none",
+              "blend": "screen",
+              "area": 49508
+            },
+            {
+              "tag": "IMG",
+              "cls": "pulse-face",
+              "pseudo": null,
+              "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 39268
+            },
+            {
+              "tag": "IMG",
+              "cls": "pulse-face",
+              "pseudo": null,
+              "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 37524
+            },
+            {
+              "tag": "IMG",
+              "cls": "pulse-face",
+              "pseudo": null,
+              "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 35424
+            },
+            {
+              "tag": "IMG",
+              "cls": "pulse-face",
+              "pseudo": null,
+              "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 37524
+            },
+            {
+              "tag": "IMG",
+              "cls": "pulse-face",
+              "pseudo": null,
+              "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 39455
+            }
+          ]
+        },
+        {
+          "name": "boss",
+          "viewport": {
+            "width": 1440,
+            "height": 900
+          },
+          "effects": [
+            {
+              "tag": "I",
+              "cls": "",
+              "pseudo": null,
+              "filter": "none",
+              "backdrop": "none",
+              "blend": "screen",
+              "area": 271030
+            },
+            {
+              "tag": "I",
+              "cls": "",
+              "pseudo": null,
+              "filter": "none",
+              "backdrop": "none",
+              "blend": "screen",
+              "area": 227738
+            },
+            {
+              "tag": "I",
+              "cls": "v10-status-aura",
+              "pseudo": null,
+              "filter": "blur(3px)",
+              "backdrop": "none",
+              "blend": "screen",
+              "area": 40537
+            },
+            {
+              "tag": "I",
+              "cls": "v10-status-aura",
+              "pseudo": null,
+              "filter": "blur(3px)",
+              "backdrop": "none",
+              "blend": "screen",
+              "area": 81640
+            },
+            {
+              "tag": "IMG",
+              "cls": "pulse-face",
+              "pseudo": null,
+              "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 39268
+            },
+            {
+              "tag": "IMG",
+              "cls": "pulse-face",
+              "pseudo": null,
+              "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 37524
+            },
+            {
+              "tag": "IMG",
+              "cls": "pulse-face",
+              "pseudo": null,
+              "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 35424
+            },
+            {
+              "tag": "IMG",
+              "cls": "pulse-face",
+              "pseudo": null,
+              "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 37524
+            },
+            {
+              "tag": "IMG",
+              "cls": "pulse-face",
+              "pseudo": null,
+              "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 39455
+            }
+          ]
+        },
+        {
+          "name": "boss2",
+          "viewport": {
+            "width": 1440,
+            "height": 900
+          },
+          "effects": [
+            {
+              "tag": "I",
+              "cls": "",
+              "pseudo": null,
+              "filter": "none",
+              "backdrop": "none",
+              "blend": "screen",
+              "area": 271030
+            },
+            {
+              "tag": "I",
+              "cls": "",
+              "pseudo": null,
+              "filter": "none",
+              "backdrop": "none",
+              "blend": "screen",
+              "area": 227738
+            },
+            {
+              "tag": "I",
+              "cls": "v10-status-aura",
+              "pseudo": null,
+              "filter": "blur(3px)",
+              "backdrop": "none",
+              "blend": "screen",
+              "area": 40537
+            },
+            {
+              "tag": "I",
+              "cls": "v10-status-aura",
+              "pseudo": null,
+              "filter": "blur(3px)",
+              "backdrop": "none",
+              "blend": "screen",
+              "area": 81640
+            },
+            {
+              "tag": "IMG",
+              "cls": "pulse-face",
+              "pseudo": null,
+              "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 39268
+            },
+            {
+              "tag": "IMG",
+              "cls": "pulse-face",
+              "pseudo": null,
+              "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 37524
+            },
+            {
+              "tag": "IMG",
+              "cls": "pulse-face",
+              "pseudo": null,
+              "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 35424
+            },
+            {
+              "tag": "IMG",
+              "cls": "pulse-face",
+              "pseudo": null,
+              "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 37524
+            },
+            {
+              "tag": "IMG",
+              "cls": "pulse-face",
+              "pseudo": null,
+              "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 39455
+            }
+          ]
+        },
+        {
+          "name": "trio",
+          "viewport": {
+            "width": 1440,
+            "height": 900
+          },
+          "effects": [
+            {
+              "tag": "I",
+              "cls": "",
+              "pseudo": null,
+              "filter": "none",
+              "backdrop": "none",
+              "blend": "screen",
+              "area": 271030
+            },
+            {
+              "tag": "I",
+              "cls": "",
+              "pseudo": null,
+              "filter": "none",
+              "backdrop": "none",
+              "blend": "screen",
+              "area": 227738
+            },
+            {
+              "tag": "I",
+              "cls": "v10-status-aura",
+              "pseudo": null,
+              "filter": "blur(3px)",
+              "backdrop": "none",
+              "blend": "screen",
+              "area": 40537
+            },
+            {
+              "tag": "I",
+              "cls": "v10-status-aura",
+              "pseudo": null,
+              "filter": "blur(3px)",
+              "backdrop": "none",
+              "blend": "screen",
+              "area": 36057
+            },
+            {
+              "tag": "IMG",
+              "cls": "pulse-face",
+              "pseudo": null,
+              "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 39268
+            },
+            {
+              "tag": "IMG",
+              "cls": "pulse-face",
+              "pseudo": null,
+              "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 37524
+            },
+            {
+              "tag": "IMG",
+              "cls": "pulse-face",
+              "pseudo": null,
+              "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 35424
+            },
+            {
+              "tag": "IMG",
+              "cls": "pulse-face",
+              "pseudo": null,
+              "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 37524
+            },
+            {
+              "tag": "IMG",
+              "cls": "pulse-face",
+              "pseudo": null,
+              "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 39455
+            }
+          ]
+        },
+        {
+          "name": "map",
+          "viewport": {
+            "width": 1440,
+            "height": 900
+          },
+          "effects": [
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 3136
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 3136
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 3136
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 3136
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 3136
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 3136
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 3136
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 3136
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 3136
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 3136
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 3136
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 3136
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 3136
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 3136
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 3136
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 3136
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 2916
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 2916
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 2916
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 3136
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 3136
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 3136
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 3136
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 3136
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 3136
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 3136
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 3136
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 3136
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 3136
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 3136
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 3136
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 3136
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 3136
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 3136
+            }
+          ]
+        },
+        {
+          "name": "map2",
+          "viewport": {
+            "width": 1440,
+            "height": 900
+          },
+          "effects": [
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 3136
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 3136
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 3136
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 3136
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 3136
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 3136
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 3136
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 3136
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 3136
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 3136
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 3136
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 3136
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 3136
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 3136
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 3136
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 3136
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 2916
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 2916
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 2916
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 3136
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 3136
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 3136
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 3136
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 3136
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 3136
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 3136
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 3136
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 3136
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 3136
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 3136
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 3136
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 3136
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 3136
+            },
+            {
+              "tag": "SPAN",
+              "cls": "",
+              "pseudo": null,
+              "filter": "drop-shadow(rgb(10, 13, 12) 0px 1px 1px)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 3136
+            }
+          ]
+        },
+        {
+          "name": "shop",
+          "viewport": {
+            "width": 1440,
+            "height": 900
+          },
+          "effects": [
+            {
+              "tag": "IMG",
+              "cls": "",
+              "pseudo": null,
+              "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 72496
+            },
+            {
+              "tag": "IMG",
+              "cls": "pulse-face",
+              "pseudo": null,
+              "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 72500
+            },
+            {
+              "tag": "IMG",
+              "cls": "pulse-face",
+              "pseudo": null,
+              "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 72500
+            }
+          ]
+        },
+        {
+          "name": "reward",
+          "viewport": {
+            "width": 1440,
+            "height": 900
+          },
+          "effects": [
+            {
+              "tag": "IMG",
+              "cls": "pulse-face",
+              "pseudo": null,
+              "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 51090
+            },
+            {
+              "tag": "IMG",
+              "cls": "pulse-face",
+              "pseudo": null,
+              "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 51090
+            },
+            {
+              "tag": "IMG",
+              "cls": "pulse-face",
+              "pseudo": null,
+              "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+              "backdrop": "none",
+              "blend": "normal",
+              "area": 51090
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "failures": [],
+  "pass": true
+}

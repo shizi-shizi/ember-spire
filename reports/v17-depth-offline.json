@@ -1,0 +1,72 @@
+{
+  "source": "versions/v17.html",
+  "offline": true,
+  "counts": {
+    "version": "17.0.0",
+    "schema": 3,
+    "cards": 161,
+    "relics": 67,
+    "events": 44,
+    "codexEvents": 41,
+    "enemies": 42,
+    "characters": 3
+  },
+  "selftests": {
+    "engine": {
+      "pass": true,
+      "total": 96,
+      "failed": []
+    },
+    "cards": {
+      "pass": true,
+      "total": 20,
+      "failed": []
+    },
+    "depth": {
+      "pass": true,
+      "total": 47,
+      "failed": []
+    }
+  },
+  "archives": [
+    {
+      "label": "v1",
+      "valid": true,
+      "schema": 3,
+      "version": 3,
+      "seedPreserved": true
+    },
+    {
+      "label": "v2.1",
+      "valid": true,
+      "schema": 3,
+      "version": 3,
+      "seedPreserved": true
+    },
+    {
+      "label": "v16",
+      "valid": true,
+      "schema": 3,
+      "version": 3,
+      "seedPreserved": true
+    }
+  ],
+  "errors": [],
+  "external": [],
+  "failed": [],
+  "pass": true,
+  "progress": {
+    "v16": {
+      "found": 0,
+      "total": 6
+    },
+    "v17": {
+      "found": 0,
+      "total": 6
+    },
+    "milestones": [
+      "firstFuelLoop"
+    ],
+    "nextGoal": "再发现1张V17角色牌（0/6）"
+  }
+}

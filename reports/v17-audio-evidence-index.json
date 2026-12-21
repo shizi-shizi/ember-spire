@@ -1,0 +1,618 @@
+{
+  "test": "v17-audio-evidence-index",
+  "version": "v17",
+  "created": "2026-12-21T12:08:00Z",
+  "localCheckpoint": "2026-12-21 20:08 CST (UTC+8)",
+  "status": "FINAL: ready",
+  "baseline": {
+    "version": "v16",
+    "commit": "af62eed",
+    "rmsSpreadDb": 2.078,
+    "maxTransitionStepDb": 2.5594
+  },
+  "scope": {
+    "ownedSource": [
+      "js/audio.js"
+    ],
+    "ownedTools": [
+      "tools/v17-audio-lab.cjs",
+      "tools/v17-audio-measure.cjs",
+      "tools/v17-audio-offline.cjs",
+      "tools/v17-audio-perf.cjs",
+      "tools/v17-audio-pixel-audit.py",
+      "tools/v17-audio-settings-shot.cjs",
+      "tools/v17-audio-shots.cjs"
+    ],
+    "ownedShots": "shots/v17-audio/**",
+    "ownedReports": "reports/v17-audio*.json",
+    "excluded": [
+      "gameplay values",
+      "balance",
+      "save schema",
+      "CSS",
+      "js/fx.js"
+    ]
+  },
+  "audioMeasurements": {
+    "folder": {
+      "report": "index.html",
+      "sceneCount": 11,
+      "transitionCount": 110,
+      "cueCount": 42,
+      "independentCueFeatures": 24,
+      "rmsSpreadDb": 1.5805,
+      "maxTransitionStepDb": 2.1816,
+      "baselineRmsSpreadDb": 2.078,
+      "baselineMaxTransitionStepDb": 2.5594,
+      "sharedMotifPresent": true,
+      "external": [],
+      "failed": [],
+      "errors": [],
+      "pass": true,
+      "specialLayerSignatureCount": 6,
+      "uiCueSemantics": {
+        "uiHover": {
+          "family": "ui-hover",
+          "gap": 0.075,
+          "priority": 0
+        },
+        "uiClick": {
+          "family": "ui-action",
+          "gap": 0.052,
+          "priority": 0
+        },
+        "uiSelect": {
+          "family": "ui-action",
+          "gap": 0.052,
+          "priority": 2
+        },
+        "uiCancel": {
+          "family": "ui-action",
+          "gap": 0.052,
+          "priority": 2
+        },
+        "uiError": {
+          "family": "ui-error",
+          "gap": 0.09,
+          "priority": 3
+        }
+      },
+      "hookCoverage": [
+        {
+          "name": "uiHover",
+          "kind": "uiHover",
+          "registered": true
+        },
+        {
+          "name": "uiSelect",
+          "kind": "uiSelect",
+          "registered": true
+        },
+        {
+          "name": "uiCancel",
+          "kind": "uiCancel",
+          "registered": true
+        },
+        {
+          "name": "uiError",
+          "kind": "uiError",
+          "registered": true
+        },
+        {
+          "name": "emberPulse",
+          "kind": "emberPulse",
+          "registered": true
+        },
+        {
+          "name": "relicLoop",
+          "kind": "relicLoop",
+          "registered": true
+        },
+        {
+          "name": "relicTrigger",
+          "kind": "relicTrigger",
+          "registered": true
+        },
+        {
+          "name": "weeklyChallenge",
+          "kind": "weeklyChallenge",
+          "registered": true
+        },
+        {
+          "name": "ambientHearth",
+          "kind": "ambientHearth",
+          "registered": true
+        },
+        {
+          "name": "ambientWind",
+          "kind": "ambientWind",
+          "registered": true
+        },
+        {
+          "name": "ambientBell",
+          "kind": "ambientBell",
+          "registered": true
+        },
+        {
+          "name": "eliteAccent",
+          "kind": "eliteAccent",
+          "registered": true
+        },
+        {
+          "name": "bossAccent",
+          "kind": "bossAccent",
+          "registered": true
+        },
+        {
+          "name": "pulseMilestone",
+          "kind": "pulseMilestone",
+          "registered": true
+        },
+        {
+          "name": "rekindleMilestone",
+          "kind": "rekindleMilestone",
+          "registered": true
+        },
+        {
+          "name": "contentReveal",
+          "kind": "contentReveal",
+          "registered": true
+        },
+        {
+          "name": "pulseBell",
+          "kind": "pulseBell",
+          "registered": true
+        },
+        {
+          "name": "loopCinder",
+          "kind": "loopCinder",
+          "registered": true
+        },
+        {
+          "name": "ashDial",
+          "kind": "ashDial",
+          "registered": true
+        }
+      ]
+    },
+    "single": {
+      "report": "shots/v17-audio/.single-check.html",
+      "sceneCount": 11,
+      "transitionCount": 110,
+      "cueCount": 42,
+      "independentCueFeatures": 24,
+      "rmsSpreadDb": 1.5805,
+      "maxTransitionStepDb": 2.1816,
+      "baselineRmsSpreadDb": 2.078,
+      "baselineMaxTransitionStepDb": 2.5594,
+      "sharedMotifPresent": true,
+      "external": [],
+      "failed": [],
+      "errors": [],
+      "pass": true,
+      "specialLayerSignatureCount": 6,
+      "uiCueSemantics": {
+        "uiHover": {
+          "family": "ui-hover",
+          "gap": 0.075,
+          "priority": 0
+        },
+        "uiClick": {
+          "family": "ui-action",
+          "gap": 0.052,
+          "priority": 0
+        },
+        "uiSelect": {
+          "family": "ui-action",
+          "gap": 0.052,
+          "priority": 2
+        },
+        "uiCancel": {
+          "family": "ui-action",
+          "gap": 0.052,
+          "priority": 2
+        },
+        "uiError": {
+          "family": "ui-error",
+          "gap": 0.09,
+          "priority": 3
+        }
+      },
+      "hookCoverage": [
+        {
+          "name": "uiHover",
+          "kind": "uiHover",
+          "registered": true
+        },
+        {
+          "name": "uiSelect",
+          "kind": "uiSelect",
+          "registered": true
+        },
+        {
+          "name": "uiCancel",
+          "kind": "uiCancel",
+          "registered": true
+        },
+        {
+          "name": "uiError",
+          "kind": "uiError",
+          "registered": true
+        },
+        {
+          "name": "emberPulse",
+          "kind": "emberPulse",
+          "registered": true
+        },
+        {
+          "name": "relicLoop",
+          "kind": "relicLoop",
+          "registered": true
+        },
+        {
+          "name": "relicTrigger",
+          "kind": "relicTrigger",
+          "registered": true
+        },
+        {
+          "name": "weeklyChallenge",
+          "kind": "weeklyChallenge",
+          "registered": true
+        },
+        {
+          "name": "ambientHearth",
+          "kind": "ambientHearth",
+          "registered": true
+        },
+        {
+          "name": "ambientWind",
+          "kind": "ambientWind",
+          "registered": true
+        },
+        {
+          "name": "ambientBell",
+          "kind": "ambientBell",
+          "registered": true
+        },
+        {
+          "name": "eliteAccent",
+          "kind": "eliteAccent",
+          "registered": true
+        },
+        {
+          "name": "bossAccent",
+          "kind": "bossAccent",
+          "registered": true
+        },
+        {
+          "name": "pulseMilestone",
+          "kind": "pulseMilestone",
+          "registered": true
+        },
+        {
+          "name": "rekindleMilestone",
+          "kind": "rekindleMilestone",
+          "registered": true
+        },
+        {
+          "name": "contentReveal",
+          "kind": "contentReveal",
+          "registered": true
+        },
+        {
+          "name": "pulseBell",
+          "kind": "pulseBell",
+          "registered": true
+        },
+        {
+          "name": "loopCinder",
+          "kind": "loopCinder",
+          "registered": true
+        },
+        {
+          "name": "ashDial",
+          "kind": "ashDial",
+          "registered": true
+        }
+      ]
+    },
+    "comparison": {
+      "rmsSpreadImprovementDb": 0.4975,
+      "maxTransitionStepImprovementDb": 0.3778,
+      "folderSingleMatch": true
+    }
+  },
+  "evidence": [
+    {
+      "report": "reports/v17-audio-levels.json",
+      "exists": true,
+      "bytes": 89325,
+      "sha256": "7e90bc9fd407ea3063ffad19d4d8c2ade14d34be0eb8b56b98d9c18717a69788",
+      "created": "2026-12-20T18:26:01.385Z",
+      "test": "levels",
+      "status": "pass",
+      "acceptance": true
+    },
+    {
+      "report": "reports/v17-audio-levels-single.json",
+      "exists": true,
+      "bytes": 89364,
+      "sha256": "025ab376fc6da51cd6f8c9582d01cf5ec848c73a9e6f6c8904221ecef6c3de3b",
+      "created": "2026-12-21T10:12:27.819Z",
+      "test": "levels",
+      "status": "pass",
+      "acceptance": true
+    },
+    {
+      "report": "reports/v17-audio-tests.json",
+      "exists": true,
+      "bytes": 241,
+      "sha256": "00bb56ef6458dff0dcebe70e8fb26b1d2bf8b067592a77923848fcef8d11848f",
+      "created": null,
+      "test": "existing node tests",
+      "status": "pass",
+      "acceptance": true
+    },
+    {
+      "report": "reports/v17-audio-offline.json",
+      "exists": true,
+      "bytes": 4374,
+      "sha256": "0eb30195e2fe155f8cf566cd5d8d5c89c6cd2170848ac01f45fcc110f071822c",
+      "created": "2026-12-21T10:16:51.207Z",
+      "test": "v17-audio-offline-settings-legacy",
+      "status": "pass",
+      "acceptance": true
+    },
+    {
+      "report": "reports/v17-audio-build.json",
+      "exists": true,
+      "bytes": 534,
+      "sha256": "aadf9dd0a10ec359cd6342e903073fef8172cc846131b21e11993baa1a67e9fa",
+      "created": null,
+      "test": null,
+      "status": "pass",
+      "acceptance": true,
+      "bytesBuilt": 5082565,
+      "uniqueAssets": 252,
+      "aliases": 21
+    },
+    {
+      "report": "reports/v17-audio-before-shots.json",
+      "exists": true,
+      "bytes": 3040,
+      "sha256": "c63c9afdc078e5b484fc9c6b09f5123e81eed75b34797d0bf9655bcd1ed6adaf",
+      "created": "2026-12-20T18:21:52.706Z",
+      "test": "v17-audio-four-size-shots",
+      "status": "pass",
+      "acceptance": true
+    },
+    {
+      "report": "reports/v17-audio-before-pixel-audit.json",
+      "exists": true,
+      "bytes": 2421,
+      "sha256": "dc34e105ee9fc38208e83e62920dc3c24db7084008e31bd59e928ad7c86928c5",
+      "created": null,
+      "test": "v17-audio-pixel-audit",
+      "status": "pass",
+      "acceptance": true
+    },
+    {
+      "report": "reports/v17-audio-after-shots.json",
+      "exists": true,
+      "bytes": 3058,
+      "sha256": "9d947db458d6687bed8d9a6f47f529fdba78d779b1369aef87567a0ae6b2fd2a",
+      "created": "2026-12-21T10:17:14.574Z",
+      "test": "v17-audio-four-size-shots",
+      "status": "pass",
+      "acceptance": true
+    },
+    {
+      "report": "reports/v17-audio-after-pixel-audit.json",
+      "exists": true,
+      "bytes": 2415,
+      "sha256": "0883ced523207a3ad8be9e959ca95b045a0b49a6fc5b4cb107e8449ee3886443",
+      "created": null,
+      "test": "v17-audio-pixel-audit",
+      "status": "pass",
+      "acceptance": true
+    },
+    {
+      "report": "reports/v17-audio-performance.json",
+      "exists": true,
+      "bytes": 85895,
+      "sha256": "a5904604e7ca6477558c4617d25488ac5e360cec01883567bad52a811635debd",
+      "created": "2026-12-21T10:29:42.201Z",
+      "test": "v17 audio final rendering",
+      "status": "deferred-to-integration",
+      "acceptance": false,
+      "rows": 6,
+      "expectedRows": 13,
+      "quietWindow": true,
+      "preservedWithoutOverwrite": true,
+      "reason": "Interrupted checkpoint artifact; parallel lane pressure was present and no final serial verdict was recorded."
+    }
+  ],
+  "screenshots": {
+    "beforeReport": "reports/v17-audio-before-shots.json",
+    "beforePixelAudit": "reports/v17-audio-before-pixel-audit.json",
+    "afterReport": "reports/v17-audio-after-shots.json",
+    "afterPixelAudit": "reports/v17-audio-after-pixel-audit.json",
+    "afterDirectory": "shots/v17-audio/after/",
+    "viewedByModel": false,
+    "method": "Programmatic existence, dimensions, byte size, RGB variance, luma entropy, and geometry checks only.",
+    "coveredViewports": [
+      "667x375",
+      "844x390",
+      "1440x900",
+      "390x844",
+      "390x844->844x390"
+    ]
+  },
+  "build": {
+    "report": "reports/v17-audio-build.json",
+    "singleCheck": "shots/v17-audio/.single-check.html",
+    "bytes": 5082565,
+    "uniqueAssets": 252,
+    "aliases": 21
+  },
+  "performance": {
+    "status": "deferred-to-integration-stage",
+    "serialMeasurementRequired": true,
+    "requiredRows": 13,
+    "threshold": "rAF p95 <= 17 ms",
+    "hostGate": "quiet window/load/pressure gate must be established by the integration lane",
+    "preservedReport": "reports/v17-audio-performance.json",
+    "preservedRows": 6,
+    "overwritten": false,
+    "claimedAsPass": false,
+    "instruction": "Do not rerun or wait in this lane; integration performs one serial measurement after merge."
+  },
+  "subjectiveListening": {
+    "performed": false,
+    "statement": "No subjective listening was performed; numerical and programmatic evidence only."
+  },
+  "offlineAndLegacy": {
+    "report": "reports/v17-audio-offline.json",
+    "folderAndSingle": true,
+    "externalRequests": 0,
+    "failedRequests": 0,
+    "pageErrors": 0,
+    "legacySaveVersions": [
+      1,
+      2
+    ]
+  },
+  "mergeHooks": [
+    "Keep the lane version of js/audio.js and its E.audio.scene(), E.audio.sfx(), E.audio.hooks, storage keys, and Web Audio trusted-input unlock behavior.",
+    "Keep audio scene updates idempotent while FX queues are consumed; add no gameplay fields and do not change save schema.",
+    "If another lane changes the single-file build source, regenerate the single file during integration and rerun the folder/single audio reports there.",
+    "Run the one serial 13-case frame budget measurement after merge; use the preserved 6/13 report only as checkpoint evidence, never as the final performance verdict.",
+    "Retain the before/after screenshot paths for supervisor review; do not open or attach PNGs to model context."
+  ],
+  "recovery": [
+    {
+      "local": "2026-12-21 19:48 CST",
+      "utc": "2026-12-21 11:48 UTC",
+      "event": "setsid checkpoint continuation; existing evidence was already complete except serial frame budget."
+    },
+    {
+      "local": "2026-12-21 ~20:01 CST",
+      "utc": "2026-12-21 ~12:01 UTC",
+      "event": "VM restarted; lane processes disappeared without EXIT records."
+    },
+    {
+      "local": "2026-12-21 20:08 CST",
+      "utc": "2026-12-21 12:08 UTC",
+      "event": "R9 resumed after uptime of about six minutes; no passed item was rerun."
+    }
+  ],
+  "sourceConsistency": {
+    "folderInputHashes": {
+      "index.html": "1307b069cd2069a5f7edb194819a63e749b788fcb8e7109f680cb42596664541",
+      "js/audio.js": "d3fdf34245f33acdb3cd2ea5fc9b01f1aac4e910ede8ceab503ee2004707c7b4",
+      "js/fx.js": "367e85f3f024d90fe6e8ee27d8ca4cd1704e7aaf80fcc26f1eea731bc45c4704",
+      "tools/v17-audio-lab.cjs": "29ba75c62414472e6f2fb09326e94a13a8d402132ae2170a028b6c0d90dd6ac3",
+      "tools/v17-audio-measure.cjs": "6e60206035c1274f9ae424b1cab396ab50523b416eb02cf2137388c313411f5d"
+    },
+    "singleInputHashes": {
+      "shots/v17-audio/.single-check.html": "3e51937d1ca24c6f03c41b2e675f5608a656d32355f12b84376bb3c549cc11b3",
+      "js/audio.js": "d3fdf34245f33acdb3cd2ea5fc9b01f1aac4e910ede8ceab503ee2004707c7b4",
+      "js/fx.js": "367e85f3f024d90fe6e8ee27d8ca4cd1704e7aaf80fcc26f1eea731bc45c4704",
+      "tools/v17-audio-lab.cjs": "29ba75c62414472e6f2fb09326e94a13a8d402132ae2170a028b6c0d90dd6ac3",
+      "tools/v17-audio-measure.cjs": "6e60206035c1274f9ae424b1cab396ab50523b416eb02cf2137388c313411f5d"
+    },
+    "matchingInputs": true,
+    "sharedSourceKeys": [
+      "js/audio.js",
+      "js/fx.js",
+      "tools/v17-audio-lab.cjs",
+      "tools/v17-audio-measure.cjs"
+    ],
+    "sharedSourceHashesMatch": true,
+    "sharedSourceHashChecks": {
+      "js/audio.js": true,
+      "js/fx.js": true,
+      "tools/v17-audio-lab.cjs": true,
+      "tools/v17-audio-measure.cjs": true
+    },
+    "containerHashDifferenceExpected": {
+      "folder": "1307b069cd2069a5f7edb194819a63e749b788fcb8e7109f680cb42596664541",
+      "single": "3e51937d1ca24c6f03c41b2e675f5608a656d32355f12b84376bb3c549cc11b3",
+      "reason": "Folder and embedded single files are distinct containers; shared JS/tool inputs are compared separately."
+    }
+  },
+  "supportArtifacts": [
+    {
+      "path": "reports/v17-audio-tests.tap",
+      "exists": true,
+      "bytes": 11490,
+      "sha256": "c4b363d7def43f3e5b478be9aee4f25d0cbf1bd3a86b76d8fed988232b0bc9eb"
+    },
+    {
+      "path": "shots/v17-audio/.single-check.html",
+      "exists": true,
+      "bytes": 5082565,
+      "sha256": "3e51937d1ca24c6f03c41b2e675f5608a656d32355f12b84376bb3c549cc11b3"
+    },
+    {
+      "path": "shots/v17-audio/before/combat-667x375.png",
+      "exists": true,
+      "bytes": 338859,
+      "sha256": "3c6e641437b9cc68ed9e6ff6e1bc16bfb29765671d3d652488fe03545de6292b"
+    },
+    {
+      "path": "shots/v17-audio/before/combat-844x390.png",
+      "exists": true,
+      "bytes": 423680,
+      "sha256": "7b85f07f1a0668d5c3e3e947ebd6c4861c4219be34ad5df32df2108ab67dd4f0"
+    },
+    {
+      "path": "shots/v17-audio/before/combat-1440x900.png",
+      "exists": true,
+      "bytes": 1298911,
+      "sha256": "643e6f7766530f4d8891403a6a4ce23689388794bd2ccb86e6168a7285440348"
+    },
+    {
+      "path": "shots/v17-audio/before/combat-390x844.png",
+      "exists": true,
+      "bytes": 387065,
+      "sha256": "4d3bae928c2bf4aaf0da175f243642643b0bd8e95fcdfb3b84da8ae72b74c36c"
+    },
+    {
+      "path": "shots/v17-audio/before/resumed-844x390.png",
+      "exists": true,
+      "bytes": 425156,
+      "sha256": "f910975dc5fe9db78ff932532d3a23d91cf506ed02c148f51cbf2fb5247bb641"
+    },
+    {
+      "path": "shots/v17-audio/after/combat-667x375.png",
+      "exists": true,
+      "bytes": 338859,
+      "sha256": "3c6e641437b9cc68ed9e6ff6e1bc16bfb29765671d3d652488fe03545de6292b"
+    },
+    {
+      "path": "shots/v17-audio/after/combat-844x390.png",
+      "exists": true,
+      "bytes": 423680,
+      "sha256": "7b85f07f1a0668d5c3e3e947ebd6c4861c4219be34ad5df32df2108ab67dd4f0"
+    },
+    {
+      "path": "shots/v17-audio/after/combat-1440x900.png",
+      "exists": true,
+      "bytes": 1298911,
+      "sha256": "643e6f7766530f4d8891403a6a4ce23689388794bd2ccb86e6168a7285440348"
+    },
+    {
+      "path": "shots/v17-audio/after/combat-390x844.png",
+      "exists": true,
+      "bytes": 387065,
+      "sha256": "4d3bae928c2bf4aaf0da175f243642643b0bd8e95fcdfb3b84da8ae72b74c36c"
+    },
+    {
+      "path": "shots/v17-audio/after/resumed-844x390.png",
+      "exists": true,
+      "bytes": 425156,
+      "sha256": "f910975dc5fe9db78ff932532d3a23d91cf506ed02c148f51cbf2fb5247bb641"
+    }
+  ]
+}

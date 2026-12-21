@@ -1,0 +1,4996 @@
+{
+  "created": "2026-12-21T19:13:21.434Z",
+  "browser": "160.0.8195.19",
+  "shots": [
+    {
+      "edition": "integration",
+      "name": "menu",
+      "layout": {
+        "checked": 2,
+        "outside": [],
+        "hits": [],
+        "overflow": [],
+        "actors": [],
+        "costly": [
+          {
+            "tag": "IMG",
+            "cls": "",
+            "pseudo": null,
+            "filter": "saturate(0.6) brightness(0.64)",
+            "backdrop": "none",
+            "blend": "normal",
+            "area": 250125
+          }
+        ]
+      },
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "file": "shots/v17-integration/integration/menu-667.png",
+      "bytes": 376373,
+      "sha256": "14f076fe2b3f06912f693626d27f4c87d8cef08f6b0aa5ce0cb5202f63cee315"
+    },
+    {
+      "edition": "integration",
+      "name": "combat",
+      "layout": {
+        "checked": 20,
+        "outside": [],
+        "hits": [],
+        "overflow": [],
+        "actors": [
+          {
+            "selector": ".hero .portrait",
+            "class": "portrait",
+            "key": null,
+            "rect": [
+              53.78,
+              63,
+              136,
+              118
+            ],
+            "areaRatio": 0.06416,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "none",
+            "font": "14px",
+            "color": "rgb(233, 227, 207)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".enemy .portrait",
+            "class": "portrait",
+            "key": null,
+            "rect": [
+              256.08,
+              41,
+              160,
+              140
+            ],
+            "areaRatio": 0.08956,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "none",
+            "font": "14px",
+            "color": "rgb(233, 227, 207)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".enemy .portrait",
+            "class": "portrait",
+            "key": null,
+            "rect": [
+              437.08,
+              41,
+              160,
+              140
+            ],
+            "areaRatio": 0.08956,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "none",
+            "font": "14px",
+            "color": "rgb(233, 227, 207)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".hero .portrait>img",
+            "class": "",
+            "key": null,
+            "rect": [
+              44.86,
+              47.52,
+              153.84,
+              133.48
+            ],
+            "areaRatio": 0.0821,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "none",
+            "font": "14px",
+            "color": "rgb(233, 227, 207)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "contain"
+          },
+          {
+            "selector": ".enemy .portrait>img",
+            "class": "",
+            "key": null,
+            "rect": [
+              253.28,
+              41,
+              165.6,
+              140
+            ],
+            "areaRatio": 0.09269,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "none",
+            "font": "14px",
+            "color": "rgb(233, 227, 207)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "contain"
+          },
+          {
+            "selector": ".enemy .portrait>img",
+            "class": "",
+            "key": null,
+            "rect": [
+              434.28,
+              41,
+              165.6,
+              140
+            ],
+            "areaRatio": 0.09269,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "none",
+            "font": "14px",
+            "color": "rgb(233, 227, 207)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "contain"
+          },
+          {
+            "selector": ".intent",
+            "class": "intent hostile",
+            "key": null,
+            "rect": [
+              314.29,
+              49.25,
+              91.58,
+              22.75
+            ],
+            "areaRatio": 0.00833,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "rgba(241, 225, 183, 0.133) 0px 1px 0px 0px inset, rgba(2, 10, 15, 0.64) 0px 2px 3px 0px",
+            "font": "11px",
+            "color": "rgb(255, 227, 180)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".intent",
+            "class": "intent ",
+            "key": null,
+            "rect": [
+              505.27,
+              49.25,
+              71.61,
+              22.75
+            ],
+            "areaRatio": 0.00651,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "rgba(241, 225, 183, 0.133) 0px 1px 0px 0px inset, rgba(2, 10, 15, 0.64) 0px 2px 3px 0px",
+            "font": "11px",
+            "color": "rgb(244, 233, 209)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".battle-caption",
+            "class": "battle-caption",
+            "key": null,
+            "rect": [
+              0,
+              36,
+              260.13,
+              132.2
+            ],
+            "areaRatio": 0.13749,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "none",
+            "font": "14px",
+            "color": "rgb(233, 227, 207)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".topbar",
+            "class": "topbar",
+            "key": null,
+            "rect": [
+              0,
+              0,
+              667,
+              36
+            ],
+            "areaRatio": 0.096,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "rgba(245, 221, 161, 0.165) 0px 1px 0px 0px inset, rgba(2, 11, 16, 0.627) 0px 4px 12px 0px",
+            "font": "14px",
+            "color": "rgb(233, 227, 207)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".combat-actions",
+            "class": "combat-actions",
+            "key": null,
+            "rect": [
+              561,
+              246,
+              100,
+              127
+            ],
+            "areaRatio": 0.05077,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "none",
+            "font": "14px",
+            "color": "rgb(233, 227, 207)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".hand .card",
+            "class": "card guard common",
+            "key": "oathsalvage",
+            "rect": [
+              49.82,
+              257.66,
+              101.05,
+              115.84
+            ],
+            "areaRatio": 0.0468,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "rgba(2, 10, 16, 0.737) 0px 5px 8px 0px, rgb(6, 21, 28) 0px 0px 0px 1px inset",
+            "font": "14px",
+            "color": "rgb(225, 220, 195)",
+            "background": "rgb(19, 33, 34)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".hand .card",
+            "class": "card guard common",
+            "key": "guard",
+            "rect": [
+              153.05,
+              255.79,
+              98.25,
+              113.46
+            ],
+            "areaRatio": 0.04457,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "rgba(2, 10, 16, 0.737) 0px 5px 8px 0px, rgb(6, 21, 28) 0px 0px 0px 1px inset",
+            "font": "14px",
+            "color": "rgb(225, 220, 195)",
+            "background": "rgb(19, 33, 34)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".hand .card",
+            "class": "card guard common",
+            "key": "ashwall",
+            "rect": [
+              256.31,
+              256,
+              95.38,
+              111
+            ],
+            "areaRatio": 0.04233,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "rgba(2, 10, 16, 0.737) 0px 5px 8px 0px, rgb(6, 21, 28) 0px 0px 0px 1px inset",
+            "font": "14px",
+            "color": "rgb(225, 220, 195)",
+            "background": "rgb(19, 33, 34)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".hand .card",
+            "class": "card ember common",
+            "key": "cleave",
+            "rect": [
+              356.7,
+              255.79,
+              98.25,
+              113.46
+            ],
+            "areaRatio": 0.04457,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "rgba(2, 10, 16, 0.737) 0px 5px 8px 0px, rgb(6, 21, 28) 0px 0px 0px 1px inset",
+            "font": "14px",
+            "color": "rgb(225, 220, 195)",
+            "background": "rgb(21, 44, 50)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".hand .card",
+            "class": "card ember common",
+            "key": "firstspark",
+            "rect": [
+              457.13,
+              257.66,
+              101.05,
+              115.84
+            ],
+            "areaRatio": 0.0468,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "rgba(2, 10, 16, 0.737) 0px 5px 8px 0px, rgb(6, 21, 28) 0px 0px 0px 1px inset",
+            "font": "14px",
+            "color": "rgb(225, 220, 195)",
+            "background": "rgb(21, 44, 50)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".hand .card-art",
+            "class": "card-art",
+            "key": null,
+            "rect": [
+              50.87,
+              258.71,
+              98.95,
+              113.74
+            ],
+            "areaRatio": 0.045,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "rgba(255, 242, 199, 0.32) 0px 2px 1px 0px inset, rgba(2, 17, 20, 0.57) 0px -3px 0px 0px inset, rgba(5, 14, 21, 0.55) 0px 0px 12px 0px inset",
+            "font": "14px",
+            "color": "rgb(225, 220, 195)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".hand .card-art",
+            "class": "card-art",
+            "key": null,
+            "rect": [
+              154.07,
+              256.82,
+              96.2,
+              111.41
+            ],
+            "areaRatio": 0.04285,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "rgba(255, 242, 199, 0.32) 0px 2px 1px 0px inset, rgba(2, 17, 20, 0.57) 0px -3px 0px 0px inset, rgba(5, 14, 21, 0.55) 0px 0px 12px 0px inset",
+            "font": "14px",
+            "color": "rgb(225, 220, 195)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".hand .card-art",
+            "class": "card-art",
+            "key": null,
+            "rect": [
+              257.31,
+              257,
+              93.38,
+              109
+            ],
+            "areaRatio": 0.04069,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "rgba(255, 242, 199, 0.32) 0px 2px 1px 0px inset, rgba(2, 17, 20, 0.57) 0px -3px 0px 0px inset, rgba(5, 14, 21, 0.55) 0px 0px 12px 0px inset",
+            "font": "14px",
+            "color": "rgb(225, 220, 195)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".hand .card-art",
+            "class": "card-art",
+            "key": null,
+            "rect": [
+              357.73,
+              256.82,
+              96.2,
+              111.41
+            ],
+            "areaRatio": 0.04285,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "rgba(255, 242, 199, 0.32) 0px 2px 1px 0px inset, rgba(2, 17, 20, 0.57) 0px -3px 0px 0px inset, rgba(5, 14, 21, 0.55) 0px 0px 12px 0px inset",
+            "font": "14px",
+            "color": "rgb(225, 220, 195)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".hand .card-art",
+            "class": "card-art",
+            "key": null,
+            "rect": [
+              458.18,
+              258.71,
+              98.95,
+              113.74
+            ],
+            "areaRatio": 0.045,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "rgba(255, 242, 199, 0.32) 0px 2px 1px 0px inset, rgba(2, 17, 20, 0.57) 0px -3px 0px 0px inset, rgba(5, 14, 21, 0.55) 0px 0px 12px 0px inset",
+            "font": "14px",
+            "color": "rgb(225, 220, 195)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".hand .card-art img",
+            "class": "",
+            "key": null,
+            "rect": [
+              50.87,
+              258.71,
+              98.95,
+              113.74
+            ],
+            "areaRatio": 0.045,
+            "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "none",
+            "font": "14px",
+            "color": "rgb(225, 220, 195)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "cover"
+          },
+          {
+            "selector": ".hand .card-art img",
+            "class": "",
+            "key": null,
+            "rect": [
+              154.07,
+              256.82,
+              96.2,
+              111.41
+            ],
+            "areaRatio": 0.04285,
+            "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "none",
+            "font": "14px",
+            "color": "rgb(225, 220, 195)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "cover"
+          },
+          {
+            "selector": ".hand .card-art img",
+            "class": "",
+            "key": null,
+            "rect": [
+              257.31,
+              257,
+              93.38,
+              109
+            ],
+            "areaRatio": 0.04069,
+            "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "none",
+            "font": "14px",
+            "color": "rgb(225, 220, 195)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "cover"
+          },
+          {
+            "selector": ".hand .card-art img",
+            "class": "",
+            "key": null,
+            "rect": [
+              357.73,
+              256.82,
+              96.2,
+              111.41
+            ],
+            "areaRatio": 0.04285,
+            "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "none",
+            "font": "14px",
+            "color": "rgb(225, 220, 195)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "cover"
+          },
+          {
+            "selector": ".hand .card-art img",
+            "class": "",
+            "key": null,
+            "rect": [
+              458.18,
+              258.71,
+              98.95,
+              113.74
+            ],
+            "areaRatio": 0.045,
+            "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "none",
+            "font": "14px",
+            "color": "rgb(225, 220, 195)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "cover"
+          }
+        ],
+        "costly": [
+          {
+            "tag": "I",
+            "cls": "",
+            "pseudo": null,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "screen",
+            "area": 50544
+          },
+          {
+            "tag": "I",
+            "cls": "",
+            "pseudo": null,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "screen",
+            "area": 42469
+          },
+          {
+            "tag": "IMG",
+            "cls": "",
+            "pseudo": null,
+            "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+            "backdrop": "none",
+            "blend": "normal",
+            "area": 11255
+          },
+          {
+            "tag": "IMG",
+            "cls": "",
+            "pseudo": null,
+            "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+            "backdrop": "none",
+            "blend": "normal",
+            "area": 10717
+          },
+          {
+            "tag": "IMG",
+            "cls": "",
+            "pseudo": null,
+            "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+            "backdrop": "none",
+            "blend": "normal",
+            "area": 10178
+          },
+          {
+            "tag": "IMG",
+            "cls": "",
+            "pseudo": null,
+            "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+            "backdrop": "none",
+            "blend": "normal",
+            "area": 10717
+          },
+          {
+            "tag": "IMG",
+            "cls": "",
+            "pseudo": null,
+            "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+            "backdrop": "none",
+            "blend": "normal",
+            "area": 11255
+          }
+        ]
+      },
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "file": "shots/v17-integration/integration/combat-667.png",
+      "bytes": 339509,
+      "sha256": "69fa19cd6e542c5379654f95643b33cd5ea4c66021361e9d300a920ef16fdf4d"
+    },
+    {
+      "edition": "integration",
+      "name": "hand",
+      "layout": {
+        "checked": 24,
+        "outside": [],
+        "hits": [],
+        "overflow": [],
+        "actors": [
+          {
+            "selector": ".hero .portrait",
+            "class": "portrait",
+            "key": null,
+            "rect": [
+              53.78,
+              57,
+              136,
+              118
+            ],
+            "areaRatio": 0.06416,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "none",
+            "font": "14px",
+            "color": "rgb(233, 227, 207)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".enemy .portrait",
+            "class": "portrait",
+            "key": null,
+            "rect": [
+              256.08,
+              35,
+              160,
+              140
+            ],
+            "areaRatio": 0.08956,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "none",
+            "font": "14px",
+            "color": "rgb(233, 227, 207)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".enemy .portrait",
+            "class": "portrait",
+            "key": null,
+            "rect": [
+              437.08,
+              41,
+              160,
+              140
+            ],
+            "areaRatio": 0.08956,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "none",
+            "font": "14px",
+            "color": "rgb(233, 227, 207)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".hero .portrait>img",
+            "class": "",
+            "key": null,
+            "rect": [
+              44.86,
+              41.52,
+              153.84,
+              133.48
+            ],
+            "areaRatio": 0.0821,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "none",
+            "font": "14px",
+            "color": "rgb(233, 227, 207)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "contain"
+          },
+          {
+            "selector": ".enemy .portrait>img",
+            "class": "",
+            "key": null,
+            "rect": [
+              259.18,
+              40.43,
+              153.79,
+              134.57
+            ],
+            "areaRatio": 0.08274,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "none",
+            "font": "14px",
+            "color": "rgb(233, 227, 207)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "contain"
+          },
+          {
+            "selector": ".enemy .portrait>img",
+            "class": "",
+            "key": null,
+            "rect": [
+              434.28,
+              41,
+              165.6,
+              140
+            ],
+            "areaRatio": 0.09269,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "none",
+            "font": "14px",
+            "color": "rgb(233, 227, 207)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "contain"
+          },
+          {
+            "selector": ".intent",
+            "class": "intent ",
+            "key": null,
+            "rect": [
+              302.59,
+              44,
+              114.98,
+              22
+            ],
+            "areaRatio": 0.01011,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "rgba(241, 225, 183, 0.133) 0px 1px 0px 0px inset, rgba(2, 10, 15, 0.64) 0px 2px 3px 0px",
+            "font": "10px",
+            "color": "rgb(244, 233, 209)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".intent",
+            "class": "intent ",
+            "key": null,
+            "rect": [
+              505.27,
+              49.25,
+              71.61,
+              22.75
+            ],
+            "areaRatio": 0.00651,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "rgba(241, 225, 183, 0.133) 0px 1px 0px 0px inset, rgba(2, 10, 15, 0.64) 0px 2px 3px 0px",
+            "font": "11px",
+            "color": "rgb(244, 233, 209)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".battle-caption",
+            "class": "battle-caption",
+            "key": null,
+            "rect": [
+              0,
+              36,
+              260.13,
+              132.2
+            ],
+            "areaRatio": 0.13749,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "none",
+            "font": "14px",
+            "color": "rgb(233, 227, 207)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".topbar",
+            "class": "topbar",
+            "key": null,
+            "rect": [
+              0,
+              0,
+              667,
+              36
+            ],
+            "areaRatio": 0.096,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "rgba(245, 221, 161, 0.165) 0px 1px 0px 0px inset, rgba(2, 11, 16, 0.627) 0px 4px 12px 0px",
+            "font": "14px",
+            "color": "rgb(233, 227, 207)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".combat-actions",
+            "class": "combat-actions",
+            "key": null,
+            "rect": [
+              561,
+              246,
+              100,
+              127
+            ],
+            "areaRatio": 0.05077,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "none",
+            "font": "14px",
+            "color": "rgb(233, 227, 207)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".hand .card",
+            "class": "card ember rare upgraded",
+            "key": "pulsebraid",
+            "rect": [
+              49.82,
+              257.66,
+              101.05,
+              115.84
+            ],
+            "areaRatio": 0.0468,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "rgba(2, 10, 16, 0.737) 0px 5px 8px 0px, rgb(6, 21, 28) 0px 0px 0px 1px inset",
+            "font": "14px",
+            "color": "rgb(225, 220, 195)",
+            "background": "rgb(21, 44, 50)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".hand .card",
+            "class": "card ember common",
+            "key": "loopflare",
+            "rect": [
+              153.05,
+              255.79,
+              98.25,
+              113.46
+            ],
+            "areaRatio": 0.04457,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "rgba(2, 10, 16, 0.737) 0px 5px 8px 0px, rgb(6, 21, 28) 0px 0px 0px 1px inset",
+            "font": "14px",
+            "color": "rgb(225, 220, 195)",
+            "background": "rgb(21, 44, 50)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".hand .card",
+            "class": "card guard common upgraded",
+            "key": "cinderorbit",
+            "rect": [
+              256.31,
+              256,
+              95.38,
+              111
+            ],
+            "areaRatio": 0.04233,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "rgba(2, 10, 16, 0.737) 0px 5px 8px 0px, rgb(6, 21, 28) 0px 0px 0px 1px inset",
+            "font": "14px",
+            "color": "rgb(225, 220, 195)",
+            "background": "rgb(19, 33, 34)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".hand .card",
+            "class": "card guard colorless neutral common",
+            "key": "ashloop",
+            "rect": [
+              356.7,
+              255.79,
+              98.25,
+              113.46
+            ],
+            "areaRatio": 0.04457,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "rgba(2, 10, 16, 0.737) 0px 5px 8px 0px, rgb(6, 21, 28) 0px 0px 0px 1px inset",
+            "font": "14px",
+            "color": "rgb(225, 220, 195)",
+            "background": "rgb(19, 33, 34)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".hand .card",
+            "class": "card ember common",
+            "key": "emberpulse",
+            "rect": [
+              457.13,
+              257.66,
+              101.05,
+              115.84
+            ],
+            "areaRatio": 0.0468,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "rgba(2, 10, 16, 0.737) 0px 5px 8px 0px, rgb(6, 21, 28) 0px 0px 0px 1px inset",
+            "font": "14px",
+            "color": "rgb(225, 220, 195)",
+            "background": "rgb(21, 44, 50)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".hand .card-art",
+            "class": "card-art",
+            "key": null,
+            "rect": [
+              50.92,
+              259.71,
+              98.9,
+              112.74
+            ],
+            "areaRatio": 0.04458,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "rgba(255, 242, 199, 0.32) 0px 2px 1px 0px inset, rgba(2, 17, 20, 0.57) 0px -3px 0px 0px inset, rgba(5, 14, 21, 0.55) 0px 0px 12px 0px inset",
+            "font": "14px",
+            "color": "rgb(225, 220, 195)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".hand .card-art",
+            "class": "card-art",
+            "key": null,
+            "rect": [
+              154.07,
+              256.82,
+              96.2,
+              111.41
+            ],
+            "areaRatio": 0.04285,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "rgba(255, 242, 199, 0.32) 0px 2px 1px 0px inset, rgba(2, 17, 20, 0.57) 0px -3px 0px 0px inset, rgba(5, 14, 21, 0.55) 0px 0px 12px 0px inset",
+            "font": "14px",
+            "color": "rgb(225, 220, 195)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".hand .card-art",
+            "class": "card-art",
+            "key": null,
+            "rect": [
+              257.31,
+              258,
+              93.38,
+              108
+            ],
+            "areaRatio": 0.04032,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "rgba(255, 242, 199, 0.32) 0px 2px 1px 0px inset, rgba(2, 17, 20, 0.57) 0px -3px 0px 0px inset, rgba(5, 14, 21, 0.55) 0px 0px 12px 0px inset",
+            "font": "14px",
+            "color": "rgb(225, 220, 195)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".hand .card-art",
+            "class": "card-art",
+            "key": null,
+            "rect": [
+              357.73,
+              256.82,
+              96.2,
+              111.41
+            ],
+            "areaRatio": 0.04285,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "rgba(255, 242, 199, 0.32) 0px 2px 1px 0px inset, rgba(2, 17, 20, 0.57) 0px -3px 0px 0px inset, rgba(5, 14, 21, 0.55) 0px 0px 12px 0px inset",
+            "font": "14px",
+            "color": "rgb(225, 220, 195)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".hand .card-art",
+            "class": "card-art",
+            "key": null,
+            "rect": [
+              458.18,
+              258.71,
+              98.95,
+              113.74
+            ],
+            "areaRatio": 0.045,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "rgba(255, 242, 199, 0.32) 0px 2px 1px 0px inset, rgba(2, 17, 20, 0.57) 0px -3px 0px 0px inset, rgba(5, 14, 21, 0.55) 0px 0px 12px 0px inset",
+            "font": "14px",
+            "color": "rgb(225, 220, 195)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".hand .card-art img",
+            "class": "pulse-face",
+            "key": null,
+            "rect": [
+              50.92,
+              259.71,
+              98.9,
+              112.74
+            ],
+            "areaRatio": 0.04458,
+            "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "none",
+            "font": "14px",
+            "color": "rgb(225, 220, 195)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "cover"
+          },
+          {
+            "selector": ".hand .card-art img",
+            "class": "pulse-face",
+            "key": null,
+            "rect": [
+              154.07,
+              256.82,
+              96.2,
+              111.41
+            ],
+            "areaRatio": 0.04285,
+            "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "none",
+            "font": "14px",
+            "color": "rgb(225, 220, 195)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "cover"
+          },
+          {
+            "selector": ".hand .card-art img",
+            "class": "pulse-face",
+            "key": null,
+            "rect": [
+              257.31,
+              258,
+              93.38,
+              108
+            ],
+            "areaRatio": 0.04032,
+            "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "none",
+            "font": "14px",
+            "color": "rgb(225, 220, 195)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "cover"
+          },
+          {
+            "selector": ".hand .card-art img",
+            "class": "pulse-face",
+            "key": null,
+            "rect": [
+              357.73,
+              256.82,
+              96.2,
+              111.41
+            ],
+            "areaRatio": 0.04285,
+            "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "none",
+            "font": "14px",
+            "color": "rgb(225, 220, 195)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "cover"
+          },
+          {
+            "selector": ".hand .card-art img",
+            "class": "pulse-face",
+            "key": null,
+            "rect": [
+              458.18,
+              258.71,
+              98.95,
+              113.74
+            ],
+            "areaRatio": 0.045,
+            "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "none",
+            "font": "14px",
+            "color": "rgb(225, 220, 195)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "cover"
+          }
+        ],
+        "costly": [
+          {
+            "tag": "I",
+            "cls": "",
+            "pseudo": null,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "screen",
+            "area": 50544
+          },
+          {
+            "tag": "I",
+            "cls": "",
+            "pseudo": null,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "screen",
+            "area": 42469
+          },
+          {
+            "tag": "I",
+            "cls": "v10-status-aura",
+            "pseudo": null,
+            "filter": "blur(3px)",
+            "backdrop": "none",
+            "blend": "screen",
+            "area": 10600
+          },
+          {
+            "tag": "I",
+            "cls": "v10-status-aura",
+            "pseudo": null,
+            "filter": "blur(3px)",
+            "backdrop": "none",
+            "blend": "screen",
+            "area": 14794
+          },
+          {
+            "tag": "IMG",
+            "cls": "pulse-face",
+            "pseudo": null,
+            "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+            "backdrop": "none",
+            "blend": "normal",
+            "area": 11150
+          },
+          {
+            "tag": "IMG",
+            "cls": "pulse-face",
+            "pseudo": null,
+            "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+            "backdrop": "none",
+            "blend": "normal",
+            "area": 10717
+          },
+          {
+            "tag": "IMG",
+            "cls": "pulse-face",
+            "pseudo": null,
+            "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+            "backdrop": "none",
+            "blend": "normal",
+            "area": 10085
+          },
+          {
+            "tag": "IMG",
+            "cls": "pulse-face",
+            "pseudo": null,
+            "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+            "backdrop": "none",
+            "blend": "normal",
+            "area": 10717
+          },
+          {
+            "tag": "IMG",
+            "cls": "pulse-face",
+            "pseudo": null,
+            "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+            "backdrop": "none",
+            "blend": "normal",
+            "area": 11255
+          }
+        ]
+      },
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "file": "shots/v17-integration/integration/hand-667.png",
+      "bytes": 352179,
+      "sha256": "c55c029bb9caff2478ae26d130c158379a9b4710b544bb220fa435cdc98581fc"
+    },
+    {
+      "edition": "integration",
+      "name": "menu",
+      "layout": {
+        "checked": 2,
+        "outside": [],
+        "hits": [],
+        "overflow": [],
+        "actors": [],
+        "costly": [
+          {
+            "tag": "IMG",
+            "cls": "",
+            "pseudo": null,
+            "filter": "saturate(0.6) brightness(0.64)",
+            "backdrop": "none",
+            "blend": "normal",
+            "area": 329160
+          }
+        ]
+      },
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "file": "shots/v17-integration/integration/menu-844.png",
+      "bytes": 480528,
+      "sha256": "dabcd4bdb41fecb07678cd46f8b02a09a3382b7ebc33c47a94e150136878e8df"
+    },
+    {
+      "edition": "integration",
+      "name": "combat",
+      "layout": {
+        "checked": 20,
+        "outside": [],
+        "hits": [],
+        "overflow": [],
+        "actors": [
+          {
+            "selector": ".hero .portrait",
+            "class": "portrait",
+            "key": null,
+            "rect": [
+              108.44,
+              80,
+              145,
+              116
+            ],
+            "areaRatio": 0.0511,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "none",
+            "font": "14px",
+            "color": "rgb(233, 227, 207)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".enemy .portrait",
+            "class": "portrait",
+            "key": null,
+            "rect": [
+              413.45,
+              60,
+              165,
+              136
+            ],
+            "areaRatio": 0.06817,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "none",
+            "font": "14px",
+            "color": "rgb(233, 227, 207)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".enemy .portrait",
+            "class": "portrait",
+            "key": null,
+            "rect": [
+              610.45,
+              60,
+              165,
+              136
+            ],
+            "areaRatio": 0.06817,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "none",
+            "font": "14px",
+            "color": "rgb(233, 227, 207)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".hero .portrait>img",
+            "class": "",
+            "key": null,
+            "rect": [
+              98.93,
+              64.78,
+              164.02,
+              131.22
+            ],
+            "areaRatio": 0.06539,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "none",
+            "font": "14px",
+            "color": "rgb(233, 227, 207)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "contain"
+          },
+          {
+            "selector": ".enemy .portrait>img",
+            "class": "",
+            "key": null,
+            "rect": [
+              410.57,
+              60,
+              170.77,
+              136
+            ],
+            "areaRatio": 0.07056,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "none",
+            "font": "14px",
+            "color": "rgb(233, 227, 207)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "contain"
+          },
+          {
+            "selector": ".enemy .portrait>img",
+            "class": "",
+            "key": null,
+            "rect": [
+              607.57,
+              60,
+              170.77,
+              136
+            ],
+            "areaRatio": 0.07056,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "none",
+            "font": "14px",
+            "color": "rgb(233, 227, 207)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "contain"
+          },
+          {
+            "selector": ".intent",
+            "class": "intent hostile",
+            "key": null,
+            "rect": [
+              504.6,
+              68,
+              91.58,
+              22.75
+            ],
+            "areaRatio": 0.00633,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "rgba(241, 225, 183, 0.133) 0px 1px 0px 0px inset, rgba(2, 10, 15, 0.64) 0px 2px 3px 0px",
+            "font": "11px",
+            "color": "rgb(255, 227, 180)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".intent",
+            "class": "intent ",
+            "key": null,
+            "rect": [
+              711.59,
+              68,
+              71.61,
+              22.75
+            ],
+            "areaRatio": 0.00495,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "rgba(241, 225, 183, 0.133) 0px 1px 0px 0px inset, rgba(2, 10, 15, 0.64) 0px 2px 3px 0px",
+            "font": "11px",
+            "color": "rgb(244, 233, 209)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".battle-caption",
+            "class": "battle-caption",
+            "key": null,
+            "rect": [
+              0,
+              36,
+              844,
+              20
+            ],
+            "areaRatio": 0.05128,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "none",
+            "font": "14px",
+            "color": "rgb(233, 227, 207)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".topbar",
+            "class": "topbar",
+            "key": null,
+            "rect": [
+              0,
+              0,
+              844,
+              36
+            ],
+            "areaRatio": 0.09231,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "rgba(245, 221, 161, 0.165) 0px 1px 0px 0px inset, rgba(2, 11, 16, 0.627) 0px 4px 12px 0px",
+            "font": "14px",
+            "color": "rgb(233, 227, 207)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".combat-actions",
+            "class": "combat-actions",
+            "key": null,
+            "rect": [
+              715,
+              261,
+              119,
+              127
+            ],
+            "areaRatio": 0.04591,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "none",
+            "font": "14px",
+            "color": "rgb(233, 227, 207)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".hand .card",
+            "class": "card guard common",
+            "key": "oathsalvage",
+            "rect": [
+              73.27,
+              272.12,
+              121.65,
+              116.92
+            ],
+            "areaRatio": 0.04321,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "rgba(2, 10, 16, 0.737) 0px 5px 8px 0px, rgb(6, 21, 28) 0px 0px 0px 1px inset",
+            "font": "14px",
+            "color": "rgb(225, 220, 195)",
+            "background": "rgb(19, 33, 34)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".hand .card",
+            "class": "card guard common",
+            "key": "guard",
+            "rect": [
+              201.11,
+              270.52,
+              118.87,
+              114
+            ],
+            "areaRatio": 0.04117,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "rgba(2, 10, 16, 0.737) 0px 5px 8px 0px, rgb(6, 21, 28) 0px 0px 0px 1px inset",
+            "font": "14px",
+            "color": "rgb(225, 220, 195)",
+            "background": "rgb(19, 33, 34)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".hand .card",
+            "class": "card guard common",
+            "key": "ashwall",
+            "rect": [
+              329,
+              271,
+              116,
+              111
+            ],
+            "areaRatio": 0.03912,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "rgba(2, 10, 16, 0.737) 0px 5px 8px 0px, rgb(6, 21, 28) 0px 0px 0px 1px inset",
+            "font": "14px",
+            "color": "rgb(225, 220, 195)",
+            "background": "rgb(19, 33, 34)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".hand .card",
+            "class": "card ember common",
+            "key": "cleave",
+            "rect": [
+              454.02,
+              270.52,
+              118.87,
+              114
+            ],
+            "areaRatio": 0.04117,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "rgba(2, 10, 16, 0.737) 0px 5px 8px 0px, rgb(6, 21, 28) 0px 0px 0px 1px inset",
+            "font": "14px",
+            "color": "rgb(225, 220, 195)",
+            "background": "rgb(21, 44, 50)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".hand .card",
+            "class": "card ember common",
+            "key": "firstspark",
+            "rect": [
+              579.08,
+              272.12,
+              121.65,
+              116.92
+            ],
+            "areaRatio": 0.04321,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "rgba(2, 10, 16, 0.737) 0px 5px 8px 0px, rgb(6, 21, 28) 0px 0px 0px 1px inset",
+            "font": "14px",
+            "color": "rgb(225, 220, 195)",
+            "background": "rgb(21, 44, 50)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".hand .card-art",
+            "class": "card-art",
+            "key": null,
+            "rect": [
+              74.32,
+              273.17,
+              119.55,
+              114.82
+            ],
+            "areaRatio": 0.0417,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "rgba(255, 242, 199, 0.32) 0px 2px 1px 0px inset, rgba(2, 17, 20, 0.57) 0px -3px 0px 0px inset, rgba(5, 14, 21, 0.55) 0px 0px 12px 0px inset",
+            "font": "14px",
+            "color": "rgb(225, 220, 195)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".hand .card-art",
+            "class": "card-art",
+            "key": null,
+            "rect": [
+              202.14,
+              271.55,
+              116.81,
+              111.95
+            ],
+            "areaRatio": 0.03973,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "rgba(255, 242, 199, 0.32) 0px 2px 1px 0px inset, rgba(2, 17, 20, 0.57) 0px -3px 0px 0px inset, rgba(5, 14, 21, 0.55) 0px 0px 12px 0px inset",
+            "font": "14px",
+            "color": "rgb(225, 220, 195)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".hand .card-art",
+            "class": "card-art",
+            "key": null,
+            "rect": [
+              330,
+              272,
+              114,
+              109
+            ],
+            "areaRatio": 0.03775,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "rgba(255, 242, 199, 0.32) 0px 2px 1px 0px inset, rgba(2, 17, 20, 0.57) 0px -3px 0px 0px inset, rgba(5, 14, 21, 0.55) 0px 0px 12px 0px inset",
+            "font": "14px",
+            "color": "rgb(225, 220, 195)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".hand .card-art",
+            "class": "card-art",
+            "key": null,
+            "rect": [
+              455.05,
+              271.55,
+              116.81,
+              111.95
+            ],
+            "areaRatio": 0.03973,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "rgba(255, 242, 199, 0.32) 0px 2px 1px 0px inset, rgba(2, 17, 20, 0.57) 0px -3px 0px 0px inset, rgba(5, 14, 21, 0.55) 0px 0px 12px 0px inset",
+            "font": "14px",
+            "color": "rgb(225, 220, 195)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".hand .card-art",
+            "class": "card-art",
+            "key": null,
+            "rect": [
+              580.13,
+              273.17,
+              119.55,
+              114.82
+            ],
+            "areaRatio": 0.0417,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "rgba(255, 242, 199, 0.32) 0px 2px 1px 0px inset, rgba(2, 17, 20, 0.57) 0px -3px 0px 0px inset, rgba(5, 14, 21, 0.55) 0px 0px 12px 0px inset",
+            "font": "14px",
+            "color": "rgb(225, 220, 195)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".hand .card-art img",
+            "class": "",
+            "key": null,
+            "rect": [
+              74.32,
+              273.17,
+              119.55,
+              114.82
+            ],
+            "areaRatio": 0.0417,
+            "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "none",
+            "font": "14px",
+            "color": "rgb(225, 220, 195)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "cover"
+          },
+          {
+            "selector": ".hand .card-art img",
+            "class": "",
+            "key": null,
+            "rect": [
+              202.14,
+              271.55,
+              116.81,
+              111.95
+            ],
+            "areaRatio": 0.03973,
+            "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "none",
+            "font": "14px",
+            "color": "rgb(225, 220, 195)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "cover"
+          },
+          {
+            "selector": ".hand .card-art img",
+            "class": "",
+            "key": null,
+            "rect": [
+              330,
+              272,
+              114,
+              109
+            ],
+            "areaRatio": 0.03775,
+            "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "none",
+            "font": "14px",
+            "color": "rgb(225, 220, 195)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "cover"
+          },
+          {
+            "selector": ".hand .card-art img",
+            "class": "",
+            "key": null,
+            "rect": [
+              455.05,
+              271.55,
+              116.81,
+              111.95
+            ],
+            "areaRatio": 0.03973,
+            "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "none",
+            "font": "14px",
+            "color": "rgb(225, 220, 195)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "cover"
+          },
+          {
+            "selector": ".hand .card-art img",
+            "class": "",
+            "key": null,
+            "rect": [
+              580.13,
+              273.17,
+              119.55,
+              114.82
+            ],
+            "areaRatio": 0.0417,
+            "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "none",
+            "font": "14px",
+            "color": "rgb(225, 220, 195)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "cover"
+          }
+        ],
+        "costly": [
+          {
+            "tag": "I",
+            "cls": "",
+            "pseudo": null,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "screen",
+            "area": 66781
+          },
+          {
+            "tag": "I",
+            "cls": "",
+            "pseudo": null,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "screen",
+            "area": 56117
+          },
+          {
+            "tag": "IMG",
+            "cls": "",
+            "pseudo": null,
+            "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+            "backdrop": "none",
+            "blend": "normal",
+            "area": 13726
+          },
+          {
+            "tag": "IMG",
+            "cls": "",
+            "pseudo": null,
+            "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+            "backdrop": "none",
+            "blend": "normal",
+            "area": 13077
+          },
+          {
+            "tag": "IMG",
+            "cls": "",
+            "pseudo": null,
+            "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+            "backdrop": "none",
+            "blend": "normal",
+            "area": 12426
+          },
+          {
+            "tag": "IMG",
+            "cls": "",
+            "pseudo": null,
+            "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+            "backdrop": "none",
+            "blend": "normal",
+            "area": 13077
+          },
+          {
+            "tag": "IMG",
+            "cls": "",
+            "pseudo": null,
+            "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+            "backdrop": "none",
+            "blend": "normal",
+            "area": 13726
+          }
+        ]
+      },
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "file": "shots/v17-integration/integration/combat-844.png",
+      "bytes": 420238,
+      "sha256": "5a56c0a89b51d0cd65599986f1383089c57df3ba392ded636cd2c14c544931a3"
+    },
+    {
+      "edition": "integration",
+      "name": "hand",
+      "layout": {
+        "checked": 24,
+        "outside": [],
+        "hits": [],
+        "overflow": [],
+        "actors": [
+          {
+            "selector": ".hero .portrait",
+            "class": "portrait",
+            "key": null,
+            "rect": [
+              108.44,
+              74,
+              145,
+              116
+            ],
+            "areaRatio": 0.0511,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "none",
+            "font": "14px",
+            "color": "rgb(233, 227, 207)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".enemy .portrait",
+            "class": "portrait",
+            "key": null,
+            "rect": [
+              413.45,
+              54,
+              165,
+              136
+            ],
+            "areaRatio": 0.06817,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "none",
+            "font": "14px",
+            "color": "rgb(233, 227, 207)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".enemy .portrait",
+            "class": "portrait",
+            "key": null,
+            "rect": [
+              610.45,
+              60,
+              165,
+              136
+            ],
+            "areaRatio": 0.06817,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "none",
+            "font": "14px",
+            "color": "rgb(233, 227, 207)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".hero .portrait>img",
+            "class": "",
+            "key": null,
+            "rect": [
+              98.93,
+              58.78,
+              164.02,
+              131.22
+            ],
+            "areaRatio": 0.06539,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "none",
+            "font": "14px",
+            "color": "rgb(233, 227, 207)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "contain"
+          },
+          {
+            "selector": ".enemy .portrait>img",
+            "class": "",
+            "key": null,
+            "rect": [
+              416.65,
+              59.28,
+              158.6,
+              130.72
+            ],
+            "areaRatio": 0.06299,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "none",
+            "font": "14px",
+            "color": "rgb(233, 227, 207)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "contain"
+          },
+          {
+            "selector": ".enemy .portrait>img",
+            "class": "",
+            "key": null,
+            "rect": [
+              607.57,
+              60,
+              170.77,
+              136
+            ],
+            "areaRatio": 0.07056,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "none",
+            "font": "14px",
+            "color": "rgb(233, 227, 207)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "contain"
+          },
+          {
+            "selector": ".intent",
+            "class": "intent ",
+            "key": null,
+            "rect": [
+              499.51,
+              62,
+              114.98,
+              22
+            ],
+            "areaRatio": 0.00769,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "rgba(241, 225, 183, 0.133) 0px 1px 0px 0px inset, rgba(2, 10, 15, 0.64) 0px 2px 3px 0px",
+            "font": "10px",
+            "color": "rgb(244, 233, 209)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".intent",
+            "class": "intent ",
+            "key": null,
+            "rect": [
+              711.59,
+              68,
+              71.61,
+              22.75
+            ],
+            "areaRatio": 0.00495,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "rgba(241, 225, 183, 0.133) 0px 1px 0px 0px inset, rgba(2, 10, 15, 0.64) 0px 2px 3px 0px",
+            "font": "11px",
+            "color": "rgb(244, 233, 209)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".battle-caption",
+            "class": "battle-caption",
+            "key": null,
+            "rect": [
+              0,
+              36,
+              844,
+              20
+            ],
+            "areaRatio": 0.05128,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "none",
+            "font": "14px",
+            "color": "rgb(233, 227, 207)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".topbar",
+            "class": "topbar",
+            "key": null,
+            "rect": [
+              0,
+              0,
+              844,
+              36
+            ],
+            "areaRatio": 0.09231,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "rgba(245, 221, 161, 0.165) 0px 1px 0px 0px inset, rgba(2, 11, 16, 0.627) 0px 4px 12px 0px",
+            "font": "14px",
+            "color": "rgb(233, 227, 207)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".combat-actions",
+            "class": "combat-actions",
+            "key": null,
+            "rect": [
+              715,
+              261,
+              119,
+              127
+            ],
+            "areaRatio": 0.04591,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "none",
+            "font": "14px",
+            "color": "rgb(233, 227, 207)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".hand .card",
+            "class": "card ember rare upgraded",
+            "key": "pulsebraid",
+            "rect": [
+              73.27,
+              272.12,
+              121.65,
+              116.92
+            ],
+            "areaRatio": 0.04321,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "rgba(2, 10, 16, 0.737) 0px 5px 8px 0px, rgb(6, 21, 28) 0px 0px 0px 1px inset",
+            "font": "14px",
+            "color": "rgb(225, 220, 195)",
+            "background": "rgb(21, 44, 50)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".hand .card",
+            "class": "card ember common",
+            "key": "loopflare",
+            "rect": [
+              201.11,
+              270.52,
+              118.87,
+              114
+            ],
+            "areaRatio": 0.04117,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "rgba(2, 10, 16, 0.737) 0px 5px 8px 0px, rgb(6, 21, 28) 0px 0px 0px 1px inset",
+            "font": "14px",
+            "color": "rgb(225, 220, 195)",
+            "background": "rgb(21, 44, 50)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".hand .card",
+            "class": "card guard common upgraded",
+            "key": "cinderorbit",
+            "rect": [
+              329,
+              271,
+              116,
+              111
+            ],
+            "areaRatio": 0.03912,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "rgba(2, 10, 16, 0.737) 0px 5px 8px 0px, rgb(6, 21, 28) 0px 0px 0px 1px inset",
+            "font": "14px",
+            "color": "rgb(225, 220, 195)",
+            "background": "rgb(19, 33, 34)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".hand .card",
+            "class": "card guard colorless neutral common",
+            "key": "ashloop",
+            "rect": [
+              454.02,
+              270.52,
+              118.87,
+              114
+            ],
+            "areaRatio": 0.04117,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "rgba(2, 10, 16, 0.737) 0px 5px 8px 0px, rgb(6, 21, 28) 0px 0px 0px 1px inset",
+            "font": "14px",
+            "color": "rgb(225, 220, 195)",
+            "background": "rgb(19, 33, 34)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".hand .card",
+            "class": "card ember common",
+            "key": "emberpulse",
+            "rect": [
+              579.08,
+              272.12,
+              121.65,
+              116.92
+            ],
+            "areaRatio": 0.04321,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "rgba(2, 10, 16, 0.737) 0px 5px 8px 0px, rgb(6, 21, 28) 0px 0px 0px 1px inset",
+            "font": "14px",
+            "color": "rgb(225, 220, 195)",
+            "background": "rgb(21, 44, 50)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".hand .card-art",
+            "class": "card-art",
+            "key": null,
+            "rect": [
+              74.37,
+              274.17,
+              119.5,
+              113.82
+            ],
+            "areaRatio": 0.04132,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "rgba(255, 242, 199, 0.32) 0px 2px 1px 0px inset, rgba(2, 17, 20, 0.57) 0px -3px 0px 0px inset, rgba(5, 14, 21, 0.55) 0px 0px 12px 0px inset",
+            "font": "14px",
+            "color": "rgb(225, 220, 195)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".hand .card-art",
+            "class": "card-art",
+            "key": null,
+            "rect": [
+              202.14,
+              271.55,
+              116.81,
+              111.95
+            ],
+            "areaRatio": 0.03973,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "rgba(255, 242, 199, 0.32) 0px 2px 1px 0px inset, rgba(2, 17, 20, 0.57) 0px -3px 0px 0px inset, rgba(5, 14, 21, 0.55) 0px 0px 12px 0px inset",
+            "font": "14px",
+            "color": "rgb(225, 220, 195)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".hand .card-art",
+            "class": "card-art",
+            "key": null,
+            "rect": [
+              330,
+              273,
+              114,
+              108
+            ],
+            "areaRatio": 0.0374,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "rgba(255, 242, 199, 0.32) 0px 2px 1px 0px inset, rgba(2, 17, 20, 0.57) 0px -3px 0px 0px inset, rgba(5, 14, 21, 0.55) 0px 0px 12px 0px inset",
+            "font": "14px",
+            "color": "rgb(225, 220, 195)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".hand .card-art",
+            "class": "card-art",
+            "key": null,
+            "rect": [
+              455.05,
+              271.55,
+              116.81,
+              111.95
+            ],
+            "areaRatio": 0.03973,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "rgba(255, 242, 199, 0.32) 0px 2px 1px 0px inset, rgba(2, 17, 20, 0.57) 0px -3px 0px 0px inset, rgba(5, 14, 21, 0.55) 0px 0px 12px 0px inset",
+            "font": "14px",
+            "color": "rgb(225, 220, 195)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".hand .card-art",
+            "class": "card-art",
+            "key": null,
+            "rect": [
+              580.13,
+              273.17,
+              119.55,
+              114.82
+            ],
+            "areaRatio": 0.0417,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "rgba(255, 242, 199, 0.32) 0px 2px 1px 0px inset, rgba(2, 17, 20, 0.57) 0px -3px 0px 0px inset, rgba(5, 14, 21, 0.55) 0px 0px 12px 0px inset",
+            "font": "14px",
+            "color": "rgb(225, 220, 195)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".hand .card-art img",
+            "class": "pulse-face",
+            "key": null,
+            "rect": [
+              74.37,
+              274.17,
+              119.5,
+              113.82
+            ],
+            "areaRatio": 0.04132,
+            "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "none",
+            "font": "14px",
+            "color": "rgb(225, 220, 195)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "cover"
+          },
+          {
+            "selector": ".hand .card-art img",
+            "class": "pulse-face",
+            "key": null,
+            "rect": [
+              202.14,
+              271.55,
+              116.81,
+              111.95
+            ],
+            "areaRatio": 0.03973,
+            "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "none",
+            "font": "14px",
+            "color": "rgb(225, 220, 195)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "cover"
+          },
+          {
+            "selector": ".hand .card-art img",
+            "class": "pulse-face",
+            "key": null,
+            "rect": [
+              330,
+              273,
+              114,
+              108
+            ],
+            "areaRatio": 0.0374,
+            "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "none",
+            "font": "14px",
+            "color": "rgb(225, 220, 195)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "cover"
+          },
+          {
+            "selector": ".hand .card-art img",
+            "class": "pulse-face",
+            "key": null,
+            "rect": [
+              455.05,
+              271.55,
+              116.81,
+              111.95
+            ],
+            "areaRatio": 0.03973,
+            "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "none",
+            "font": "14px",
+            "color": "rgb(225, 220, 195)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "cover"
+          },
+          {
+            "selector": ".hand .card-art img",
+            "class": "pulse-face",
+            "key": null,
+            "rect": [
+              580.13,
+              273.17,
+              119.55,
+              114.82
+            ],
+            "areaRatio": 0.0417,
+            "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "none",
+            "font": "14px",
+            "color": "rgb(225, 220, 195)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "cover"
+          }
+        ],
+        "costly": [
+          {
+            "tag": "I",
+            "cls": "",
+            "pseudo": null,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "screen",
+            "area": 66781
+          },
+          {
+            "tag": "I",
+            "cls": "",
+            "pseudo": null,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "screen",
+            "area": 56117
+          },
+          {
+            "tag": "I",
+            "cls": "v10-status-aura",
+            "pseudo": null,
+            "filter": "blur(3px)",
+            "backdrop": "none",
+            "blend": "screen",
+            "area": 11109
+          },
+          {
+            "tag": "I",
+            "cls": "v10-status-aura",
+            "pseudo": null,
+            "filter": "blur(3px)",
+            "backdrop": "none",
+            "blend": "screen",
+            "area": 14821
+          },
+          {
+            "tag": "IMG",
+            "cls": "pulse-face",
+            "pseudo": null,
+            "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+            "backdrop": "none",
+            "blend": "normal",
+            "area": 13601
+          },
+          {
+            "tag": "IMG",
+            "cls": "pulse-face",
+            "pseudo": null,
+            "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+            "backdrop": "none",
+            "blend": "normal",
+            "area": 13077
+          },
+          {
+            "tag": "IMG",
+            "cls": "pulse-face",
+            "pseudo": null,
+            "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+            "backdrop": "none",
+            "blend": "normal",
+            "area": 12312
+          },
+          {
+            "tag": "IMG",
+            "cls": "pulse-face",
+            "pseudo": null,
+            "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+            "backdrop": "none",
+            "blend": "normal",
+            "area": 13077
+          },
+          {
+            "tag": "IMG",
+            "cls": "pulse-face",
+            "pseudo": null,
+            "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+            "backdrop": "none",
+            "blend": "normal",
+            "area": 13726
+          }
+        ]
+      },
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "file": "shots/v17-integration/integration/hand-844.png",
+      "bytes": 440169,
+      "sha256": "8b76052ba0b49a2ea35ad0f7cde57899da5137639c9e99daa0f8a91e28a58180"
+    },
+    {
+      "edition": "integration",
+      "name": "combat",
+      "layout": {
+        "checked": 1,
+        "outside": [],
+        "hits": [],
+        "overflow": [],
+        "actors": [
+          {
+            "selector": ".hero .portrait",
+            "class": "portrait",
+            "key": null,
+            "rect": [
+              1.27,
+              283.13,
+              170,
+              211
+            ],
+            "areaRatio": 0.10897,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "none",
+            "font": "14px",
+            "color": "rgb(233, 227, 207)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".enemy .portrait",
+            "class": "portrait",
+            "key": null,
+            "rect": [
+              137.42,
+              249.38,
+              87.73,
+              244.75
+            ],
+            "areaRatio": 0.06524,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "none",
+            "font": "14px",
+            "color": "rgb(233, 227, 207)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".enemy .portrait",
+            "class": "portrait",
+            "key": null,
+            "rect": [
+              267.16,
+              249.38,
+              87.73,
+              244.75
+            ],
+            "areaRatio": 0.06524,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "none",
+            "font": "14px",
+            "color": "rgb(233, 227, 207)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".hero .portrait>img",
+            "class": "",
+            "key": null,
+            "rect": [
+              1.27,
+              283.12,
+              170,
+              211
+            ],
+            "areaRatio": 0.10897,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "none",
+            "font": "14px",
+            "color": "rgb(233, 227, 207)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "contain"
+          },
+          {
+            "selector": ".enemy .portrait>img",
+            "class": "",
+            "key": null,
+            "rect": [
+              135.89,
+              249.37,
+              90.81,
+              244.75
+            ],
+            "areaRatio": 0.06752,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "none",
+            "font": "14px",
+            "color": "rgb(233, 227, 207)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "contain"
+          },
+          {
+            "selector": ".enemy .portrait>img",
+            "class": "",
+            "key": null,
+            "rect": [
+              265.62,
+              249.37,
+              90.81,
+              244.75
+            ],
+            "areaRatio": 0.06752,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "none",
+            "font": "14px",
+            "color": "rgb(233, 227, 207)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "contain"
+          },
+          {
+            "selector": ".intent",
+            "class": "intent hostile",
+            "key": null,
+            "rect": [
+              158.05,
+              257.38,
+              104.36,
+              26
+            ],
+            "areaRatio": 0.00824,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "rgba(241, 225, 183, 0.133) 0px 1px 0px 0px inset, rgba(2, 10, 15, 0.733) 0px 3px 5px 0px",
+            "font": "12px",
+            "color": "rgb(255, 227, 180)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".intent",
+            "class": "intent ",
+            "key": null,
+            "rect": [
+              298.68,
+              257.38,
+              82.58,
+              26
+            ],
+            "areaRatio": 0.00652,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "rgba(241, 225, 183, 0.133) 0px 1px 0px 0px inset, rgba(2, 10, 15, 0.733) 0px 3px 5px 0px",
+            "font": "12px",
+            "color": "rgb(244, 233, 209)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".battle-caption",
+            "class": "battle-caption",
+            "key": null,
+            "rect": [
+              0,
+              85,
+              390,
+              49
+            ],
+            "areaRatio": 0.05806,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "none",
+            "font": "14px",
+            "color": "rgb(233, 227, 207)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".topbar",
+            "class": "topbar",
+            "key": null,
+            "rect": [
+              0,
+              0,
+              390,
+              85
+            ],
+            "areaRatio": 0.10071,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "rgba(245, 221, 161, 0.165) 0px 1px 0px 0px inset, rgba(2, 11, 16, 0.627) 0px 4px 12px 0px",
+            "font": "14px",
+            "color": "rgb(233, 227, 207)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".combat-actions",
+            "class": "combat-actions",
+            "key": null,
+            "rect": [
+              826,
+              616,
+              92,
+              198
+            ],
+            "areaRatio": 0.05534,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "none",
+            "font": "14px",
+            "color": "rgb(233, 227, 207)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".hand .card",
+            "class": "card guard common",
+            "key": "oathsalvage",
+            "rect": [
+              50.1,
+              634.47,
+              152.8,
+              179.3
+            ],
+            "areaRatio": 0.08324,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "rgba(2, 10, 16, 0.737) 0px 5px 8px 0px, rgb(6, 21, 28) 0px 0px 0px 1px inset",
+            "font": "14px",
+            "color": "rgb(225, 220, 195)",
+            "background": "rgb(19, 33, 34)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".hand .card",
+            "class": "card guard common",
+            "key": "guard",
+            "rect": [
+              207.52,
+              633.17,
+              148.45,
+              175.71
+            ],
+            "areaRatio": 0.07925,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "rgba(2, 10, 16, 0.737) 0px 5px 8px 0px, rgb(6, 21, 28) 0px 0px 0px 1px inset",
+            "font": "14px",
+            "color": "rgb(225, 220, 195)",
+            "background": "rgb(19, 33, 34)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".hand .card",
+            "class": "card guard common",
+            "key": "ashwall",
+            "rect": [
+              365,
+              634,
+              144,
+              172
+            ],
+            "areaRatio": 0.07525,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "rgba(2, 10, 16, 0.737) 0px 5px 8px 0px, rgb(6, 21, 28) 0px 0px 0px 1px inset",
+            "font": "14px",
+            "color": "rgb(225, 220, 195)",
+            "background": "rgb(19, 33, 34)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".hand .card",
+            "class": "card ember common",
+            "key": "cleave",
+            "rect": [
+              518.02,
+              633.17,
+              148.45,
+              175.71
+            ],
+            "areaRatio": 0.07925,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "rgba(2, 10, 16, 0.737) 0px 5px 8px 0px, rgb(6, 21, 28) 0px 0px 0px 1px inset",
+            "font": "14px",
+            "color": "rgb(225, 220, 195)",
+            "background": "rgb(21, 44, 50)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".hand .card",
+            "class": "card ember common",
+            "key": "firstspark",
+            "rect": [
+              671.1,
+              634.47,
+              152.8,
+              179.3
+            ],
+            "areaRatio": 0.08324,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "rgba(2, 10, 16, 0.737) 0px 5px 8px 0px, rgb(6, 21, 28) 0px 0px 0px 1px inset",
+            "font": "14px",
+            "color": "rgb(225, 220, 195)",
+            "background": "rgb(21, 44, 50)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".hand .card-art",
+            "class": "card-art",
+            "key": null,
+            "rect": [
+              51.15,
+              635.52,
+              150.7,
+              177.2
+            ],
+            "areaRatio": 0.08113,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "rgba(255, 242, 199, 0.32) 0px 2px 1px 0px inset, rgba(2, 17, 20, 0.57) 0px -3px 0px 0px inset, rgba(5, 14, 21, 0.55) 0px 0px 12px 0px inset",
+            "font": "14px",
+            "color": "rgb(225, 220, 195)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".hand .card-art",
+            "class": "card-art",
+            "key": null,
+            "rect": [
+              208.55,
+              634.2,
+              146.4,
+              173.66
+            ],
+            "areaRatio": 0.07724,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "rgba(255, 242, 199, 0.32) 0px 2px 1px 0px inset, rgba(2, 17, 20, 0.57) 0px -3px 0px 0px inset, rgba(5, 14, 21, 0.55) 0px 0px 12px 0px inset",
+            "font": "14px",
+            "color": "rgb(225, 220, 195)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".hand .card-art",
+            "class": "card-art",
+            "key": null,
+            "rect": [
+              366,
+              635,
+              142,
+              170
+            ],
+            "areaRatio": 0.07334,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "rgba(255, 242, 199, 0.32) 0px 2px 1px 0px inset, rgba(2, 17, 20, 0.57) 0px -3px 0px 0px inset, rgba(5, 14, 21, 0.55) 0px 0px 12px 0px inset",
+            "font": "14px",
+            "color": "rgb(225, 220, 195)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".hand .card-art",
+            "class": "card-art",
+            "key": null,
+            "rect": [
+              519.05,
+              634.2,
+              146.4,
+              173.66
+            ],
+            "areaRatio": 0.07724,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "rgba(255, 242, 199, 0.32) 0px 2px 1px 0px inset, rgba(2, 17, 20, 0.57) 0px -3px 0px 0px inset, rgba(5, 14, 21, 0.55) 0px 0px 12px 0px inset",
+            "font": "14px",
+            "color": "rgb(225, 220, 195)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".hand .card-art",
+            "class": "card-art",
+            "key": null,
+            "rect": [
+              672.15,
+              635.52,
+              150.7,
+              177.2
+            ],
+            "areaRatio": 0.08113,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "rgba(255, 242, 199, 0.32) 0px 2px 1px 0px inset, rgba(2, 17, 20, 0.57) 0px -3px 0px 0px inset, rgba(5, 14, 21, 0.55) 0px 0px 12px 0px inset",
+            "font": "14px",
+            "color": "rgb(225, 220, 195)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".hand .card-art img",
+            "class": "",
+            "key": null,
+            "rect": [
+              51.15,
+              635.52,
+              150.7,
+              177.2
+            ],
+            "areaRatio": 0.08113,
+            "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "none",
+            "font": "14px",
+            "color": "rgb(225, 220, 195)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "cover"
+          },
+          {
+            "selector": ".hand .card-art img",
+            "class": "",
+            "key": null,
+            "rect": [
+              208.55,
+              634.2,
+              146.4,
+              173.66
+            ],
+            "areaRatio": 0.07724,
+            "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "none",
+            "font": "14px",
+            "color": "rgb(225, 220, 195)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "cover"
+          },
+          {
+            "selector": ".hand .card-art img",
+            "class": "",
+            "key": null,
+            "rect": [
+              366,
+              635,
+              142,
+              170
+            ],
+            "areaRatio": 0.07334,
+            "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "none",
+            "font": "14px",
+            "color": "rgb(225, 220, 195)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "cover"
+          },
+          {
+            "selector": ".hand .card-art img",
+            "class": "",
+            "key": null,
+            "rect": [
+              519.05,
+              634.2,
+              146.4,
+              173.66
+            ],
+            "areaRatio": 0.07724,
+            "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "none",
+            "font": "14px",
+            "color": "rgb(225, 220, 195)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "cover"
+          },
+          {
+            "selector": ".hand .card-art img",
+            "class": "",
+            "key": null,
+            "rect": [
+              672.15,
+              635.52,
+              150.7,
+              177.2
+            ],
+            "areaRatio": 0.08113,
+            "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "none",
+            "font": "14px",
+            "color": "rgb(225, 220, 195)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "cover"
+          }
+        ],
+        "costly": [
+          {
+            "tag": "I",
+            "cls": "",
+            "pseudo": null,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "screen",
+            "area": 64246
+          },
+          {
+            "tag": "I",
+            "cls": "",
+            "pseudo": null,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "screen",
+            "area": 53985
+          },
+          {
+            "tag": "DIV",
+            "cls": "combat-ambient",
+            "pseudo": "::before",
+            "filter": "saturate(0.48) brightness(0.5)",
+            "backdrop": "none",
+            "blend": "normal",
+            "area": 287430
+          },
+          {
+            "tag": "IMG",
+            "cls": "",
+            "pseudo": null,
+            "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+            "backdrop": "none",
+            "blend": "normal",
+            "area": 26704
+          },
+          {
+            "tag": "IMG",
+            "cls": "",
+            "pseudo": null,
+            "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+            "backdrop": "none",
+            "blend": "normal",
+            "area": 25424
+          },
+          {
+            "tag": "IMG",
+            "cls": "",
+            "pseudo": null,
+            "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+            "backdrop": "none",
+            "blend": "normal",
+            "area": 24140
+          },
+          {
+            "tag": "IMG",
+            "cls": "",
+            "pseudo": null,
+            "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+            "backdrop": "none",
+            "blend": "normal",
+            "area": 25424
+          },
+          {
+            "tag": "IMG",
+            "cls": "",
+            "pseudo": null,
+            "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+            "backdrop": "none",
+            "blend": "normal",
+            "area": 26704
+          }
+        ]
+      },
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "file": "shots/v17-integration/integration/combat-390.png",
+      "bytes": 387065,
+      "sha256": "4d3bae928c2bf4aaf0da175f243642643b0bd8e95fcdfb3b84da8ae72b74c36c"
+    },
+    {
+      "edition": "integration",
+      "name": "resumed",
+      "layout": {
+        "checked": 20,
+        "outside": [],
+        "hits": [],
+        "overflow": [],
+        "actors": [
+          {
+            "selector": ".hero .portrait",
+            "class": "portrait",
+            "key": null,
+            "rect": [
+              108.44,
+              83,
+              145,
+              116
+            ],
+            "areaRatio": 0.0511,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "none",
+            "font": "14px",
+            "color": "rgb(233, 227, 207)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".enemy .portrait",
+            "class": "portrait",
+            "key": null,
+            "rect": [
+              413.45,
+              63,
+              165,
+              136
+            ],
+            "areaRatio": 0.06817,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "none",
+            "font": "14px",
+            "color": "rgb(233, 227, 207)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".enemy .portrait",
+            "class": "portrait",
+            "key": null,
+            "rect": [
+              610.45,
+              63,
+              165,
+              136
+            ],
+            "areaRatio": 0.06817,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "none",
+            "font": "14px",
+            "color": "rgb(233, 227, 207)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".hero .portrait>img",
+            "class": "",
+            "key": null,
+            "rect": [
+              95.26,
+              61.92,
+              171.35,
+              137.08
+            ],
+            "areaRatio": 0.07136,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "none",
+            "font": "14px",
+            "color": "rgb(233, 227, 207)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "contain"
+          },
+          {
+            "selector": ".enemy .portrait>img",
+            "class": "",
+            "key": null,
+            "rect": [
+              406.61,
+              56.7,
+              178.68,
+              142.3
+            ],
+            "areaRatio": 0.07724,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "none",
+            "font": "14px",
+            "color": "rgb(233, 227, 207)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "contain"
+          },
+          {
+            "selector": ".enemy .portrait>img",
+            "class": "",
+            "key": null,
+            "rect": [
+              603.61,
+              56.7,
+              178.68,
+              142.3
+            ],
+            "areaRatio": 0.07724,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "none",
+            "font": "14px",
+            "color": "rgb(233, 227, 207)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "contain"
+          },
+          {
+            "selector": ".intent",
+            "class": "intent hostile",
+            "key": null,
+            "rect": [
+              504.6,
+              71,
+              91.58,
+              22.75
+            ],
+            "areaRatio": 0.00633,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "rgba(241, 225, 183, 0.133) 0px 1px 0px 0px inset, rgba(2, 10, 15, 0.64) 0px 2px 3px 0px",
+            "font": "11px",
+            "color": "rgb(255, 227, 180)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".intent",
+            "class": "intent ",
+            "key": null,
+            "rect": [
+              711.59,
+              71,
+              71.61,
+              22.75
+            ],
+            "areaRatio": 0.00495,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "rgba(241, 225, 183, 0.133) 0px 1px 0px 0px inset, rgba(2, 10, 15, 0.64) 0px 2px 3px 0px",
+            "font": "11px",
+            "color": "rgb(244, 233, 209)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".battle-caption",
+            "class": "battle-caption",
+            "key": null,
+            "rect": [
+              0,
+              36,
+              844,
+              20
+            ],
+            "areaRatio": 0.05128,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "none",
+            "font": "14px",
+            "color": "rgb(233, 227, 207)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".topbar",
+            "class": "topbar",
+            "key": null,
+            "rect": [
+              0,
+              0,
+              844,
+              36
+            ],
+            "areaRatio": 0.09231,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "rgba(245, 221, 161, 0.165) 0px 1px 0px 0px inset, rgba(2, 11, 16, 0.627) 0px 4px 12px 0px",
+            "font": "14px",
+            "color": "rgb(233, 227, 207)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".combat-actions",
+            "class": "combat-actions",
+            "key": null,
+            "rect": [
+              715,
+              261,
+              119,
+              127
+            ],
+            "areaRatio": 0.04591,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "none",
+            "font": "14px",
+            "color": "rgb(233, 227, 207)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".hand .card",
+            "class": "card guard common",
+            "key": "oathsalvage",
+            "rect": [
+              73.27,
+              272.12,
+              121.65,
+              116.92
+            ],
+            "areaRatio": 0.04321,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "rgba(2, 10, 16, 0.737) 0px 5px 8px 0px, rgb(6, 21, 28) 0px 0px 0px 1px inset",
+            "font": "14px",
+            "color": "rgb(225, 220, 195)",
+            "background": "rgb(19, 33, 34)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".hand .card",
+            "class": "card guard common",
+            "key": "guard",
+            "rect": [
+              201.11,
+              270.52,
+              118.87,
+              114
+            ],
+            "areaRatio": 0.04117,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "rgba(2, 10, 16, 0.737) 0px 5px 8px 0px, rgb(6, 21, 28) 0px 0px 0px 1px inset",
+            "font": "14px",
+            "color": "rgb(225, 220, 195)",
+            "background": "rgb(19, 33, 34)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".hand .card",
+            "class": "card guard common",
+            "key": "ashwall",
+            "rect": [
+              329,
+              271,
+              116,
+              111
+            ],
+            "areaRatio": 0.03912,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "rgba(2, 10, 16, 0.737) 0px 5px 8px 0px, rgb(6, 21, 28) 0px 0px 0px 1px inset",
+            "font": "14px",
+            "color": "rgb(225, 220, 195)",
+            "background": "rgb(19, 33, 34)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".hand .card",
+            "class": "card ember common",
+            "key": "cleave",
+            "rect": [
+              454.02,
+              270.52,
+              118.87,
+              114
+            ],
+            "areaRatio": 0.04117,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "rgba(2, 10, 16, 0.737) 0px 5px 8px 0px, rgb(6, 21, 28) 0px 0px 0px 1px inset",
+            "font": "14px",
+            "color": "rgb(225, 220, 195)",
+            "background": "rgb(21, 44, 50)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".hand .card",
+            "class": "card ember common",
+            "key": "firstspark",
+            "rect": [
+              579.08,
+              272.12,
+              121.65,
+              116.92
+            ],
+            "areaRatio": 0.04321,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "rgba(2, 10, 16, 0.737) 0px 5px 8px 0px, rgb(6, 21, 28) 0px 0px 0px 1px inset",
+            "font": "14px",
+            "color": "rgb(225, 220, 195)",
+            "background": "rgb(21, 44, 50)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".hand .card-art",
+            "class": "card-art",
+            "key": null,
+            "rect": [
+              74.32,
+              273.17,
+              119.55,
+              114.82
+            ],
+            "areaRatio": 0.0417,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "rgba(255, 242, 199, 0.32) 0px 2px 1px 0px inset, rgba(2, 17, 20, 0.57) 0px -3px 0px 0px inset, rgba(5, 14, 21, 0.55) 0px 0px 12px 0px inset",
+            "font": "14px",
+            "color": "rgb(225, 220, 195)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".hand .card-art",
+            "class": "card-art",
+            "key": null,
+            "rect": [
+              202.14,
+              271.55,
+              116.81,
+              111.95
+            ],
+            "areaRatio": 0.03973,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "rgba(255, 242, 199, 0.32) 0px 2px 1px 0px inset, rgba(2, 17, 20, 0.57) 0px -3px 0px 0px inset, rgba(5, 14, 21, 0.55) 0px 0px 12px 0px inset",
+            "font": "14px",
+            "color": "rgb(225, 220, 195)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".hand .card-art",
+            "class": "card-art",
+            "key": null,
+            "rect": [
+              330,
+              272,
+              114,
+              109
+            ],
+            "areaRatio": 0.03775,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "rgba(255, 242, 199, 0.32) 0px 2px 1px 0px inset, rgba(2, 17, 20, 0.57) 0px -3px 0px 0px inset, rgba(5, 14, 21, 0.55) 0px 0px 12px 0px inset",
+            "font": "14px",
+            "color": "rgb(225, 220, 195)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".hand .card-art",
+            "class": "card-art",
+            "key": null,
+            "rect": [
+              455.05,
+              271.55,
+              116.81,
+              111.95
+            ],
+            "areaRatio": 0.03973,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "rgba(255, 242, 199, 0.32) 0px 2px 1px 0px inset, rgba(2, 17, 20, 0.57) 0px -3px 0px 0px inset, rgba(5, 14, 21, 0.55) 0px 0px 12px 0px inset",
+            "font": "14px",
+            "color": "rgb(225, 220, 195)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".hand .card-art",
+            "class": "card-art",
+            "key": null,
+            "rect": [
+              580.13,
+              273.17,
+              119.55,
+              114.82
+            ],
+            "areaRatio": 0.0417,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "rgba(255, 242, 199, 0.32) 0px 2px 1px 0px inset, rgba(2, 17, 20, 0.57) 0px -3px 0px 0px inset, rgba(5, 14, 21, 0.55) 0px 0px 12px 0px inset",
+            "font": "14px",
+            "color": "rgb(225, 220, 195)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".hand .card-art img",
+            "class": "",
+            "key": null,
+            "rect": [
+              74.32,
+              273.17,
+              119.55,
+              114.82
+            ],
+            "areaRatio": 0.0417,
+            "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "none",
+            "font": "14px",
+            "color": "rgb(225, 220, 195)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "cover"
+          },
+          {
+            "selector": ".hand .card-art img",
+            "class": "",
+            "key": null,
+            "rect": [
+              202.14,
+              271.55,
+              116.81,
+              111.95
+            ],
+            "areaRatio": 0.03973,
+            "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "none",
+            "font": "14px",
+            "color": "rgb(225, 220, 195)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "cover"
+          },
+          {
+            "selector": ".hand .card-art img",
+            "class": "",
+            "key": null,
+            "rect": [
+              330,
+              272,
+              114,
+              109
+            ],
+            "areaRatio": 0.03775,
+            "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "none",
+            "font": "14px",
+            "color": "rgb(225, 220, 195)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "cover"
+          },
+          {
+            "selector": ".hand .card-art img",
+            "class": "",
+            "key": null,
+            "rect": [
+              455.05,
+              271.55,
+              116.81,
+              111.95
+            ],
+            "areaRatio": 0.03973,
+            "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "none",
+            "font": "14px",
+            "color": "rgb(225, 220, 195)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "cover"
+          },
+          {
+            "selector": ".hand .card-art img",
+            "class": "",
+            "key": null,
+            "rect": [
+              580.13,
+              273.17,
+              119.55,
+              114.82
+            ],
+            "areaRatio": 0.0417,
+            "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "none",
+            "font": "14px",
+            "color": "rgb(225, 220, 195)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "cover"
+          }
+        ],
+        "costly": [
+          {
+            "tag": "I",
+            "cls": "",
+            "pseudo": null,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "screen",
+            "area": 66781
+          },
+          {
+            "tag": "I",
+            "cls": "",
+            "pseudo": null,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "screen",
+            "area": 56117
+          },
+          {
+            "tag": "IMG",
+            "cls": "",
+            "pseudo": null,
+            "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+            "backdrop": "none",
+            "blend": "normal",
+            "area": 13726
+          },
+          {
+            "tag": "IMG",
+            "cls": "",
+            "pseudo": null,
+            "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+            "backdrop": "none",
+            "blend": "normal",
+            "area": 13077
+          },
+          {
+            "tag": "IMG",
+            "cls": "",
+            "pseudo": null,
+            "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+            "backdrop": "none",
+            "blend": "normal",
+            "area": 12426
+          },
+          {
+            "tag": "IMG",
+            "cls": "",
+            "pseudo": null,
+            "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+            "backdrop": "none",
+            "blend": "normal",
+            "area": 13077
+          },
+          {
+            "tag": "IMG",
+            "cls": "",
+            "pseudo": null,
+            "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+            "backdrop": "none",
+            "blend": "normal",
+            "area": 13726
+          }
+        ]
+      },
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "file": "shots/v17-integration/integration/resumed-390.png",
+      "bytes": 422091,
+      "sha256": "35b164e141394a92d0d07594407403de5872556ddeeb996cde21eb73c7479abb"
+    },
+    {
+      "edition": "integration",
+      "name": "menu",
+      "layout": {
+        "checked": 2,
+        "outside": [],
+        "hits": [],
+        "overflow": [],
+        "actors": [],
+        "costly": [
+          {
+            "tag": "IMG",
+            "cls": "",
+            "pseudo": null,
+            "filter": "saturate(0.6) brightness(0.64)",
+            "backdrop": "none",
+            "blend": "normal",
+            "area": 1296000
+          }
+        ]
+      },
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "file": "shots/v17-integration/integration/menu-1440.png",
+      "bytes": 1139714,
+      "sha256": "9f2537b6972df95617a997c55fc870217092600468f38889f6f226a6298a6637"
+    },
+    {
+      "edition": "integration",
+      "name": "combat",
+      "layout": {
+        "checked": 20,
+        "outside": [],
+        "hits": [],
+        "overflow": [],
+        "actors": [
+          {
+            "selector": ".hero .portrait",
+            "class": "portrait",
+            "key": null,
+            "rect": [
+              192.67,
+              252,
+              220,
+              279
+            ],
+            "areaRatio": 0.04736,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "none",
+            "font": "14px",
+            "color": "rgb(233, 227, 207)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".enemy .portrait",
+            "class": "portrait",
+            "key": null,
+            "rect": [
+              772.95,
+              225,
+              245,
+              306
+            ],
+            "areaRatio": 0.05785,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "none",
+            "font": "14px",
+            "color": "rgb(233, 227, 207)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".enemy .portrait",
+            "class": "portrait",
+            "key": null,
+            "rect": [
+              1065.95,
+              225,
+              245,
+              306
+            ],
+            "areaRatio": 0.05785,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "none",
+            "font": "14px",
+            "color": "rgb(233, 227, 207)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".hero .portrait>img",
+            "class": "",
+            "key": null,
+            "rect": [
+              137.94,
+              113.17,
+              329.47,
+              417.83
+            ],
+            "areaRatio": 0.10622,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "none",
+            "font": "14px",
+            "color": "rgb(233, 227, 207)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "contain"
+          },
+          {
+            "selector": ".enemy .portrait>img",
+            "class": "",
+            "key": null,
+            "rect": [
+              732.11,
+              122.98,
+              326.68,
+              408.02
+            ],
+            "areaRatio": 0.10285,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "none",
+            "font": "14px",
+            "color": "rgb(233, 227, 207)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "contain"
+          },
+          {
+            "selector": ".enemy .portrait>img",
+            "class": "",
+            "key": null,
+            "rect": [
+              1025.11,
+              122.98,
+              326.68,
+              408.02
+            ],
+            "areaRatio": 0.10285,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "none",
+            "font": "14px",
+            "color": "rgb(233, 227, 207)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "contain"
+          },
+          {
+            "selector": ".intent",
+            "class": "intent hostile",
+            "key": null,
+            "rect": [
+              849.75,
+              143.61,
+              115.91,
+              30.5
+            ],
+            "areaRatio": 0.00273,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "rgba(241, 225, 183, 0.133) 0px 1px 0px 0px inset, rgba(2, 10, 15, 0.733) 0px 3px 5px 0px",
+            "font": "14px",
+            "color": "rgb(255, 227, 180)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".intent",
+            "class": "intent ",
+            "key": null,
+            "rect": [
+              1155.46,
+              143.61,
+              90.48,
+              30.5
+            ],
+            "areaRatio": 0.00213,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "rgba(241, 225, 183, 0.133) 0px 1px 0px 0px inset, rgba(2, 10, 15, 0.733) 0px 3px 5px 0px",
+            "font": "14px",
+            "color": "rgb(244, 233, 209)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".battle-caption",
+            "class": "battle-caption",
+            "key": null,
+            "rect": [
+              0,
+              58,
+              1440,
+              41
+            ],
+            "areaRatio": 0.04556,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "none",
+            "font": "14px",
+            "color": "rgb(233, 227, 207)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".topbar",
+            "class": "topbar",
+            "key": null,
+            "rect": [
+              0,
+              0,
+              1440,
+              58
+            ],
+            "areaRatio": 0.06444,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "rgba(245, 221, 161, 0.165) 0px 1px 0px 0px inset, rgba(2, 11, 16, 0.627) 0px 4px 12px 0px",
+            "font": "14px",
+            "color": "rgb(233, 227, 207)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".combat-actions",
+            "class": "combat-actions",
+            "key": null,
+            "rect": [
+              1253,
+              647,
+              165,
+              244
+            ],
+            "areaRatio": 0.03106,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "none",
+            "font": "14px",
+            "color": "rgb(233, 227, 207)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".hand .card",
+            "class": "card guard common",
+            "key": "oathsalvage",
+            "rect": [
+              226.65,
+              663.96,
+              177.23,
+              227.39
+            ],
+            "areaRatio": 0.0311,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "rgba(2, 10, 16, 0.737) 0px 5px 8px 0px, rgb(6, 21, 28) 0px 0px 0px 1px inset",
+            "font": "14px",
+            "color": "rgb(225, 220, 195)",
+            "background": "rgb(19, 33, 34)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".hand .card",
+            "class": "card guard common",
+            "key": "guard",
+            "rect": [
+              412.3,
+              662.9,
+              171.68,
+              223.27
+            ],
+            "areaRatio": 0.02958,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "rgba(2, 10, 16, 0.737) 0px 5px 8px 0px, rgb(6, 21, 28) 0px 0px 0px 1px inset",
+            "font": "14px",
+            "color": "rgb(225, 220, 195)",
+            "background": "rgb(19, 33, 34)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".hand .card",
+            "class": "card guard common",
+            "key": "ashwall",
+            "rect": [
+              598,
+              664,
+              166,
+              219
+            ],
+            "areaRatio": 0.02805,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "rgba(2, 10, 16, 0.737) 0px 5px 8px 0px, rgb(6, 21, 28) 0px 0px 0px 1px inset",
+            "font": "14px",
+            "color": "rgb(225, 220, 195)",
+            "background": "rgb(19, 33, 34)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".hand .card",
+            "class": "card ember common",
+            "key": "cleave",
+            "rect": [
+              778.03,
+              662.9,
+              171.68,
+              223.27
+            ],
+            "areaRatio": 0.02958,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "rgba(2, 10, 16, 0.737) 0px 5px 8px 0px, rgb(6, 21, 28) 0px 0px 0px 1px inset",
+            "font": "14px",
+            "color": "rgb(225, 220, 195)",
+            "background": "rgb(21, 44, 50)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".hand .card",
+            "class": "card ember common",
+            "key": "firstspark",
+            "rect": [
+              958.11,
+              663.96,
+              177.23,
+              227.39
+            ],
+            "areaRatio": 0.0311,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "rgba(2, 10, 16, 0.737) 0px 5px 8px 0px, rgb(6, 21, 28) 0px 0px 0px 1px inset",
+            "font": "14px",
+            "color": "rgb(225, 220, 195)",
+            "background": "rgb(21, 44, 50)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".hand .card-art",
+            "class": "card-art",
+            "key": null,
+            "rect": [
+              227.7,
+              665.01,
+              175.13,
+              225.29
+            ],
+            "areaRatio": 0.03044,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "rgba(255, 242, 199, 0.32) 0px 2px 1px 0px inset, rgba(2, 17, 20, 0.57) 0px -3px 0px 0px inset, rgba(5, 14, 21, 0.55) 0px 0px 12px 0px inset",
+            "font": "14px",
+            "color": "rgb(225, 220, 195)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".hand .card-art",
+            "class": "card-art",
+            "key": null,
+            "rect": [
+              413.32,
+              663.93,
+              169.62,
+              221.22
+            ],
+            "areaRatio": 0.02895,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "rgba(255, 242, 199, 0.32) 0px 2px 1px 0px inset, rgba(2, 17, 20, 0.57) 0px -3px 0px 0px inset, rgba(5, 14, 21, 0.55) 0px 0px 12px 0px inset",
+            "font": "14px",
+            "color": "rgb(225, 220, 195)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".hand .card-art",
+            "class": "card-art",
+            "key": null,
+            "rect": [
+              599,
+              665,
+              164,
+              217
+            ],
+            "areaRatio": 0.02746,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "rgba(255, 242, 199, 0.32) 0px 2px 1px 0px inset, rgba(2, 17, 20, 0.57) 0px -3px 0px 0px inset, rgba(5, 14, 21, 0.55) 0px 0px 12px 0px inset",
+            "font": "14px",
+            "color": "rgb(225, 220, 195)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".hand .card-art",
+            "class": "card-art",
+            "key": null,
+            "rect": [
+              779.05,
+              663.93,
+              169.62,
+              221.22
+            ],
+            "areaRatio": 0.02895,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "rgba(255, 242, 199, 0.32) 0px 2px 1px 0px inset, rgba(2, 17, 20, 0.57) 0px -3px 0px 0px inset, rgba(5, 14, 21, 0.55) 0px 0px 12px 0px inset",
+            "font": "14px",
+            "color": "rgb(225, 220, 195)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".hand .card-art",
+            "class": "card-art",
+            "key": null,
+            "rect": [
+              959.16,
+              665.01,
+              175.13,
+              225.29
+            ],
+            "areaRatio": 0.03044,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "rgba(255, 242, 199, 0.32) 0px 2px 1px 0px inset, rgba(2, 17, 20, 0.57) 0px -3px 0px 0px inset, rgba(5, 14, 21, 0.55) 0px 0px 12px 0px inset",
+            "font": "14px",
+            "color": "rgb(225, 220, 195)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".hand .card-art img",
+            "class": "",
+            "key": null,
+            "rect": [
+              227.7,
+              665.01,
+              175.13,
+              225.29
+            ],
+            "areaRatio": 0.03044,
+            "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "none",
+            "font": "14px",
+            "color": "rgb(225, 220, 195)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "cover"
+          },
+          {
+            "selector": ".hand .card-art img",
+            "class": "",
+            "key": null,
+            "rect": [
+              413.32,
+              663.93,
+              169.62,
+              221.22
+            ],
+            "areaRatio": 0.02895,
+            "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "none",
+            "font": "14px",
+            "color": "rgb(225, 220, 195)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "cover"
+          },
+          {
+            "selector": ".hand .card-art img",
+            "class": "",
+            "key": null,
+            "rect": [
+              599,
+              665,
+              164,
+              217
+            ],
+            "areaRatio": 0.02746,
+            "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "none",
+            "font": "14px",
+            "color": "rgb(225, 220, 195)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "cover"
+          },
+          {
+            "selector": ".hand .card-art img",
+            "class": "",
+            "key": null,
+            "rect": [
+              779.05,
+              663.93,
+              169.62,
+              221.22
+            ],
+            "areaRatio": 0.02895,
+            "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "none",
+            "font": "14px",
+            "color": "rgb(225, 220, 195)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "cover"
+          },
+          {
+            "selector": ".hand .card-art img",
+            "class": "",
+            "key": null,
+            "rect": [
+              959.16,
+              665.01,
+              175.13,
+              225.29
+            ],
+            "areaRatio": 0.03044,
+            "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "none",
+            "font": "14px",
+            "color": "rgb(225, 220, 195)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "cover"
+          }
+        ],
+        "costly": [
+          {
+            "tag": "I",
+            "cls": "",
+            "pseudo": null,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "screen",
+            "area": 271030
+          },
+          {
+            "tag": "I",
+            "cls": "",
+            "pseudo": null,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "screen",
+            "area": 227738
+          },
+          {
+            "tag": "IMG",
+            "cls": "",
+            "pseudo": null,
+            "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+            "backdrop": "none",
+            "blend": "normal",
+            "area": 39455
+          },
+          {
+            "tag": "IMG",
+            "cls": "",
+            "pseudo": null,
+            "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+            "backdrop": "none",
+            "blend": "normal",
+            "area": 37524
+          },
+          {
+            "tag": "IMG",
+            "cls": "",
+            "pseudo": null,
+            "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+            "backdrop": "none",
+            "blend": "normal",
+            "area": 35588
+          },
+          {
+            "tag": "IMG",
+            "cls": "",
+            "pseudo": null,
+            "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+            "backdrop": "none",
+            "blend": "normal",
+            "area": 37524
+          },
+          {
+            "tag": "IMG",
+            "cls": "",
+            "pseudo": null,
+            "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+            "backdrop": "none",
+            "blend": "normal",
+            "area": 39455
+          }
+        ]
+      },
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "file": "shots/v17-integration/integration/combat-1440.png",
+      "bytes": 1403120,
+      "sha256": "6b6753fef12eb572a9d677f179104cf176ed89a191c0f096ab45fd30469d2ff1"
+    },
+    {
+      "edition": "integration",
+      "name": "hand",
+      "layout": {
+        "checked": 24,
+        "outside": [],
+        "hits": [],
+        "overflow": [],
+        "actors": [
+          {
+            "selector": ".hero .portrait",
+            "class": "portrait",
+            "key": null,
+            "rect": [
+              192.67,
+              248,
+              220,
+              279
+            ],
+            "areaRatio": 0.04736,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "none",
+            "font": "14px",
+            "color": "rgb(233, 227, 207)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".enemy .portrait",
+            "class": "portrait",
+            "key": null,
+            "rect": [
+              772.95,
+              221,
+              245,
+              306
+            ],
+            "areaRatio": 0.05785,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "none",
+            "font": "14px",
+            "color": "rgb(233, 227, 207)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".enemy .portrait",
+            "class": "portrait",
+            "key": null,
+            "rect": [
+              1065.95,
+              225,
+              245,
+              306
+            ],
+            "areaRatio": 0.05785,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "none",
+            "font": "14px",
+            "color": "rgb(233, 227, 207)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".hero .portrait>img",
+            "class": "",
+            "key": null,
+            "rect": [
+              137.94,
+              109.17,
+              329.47,
+              417.83
+            ],
+            "areaRatio": 0.10622,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "none",
+            "font": "14px",
+            "color": "rgb(233, 227, 207)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "contain"
+          },
+          {
+            "selector": ".enemy .portrait>img",
+            "class": "",
+            "key": null,
+            "rect": [
+              732.11,
+              118.98,
+              326.68,
+              408.02
+            ],
+            "areaRatio": 0.10285,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "none",
+            "font": "14px",
+            "color": "rgb(233, 227, 207)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "contain"
+          },
+          {
+            "selector": ".enemy .portrait>img",
+            "class": "",
+            "key": null,
+            "rect": [
+              1025.11,
+              122.98,
+              326.68,
+              408.02
+            ],
+            "areaRatio": 0.10285,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "none",
+            "font": "14px",
+            "color": "rgb(233, 227, 207)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "contain"
+          },
+          {
+            "selector": ".intent",
+            "class": "intent ",
+            "key": null,
+            "rect": [
+              829.32,
+              138.73,
+              156.77,
+              30.5
+            ],
+            "areaRatio": 0.00369,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "rgba(241, 225, 183, 0.133) 0px 1px 0px 0px inset, rgba(2, 10, 15, 0.733) 0px 3px 5px 0px",
+            "font": "14px",
+            "color": "rgb(244, 233, 209)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".intent",
+            "class": "intent ",
+            "key": null,
+            "rect": [
+              1155.46,
+              143.61,
+              90.48,
+              30.5
+            ],
+            "areaRatio": 0.00213,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "rgba(241, 225, 183, 0.133) 0px 1px 0px 0px inset, rgba(2, 10, 15, 0.733) 0px 3px 5px 0px",
+            "font": "14px",
+            "color": "rgb(244, 233, 209)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".battle-caption",
+            "class": "battle-caption",
+            "key": null,
+            "rect": [
+              0,
+              58,
+              1440,
+              41
+            ],
+            "areaRatio": 0.04556,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "none",
+            "font": "14px",
+            "color": "rgb(233, 227, 207)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".topbar",
+            "class": "topbar",
+            "key": null,
+            "rect": [
+              0,
+              0,
+              1440,
+              58
+            ],
+            "areaRatio": 0.06444,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "rgba(245, 221, 161, 0.165) 0px 1px 0px 0px inset, rgba(2, 11, 16, 0.627) 0px 4px 12px 0px",
+            "font": "14px",
+            "color": "rgb(233, 227, 207)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".combat-actions",
+            "class": "combat-actions",
+            "key": null,
+            "rect": [
+              1253,
+              647,
+              165,
+              244
+            ],
+            "areaRatio": 0.03106,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "none",
+            "font": "14px",
+            "color": "rgb(233, 227, 207)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".hand .card",
+            "class": "card ember rare upgraded",
+            "key": "pulsebraid",
+            "rect": [
+              226.65,
+              663.96,
+              177.23,
+              227.39
+            ],
+            "areaRatio": 0.0311,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "rgba(2, 10, 16, 0.737) 0px 5px 8px 0px, rgb(6, 21, 28) 0px 0px 0px 1px inset",
+            "font": "14px",
+            "color": "rgb(225, 220, 195)",
+            "background": "rgb(21, 44, 50)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".hand .card",
+            "class": "card ember common",
+            "key": "loopflare",
+            "rect": [
+              412.3,
+              662.9,
+              171.68,
+              223.27
+            ],
+            "areaRatio": 0.02958,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "rgba(2, 10, 16, 0.737) 0px 5px 8px 0px, rgb(6, 21, 28) 0px 0px 0px 1px inset",
+            "font": "14px",
+            "color": "rgb(225, 220, 195)",
+            "background": "rgb(21, 44, 50)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".hand .card",
+            "class": "card guard common upgraded",
+            "key": "cinderorbit",
+            "rect": [
+              598,
+              664,
+              166,
+              219
+            ],
+            "areaRatio": 0.02805,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "rgba(2, 10, 16, 0.737) 0px 5px 8px 0px, rgb(6, 21, 28) 0px 0px 0px 1px inset",
+            "font": "14px",
+            "color": "rgb(225, 220, 195)",
+            "background": "rgb(19, 33, 34)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".hand .card",
+            "class": "card guard colorless neutral common",
+            "key": "ashloop",
+            "rect": [
+              778.03,
+              662.9,
+              171.68,
+              223.27
+            ],
+            "areaRatio": 0.02958,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "rgba(2, 10, 16, 0.737) 0px 5px 8px 0px, rgb(6, 21, 28) 0px 0px 0px 1px inset",
+            "font": "14px",
+            "color": "rgb(225, 220, 195)",
+            "background": "rgb(19, 33, 34)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".hand .card",
+            "class": "card ember common",
+            "key": "emberpulse",
+            "rect": [
+              958.11,
+              663.96,
+              177.23,
+              227.39
+            ],
+            "areaRatio": 0.0311,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "rgba(2, 10, 16, 0.737) 0px 5px 8px 0px, rgb(6, 21, 28) 0px 0px 0px 1px inset",
+            "font": "14px",
+            "color": "rgb(225, 220, 195)",
+            "background": "rgb(21, 44, 50)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".hand .card-art",
+            "class": "card-art",
+            "key": null,
+            "rect": [
+              227.76,
+              666.01,
+              175.08,
+              224.29
+            ],
+            "areaRatio": 0.0303,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "rgba(255, 242, 199, 0.32) 0px 2px 1px 0px inset, rgba(2, 17, 20, 0.57) 0px -3px 0px 0px inset, rgba(5, 14, 21, 0.55) 0px 0px 12px 0px inset",
+            "font": "14px",
+            "color": "rgb(225, 220, 195)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".hand .card-art",
+            "class": "card-art",
+            "key": null,
+            "rect": [
+              413.32,
+              663.93,
+              169.62,
+              221.22
+            ],
+            "areaRatio": 0.02895,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "rgba(255, 242, 199, 0.32) 0px 2px 1px 0px inset, rgba(2, 17, 20, 0.57) 0px -3px 0px 0px inset, rgba(5, 14, 21, 0.55) 0px 0px 12px 0px inset",
+            "font": "14px",
+            "color": "rgb(225, 220, 195)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".hand .card-art",
+            "class": "card-art",
+            "key": null,
+            "rect": [
+              599,
+              666,
+              164,
+              216
+            ],
+            "areaRatio": 0.02733,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "rgba(255, 242, 199, 0.32) 0px 2px 1px 0px inset, rgba(2, 17, 20, 0.57) 0px -3px 0px 0px inset, rgba(5, 14, 21, 0.55) 0px 0px 12px 0px inset",
+            "font": "14px",
+            "color": "rgb(225, 220, 195)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".hand .card-art",
+            "class": "card-art",
+            "key": null,
+            "rect": [
+              779.05,
+              663.93,
+              169.62,
+              221.22
+            ],
+            "areaRatio": 0.02895,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "rgba(255, 242, 199, 0.32) 0px 2px 1px 0px inset, rgba(2, 17, 20, 0.57) 0px -3px 0px 0px inset, rgba(5, 14, 21, 0.55) 0px 0px 12px 0px inset",
+            "font": "14px",
+            "color": "rgb(225, 220, 195)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".hand .card-art",
+            "class": "card-art",
+            "key": null,
+            "rect": [
+              959.16,
+              665.01,
+              175.13,
+              225.29
+            ],
+            "areaRatio": 0.03044,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "rgba(255, 242, 199, 0.32) 0px 2px 1px 0px inset, rgba(2, 17, 20, 0.57) 0px -3px 0px 0px inset, rgba(5, 14, 21, 0.55) 0px 0px 12px 0px inset",
+            "font": "14px",
+            "color": "rgb(225, 220, 195)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "fill"
+          },
+          {
+            "selector": ".hand .card-art img",
+            "class": "pulse-face",
+            "key": null,
+            "rect": [
+              227.76,
+              666.01,
+              175.08,
+              224.29
+            ],
+            "areaRatio": 0.0303,
+            "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "none",
+            "font": "14px",
+            "color": "rgb(225, 220, 195)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "cover"
+          },
+          {
+            "selector": ".hand .card-art img",
+            "class": "pulse-face",
+            "key": null,
+            "rect": [
+              413.32,
+              663.93,
+              169.62,
+              221.22
+            ],
+            "areaRatio": 0.02895,
+            "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "none",
+            "font": "14px",
+            "color": "rgb(225, 220, 195)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "cover"
+          },
+          {
+            "selector": ".hand .card-art img",
+            "class": "pulse-face",
+            "key": null,
+            "rect": [
+              599,
+              666,
+              164,
+              216
+            ],
+            "areaRatio": 0.02733,
+            "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "none",
+            "font": "14px",
+            "color": "rgb(225, 220, 195)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "cover"
+          },
+          {
+            "selector": ".hand .card-art img",
+            "class": "pulse-face",
+            "key": null,
+            "rect": [
+              779.05,
+              663.93,
+              169.62,
+              221.22
+            ],
+            "areaRatio": 0.02895,
+            "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "none",
+            "font": "14px",
+            "color": "rgb(225, 220, 195)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "cover"
+          },
+          {
+            "selector": ".hand .card-art img",
+            "class": "pulse-face",
+            "key": null,
+            "rect": [
+              959.16,
+              665.01,
+              175.13,
+              225.29
+            ],
+            "areaRatio": 0.03044,
+            "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+            "backdrop": "none",
+            "blend": "normal",
+            "shadow": "none",
+            "font": "14px",
+            "color": "rgb(225, 220, 195)",
+            "background": "rgba(0, 0, 0, 0)",
+            "objectFit": "cover"
+          }
+        ],
+        "costly": [
+          {
+            "tag": "I",
+            "cls": "",
+            "pseudo": null,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "screen",
+            "area": 271030
+          },
+          {
+            "tag": "I",
+            "cls": "",
+            "pseudo": null,
+            "filter": "none",
+            "backdrop": "none",
+            "blend": "screen",
+            "area": 227738
+          },
+          {
+            "tag": "I",
+            "cls": "v10-status-aura",
+            "pseudo": null,
+            "filter": "blur(3px)",
+            "backdrop": "none",
+            "blend": "screen",
+            "area": 40537
+          },
+          {
+            "tag": "I",
+            "cls": "v10-status-aura",
+            "pseudo": null,
+            "filter": "blur(3px)",
+            "backdrop": "none",
+            "blend": "screen",
+            "area": 49508
+          },
+          {
+            "tag": "IMG",
+            "cls": "pulse-face",
+            "pseudo": null,
+            "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+            "backdrop": "none",
+            "blend": "normal",
+            "area": 39268
+          },
+          {
+            "tag": "IMG",
+            "cls": "pulse-face",
+            "pseudo": null,
+            "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+            "backdrop": "none",
+            "blend": "normal",
+            "area": 37524
+          },
+          {
+            "tag": "IMG",
+            "cls": "pulse-face",
+            "pseudo": null,
+            "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+            "backdrop": "none",
+            "blend": "normal",
+            "area": 35424
+          },
+          {
+            "tag": "IMG",
+            "cls": "pulse-face",
+            "pseudo": null,
+            "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+            "backdrop": "none",
+            "blend": "normal",
+            "area": 37524
+          },
+          {
+            "tag": "IMG",
+            "cls": "pulse-face",
+            "pseudo": null,
+            "filter": "saturate(0.84) sepia(0.05) contrast(1.04)",
+            "backdrop": "none",
+            "blend": "normal",
+            "area": 39455
+          }
+        ]
+      },
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "file": "shots/v17-integration/integration/hand-1440.png",
+      "bytes": 1432815,
+      "sha256": "6dfd2de5abc4bac171cab1215ca12a9073fc3ab18bb99f2f37240cda57807c18"
+    }
+  ],
+  "errors": [],
+  "external": [],
+  "failed": [],
+  "input": "dist/ember-spire-single.html",
+  "sha256": "31854d52b6ccbe201a70cf19faa2da80b8b4d774a294dfd427c661dbe9a7949c",
+  "rotation": true,
+  "portraitBlocked": true,
+  "resume": true
+}

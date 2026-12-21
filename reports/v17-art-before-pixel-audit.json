@@ -1,0 +1,673 @@
+{
+  "method": "Pillow decode, dimensions, byte size, per-channel variance and luma entropy; no images viewed",
+  "visualReview": "PENDING supervisor integration; numerical checks do not establish visual quality",
+  "shots": [
+    {
+      "file": "shots/v17-art/before/boss-667.png",
+      "bytes": 351768,
+      "width": 667,
+      "height": 375,
+      "varianceRGB": [
+        2637.743008005778,
+        1725.9319563743004,
+        1073.3679097298927
+      ],
+      "meanRGB": [
+        55.68474962518741,
+        62.694996501749124,
+        60.44535732133933
+      ],
+      "lumaEntropyBits": 6.82904027647611,
+      "nonblank": true
+    },
+    {
+      "file": "shots/v17-art/before/boss-844.png",
+      "bytes": 441979,
+      "width": 844,
+      "height": 390,
+      "varianceRGB": [
+        2401.8477219772963,
+        1561.6670145094822,
+        977.8590569114523
+      ],
+      "meanRGB": [
+        52.98794507230526,
+        59.726680034026,
+        57.55458743468222
+      ],
+      "lumaEntropyBits": 6.7334248137825705,
+      "nonblank": true
+    },
+    {
+      "file": "shots/v17-art/before/boss2-667.png",
+      "bytes": 349617,
+      "width": 667,
+      "height": 375,
+      "varianceRGB": [
+        2783.868928934969,
+        1836.8337676948393,
+        1152.495008642709
+      ],
+      "meanRGB": [
+        54.56352623688156,
+        63.41782308845577,
+        62.75728535732134
+      ],
+      "lumaEntropyBits": 6.8535556523503125,
+      "nonblank": true
+    },
+    {
+      "file": "shots/v17-art/before/boss2-844.png",
+      "bytes": 432100,
+      "width": 844,
+      "height": 390,
+      "varianceRGB": [
+        2523.741486907432,
+        1667.7187146534693,
+        1047.34722422062
+      ],
+      "meanRGB": [
+        50.11812796208531,
+        59.719242921375624,
+        59.9851409648803
+      ],
+      "lumaEntropyBits": 6.718352504114063,
+      "nonblank": true
+    },
+    {
+      "file": "shots/v17-art/before/combat-1440.png",
+      "bytes": 1348322,
+      "width": 1440,
+      "height": 900,
+      "varianceRGB": [
+        1430.6003061928293,
+        1017.5269560967841,
+        731.4537883631469
+      ],
+      "meanRGB": [
+        43.690991512345676,
+        55.992197530864196,
+        58.263300925925925
+      ],
+      "lumaEntropyBits": 6.528236103905534,
+      "nonblank": true
+    },
+    {
+      "file": "shots/v17-art/before/combat-390.png",
+      "bytes": 387065,
+      "width": 390,
+      "height": 844,
+      "varianceRGB": [
+        512.6290440509123,
+        262.87861384870337,
+        177.9982305667466
+      ],
+      "meanRGB": [
+        20.913027099283024,
+        35.15300157977883,
+        41.94547940211447
+      ],
+      "lumaEntropyBits": 5.221518010827288,
+      "nonblank": true
+    },
+    {
+      "file": "shots/v17-art/before/combat-667.png",
+      "bytes": 336214,
+      "width": 667,
+      "height": 375,
+      "varianceRGB": [
+        2165.977728939572,
+        1505.313111741037,
+        999.1542617328058
+      ],
+      "meanRGB": [
+        51.376227886056974,
+        61.45348525737131,
+        61.09828685657171
+      ],
+      "lumaEntropyBits": 6.782784216709964,
+      "nonblank": true
+    },
+    {
+      "file": "shots/v17-art/before/combat-844.png",
+      "bytes": 422789,
+      "width": 844,
+      "height": 390,
+      "varianceRGB": [
+        1952.3197347692492,
+        1342.404222283736,
+        900.2285200270272
+      ],
+      "meanRGB": [
+        48.3801494713817,
+        58.04492040345121,
+        57.75776522056143
+      ],
+      "lumaEntropyBits": 6.661192052589246,
+      "nonblank": true
+    },
+    {
+      "file": "shots/v17-art/before/defeat-667.png",
+      "bytes": 368208,
+      "width": 667,
+      "height": 375,
+      "varianceRGB": [
+        1777.2076937654952,
+        1052.3292863897846,
+        606.0474911309805
+      ],
+      "meanRGB": [
+        40.15931634182908,
+        49.63942828585707,
+        51.65267766116941
+      ],
+      "lumaEntropyBits": 6.231088421432189,
+      "nonblank": true
+    },
+    {
+      "file": "shots/v17-art/before/defeat-844.png",
+      "bytes": 472762,
+      "width": 844,
+      "height": 390,
+      "varianceRGB": [
+        1694.7973505809227,
+        973.9067990727689,
+        549.5551647479156
+      ],
+      "meanRGB": [
+        39.81335216915786,
+        48.906525701786364,
+        50.837592660104505
+      ],
+      "lumaEntropyBits": 6.2061332590136296,
+      "nonblank": true
+    },
+    {
+      "file": "shots/v17-art/before/event-667.png",
+      "bytes": 328924,
+      "width": 667,
+      "height": 375,
+      "varianceRGB": [
+        2709.226351337659,
+        1533.5416112338276,
+        735.3548671477355
+      ],
+      "meanRGB": [
+        44.01368915542229,
+        56.18616291854073,
+        55.183288355822086
+      ],
+      "lumaEntropyBits": 6.422422400391007,
+      "nonblank": true
+    },
+    {
+      "file": "shots/v17-art/before/event-844.png",
+      "bytes": 419412,
+      "width": 844,
+      "height": 390,
+      "varianceRGB": [
+        2550.753214302039,
+        1421.6006714601258,
+        662.3476224942088
+      ],
+      "meanRGB": [
+        41.72603900838498,
+        54.337938996232836,
+        53.84084639688905
+      ],
+      "lumaEntropyBits": 6.341194538521874,
+      "nonblank": true
+    },
+    {
+      "file": "shots/v17-art/before/event2-667.png",
+      "bytes": 332205,
+      "width": 667,
+      "height": 375,
+      "varianceRGB": [
+        3104.133515085392,
+        1727.4064081558583,
+        817.1896892119898
+      ],
+      "meanRGB": [
+        46.15343528235882,
+        57.71651374312844,
+        56.441903048475766
+      ],
+      "lumaEntropyBits": 6.425220761120774,
+      "nonblank": true
+    },
+    {
+      "file": "shots/v17-art/before/event2-844.png",
+      "bytes": 422079,
+      "width": 844,
+      "height": 390,
+      "varianceRGB": [
+        2816.287697937935,
+        1552.532423793322,
+        720.1031259901491
+      ],
+      "meanRGB": [
+        43.08841900595455,
+        55.509448292623645,
+        55.0164479280593
+      ],
+      "lumaEntropyBits": 6.329710980580923,
+      "nonblank": true
+    },
+    {
+      "file": "shots/v17-art/before/hand-1440.png",
+      "bytes": 1379049,
+      "width": 1440,
+      "height": 900,
+      "varianceRGB": [
+        1763.7262195015999,
+        1190.8980798513853,
+        843.9291580269396
+      ],
+      "meanRGB": [
+        45.62928317901235,
+        57.24602160493827,
+        59.26129012345679
+      ],
+      "lumaEntropyBits": 6.58096506936802,
+      "nonblank": true
+    },
+    {
+      "file": "shots/v17-art/before/hand-667.png",
+      "bytes": 349939,
+      "width": 667,
+      "height": 375,
+      "varianceRGB": [
+        2647.323334634148,
+        1785.521617163456,
+        1147.8647702498615
+      ],
+      "meanRGB": [
+        55.4064247876062,
+        64.30902148925537,
+        62.94329235382309
+      ],
+      "lumaEntropyBits": 6.883626106364602,
+      "nonblank": true
+    },
+    {
+      "file": "shots/v17-art/before/hand-844.png",
+      "bytes": 440981,
+      "width": 844,
+      "height": 390,
+      "varianceRGB": [
+        2417.143668732522,
+        1625.7671968283153,
+        1058.160769684832
+      ],
+      "meanRGB": [
+        52.49999696196379,
+        61.03903268926965,
+        59.723192368453034
+      ],
+      "lumaEntropyBits": 6.78371113020488,
+      "nonblank": true
+    },
+    {
+      "file": "shots/v17-art/before/hand2-667.png",
+      "bytes": 345083,
+      "width": 667,
+      "height": 375,
+      "varianceRGB": [
+        2824.606765584069,
+        1876.514574593147,
+        1202.0145888770755
+      ],
+      "meanRGB": [
+        55.2696491754123,
+        65.12873163418291,
+        64.9647976011994
+      ],
+      "lumaEntropyBits": 6.920612350868271,
+      "nonblank": true
+    },
+    {
+      "file": "shots/v17-art/before/hand2-844.png",
+      "bytes": 431114,
+      "width": 844,
+      "height": 390,
+      "varianceRGB": [
+        2577.6858246939987,
+        1721.6940839130928,
+        1107.519417816116
+      ],
+      "meanRGB": [
+        51.32231741402357,
+        61.619637866083366,
+        62.18851318507716
+      ],
+      "lumaEntropyBits": 6.809970673011741,
+      "nonblank": true
+    },
+    {
+      "file": "shots/v17-art/before/interlude-667.png",
+      "bytes": 189810,
+      "width": 667,
+      "height": 375,
+      "varianceRGB": [
+        1406.3214122857612,
+        832.4287206641559,
+        532.9740205617572
+      ],
+      "meanRGB": [
+        28.720779610194903,
+        46.51714142928536,
+        51.594978510744625
+      ],
+      "lumaEntropyBits": 5.7701596052218145,
+      "nonblank": true
+    },
+    {
+      "file": "shots/v17-art/before/interlude-844.png",
+      "bytes": 241262,
+      "width": 844,
+      "height": 390,
+      "varianceRGB": [
+        1252.123367207594,
+        790.0000700730768,
+        537.689368399018
+      ],
+      "meanRGB": [
+        28.642802892210476,
+        47.1763610402236,
+        52.689157248754405
+      ],
+      "lumaEntropyBits": 5.815494562481261,
+      "nonblank": true
+    },
+    {
+      "file": "shots/v17-art/before/map-667.png",
+      "bytes": 350845,
+      "width": 667,
+      "height": 375,
+      "varianceRGB": [
+        2067.0715234556396,
+        1256.5224443546344,
+        650.8463460477097
+      ],
+      "meanRGB": [
+        40.321871064467764,
+        52.51246376811594,
+        53.13271764117941
+      ],
+      "lumaEntropyBits": 6.144254668990219,
+      "nonblank": true
+    },
+    {
+      "file": "shots/v17-art/before/map-844.png",
+      "bytes": 451398,
+      "width": 844,
+      "height": 390,
+      "varianceRGB": [
+        1723.320181501334,
+        1049.3673415410944,
+        544.3482453175218
+      ],
+      "meanRGB": [
+        37.630353019808,
+        50.65833333333333,
+        52.053767164904606
+      ],
+      "lumaEntropyBits": 6.034937897811364,
+      "nonblank": true
+    },
+    {
+      "file": "shots/v17-art/before/map2-667.png",
+      "bytes": 351780,
+      "width": 667,
+      "height": 375,
+      "varianceRGB": [
+        1754.8651413744362,
+        1088.5294348143311,
+        605.1274127385923
+      ],
+      "meanRGB": [
+        38.626834582708646,
+        54.86043378310845,
+        57.910940529735136
+      ],
+      "lumaEntropyBits": 6.187780863591716,
+      "nonblank": true
+    },
+    {
+      "file": "shots/v17-art/before/map2-844.png",
+      "bytes": 452144,
+      "width": 844,
+      "height": 390,
+      "varianceRGB": [
+        1453.1407826339766,
+        915.8923253907792,
+        515.3794016448586
+      ],
+      "meanRGB": [
+        36.06375622797424,
+        53.041031717098065,
+        56.746904241098555
+      ],
+      "lumaEntropyBits": 6.074396304397598,
+      "nonblank": true
+    },
+    {
+      "file": "shots/v17-art/before/menu-1440.png",
+      "bytes": 1139770,
+      "width": 1440,
+      "height": 900,
+      "varianceRGB": [
+        1657.568483589887,
+        1153.270795016189,
+        702.9776504709356
+      ],
+      "meanRGB": [
+        30.548122685185184,
+        39.639878858024694,
+        39.49683410493827
+      ],
+      "lumaEntropyBits": 5.377299919479021,
+      "nonblank": true
+    },
+    {
+      "file": "shots/v17-art/before/menu-667.png",
+      "bytes": 293262,
+      "width": 667,
+      "height": 375,
+      "varianceRGB": [
+        2835.537159078136,
+        1800.5886077035445,
+        998.8102135159946
+      ],
+      "meanRGB": [
+        38.47639780109945,
+        44.98444777611194,
+        42.79805697151424
+      ],
+      "lumaEntropyBits": 5.770744025935909,
+      "nonblank": true
+    },
+    {
+      "file": "shots/v17-art/before/menu-844.png",
+      "bytes": 480547,
+      "width": 844,
+      "height": 390,
+      "varianceRGB": [
+        2242.6740953214007,
+        1467.9248672476656,
+        842.4785620561483
+      ],
+      "meanRGB": [
+        36.05999513914206,
+        43.34440697533115,
+        41.51286912139993
+      ],
+      "lumaEntropyBits": 5.6409788717581435,
+      "nonblank": true
+    },
+    {
+      "file": "shots/v17-art/before/resumed-390.png",
+      "bytes": 419970,
+      "width": 844,
+      "height": 390,
+      "varianceRGB": [
+        1946.6257753738766,
+        1334.4612332486486,
+        890.761788693522
+      ],
+      "meanRGB": [
+        48.175401020780164,
+        57.94955948474906,
+        57.78899927087131
+      ],
+      "lumaEntropyBits": 6.656446403049843,
+      "nonblank": true
+    },
+    {
+      "file": "shots/v17-art/before/reward-667.png",
+      "bytes": 289952,
+      "width": 667,
+      "height": 375,
+      "varianceRGB": [
+        4530.716482028227,
+        3203.5547214682515,
+        1922.1184682956873
+      ],
+      "meanRGB": [
+        53.00193103448276,
+        60.503188405797104,
+        56.70542728635682
+      ],
+      "lumaEntropyBits": 6.398010101241154,
+      "nonblank": true
+    },
+    {
+      "file": "shots/v17-art/before/reward-844.png",
+      "bytes": 356849,
+      "width": 844,
+      "height": 390,
+      "varianceRGB": [
+        4145.7723642696965,
+        2907.877870155187,
+        1721.8498801583503
+      ],
+      "meanRGB": [
+        49.30279803135253,
+        57.44881820391299,
+        54.45102685624013
+      ],
+      "lumaEntropyBits": 6.29518432275696,
+      "nonblank": true
+    },
+    {
+      "file": "shots/v17-art/before/shop-667.png",
+      "bytes": 322638,
+      "width": 667,
+      "height": 375,
+      "varianceRGB": [
+        4234.344308924614,
+        2353.466784311169,
+        1311.5189752793128
+      ],
+      "meanRGB": [
+        64.60832383808096,
+        62.4840259870065,
+        55.04886756621689
+      ],
+      "lumaEntropyBits": 6.822596468303379,
+      "nonblank": true
+    },
+    {
+      "file": "shots/v17-art/before/shop-844.png",
+      "bytes": 407666,
+      "width": 844,
+      "height": 390,
+      "varianceRGB": [
+        3898.3279541638935,
+        2074.933764547815,
+        1126.3998419308448
+      ],
+      "meanRGB": [
+        61.073508324219226,
+        59.31938267104144,
+        52.693197836918216
+      ],
+      "lumaEntropyBits": 6.7175793645699455,
+      "nonblank": true
+    },
+    {
+      "file": "shots/v17-art/before/trio-667.png",
+      "bytes": 351692,
+      "width": 667,
+      "height": 375,
+      "varianceRGB": [
+        2674.106877058846,
+        1805.0188326342577,
+        1156.883336742647
+      ],
+      "meanRGB": [
+        55.36869165417291,
+        63.95540229885057,
+        62.562294852573714
+      ],
+      "lumaEntropyBits": 6.869604672802287,
+      "nonblank": true
+    },
+    {
+      "file": "shots/v17-art/before/trio-844.png",
+      "bytes": 440392,
+      "width": 844,
+      "height": 390,
+      "varianceRGB": [
+        2434.375177530733,
+        1632.2207655859747,
+        1057.7654815964022
+      ],
+      "meanRGB": [
+        52.255927208652324,
+        60.61838011909102,
+        59.418170494592296
+      ],
+      "lumaEntropyBits": 6.759532928837712,
+      "nonblank": true
+    },
+    {
+      "file": "shots/v17-art/before/victory-667.png",
+      "bytes": 371250,
+      "width": 667,
+      "height": 375,
+      "varianceRGB": [
+        2086.2592054341485,
+        1161.7221102816868,
+        636.2930183987468
+      ],
+      "meanRGB": [
+        45.39959620189905,
+        51.53048275862069,
+        50.38506746626687
+      ],
+      "lumaEntropyBits": 6.405672778843888,
+      "nonblank": true
+    },
+    {
+      "file": "shots/v17-art/before/victory-844.png",
+      "bytes": 476940,
+      "width": 844,
+      "height": 390,
+      "varianceRGB": [
+        2021.949456155993,
+        1078.0381779815852,
+        567.1257896614796
+      ],
+      "meanRGB": [
+        45.37077105359096,
+        50.94686474662778,
+        49.57499088589136
+      ],
+      "lumaEntropyBits": 6.388213013824599,
+      "nonblank": true
+    }
+  ],
+  "pass": true
+}

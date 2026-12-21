@@ -3370,6 +3370,16 @@
       "source": "tools/v15-art-objects.py; isolates and grades project-original assets/scenes/v14/loopledger.svg; original sourceSHA256 4661607892f52d0fee6ff7eea8a5d266ec4643df4e54960eda322a8f7a1521c6",
       "sha256": "d3594801408d9da72a319b981fba3d3ade15af2d3d29e958e9e6c84ebdd5921b",
       "bytes": 2293
+    },
+    {
+      "id": "scenes.v17-ember-grain",
+      "path": "assets/textures/v17-ember-grain.svg",
+      "purpose": "static tileable cool-warm scene grain; replaces runtime SVG turbulence",
+      "version": "17.0.0",
+      "author": "Ember Spire project",
+      "license": "original-project-art",
+      "source": "tools/v17-art-grain.py; deterministic seed 17017; 128x128 vector marks; no external inputs",
+      "sha256": "8f973a1aa582c5d1440305ef87e915bf95a40c458dfbb18cf89ab7af750d0180"
     }
   ],
   "assetCount": 273,
@@ -3897,7 +3907,7 @@
       "source": "assets/scenes/act2-art5.webp"
     }
   ],
-  "artRevision": "15.0.0-art-r6",
+  "artRevision": "17.0.0-art-r5",
   "embeddedArt": [
     {
       "id": "v10.fibre",

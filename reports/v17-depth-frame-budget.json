@@ -1,0 +1,602 @@
+{
+  "test": "v16-art shipped rendering",
+  "edition": "after",
+  "input": "versions/v17.html",
+  "sha256": "7d5bcf3535d818212d217ffa91e364226d1c28b3bf33e09f71aa9eb51f143e53",
+  "created": "2026-12-21T17:00:44.199Z",
+  "method": "Serial headless Chromium, DPR1 touch, live audio; no injected styles or reduced-motion override. Actual visible portrait rotation overlay is sampled at 390x844. Each mode measures consecutive rAF timestamps for 5.2s after 4s scene settling; separate performance.now gaps retained. Idle, FX, chain and full-render modes all require rAF p95 <=17 ms; portrait samples the visible rotation overlay. Raw timestamps retained. Quiet gate requires 3 consecutive 3s host samples with busy cores <0.6, pressure avg10 <=2, normalized load <=0.35; no other task browser is allowed by coordinator.",
+  "host": {
+    "before": {
+      "utc": "2026-12-21T17:00:44.200Z",
+      "logicalCpus": 4,
+      "load": [
+        1.48,
+        1.95,
+        1.6
+      ],
+      "pressure": "some avg10=4.53 avg60=14.39 avg300=20.03 total=241182929\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0",
+      "pressure10": 4.53,
+      "busyTicks": 276718
+    }
+  },
+  "quietSamples": [
+    {
+      "utc": "2026-12-21T17:00:47.205Z",
+      "logicalCpus": 4,
+      "load": [
+        1.48,
+        1.95,
+        1.6
+      ],
+      "pressure": "some avg10=4.80 avg60=14.11 avg300=19.94 total=241234207\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0",
+      "pressure10": 4.8,
+      "busyTicks": 277081,
+      "busyCores": 1.208,
+      "quiet": false
+    },
+    {
+      "utc": "2026-12-21T17:00:50.209Z",
+      "logicalCpus": 4,
+      "load": [
+        1.44,
+        1.93,
+        1.59
+      ],
+      "pressure": "some avg10=3.21 avg60=13.20 avg300=19.67 total=241242524\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0",
+      "pressure10": 3.21,
+      "busyTicks": 277424,
+      "busyCores": 1.142,
+      "quiet": false
+    },
+    {
+      "utc": "2026-12-21T17:00:53.212Z",
+      "logicalCpus": 4,
+      "load": [
+        1.4,
+        1.91,
+        1.59
+      ],
+      "pressure": "some avg10=2.63 avg60=12.77 avg300=19.53 total=241258515\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0",
+      "pressure10": 2.63,
+      "busyTicks": 277797,
+      "busyCores": 1.242,
+      "quiet": false
+    },
+    {
+      "utc": "2026-12-21T17:00:56.216Z",
+      "logicalCpus": 4,
+      "load": [
+        1.4,
+        1.91,
+        1.59
+      ],
+      "pressure": "some avg10=1.76 avg60=11.95 avg300=19.26 total=241265110\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0",
+      "pressure10": 1.76,
+      "busyTicks": 278166,
+      "busyCores": 1.228,
+      "quiet": false
+    },
+    {
+      "utc": "2026-12-21T17:00:59.220Z",
+      "logicalCpus": 4,
+      "load": [
+        1.37,
+        1.9,
+        1.58
+      ],
+      "pressure": "some avg10=1.44 avg60=11.56 avg300=19.13 total=241268549\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0",
+      "pressure10": 1.44,
+      "busyTicks": 278510,
+      "busyCores": 1.145,
+      "quiet": false
+    },
+    {
+      "utc": "2026-12-21T17:01:02.223Z",
+      "logicalCpus": 4,
+      "load": [
+        1.37,
+        1.9,
+        1.58
+      ],
+      "pressure": "some avg10=1.87 avg60=10.98 avg300=18.91 total=241369789\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0",
+      "pressure10": 1.87,
+      "busyTicks": 278946,
+      "busyCores": 1.452,
+      "quiet": false
+    },
+    {
+      "utc": "2026-12-21T17:01:05.227Z",
+      "logicalCpus": 4,
+      "load": [
+        1.34,
+        1.88,
+        1.58
+      ],
+      "pressure": "some avg10=1.53 avg60=10.62 avg300=18.78 total=241377636\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0",
+      "pressure10": 1.53,
+      "busyTicks": 279299,
+      "busyCores": 1.175,
+      "quiet": false
+    },
+    {
+      "utc": "2026-12-21T17:01:08.232Z",
+      "logicalCpus": 4,
+      "load": [
+        1.31,
+        1.87,
+        1.58
+      ],
+      "pressure": "some avg10=1.02 avg60=9.93 avg300=18.52 total=241387807\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0",
+      "pressure10": 1.02,
+      "busyTicks": 279671,
+      "busyCores": 1.238,
+      "quiet": false
+    },
+    {
+      "utc": "2026-12-21T17:01:11.237Z",
+      "logicalCpus": 4,
+      "load": [
+        1.31,
+        1.87,
+        1.58
+      ],
+      "pressure": "some avg10=0.84 avg60=9.61 avg300=18.39 total=241749953\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0",
+      "pressure10": 0.84,
+      "busyTicks": 280092,
+      "busyCores": 1.401,
+      "quiet": false
+    },
+    {
+      "utc": "2026-12-21T17:01:14.244Z",
+      "logicalCpus": 4,
+      "load": [
+        1.21,
+        1.84,
+        1.57
+      ],
+      "pressure": "some avg10=10.41 avg60=10.92 avg300=18.55 total=242644308\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0",
+      "pressure10": 10.41,
+      "busyTicks": 280611,
+      "busyCores": 1.726,
+      "quiet": false
+    },
+    {
+      "utc": "2026-12-21T17:01:17.246Z",
+      "logicalCpus": 4,
+      "load": [
+        1.21,
+        1.84,
+        1.57
+      ],
+      "pressure": "some avg10=8.71 avg60=10.59 avg300=18.43 total=242648184\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0",
+      "pressure10": 8.71,
+      "busyTicks": 280946,
+      "busyCores": 1.116,
+      "quiet": false
+    },
+    {
+      "utc": "2026-12-21T17:01:20.250Z",
+      "logicalCpus": 4,
+      "load": [
+        1.19,
+        1.82,
+        1.57
+      ],
+      "pressure": "some avg10=5.84 avg60=9.91 avg300=18.18 total=242660425\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0",
+      "pressure10": 5.84,
+      "busyTicks": 281276,
+      "busyCores": 1.098,
+      "quiet": false
+    },
+    {
+      "utc": "2026-12-21T17:01:23.255Z",
+      "logicalCpus": 4,
+      "load": [
+        1.18,
+        1.81,
+        1.56
+      ],
+      "pressure": "some avg10=4.78 avg60=9.59 avg300=18.06 total=242665619\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0",
+      "pressure10": 4.78,
+      "busyTicks": 281617,
+      "busyCores": 1.135,
+      "quiet": false
+    },
+    {
+      "utc": "2026-12-21T17:01:26.257Z",
+      "logicalCpus": 4,
+      "load": [
+        1.18,
+        1.81,
+        1.56
+      ],
+      "pressure": "some avg10=3.20 avg60=8.97 avg300=17.81 total=242684883\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0",
+      "pressure10": 3.2,
+      "busyTicks": 281995,
+      "busyCores": 1.259,
+      "quiet": false
+    },
+    {
+      "utc": "2026-12-21T17:01:29.261Z",
+      "logicalCpus": 4,
+      "load": [
+        1.16,
+        1.8,
+        1.56
+      ],
+      "pressure": "some avg10=2.62 avg60=8.68 avg300=17.69 total=242688990\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0",
+      "pressure10": 2.62,
+      "busyTicks": 282320,
+      "busyCores": 1.082,
+      "quiet": false
+    },
+    {
+      "utc": "2026-12-21T17:01:32.266Z",
+      "logicalCpus": 4,
+      "load": [
+        1.16,
+        1.8,
+        1.56
+      ],
+      "pressure": "some avg10=1.75 avg60=8.12 avg300=17.45 total=242696403\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0",
+      "pressure10": 1.75,
+      "busyTicks": 282694,
+      "busyCores": 1.245,
+      "quiet": false
+    },
+    {
+      "utc": "2026-12-21T17:01:35.269Z",
+      "logicalCpus": 4,
+      "load": [
+        1.15,
+        1.78,
+        1.56
+      ],
+      "pressure": "some avg10=1.62 avg60=7.88 avg300=17.33 total=242740468\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0",
+      "pressure10": 1.62,
+      "busyTicks": 283064,
+      "busyCores": 1.232,
+      "quiet": false
+    },
+    {
+      "utc": "2026-12-21T17:01:38.272Z",
+      "logicalCpus": 4,
+      "load": [
+        1.94,
+        1.94,
+        1.61
+      ],
+      "pressure": "some avg10=6.70 avg60=8.39 avg300=17.31 total=243466262\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0",
+      "pressure10": 6.7,
+      "busyTicks": 283527,
+      "busyCores": 1.542,
+      "quiet": false
+    },
+    {
+      "utc": "2026-12-21T17:01:41.274Z",
+      "logicalCpus": 4,
+      "load": [
+        1.94,
+        1.94,
+        1.61
+      ],
+      "pressure": "some avg10=11.10 avg60=9.13 avg300=17.40 total=244054546\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0",
+      "pressure10": 11.1,
+      "busyTicks": 284024,
+      "busyCores": 1.656,
+      "quiet": false
+    },
+    {
+      "utc": "2026-12-21T17:01:44.278Z",
+      "logicalCpus": 4,
+      "load": [
+        1.86,
+        1.92,
+        1.6
+      ],
+      "pressure": "some avg10=7.74 avg60=8.60 avg300=17.18 total=244075591\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0",
+      "pressure10": 7.74,
+      "busyTicks": 284361,
+      "busyCores": 1.122,
+      "quiet": false
+    },
+    {
+      "utc": "2026-12-21T17:01:47.282Z",
+      "logicalCpus": 4,
+      "load": [
+        1.86,
+        1.92,
+        1.6
+      ],
+      "pressure": "some avg10=6.33 avg60=8.32 avg300=17.06 total=244090681\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0",
+      "pressure10": 6.33,
+      "busyTicks": 284741,
+      "busyCores": 1.265,
+      "quiet": false
+    },
+    {
+      "utc": "2026-12-21T17:01:50.284Z",
+      "logicalCpus": 4,
+      "load": [
+        1.87,
+        1.92,
+        1.61
+      ],
+      "pressure": "some avg10=4.61 avg60=7.85 avg300=16.84 total=244142692\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0",
+      "pressure10": 4.61,
+      "busyTicks": 285116,
+      "busyCores": 1.249,
+      "quiet": false
+    },
+    {
+      "utc": "2026-12-21T17:01:53.288Z",
+      "logicalCpus": 4,
+      "load": [
+        1.8,
+        1.91,
+        1.6
+      ],
+      "pressure": "some avg10=3.77 avg60=7.59 avg300=16.73 total=244146010\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0",
+      "pressure10": 3.77,
+      "busyTicks": 285484,
+      "busyCores": 1.225,
+      "quiet": false
+    },
+    {
+      "utc": "2026-12-21T17:01:56.292Z",
+      "logicalCpus": 4,
+      "load": [
+        1.8,
+        1.91,
+        1.6
+      ],
+      "pressure": "some avg10=2.53 avg60=7.10 avg300=16.50 total=244155369\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0",
+      "pressure10": 2.53,
+      "busyTicks": 285858,
+      "busyCores": 1.245,
+      "quiet": false
+    },
+    {
+      "utc": "2026-12-21T17:01:59.296Z",
+      "logicalCpus": 4,
+      "load": [
+        1.74,
+        1.89,
+        1.6
+      ],
+      "pressure": "some avg10=2.07 avg60=6.87 avg300=16.38 total=244167511\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0",
+      "pressure10": 2.07,
+      "busyTicks": 286187,
+      "busyCores": 1.095,
+      "quiet": false
+    },
+    {
+      "utc": "2026-12-21T17:02:02.300Z",
+      "logicalCpus": 4,
+      "load": [
+        1.74,
+        1.89,
+        1.6
+      ],
+      "pressure": "some avg10=1.38 avg60=6.43 avg300=16.16 total=244172245\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0",
+      "pressure10": 1.38,
+      "busyTicks": 286532,
+      "busyCores": 1.148,
+      "quiet": false
+    },
+    {
+      "utc": "2026-12-21T17:02:05.301Z",
+      "logicalCpus": 4,
+      "load": [
+        1.68,
+        1.88,
+        1.6
+      ],
+      "pressure": "some avg10=1.31 avg60=6.25 avg300=16.06 total=244197176\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0",
+      "pressure10": 1.31,
+      "busyTicks": 286886,
+      "busyCores": 1.18,
+      "quiet": false
+    },
+    {
+      "utc": "2026-12-21T17:02:08.304Z",
+      "logicalCpus": 4,
+      "load": [
+        1.62,
+        1.86,
+        1.59
+      ],
+      "pressure": "some avg10=2.15 avg60=6.08 avg300=15.88 total=244361210\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0",
+      "pressure10": 2.15,
+      "busyTicks": 287295,
+      "busyCores": 1.362,
+      "quiet": false
+    },
+    {
+      "utc": "2026-12-21T17:02:11.307Z",
+      "logicalCpus": 4,
+      "load": [
+        1.62,
+        1.86,
+        1.59
+      ],
+      "pressure": "some avg10=2.84 avg60=6.07 avg300=15.82 total=244520541\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0",
+      "pressure10": 2.84,
+      "busyTicks": 287720,
+      "busyCores": 1.415,
+      "quiet": false
+    },
+    {
+      "utc": "2026-12-21T17:02:14.310Z",
+      "logicalCpus": 4,
+      "load": [
+        1.57,
+        1.85,
+        1.59
+      ],
+      "pressure": "some avg10=2.05 avg60=5.71 avg300=15.61 total=244532606\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0",
+      "pressure10": 2.05,
+      "busyTicks": 288062,
+      "busyCores": 1.139,
+      "quiet": false
+    },
+    {
+      "utc": "2026-12-21T17:02:17.314Z",
+      "logicalCpus": 4,
+      "load": [
+        1.57,
+        1.85,
+        1.59
+      ],
+      "pressure": "some avg10=1.68 avg60=5.53 avg300=15.50 total=244537567\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0",
+      "pressure10": 1.68,
+      "busyTicks": 288413,
+      "busyCores": 1.168,
+      "quiet": false
+    },
+    {
+      "utc": "2026-12-21T17:02:20.317Z",
+      "logicalCpus": 4,
+      "load": [
+        1.53,
+        1.83,
+        1.58
+      ],
+      "pressure": "some avg10=1.49 avg60=5.24 avg300=15.30 total=244591863\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0",
+      "pressure10": 1.49,
+      "busyTicks": 288792,
+      "busyCores": 1.262,
+      "quiet": false
+    },
+    {
+      "utc": "2026-12-21T17:02:23.321Z",
+      "logicalCpus": 4,
+      "load": [
+        1.49,
+        1.82,
+        1.58
+      ],
+      "pressure": "some avg10=1.22 avg60=5.06 avg300=15.20 total=244594945\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0",
+      "pressure10": 1.22,
+      "busyTicks": 289136,
+      "busyCores": 1.145,
+      "quiet": false
+    },
+    {
+      "utc": "2026-12-21T17:02:26.326Z",
+      "logicalCpus": 4,
+      "load": [
+        1.49,
+        1.82,
+        1.58
+      ],
+      "pressure": "some avg10=0.96 avg60=4.77 avg300=15.00 total=244653175\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0",
+      "pressure10": 0.96,
+      "busyTicks": 289531,
+      "busyCores": 1.315,
+      "quiet": false
+    },
+    {
+      "utc": "2026-12-21T17:02:29.327Z",
+      "logicalCpus": 4,
+      "load": [
+        1.45,
+        1.8,
+        1.58
+      ],
+      "pressure": "some avg10=0.97 avg60=4.64 avg300=14.90 total=244660404\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0",
+      "pressure10": 0.97,
+      "busyTicks": 289903,
+      "busyCores": 1.239,
+      "quiet": false
+    },
+    {
+      "utc": "2026-12-21T17:02:32.331Z",
+      "logicalCpus": 4,
+      "load": [
+        1.45,
+        1.8,
+        1.58
+      ],
+      "pressure": "some avg10=0.65 avg60=4.35 avg300=14.70 total=244695952\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0",
+      "pressure10": 0.65,
+      "busyTicks": 290296,
+      "busyCores": 1.308,
+      "quiet": false
+    },
+    {
+      "utc": "2026-12-21T17:02:35.336Z",
+      "logicalCpus": 4,
+      "load": [
+        1.41,
+        1.79,
+        1.57
+      ],
+      "pressure": "some avg10=0.53 avg60=4.20 avg300=14.60 total=244700709\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0",
+      "pressure10": 0.53,
+      "busyTicks": 290631,
+      "busyCores": 1.115,
+      "quiet": false
+    },
+    {
+      "utc": "2026-12-21T17:02:38.337Z",
+      "logicalCpus": 4,
+      "load": [
+        1.38,
+        1.78,
+        1.57
+      ],
+      "pressure": "some avg10=0.35 avg60=3.93 avg300=14.40 total=244710122\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0",
+      "pressure10": 0.35,
+      "busyTicks": 290999,
+      "busyCores": 1.226,
+      "quiet": false
+    },
+    {
+      "utc": "2026-12-21T17:02:41.341Z",
+      "logicalCpus": 4,
+      "load": [
+        1.38,
+        1.78,
+        1.57
+      ],
+      "pressure": "some avg10=0.65 avg60=3.87 avg300=14.31 total=245276161\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0",
+      "pressure10": 0.65,
+      "busyTicks": 291494,
+      "busyCores": 1.648,
+      "quiet": false
+    },
+    {
+      "utc": "2026-12-21T17:02:44.347Z",
+      "logicalCpus": 4,
+      "load": [
+        1.35,
+        1.76,
+        1.57
+      ],
+      "pressure": "some avg10=7.44 avg60=5.05 avg300=14.42 total=245677567\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0",
+      "pressure10": 7.44,
+      "busyTicks": 291946,
+      "busyCores": 1.504,
+      "quiet": false
+    }
+  ],
+  "results": [],
+  "errors": [
+    "No quiet host window within configured gate; no browser sample launched."
+  ],
+  "external": [],
+  "failed": [],
+  "quietWindow": false,
+  "pass": false,
+  "status": "contested",
+  "measurementAccepted": false,
+  "contestedReason": "No quiet host window met the serial gate within 120 seconds; browser rAF sampling was intentionally not launched. Integration stage must repeat the same serial measurement during an uncontested window.",
+  "gateCriteria": {
+    "busyCores": "<0.6",
+    "pressure10": "<=2",
+    "normalizedLoad": "<=0.35",
+    "consecutiveSamples": 3
+  },
+  "exitCode": 2
+}

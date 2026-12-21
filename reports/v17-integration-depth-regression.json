@@ -1,0 +1,142 @@
+{
+  "version": "17.0.0",
+  "at": "2026-12-21T18:17:45.472Z",
+  "pass": true,
+  "originalTestsModified": false,
+  "historicalReport": "reports/v17-depth-code-tests.json",
+  "originalFailures": [
+    {
+      "file": "tests/engine.test.cjs",
+      "returnCode": 1
+    },
+    {
+      "file": "tests/v7-depth-cards.cjs",
+      "returnCode": 1
+    },
+    {
+      "file": "tests/v7-depth-world.cjs",
+      "returnCode": 1
+    },
+    {
+      "file": "tests/v7-depth-ai.cjs",
+      "returnCode": 1
+    },
+    {
+      "file": "tests/v7-depth-integration.cjs",
+      "returnCode": 1
+    }
+  ],
+  "adaptations": [
+    {
+      "file": "tests/v7-depth-cards.cjs",
+      "from": "Object.keys(E.cards).length,114",
+      "to": "Object.keys(E.cards).length,161",
+      "reason": "v17 card total, v16 already had 155"
+    },
+    {
+      "file": "tests/v7-depth-cards.cjs",
+      "from": "Object.keys(E.relics).length,43",
+      "to": "Object.keys(E.relics).length,67",
+      "reason": "v17 relic total, v16 already had 65"
+    },
+    {
+      "file": "tests/v7-depth-world.cjs",
+      "from": "Object.keys(E.eliteModifiers).length,3",
+      "to": "Object.keys(E.eliteModifiers).length,7",
+      "reason": "existing elite registry contains seven modifiers"
+    },
+    {
+      "file": "tests/v7-depth-world.cjs",
+      "from": "found.size,3",
+      "to": "found.size,7",
+      "reason": "all seven existing modifiers must be sampled"
+    },
+    {
+      "file": "tests/v7-depth-world.cjs",
+      "from": "seed<=30",
+      "to": "seed<=200",
+      "reason": "expand fixed sampling horizon for seven modifiers"
+    },
+    {
+      "file": "tests/v7-depth-ai.cjs",
+      "from": "assert.equal(b.block,3)",
+      "to": "assert.equal(b.block,6)",
+      "reason": "current Warden first-burn rule is six block"
+    },
+    {
+      "file": "tests/v5-integration.cjs",
+      "from": "Object.keys(E.cards).length,114",
+      "to": "Object.keys(E.cards).length,161",
+      "reason": "inherited v7 adapter card count"
+    },
+    {
+      "file": "tests/v5-integration.cjs",
+      "from": "Object.keys(E.relics).length,43",
+      "to": "Object.keys(E.relics).length,67",
+      "reason": "inherited v7 adapter relic count"
+    },
+    {
+      "file": "tests/v5-integration.cjs",
+      "from": "Object.keys(E.enemies).length,25",
+      "to": "Object.keys(E.enemies).length,42",
+      "reason": "current enemy total"
+    },
+    {
+      "file": "tests/v5-integration.cjs",
+      "from": "E.events.length,24",
+      "to": "E.events.length,44",
+      "reason": "current event total"
+    },
+    {
+      "file": "tests/v5-integration.cjs",
+      "from": "for(const event of E.events)for",
+      "to": "for(const event of E.events.filter(e=>e.requiresFlag!=='bossChoiceOnly'))for",
+      "reason": "boss-choice events use chooseBoon rather than applyEvent; keep every ordinary event choice"
+    },
+    {
+      "file": "tests/v5-integration.cjs",
+      "from": "choices,53",
+      "to": "choices,102",
+      "reason": "current ordinary event-choice total"
+    }
+  ],
+  "suites": [
+    {
+      "file": "tests/v7-depth-cards.cjs",
+      "sha256": "e66bfcf0ec996b46dc49428732ff750f9f5f1b6e3a0828a97756644483ead1f2",
+      "pass": true
+    },
+    {
+      "file": "tests/v7-depth-world.cjs",
+      "sha256": "bbc47120eb1af6b16a47149394f7be46394cfd56e5ffd49c287f7b652a77dd83",
+      "pass": true
+    },
+    {
+      "file": "tests/v7-depth-ai.cjs",
+      "sha256": "371aaf85d25b47cb018fdb3357fcab538402ef6ae7f22e8441554b54b6e284a0",
+      "pass": true
+    },
+    {
+      "file": "tests/v7-depth-integration.cjs",
+      "sha256": "5060a4b70896476ed4a667811d9189e75ee9c4545bbf7a9c4d05799396ec1cf7",
+      "pass": true
+    }
+  ],
+  "selftests": {
+    "engine": {
+      "pass": true,
+      "total": 98,
+      "failed": []
+    },
+    "cards": {
+      "pass": true,
+      "total": 20,
+      "failed": []
+    },
+    "depth": {
+      "pass": true,
+      "total": 47,
+      "failed": []
+    }
+  }
+}

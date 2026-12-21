@@ -1,0 +1,50 @@
+{
+  "version": "17.0.0",
+  "pass": true,
+  "checks": [
+    {
+      "name": "six focused cards, three relics, complete upgrade text and reusable art",
+      "pass": true
+    },
+    {
+      "name": "all new cards resolve base and upgrade with each empower branch",
+      "pass": true
+    },
+    {
+      "name": "连薪斩 needs a target and rewards this turn fuel, with flare doubling",
+      "pass": true
+    },
+    {
+      "name": "连燃 only refunds ember after second burn and never doubles the refund",
+      "pass": true
+    },
+    {
+      "name": "recovery cards return burned cards and exclude played powers",
+      "pass": true
+    },
+    {
+      "name": "烬读 triggers on both branches and its draw count does not double",
+      "pass": true
+    },
+    {
+      "name": "归薪扣 grants block once per turn after actual recovery",
+      "pass": true
+    },
+    {
+      "name": "余温梭 requires attack fuel before an ember play and caps once per turn",
+      "pass": true
+    },
+    {
+      "name": "霉芯签 rewards poison recovery without seeding untouched enemies",
+      "pass": true
+    },
+    {
+      "name": "沈烬回收返还只在每回合首次有效回收触发并遵守余烬上限",
+      "pass": true
+    },
+    {
+      "name": "dynamic combat registry rejects unknown card primitives",
+      "pass": true
+    }
+  ]
+}

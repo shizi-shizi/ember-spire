@@ -1,0 +1,83 @@
+{
+  "created": "2026-12-21T10:17:27Z",
+  "method": "Numerical review of retained before PNG metadata/pixel statistics and tools/v17-art-before.json computed layout/style records. No screenshot was opened or attached.",
+  "sources": [
+    "reports/v17-art-before.json",
+    "reports/v17-art-before-pixel-audit.json"
+  ],
+  "baseline": {
+    "screenshots": 37,
+    "sizes": {
+      "667x375": 16,
+      "844x390": 17,
+      "1440x900": 3,
+      "390x844": 1
+    },
+    "pixelDecode": "37/37 nonblank",
+    "pageErrors": 0,
+    "externalRequests": 0,
+    "failedRequests": 0,
+    "rotationRecovery": true,
+    "portraitInputBlocked": true,
+    "layoutOutside": 0,
+    "layoutHits": 0,
+    "horizontalOverflow": 0
+  },
+  "issues": [
+    {
+      "id": "combat-presence",
+      "evidence": "At 667x375, hero portrait is 124x108 (5.35% of viewport) while regular enemy portrait is 146x126 (7.36%).",
+      "target": "Increase the hero and enemy silhouette presence within the existing battlefield budget; keep the floor contact shadow attached to both.",
+      "status": "implemented",
+      "implementation": "css/style.css v17 R11 static silhouette/light layer"
+    },
+    {
+      "id": "shared-light-and-contact",
+      "evidence": "Portraits use layered drop-shadow filters and a blurred pseudo-element; background grading is applied independently on image elements.",
+      "target": "Use one warm/cool scene light treatment and a compact, unblurred contact shadow.",
+      "status": "implemented",
+      "implementation": "css/style.css v17 R11 static silhouette/light layer"
+    },
+    {
+      "id": "card-art-and-rarity",
+      "evidence": "The base card art slot is a 65px strip; narrow-landscape card geometry is approximately 101x116px.",
+      "target": "Extend original card art behind legible title/rules layers and make common, rare and legendary edge language consistent.",
+      "status": "implemented",
+      "implementation": "css/style.css v17 R11 lacquer and rarity layer"
+    },
+    {
+      "id": "hud-hierarchy",
+      "evidence": "Topbar is 36px high at 667x375; battle resources, actions and the hand use separate surface treatments.",
+      "target": "Align the topbar, battle resource rail and hand tray with a shared dark lacquer, warm metal edge and readable tier contrast.",
+      "status": "implemented",
+      "implementation": "css/style.css v17 R11 lacquer and rarity layer"
+    },
+    {
+      "id": "map-presentation",
+      "evidence": "At 667x375, the map note occupies 126.72x339px, or 17.17% of viewport area, beside the route grid.",
+      "target": "Reduce side-note weight and emphasize the route, reachable nodes and act landmark.",
+      "status": "implemented",
+      "implementation": "css/style.css v17 R11 map/node layout layer"
+    },
+    {
+      "id": "event-shop-scale",
+      "evidence": "At the same 667x375 viewport, event illustration is 258.8x339px and shop illustration is 131.39x339px.",
+      "target": "Bring illustration scale and panel material into a consistent range while preserving node-specific art.",
+      "status": "implemented",
+      "implementation": "css/style.css v17 R11 map/node layout layer"
+    },
+    {
+      "id": "boss-and-results",
+      "evidence": "Boss portrait is 215x138px versus the regular enemy 146x126px; the area emphasis is about 1.61x. Victory/defeat share a 246.78x292.5px hero box.",
+      "target": "Add a distinct boss arena focus and clearer victory/defeat lighting while retaining existing result structure.",
+      "status": "open"
+    },
+    {
+      "id": "compositing-cost",
+      "evidence": "Across baseline scenes the report records 32 screen-blended FX nodes, 92 graded image nodes, repeated drop-shadow filters, and the shared scene grain uses SVG feTurbulence.",
+      "target": "Replace large/repeated filters and procedural SVG filtering with static alpha texture and normal-composite gradients/shadows, retaining timing and contrast.",
+      "status": "open"
+    }
+  ],
+  "visualReview": "Supervisor review required; this numerical report does not claim subjective visual approval."
+}

@@ -1,0 +1,310 @@
+{
+  "created": "2026-12-21T19:15:55.225961+00:00",
+  "method": "JSON geometry plus Pillow decode, dimensions, byte size, variance and entropy; no screenshot viewed or attached",
+  "checks": {
+    "coverage": {
+      "expected": [
+        [
+          390,
+          "combat"
+        ],
+        [
+          390,
+          "resumed"
+        ],
+        [
+          667,
+          "combat"
+        ],
+        [
+          667,
+          "hand"
+        ],
+        [
+          667,
+          "menu"
+        ],
+        [
+          844,
+          "combat"
+        ],
+        [
+          844,
+          "hand"
+        ],
+        [
+          844,
+          "menu"
+        ],
+        [
+          1440,
+          "combat"
+        ],
+        [
+          1440,
+          "hand"
+        ],
+        [
+          1440,
+          "menu"
+        ]
+      ],
+      "found": [
+        [
+          390,
+          "combat"
+        ],
+        [
+          390,
+          "resumed"
+        ],
+        [
+          667,
+          "combat"
+        ],
+        [
+          667,
+          "hand"
+        ],
+        [
+          667,
+          "menu"
+        ],
+        [
+          844,
+          "combat"
+        ],
+        [
+          844,
+          "hand"
+        ],
+        [
+          844,
+          "menu"
+        ],
+        [
+          1440,
+          "combat"
+        ],
+        [
+          1440,
+          "hand"
+        ],
+        [
+          1440,
+          "menu"
+        ]
+      ],
+      "pass": true
+    },
+    "geometryFilesPixels": {
+      "images": [
+        {
+          "file": "shots/v17-integration/integration/menu-667.png",
+          "bytes": 376373,
+          "width": 667,
+          "height": 375,
+          "varianceRGB": [
+            2649.8846318573687,
+            1681.3556463278167,
+            934.610267616041
+          ],
+          "lumaEntropyBits": 5.768587089617628,
+          "sha256": "14f076fe2b3f06912f693626d27f4c87d8cef08f6b0aa5ce0cb5202f63cee315",
+          "expectedSize": [
+            667,
+            375
+          ]
+        },
+        {
+          "file": "shots/v17-integration/integration/combat-667.png",
+          "bytes": 339509,
+          "width": 667,
+          "height": 375,
+          "varianceRGB": [
+            2253.811807278426,
+            1542.6585562449723,
+            1021.7764875858923
+          ],
+          "lumaEntropyBits": 6.86360568109429,
+          "sha256": "69fa19cd6e542c5379654f95643b33cd5ea4c66021361e9d300a920ef16fdf4d",
+          "expectedSize": [
+            667,
+            375
+          ]
+        },
+        {
+          "file": "shots/v17-integration/integration/hand-667.png",
+          "bytes": 352179,
+          "width": 667,
+          "height": 375,
+          "varianceRGB": [
+            2647.8741793776776,
+            1738.298211300163,
+            1145.7106248170628
+          ],
+          "lumaEntropyBits": 6.93431784772413,
+          "sha256": "c55c029bb9caff2478ae26d130c158379a9b4710b544bb220fa435cdc98581fc",
+          "expectedSize": [
+            667,
+            375
+          ]
+        },
+        {
+          "file": "shots/v17-integration/integration/menu-844.png",
+          "bytes": 480528,
+          "width": 844,
+          "height": 390,
+          "varianceRGB": [
+            2242.3695948621157,
+            1467.7757193211025,
+            842.4784057032397
+          ],
+          "lumaEntropyBits": 5.640869809777369,
+          "sha256": "dabcd4bdb41fecb07678cd46f8b02a09a3382b7ebc33c47a94e150136878e8df",
+          "expectedSize": [
+            844,
+            390
+          ]
+        },
+        {
+          "file": "shots/v17-integration/integration/combat-844.png",
+          "bytes": 420238,
+          "width": 844,
+          "height": 390,
+          "varianceRGB": [
+            2025.1333547176434,
+            1372.3530558752252,
+            909.82224898367
+          ],
+          "lumaEntropyBits": 6.730951999036436,
+          "sha256": "5a56c0a89b51d0cd65599986f1383089c57df3ba392ded636cd2c14c544931a3",
+          "expectedSize": [
+            844,
+            390
+          ]
+        },
+        {
+          "file": "shots/v17-integration/integration/hand-844.png",
+          "bytes": 440169,
+          "width": 844,
+          "height": 390,
+          "varianceRGB": [
+            2420.0181743427715,
+            1580.6220439734493,
+            1049.0986779009843
+          ],
+          "lumaEntropyBits": 6.814455524771239,
+          "sha256": "8b76052ba0b49a2ea35ad0f7cde57899da5137639c9e99daa0f8a91e28a58180",
+          "expectedSize": [
+            844,
+            390
+          ]
+        },
+        {
+          "file": "shots/v17-integration/integration/combat-390.png",
+          "bytes": 387065,
+          "width": 390,
+          "height": 844,
+          "varianceRGB": [
+            512.6290440509123,
+            262.87861384870337,
+            177.9982305667466
+          ],
+          "lumaEntropyBits": 5.221518010827288,
+          "sha256": "4d3bae928c2bf4aaf0da175f243642643b0bd8e95fcdfb3b84da8ae72b74c36c",
+          "expectedSize": [
+            390,
+            844
+          ]
+        },
+        {
+          "file": "shots/v17-integration/integration/resumed-390.png",
+          "bytes": 422091,
+          "width": 844,
+          "height": 390,
+          "varianceRGB": [
+            2040.3014143762277,
+            1375.7346782644336,
+            906.6430892284708
+          ],
+          "lumaEntropyBits": 6.726681541671705,
+          "sha256": "35b164e141394a92d0d07594407403de5872556ddeeb996cde21eb73c7479abb",
+          "expectedSize": [
+            844,
+            390
+          ]
+        },
+        {
+          "file": "shots/v17-integration/integration/menu-1440.png",
+          "bytes": 1139714,
+          "width": 1440,
+          "height": 900,
+          "varianceRGB": [
+            1657.5657472174973,
+            1153.2692470403229,
+            702.9775421375149
+          ],
+          "lumaEntropyBits": 5.377261936353586,
+          "sha256": "9f2537b6972df95617a997c55fc870217092600468f38889f6f226a6298a6637",
+          "expectedSize": [
+            1440,
+            900
+          ]
+        },
+        {
+          "file": "shots/v17-integration/integration/combat-1440.png",
+          "bytes": 1403120,
+          "width": 1440,
+          "height": 900,
+          "varianceRGB": [
+            1467.154258763455,
+            1018.3770818038311,
+            720.8917342831787
+          ],
+          "lumaEntropyBits": 6.513136738631383,
+          "sha256": "6b6753fef12eb572a9d677f179104cf176ed89a191c0f096ab45fd30469d2ff1",
+          "expectedSize": [
+            1440,
+            900
+          ]
+        },
+        {
+          "file": "shots/v17-integration/integration/hand-1440.png",
+          "bytes": 1432815,
+          "width": 1440,
+          "height": 900,
+          "varianceRGB": [
+            2013.4178944556375,
+            1262.4772857329294,
+            874.1923644376567
+          ],
+          "lumaEntropyBits": 6.600790727492903,
+          "sha256": "6dfd2de5abc4bac171cab1215ca12a9073fc3ab18bb99f2f37240cda57807c18",
+          "expectedSize": [
+            1440,
+            900
+          ]
+        }
+      ],
+      "problems": [],
+      "pass": true
+    },
+    "browserIsolation": {
+      "pageErrors": [],
+      "externalRequests": [],
+      "failedRequests": [],
+      "portraitBlocked": true,
+      "rotation": true,
+      "resume": true,
+      "pass": true
+    },
+    "pixelReport": {
+      "count": 11,
+      "bad": [],
+      "pass": true
+    }
+  },
+  "failures": [],
+  "pass": true
+}

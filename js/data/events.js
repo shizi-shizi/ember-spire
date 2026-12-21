@@ -34,6 +34,8 @@
  {id:'kilnledger',name:'窑心账页',text:'炉膛里压着一页尚未冷却的账纸。每一道墨痕都指向被你留下的余烬。',choices:[{name:'铸一柄烬潮短刃',desc:'失去5生命，加入「烬潮穿炉」',effects:[{"kind":"loseHp","n":5},{"kind":"addCard","id":"emberstrike"}]},{name:'买下余烬回环',desc:'支付30金铢，获得遗物「余烬回环」',cost:30,effects:[{"kind":"relic","id":"embersieve"}]},{name:'把账页封进炉壁',desc:'回复10生命，放弃本页的锻造机会',effects:[{"kind":"heal","n":10}]}]}
  ];
  E.events.push(
+  {id:'v17ashweave',v17Event:true,name:'灰潮织脉',text:'旧炉房的墙缝里藏着一束灰线。先把火送进线轴，再把空出来的手留给下一次回收。',choices:[{name:'压成护脉',desc:'失去4生命，获得「灰潮壁」',effects:[{kind:'loseHp',n:4},{kind:'addCard',id:'ashmantle'}]},{name:'留下燃脉护符',desc:'支付30金铢，获得遗物「燃脉护符」',cost:30,effects:[{kind:'relic',id:'pulseward'}]},{name:'收起松灰',desc:'回复10生命',effects:[{kind:'heal',n:10}]}]},
+  {id:'v17returnloom',v17Event:true,name:'回页织机',text:'织机只认两种顺序：先把燃过的页取回，再让余烬响起；或者等脉声落下，才把旧页接回手中。',choices:[{name:'先回后转',desc:'失去5生命，获得并升级「先脉毒页」',effects:[{kind:'loseHp',n:5},{kind:'addCard',id:'pulsevenom',up:true}]},{name:'收下回页羽签',desc:'支付28金铢，获得遗物「回页羽签」',cost:28,effects:[{kind:'relic',id:'returnquill'}]},{name:'拆下织轴',desc:'回复12生命',effects:[{kind:'heal',n:12}]}]},
   {id:'v16cinderarchive',v16Event:true,name:'灰脉档案',text:'档案员把燃过的牌按脉声排成一列。「脉冲响起之后，空出来的手才知道该接住什么。」',choices:[
    {name:'照着次序练一遍',desc:'失去4生命，获得「灰脉扣环」',effects:[{kind:'loseHp',n:4},{kind:'addCard',id:'cinderbrace'}]},
    {name:'买下脉回锚',desc:'支付30金铢，获得遗物「脉回锚」',cost:30,effects:[{kind:'relic',id:'pulseanchor'}]},

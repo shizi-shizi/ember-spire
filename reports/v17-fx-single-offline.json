@@ -1,0 +1,25 @@
+{
+  "test": "v17 FX built single-file offline startup",
+  "input": "/tmp/ember-spire-v17-fx-single.html",
+  "offline": true,
+  "errors": [],
+  "external": [],
+  "failed": [],
+  "pass": true,
+  "bytes": 5082190,
+  "sha256": "a9b662014463625a60100d695104c73b90d6badc5304427f8c4bed73130861dd",
+  "browser": "160.0.8195.19",
+  "startup": {
+    "version": "16.0.0",
+    "selftest": true,
+    "backend": {
+      "animation": "native",
+      "particles": "compositor",
+      "transientParticles": "pooled-canvas",
+      "spriteCache": "offscreen",
+      "reduced": false
+    },
+    "phase": null
+  },
+  "completed": "2026-12-21T10:17:22.249Z"
+}

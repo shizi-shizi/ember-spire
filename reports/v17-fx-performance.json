@@ -1,0 +1,98 @@
+{
+  "test": "v17 FX one-shot idle requestAnimationFrame budget",
+  "created": "2026-12-21T10:14:57.562Z",
+  "method": "Single serial headless Chromium session; offline local index; one idle rAF window after startup settling. Quiet gate uses three consecutive one-second host samples and the v16 thresholds. Any failed gate or contaminated measurement is recorded as contested; this tool refuses a second run.",
+  "input": "index.html",
+  "logicalCpus": 4,
+  "limits": {
+    "busyCores": 0.6,
+    "pressureAvg10": 2,
+    "normalizedLoad1": 0.35,
+    "rafP95Ms": 17
+  },
+  "gate": [
+    {
+      "start": {
+        "utc": "2026-12-21T10:14:57.614Z",
+        "load": [
+          1.28,
+          0.74,
+          0.38
+        ],
+        "normalizedLoad1": 0.32,
+        "pressureAvg10": 1.49
+      },
+      "end": {
+        "utc": "2026-12-21T10:14:58.615Z",
+        "load": [
+          1.28,
+          0.74,
+          0.38
+        ],
+        "normalizedLoad1": 0.32,
+        "pressureAvg10": 1.49
+      },
+      "seconds": 1.002,
+      "busyCores": 1.482,
+      "quiet": false
+    },
+    {
+      "start": {
+        "utc": "2026-12-21T10:14:58.616Z",
+        "load": [
+          1.28,
+          0.74,
+          0.38
+        ],
+        "normalizedLoad1": 0.32,
+        "pressureAvg10": 1.49
+      },
+      "end": {
+        "utc": "2026-12-21T10:14:59.617Z",
+        "load": [
+          1.28,
+          0.74,
+          0.38
+        ],
+        "normalizedLoad1": 0.32,
+        "pressureAvg10": 3.58
+      },
+      "seconds": 1.001,
+      "busyCores": 1.391,
+      "quiet": false
+    },
+    {
+      "start": {
+        "utc": "2026-12-21T10:14:59.617Z",
+        "load": [
+          1.28,
+          0.74,
+          0.38
+        ],
+        "normalizedLoad1": 0.32,
+        "pressureAvg10": 3.58
+      },
+      "end": {
+        "utc": "2026-12-21T10:15:00.618Z",
+        "load": [
+          1.28,
+          0.74,
+          0.38
+        ],
+        "normalizedLoad1": 0.32,
+        "pressureAvg10": 3.58
+      },
+      "seconds": 1.001,
+      "busyCores": 1.197,
+      "quiet": false
+    }
+  ],
+  "during": [],
+  "errors": [],
+  "external": [],
+  "failed": [],
+  "status": "contested",
+  "gateQuiet": false,
+  "reason": "host did not pass the single quiet gate; rAF window skipped",
+  "completed": "2026-12-21T10:15:00.619Z"
+}

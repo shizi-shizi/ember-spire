@@ -1,0 +1,45 @@
+{
+  "pass": true,
+  "screenshots": [
+    {
+      "path": "shots/v17-depth/after/v17-667x375.png",
+      "width": 667,
+      "height": 375,
+      "bytes": 376256,
+      "meanLuma": 41.878,
+      "lumaVariance": 1757.698,
+      "nonzeroSamples": 31500,
+      "sampleCount": 31500
+    },
+    {
+      "path": "shots/v17-depth/after/v17-844x390.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 480396,
+      "meanLuma": 39.921,
+      "lumaVariance": 1518.038,
+      "nonzeroSamples": 41340,
+      "sampleCount": 41340
+    },
+    {
+      "path": "shots/v17-depth/after/v17-1440x900.png",
+      "width": 1440,
+      "height": 900,
+      "bytes": 1700619,
+      "meanLuma": 36.716,
+      "lumaVariance": 1143.526,
+      "nonzeroSamples": 162000,
+      "sampleCount": 162000
+    },
+    {
+      "path": "shots/v17-depth/after/v17-390x844.png",
+      "width": 390,
+      "height": 844,
+      "bytes": 387065,
+      "meanLuma": 31.787,
+      "lumaVariance": 339.597,
+      "nonzeroSamples": 41356,
+      "sampleCount": 41356
+    }
+  ]
+}

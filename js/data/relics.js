@@ -22,7 +22,9 @@
   ['returncounter','回收计数扣','⌘','本回合先燃牌并实际转化，再成功回收燃牌时，获得1能量；每回合限一次。','稀有'],
   ['wickrelay','续芯接线','♨','本回合先燃牌并实际转化后，首次再燃牌时抽1张牌；每回合限一次。','普通'],
   ['pulseanchor','脉回锚','⟲','本回合先燃牌、实际转化触发脉冲并成功回收燃牌后，获得1余烬和3格挡；每回合限一次。','稀有'],
-  ['ashledger','灰烬账页','▤','每回合第一次花费余烬时，获得2格挡并抽1张牌。','稀有']
+  ['ashledger','灰烬账页','▤','每回合第一次花费余烬时，获得2格挡并抽1张牌。','稀有'],
+  ['pulseward','燃脉护符','⬡','本回合先燃牌并实际转化触发余烬脉冲时，获得3格挡；每回合限一次。','稀有'],
+  ['returnquill','回页羽签','⌑','本回合完成脉回收束时，抽1张牌；每回合限一次。','稀有']
  );
  E.relics=Object.fromEntries(data.map(([id,name,icon,desc,rarity,shopDiscount,removeDiscount])=>[id,{id,name,icon,desc,rarity,shopDiscount:shopDiscount||0,removeDiscount:removeDiscount||0}]));
 
@@ -109,8 +111,10 @@
   returncounter:[{event:'recover',when:'pulseReturn',effects:[{kind:'energy',n:1}]}],
   wickrelay:[{event:'burn',when:'afterFuelConversion',effects:[{kind:'draw',n:1}]}],
   pulseanchor:[{event:'recover',when:'pulseReturn',effects:[{kind:'ember',n:1},{kind:'block',n:3}]}],
-  ashledger:[{event:'play',when:'firstEmberSpend',effects:[{kind:'block',n:2},{kind:'draw',n:1}]}]
+  ashledger:[{event:'play',when:'firstEmberSpend',effects:[{kind:'block',n:2},{kind:'draw',n:1}]}],
+  pulseward:[{event:'play',when:'fuelledPulse',effects:[{kind:'block',n:3}]}],
+  returnquill:[{event:'recover',when:'pulseReturn',effects:[{kind:'draw',n:1}]}]
  };
- const mechanics={glassmask:'fullHealthAttack',jadejar:'firstPoison',lastpage:'fatalRescue',nightseed:'restHeal',wardknot:'retainBlock',teacup:'eventHeal',mirrorplate:'firstHitReduction',hollowflute:'emptyHandBlock',obsidian:'firstBurnWeak',silverhook:'shopDiscount',tallyhook:'shopDiscount',pulsebell:'pulseReturn',loopcinder:'afterPulseFuel',ashdial:'recoveredPulse',cinderstamp:'recoveredFuelPulse',pulsefuse:'pulsePoison',returncounter:'recoveredFuelPulse',wickrelay:'afterFuelConversion',pulseanchor:'pulseReturn',ashledger:'firstEmberSpend'};
+ const mechanics={glassmask:'fullHealthAttack',jadejar:'firstPoison',lastpage:'fatalRescue',nightseed:'restHeal',wardknot:'retainBlock',teacup:'eventHeal',mirrorplate:'firstHitReduction',hollowflute:'emptyHandBlock',obsidian:'firstBurnWeak',silverhook:'shopDiscount',tallyhook:'shopDiscount',pulsebell:'pulseReturn',loopcinder:'afterPulseFuel',ashdial:'recoveredPulse',cinderstamp:'recoveredFuelPulse',pulsefuse:'pulsePoison',returncounter:'recoveredFuelPulse',wickrelay:'afterFuelConversion',pulseanchor:'pulseReturn',ashledger:'firstEmberSpend',pulseward:'fuelledPulse',returnquill:'pulseReturn'};
  for(const [id,r] of Object.entries(E.relics)){r.hooks=hooks[id]||[];r.mechanic=mechanics[id]||null;}
 })(window.ES);

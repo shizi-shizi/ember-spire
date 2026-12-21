@@ -5,6 +5,33 @@
  E.onDepthConversion=r=>{const b=r.battle;for(const e of b.enemies){if(e.hp<=0||e.id!=='kilnlistener'||e.depthVentedTurn===b.turn||!(e.status.chargedDamage>0))continue;const n=Math.min(6,e.status.chargedDamage);e.status.chargedDamage-=n;e.depthVentedTurn=b.turn;b.fx.push({type:'status',target:e.uid,status:'chargedDamage',n:'卸压 −'+n});E.log(r,e.name+' · 余烬转化卸去'+n+'蓄力。');}};
  E.onDepthRecover=r=>{const b=r.battle;for(const e of b.enemies){if(e.hp<=0)continue;if(e.id==='ashlock'&&e.recoveryCrackTurn!==b.turn&&e.block>0){const n=Math.min(8,e.block);e.block-=n;e.recoveryCrackTurn=b.turn;b.fx.push({type:'status',target:e.uid,n:'拆盾 −'+n});E.log(r,e.name+' · 回收燃牌拆去'+n+'格挡。');}else if(e.id==='loopauditor'&&e.pulseDebtTurn===b.turn&&b.fuelledPulseTurn===b.turn&&(e.pulseDebt||0)>0){const n=Math.min(e.pulseDebt,e.status.chargedDamage||0);e.status.chargedDamage-=n;e.pulseDebt=0;if(n){b.fx.push({type:'status',target:e.uid,status:'chargedDamage',n:'卸回 −'+n});E.log(r,e.name+' · 回收燃牌卸去本回合脉冲蓄力'+n+'。');}}else if(e.id==='cinderregistrar'&&e.recoverySealTurn!==b.turn&&b.pulseReadyTurn===b.turn&&b.fuelledPulseTurn===b.turn&&e.block>0){const n=Math.min(7,e.block);e.block-=n;e.recoverySealTurn=b.turn;e.pulseDebt=0;b.fx.push({type:'status',target:e.uid,n:'回账拆盾 −'+n});E.log(r,e.name+' · 脉冲后回收拆去'+n+'格挡。');}else if(e.id==='returnscribe'&&e.returnSealTurn!==b.turn&&b.pulseReadyTurn===b.turn&&b.fuelledPulseTurn===b.turn){const n=Math.min(8,e.block),charged=Math.min(3,e.status.chargedDamage||0);e.block-=n;e.status.chargedDamage-=charged;e.returnSealTurn=b.turn;b.fx.push({type:'status',target:e.uid,n:'归页拆盾 −'+n+' / 蓄力 −'+charged});E.log(r,e.name+' · 脉冲后回收拆去'+n+'格挡并卸去'+charged+'蓄力。');}}};
  E.onDepthPulse=(r,context)=>{const b=r.battle;for(const e of b.enemies){if(e.hp<=0)continue;if(e.id==='pulsewisp'&&e.pulseTurn!==b.turn){e.pulseTurn=b.turn;const n=b.burnsThisTurn>0?2:4;e.status.chargedDamage=(e.status.chargedDamage||0)+n;b.fx.push({type:'status',target:e.uid,status:'chargedDamage',n:'脉听 +'+n});E.log(r,e.name+' · 脉冲蓄力'+n+'。');}else if(e.id==='loopwarden'&&e.pulseTurn!==b.turn){e.pulseTurn=b.turn;if(b.burnsThisTurn>0){const n=Math.min(6,e.block);e.block-=n;b.fx.push({type:'status',target:e.uid,n:'脉冲拆盾 −'+n});E.log(r,e.name+' · 先燃后的脉冲拆去'+n+'格挡。');}else{e.block+=4;b.fx.push({type:'block',target:e.uid,n:4});E.log(r,e.name+' · 未燃牌的脉冲反添4格挡。');}}else if(e.id==='loopauditor'){const prior=e.pulseDebtTurn===b.turn?e.pulseDebt||0:0;e.pulseDebt=prior+4;e.pulseDebtTurn=b.turn;e.status.chargedDamage=(e.status.chargedDamage||0)+4;b.fx.push({type:'status',target:e.uid,status:'chargedDamage',n:'脉账 +4'});E.log(r,e.name+' · 余烬脉冲蓄力4；先燃后脉冲再回收可卸去。');}else if(e.id==='pulseherald'&&e.pulseTurn!==b.turn){e.pulseTurn=b.turn;if(b.burnsThisTurn>0){const n=Math.min(5,e.block);e.block-=n;b.fx.push({type:'status',target:e.uid,n:'鸣脉拆盾 −'+n});E.log(r,e.name+' · 先燃后的脉冲拆去'+n+'格挡。');}else{e.status.chargedDamage=(e.status.chargedDamage||0)+3;b.fx.push({type:'status',target:e.uid,status:'chargedDamage',n:'鸣脉蓄力 +3'});E.log(r,e.name+' · 未燃牌的脉冲追加3点蓄力。');}}else if(e.id==='cinderregistrar'&&e.pulseTurn!==b.turn){e.pulseTurn=b.turn;e.pulseDebtTurn=b.turn;e.pulseDebt=3;e.status.chargedDamage=(e.status.chargedDamage||0)+3;b.fx.push({type:'status',target:e.uid,status:'chargedDamage',n:'回账记账 +3'});E.log(r,e.name+' · 脉冲记账3点；随后回收可拆盾。');}else if(e.id==='cinderarchivist'&&e.pulseTurn!==b.turn){e.pulseTurn=b.turn;if(b.burnsThisTurn>0){const n=Math.min(4,e.block);e.block-=n;b.fx.push({type:'status',target:e.uid,n:'档案拆盾 −'+n});E.log(r,e.name+' · 先燃后的脉冲拆去'+n+'格挡。');}else{e.status.chargedDamage=(e.status.chargedDamage||0)+3;b.fx.push({type:'status',target:e.uid,status:'chargedDamage',n:'档案蓄力 +3'});E.log(r,e.name+' · 未燃牌的脉冲追加3点蓄力。');}}}};
+ const priorDepthPulse=E.onDepthPulse,priorDepthRecover=E.onDepthRecover;
+ E.onDepthPulse=(r,context)=>{
+  priorDepthPulse(r,context);
+  const b=r.battle;
+  for(const e of b.enemies){
+   if(e.hp<=0)continue;
+   if(e.id==='ashroamer'&&e.pulseTurn!==b.turn){
+    e.pulseTurn=b.turn;
+    if(b.fuelledRecoveryTurn===b.turn){e.block+=4;b.fx.push({type:'block',target:e.uid,n:4});E.log(r,e.name+' · 脉冲前已回收，重新架起4格挡。');}
+    else if(b.burnsThisTurn>0){const n=Math.min(5,e.block);e.block-=n;b.fx.push({type:'status',target:e.uid,n:'灰线拆盾 −'+n});E.log(r,e.name+' · 先燃后的脉冲拆去'+n+'格挡。');}
+    else{e.status.chargedDamage=(e.status.chargedDamage||0)+3;b.fx.push({type:'status',target:e.uid,status:'chargedDamage',n:'灰线蓄力 +3'});E.log(r,e.name+' · 未燃牌的脉冲追加3点蓄力。');}
+   }else if(e.id==='returnwarden'&&e.pulseTurn!==b.turn){
+    e.pulseTurn=b.turn;
+    if(b.burnsThisTurn>0){e.pulseDebt=4;e.pulseDebtTurn=b.turn;e.status.chargedDamage=(e.status.chargedDamage||0)+4;b.fx.push({type:'status',target:e.uid,status:'chargedDamage',n:'征收 +4'});E.log(r,e.name+' · 脉冲记下4点蓄力；随后回收可卸压。');}
+    else{e.block+=5;b.fx.push({type:'block',target:e.uid,n:5});E.log(r,e.name+' · 未燃牌的脉冲加固5格挡。');}
+   }
+  }
+ };
+ E.onDepthRecover=r=>{
+  priorDepthRecover(r);
+  const b=r.battle;
+  for(const e of b.enemies){
+   if(e.hp<=0||e.id!=='returnwarden'||e.pulseDebtTurn!==b.turn||b.fuelledPulseTurn!==b.turn||!(e.pulseDebt>0))continue;
+   const n=Math.min(e.pulseDebt,e.status.chargedDamage||0);e.status.chargedDamage=Math.max(0,(e.status.chargedDamage||0)-n);e.pulseDebt=0;e.block+=4;
+   b.fx.push({type:'status',target:e.uid,status:'chargedDamage',n:'卸税 −'+n+' / 格挡 +4'});E.log(r,e.name+' · 回收卸去'+n+'蓄力，但它获得4格挡。');
+  }
+ };
  E.intentText=(e,r)=>{const x=e.intent;if(!x)return '';const charge=e.status.chargedDamage||0,n=x.kind==='attack'?E.damageNumber(E.enemyAttack(r,e,x.n+charge),e.status,r.battle.status):x.n,text=({attack:'⚔ '+n+(x.hits>1?' × '+x.hits:'')+' · 攻击',guard:'⬡ '+n+' · 格挡',charge:'⌛ +'+n+' · 下次攻击蓄力',buff:'✦ +'+n+' · 获得力量',debuff:'◒ '+n+' · 施加'+(E.statusNames[x.status]||x.status),junk:'▧ '+n+' · 塞入残忆',summon:'✧ '+n+' · 召唤'+(E.enemies[x.id||'wisp']?.name||'灯灵')})[x.kind]||'';return (e.id==='captain'&&e.phase===2&&x.kind==='attack'?text+' · 暴怒':text)+(E.eliteModifiers[e.variant]?' · '+E.eliteModifiers[e.variant].name:'');};
 
  const variants=r=>(r.battle&&r.battle.enemies||[]).filter(e=>e.hp>0&&E.eliteModifiers[e.variant]);

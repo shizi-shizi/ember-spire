@@ -1,0 +1,14 @@
+{
+  "test": "existing node tests",
+  "files": [
+    "tests/engine.test.cjs",
+    "tests/assets.test.cjs"
+  ],
+  "counts": {
+    "tests": 2,
+    "passed": 2,
+    "failed": 0
+  },
+  "pass": true,
+  "rawReport": "reports/v17-audio-tests.tap"
+}

@@ -1,5 +1,12 @@
 # Changelog
 
+## 17.0.0 · v17 — 2026-12-21
+
+- Added six character cards, two relics, two events, and two enemies. The release contains 161 cards, 67 relics, 44 events (41 codex entries and three conditional vows), 42 enemies, and three characters; save schema remains 3.
+- Added V17 codex discovery and burn-fed pulse/return combinations. 燃脉护符 rewards a burn followed by an actual pulse; 回页羽签 draws after pulse-return. 灰线游灯 and 回页征收官 react to the order of burn, pulse, and recovery.
+- Refined the shared dark teal, candle-gold, and vermilion presentation with a registered original grain texture, clearer mobile combat geometry, reduced-motion feedback, and locally synthesized scene/cue layers.
+- Release verification and model record are indexed in [STATUS.md](STATUS.md).
+
 ## 16.0.0 · v16 — 2026-12-20
 
 - Added six character cards, two relics, two events, and two enemies. Totals are 155 cards, 65 relics, 42 events, 40 enemies, and three characters; save schema remains 3. V16 discovery progress keeps the earlier discoveries and milestones, and v1–v15 saves migrate and continue.

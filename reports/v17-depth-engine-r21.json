@@ -1,0 +1,15 @@
+{
+  "checkpoint": "R21",
+  "command": "node --test tests/engine.test.cjs",
+  "execution": "setsid nohup",
+  "exitCode": 0,
+  "summary": {
+    "testFiles": 1,
+    "passed": 1,
+    "failed": 0
+  },
+  "targetedCase": "v17灰线游灯和回页征收官按燃脉回序反应",
+  "targetedCasePassed": true,
+  "log": "reports/v17-depth-engine-r21.log",
+  "exitCodeFile": "reports/v17-depth-engine-r21.exit"
+}

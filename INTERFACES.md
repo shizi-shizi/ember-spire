@@ -1,5 +1,13 @@
 # 《烬塔》整合接口契约
 
+## v17 整合补充（2026-12-21）
+
+- 产品 E.VERSION=17.0.0；SAVE_VERSION=3，存储键继续使用 emberspire.*。内容为161牌、67遗物、44事件（41项图鉴事件、3项条件立约）、42敌人、3角色。v1–v16存档保留种子、RNG、地图与挑战，并迁入schema 3后继续游玩。
+- 新增六张角色牌 ashmantle / pulsecleaver / venomspindle / pulsevenom / wickwitness / cinderreprise（定义ID见 js/data/cards.js，所有卡均标记 v17Card）；两件遗物 pulseward 与 returnquill；事件 v17ashweave 与 v17returnloom；敌人 ashroamer 与 returnwarden。事件、遗物和敌人分别使用 v17Event、现有 relic 触发器与 v17Enemy 标记。
+- E.codexProgress() 新增 v17:{found,total}，保留 v15/v16 与已有发现计数；E.depthProgress(meta).nextGoal 优先提示V17牌发现。v17PulsewardTurn 标记本回合已触发燃脉护符，并在新战斗/新回合清零；旧档缺少该字段时迁移默认0。SAVE_VERSION不变。
+- FX 沿用既有队列类型、DOM选择器、质量档与 reduced-motion 合约；出牌/燃牌/弃牌仍先排入队列，再重绘，最后由 E.fx.afterRender(run) 消费。音频继续沿用 E.audio.scene()/sfx()/hooks、既有解锁与设置键，FX消费过程中的场景更新保持幂等。
+- assets/manifest.json 共274项并登记原创颗粒纹理；版本与分发单文件逐字节一致，5,110,031 bytes，SHA-256 31854d52b6ccbe201a70cf19faa2da80b8b4d774a294dfd427c661dbe9a7949c。发布验收与本机截图证据见 STATUS.md 和 reports/v17-integration-*.json。
+
 ## v16 整合补充（2026-12-20）
 
 - 产品 `E.VERSION=16.0.0`，`SAVE_VERSION=3`，存储键继续使用 `emberspire.*`。内容155牌、65遗物、42事件（39项图鉴事件、3项条件立约）、40敌人、3角色。v1–v15（含v2.1）地图/战斗档迁移后保留种子、RNG、地图和挑战，并可继续操作。

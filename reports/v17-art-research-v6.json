@@ -1,0 +1,445 @@
+{
+  "created": "2026-12-21T17:11:30.838090+00:00",
+  "source": "ART-RESEARCH-v6.md",
+  "method": "Seven-item code, viewport, geometry, asset-manifest, downscaled pixel-signal and serial frame-budget audit; no screenshot viewed",
+  "items": [
+    {
+      "item": 1,
+      "criterion": "统一深青灰场景、烛金与朱红点缀",
+      "codeSignals": [
+        ".combat.scene .combatant .portrait",
+        "--ground:radial-gradient",
+        "#d6945626",
+        "#80aaa72c",
+        ".scene:after",
+        "assets/textures/v17-ember-grain.svg"
+      ],
+      "evidence": {
+        "manifestExternalAssets": false,
+        "grainAsset": {
+          "id": "scenes.v17-ember-grain",
+          "path": "assets/textures/v17-ember-grain.svg",
+          "purpose": "static tileable cool-warm scene grain; replaces runtime SVG turbulence",
+          "version": "17.0.0",
+          "author": "Ember Spire project",
+          "license": "original-project-art",
+          "source": "tools/v17-art-grain.py; deterministic seed 17017; 128x128 vector marks; no external inputs",
+          "sha256": "8f973a1aa582c5d1440305ef87e915bf95a40c458dfbb18cf89ab7af750d0180"
+        },
+        "afterScreens": {
+          "expected": 50,
+          "found": 50,
+          "missing": [],
+          "pass": true
+        }
+      },
+      "programmaticPass": true,
+      "scopeLimit": "Color signal and source declarations are verified; tonal balance remains a human visual judgment."
+    },
+    {
+      "item": 2,
+      "criterion": "背景退后，人物保持清晰、暖光与边缘分离",
+      "codeSignals": [
+        ".combat.scene .combatant .portrait>img { filter:none; mix-blend-mode:normal }",
+        "shared warm/cool portrait ground"
+      ],
+      "evidence": {
+        "combatPortraitImageSamples": 45,
+        "computedFilters": [
+          "none"
+        ],
+        "afterScreens": {
+          "expected": 50,
+          "found": 50,
+          "missing": [],
+          "pass": true
+        }
+      },
+      "programmaticPass": true,
+      "scopeLimit": "Computed filter state and layout are measured; sharpness and perceived separation need human visual judgment."
+    },
+    {
+      "item": 3,
+      "criterion": "立绘边缘融合，保留接触阴影与地面雾感",
+      "codeSignals": [
+        ".combat.scene .combatant .portrait:before",
+        "radial-gradient contact plane",
+        "mask-image:none",
+        "filter:none"
+      ],
+      "evidence": {
+        "selectorPresent": true,
+        "portraitGeometrySamples": 45
+      },
+      "programmaticPass": true,
+      "scopeLimit": "Contact-plane CSS and actor geometry are present; fringe quality cannot be certified without visual review."
+    },
+    {
+      "item": 4,
+      "criterion": "菜单、战斗、地图与商店使用统一全屏影调",
+      "codeSignals": [
+        ".scene:after",
+        "radial vignette + warm/cool grade + registered grain",
+        "normal blend mode"
+      ],
+      "evidence": {
+        "sceneCoverageAtHorizontalSizes": {
+          "menu": 3,
+          "combat": 3,
+          "map": 3,
+          "event": 3,
+          "shop": 3,
+          "victory": 3,
+          "defeat": 3
+        },
+        "sceneLayerCss": true
+      },
+      "programmaticPass": true,
+      "scopeLimit": "Coverage and scene-layer CSS are measured; grade consistency is not a substitute for supervisor visual review."
+    },
+    {
+      "item": 5,
+      "criterion": "卡片与HUD材质统一，并贯穿common/rare/legendary稀有度",
+      "codeSignals": [
+        "full-bleed .card-art with background-size cover",
+        "three rarity-metal values",
+        "lacquered topbar/resources/actions"
+      ],
+      "evidence": {
+        "cardStateCoverage": {
+          "hand": 3,
+          "hand2": 3,
+          "reward": 3
+        },
+        "licensedAssetCount": 274
+      },
+      "programmaticPass": true,
+      "scopeLimit": "Material declarations and state coverage are checked; perceived material distinction is subjective."
+    },
+    {
+      "item": 6,
+      "criterion": "特效遵循蓄势、爆发、收束节奏，数字有重量且成本达标",
+      "codeSignals": [
+        "existing foil-pass/stamp-press/result-reveal easing",
+        "serial idle/fx/chain/render rAF samples",
+        "p95 <= 17 ms"
+      ],
+      "evidence": {
+        "performancePass": false,
+        "quietWindow": false,
+        "frameBudget": null,
+        "CSSKeyframes": {
+          "@keyframes foil-pass": true,
+          "@keyframes stamp-press": true,
+          "@keyframes result-reveal": true
+        },
+        "performanceReport": "reports/v17-art-performance-after.json",
+        "retry": {
+          "run": "R28",
+          "created": "2026-12-21T17:29:43.309Z",
+          "gateCompleted": "2026-12-21T17:31:43.467Z",
+          "quietSamples": 40,
+          "qualifyingQuietSamples": 0,
+          "logicalCpus": 4,
+          "startLoad1": 3.22,
+          "startPressureAvg10": 11.76,
+          "load1Range": [
+            1.32,
+            2.96
+          ],
+          "busyCoresRange": [
+            0.103,
+            1.408
+          ],
+          "pressureAvg10Range": [
+            0.1,
+            9.81
+          ],
+          "lastSample": {
+            "utc": "2026-12-21T17:31:43.467Z",
+            "load1": 1.32,
+            "busyCores": 1.175,
+            "pressureAvg10": 0.2
+          },
+          "rAFMeasurements": 0,
+          "status": "contested",
+          "reason": "No three consecutive quiet host samples within the 120-second gate; browser/rAF measurement was not launched.",
+          "integrationRetest": "Repeat serial frame-budget measurement during integration when the host satisfies the quiet gate."
+        }
+      },
+      "programmaticPass": false,
+      "scopeLimit": "CSS timing and serial frame samples are verifiable; perceived impact and color dramaturgy still need human review."
+    },
+    {
+      "item": 7,
+      "criterion": "缩略图下人物、敌人、意图与手牌保有可辨识信号",
+      "codeSignals": [
+        "phone-landscape 667x375 measured actor bounds",
+        "160x90 programmatic thumbnail variance/entropy proxies",
+        "no pasted-image effect: shared portrait ground and scene grade"
+      ],
+      "evidence": {
+        "thumbnailSamples": [
+          {
+            "name": "combat",
+            "width": 667,
+            "thumbnailSize": [
+              160,
+              90
+            ],
+            "varianceRGBMax": 1285.619,
+            "bytes": 340207,
+            "pass": true
+          },
+          {
+            "name": "hand",
+            "width": 667,
+            "thumbnailSize": [
+              160,
+              90
+            ],
+            "varianceRGBMax": 1488.833,
+            "bytes": 351817,
+            "pass": true
+          },
+          {
+            "name": "boss",
+            "width": 667,
+            "thumbnailSize": [
+              160,
+              90
+            ],
+            "varianceRGBMax": 1477.175,
+            "bytes": 345510,
+            "pass": true
+          },
+          {
+            "name": "map",
+            "width": 667,
+            "thumbnailSize": [
+              160,
+              90
+            ],
+            "varianceRGBMax": 1022.309,
+            "bytes": 373120,
+            "pass": true
+          },
+          {
+            "name": "shop",
+            "width": 667,
+            "thumbnailSize": [
+              160,
+              90
+            ],
+            "varianceRGBMax": 3033.825,
+            "bytes": 312920,
+            "pass": true
+          },
+          {
+            "name": "victory",
+            "width": 667,
+            "thumbnailSize": [
+              160,
+              90
+            ],
+            "varianceRGBMax": 1541.842,
+            "bytes": 369481,
+            "pass": true
+          },
+          {
+            "name": "combat",
+            "width": 844,
+            "thumbnailSize": [
+              160,
+              74
+            ],
+            "varianceRGBMax": 1161.674,
+            "bytes": 420993,
+            "pass": true
+          },
+          {
+            "name": "hand",
+            "width": 844,
+            "thumbnailSize": [
+              160,
+              74
+            ],
+            "varianceRGBMax": 1352.319,
+            "bytes": 436777,
+            "pass": true
+          },
+          {
+            "name": "boss",
+            "width": 844,
+            "thumbnailSize": [
+              160,
+              74
+            ],
+            "varianceRGBMax": 1385.535,
+            "bytes": 445483,
+            "pass": true
+          },
+          {
+            "name": "map",
+            "width": 844,
+            "thumbnailSize": [
+              160,
+              74
+            ],
+            "varianceRGBMax": 822.603,
+            "bytes": 468512,
+            "pass": true
+          },
+          {
+            "name": "shop",
+            "width": 844,
+            "thumbnailSize": [
+              160,
+              74
+            ],
+            "varianceRGBMax": 2746.617,
+            "bytes": 398691,
+            "pass": true
+          },
+          {
+            "name": "defeat",
+            "width": 844,
+            "thumbnailSize": [
+              160,
+              74
+            ],
+            "varianceRGBMax": 1135.84,
+            "bytes": 471334,
+            "pass": true
+          }
+        ],
+        "667x375HandActorSelectors": [
+          ".battle-caption",
+          ".combat-actions",
+          ".enemy .portrait",
+          ".enemy .portrait>img",
+          ".hand .card",
+          ".hand .card-art",
+          ".hand .card-art img",
+          ".hero .portrait",
+          ".hero .portrait>img",
+          ".intent",
+          ".topbar"
+        ],
+        "requiredSelectors": [
+          ".hero .portrait",
+          ".enemy .portrait",
+          ".intent",
+          ".hand .card",
+          ".hand .card-art"
+        ],
+        "afterAudit": {
+          "checkedScreens": 50,
+          "failures": [],
+          "pass": true
+        }
+      },
+      "programmaticPass": true,
+      "scopeLimit": "Downscaled pixel signal and actor presence are measured; text/intent legibility cannot be certified without opening the screenshot."
+    }
+  ],
+  "gates": {
+    "build": true,
+    "afterProgrammaticAudit": true,
+    "static": true,
+    "integration": true,
+    "frameBudget": false,
+    "assetsLicensed": true
+  },
+  "mergeHooks": {
+    "css": "css/style.css R11 presentation layer",
+    "stableSelectors": [
+      ".scene",
+      ".combatant",
+      ".portrait",
+      ".card",
+      ".topbar",
+      ".map-screen",
+      ".node-screen",
+      ".shop-screen",
+      ".result"
+    ],
+    "asset": "assets/textures/v17-ember-grain.svg",
+    "integration": "existing DOM hooks only; no gameplay, save schema, audio or js/fx.js changes"
+  },
+  "assetSourceLicense": {
+    "externalAssets": false,
+    "count": 274,
+    "grain": {
+      "id": "scenes.v17-ember-grain",
+      "path": "assets/textures/v17-ember-grain.svg",
+      "purpose": "static tileable cool-warm scene grain; replaces runtime SVG turbulence",
+      "version": "17.0.0",
+      "author": "Ember Spire project",
+      "license": "original-project-art",
+      "source": "tools/v17-art-grain.py; deterministic seed 17017; 128x128 vector marks; no external inputs",
+      "sha256": "8f973a1aa582c5d1440305ef87e915bf95a40c458dfbb18cf89ab7af750d0180"
+    },
+    "allHaveAuthorAndLicense": true
+  },
+  "build": {
+    "bytes": 5106646,
+    "sha256": "47d13366a8434faacc90f1a0a901db33c9b077f7c0929c983cdc4b903bac2d5c",
+    "targetBytes": 5150000
+  },
+  "screenshotPaths": [
+    "shots/v17-art/after/menu-667.png",
+    "shots/v17-art/after/combat-667.png",
+    "shots/v17-art/after/hand-667.png",
+    "shots/v17-art/after/hand2-667.png",
+    "shots/v17-art/after/boss-667.png",
+    "shots/v17-art/after/boss2-667.png",
+    "shots/v17-art/after/trio-667.png",
+    "shots/v17-art/after/map-667.png",
+    "shots/v17-art/after/map2-667.png",
+    "shots/v17-art/after/interlude-667.png",
+    "shots/v17-art/after/event-667.png",
+    "shots/v17-art/after/event2-667.png",
+    "shots/v17-art/after/shop-667.png",
+    "shots/v17-art/after/reward-667.png",
+    "shots/v17-art/after/victory-667.png",
+    "shots/v17-art/after/defeat-667.png",
+    "shots/v17-art/after/menu-844.png",
+    "shots/v17-art/after/combat-844.png",
+    "shots/v17-art/after/hand-844.png",
+    "shots/v17-art/after/hand2-844.png",
+    "shots/v17-art/after/boss-844.png",
+    "shots/v17-art/after/boss2-844.png",
+    "shots/v17-art/after/trio-844.png",
+    "shots/v17-art/after/map-844.png",
+    "shots/v17-art/after/map2-844.png",
+    "shots/v17-art/after/interlude-844.png",
+    "shots/v17-art/after/event-844.png",
+    "shots/v17-art/after/event2-844.png",
+    "shots/v17-art/after/shop-844.png",
+    "shots/v17-art/after/reward-844.png",
+    "shots/v17-art/after/victory-844.png",
+    "shots/v17-art/after/defeat-844.png",
+    "shots/v17-art/after/combat-390.png",
+    "shots/v17-art/after/resumed-390.png",
+    "shots/v17-art/after/menu-1440.png",
+    "shots/v17-art/after/combat-1440.png",
+    "shots/v17-art/after/hand-1440.png",
+    "shots/v17-art/after/hand2-1440.png",
+    "shots/v17-art/after/boss-1440.png",
+    "shots/v17-art/after/boss2-1440.png",
+    "shots/v17-art/after/trio-1440.png",
+    "shots/v17-art/after/map-1440.png",
+    "shots/v17-art/after/map2-1440.png",
+    "shots/v17-art/after/interlude-1440.png",
+    "shots/v17-art/after/event-1440.png",
+    "shots/v17-art/after/event2-1440.png",
+    "shots/v17-art/after/shop-1440.png",
+    "shots/v17-art/after/reward-1440.png",
+    "shots/v17-art/after/victory-1440.png",
+    "shots/v17-art/after/defeat-1440.png"
+  ],
+  "pass": false,
+  "visualReviewLimit": "Screenshots were not opened. Human review can use the listed local paths; programmatic evidence does not certify subjective visual quality.",
+  "updated": "2026-12-21T17:33:08Z"
+}

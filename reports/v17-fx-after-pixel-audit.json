@@ -1,0 +1,128 @@
+{
+  "test": "v17 FX screenshot PNG decode and pixel-variance audit",
+  "mode": "after",
+  "sourceReport": "reports/v17-fx-after-shots.json",
+  "cases": [
+    {
+      "file": "shots/v17-fx/after/667x375-combat-feedback.png",
+      "bytes": 348917,
+      "sha256": "3966fc20e2319f3dc21a499588138070cffaa0834fd4b459366cfe49cef125d8",
+      "width": 667,
+      "height": 375,
+      "channelStdDev": [
+        49.118,
+        40.537,
+        32.627
+      ],
+      "lumaStdDev": 41.271,
+      "nonUniformPixels": 250119,
+      "matchesCapture": true
+    },
+    {
+      "file": "shots/v17-fx/after/844x390-combat-feedback.png",
+      "bytes": 436525,
+      "sha256": "e3d15e00d03cdafbe7095e90450c0fcf42e4f27d4f063066c606bbaa3c778758",
+      "width": 844,
+      "height": 390,
+      "channelStdDev": [
+        47.256,
+        38.75,
+        31.207
+      ],
+      "lumaStdDev": 39.48,
+      "nonUniformPixels": 329154,
+      "matchesCapture": true
+    },
+    {
+      "file": "shots/v17-fx/after/1440x900-combat-feedback.png",
+      "bytes": 1487567,
+      "sha256": "9127ad85f6267dccdc5e2ec2a9203bb6c72ad72b511c1b02fa58a4796aa13484",
+      "width": 1440,
+      "height": 900,
+      "channelStdDev": [
+        41.261,
+        33.835,
+        28.001
+      ],
+      "lumaStdDev": 34.475,
+      "nonUniformPixels": 1295987,
+      "matchesCapture": true
+    },
+    {
+      "file": "shots/v17-fx/after/390x844-combat-feedback.png",
+      "bytes": 387468,
+      "sha256": "f6599e84c969f48e20832499d5d5c3d0497d2619273806771d6bd35c017dd808",
+      "width": 390,
+      "height": 844,
+      "channelStdDev": [
+        22.645,
+        16.211,
+        13.341
+      ],
+      "lumaStdDev": 16.85,
+      "nonUniformPixels": 327566,
+      "matchesCapture": true
+    },
+    {
+      "file": "shots/v17-fx/after/390x844-rotation-portrait.png",
+      "bytes": 390066,
+      "sha256": "1d4a1cad4bef526006f4525e5fa98e4f771b96722e0adeafee79cfd8d99368f4",
+      "width": 390,
+      "height": 844,
+      "channelStdDev": [
+        22.316,
+        15.938,
+        13.233
+      ],
+      "lumaStdDev": 16.572,
+      "nonUniformPixels": 327567,
+      "matchesCapture": true
+    },
+    {
+      "file": "shots/v17-fx/after/844x390-rotation-recovered.png",
+      "bytes": 434636,
+      "sha256": "af1205d134eac723bb3f2045117c9fcde970589cd018f83ac4b7962e5b4dd908",
+      "width": 844,
+      "height": 390,
+      "channelStdDev": [
+        47.019,
+        38.103,
+        30.493
+      ],
+      "lumaStdDev": 38.901,
+      "nonUniformPixels": 329151,
+      "matchesCapture": true
+    },
+    {
+      "file": "shots/v17-fx/after/667x375-reduced-motion.png",
+      "bytes": 356601,
+      "sha256": "bd55a44bd769d7a2c018ec26564d4f48ade7b4a7027629c8de34370bb3767c7e",
+      "width": 667,
+      "height": 375,
+      "channelStdDev": [
+        53.392,
+        44.069,
+        34.078
+      ],
+      "lumaStdDev": 44.726,
+      "nonUniformPixels": 250122,
+      "matchesCapture": true
+    },
+    {
+      "file": "shots/v17-fx/after/390x844-reduced-motion.png",
+      "bytes": 387065,
+      "sha256": "4d3bae928c2bf4aaf0da175f243642643b0bd8e95fcdfb3b84da8ae72b74c36c",
+      "width": 390,
+      "height": 844,
+      "channelStdDev": [
+        22.641,
+        16.214,
+        13.342
+      ],
+      "lumaStdDev": 16.852,
+      "nonUniformPixels": 327566,
+      "matchesCapture": true
+    }
+  ],
+  "pass": true
+}

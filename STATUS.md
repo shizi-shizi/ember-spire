@@ -1,27 +1,27 @@
-# 《烬塔 EMBER SPIRE》v16 整合验收
+# 《烬塔 EMBER SPIRE》v17 整合验收
 
-状态：FINAL: ready · 16.0.0 · 基线 a10f1be / 15.0.0
+状态：FINAL: ready · 17.0.0 · v16基线 af62eed / 16.0.0
 
-[网页版](https://shizi-shizi.github.io/ember-spire/) · [单文件](versions/v16.html) · [更新说明](CHANGELOG.md) · [接口约定](INTERFACES.md)
+[网页版](https://shizi-shizi.github.io/ember-spire/) · [单文件](versions/v17.html) · [更新说明](CHANGELOG.md) · [接口约定](INTERFACES.md)
 
 ## 发布内容
 
-- 共155张牌、65件遗物、42个事件（39项图鉴事件、3项条件立约）、40种敌人与3位角色；存档 schema 保持3。v1–v15存档迁移后保留进度并可继续游玩。资产 manifest 为273项。
-- 新增六张角色牌、两件遗物、两项事件与两种敌人；加入V16角色牌发现进度、脉回遗物和图鉴目标。更新场景材质、粒子缓存、战斗效果节奏和合成音频UI提示。
-- versions/v16.html、dist/ember-spire-single.html 与截图采集用单文件逐字节一致：5,082,010 bytes，SHA-256 225a5688340b17532f89b9f0b287856b2f912c7af74670d3bcbbe49df4e4cd91。构建含252个唯一资源与21个兼容别名；见[构建](reports/v16-integration-build.json)和[包体一致性](reports/v16-integration-package.json)。
+- 共161张牌、67件遗物、44个事件（含条件立约）、42种敌人与3位角色；存档 schema 保持3，兼容 v1–v16 旧档。资产 manifest 为274项，externalAssets=false。
+- v17 新增内容、脉冲/回环战斗字段、场景材质、粒子反馈、音频场景与 cue 已整合；README、CHANGELOG、INTERFACES 已更新为 v17.0.0。
+- `dist/ember-spire-single.html` 与 `versions/v17.html` 逐字节一致：5,110,031 bytes，SHA-256 `31854d52b6ccbe201a70cf19faa2da80b8b4d774a294dfd427c661dbe9a7949c`；构建含253个唯一资源与21个兼容别名，见[构建报告](reports/v17-integration-build.json)。
 
 ## 验证
 
-- Step 3 Node/Python语法、现有测试2/2及资产检查均通过；引擎94/94、卡牌20/20、深度43/43。R4额外调整的7个验证工具Node语法均通过。详见[引擎报告](reports/v16-depth-engine.json)与[工具语法](reports/v16-integration-tool-syntax.json)。
-- 固定种子模拟1,200局，444胜，通关率37.00%，超时0，符合25–45%目标；守塔人35.50%、药师43.75%、灯吏31.75%。结果代表脚本策略，见[平衡报告](reports/v16-depth-balance.json)。
-- 文件夹版与单文件版均通过离线检查，v1–v15共64个地图/战斗旧档迁移并继续游玩；310种基础/升级牌面形态均解码。8/8 FX组合通过，页面错误、外网请求和失败请求均为0。见[浏览器与旧档](reports/v16-integration-browser.json)、[FX离线](reports/v16-fx-offline.json)和[音频设置/旧档](reports/v16-audio-offline.json)。
-- 两种版本音频都以48 kHz双声道通过测量：各11个场景、110组有向转场、42个cue、24个独立cue特征；场景RMS跨度2.078 dB，最大1秒转场步进2.5594 dB。峰值、RMS、频谱、循环和压力断言通过；没有主观试听。[文件夹版](reports/v16-audio-levels.json) · [单文件版](reports/v16-audio-levels-single.json)。
-- 50张单文件截图覆盖667×375、844×390、1440×900及390×844竖屏。程序化PNG解码/像素审计、尺寸、哈希与保存的几何检查通过；交互元素越界、命中遮挡、横向溢出均为0，卡名/页脚没有裁切。手牌简略规则保留既有截行，310种卡面均可打开完整、不截行的规则详情。竖屏输入暂停且旋转后恢复。未把截图打开或交给模型；截图路径供监督者复核。见[采集与几何](reports/v16-integration-art-shots.json)、[像素数据](reports/v16-integration-art-pixel-audit.json)和[卡牌/弹窗几何](reports/v16-integration-presentation-single.json)。
+- 236个 JS 文件语法检查、Python工具语法、现有测试、自检 98/98、卡牌 20/20、深度 47/47、manifest 274项全部通过，见[静态报告](reports/v17-integration-static.json)与[frozen regression](reports/v17-integration-depth-regression.json)。
+- 固定种子平衡模拟 1,200 局：482 胜，40.17%，超时0；沿用已完成的[平衡报告](reports/v17-depth-balance.json)。
+- folder 与 single 均通过离线浏览器/旧档迁移验收：v1、v2、v2.1、v3–v16共68项，无页面错误、外网请求或失败请求，见[浏览器/旧档报告](reports/v17-integration-browser-legacy.json)。
+- folder 与 single 音频均为48 kHz双声道，11个场景、110组有向转场、42个 cue；场景 RMS 跨度1.5805 dB，最大1秒转场步进2.1816 dB，见[folder](reports/v17-integration-audio-folder.json)与[single](reports/v17-integration-audio-single.json)。
+- 最终单文件截图共11张，覆盖667×375、844×390、1440×900及390×844竖屏，写入 `shots/v17-integration/integration/`。程序化 PNG 尺寸/字节/哈希/方差/熵及几何 outside、遮挡命中、横向溢出均通过；竖屏输入阻断与旋转恢复通过，未打开或附加截图，见[截图报告](reports/v17-integration-screenshot-audit.json)。
 
 ## 帧预算
 
-最终单文件在4核共享主机的安静门控后串行测量；13个视口/模式用例全部满足 requestAnimationFrame p95≤17 ms，最大16.8 ms。四尺寸idle及三种横屏尺寸下FX、chain、full-render均通过；包括实时音频和动画。安静门控连续3次记录busy cores <0.6、CPU PSI avg10≤2、归一化1分钟load≤0.35。浏览器运行期间wall-clock p95个别高于17 ms（最高24.1 ms），原始时间、压力、load和wall值均留在[完整性能报告](reports/v16-integration-performance.json)；验收目标是rAF间隔p95。
+最终单文件按 idle、effects、chain、full-render 串行采样；稳定样本的 rAF p95 为16.7–16.8 ms。完整13用例尝试中出现与 CPU PSI/load 竞争同步的66.6 ms与33.4 ms尖峰，测量期间 pressure10 达17.94/31.25及11.17；667×375复测四模式为16.7–16.8 ms但 pressure10仍4.12–5.23。因此按规则标记为 contested，不把竞争数据当作超标或通过结论，也未做无依据的效果削减优化。原始结果见[帧预算报告](reports/v17-integration-frame-budget.json)、[contested门控](reports/v17-integration-frame-budget-contested.json)、[复测](reports/v17-integration-frame-667-recheck.json)。
 
 ## 模型记录
 
-R3实际使用 jarvis gpt-6-astra ultra，在Step 3后因Astra日配额耗尽（$20.18/$20.00，EXIT:1）停止。按用户转接规则，R4由 jarvis gpt-6.1-sol max 接手，仅完成剩余集成验证与发布，没有重做已完成内容。
+整合 r1、r2、r3 实际均使用 `jarvis gpt-6.1-sol max`；12zx token 401 已过期，jarvis Astra 日配额已耗尽，按用户接力规则完成本次整合与发布。
