@@ -1,0 +1,15 @@
+'use strict';
+const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto'),cp=require('node:child_process');
+process.chdir(path.resolve(__dirname,'..'));
+const walk=dir=>fs.readdirSync(dir,{withFileTypes:true}).flatMap(d=>d.isDirectory()?walk(dir+'/'+d.name):[dir+'/'+d.name]);
+const files=[...walk('js'),...walk('tests'),...fs.readdirSync('tools').filter(f=>f.startsWith('v19-depth')&&f.endsWith('.cjs')).map(f=>'tools/'+f)].filter(f=>/\.(js|cjs|mjs)$/.test(f));
+const syntax=files.map(file=>{const r=cp.spawnSync(process.execPath,['--check',file],{encoding:'utf8'});return{file,pass:r.status===0,code:r.status,...(r.status?{error:r.stderr}:{}),sha256:crypto.createHash('sha256').update(fs.readFileSync(file)).digest('hex')};});
+const python=cp.spawnSync('python3',['-c',"from pathlib import Path\nfiles=[Path('build.py'),*Path('tools').glob('v19-depth*.py')]\nfor p in files: compile(p.read_text(),str(p),'exec')\nprint(len(files))"],{encoding:'utf8'});
+const syntaxReport={at:new Date().toISOString(),pass:syntax.every(x=>x.pass)&&python.status===0,checks:syntax,python:{pass:python.status===0,files:python.stdout.trim(),error:python.stderr}};
+fs.writeFileSync('reports/v19-depth-syntax.json',JSON.stringify(syntaxReport,null,2)+'\n');
+const tests=cp.spawnSync(process.execPath,['--test','tests/engine.test.cjs','tests/assets.test.cjs'],{encoding:'utf8',timeout:120000});
+const regression=cp.spawnSync(process.execPath,['tools/v19-depth-regression.cjs'],{encoding:'utf8',timeout:120000});
+const result={at:new Date().toISOString(),pass:syntaxReport.pass&&tests.status===0&&regression.status===0,syntax:{pass:syntaxReport.pass,jsFiles:syntax.length},existingTests:{command:'node --test tests/engine.test.cjs tests/assets.test.cjs',exit:tests.status,stdout:tests.stdout,stderr:tests.stderr},depthRegression:{command:'node tools/v19-depth-regression.cjs',exit:regression.status,stdout:regression.stdout,stderr:regression.stderr}};
+fs.writeFileSync('reports/v19-depth-code-tests.json',JSON.stringify(result,null,2)+'\n');
+console.log(JSON.stringify({pass:result.pass,syntax:result.syntax,existingTests:tests.status,depthRegression:regression.status}));
+if(!result.pass)process.exitCode=1;

@@ -1,0 +1,174 @@
+{
+  "mode": "before",
+  "captureReport": "reports/v19-audio-capture-before.json",
+  "images": [
+    {
+      "file": "shots/v19-audio/before/folder/landscape-667x375.png",
+      "bytes": 380811,
+      "size": [
+        667,
+        375
+      ],
+      "sha256": "cad2c1f665e2959e1d141ad190c46d18e96c578efe1ac3d7d43ebe985b333de5",
+      "varianceRGB": [
+        2659.459875273741,
+        1681.4864858414808,
+        943.1644223297008
+      ],
+      "lumaEntropyBits": 5.968143501066205
+    },
+    {
+      "file": "shots/v19-audio/before/folder/landscape-844x390.png",
+      "bytes": 486178,
+      "size": [
+        844,
+        390
+      ],
+      "sha256": "c9b106740617a9ce8bdb1a504c13b8ed2628dbdcb069b311d66f420b0ce8764b",
+      "varianceRGB": [
+        2250.6660146261142,
+        1475.0726340489455,
+        857.4323529318013
+      ],
+      "lumaEntropyBits": 5.846767400601504
+    },
+    {
+      "file": "shots/v19-audio/before/folder/desktop-1440x900.png",
+      "bytes": 1192138,
+      "size": [
+        1440,
+        900
+      ],
+      "sha256": "058ffd81adeb1752f86473f42b6e2a3e852ce3337dd44c2df3f27c97a5b3aed1",
+      "varianceRGB": [
+        1694.3574981447991,
+        1205.3874195777225,
+        771.9700706445751
+      ],
+      "lumaEntropyBits": 5.669237596753439
+    },
+    {
+      "file": "shots/v19-audio/before/folder/portrait-390x844.png",
+      "bytes": 387065,
+      "size": [
+        390,
+        844
+      ],
+      "sha256": "4d3bae928c2bf4aaf0da175f243642643b0bd8e95fcdfb3b84da8ae72b74c36c",
+      "varianceRGB": [
+        512.6290440509123,
+        262.87861384870337,
+        177.9982305667466
+      ],
+      "lumaEntropyBits": 5.221518010827288
+    },
+    {
+      "file": "shots/v19-audio/before/folder/same-page-rotation-844x390.png",
+      "bytes": 486200,
+      "size": [
+        844,
+        390
+      ],
+      "sha256": "c324d2f6ab70ca1ab7fba6c97ea55c172e0a279522f31605cc1f5a4224288248",
+      "varianceRGB": [
+        2250.849775528212,
+        1474.832029456148,
+        857.260505746077
+      ],
+      "lumaEntropyBits": 5.846774537137428
+    },
+    {
+      "file": "shots/v19-audio/before/single/landscape-667x375.png",
+      "bytes": 380772,
+      "size": [
+        667,
+        375
+      ],
+      "sha256": "0fd4394b52b73422953895ba4fbce46ddc3aac38172a7fc3ac74ac5b6e890348",
+      "varianceRGB": [
+        2659.9441062031947,
+        1682.2136836216134,
+        943.5165465599035
+      ],
+      "lumaEntropyBits": 5.968159647187883
+    },
+    {
+      "file": "shots/v19-audio/before/single/landscape-844x390.png",
+      "bytes": 486196,
+      "size": [
+        844,
+        390
+      ],
+      "sha256": "6991914627240dd009750878c1123b7e4d80da7683b96a0ed7c3349562812f56",
+      "varianceRGB": [
+        2250.479527216653,
+        1475.2052587945277,
+        857.530348516018
+      ],
+      "lumaEntropyBits": 5.846777783892703
+    },
+    {
+      "file": "shots/v19-audio/before/single/desktop-1440x900.png",
+      "bytes": 1192138,
+      "size": [
+        1440,
+        900
+      ],
+      "sha256": "058ffd81adeb1752f86473f42b6e2a3e852ce3337dd44c2df3f27c97a5b3aed1",
+      "varianceRGB": [
+        1694.3574981447991,
+        1205.3874195777225,
+        771.9700706445751
+      ],
+      "lumaEntropyBits": 5.669237596753439
+    },
+    {
+      "file": "shots/v19-audio/before/single/portrait-390x844.png",
+      "bytes": 387065,
+      "size": [
+        390,
+        844
+      ],
+      "sha256": "4d3bae928c2bf4aaf0da175f243642643b0bd8e95fcdfb3b84da8ae72b74c36c",
+      "varianceRGB": [
+        512.6290440509123,
+        262.87861384870337,
+        177.9982305667466
+      ],
+      "lumaEntropyBits": 5.221518010827288
+    },
+    {
+      "file": "shots/v19-audio/before/single/same-page-rotation-844x390.png",
+      "bytes": 486209,
+      "size": [
+        844,
+        390
+      ],
+      "sha256": "116e262164ea19501864b46f0ae3d9b2c9caae895e405886b4646e223c779053",
+      "varianceRGB": [
+        2250.7271612418967,
+        1474.817667418085,
+        857.2612727202763
+      ],
+      "lumaEntropyBits": 5.846768797904372
+    }
+  ],
+  "problems": [],
+  "isolation": {
+    "errors": [],
+    "external": [],
+    "failed": []
+  },
+  "pass": true,
+  "coverage": {
+    "expectedImages": 10,
+    "images": 10,
+    "viewports": [
+      "667x375",
+      "844x390",
+      "1440x900",
+      "390x844",
+      "same-page 844x390 rotation"
+    ]
+  }
+}

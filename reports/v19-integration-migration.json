@@ -1,0 +1,79 @@
+{
+  "created": "2026-12-22T13:28:15.305297+00:00",
+  "test": "v19 final migration evidence reuse",
+  "method": "Existing completed 76 map/battle migration and continued-turn cases reused; no historical migration tests repeated. Final dist and tested versions/v19.html are byte-identical. All 19 historical source hashes verified.",
+  "sourceReport": "reports/v19-depth-compatibility-integration.json",
+  "sourceReportSha256": "d248e69e682f3d40c7fef9314ff4ccb21f653bbd339150eea468ad735376a91e",
+  "testedAt": "2026-12-22T12:24:53.873Z",
+  "equivalence": {
+    "testedSingle": "versions/v19.html",
+    "releaseSingle": "dist/ember-spire-single.html",
+    "sha256": "5cf484bf47dba7d5d18872b35bdae28cbb6ea993ccafe5755070ce899b6d676e",
+    "equal": true
+  },
+  "targets": [
+    {
+      "releaseTarget": "index.html",
+      "testedTarget": "index.html",
+      "cases": 38,
+      "archives": [
+        "1",
+        "2",
+        "2.1",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18"
+      ],
+      "pass": true
+    },
+    {
+      "releaseTarget": "dist/ember-spire-single.html",
+      "testedTarget": "versions/v19.html",
+      "cases": 38,
+      "archives": [
+        "1",
+        "2",
+        "2.1",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18"
+      ],
+      "pass": true
+    }
+  ],
+  "totalCases": 76,
+  "archiveCount": 19,
+  "schema": 3,
+  "errors": [],
+  "external": [],
+  "failed": [],
+  "rotationScreenshotCaveat": "Original integration compatibility report reused folder-labelled screenshot paths for both targets. Its functional assertions remain recorded, but those PNGs are not used as per-target visual evidence. Fresh final orientation report uses six distinct paths.",
+  "replacementOrientationReport": "reports/v19-integration-orientation.json",
+  "pass": true
+}

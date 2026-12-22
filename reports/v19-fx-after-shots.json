@@ -1,0 +1,2045 @@
+{
+  "created": "2026-12-22T10:54:22.334Z",
+  "mode": "after",
+  "test": "v19 FX feedback and rotation capture",
+  "method": "Offline local Playwright; deterministic battle FX; PNGs audited numerically and geometrically without opening or attaching images.",
+  "browser": "160.0.8195.19",
+  "cases": [
+    {
+      "name": "feedback",
+      "width": 667,
+      "height": 375,
+      "file": "shots/v19-fx/after/667x375-feedback.png",
+      "bytes": 318960,
+      "sha256": "3489aa0cf345fc5019331a57b6858cf76a1f037a15c513975d6ece6b6e0e2c48",
+      "details": {
+        "startup": {
+          "version": "18.0.0",
+          "selftest": true,
+          "enemies": [
+            "e1",
+            "e2"
+          ]
+        },
+        "feedback": {
+          "target": "e1",
+          "queued": 10,
+          "traces": [
+            {
+              "sequence": "1/3",
+              "source": "我方",
+              "cumulative": "8"
+            },
+            {
+              "sequence": "2/3",
+              "source": "我方",
+              "cumulative": "16"
+            },
+            {
+              "sequence": "3/3",
+              "source": "我方",
+              "cumulative": "45"
+            }
+          ]
+        },
+        "index": 0
+      },
+      "audit": {
+        "viewport": {
+          "width": 667,
+          "height": 375
+        },
+        "scrollWidth": 667,
+        "labels": [
+          {
+            "x": 320.703125,
+            "y": 130.84170532226562,
+            "width": 92.625,
+            "height": 36.796875,
+            "right": 413.328125,
+            "bottom": 167.63858032226562,
+            "text": "−8我方 · 2/3 · 累计 16",
+            "kind": "damage-float",
+            "sequence": "2/3",
+            "source": "我方",
+            "cumulative": "16"
+          },
+          {
+            "x": 431.5035705566406,
+            "y": 127.7899169921875,
+            "width": 102.77407836914062,
+            "height": 46.316802978515625,
+            "right": 534.2776489257812,
+            "bottom": 174.10671997070312,
+            "text": "✦ −29我方 · 3/3 · 累计 45",
+            "kind": "damage-float",
+            "sequence": "3/3",
+            "source": "我方",
+            "cumulative": "45"
+          },
+          {
+            "x": 420.0625,
+            "y": 62.2332878112793,
+            "width": 67.40625,
+            "height": 20.000003814697266,
+            "right": 487.46875,
+            "bottom": 82.23329162597656,
+            "text": "+4 中毒",
+            "kind": "damage-float",
+            "sequence": "",
+            "source": "",
+            "cumulative": ""
+          },
+          {
+            "x": 550,
+            "y": 153.63954162597656,
+            "width": 67.40625,
+            "height": 20,
+            "right": 617.40625,
+            "bottom": 173.63954162597656,
+            "text": "+3 灼烧",
+            "kind": "damage-float",
+            "sequence": "",
+            "source": "",
+            "cumulative": ""
+          },
+          {
+            "x": 133.40625,
+            "y": 153.63954162597656,
+            "width": 58.21875,
+            "height": 13,
+            "right": 191.625,
+            "bottom": 166.63954162597656,
+            "text": "❧ 中毒 +3",
+            "kind": "damage-float",
+            "sequence": "",
+            "source": "",
+            "cumulative": ""
+          },
+          {
+            "x": 308.49078369140625,
+            "y": 19.879318237304688,
+            "width": 55.174713134765625,
+            "height": 24.583553314208984,
+            "right": 363.6654968261719,
+            "bottom": 44.46287155151367,
+            "text": "连击 ×3",
+            "kind": "combo-label",
+            "sequence": "",
+            "source": "",
+            "cumulative": ""
+          }
+        ],
+        "critical": [
+          {
+            "x": 0,
+            "y": 40,
+            "width": 260.125,
+            "height": 20,
+            "right": 260.125,
+            "bottom": 60,
+            "text": "ACT 01 / 灰烬渡口第 1 回合战报",
+            "kind": "battle-caption"
+          },
+          {
+            "x": 60.578125,
+            "y": 197,
+            "width": 122.40625,
+            "height": 13,
+            "right": 182.984375,
+            "bottom": 210,
+            "text": "88 / 88",
+            "kind": "hp-track hp-bar"
+          },
+          {
+            "x": 53.78125,
+            "y": 211,
+            "width": 136,
+            "height": 13,
+            "right": 189.78125,
+            "bottom": 224,
+            "text": "",
+            "kind": "statuses status-row"
+          },
+          {
+            "x": 306.6796875,
+            "y": 74,
+            "width": 106.796875,
+            "height": 28,
+            "right": 413.4765625,
+            "bottom": 102,
+            "text": "⚔ 4 × 2 · 攻击",
+            "kind": "intent hostile"
+          },
+          {
+            "x": 264.078125,
+            "y": 197,
+            "width": 144,
+            "height": 13,
+            "right": 408.078125,
+            "bottom": 210,
+            "text": "28 / 28",
+            "kind": "hp-track hp-bar"
+          },
+          {
+            "x": 256.078125,
+            "y": 211,
+            "width": 160,
+            "height": 13,
+            "right": 416.078125,
+            "bottom": 224,
+            "text": "",
+            "kind": "statuses status-row"
+          },
+          {
+            "x": 497.359375,
+            "y": 74,
+            "width": 87.4375,
+            "height": 28,
+            "right": 584.796875,
+            "bottom": 102,
+            "text": "⬡ 9 · 格挡",
+            "kind": "intent "
+          },
+          {
+            "x": 445.078125,
+            "y": 197,
+            "width": 144,
+            "height": 13,
+            "right": 589.078125,
+            "bottom": 210,
+            "text": "33 / 33",
+            "kind": "hp-track hp-bar"
+          },
+          {
+            "x": 437.078125,
+            "y": 211,
+            "width": 160,
+            "height": 13,
+            "right": 597.078125,
+            "bottom": 224,
+            "text": "",
+            "kind": "statuses status-row"
+          },
+          {
+            "x": 4,
+            "y": 252.40625,
+            "width": 36,
+            "height": 36,
+            "right": 40,
+            "bottom": 288.40625,
+            "text": "10能量 / 3",
+            "kind": "energy-orb"
+          },
+          {
+            "x": 6,
+            "y": 295.40625,
+            "width": 32,
+            "height": 46.1875,
+            "right": 38,
+            "bottom": 341.59375,
+            "text": "♨ 1余烬 / 12",
+            "kind": "ember-count"
+          },
+          {
+            "x": 49.81856155395508,
+            "y": 257.6563415527344,
+            "width": 101.0535888671875,
+            "height": 115.83944702148438,
+            "right": 150.87215042114258,
+            "bottom": 373.49578857421875,
+            "text": "1拾誓成甲技能 / 普通获得5格挡；回收最近燃掉的1张牌至弃牌堆（不受烈燃加倍）。铁誓 · 燃牌 +1余烬",
+            "kind": "card guard common"
+          },
+          {
+            "x": 153.04820251464844,
+            "y": 255.7897186279297,
+            "width": 98.24795532226562,
+            "height": 113.45860290527344,
+            "right": 251.29615783691406,
+            "bottom": 369.2483215332031,
+            "text": "1守夜技能 / 初始获得6格挡。铁誓 · 燃牌 +1余烬",
+            "kind": "card guard common"
+          },
+          {
+            "x": 256.3125,
+            "y": 256,
+            "width": 95.375,
+            "height": 111,
+            "right": 351.6875,
+            "bottom": 367,
+            "text": "1缝火刃攻击 / 普通对目标造成5伤害；回收最近燃掉的1张牌至弃牌堆（不受烈燃加倍）。焚忆 · 燃牌 +1余烬",
+            "kind": "card ember common"
+          },
+          {
+            "x": 356.7038269042969,
+            "y": 255.7897186279297,
+            "width": 98.24798583984375,
+            "height": 113.45860290527344,
+            "right": 454.9518127441406,
+            "bottom": 369.2483215332031,
+            "text": "1烬墙技能 / 普通获得8格挡；获得1余烬。铁誓 · 燃牌 +1余烬",
+            "kind": "card guard common"
+          },
+          {
+            "x": 457.12786865234375,
+            "y": 257.6563415527344,
+            "width": 101.05352783203125,
+            "height": 115.83944702148438,
+            "right": 558.181396484375,
+            "bottom": 373.49578857421875,
+            "text": "1灯芯先声攻击 / 普通对目标造成7伤害。先天：战斗开始时保证进入起手手牌。焚忆 · 燃牌 +1余烬",
+            "kind": "card ember common"
+          }
+        ],
+        "overlaps": [],
+        "queue": 0,
+        "metrics": {
+          "encounter": 1,
+          "fxNodeAllocations": 25,
+          "damage": 3,
+          "fxLabelAllocations": 7,
+          "multiHitTrace": 3,
+          "labelPlacementShifts": 6,
+          "labelSafePlacements": 7,
+          "anticipation": 1,
+          "block": 1,
+          "sparkSpriteBuilds": 4,
+          "sparkSpawned": 16,
+          "sparkPoolHits": 0,
+          "poison": 1,
+          "burn": 1,
+          "status": 4,
+          "emberPulse": 1,
+          "cueAllocations": 5,
+          "pulseLoop": 1,
+          "loopcinderProc": 1,
+          "sparkFrames": 10,
+          "impact": 3,
+          "hitStop": 3,
+          "shake": 3,
+          "comboBeat": 2,
+          "fxNodePoolHits": 2,
+          "sparkPoolReturns": 16,
+          "cuePoolReturns": 4,
+          "fxLabelPoolReturns": 2
+        },
+        "active": 6
+      }
+    },
+    {
+      "name": "feedback",
+      "width": 844,
+      "height": 390,
+      "file": "shots/v19-fx/after/844x390-feedback.png",
+      "bytes": 394512,
+      "sha256": "f23745d880e8556d503fa913bab0977aef4db23e86bb5de5701bc4f96cfbf231",
+      "details": {
+        "startup": {
+          "version": "18.0.0",
+          "selftest": true,
+          "enemies": [
+            "e1",
+            "e2"
+          ]
+        },
+        "feedback": {
+          "target": "e1",
+          "queued": 10,
+          "traces": [
+            {
+              "sequence": "1/3",
+              "source": "我方",
+              "cumulative": "8"
+            },
+            {
+              "sequence": "2/3",
+              "source": "我方",
+              "cumulative": "16"
+            },
+            {
+              "sequence": "3/3",
+              "source": "我方",
+              "cumulative": "45"
+            }
+          ]
+        },
+        "index": 1
+      },
+      "audit": {
+        "viewport": {
+          "width": 844,
+          "height": 390
+        },
+        "scrollWidth": 844,
+        "labels": [
+          {
+            "x": 484.03125,
+            "y": 129.31317138671875,
+            "width": 92.625,
+            "height": 36.796875,
+            "right": 576.65625,
+            "bottom": 166.11004638671875,
+            "text": "−8我方 · 2/3 · 累计 16",
+            "kind": "damage-float",
+            "sequence": "2/3",
+            "source": "我方",
+            "cumulative": "16"
+          },
+          {
+            "x": 599.6680908203125,
+            "y": 129.826416015625,
+            "width": 93.101318359375,
+            "height": 45.50450134277344,
+            "right": 692.7694091796875,
+            "bottom": 175.33091735839844,
+            "text": "✦ −29我方 · 3/3 · 累计 45",
+            "kind": "damage-float",
+            "sequence": "3/3",
+            "source": "我方",
+            "cumulative": "45"
+          },
+          {
+            "x": 286.921875,
+            "y": 167.0953826904297,
+            "width": 67.40625,
+            "height": 20,
+            "right": 354.328125,
+            "bottom": 187.0953826904297,
+            "text": "+4 中毒",
+            "kind": "damage-float",
+            "sequence": "",
+            "source": "",
+            "cumulative": ""
+          },
+          {
+            "x": 333.90625,
+            "y": 229.3453826904297,
+            "width": 67.40625,
+            "height": 20,
+            "right": 401.3125,
+            "bottom": 249.3453826904297,
+            "text": "+3 灼烧",
+            "kind": "damage-float",
+            "sequence": "",
+            "source": "",
+            "cumulative": ""
+          },
+          {
+            "x": 712.703125,
+            "y": 167.0953826904297,
+            "width": 58.21875,
+            "height": 13,
+            "right": 770.921875,
+            "bottom": 180.0953826904297,
+            "text": "❧ 中毒 +3",
+            "kind": "damage-float",
+            "sequence": "",
+            "source": "",
+            "cumulative": ""
+          }
+        ],
+        "critical": [
+          {
+            "x": 0,
+            "y": 40,
+            "width": 844,
+            "height": 20,
+            "right": 844,
+            "bottom": 60,
+            "text": "ACT 01 / 灰烬渡口第 1 回合战报",
+            "kind": "battle-caption"
+          },
+          {
+            "x": 115.6875,
+            "y": 212,
+            "width": 130.5,
+            "height": 13,
+            "right": 246.1875,
+            "bottom": 225,
+            "text": "88 / 88",
+            "kind": "hp-track hp-bar"
+          },
+          {
+            "x": 108.4375,
+            "y": 226,
+            "width": 145,
+            "height": 13,
+            "right": 253.4375,
+            "bottom": 239,
+            "text": "",
+            "kind": "statuses status-row"
+          },
+          {
+            "x": 496.9921875,
+            "y": 74,
+            "width": 106.796875,
+            "height": 28,
+            "right": 603.7890625,
+            "bottom": 102,
+            "text": "⚔ 4 × 2 · 攻击",
+            "kind": "intent hostile"
+          },
+          {
+            "x": 421.703125,
+            "y": 212,
+            "width": 148.5,
+            "height": 13,
+            "right": 570.203125,
+            "bottom": 225,
+            "text": "28 / 28",
+            "kind": "hp-track hp-bar"
+          },
+          {
+            "x": 413.453125,
+            "y": 226,
+            "width": 165,
+            "height": 13,
+            "right": 578.453125,
+            "bottom": 239,
+            "text": "",
+            "kind": "statuses status-row"
+          },
+          {
+            "x": 703.671875,
+            "y": 74,
+            "width": 87.4375,
+            "height": 28,
+            "right": 791.109375,
+            "bottom": 102,
+            "text": "⬡ 9 · 格挡",
+            "kind": "intent "
+          },
+          {
+            "x": 618.703125,
+            "y": 212,
+            "width": 148.5,
+            "height": 13,
+            "right": 767.203125,
+            "bottom": 225,
+            "text": "33 / 33",
+            "kind": "hp-track hp-bar"
+          },
+          {
+            "x": 610.453125,
+            "y": 226,
+            "width": 165,
+            "height": 13,
+            "right": 775.453125,
+            "bottom": 239,
+            "text": "",
+            "kind": "statuses status-row"
+          },
+          {
+            "x": 12,
+            "y": 272.203125,
+            "width": 36,
+            "height": 36,
+            "right": 48,
+            "bottom": 308.203125,
+            "text": "10能量 / 3",
+            "kind": "energy-orb"
+          },
+          {
+            "x": 13.234375,
+            "y": 315.203125,
+            "width": 33.515625,
+            "height": 36.59375,
+            "right": 46.75,
+            "bottom": 351.796875,
+            "text": "♨ 1余烬 / 12",
+            "kind": "ember-count"
+          },
+          {
+            "x": 73.27019500732422,
+            "y": 272.11663818359375,
+            "width": 121.65032196044922,
+            "height": 116.91885375976562,
+            "right": 194.92051696777344,
+            "bottom": 389.0354919433594,
+            "text": "1拾誓成甲技能 / 普通获得5格挡；回收最近燃掉的1张牌至弃牌堆（不受烈燃加倍）。铁誓 · 燃牌 +1余烬",
+            "kind": "card guard common"
+          },
+          {
+            "x": 201.11422729492188,
+            "y": 270.519775390625,
+            "width": 118.86587524414062,
+            "height": 113.99847412109375,
+            "right": 319.9801025390625,
+            "bottom": 384.51824951171875,
+            "text": "1守夜技能 / 初始获得6格挡。铁誓 · 燃牌 +1余烬",
+            "kind": "card guard common"
+          },
+          {
+            "x": 329,
+            "y": 271,
+            "width": 116,
+            "height": 111,
+            "right": 445,
+            "bottom": 382,
+            "text": "1缝火刃攻击 / 普通对目标造成5伤害；回收最近燃掉的1张牌至弃牌堆（不受烈燃加倍）。焚忆 · 燃牌 +1余烬",
+            "kind": "card ember common"
+          },
+          {
+            "x": 454.0198669433594,
+            "y": 270.519775390625,
+            "width": 118.86587524414062,
+            "height": 113.99847412109375,
+            "right": 572.8857421875,
+            "bottom": 384.51824951171875,
+            "text": "1烬墙技能 / 普通获得8格挡；获得1余烬。铁誓 · 燃牌 +1余烬",
+            "kind": "card guard common"
+          },
+          {
+            "x": 579.0794677734375,
+            "y": 272.11663818359375,
+            "width": 121.65032958984375,
+            "height": 116.91885375976562,
+            "right": 700.7297973632812,
+            "bottom": 389.0354919433594,
+            "text": "1灯芯先声攻击 / 普通对目标造成7伤害。先天：战斗开始时保证进入起手手牌。焚忆 · 燃牌 +1余烬",
+            "kind": "card ember common"
+          }
+        ],
+        "overlaps": [],
+        "queue": 0,
+        "metrics": {
+          "encounter": 1,
+          "fxNodeAllocations": 25,
+          "damage": 3,
+          "fxLabelAllocations": 7,
+          "multiHitTrace": 3,
+          "labelSafePlacements": 7,
+          "anticipation": 1,
+          "labelPlacementShifts": 5,
+          "block": 1,
+          "sparkSpriteBuilds": 4,
+          "sparkSpawned": 16,
+          "sparkPoolHits": 0,
+          "poison": 1,
+          "burn": 1,
+          "status": 4,
+          "emberPulse": 1,
+          "cueAllocations": 5,
+          "pulseLoop": 1,
+          "loopcinderProc": 1,
+          "sparkFrames": 17,
+          "impact": 3,
+          "hitStop": 3,
+          "shake": 3,
+          "comboBeat": 2,
+          "fxNodePoolHits": 2,
+          "sparkPoolReturns": 16,
+          "fxLabelPoolReturns": 2,
+          "cuePoolReturns": 4
+        },
+        "active": 6
+      }
+    },
+    {
+      "name": "feedback",
+      "width": 1440,
+      "height": 900,
+      "file": "shots/v19-fx/after/1440x900-feedback.png",
+      "bytes": 1164435,
+      "sha256": "aa8febb64ad439df4fc862f7bea3274418dc29427a6c9b21277d42bc307e6e90",
+      "details": {
+        "startup": {
+          "version": "18.0.0",
+          "selftest": true,
+          "enemies": [
+            "e1",
+            "e2"
+          ]
+        },
+        "feedback": {
+          "target": "e1",
+          "queued": 10,
+          "traces": [
+            {
+              "sequence": "1/3",
+              "source": "我方",
+              "cumulative": "8"
+            },
+            {
+              "sequence": "2/3",
+              "source": "我方",
+              "cumulative": "16"
+            },
+            {
+              "sequence": "3/3",
+              "source": "我方",
+              "cumulative": "45"
+            }
+          ]
+        },
+        "index": 2
+      },
+      "audit": {
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "scrollWidth": 1440,
+        "labels": [],
+        "critical": [
+          {
+            "x": 0,
+            "y": 58,
+            "width": 1440,
+            "height": 41,
+            "right": 1440,
+            "bottom": 99,
+            "text": "ACT 01 / 灰烬渡口第 1 回合战报",
+            "kind": "battle-caption"
+          },
+          {
+            "x": 203.671875,
+            "y": 553,
+            "width": 198,
+            "height": 16,
+            "right": 401.671875,
+            "bottom": 569,
+            "text": "88 / 88",
+            "kind": "hp-track hp-bar"
+          },
+          {
+            "x": 192.671875,
+            "y": 573,
+            "width": 220,
+            "height": 22,
+            "right": 412.671875,
+            "bottom": 595,
+            "text": "",
+            "kind": "statuses status-row"
+          },
+          {
+            "x": 844.65625,
+            "y": 224.125,
+            "width": 126.09375,
+            "height": 29.796875,
+            "right": 970.75,
+            "bottom": 253.921875,
+            "text": "⚔ 4 × 2 · 攻击",
+            "kind": "intent hostile"
+          },
+          {
+            "x": 785.203125,
+            "y": 553,
+            "width": 220.5,
+            "height": 16,
+            "right": 1005.703125,
+            "bottom": 569,
+            "text": "28 / 28",
+            "kind": "hp-track hp-bar"
+          },
+          {
+            "x": 772.953125,
+            "y": 573,
+            "width": 245,
+            "height": 22,
+            "right": 1017.953125,
+            "bottom": 595,
+            "text": "",
+            "kind": "statuses status-row"
+          },
+          {
+            "x": 1149.96875,
+            "y": 224.125,
+            "width": 101.46875,
+            "height": 29.796875,
+            "right": 1251.4375,
+            "bottom": 253.921875,
+            "text": "⬡ 9 · 格挡",
+            "kind": "intent "
+          },
+          {
+            "x": 1078.203125,
+            "y": 553,
+            "width": 220.5,
+            "height": 16,
+            "right": 1298.703125,
+            "bottom": 569,
+            "text": "33 / 33",
+            "kind": "hp-track hp-bar"
+          },
+          {
+            "x": 1065.953125,
+            "y": 573,
+            "width": 245,
+            "height": 22,
+            "right": 1310.953125,
+            "bottom": 595,
+            "text": "",
+            "kind": "statuses status-row"
+          },
+          {
+            "x": 32,
+            "y": 687.5,
+            "width": 58,
+            "height": 58,
+            "right": 90,
+            "bottom": 745.5,
+            "text": "10能量 / 3",
+            "kind": "energy-orb"
+          },
+          {
+            "x": 36.234375,
+            "y": 757.5,
+            "width": 49.53125,
+            "height": 56,
+            "right": 85.765625,
+            "bottom": 813.5,
+            "text": "♨ 1余烬 / 12",
+            "kind": "ember-count"
+          },
+          {
+            "x": 226.6521759033203,
+            "y": 663.9562377929688,
+            "width": 177.2340850830078,
+            "height": 227.38763427734375,
+            "right": 403.8862609863281,
+            "bottom": 891.3438720703125,
+            "text": "1拾誓成甲技能 / 普通获得5格挡；回收最近燃掉的1张牌至弃牌堆（不受烈燃加倍）。铁誓 · 燃牌 +1余烬",
+            "kind": "card guard common"
+          },
+          {
+            "x": 412.2956848144531,
+            "y": 662.90234375,
+            "width": 171.67587280273438,
+            "height": 223.27032470703125,
+            "right": 583.9715576171875,
+            "bottom": 886.1726684570312,
+            "text": "1守夜技能 / 初始获得6格挡。铁誓 · 燃牌 +1余烬",
+            "kind": "card guard common"
+          },
+          {
+            "x": 598,
+            "y": 664,
+            "width": 166,
+            "height": 219,
+            "right": 764,
+            "bottom": 883,
+            "text": "1缝火刃攻击 / 普通对目标造成5伤害；回收最近燃掉的1张牌至弃牌堆（不受烈燃加倍）。焚忆 · 燃牌 +1余烬",
+            "kind": "card ember common"
+          },
+          {
+            "x": 778.0284423828125,
+            "y": 662.90234375,
+            "width": 171.67584228515625,
+            "height": 223.27032470703125,
+            "right": 949.7042846679688,
+            "bottom": 886.1726684570312,
+            "text": "1烬墙技能 / 普通获得8格挡；获得1余烬。铁誓 · 燃牌 +1余烬",
+            "kind": "card guard common"
+          },
+          {
+            "x": 958.11376953125,
+            "y": 663.9562377929688,
+            "width": 177.234130859375,
+            "height": 227.38763427734375,
+            "right": 1135.347900390625,
+            "bottom": 891.3438720703125,
+            "text": "1灯芯先声攻击 / 普通对目标造成7伤害。先天：战斗开始时保证进入起手手牌。焚忆 · 燃牌 +1余烬",
+            "kind": "card ember common"
+          }
+        ],
+        "overlaps": [],
+        "queue": 0,
+        "metrics": {
+          "encounter": 1,
+          "fxNodeAllocations": 4,
+          "damage": 3,
+          "fxLabelAllocations": 7,
+          "multiHitTrace": 3,
+          "labelSafePlacements": 7,
+          "labelPlacementShifts": 5,
+          "block": 1,
+          "poison": 1,
+          "burn": 1,
+          "status": 4,
+          "emberPulse": 1,
+          "cueAllocations": 3,
+          "pulseLoop": 1,
+          "loopcinderProc": 1,
+          "fxLabelPoolReturns": 7,
+          "cuePoolReturns": 3
+        },
+        "active": 0
+      }
+    },
+    {
+      "name": "portrait",
+      "width": 390,
+      "height": 844,
+      "file": "shots/v19-fx/after/390x844-portrait.png",
+      "bytes": 389040,
+      "sha256": "0217e882e0a3b10a123633751523943d6a8e61578e749ea462b1955b00592797",
+      "details": {
+        "startup": {
+          "version": "18.0.0",
+          "selftest": true,
+          "enemies": [
+            "e1",
+            "e2"
+          ]
+        },
+        "feedback": {
+          "target": "e1",
+          "queued": 10,
+          "traces": [
+            {
+              "sequence": "1/3",
+              "source": "我方",
+              "cumulative": "8"
+            },
+            {
+              "sequence": "2/3",
+              "source": "我方",
+              "cumulative": "16"
+            },
+            {
+              "sequence": "3/3",
+              "source": "我方",
+              "cumulative": "45"
+            }
+          ]
+        },
+        "orientation": "landscape-to-portrait",
+        "recovered": {
+          "phase": "battle",
+          "enemy": "e1",
+          "viewport": [
+            844,
+            390
+          ]
+        }
+      },
+      "audit": {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "scrollWidth": 390,
+        "labels": [],
+        "critical": [
+          {
+            "x": 0,
+            "y": 58,
+            "width": 390,
+            "height": 49,
+            "right": 390,
+            "bottom": 107,
+            "text": "ACT 01 / 灰烬渡口第 1 回合战报",
+            "kind": "battle-caption"
+          },
+          {
+            "x": 9.765625,
+            "y": 497.125,
+            "width": 153,
+            "height": 16,
+            "right": 162.765625,
+            "bottom": 513.125,
+            "text": "88 / 88",
+            "kind": "hp-track hp-bar"
+          },
+          {
+            "x": 1.265625,
+            "y": 517.125,
+            "width": 170,
+            "height": 22,
+            "right": 171.265625,
+            "bottom": 539.125,
+            "text": "",
+            "kind": "statuses status-row"
+          },
+          {
+            "x": 156.8359375,
+            "y": 243.125,
+            "width": 106.796875,
+            "height": 28,
+            "right": 263.6328125,
+            "bottom": 271.125,
+            "text": "⚔ 4 × 2 · 攻击",
+            "kind": "intent hostile"
+          },
+          {
+            "x": 141.796875,
+            "y": 497.125,
+            "width": 78.984375,
+            "height": 16,
+            "right": 220.78125,
+            "bottom": 513.125,
+            "text": "28 / 28",
+            "kind": "hp-track hp-bar"
+          },
+          {
+            "x": 137.421875,
+            "y": 517.125,
+            "width": 87.734375,
+            "height": 22,
+            "right": 225.15625,
+            "bottom": 539.125,
+            "text": "",
+            "kind": "statuses status-row"
+          },
+          {
+            "x": 296.25,
+            "y": 243.125,
+            "width": 87.4375,
+            "height": 28,
+            "right": 383.6875,
+            "bottom": 271.125,
+            "text": "⬡ 9 · 格挡",
+            "kind": "intent "
+          },
+          {
+            "x": 271.53125,
+            "y": 497.125,
+            "width": 78.984375,
+            "height": 16,
+            "right": 350.515625,
+            "bottom": 513.125,
+            "text": "33 / 33",
+            "kind": "hp-track hp-bar"
+          },
+          {
+            "x": 267.15625,
+            "y": 517.125,
+            "width": 87.734375,
+            "height": 22,
+            "right": 354.890625,
+            "bottom": 539.125,
+            "text": "",
+            "kind": "statuses status-row"
+          },
+          {
+            "x": -9,
+            "y": 589.5,
+            "width": 62,
+            "height": 62,
+            "right": 53,
+            "bottom": 651.5,
+            "text": "10能量 / 3",
+            "kind": "energy-orb"
+          },
+          {
+            "x": 5,
+            "y": 663.5,
+            "width": 34,
+            "height": 86,
+            "right": 39,
+            "bottom": 749.5,
+            "text": "♨ 1余烬 / 12",
+            "kind": "ember-count"
+          },
+          {
+            "x": 50.09688949584961,
+            "y": 607.467529296875,
+            "width": 152.80442810058594,
+            "height": 179.3006591796875,
+            "right": 202.90131759643555,
+            "bottom": 786.7681884765625,
+            "text": "1拾誓成甲技能 / 普通获得5格挡；回收最近燃掉的1张牌至弃牌堆（不受烈燃加倍）。铁誓 · 燃牌 +1余烬",
+            "kind": "card guard common"
+          },
+          {
+            "x": 207.52223205566406,
+            "y": 606.1741943359375,
+            "width": 148.45310974121094,
+            "height": 175.7105712890625,
+            "right": 355.975341796875,
+            "bottom": 781.884765625,
+            "text": "1守夜技能 / 初始获得6格挡。铁誓 · 燃牌 +1余烬",
+            "kind": "card guard common"
+          },
+          {
+            "x": 365,
+            "y": 607,
+            "width": 144,
+            "height": 172,
+            "right": 509,
+            "bottom": 779,
+            "text": "1缝火刃攻击 / 普通对目标造成5伤害；回收最近燃掉的1张牌至弃牌堆（不受烈燃加倍）。焚忆 · 燃牌 +1余烬",
+            "kind": "card ember common"
+          },
+          {
+            "x": 518.024658203125,
+            "y": 606.1741943359375,
+            "width": 148.453125,
+            "height": 175.7105712890625,
+            "right": 666.477783203125,
+            "bottom": 781.884765625,
+            "text": "1烬墙技能 / 普通获得8格挡；获得1余烬。铁誓 · 燃牌 +1余烬",
+            "kind": "card guard common"
+          },
+          {
+            "x": 671.0986938476562,
+            "y": 607.467529296875,
+            "width": 152.804443359375,
+            "height": 179.3006591796875,
+            "right": 823.9031372070312,
+            "bottom": 786.7681884765625,
+            "text": "1灯芯先声攻击 / 普通对目标造成7伤害。先天：战斗开始时保证进入起手手牌。焚忆 · 燃牌 +1余烬",
+            "kind": "card ember common"
+          }
+        ],
+        "overlaps": [],
+        "queue": 0,
+        "metrics": {
+          "encounter": 1,
+          "fxNodeAllocations": 25,
+          "damage": 3,
+          "fxLabelAllocations": 7,
+          "multiHitTrace": 3,
+          "labelSafePlacements": 7,
+          "anticipation": 1,
+          "labelPlacementShifts": 5,
+          "block": 1,
+          "sparkSpriteBuilds": 4,
+          "sparkSpawned": 16,
+          "sparkPoolHits": 0,
+          "poison": 1,
+          "burn": 1,
+          "status": 4,
+          "emberPulse": 1,
+          "cueAllocations": 5,
+          "pulseLoop": 1,
+          "loopcinderProc": 1,
+          "sparkFrames": 6,
+          "impact": 3,
+          "hitStop": 3,
+          "shake": 3,
+          "comboBeat": 2,
+          "fxNodePoolHits": 2,
+          "sparkPoolReturns": 16,
+          "cuePoolReturns": 5,
+          "fxLabelPoolReturns": 7
+        },
+        "active": 0
+      }
+    },
+    {
+      "name": "rotation-recovered",
+      "width": 844,
+      "height": 390,
+      "file": "shots/v19-fx/after/844x390-rotation-recovered.png",
+      "bytes": 388048,
+      "sha256": "2edc8cfaf231b87b0c027996d2faf2fd6d69ed6796dbf2b86b26fafa28351f0a",
+      "details": {
+        "startup": {
+          "version": "18.0.0",
+          "selftest": true,
+          "enemies": [
+            "e1",
+            "e2"
+          ]
+        },
+        "feedback": {
+          "target": "e1",
+          "queued": 10,
+          "traces": [
+            {
+              "sequence": "1/3",
+              "source": "我方",
+              "cumulative": "8"
+            },
+            {
+              "sequence": "2/3",
+              "source": "我方",
+              "cumulative": "16"
+            },
+            {
+              "sequence": "3/3",
+              "source": "我方",
+              "cumulative": "45"
+            }
+          ]
+        },
+        "orientation": "portrait-to-landscape",
+        "recovered": {
+          "phase": "battle",
+          "enemy": "e1",
+          "viewport": [
+            844,
+            390
+          ]
+        }
+      },
+      "audit": {
+        "viewport": {
+          "width": 844,
+          "height": 390
+        },
+        "scrollWidth": 844,
+        "labels": [],
+        "critical": [
+          {
+            "x": 0,
+            "y": 40,
+            "width": 844,
+            "height": 20,
+            "right": 844,
+            "bottom": 60,
+            "text": "ACT 01 / 灰烬渡口第 1 回合战报",
+            "kind": "battle-caption"
+          },
+          {
+            "x": 115.6875,
+            "y": 212,
+            "width": 130.5,
+            "height": 13,
+            "right": 246.1875,
+            "bottom": 225,
+            "text": "88 / 88",
+            "kind": "hp-track hp-bar"
+          },
+          {
+            "x": 108.4375,
+            "y": 226,
+            "width": 145,
+            "height": 13,
+            "right": 253.4375,
+            "bottom": 239,
+            "text": "",
+            "kind": "statuses status-row"
+          },
+          {
+            "x": 496.9921875,
+            "y": 74,
+            "width": 106.796875,
+            "height": 28,
+            "right": 603.7890625,
+            "bottom": 102,
+            "text": "⚔ 4 × 2 · 攻击",
+            "kind": "intent hostile"
+          },
+          {
+            "x": 421.703125,
+            "y": 212,
+            "width": 148.5,
+            "height": 13,
+            "right": 570.203125,
+            "bottom": 225,
+            "text": "28 / 28",
+            "kind": "hp-track hp-bar"
+          },
+          {
+            "x": 413.453125,
+            "y": 226,
+            "width": 165,
+            "height": 13,
+            "right": 578.453125,
+            "bottom": 239,
+            "text": "",
+            "kind": "statuses status-row"
+          },
+          {
+            "x": 703.671875,
+            "y": 74,
+            "width": 87.4375,
+            "height": 28,
+            "right": 791.109375,
+            "bottom": 102,
+            "text": "⬡ 9 · 格挡",
+            "kind": "intent "
+          },
+          {
+            "x": 618.703125,
+            "y": 212,
+            "width": 148.5,
+            "height": 13,
+            "right": 767.203125,
+            "bottom": 225,
+            "text": "33 / 33",
+            "kind": "hp-track hp-bar"
+          },
+          {
+            "x": 610.453125,
+            "y": 226,
+            "width": 165,
+            "height": 13,
+            "right": 775.453125,
+            "bottom": 239,
+            "text": "",
+            "kind": "statuses status-row"
+          },
+          {
+            "x": 12,
+            "y": 272.203125,
+            "width": 36,
+            "height": 36,
+            "right": 48,
+            "bottom": 308.203125,
+            "text": "10能量 / 3",
+            "kind": "energy-orb"
+          },
+          {
+            "x": 13.234375,
+            "y": 315.203125,
+            "width": 33.515625,
+            "height": 36.59375,
+            "right": 46.75,
+            "bottom": 351.796875,
+            "text": "♨ 1余烬 / 12",
+            "kind": "ember-count"
+          },
+          {
+            "x": 73.27019500732422,
+            "y": 272.11663818359375,
+            "width": 121.65032196044922,
+            "height": 116.91885375976562,
+            "right": 194.92051696777344,
+            "bottom": 389.0354919433594,
+            "text": "1拾誓成甲技能 / 普通获得5格挡；回收最近燃掉的1张牌至弃牌堆（不受烈燃加倍）。铁誓 · 燃牌 +1余烬",
+            "kind": "card guard common"
+          },
+          {
+            "x": 201.11422729492188,
+            "y": 270.519775390625,
+            "width": 118.86587524414062,
+            "height": 113.99847412109375,
+            "right": 319.9801025390625,
+            "bottom": 384.51824951171875,
+            "text": "1守夜技能 / 初始获得6格挡。铁誓 · 燃牌 +1余烬",
+            "kind": "card guard common"
+          },
+          {
+            "x": 329,
+            "y": 271,
+            "width": 116,
+            "height": 111,
+            "right": 445,
+            "bottom": 382,
+            "text": "1缝火刃攻击 / 普通对目标造成5伤害；回收最近燃掉的1张牌至弃牌堆（不受烈燃加倍）。焚忆 · 燃牌 +1余烬",
+            "kind": "card ember common"
+          },
+          {
+            "x": 454.0198669433594,
+            "y": 270.519775390625,
+            "width": 118.86587524414062,
+            "height": 113.99847412109375,
+            "right": 572.8857421875,
+            "bottom": 384.51824951171875,
+            "text": "1烬墙技能 / 普通获得8格挡；获得1余烬。铁誓 · 燃牌 +1余烬",
+            "kind": "card guard common"
+          },
+          {
+            "x": 579.0794677734375,
+            "y": 272.11663818359375,
+            "width": 121.65032958984375,
+            "height": 116.91885375976562,
+            "right": 700.7297973632812,
+            "bottom": 389.0354919433594,
+            "text": "1灯芯先声攻击 / 普通对目标造成7伤害。先天：战斗开始时保证进入起手手牌。焚忆 · 燃牌 +1余烬",
+            "kind": "card ember common"
+          }
+        ],
+        "overlaps": [],
+        "queue": 0,
+        "metrics": {
+          "encounter": 1,
+          "fxNodeAllocations": 25,
+          "damage": 3,
+          "fxLabelAllocations": 7,
+          "multiHitTrace": 3,
+          "labelSafePlacements": 7,
+          "anticipation": 1,
+          "labelPlacementShifts": 5,
+          "block": 1,
+          "sparkSpriteBuilds": 4,
+          "sparkSpawned": 16,
+          "sparkPoolHits": 0,
+          "poison": 1,
+          "burn": 1,
+          "status": 4,
+          "emberPulse": 1,
+          "cueAllocations": 5,
+          "pulseLoop": 1,
+          "loopcinderProc": 1,
+          "sparkFrames": 6,
+          "impact": 3,
+          "hitStop": 3,
+          "shake": 3,
+          "comboBeat": 2,
+          "fxNodePoolHits": 2,
+          "sparkPoolReturns": 16,
+          "cuePoolReturns": 5,
+          "fxLabelPoolReturns": 7
+        },
+        "active": 0
+      }
+    },
+    {
+      "name": "boss-stage",
+      "width": 844,
+      "height": 390,
+      "file": "shots/v19-fx/after/844x390-boss-stage.png",
+      "bytes": 405757,
+      "sha256": "2a09875c79cc0dd8b1ca5588da711ef5d0479ce4071629cd6de4d3fe235ab91e",
+      "details": {
+        "stage": {
+          "enemy": "e1",
+          "phase": 2,
+          "before": 0
+        }
+      },
+      "audit": {
+        "viewport": {
+          "width": 844,
+          "height": 390
+        },
+        "scrollWidth": 844,
+        "labels": [
+          {
+            "x": -3.790191650390625,
+            "y": 82.09135437011719,
+            "width": 851.580322265625,
+            "height": 62.556854248046875,
+            "right": 847.7901306152344,
+            "bottom": 144.64820861816406,
+            "text": "塔主二相 · 炉心苏醒",
+            "kind": "turn-banner boss-intro boss-phase-v15",
+            "sequence": "",
+            "source": "",
+            "cumulative": ""
+          }
+        ],
+        "critical": [
+          {
+            "x": 0,
+            "y": 40,
+            "width": 844,
+            "height": 20,
+            "right": 844,
+            "bottom": 60,
+            "text": "ACT 01 / 灰烬渡口 · 塔主现身undefined第 1 回合战报",
+            "kind": "battle-caption"
+          },
+          {
+            "x": 115.6875,
+            "y": 212,
+            "width": 130.5,
+            "height": 13,
+            "right": 246.1875,
+            "bottom": 225,
+            "text": "88 / 88",
+            "kind": "hp-track hp-bar"
+          },
+          {
+            "x": 108.4375,
+            "y": 226,
+            "width": 145,
+            "height": 13,
+            "right": 253.4375,
+            "bottom": 239,
+            "text": "",
+            "kind": "statuses status-row"
+          },
+          {
+            "x": 447.5546875,
+            "y": 75,
+            "width": 106.796875,
+            "height": 28,
+            "right": 554.3515625,
+            "bottom": 103,
+            "text": "⚔ 4 × 2 · 攻击",
+            "kind": "intent hostile"
+          },
+          {
+            "x": 296.609375,
+            "y": 211,
+            "width": 220.078125,
+            "height": 14,
+            "right": 516.6875,
+            "bottom": 225,
+            "text": "28 / 28",
+            "kind": "hp-track hp-bar"
+          },
+          {
+            "x": 294.375,
+            "y": 226,
+            "width": 224.546875,
+            "height": 13,
+            "right": 518.921875,
+            "bottom": 239,
+            "text": "",
+            "kind": "statuses status-row"
+          },
+          {
+            "x": 713.765625,
+            "y": 75,
+            "width": 87.4375,
+            "height": 28,
+            "right": 801.203125,
+            "bottom": 103,
+            "text": "⬡ 9 · 格挡",
+            "kind": "intent "
+          },
+          {
+            "x": 553.15625,
+            "y": 211,
+            "width": 220.0625,
+            "height": 14,
+            "right": 773.21875,
+            "bottom": 225,
+            "text": "33 / 33",
+            "kind": "hp-track hp-bar"
+          },
+          {
+            "x": 550.921875,
+            "y": 226,
+            "width": 224.53125,
+            "height": 13,
+            "right": 775.453125,
+            "bottom": 239,
+            "text": "",
+            "kind": "statuses status-row"
+          },
+          {
+            "x": 12,
+            "y": 272.203125,
+            "width": 36,
+            "height": 36,
+            "right": 48,
+            "bottom": 308.203125,
+            "text": "10能量 / 3",
+            "kind": "energy-orb"
+          },
+          {
+            "x": 13.234375,
+            "y": 315.203125,
+            "width": 33.515625,
+            "height": 36.59375,
+            "right": 46.75,
+            "bottom": 351.796875,
+            "text": "♨ 1余烬 / 12",
+            "kind": "ember-count"
+          },
+          {
+            "x": 73.27019500732422,
+            "y": 272.11663818359375,
+            "width": 121.65032196044922,
+            "height": 116.91885375976562,
+            "right": 194.92051696777344,
+            "bottom": 389.0354919433594,
+            "text": "1拾誓成甲技能 / 普通获得5格挡；回收最近燃掉的1张牌至弃牌堆（不受烈燃加倍）。铁誓 · 燃牌 +1余烬",
+            "kind": "card guard common"
+          },
+          {
+            "x": 201.11422729492188,
+            "y": 270.519775390625,
+            "width": 118.86587524414062,
+            "height": 113.99847412109375,
+            "right": 319.9801025390625,
+            "bottom": 384.51824951171875,
+            "text": "1守夜技能 / 初始获得6格挡。铁誓 · 燃牌 +1余烬",
+            "kind": "card guard common"
+          },
+          {
+            "x": 329,
+            "y": 271,
+            "width": 116,
+            "height": 111,
+            "right": 445,
+            "bottom": 382,
+            "text": "1缝火刃攻击 / 普通对目标造成5伤害；回收最近燃掉的1张牌至弃牌堆（不受烈燃加倍）。焚忆 · 燃牌 +1余烬",
+            "kind": "card ember common"
+          },
+          {
+            "x": 454.0198669433594,
+            "y": 270.519775390625,
+            "width": 118.86587524414062,
+            "height": 113.99847412109375,
+            "right": 572.8857421875,
+            "bottom": 384.51824951171875,
+            "text": "1烬墙技能 / 普通获得8格挡；获得1余烬。铁誓 · 燃牌 +1余烬",
+            "kind": "card guard common"
+          },
+          {
+            "x": 579.0794677734375,
+            "y": 272.11663818359375,
+            "width": 121.65032958984375,
+            "height": 116.91885375976562,
+            "right": 700.7297973632812,
+            "bottom": 389.0354919433594,
+            "text": "1灯芯先声攻击 / 普通对目标造成7伤害。先天：战斗开始时保证进入起手手牌。焚忆 · 燃牌 +1余烬",
+            "kind": "card ember common"
+          },
+          {
+            "x": -3.790191650390625,
+            "y": 82.09135437011719,
+            "width": 851.580322265625,
+            "height": 62.556854248046875,
+            "right": 847.7901306152344,
+            "bottom": 144.64820861816406,
+            "text": "塔主二相 · 炉心苏醒",
+            "kind": "turn-banner boss-intro boss-phase-v15"
+          }
+        ],
+        "overlaps": [],
+        "queue": 0,
+        "metrics": {
+          "encounter": 1,
+          "fxNodeAllocations": 25,
+          "damage": 3,
+          "fxLabelAllocations": 7,
+          "multiHitTrace": 3,
+          "labelSafePlacements": 7,
+          "anticipation": 1,
+          "labelPlacementShifts": 5,
+          "block": 1,
+          "sparkSpriteBuilds": 4,
+          "sparkSpawned": 18,
+          "sparkPoolHits": 2,
+          "poison": 1,
+          "burn": 1,
+          "status": 4,
+          "emberPulse": 1,
+          "cueAllocations": 5,
+          "pulseLoop": 1,
+          "loopcinderProc": 1,
+          "sparkFrames": 28,
+          "impact": 3,
+          "hitStop": 4,
+          "shake": 4,
+          "comboBeat": 2,
+          "fxNodePoolHits": 4,
+          "sparkPoolReturns": 18,
+          "cuePoolReturns": 5,
+          "fxLabelPoolReturns": 7,
+          "phaseTransition": 1
+        },
+        "active": 3
+      }
+    },
+    {
+      "name": "reduced-motion",
+      "width": 667,
+      "height": 375,
+      "file": "shots/v19-fx/after/667x375-reduced-motion.png",
+      "bytes": 327043,
+      "sha256": "60ee252c4c322c81ec565a051622b3c689e1e76737a2e872cf6e10f08a92b295",
+      "details": {
+        "startup": {
+          "version": "18.0.0",
+          "selftest": true,
+          "enemies": [
+            "e1",
+            "e2"
+          ]
+        },
+        "switched": {
+          "reduced": true,
+          "quality": "reduced",
+          "active": 0,
+          "running": 0,
+          "ambient": false
+        },
+        "feedback": {
+          "target": "e1",
+          "queued": 10,
+          "traces": [
+            {
+              "sequence": "1/3",
+              "source": "我方",
+              "cumulative": "8"
+            },
+            {
+              "sequence": "2/3",
+              "source": "我方",
+              "cumulative": "16"
+            },
+            {
+              "sequence": "3/3",
+              "source": "我方",
+              "cumulative": "45"
+            }
+          ]
+        },
+        "staticState": {
+          "reduced": true,
+          "quality": "reduced",
+          "running": [],
+          "labels": [
+            "−8我方 · 1/3 · 累计 8",
+            "−8我方 · 2/3 · 累计 16",
+            "✦ −29我方 · 3/3 · 累计 45",
+            "⬡ +7",
+            "+4 中毒",
+            "+3 灼烧",
+            "✺ 余烬脉冲 · +1能量 · 抽1",
+            "↻ 脉冲回环 · 再燃回响",
+            "回环炭芯 · +1余烬 · +3格挡",
+            "❧ 中毒 +3"
+          ]
+        }
+      },
+      "audit": {
+        "viewport": {
+          "width": 667,
+          "height": 375
+        },
+        "scrollWidth": 667,
+        "labels": [
+          {
+            "x": 214.3828125,
+            "y": 115,
+            "width": 87.390625,
+            "height": 36.796875,
+            "right": 301.7734375,
+            "bottom": 151.796875,
+            "text": "−8我方 · 1/3 · 累计 8",
+            "kind": "damage-float",
+            "sequence": "1/3",
+            "source": "我方",
+            "cumulative": "8"
+          },
+          {
+            "x": 309.765625,
+            "y": 115,
+            "width": 92.625,
+            "height": 36.796875,
+            "right": 402.390625,
+            "bottom": 151.796875,
+            "text": "−8我方 · 2/3 · 累计 16",
+            "kind": "damage-float",
+            "sequence": "2/3",
+            "source": "我方",
+            "cumulative": "16"
+          },
+          {
+            "x": 410.765625,
+            "y": 115,
+            "width": 92.625,
+            "height": 44.796875,
+            "right": 503.390625,
+            "bottom": 159.796875,
+            "text": "✦ −29我方 · 3/3 · 累计 45",
+            "kind": "damage-float",
+            "sequence": "3/3",
+            "source": "我方",
+            "cumulative": "45"
+          },
+          {
+            "x": 64.4453125,
+            "y": 122.90625,
+            "width": 44.671875,
+            "height": 20,
+            "right": 109.1171875,
+            "bottom": 142.90625,
+            "text": "⬡ +7",
+            "kind": "damage-float",
+            "sequence": "",
+            "source": "",
+            "cumulative": ""
+          },
+          {
+            "x": 224.375,
+            "y": 165,
+            "width": 67.40625,
+            "height": 20,
+            "right": 291.78125,
+            "bottom": 185,
+            "text": "+4 中毒",
+            "kind": "damage-float",
+            "sequence": "",
+            "source": "",
+            "cumulative": ""
+          },
+          {
+            "x": 302.375,
+            "y": 165,
+            "width": 67.40625,
+            "height": 20,
+            "right": 369.78125,
+            "bottom": 185,
+            "text": "+3 灼烧",
+            "kind": "damage-float",
+            "sequence": "",
+            "source": "",
+            "cumulative": ""
+          },
+          {
+            "x": 82,
+            "y": 66,
+            "width": 149.5625,
+            "height": 13,
+            "right": 231.5625,
+            "bottom": 79,
+            "text": "✺ 余烬脉冲 · +1能量 · 抽1",
+            "kind": "damage-float",
+            "sequence": "",
+            "source": "",
+            "cumulative": ""
+          },
+          {
+            "x": 21.4453125,
+            "y": 162.90625,
+            "width": 130.671875,
+            "height": 13,
+            "right": 152.1171875,
+            "bottom": 175.90625,
+            "text": "↻ 脉冲回环 · 再燃回响",
+            "kind": "damage-float",
+            "sequence": "",
+            "source": "",
+            "cumulative": ""
+          },
+          {
+            "x": 377.6640625,
+            "y": 172,
+            "width": 155.828125,
+            "height": 13,
+            "right": 533.4921875,
+            "bottom": 185,
+            "text": "回环炭芯 · +1余烬 · +3格挡",
+            "kind": "damage-float",
+            "sequence": "",
+            "source": "",
+            "cumulative": ""
+          },
+          {
+            "x": 384.96875,
+            "y": 49,
+            "width": 58.21875,
+            "height": 13,
+            "right": 443.1875,
+            "bottom": 62,
+            "text": "❧ 中毒 +3",
+            "kind": "damage-float",
+            "sequence": "",
+            "source": "",
+            "cumulative": ""
+          }
+        ],
+        "critical": [
+          {
+            "x": 0,
+            "y": 40,
+            "width": 260.125,
+            "height": 20,
+            "right": 260.125,
+            "bottom": 60,
+            "text": "ACT 01 / 灰烬渡口第 1 回合战报",
+            "kind": "battle-caption"
+          },
+          {
+            "x": 60.578125,
+            "y": 197,
+            "width": 122.40625,
+            "height": 13,
+            "right": 182.984375,
+            "bottom": 210,
+            "text": "88 / 88",
+            "kind": "hp-track hp-bar"
+          },
+          {
+            "x": 53.78125,
+            "y": 211,
+            "width": 136,
+            "height": 13,
+            "right": 189.78125,
+            "bottom": 224,
+            "text": "",
+            "kind": "statuses status-row"
+          },
+          {
+            "x": 306.6796875,
+            "y": 74,
+            "width": 106.796875,
+            "height": 28,
+            "right": 413.4765625,
+            "bottom": 102,
+            "text": "⚔ 4 × 2 · 攻击",
+            "kind": "intent hostile"
+          },
+          {
+            "x": 264.078125,
+            "y": 197,
+            "width": 144,
+            "height": 13,
+            "right": 408.078125,
+            "bottom": 210,
+            "text": "28 / 28",
+            "kind": "hp-track hp-bar"
+          },
+          {
+            "x": 256.078125,
+            "y": 211,
+            "width": 160,
+            "height": 13,
+            "right": 416.078125,
+            "bottom": 224,
+            "text": "",
+            "kind": "statuses status-row"
+          },
+          {
+            "x": 497.359375,
+            "y": 74,
+            "width": 87.4375,
+            "height": 28,
+            "right": 584.796875,
+            "bottom": 102,
+            "text": "⬡ 9 · 格挡",
+            "kind": "intent "
+          },
+          {
+            "x": 445.078125,
+            "y": 197,
+            "width": 144,
+            "height": 13,
+            "right": 589.078125,
+            "bottom": 210,
+            "text": "33 / 33",
+            "kind": "hp-track hp-bar"
+          },
+          {
+            "x": 437.078125,
+            "y": 211,
+            "width": 160,
+            "height": 13,
+            "right": 597.078125,
+            "bottom": 224,
+            "text": "",
+            "kind": "statuses status-row"
+          },
+          {
+            "x": 4,
+            "y": 252.40625,
+            "width": 36,
+            "height": 36,
+            "right": 40,
+            "bottom": 288.40625,
+            "text": "10能量 / 3",
+            "kind": "energy-orb"
+          },
+          {
+            "x": 6,
+            "y": 295.40625,
+            "width": 32,
+            "height": 46.1875,
+            "right": 38,
+            "bottom": 341.59375,
+            "text": "♨ 1余烬 / 12",
+            "kind": "ember-count"
+          },
+          {
+            "x": 49.81856155395508,
+            "y": 257.6563415527344,
+            "width": 101.0535888671875,
+            "height": 115.83944702148438,
+            "right": 150.87215042114258,
+            "bottom": 373.49578857421875,
+            "text": "1拾誓成甲技能 / 普通获得5格挡；回收最近燃掉的1张牌至弃牌堆（不受烈燃加倍）。铁誓 · 燃牌 +1余烬",
+            "kind": "card guard common"
+          },
+          {
+            "x": 153.04820251464844,
+            "y": 255.7897186279297,
+            "width": 98.24795532226562,
+            "height": 113.45860290527344,
+            "right": 251.29615783691406,
+            "bottom": 369.2483215332031,
+            "text": "1守夜技能 / 初始获得6格挡。铁誓 · 燃牌 +1余烬",
+            "kind": "card guard common"
+          },
+          {
+            "x": 256.3125,
+            "y": 256,
+            "width": 95.375,
+            "height": 111,
+            "right": 351.6875,
+            "bottom": 367,
+            "text": "1缝火刃攻击 / 普通对目标造成5伤害；回收最近燃掉的1张牌至弃牌堆（不受烈燃加倍）。焚忆 · 燃牌 +1余烬",
+            "kind": "card ember common"
+          },
+          {
+            "x": 356.7038269042969,
+            "y": 255.7897186279297,
+            "width": 98.24798583984375,
+            "height": 113.45860290527344,
+            "right": 454.9518127441406,
+            "bottom": 369.2483215332031,
+            "text": "1烬墙技能 / 普通获得8格挡；获得1余烬。铁誓 · 燃牌 +1余烬",
+            "kind": "card guard common"
+          },
+          {
+            "x": 457.12786865234375,
+            "y": 257.6563415527344,
+            "width": 101.05352783203125,
+            "height": 115.83944702148438,
+            "right": 558.181396484375,
+            "bottom": 373.49578857421875,
+            "text": "1灯芯先声攻击 / 普通对目标造成7伤害。先天：战斗开始时保证进入起手手牌。焚忆 · 燃牌 +1余烬",
+            "kind": "card ember common"
+          }
+        ],
+        "overlaps": [],
+        "queue": 0,
+        "metrics": {
+          "encounter": 1,
+          "fxNodeAllocations": 1,
+          "damage": 3,
+          "fxLabelAllocations": 10,
+          "multiHitTrace": 3,
+          "labelSafePlacements": 10,
+          "anticipation": 1,
+          "labelPlacementShifts": 7,
+          "block": 1,
+          "poison": 1,
+          "burn": 1,
+          "status": 4,
+          "emberPulse": 1,
+          "pulseLoop": 1,
+          "loopcinderProc": 1,
+          "impact": 3
+        },
+        "active": 10
+      }
+    }
+  ],
+  "errors": [],
+  "external": [],
+  "failed": [],
+  "pass": true,
+  "cuePoolReuse": {
+    "before": 0,
+    "after": 1
+  },
+  "reducedMotion": {
+    "switched": {
+      "reduced": true,
+      "quality": "reduced",
+      "active": 0,
+      "running": 0,
+      "ambient": false
+    },
+    "staticState": {
+      "reduced": true,
+      "quality": "reduced",
+      "running": [],
+      "labels": [
+        "−8我方 · 1/3 · 累计 8",
+        "−8我方 · 2/3 · 累计 16",
+        "✦ −29我方 · 3/3 · 累计 45",
+        "⬡ +7",
+        "+4 中毒",
+        "+3 灼烧",
+        "✺ 余烬脉冲 · +1能量 · 抽1",
+        "↻ 脉冲回环 · 再燃回响",
+        "回环炭芯 · +1余烬 · +3格挡",
+        "❧ 中毒 +3"
+      ]
+    },
+    "restored": {
+      "reduced": false,
+      "particles": "compositor",
+      "ambient": 14
+    }
+  },
+  "inputs": {
+    "js/fx.js": "35e4cca80d5ee31edcde8e5b0ace80368570ae64d5802064ca1a876dc45d8550",
+    "index.html": "1307b069cd2069a5f7edb194819a63e749b788fcb8e7109f680cb42596664541"
+  }
+}

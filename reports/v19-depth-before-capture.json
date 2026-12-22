@@ -1,0 +1,109 @@
+{
+  "source": "versions/v18.html",
+  "phase": "before",
+  "offline": true,
+  "screenshots": [
+    {
+      "path": "shots/v19-depth/before/landscape-667x375.png",
+      "label": "landscape-667x375",
+      "width": 667,
+      "height": 375,
+      "bytes": 380656,
+      "sha256": "c5617d2cea8f8bf470bec4532f5003bfe812184382b3d7b028187ed0c3881a00",
+      "geometry": {
+        "viewport": [
+          667,
+          375
+        ],
+        "document": [
+          667,
+          375
+        ],
+        "app": {
+          "x": 0,
+          "y": 0,
+          "width": 667,
+          "height": 375,
+          "inert": false
+        },
+        "rotationOverlay": {
+          "hidden": true,
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        }
+      }
+    },
+    {
+      "path": "shots/v19-depth/before/landscape-844x390.png",
+      "label": "landscape-844x390",
+      "width": 844,
+      "height": 390,
+      "bytes": 486135,
+      "sha256": "44b3c20d4dab50e35fbb2bad07f6491f152f4d76a5ab5e4ab73174e447deb277",
+      "geometry": {
+        "viewport": [
+          844,
+          390
+        ],
+        "document": [
+          844,
+          390
+        ],
+        "app": {
+          "x": 0,
+          "y": 0,
+          "width": 844,
+          "height": 390,
+          "inert": false
+        },
+        "rotationOverlay": {
+          "hidden": true,
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        }
+      }
+    },
+    {
+      "path": "shots/v19-depth/before/landscape-1440x900.png",
+      "label": "landscape-1440x900",
+      "width": 1440,
+      "height": 900,
+      "bytes": 1715083,
+      "sha256": "188faf9b54a5422245bb397999180ded0cac04855c29506beb6f2ebecc46f475",
+      "geometry": {
+        "viewport": [
+          1440,
+          900
+        ],
+        "document": [
+          1440,
+          900
+        ],
+        "app": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 900,
+          "inert": false
+        },
+        "rotationOverlay": {
+          "hidden": true,
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        }
+      }
+    }
+  ],
+  "pageErrors": [],
+  "externalRequests": [],
+  "failedRequests": [],
+  "rotationRecovery": null,
+  "pass": false,
+  "error": "AssertionError [ERR_ASSERTION]: portrait must pause gameplay behind rotation guide\n    at /home/hatch/workspace/goals/goal/hidden_files/work/lanes/v19-depth/tools/v19-depth-capture.cjs:24:2"
+}

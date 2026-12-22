@@ -1,0 +1,98 @@
+{
+  "source": "versions/v19.html",
+  "offline": true,
+  "counts": {
+    "version": "19.0.0",
+    "schema": 3,
+    "cards": 173,
+    "relics": 71,
+    "events": 48,
+    "codexEvents": 45,
+    "enemies": 46,
+    "characters": 3
+  },
+  "selftests": {
+    "engine": {
+      "pass": true,
+      "total": 106,
+      "failed": []
+    },
+    "cards": {
+      "pass": true,
+      "total": 20,
+      "failed": []
+    },
+    "depth": {
+      "pass": true,
+      "total": 57,
+      "failed": []
+    }
+  },
+  "archives": [
+    {
+      "label": "v1",
+      "valid": true,
+      "schema": 3,
+      "version": 3,
+      "seedPreserved": true,
+      "battleRestored": true,
+      "continuedAction": true
+    },
+    {
+      "label": "v2.1",
+      "valid": true,
+      "schema": 3,
+      "version": 3,
+      "seedPreserved": true,
+      "battleRestored": true,
+      "continuedAction": true
+    },
+    {
+      "label": "v18",
+      "valid": true,
+      "schema": 3,
+      "version": 3,
+      "seedPreserved": true,
+      "battleRestored": true,
+      "continuedAction": true
+    }
+  ],
+  "errors": [],
+  "external": [],
+  "failed": [],
+  "pass": true,
+  "progress": {
+    "v16": {
+      "found": 0,
+      "total": 6
+    },
+    "v17": {
+      "found": 0,
+      "total": 6
+    },
+    "v18": {
+      "found": 0,
+      "total": 6
+    },
+    "v19": {
+      "found": 0,
+      "total": 6,
+      "relics": {
+        "found": 0,
+        "total": 2
+      },
+      "events": {
+        "found": 0,
+        "total": 2
+      },
+      "enemies": {
+        "found": 0,
+        "total": 2
+      }
+    },
+    "milestones": [
+      "firstFuelLoop"
+    ],
+    "nextGoal": "V19 · 以沈烬发现「燃序壁页」（0/6）"
+  }
+}

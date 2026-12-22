@@ -1,0 +1,183 @@
+{
+  "source": "shots/v19-depth/v19-single.html",
+  "phase": "after",
+  "offline": true,
+  "screenshots": [
+    {
+      "path": "shots/v19-depth/after/landscape-667x375.png",
+      "label": "landscape-667x375",
+      "width": 667,
+      "height": 375,
+      "bytes": 380958,
+      "sha256": "5222920b30996d1013b3b468ed487cbcbf1b6fdc76b5e90458acf53d7162b46f",
+      "geometry": {
+        "viewport": [
+          667,
+          375
+        ],
+        "document": [
+          667,
+          375
+        ],
+        "app": {
+          "x": 0,
+          "y": 0,
+          "width": 667,
+          "height": 375,
+          "inert": false
+        },
+        "rotationOverlay": {
+          "hidden": true,
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        }
+      }
+    },
+    {
+      "path": "shots/v19-depth/after/landscape-844x390.png",
+      "label": "landscape-844x390",
+      "width": 844,
+      "height": 390,
+      "bytes": 486592,
+      "sha256": "5f465c4ee9102158be275e2316e52c7fa26cbc470f0726cc75c5793bce5cc96c",
+      "geometry": {
+        "viewport": [
+          844,
+          390
+        ],
+        "document": [
+          844,
+          390
+        ],
+        "app": {
+          "x": 0,
+          "y": 0,
+          "width": 844,
+          "height": 390,
+          "inert": false
+        },
+        "rotationOverlay": {
+          "hidden": true,
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        }
+      }
+    },
+    {
+      "path": "shots/v19-depth/after/landscape-1440x900.png",
+      "label": "landscape-1440x900",
+      "width": 1440,
+      "height": 900,
+      "bytes": 1715572,
+      "sha256": "b663410c9864339f81ff435d2e783f0f0d08881fd53d8d267b443af061c70af2",
+      "geometry": {
+        "viewport": [
+          1440,
+          900
+        ],
+        "document": [
+          1440,
+          900
+        ],
+        "app": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 900,
+          "inert": false
+        },
+        "rotationOverlay": {
+          "hidden": true,
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        }
+      }
+    },
+    {
+      "path": "shots/v19-depth/after/portrait-block-390x844.png",
+      "label": "portrait-block-390x844",
+      "width": 390,
+      "height": 844,
+      "bytes": 387065,
+      "sha256": "4d3bae928c2bf4aaf0da175f243642643b0bd8e95fcdfb3b84da8ae72b74c36c",
+      "geometry": {
+        "viewport": [
+          390,
+          844
+        ],
+        "document": [
+          390,
+          844
+        ],
+        "app": {
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 844,
+          "inert": true
+        },
+        "rotationOverlay": {
+          "hidden": false,
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 844
+        }
+      }
+    },
+    {
+      "path": "shots/v19-depth/after/rotation-recovered-844x390.png",
+      "label": "rotation-recovered-844x390",
+      "width": 844,
+      "height": 390,
+      "bytes": 486592,
+      "sha256": "5f465c4ee9102158be275e2316e52c7fa26cbc470f0726cc75c5793bce5cc96c",
+      "geometry": {
+        "viewport": [
+          844,
+          390
+        ],
+        "document": [
+          844,
+          390
+        ],
+        "app": {
+          "x": 0,
+          "y": 0,
+          "width": 844,
+          "height": 390,
+          "inert": false
+        },
+        "rotationOverlay": {
+          "hidden": true,
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        }
+      }
+    }
+  ],
+  "pageErrors": [],
+  "externalRequests": [],
+  "failedRequests": [],
+  "rotationRecovery": {
+    "from": [
+      390,
+      844
+    ],
+    "to": [
+      844,
+      390
+    ],
+    "samePage": true,
+    "restored": true
+  },
+  "pass": true
+}

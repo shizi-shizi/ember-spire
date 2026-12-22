@@ -1,0 +1,29 @@
+locator.click: Target page, context or browser has been closed
+Call log:
+[2m  - waiting for locator('[data-action="continue"]')[22m
+[2m    - locator resolved to <button class="primary" data-action="continue">…</button>[22m
+[2m  - attempting click action[22m
+[2m    - waiting for element to be visible, enabled and stable[22m
+[2m    - element is not stable[22m
+[2m  - retrying click action[22m
+[2m    - waiting for element to be visible, enabled and stable[22m
+[2m    - element is visible, enabled and stable[22m
+[2m    - scrolling into view if needed[22m
+[2m    - done scrolling[22m
+[2m    - performing click action[22m
+
+    at /home/hatch/workspace/goals/goal/hidden_files/work/lanes/v19-fx/tools/v19-fx-compat.cjs:69:53 {
+  log: [
+    `  - waiting for locator('[data-action="continue"]')`,
+    '    - locator resolved to <button class="primary" data-action="continue">…</button>',
+    '  - attempting click action',
+    '    - waiting for element to be visible, enabled and stable',
+    '    - element is not stable',
+    '  - retrying click action',
+    '    - waiting for element to be visible, enabled and stable',
+    '    - element is visible, enabled and stable',
+    '    - scrolling into view if needed',
+    '    - done scrolling',
+    '    - performing click action'
+  ]
+}

@@ -1,0 +1,342 @@
+{
+  "created": "2026-12-22T11:54:52.424381+00:00",
+  "pass": true,
+  "images": 26,
+  "inspection": "Programmatic file size, dimensions, hash, entropy/variance, geometry, portrait block and same-page rotation checks only. No image was opened or attached.",
+  "groups": {
+    "before": 10,
+    "v19After": 10,
+    "legacyCompatibility": 6
+  },
+  "shots": [
+    {
+      "stage": "before",
+      "edition": "folder",
+      "label": "landscape-667x375",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "file": "shots/v19-audio/before/folder/landscape-667x375.png",
+      "bytes": 380811,
+      "sha256": "cad2c1f665e2959e1d141ad190c46d18e96c578efe1ac3d7d43ebe985b333de5",
+      "programmaticAudit": "reports/v19-audio-screenshots-before.json"
+    },
+    {
+      "stage": "before",
+      "edition": "folder",
+      "label": "landscape-844x390",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "file": "shots/v19-audio/before/folder/landscape-844x390.png",
+      "bytes": 486178,
+      "sha256": "c9b106740617a9ce8bdb1a504c13b8ed2628dbdcb069b311d66f420b0ce8764b",
+      "programmaticAudit": "reports/v19-audio-screenshots-before.json"
+    },
+    {
+      "stage": "before",
+      "edition": "folder",
+      "label": "desktop-1440x900",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "file": "shots/v19-audio/before/folder/desktop-1440x900.png",
+      "bytes": 1192138,
+      "sha256": "058ffd81adeb1752f86473f42b6e2a3e852ce3337dd44c2df3f27c97a5b3aed1",
+      "programmaticAudit": "reports/v19-audio-screenshots-before.json"
+    },
+    {
+      "stage": "before",
+      "edition": "folder",
+      "label": "portrait-390x844",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "file": "shots/v19-audio/before/folder/portrait-390x844.png",
+      "bytes": 387065,
+      "sha256": "4d3bae928c2bf4aaf0da175f243642643b0bd8e95fcdfb3b84da8ae72b74c36c",
+      "programmaticAudit": "reports/v19-audio-screenshots-before.json"
+    },
+    {
+      "stage": "before",
+      "edition": "folder",
+      "label": "same-page-rotation-844x390",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "file": "shots/v19-audio/before/folder/same-page-rotation-844x390.png",
+      "bytes": 486200,
+      "sha256": "c324d2f6ab70ca1ab7fba6c97ea55c172e0a279522f31605cc1f5a4224288248",
+      "programmaticAudit": "reports/v19-audio-screenshots-before.json"
+    },
+    {
+      "stage": "before",
+      "edition": "single",
+      "label": "landscape-667x375",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "file": "shots/v19-audio/before/single/landscape-667x375.png",
+      "bytes": 380772,
+      "sha256": "0fd4394b52b73422953895ba4fbce46ddc3aac38172a7fc3ac74ac5b6e890348",
+      "programmaticAudit": "reports/v19-audio-screenshots-before.json"
+    },
+    {
+      "stage": "before",
+      "edition": "single",
+      "label": "landscape-844x390",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "file": "shots/v19-audio/before/single/landscape-844x390.png",
+      "bytes": 486196,
+      "sha256": "6991914627240dd009750878c1123b7e4d80da7683b96a0ed7c3349562812f56",
+      "programmaticAudit": "reports/v19-audio-screenshots-before.json"
+    },
+    {
+      "stage": "before",
+      "edition": "single",
+      "label": "desktop-1440x900",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "file": "shots/v19-audio/before/single/desktop-1440x900.png",
+      "bytes": 1192138,
+      "sha256": "058ffd81adeb1752f86473f42b6e2a3e852ce3337dd44c2df3f27c97a5b3aed1",
+      "programmaticAudit": "reports/v19-audio-screenshots-before.json"
+    },
+    {
+      "stage": "before",
+      "edition": "single",
+      "label": "portrait-390x844",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "file": "shots/v19-audio/before/single/portrait-390x844.png",
+      "bytes": 387065,
+      "sha256": "4d3bae928c2bf4aaf0da175f243642643b0bd8e95fcdfb3b84da8ae72b74c36c",
+      "programmaticAudit": "reports/v19-audio-screenshots-before.json"
+    },
+    {
+      "stage": "before",
+      "edition": "single",
+      "label": "same-page-rotation-844x390",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "file": "shots/v19-audio/before/single/same-page-rotation-844x390.png",
+      "bytes": 486209,
+      "sha256": "116e262164ea19501864b46f0ae3d9b2c9caae895e405886b4646e223c779053",
+      "programmaticAudit": "reports/v19-audio-screenshots-before.json"
+    },
+    {
+      "stage": "after",
+      "edition": "folder",
+      "label": "landscape-667x375",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "file": "shots/v19-audio/after/folder/landscape-667x375.png",
+      "bytes": 380813,
+      "sha256": "7ac71744882d9d044352eff724986f0b94090d819f16c254b101105c9b4c15e5",
+      "programmaticAudit": "reports/v19-audio-screenshots-after.json"
+    },
+    {
+      "stage": "after",
+      "edition": "folder",
+      "label": "landscape-844x390",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "file": "shots/v19-audio/after/folder/landscape-844x390.png",
+      "bytes": 486200,
+      "sha256": "e56341442caeaa7ae85d3158fd1f4120cd11f77d992175492dfcae9d9c398630",
+      "programmaticAudit": "reports/v19-audio-screenshots-after.json"
+    },
+    {
+      "stage": "after",
+      "edition": "folder",
+      "label": "desktop-1440x900",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "file": "shots/v19-audio/after/folder/desktop-1440x900.png",
+      "bytes": 1192138,
+      "sha256": "058ffd81adeb1752f86473f42b6e2a3e852ce3337dd44c2df3f27c97a5b3aed1",
+      "programmaticAudit": "reports/v19-audio-screenshots-after.json"
+    },
+    {
+      "stage": "after",
+      "edition": "folder",
+      "label": "portrait-390x844",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "file": "shots/v19-audio/after/folder/portrait-390x844.png",
+      "bytes": 387065,
+      "sha256": "4d3bae928c2bf4aaf0da175f243642643b0bd8e95fcdfb3b84da8ae72b74c36c",
+      "programmaticAudit": "reports/v19-audio-screenshots-after.json"
+    },
+    {
+      "stage": "after",
+      "edition": "folder",
+      "label": "same-page-rotation-844x390",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "file": "shots/v19-audio/after/folder/same-page-rotation-844x390.png",
+      "bytes": 486220,
+      "sha256": "30d640c79934045acb99bbfb0e6ba47d8b763e2164ce7dcf25508548dbbb4412",
+      "programmaticAudit": "reports/v19-audio-screenshots-after.json"
+    },
+    {
+      "stage": "after",
+      "edition": "single",
+      "label": "landscape-667x375",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "file": "shots/v19-audio/after/single/landscape-667x375.png",
+      "bytes": 380817,
+      "sha256": "d94f8053270ee1e66bb1b932be66d72529e757528328b328bb3139ba6830a85c",
+      "programmaticAudit": "reports/v19-audio-screenshots-after.json"
+    },
+    {
+      "stage": "after",
+      "edition": "single",
+      "label": "landscape-844x390",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "file": "shots/v19-audio/after/single/landscape-844x390.png",
+      "bytes": 486207,
+      "sha256": "5b533976fd5fc7fed46aac45a79281d960d8067d50d69ef214f3813e3a5d34c2",
+      "programmaticAudit": "reports/v19-audio-screenshots-after.json"
+    },
+    {
+      "stage": "after",
+      "edition": "single",
+      "label": "desktop-1440x900",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "file": "shots/v19-audio/after/single/desktop-1440x900.png",
+      "bytes": 1192138,
+      "sha256": "058ffd81adeb1752f86473f42b6e2a3e852ce3337dd44c2df3f27c97a5b3aed1",
+      "programmaticAudit": "reports/v19-audio-screenshots-after.json"
+    },
+    {
+      "stage": "after",
+      "edition": "single",
+      "label": "portrait-390x844",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "file": "shots/v19-audio/after/single/portrait-390x844.png",
+      "bytes": 387065,
+      "sha256": "4d3bae928c2bf4aaf0da175f243642643b0bd8e95fcdfb3b84da8ae72b74c36c",
+      "programmaticAudit": "reports/v19-audio-screenshots-after.json"
+    },
+    {
+      "stage": "after",
+      "edition": "single",
+      "label": "same-page-rotation-844x390",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "file": "shots/v19-audio/after/single/same-page-rotation-844x390.png",
+      "bytes": 486150,
+      "sha256": "b540674889fed042291557871093db6a15d9c30625d96a879e88c8d3ca396416",
+      "programmaticAudit": "reports/v19-audio-screenshots-after.json"
+    },
+    {
+      "stage": "legacy-compatibility",
+      "edition": "folder",
+      "label": "portrait",
+      "viewport": null,
+      "file": "shots/v19-audio/compatibility/folder-portrait-block.png",
+      "bytes": 387065,
+      "sha256": "4d3bae928c2bf4aaf0da175f243642643b0bd8e95fcdfb3b84da8ae72b74c36c",
+      "programmaticAudit": "reports/v19-audio-compatibility-all.json"
+    },
+    {
+      "stage": "legacy-compatibility",
+      "edition": "folder",
+      "label": "actualRotation",
+      "viewport": null,
+      "file": "shots/v19-audio/compatibility/folder-actual-rotation.png",
+      "bytes": 379245,
+      "sha256": "3614126867f8010233b5fb405ff6f9bce1c939631fa93f91582c7471fd27022d",
+      "programmaticAudit": "reports/v19-audio-compatibility-all.json"
+    },
+    {
+      "stage": "legacy-compatibility",
+      "edition": "folder",
+      "label": "landscapeResume",
+      "viewport": null,
+      "file": "shots/v19-audio/compatibility/folder-landscape-resume.png",
+      "bytes": 376088,
+      "sha256": "4e355f2bca8bb13c82d24b868f3fb7927e4a331e6bacaaf204822a1ec8dc0314",
+      "programmaticAudit": "reports/v19-audio-compatibility-all.json"
+    },
+    {
+      "stage": "legacy-compatibility",
+      "edition": "single",
+      "label": "portrait",
+      "viewport": null,
+      "file": "shots/v19-audio/compatibility/single-portrait-block.png",
+      "bytes": 387065,
+      "sha256": "4d3bae928c2bf4aaf0da175f243642643b0bd8e95fcdfb3b84da8ae72b74c36c",
+      "programmaticAudit": "reports/v19-audio-compatibility-all.json"
+    },
+    {
+      "stage": "legacy-compatibility",
+      "edition": "single",
+      "label": "actualRotation",
+      "viewport": null,
+      "file": "shots/v19-audio/compatibility/single-actual-rotation.png",
+      "bytes": 380730,
+      "sha256": "e7eefb86f1ccbe7550a92b82c19eb441a520644790f049c915385f5131e97568",
+      "programmaticAudit": "reports/v19-audio-compatibility-all.json"
+    },
+    {
+      "stage": "legacy-compatibility",
+      "edition": "single",
+      "label": "landscapeResume",
+      "viewport": null,
+      "file": "shots/v19-audio/compatibility/single-landscape-resume.png",
+      "bytes": 372297,
+      "sha256": "d7d80dc7cbc9fa9fcb469bc034a65fa92ac1d731501e24952fcac94676bfdae7",
+      "programmaticAudit": "reports/v19-audio-compatibility-all.json"
+    }
+  ],
+  "captureReports": [
+    "reports/v19-audio-capture-before.json",
+    "reports/v19-audio-capture-after.json"
+  ],
+  "auditReports": [
+    "reports/v19-audio-screenshots-before.json",
+    "reports/v19-audio-screenshots-after.json"
+  ],
+  "compatibilityReport": "reports/v19-audio-compatibility-all.json"
+}

@@ -1,0 +1,42 @@
+{
+  "version": "19.0.0",
+  "pass": true,
+  "checks": [
+    {
+      "name": "three complete modifier codex entries",
+      "pass": true
+    },
+    {
+      "name": "elite map modifier assignment is deterministic without RNG consumption",
+      "pass": true
+    },
+    {
+      "name": "all three variants reach both actual elite map pools",
+      "pass": true
+    },
+    {
+      "name": "ordinary enemies and legacy encounters without variant remain safe",
+      "pass": true
+    },
+    {
+      "name": "cinderseal burn charge is cancelled by empower, preserving original charge",
+      "pass": true
+    },
+    {
+      "name": "mirror rewards ordinary attack before empower and caps ward per turn",
+      "pass": true
+    },
+    {
+      "name": "tithe changes burn economics and excludes returned card from recovery",
+      "pass": true
+    },
+    {
+      "name": "ascension V adds modifier cadence rather than only stats",
+      "pass": true
+    },
+    {
+      "name": "variant state and pending charge survive schema 2 round trip",
+      "pass": true
+    }
+  ]
+}

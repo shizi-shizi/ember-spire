@@ -1,0 +1,218 @@
+{
+  "at": "2026-12-22T11:47:49.371Z",
+  "test": "v19 serial rAF frame budget",
+  "targetP95Ms": 17,
+  "method": "Serial Chromium; 4 fixed viewports; idle/fx/chain/render; raw timestamps retained by source report; no reduced-motion override.",
+  "quietGate": {
+    "source": "reports/v19-depth-frame-budget-contested.json",
+    "passed": true,
+    "contestedDuringSampling": true,
+    "hostBefore": {
+      "utc": "2026-12-22T11:42:11.492Z",
+      "logicalCpus": 4,
+      "load": [
+        1.11,
+        2.45,
+        2.1
+      ],
+      "pressure": "some avg10=0.75 avg60=7.91 avg300=42.64 total=542014800\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0",
+      "pressure10": 0.75,
+      "busyTicks": 181418
+    },
+    "hostAfter": {
+      "utc": "2026-12-22T11:44:02.567Z",
+      "logicalCpus": 4,
+      "load": [
+        1.28,
+        2.14,
+        2.02
+      ],
+      "pressure": "some avg10=47.54 avg60=28.47 avg300=38.06 total=573135199\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0",
+      "pressure10": 47.54,
+      "busyTicks": 197528
+    }
+  },
+  "results": [
+    {
+      "width": 667,
+      "height": 375,
+      "mode": "idle",
+      "rafP95": 16.7,
+      "wallP95": 17.1,
+      "pressure10": 1.52,
+      "load": [
+        1.1,
+        2.36,
+        2.07
+      ]
+    },
+    {
+      "width": 667,
+      "height": 375,
+      "mode": "fx",
+      "rafP95": 50,
+      "wallP95": 58.4,
+      "pressure10": 12.35,
+      "load": [
+        1.18,
+        2.35,
+        2.07
+      ]
+    },
+    {
+      "width": 667,
+      "height": 375,
+      "mode": "chain",
+      "rafP95": 16.8,
+      "wallP95": 21.8,
+      "pressure10": 12.8,
+      "load": [
+        1.56,
+        2.41,
+        2.09
+      ]
+    },
+    {
+      "width": 667,
+      "height": 375,
+      "mode": "render",
+      "rafP95": 50,
+      "wallP95": 56.9,
+      "pressure10": 17.16,
+      "load": [
+        1.52,
+        2.39,
+        2.09
+      ]
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "mode": "idle",
+      "rafP95": 16.8,
+      "wallP95": 23.6,
+      "pressure10": 35.07,
+      "load": [
+        1.41,
+        2.32,
+        2.07
+      ]
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "mode": "fx",
+      "rafP95": 16.8,
+      "wallP95": 23.5,
+      "pressure10": 24.72,
+      "load": [
+        1.3,
+        2.28,
+        2.06
+      ]
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "mode": "chain",
+      "rafP95": 16.7,
+      "wallP95": 23.8,
+      "pressure10": 19.26,
+      "load": [
+        1.36,
+        2.28,
+        2.06
+      ]
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "mode": "render",
+      "rafP95": 16.8,
+      "wallP95": 19.2,
+      "pressure10": 15.88,
+      "load": [
+        1.31,
+        2.23,
+        2.04
+      ]
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "mode": "idle",
+      "rafP95": 33.3,
+      "wallP95": 42.8,
+      "pressure10": 21.82,
+      "load": [
+        1.82,
+        2.31,
+        2.07
+      ]
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "mode": "idle",
+      "rafP95": 16.8,
+      "wallP95": 24.7,
+      "pressure10": 22.07,
+      "load": [
+        1.69,
+        2.27,
+        2.06
+      ]
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "mode": "fx",
+      "rafP95": 83.3,
+      "wallP95": 96,
+      "pressure10": 37.53,
+      "load": [
+        1.55,
+        2.23,
+        2.05
+      ]
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "mode": "chain",
+      "rafP95": 66.6,
+      "wallP95": 76,
+      "pressure10": 42.79,
+      "load": [
+        1.39,
+        2.17,
+        2.03
+      ]
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "mode": "render",
+      "rafP95": 50,
+      "wallP95": 72.1,
+      "pressure10": 47.54,
+      "load": [
+        1.28,
+        2.14,
+        2.02
+      ]
+    }
+  ],
+  "isolatedPortrait": {
+    "width": 390,
+    "height": 844,
+    "mode": "idle",
+    "rafP95": 16.8,
+    "wallP95": 31,
+    "pressure10": 6.51,
+    "source": "reports/v19-depth-frame-390.json"
+  },
+  "contested": true,
+  "pass": false,
+  "note": "Serial evidence is complete. Host pressure rose during FX/render sampling; samples above 17 ms are retained as contested instead of being presented as a pass. Isolated portrait idle was 16.8 ms."
+}

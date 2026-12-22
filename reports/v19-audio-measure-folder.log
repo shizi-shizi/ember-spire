@@ -1,0 +1,11 @@
+[v19-audio] cue semantics probe complete
+[v19-audio] scene RMS, spectrum and loop checks complete 11
+[v19-audio] scene full-volume peaks complete 11
+[v19-audio] role and special layer spectra complete 6
+[v19-audio] directed transitions complete 10
+FAIL reports/v19-audio-measure-folder.json
+page.evaluate: Target page, context or browser has been closed
+    at /home/hatch/workspace/goals/goal/hidden_files/work/lanes/v19-audio/tools/v19-audio-measure.cjs:7:23
+    at async lab (/home/hatch/workspace/goals/goal/hidden_files/work/lanes/v19-audio/tools/v19-audio-lab.cjs:26:3) {
+  log: []
+}

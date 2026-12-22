@@ -1,0 +1,91 @@
+{
+  "at": "2026-12-22T11:46:53.035Z",
+  "version": "19.0.0",
+  "schema": 3,
+  "counts": {
+    "cards": 173,
+    "relics": 71,
+    "events": 48,
+    "discoverableEvents": 45,
+    "enemies": 46,
+    "characters": 3
+  },
+  "targets": {
+    "cards": 173,
+    "relics": 71,
+    "events": 48,
+    "enemies": 46,
+    "characters": 3
+  },
+  "newContent": {
+    "cards": [
+      {
+        "id": "stokedguard",
+        "name": "燃序壁页",
+        "character": "warden",
+        "art": "guard-knot"
+      },
+      {
+        "id": "returncleaver",
+        "name": "回页断火",
+        "character": "warden",
+        "art": "ember-lantern"
+      },
+      {
+        "id": "venomsuture",
+        "name": "青毒缝脉",
+        "character": "herbalist",
+        "art": "poison-lotus"
+      },
+      {
+        "id": "greenundertow",
+        "name": "青叶潜潮",
+        "character": "herbalist",
+        "art": "poison-moth"
+      },
+      {
+        "id": "wickferrule",
+        "name": "续芯扣环",
+        "character": "lamplighter",
+        "art": "ember-seal"
+      },
+      {
+        "id": "lanternrefrain",
+        "name": "长明回声",
+        "character": "lamplighter",
+        "art": "ember-lantern"
+      }
+    ],
+    "relics": [
+      {
+        "id": "ashcompass",
+        "name": "灰序罗针"
+      },
+      {
+        "id": "wickratchet",
+        "name": "续芯棘轮"
+      }
+    ],
+    "events": [
+      {
+        "id": "v19sequencekiln",
+        "name": "续拍试炉"
+      },
+      {
+        "id": "v19wickbench",
+        "name": "回芯工作台"
+      }
+    ],
+    "enemies": [
+      {
+        "id": "returnhusk",
+        "name": "返灰甲"
+      },
+      {
+        "id": "pulsechancellor",
+        "name": "脉序监印"
+      }
+    ]
+  },
+  "pass": true
+}

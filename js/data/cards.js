@@ -223,6 +223,14 @@
  E.cardKeywords.v18Route={name:'回潮六拍',one:'三位角色把脉冲回路拆成回收前转化、复合尾拍与中毒/添芯分支。',detail:'沈烬可先回收再转化，或用“脉回尾斩”把本次转化脉冲收在燃牌之后；苏蘅以“青毒扣脉”先回页再护身，或用青叶回针等待队友/牌组中的脉冲来完成脉回；阿烛用续芯回路把燃牌、脉冲回声与持续添薪接在一起，灰火合拍则提供可主动启动的燃牌脉冲。六张牌只进入对应角色奖励池。'};
  E.cardKeywords.pulseReturn.detail+=' V18继续补上回收前转化与跨牌接续：不必每次都由同一张牌完成燃牌、脉冲和脉回。';
  E.cardKeywords.pulseReturn.detail+=' V15角色牌会把同一顺序拆成三种路线：沈烬偏向格挡与回收，苏蘅偏向施毒后转化，阿烛偏向连续燃牌与灼烧；每条路线都要为下一次脉冲保留余烬。V17进一步补上脉冲起手、先回后转与先转后回的角色牌，让脉回既能作为结尾，也能为下一次转化铺路。';
+ const v19=(id,name,cost,type,arch,rarity,effects,meta)=>add(id,name,cost,type,arch,rarity,effects,Object.assign({v19Card:true,rewardWeight:.68},meta||{}));
+ v19('stokedguard','燃序壁页',1,'技能','guard','普通',[f('blockPerBurn',1,1),f('emberBlock',3,1,{cap:1,factor:2}),f('retain',2,1)],{character:'warden',retainCard:true,tags:['燃牌','余烬','转化','留手','格挡'],art:'guard-knot'});
+ v19('returncleaver','回页断火',2,'攻击','ember','稀有',[f('damagePerBurn',2,1),f('emberStrike',3,1,{cap:2,factor:2}),f('emberPulse',1,1),f('recoverAfterPulse',1,0)],{character:'warden',tags:['燃牌','回收','余烬','转化','脉冲','脉回','攻击'],art:'ember-lantern'});
+ v19('venomsuture','青毒缝脉',1,'技能','poison','普通',[f('poison',2,1),f('recoverBurn',1,0),f('emberBlock',2,1,{cap:1,factor:2}),f('emberPulse',1,0),f('cleanse',1,0)],{character:'herbalist',tags:['中毒','回收','余烬','转化','脉冲','净化','格挡'],art:'poison-lotus'});
+ v19('greenundertow','青叶潜潮',2,'攻击','poison','稀有',[f('damagePoison',3,2),f('emberStrike',2,1,{cap:1,factor:3}),f('emberPulse',1,1),f('recoverAfterPulse',1,0)],{character:'herbalist',retainCard:true,tags:['中毒','余烬','转化','脉冲','脉回','留手','攻击'],art:'poison-moth'});
+ v19('wickferrule','续芯扣环',1,'能力','ember','稀有',[f('emberturn',1,0),f('draw',1,1),f('pulseEcho',1,0)],{character:'lamplighter',innate:true,tags:['先天','燃牌','余烬','脉冲','回环','持续'],art:'ember-seal'});
+ v19('lanternrefrain','长明回声',1,'技能','ember','普通',[f('pulseEcho',1,1),f('recoverBurn',1,0),f('emberBlock',2,1,{cap:1,factor:2}),f('emberPulse',1,1)],{character:'lamplighter',tags:['回收','余烬','转化','脉冲','脉回','再燃','格挡'],art:'ember-lantern'});
+ E.cardKeywords.v19Route={name:'脉回余响',one:'三位角色分别补上燃痕护壁、毒脉先回再转，以及让下一次燃牌接续脉冲。',detail:'沈烬用燃序壁页把燃痕转成格挡并留住手牌；回页断火则以转化脉冲收束燃痕并完成回收。苏蘅用青毒缝脉先回收再转化并净化自身，青叶潜潮可留手等待余烬。阿烛以先天的续芯扣环搭起添烬与回环，长明回声先回页再转化护身。六张牌只进入对应角色奖励池。'};
  const effectTags={ember:'余烬',damageEmber:'余烬',emberturn:'余烬',emberPulse:'回环',pulseEcho:'回环',burn:'灼烧',burnstrike:'燃牌',afterglow:'燃牌',blockPerBurn:'燃牌',poison:'中毒',poisonDouble:'中毒',venom:'中毒',toxicstrike:'中毒',damagePoison:'中毒',blockPerPoison:'中毒',block:'格挡',retain:'保留格挡',retaliate:'反伤',thorns:'反伤',dex:'敏捷',draw:'抽牌',drawturn:'抽牌',vulnerable:'易伤'};
  Object.values(E.cards).forEach(c=>{
   c.archetypeTag=c.archetypeTag||(c.arch==='ember'?'焚忆':c.arch==='poison'?'幽毒':'铁誓');

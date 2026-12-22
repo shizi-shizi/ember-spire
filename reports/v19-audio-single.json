@@ -1,0 +1,18 @@
+{
+  "test": "levels",
+  "file": "dist/ember-spire-single.html",
+  "browser": "160.0.8195.19",
+  "created": "2026-12-22T10:20:13.718Z",
+  "sha256": {
+    "dist/ember-spire-single.html": "ece249a49eff6132b0a9e41cbfbbc30dd3b1bab71244c9f84505bd826c923a3b",
+    "js/audio.js": "8aa847016dee7fdf1df1e5ddb69ec97878f4d31a669c254a2a9e6b51b3b3a0fe",
+    "js/fx.js": "0764a274832e263d93224a4660a90c3c936ef07127adc736a53ad34f5ea32cc6",
+    "tools/v17-audio-lab.cjs": "edf09196ebe4e2b6909f41f1aa0eff8f25fc19b4c7721056fd5a1987e1272d52",
+    "tools/v17-audio-measure.cjs": "6e60206035c1274f9ae424b1cab396ab50523b416eb02cf2137388c313411f5d"
+  },
+  "external": [],
+  "failed": [],
+  "errors": [],
+  "pass": false,
+  "failure": "page.evaluate: Target page, context or browser has been closed\n    at /home/hatch/workspace/goals/goal/hidden_files/work/lanes/v19-audio/tools/v17-audio-measure.cjs:7:23\n    at async lab (/home/hatch/workspace/goals/goal/hidden_files/work/lanes/v19-audio/tools/v17-audio-lab.cjs:25:3)"
+}

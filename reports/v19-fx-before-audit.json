@@ -1,0 +1,130 @@
+{
+  "created": "2026-12-22T10:18:06.676662+00:00",
+  "mode": "before",
+  "method": "Pillow decode, dimensions, byte count, SHA-256, RGB variance, luma entropy; DOM geometry and label/critical-info overlap from capture. No image opened in a viewer or attached.",
+  "images": [
+    {
+      "file": "shots/v19-fx/before/667x375-feedback.png",
+      "bytes": 331035,
+      "size": [
+        667,
+        375
+      ],
+      "sha256": "22db7ee0eebfee98f23c7a2d9ade6ea3cec3e6bfe9070f00698ef1038161883a",
+      "varianceRGB": [
+        2624.633489916927,
+        1767.3309500672112,
+        1098.9984974301294
+      ],
+      "lumaEntropyBits": 6.7860427675892705,
+      "overlaps": 1,
+      "queue": 0
+    },
+    {
+      "file": "shots/v19-fx/before/844x390-feedback.png",
+      "bytes": 414646,
+      "size": [
+        844,
+        390
+      ],
+      "sha256": "a7606b2c858f3957289f52857c54949da14ab61c1c8d2b494d161831c8b1f651",
+      "varianceRGB": [
+        2400.940420334175,
+        1590.7273155272587,
+        980.7900353216197
+      ],
+      "lumaEntropyBits": 6.722645807458467,
+      "overlaps": 0,
+      "queue": 0
+    },
+    {
+      "file": "shots/v19-fx/before/1440x900-feedback.png",
+      "bytes": 1287830,
+      "size": [
+        1440,
+        900
+      ],
+      "sha256": "94dc704df977a2ca5610557ecbe9be292ac1ba5a9a8a821849c158ffbeaf55e9",
+      "varianceRGB": [
+        1301.72370752392,
+        896.4592913142711,
+        654.2690447664011
+      ],
+      "lumaEntropyBits": 6.408469142567328,
+      "overlaps": 0,
+      "queue": 0
+    },
+    {
+      "file": "shots/v19-fx/before/390x844-portrait.png",
+      "bytes": 387468,
+      "size": [
+        390,
+        844
+      ],
+      "sha256": "f6599e84c969f48e20832499d5d5c3d0497d2619273806771d6bd35c017dd808",
+      "varianceRGB": [
+        512.8038564740503,
+        262.7934855747957,
+        177.97939851043697
+      ],
+      "lumaEntropyBits": 5.222186382713085,
+      "overlaps": 0,
+      "queue": 0
+    },
+    {
+      "file": "shots/v19-fx/before/844x390-rotation-recovered.png",
+      "bytes": 404249,
+      "size": [
+        844,
+        390
+      ],
+      "sha256": "9c094681155446cba053d676f684b6049f77749b5455978e997aefda03e8e36d",
+      "varianceRGB": [
+        2257.2404445985926,
+        1483.5987212706495,
+        937.0542824215686
+      ],
+      "lumaEntropyBits": 6.72154163571627,
+      "overlaps": 0,
+      "queue": 0
+    }
+  ],
+  "problems": [
+    {
+      "file": "shots/v19-fx/before/667x375-feedback.png",
+      "error": "floating label overlaps critical UI",
+      "overlaps": [
+        {
+          "label": "✦ −29我方 · 3/3 · 累计 45",
+          "kind": "intent hostile",
+          "area": 1362
+        }
+      ]
+    }
+  ],
+  "pass": false,
+  "viewportCoverage": [
+    [
+      390,
+      844
+    ],
+    [
+      667,
+      375
+    ],
+    [
+      844,
+      390
+    ],
+    [
+      1440,
+      900
+    ]
+  ],
+  "rotationRecovered": true,
+  "isolation": {
+    "errors": [],
+    "external": [],
+    "failed": []
+  }
+}

@@ -1,0 +1,900 @@
+{
+  "engine": {
+    "version": "19.0.0",
+    "pass": true,
+    "checks": [
+      {
+        "name": "确定性地图",
+        "pass": true
+      },
+      {
+        "name": "双幕路线各12层",
+        "pass": true
+      },
+      {
+        "name": "首层可达",
+        "pass": true
+      },
+      {
+        "name": "内容下限",
+        "pass": true
+      },
+      {
+        "name": "角色初始牌组",
+        "pass": true
+      },
+      {
+        "name": "三条构筑均有多套独立牌图",
+        "pass": true,
+        "detail": {
+          "ember": [
+            "ember-seal",
+            "ember-lantern"
+          ],
+          "poison": [
+            "poison-lotus",
+            "poison-moth"
+          ],
+          "guard": [
+            "guard-mirror",
+            "guard-knot"
+          ]
+        }
+      },
+      {
+        "name": "每张牌效果文案存在",
+        "pass": true,
+        "detail": []
+      },
+      {
+        "name": "青玉蛊仅强化每场战斗的首次施毒",
+        "pass": true
+      },
+      {
+        "name": "灼烧在敌人行动后爆发并先削格挡",
+        "pass": true
+      },
+      {
+        "name": "中毒在敌人行动前无视格挡且只衰减一层",
+        "pass": true
+      },
+      {
+        "name": "玩家受到灼烧后有完整回合应对",
+        "pass": true
+      },
+      {
+        "name": "玩家格挡可抵消回合末灼烧",
+        "pass": true
+      },
+      {
+        "name": "三流派分支淬炼会生成不同效果",
+        "pass": true
+      },
+      {
+        "name": "灼烧和中毒牌面规则有明确区分",
+        "pass": true
+      },
+      {
+        "name": "卡牌效果均由规则原语覆盖",
+        "pass": true,
+        "detail": []
+      },
+      {
+        "name": "战斗抽5张牌",
+        "pass": true
+      },
+      {
+        "name": "燃牌生成余烬并移出循环",
+        "pass": true
+      },
+      {
+        "name": "多段伤害结算",
+        "pass": true
+      },
+      {
+        "name": "敌方中毒结算",
+        "pass": true
+      },
+      {
+        "name": "地图战斗/奖励闭环",
+        "pass": true
+      },
+      {
+        "name": "事件数据可选",
+        "pass": true
+      },
+      {
+        "name": "事件效果返回地图",
+        "pass": true
+      },
+      {
+        "name": "商店库存与删牌",
+        "pass": true
+      },
+      {
+        "name": "第一幕Boss转入幕间",
+        "pass": true
+      },
+      {
+        "name": "第二幕Boss可结算胜利",
+        "pass": true
+      },
+      {
+        "name": "存档读写",
+        "pass": true
+      },
+      {
+        "name": "v2局内存档可恢复",
+        "pass": true
+      },
+      {
+        "name": "v1局内存档迁移",
+        "pass": true
+      },
+      {
+        "name": "损坏存档安全回退",
+        "pass": true
+      },
+      {
+        "name": "v5牌池数量与流派分布",
+        "pass": true,
+        "detail": {
+          "ember": 9,
+          "poison": 9,
+          "guard": 9,
+          "neutral": 10
+        }
+      },
+      {
+        "name": "每张v5牌升级改变效果数值",
+        "pass": true,
+        "detail": []
+      },
+      {
+        "name": "新牌含先天、留手与燃牌词条数据",
+        "pass": true
+      },
+      {
+        "name": "v10余烬转化牌与升级登记",
+        "pass": true
+      },
+      {
+        "name": "v11回炼牌登记且升级改变牌面",
+        "pass": true
+      },
+      {
+        "name": "燃牌后余烬转化触发窑心铭与回薪扣",
+        "pass": true,
+        "detail": {
+          "ember": 2,
+          "block": 9,
+          "fuelledTurns": 1
+        }
+      },
+      {
+        "name": "v12六张新牌、脉冲和回环图鉴登记",
+        "pass": true
+      },
+      {
+        "name": "v13四张闭环牌与归回关键词登记",
+        "pass": true
+      },
+      {
+        "name": "v14双向脉回牌与关键词登记",
+        "pass": true
+      },
+      {
+        "name": "v15三角色专属牌与三途回火关键词登记",
+        "pass": true,
+        "detail": {
+          "v15": [
+            "emberhinge",
+            "cinderhandoff",
+            "greenstitch",
+            "venomreturn",
+            "wickchorus",
+            "lampcoda"
+          ],
+          "rolePools": {
+            "warden": [
+              "emberhinge",
+              "cinderhandoff"
+            ],
+            "herbalist": [
+              "greenstitch",
+              "venomreturn"
+            ],
+            "lamplighter": [
+              "wickchorus",
+              "lampcoda"
+            ]
+          }
+        }
+      },
+      {
+        "name": "脉冲闭环按先燃、转化、再燃顺序只记一次",
+        "pass": true,
+        "detail": {
+          "pulseTriggers": 1,
+          "pulseLoops": 1,
+          "ember": 3,
+          "block": 11
+        }
+      },
+      {
+        "name": "脉回顺序：脉冲后回收得2格挡，回收后脉冲触发燃痕签",
+        "pass": true,
+        "detail": {
+          "after": {
+            "pulseReturns": 1,
+            "block": 6
+          },
+          "before": {
+            "pulseReturns": 0,
+            "cinderstampTurn": 1
+          }
+        }
+      },
+      {
+        "name": "余烬脉冲按实际转化触发；烈燃支付与回燃不计",
+        "pass": true,
+        "detail": {
+          "normalPulse": true,
+          "noEmberPulse": true,
+          "flarePaymentExcluded": true,
+          "flareConversionCounts": true,
+          "rekindleExcludesPulse": true
+        }
+      },
+      {
+        "name": "拾灰秤须先回收再转化且每回合限一次",
+        "pass": true
+      },
+      {
+        "name": "封火匣只奖励上回合回炼后带入的余烬",
+        "pass": true
+      },
+      {
+        "name": "加权奖励无重复且新牌权重生效",
+        "pass": true
+      },
+      {
+        "name": "先天牌进入战斗起手",
+        "pass": true
+      },
+      {
+        "name": "留手牌保留至下一回合",
+        "pass": true
+      },
+      {
+        "name": "焚尽牌逐张触发燃牌并打出本牌",
+        "pass": true,
+        "detail": {
+          "burns": 4,
+          "exhaust": 4
+        }
+      },
+      {
+        "name": "焚牌触发致死被动时先完成焚尽牌结算",
+        "pass": true
+      },
+      {
+        "name": "荆衣 · 燃牌解除，次回合重披",
+        "pass": true
+      },
+      {
+        "name": "催漏 · 回收推迟暴怒",
+        "pass": true
+      },
+      {
+        "name": "纸税 · 第三张添残忆，燃技能免税",
+        "pass": true
+      },
+      {
+        "name": "隔火 · 先燃牌再施加灼烧",
+        "pass": true
+      },
+      {
+        "name": "精英与塔主词缀固定种子预告且不消耗路线随机数",
+        "pass": true
+      },
+      {
+        "name": "荆衣 · 进阶III加厚，进阶V须燃攻击拆除",
+        "pass": true
+      },
+      {
+        "name": "催漏 · 进阶III增力，进阶V缩短倒计时",
+        "pass": true
+      },
+      {
+        "name": "纸税 · 进阶III加盾，进阶V提前收税",
+        "pass": true
+      },
+      {
+        "name": "隔火 · 进阶III延长封火，进阶V需要连燃两张",
+        "pass": true
+      },
+      {
+        "name": "还魂笔 · 第二燃自动回收并返能量",
+        "pass": true
+      },
+      {
+        "name": "百毒瓮 · 已中毒目标加五层，每回合一次",
+        "pass": true
+      },
+      {
+        "name": "铸誓机 · 格挡一半转伤",
+        "pass": true
+      },
+      {
+        "name": "添薪 · 燃后烈燃仅抽一次",
+        "pass": true
+      },
+      {
+        "name": "养孢 · 首次回收幽毒牌",
+        "pass": true
+      },
+      {
+        "name": "叠甲 · 第二燃格挡",
+        "pass": true
+      },
+      {
+        "name": "毒烟 · 第二燃点燃中毒目标",
+        "pass": true
+      },
+      {
+        "name": "热铸 · 每回合仅首次回收得格挡",
+        "pass": true
+      },
+      {
+        "name": "药盾 · 首燃技能且有毒敌可消灼烧",
+        "pass": true
+      },
+      {
+        "name": "野火 · 连燃抽牌返能量，回收叠灼烧",
+        "pass": true
+      },
+      {
+        "name": "嫁毒 · 首燃施毒，烈燃反噬",
+        "pass": true
+      },
+      {
+        "name": "归垒 · 首回合扣能量，首次回收攻守兼备",
+        "pass": true
+      },
+      {
+        "name": "飞烬 · 燃牌伤敌，余烬不跨回合",
+        "pass": true
+      },
+      {
+        "name": "酿魂 · 回燃施毒，烈燃灼身",
+        "pass": true
+      },
+      {
+        "name": "披甲 · 降能量，首燃技能提供格挡和反伤",
+        "pass": true
+      },
+      {
+        "name": "余烬转化 · 烈燃加倍输出，消耗上限不变",
+        "pass": true
+      },
+      {
+        "name": "余烬回环 · 首次转化返烬且每回合重置",
+        "pass": true
+      },
+      {
+        "name": "窑心账页 · 卡牌与遗物锻造选项均可结算",
+        "pass": true
+      },
+      {
+        "name": "守炉监 · 灼烧后蓄力的精英轮转可结算",
+        "pass": true
+      },
+      {
+        "name": "听炉童 · 实际余烬转化卸去至多6蓄力",
+        "pass": true
+      },
+      {
+        "name": "锁灰司库 · 每回合首次回收燃牌拆去至多8格挡",
+        "pass": true
+      },
+      {
+        "name": "沈烬 · 每回合首次燃牌获得6格挡",
+        "pass": true
+      },
+      {
+        "name": "两拍之间与寄到明夜的火 · 新事件选项可结算",
+        "pass": true
+      },
+      {
+        "name": "v13脉灯妖与回环守门人响应脉冲时机",
+        "pass": true
+      },
+      {
+        "name": "v13脉环谣与回环账页事件可结算",
+        "pass": true
+      },
+      {
+        "name": "v15角色牌池与三途回火顺序可用",
+        "pass": true
+      },
+      {
+        "name": "v15脉火熔丝在实际脉冲后续毒",
+        "pass": true
+      },
+      {
+        "name": "v15回收计数扣与续芯接线只在顺序完成后触发",
+        "pass": true
+      },
+      {
+        "name": "v15听脉使与回收簿官响应脉冲回收顺序",
+        "pass": true
+      },
+      {
+        "name": "v15三拍织炉与灰桥回身事件可结算",
+        "pass": true
+      },
+      {
+        "name": "v16三角色新牌池与牌面登记",
+        "pass": true
+      },
+      {
+        "name": "v16新遗物响应脉回与余烬消耗",
+        "pass": true
+      },
+      {
+        "name": "v16游魂与精英响应脉冲回收次序",
+        "pass": true
+      },
+      {
+        "name": "v16灰脉档案与青芯借火选择可结算",
+        "pass": true
+      },
+      {
+        "name": "v17三角色六张新牌登记并隔离奖励池",
+        "pass": true
+      },
+      {
+        "name": "v17燃脉护符与回页羽签只奖励完整脉回",
+        "pass": true
+      },
+      {
+        "name": "v17灰线游灯和回页征收官按燃脉回序反应",
+        "pass": true
+      },
+      {
+        "name": "v17图鉴进度和下一目标兼容旧字段",
+        "pass": true
+      },
+      {
+        "name": "v18六张角色牌登记并隔离奖励池",
+        "pass": true
+      },
+      {
+        "name": "v18两遗物奖励完整燃脉回收序",
+        "pass": true
+      },
+      {
+        "name": "v18噬脉蛾与烬脉巡官读取燃牌脉冲回收顺序",
+        "pass": true
+      },
+      {
+        "name": "v18事件、图鉴发现与里程碑延续",
+        "pass": true
+      },
+      {
+        "name": "v19六张专属牌、先天留手与升级登记",
+        "pass": true
+      },
+      {
+        "name": "v19燃序壁页按燃痕转化并留住手牌",
+        "pass": true
+      },
+      {
+        "name": "v19灰序罗针只奖励先回后脉",
+        "pass": true
+      },
+      {
+        "name": "v19续芯棘轮要求完整脉回，之后再燃仅一次",
+        "pass": true
+      },
+      {
+        "name": "v19返灰甲与脉序监印在完整脉回后卸压",
+        "pass": true
+      },
+      {
+        "name": "v19发现、里程碑与具名下一目标延续",
+        "pass": true
+      },
+      {
+        "name": "阿烛每回合首次燃牌获得额外余烬",
+        "pass": true
+      },
+      {
+        "name": "阿烛绝式灼烧虚弱与格挡结算",
+        "pass": true
+      }
+    ]
+  },
+  "cards": {
+    "pass": true,
+    "checks": [
+      {
+        "name": "v5牌池数量与流派分布",
+        "pass": true,
+        "detail": {
+          "ember": 9,
+          "poison": 9,
+          "guard": 9,
+          "neutral": 10
+        }
+      },
+      {
+        "name": "每张v5牌升级改变效果数值",
+        "pass": true,
+        "detail": []
+      },
+      {
+        "name": "新牌含先天、留手与燃牌词条数据",
+        "pass": true
+      },
+      {
+        "name": "v10余烬转化牌与升级登记",
+        "pass": true
+      },
+      {
+        "name": "v11回炼牌登记且升级改变牌面",
+        "pass": true
+      },
+      {
+        "name": "燃牌后余烬转化触发窑心铭与回薪扣",
+        "pass": true,
+        "detail": {
+          "ember": 2,
+          "block": 9,
+          "fuelledTurns": 1
+        }
+      },
+      {
+        "name": "v12六张新牌、脉冲和回环图鉴登记",
+        "pass": true
+      },
+      {
+        "name": "v13四张闭环牌与归回关键词登记",
+        "pass": true
+      },
+      {
+        "name": "v14双向脉回牌与关键词登记",
+        "pass": true
+      },
+      {
+        "name": "v15三角色专属牌与三途回火关键词登记",
+        "pass": true,
+        "detail": {
+          "v15": [
+            "emberhinge",
+            "cinderhandoff",
+            "greenstitch",
+            "venomreturn",
+            "wickchorus",
+            "lampcoda"
+          ],
+          "rolePools": {
+            "warden": [
+              "emberhinge",
+              "cinderhandoff"
+            ],
+            "herbalist": [
+              "greenstitch",
+              "venomreturn"
+            ],
+            "lamplighter": [
+              "wickchorus",
+              "lampcoda"
+            ]
+          }
+        }
+      },
+      {
+        "name": "脉冲闭环按先燃、转化、再燃顺序只记一次",
+        "pass": true,
+        "detail": {
+          "pulseTriggers": 1,
+          "pulseLoops": 1,
+          "ember": 3,
+          "block": 11
+        }
+      },
+      {
+        "name": "脉回顺序：脉冲后回收得2格挡，回收后脉冲触发燃痕签",
+        "pass": true,
+        "detail": {
+          "after": {
+            "pulseReturns": 1,
+            "block": 6
+          },
+          "before": {
+            "pulseReturns": 0,
+            "cinderstampTurn": 1
+          }
+        }
+      },
+      {
+        "name": "余烬脉冲按实际转化触发；烈燃支付与回燃不计",
+        "pass": true,
+        "detail": {
+          "normalPulse": true,
+          "noEmberPulse": true,
+          "flarePaymentExcluded": true,
+          "flareConversionCounts": true,
+          "rekindleExcludesPulse": true
+        }
+      },
+      {
+        "name": "拾灰秤须先回收再转化且每回合限一次",
+        "pass": true
+      },
+      {
+        "name": "封火匣只奖励上回合回炼后带入的余烬",
+        "pass": true
+      },
+      {
+        "name": "加权奖励无重复且新牌权重生效",
+        "pass": true
+      },
+      {
+        "name": "先天牌进入战斗起手",
+        "pass": true
+      },
+      {
+        "name": "留手牌保留至下一回合",
+        "pass": true
+      },
+      {
+        "name": "焚尽牌逐张触发燃牌并打出本牌",
+        "pass": true,
+        "detail": {
+          "burns": 4,
+          "exhaust": 4
+        }
+      },
+      {
+        "name": "焚牌触发致死被动时先完成焚尽牌结算",
+        "pass": true
+      }
+    ]
+  },
+  "depth": {
+    "pass": true,
+    "checks": [
+      {
+        "name": "荆衣 · 燃牌解除，次回合重披",
+        "pass": true
+      },
+      {
+        "name": "催漏 · 回收推迟暴怒",
+        "pass": true
+      },
+      {
+        "name": "纸税 · 第三张添残忆，燃技能免税",
+        "pass": true
+      },
+      {
+        "name": "隔火 · 先燃牌再施加灼烧",
+        "pass": true
+      },
+      {
+        "name": "精英与塔主词缀固定种子预告且不消耗路线随机数",
+        "pass": true
+      },
+      {
+        "name": "荆衣 · 进阶III加厚，进阶V须燃攻击拆除",
+        "pass": true
+      },
+      {
+        "name": "催漏 · 进阶III增力，进阶V缩短倒计时",
+        "pass": true
+      },
+      {
+        "name": "纸税 · 进阶III加盾，进阶V提前收税",
+        "pass": true
+      },
+      {
+        "name": "隔火 · 进阶III延长封火，进阶V需要连燃两张",
+        "pass": true
+      },
+      {
+        "name": "还魂笔 · 第二燃自动回收并返能量",
+        "pass": true
+      },
+      {
+        "name": "百毒瓮 · 已中毒目标加五层，每回合一次",
+        "pass": true
+      },
+      {
+        "name": "铸誓机 · 格挡一半转伤",
+        "pass": true
+      },
+      {
+        "name": "添薪 · 燃后烈燃仅抽一次",
+        "pass": true
+      },
+      {
+        "name": "养孢 · 首次回收幽毒牌",
+        "pass": true
+      },
+      {
+        "name": "叠甲 · 第二燃格挡",
+        "pass": true
+      },
+      {
+        "name": "毒烟 · 第二燃点燃中毒目标",
+        "pass": true
+      },
+      {
+        "name": "热铸 · 每回合仅首次回收得格挡",
+        "pass": true
+      },
+      {
+        "name": "药盾 · 首燃技能且有毒敌可消灼烧",
+        "pass": true
+      },
+      {
+        "name": "野火 · 连燃抽牌返能量，回收叠灼烧",
+        "pass": true
+      },
+      {
+        "name": "嫁毒 · 首燃施毒，烈燃反噬",
+        "pass": true
+      },
+      {
+        "name": "归垒 · 首回合扣能量，首次回收攻守兼备",
+        "pass": true
+      },
+      {
+        "name": "飞烬 · 燃牌伤敌，余烬不跨回合",
+        "pass": true
+      },
+      {
+        "name": "酿魂 · 回燃施毒，烈燃灼身",
+        "pass": true
+      },
+      {
+        "name": "披甲 · 降能量，首燃技能提供格挡和反伤",
+        "pass": true
+      },
+      {
+        "name": "余烬转化 · 烈燃加倍输出，消耗上限不变",
+        "pass": true
+      },
+      {
+        "name": "余烬回环 · 首次转化返烬且每回合重置",
+        "pass": true
+      },
+      {
+        "name": "窑心账页 · 卡牌与遗物锻造选项均可结算",
+        "pass": true
+      },
+      {
+        "name": "守炉监 · 灼烧后蓄力的精英轮转可结算",
+        "pass": true
+      },
+      {
+        "name": "听炉童 · 实际余烬转化卸去至多6蓄力",
+        "pass": true
+      },
+      {
+        "name": "锁灰司库 · 每回合首次回收燃牌拆去至多8格挡",
+        "pass": true
+      },
+      {
+        "name": "沈烬 · 每回合首次燃牌获得6格挡",
+        "pass": true
+      },
+      {
+        "name": "两拍之间与寄到明夜的火 · 新事件选项可结算",
+        "pass": true
+      },
+      {
+        "name": "v13脉灯妖与回环守门人响应脉冲时机",
+        "pass": true
+      },
+      {
+        "name": "v13脉环谣与回环账页事件可结算",
+        "pass": true
+      },
+      {
+        "name": "v15角色牌池与三途回火顺序可用",
+        "pass": true
+      },
+      {
+        "name": "v15脉火熔丝在实际脉冲后续毒",
+        "pass": true
+      },
+      {
+        "name": "v15回收计数扣与续芯接线只在顺序完成后触发",
+        "pass": true
+      },
+      {
+        "name": "v15听脉使与回收簿官响应脉冲回收顺序",
+        "pass": true
+      },
+      {
+        "name": "v15三拍织炉与灰桥回身事件可结算",
+        "pass": true
+      },
+      {
+        "name": "v16三角色新牌池与牌面登记",
+        "pass": true
+      },
+      {
+        "name": "v16新遗物响应脉回与余烬消耗",
+        "pass": true
+      },
+      {
+        "name": "v16游魂与精英响应脉冲回收次序",
+        "pass": true
+      },
+      {
+        "name": "v16灰脉档案与青芯借火选择可结算",
+        "pass": true
+      },
+      {
+        "name": "v17三角色六张新牌登记并隔离奖励池",
+        "pass": true
+      },
+      {
+        "name": "v17燃脉护符与回页羽签只奖励完整脉回",
+        "pass": true
+      },
+      {
+        "name": "v17灰线游灯和回页征收官按燃脉回序反应",
+        "pass": true
+      },
+      {
+        "name": "v17图鉴进度和下一目标兼容旧字段",
+        "pass": true
+      },
+      {
+        "name": "v18六张角色牌登记并隔离奖励池",
+        "pass": true
+      },
+      {
+        "name": "v18两遗物奖励完整燃脉回收序",
+        "pass": true
+      },
+      {
+        "name": "v18噬脉蛾与烬脉巡官读取燃牌脉冲回收顺序",
+        "pass": true
+      },
+      {
+        "name": "v18事件、图鉴发现与里程碑延续",
+        "pass": true
+      },
+      {
+        "name": "v19六张专属牌、先天留手与升级登记",
+        "pass": true
+      },
+      {
+        "name": "v19燃序壁页按燃痕转化并留住手牌",
+        "pass": true
+      },
+      {
+        "name": "v19灰序罗针只奖励先回后脉",
+        "pass": true
+      },
+      {
+        "name": "v19续芯棘轮要求完整脉回，之后再燃仅一次",
+        "pass": true
+      },
+      {
+        "name": "v19返灰甲与脉序监印在完整脉回后卸压",
+        "pass": true
+      },
+      {
+        "name": "v19发现、里程碑与具名下一目标延续",
+        "pass": true
+      }
+    ]
+  }
+}

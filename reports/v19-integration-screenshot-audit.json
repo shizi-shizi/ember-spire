@@ -1,0 +1,787 @@
+{
+  "created": "2026-12-22T13:28:15.311191+00:00",
+  "method": "Pillow PNG decode, dimensions, recorded hashes, byte length, RGB variance and luma entropy, combined with browser DOM bounds, ancestor clipping, 9-point intent hit tests, text clipping, document overflow and real interaction assertions. No screenshots viewed or attached.",
+  "sources": [
+    "reports/v19-integration-visual.json",
+    "reports/v19-integration-final.json",
+    "reports/v19-integration-orientation.json"
+  ],
+  "beforePaths": [
+    "shots/v19-integration/before/combat-667x375.png",
+    "shots/v19-integration/before/combat-844x390.png",
+    "shots/v19-integration/before/combat-1440x900.png"
+  ],
+  "priorAfterPaths": [
+    "shots/v19-integration/after/combat-667x375.png",
+    "shots/v19-integration/after/combat-844x390.png",
+    "shots/v19-integration/after/combat-1440x900.png"
+  ],
+  "afterPaths": [
+    "shots/v19-integration/final/folder/667x375-before-action.png",
+    "shots/v19-integration/final/folder/667x375-after-card-play.png",
+    "shots/v19-integration/final/folder/667x375-after-end-turn.png",
+    "shots/v19-integration/final/folder/667x375-after-reload-continue.png",
+    "shots/v19-integration/final/folder/844x390-before-action.png",
+    "shots/v19-integration/final/folder/844x390-after-card-play.png",
+    "shots/v19-integration/final/folder/844x390-after-end-turn.png",
+    "shots/v19-integration/final/folder/844x390-after-reload-continue.png",
+    "shots/v19-integration/final/folder/1440x900-before-action.png",
+    "shots/v19-integration/final/folder/1440x900-after-card-play.png",
+    "shots/v19-integration/final/folder/1440x900-after-end-turn.png",
+    "shots/v19-integration/final/folder/1440x900-after-reload-continue.png",
+    "shots/v19-integration/final/single/667x375-before-action.png",
+    "shots/v19-integration/final/single/667x375-after-card-play.png",
+    "shots/v19-integration/final/single/667x375-after-end-turn.png",
+    "shots/v19-integration/final/single/667x375-after-reload-continue.png",
+    "shots/v19-integration/final/single/844x390-before-action.png",
+    "shots/v19-integration/final/single/844x390-after-card-play.png",
+    "shots/v19-integration/final/single/844x390-after-end-turn.png",
+    "shots/v19-integration/final/single/844x390-after-reload-continue.png",
+    "shots/v19-integration/final/single/1440x900-before-action.png",
+    "shots/v19-integration/final/single/1440x900-after-card-play.png",
+    "shots/v19-integration/final/single/1440x900-after-end-turn.png",
+    "shots/v19-integration/final/single/1440x900-after-reload-continue.png"
+  ],
+  "orientationPaths": [
+    "shots/v19-integration/orientation/folder-portrait-block.png",
+    "shots/v19-integration/orientation/folder-actual-rotation.png",
+    "shots/v19-integration/orientation/folder-landscape-resume.png",
+    "shots/v19-integration/orientation/single-portrait-block.png",
+    "shots/v19-integration/orientation/single-actual-rotation.png",
+    "shots/v19-integration/orientation/single-landscape-resume.png"
+  ],
+  "beforeAfterPairs": [
+    {
+      "viewport": [
+        667,
+        375
+      ],
+      "baselineV18": "shots/v19-integration/before/combat-667x375.png",
+      "priorV19": "shots/v19-integration/after/combat-667x375.png",
+      "finalFolder": [
+        "shots/v19-integration/final/folder/667x375-before-action.png",
+        "shots/v19-integration/final/folder/667x375-after-card-play.png",
+        "shots/v19-integration/final/folder/667x375-after-end-turn.png",
+        "shots/v19-integration/final/folder/667x375-after-reload-continue.png"
+      ],
+      "finalSingle": [
+        "shots/v19-integration/final/single/667x375-before-action.png",
+        "shots/v19-integration/final/single/667x375-after-card-play.png",
+        "shots/v19-integration/final/single/667x375-after-end-turn.png",
+        "shots/v19-integration/final/single/667x375-after-reload-continue.png"
+      ]
+    },
+    {
+      "viewport": [
+        844,
+        390
+      ],
+      "baselineV18": "shots/v19-integration/before/combat-844x390.png",
+      "priorV19": "shots/v19-integration/after/combat-844x390.png",
+      "finalFolder": [
+        "shots/v19-integration/final/folder/844x390-before-action.png",
+        "shots/v19-integration/final/folder/844x390-after-card-play.png",
+        "shots/v19-integration/final/folder/844x390-after-end-turn.png",
+        "shots/v19-integration/final/folder/844x390-after-reload-continue.png"
+      ],
+      "finalSingle": [
+        "shots/v19-integration/final/single/844x390-before-action.png",
+        "shots/v19-integration/final/single/844x390-after-card-play.png",
+        "shots/v19-integration/final/single/844x390-after-end-turn.png",
+        "shots/v19-integration/final/single/844x390-after-reload-continue.png"
+      ]
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "baselineV18": "shots/v19-integration/before/combat-1440x900.png",
+      "priorV19": "shots/v19-integration/after/combat-1440x900.png",
+      "finalFolder": [
+        "shots/v19-integration/final/folder/1440x900-before-action.png",
+        "shots/v19-integration/final/folder/1440x900-after-card-play.png",
+        "shots/v19-integration/final/folder/1440x900-after-end-turn.png",
+        "shots/v19-integration/final/folder/1440x900-after-reload-continue.png"
+      ],
+      "finalSingle": [
+        "shots/v19-integration/final/single/1440x900-before-action.png",
+        "shots/v19-integration/final/single/1440x900-after-card-play.png",
+        "shots/v19-integration/final/single/1440x900-after-end-turn.png",
+        "shots/v19-integration/final/single/1440x900-after-reload-continue.png"
+      ]
+    }
+  ],
+  "images": [
+    {
+      "file": "shots/v19-integration/final/folder/667x375-before-action.png",
+      "group": "final-folder",
+      "bytes": 334993,
+      "size": [
+        667,
+        375
+      ],
+      "sha256": "2502638785cb11a99d166776e5a7118a8b469dbdd5f675fc926b4bcdec6e26b7",
+      "varianceRGB": [
+        2339.040215266216,
+        1532.1446595133457,
+        998.6619338829378
+      ],
+      "lumaEntropyBits": 6.863772586502008
+    },
+    {
+      "file": "shots/v19-integration/final/folder/667x375-after-card-play.png",
+      "group": "final-folder",
+      "bytes": 312025,
+      "size": [
+        667,
+        375
+      ],
+      "sha256": "ec596213321ab54e31903db7c7351257725b69990f4c0105a5692b77d4b0e00a",
+      "varianceRGB": [
+        2273.2387340753453,
+        1541.53731354766,
+        1019.8096190767426
+      ],
+      "lumaEntropyBits": 6.805915741459521
+    },
+    {
+      "file": "shots/v19-integration/final/folder/667x375-after-end-turn.png",
+      "group": "final-folder",
+      "bytes": 341641,
+      "size": [
+        667,
+        375
+      ],
+      "sha256": "cb459e347765eac9d0a8676abcd25260d000e9f7f727c9ea86e8de75c3869ea0",
+      "varianceRGB": [
+        2199.310141149715,
+        1543.2235921842216,
+        1055.9027189555409
+      ],
+      "lumaEntropyBits": 6.866065592362711
+    },
+    {
+      "file": "shots/v19-integration/final/folder/667x375-after-reload-continue.png",
+      "group": "final-folder",
+      "bytes": 338878,
+      "size": [
+        667,
+        375
+      ],
+      "sha256": "faa1169440895d75462e0252d8f4e1c46f41d8ced353b81d475d807783fdcdca",
+      "varianceRGB": [
+        2344.1818920262767,
+        1631.4428177295658,
+        1090.172256934785
+      ],
+      "lumaEntropyBits": 6.887702440079966
+    },
+    {
+      "file": "shots/v19-integration/final/folder/844x390-before-action.png",
+      "group": "final-folder",
+      "bytes": 411657,
+      "size": [
+        844,
+        390
+      ],
+      "sha256": "3f8acba2dd621143c25c64f193cd82003ed41d87b479a91d596b524be9268227",
+      "varianceRGB": [
+        2060.2405117766652,
+        1356.363395354903,
+        896.9119696137016
+      ],
+      "lumaEntropyBits": 6.7114881289962085
+    },
+    {
+      "file": "shots/v19-integration/final/folder/844x390-after-card-play.png",
+      "group": "final-folder",
+      "bytes": 381688,
+      "size": [
+        844,
+        390
+      ],
+      "sha256": "075bba01187f968dd6c22117a95c59335341858993c1480bf0cb231a77e2014d",
+      "varianceRGB": [
+        2017.4417584777436,
+        1370.7487937388798,
+        918.5518917794186
+      ],
+      "lumaEntropyBits": 6.662884616016124
+    },
+    {
+      "file": "shots/v19-integration/final/folder/844x390-after-end-turn.png",
+      "group": "final-folder",
+      "bytes": 411365,
+      "size": [
+        844,
+        390
+      ],
+      "sha256": "41d9e430adecae38a4a5aebe782dd54a2f2fc376dcc0a003a0f912850216de2f",
+      "varianceRGB": [
+        1900.1405214305344,
+        1309.9268033149342,
+        897.3547512205994
+      ],
+      "lumaEntropyBits": 6.691981591497045
+    },
+    {
+      "file": "shots/v19-integration/final/folder/844x390-after-reload-continue.png",
+      "group": "final-folder",
+      "bytes": 405517,
+      "size": [
+        844,
+        390
+      ],
+      "sha256": "03d93c2b75b1062b3a7b043ac6e57a66408334961dde5553220452f8ef1ea0be",
+      "varianceRGB": [
+        2015.3200553118259,
+        1375.3671656829893,
+        911.6505663362369
+      ],
+      "lumaEntropyBits": 6.702664347849816
+    },
+    {
+      "file": "shots/v19-integration/final/folder/1440x900-before-action.png",
+      "group": "final-folder",
+      "bytes": 1287634,
+      "size": [
+        1440,
+        900
+      ],
+      "sha256": "d0930357d5a2f46adbc6d58e419e448becaf57d03ba49616dec4632af613d468",
+      "varianceRGB": [
+        1282.9043380853695,
+        864.5816654127082,
+        621.4527243632733
+      ],
+      "lumaEntropyBits": 6.449421841049675
+    },
+    {
+      "file": "shots/v19-integration/final/folder/1440x900-after-card-play.png",
+      "group": "final-folder",
+      "bytes": 1245043,
+      "size": [
+        1440,
+        900
+      ],
+      "sha256": "447145ce70fc181bb6c46bfcc240440dcb69feb007d1086285d115a7c351ecdd",
+      "varianceRGB": [
+        1285.4687528011398,
+        878.4071738765141,
+        629.8872194560133
+      ],
+      "lumaEntropyBits": 6.407169785165907
+    },
+    {
+      "file": "shots/v19-integration/final/folder/1440x900-after-end-turn.png",
+      "group": "final-folder",
+      "bytes": 1298441,
+      "size": [
+        1440,
+        900
+      ],
+      "sha256": "180f6639ad1bbe0e0edc9fb98cb52cf05dbd7388d874489541f443de02b4a977",
+      "varianceRGB": [
+        1251.2653062093189,
+        887.0475071460049,
+        653.7944062112857
+      ],
+      "lumaEntropyBits": 6.449308624090193
+    },
+    {
+      "file": "shots/v19-integration/final/folder/1440x900-after-reload-continue.png",
+      "group": "final-folder",
+      "bytes": 1293310,
+      "size": [
+        1440,
+        900
+      ],
+      "sha256": "7e54c0fc51651544e30ca1ddb6c3ccbe08033cf7a19dbcff4613076d88985db8",
+      "varianceRGB": [
+        1288.721146548325,
+        901.7324982831788,
+        646.4512830606993
+      ],
+      "lumaEntropyBits": 6.45226361572812
+    },
+    {
+      "file": "shots/v19-integration/final/single/667x375-before-action.png",
+      "group": "final-single",
+      "bytes": 334997,
+      "size": [
+        667,
+        375
+      ],
+      "sha256": "b7081ad6c8b4f99bbf9ad918a66c336e04925fa683f8aad56ae0ec28828a314b",
+      "varianceRGB": [
+        2339.055839370366,
+        1532.125950280376,
+        998.623052427809
+      ],
+      "lumaEntropyBits": 6.863788753671408
+    },
+    {
+      "file": "shots/v19-integration/final/single/667x375-after-card-play.png",
+      "group": "final-single",
+      "bytes": 312010,
+      "size": [
+        667,
+        375
+      ],
+      "sha256": "13b31ac502eccbaf84a89b426451134030b5cdeb7437e7e939fd8c9c66b75379",
+      "varianceRGB": [
+        2273.2063106027636,
+        1541.3722984954857,
+        1019.6590041530319
+      ],
+      "lumaEntropyBits": 6.805804223643671
+    },
+    {
+      "file": "shots/v19-integration/final/single/667x375-after-end-turn.png",
+      "group": "final-single",
+      "bytes": 342036,
+      "size": [
+        667,
+        375
+      ],
+      "sha256": "3e33b13ac78c3c577fbfa91b1141bf7f291459e46896f8420491c965dfa2decf",
+      "varianceRGB": [
+        2197.4459245644184,
+        1544.0798972768926,
+        1060.4409003231476
+      ],
+      "lumaEntropyBits": 6.873421214556145
+    },
+    {
+      "file": "shots/v19-integration/final/single/667x375-after-reload-continue.png",
+      "group": "final-single",
+      "bytes": 338872,
+      "size": [
+        667,
+        375
+      ],
+      "sha256": "3daa7186f2f1016bdf5393f79ab6679f84e45f3a205b214c316273dc44a7b35c",
+      "varianceRGB": [
+        2343.8185078211677,
+        1630.940584634843,
+        1090.0046499528846
+      ],
+      "lumaEntropyBits": 6.88769047667742
+    },
+    {
+      "file": "shots/v19-integration/final/single/844x390-before-action.png",
+      "group": "final-single",
+      "bytes": 411657,
+      "size": [
+        844,
+        390
+      ],
+      "sha256": "b182555bc77791174d9797606e1618828366f60126de9fd90e314601e69a5d9e",
+      "varianceRGB": [
+        2060.3327995690793,
+        1356.6004755497638,
+        896.9945748910151
+      ],
+      "lumaEntropyBits": 6.711461864170176
+    },
+    {
+      "file": "shots/v19-integration/final/single/844x390-after-card-play.png",
+      "group": "final-single",
+      "bytes": 381691,
+      "size": [
+        844,
+        390
+      ],
+      "sha256": "f59ccd494d2fefa5b1659d1c70ba0a9662f0f0208056973531cc7b358bf16c0e",
+      "varianceRGB": [
+        2017.420088347673,
+        1370.911231921654,
+        918.6020950244566
+      ],
+      "lumaEntropyBits": 6.662875796714609
+    },
+    {
+      "file": "shots/v19-integration/final/single/844x390-after-end-turn.png",
+      "group": "final-single",
+      "bytes": 405908,
+      "size": [
+        844,
+        390
+      ],
+      "sha256": "0d84b42b4fe77f4a4d082261d9900c0588fd8d20e331b9922017c68bd809ea8c",
+      "varianceRGB": [
+        1882.1081989763386,
+        1301.9199587172538,
+        892.9514807592201
+      ],
+      "lumaEntropyBits": 6.695722360075879
+    },
+    {
+      "file": "shots/v19-integration/final/single/844x390-after-reload-continue.png",
+      "group": "final-single",
+      "bytes": 405524,
+      "size": [
+        844,
+        390
+      ],
+      "sha256": "a14ba32d087050ea998411a1b29f2a619c11324370c1f8d9232d660149f6b5d7",
+      "varianceRGB": [
+        2015.4430217891156,
+        1375.6523857824648,
+        911.8256189887478
+      ],
+      "lumaEntropyBits": 6.702693559586139
+    },
+    {
+      "file": "shots/v19-integration/final/single/1440x900-before-action.png",
+      "group": "final-single",
+      "bytes": 1287634,
+      "size": [
+        1440,
+        900
+      ],
+      "sha256": "d0930357d5a2f46adbc6d58e419e448becaf57d03ba49616dec4632af613d468",
+      "varianceRGB": [
+        1282.9043380853695,
+        864.5816654127082,
+        621.4527243632733
+      ],
+      "lumaEntropyBits": 6.449421841049675
+    },
+    {
+      "file": "shots/v19-integration/final/single/1440x900-after-card-play.png",
+      "group": "final-single",
+      "bytes": 1245043,
+      "size": [
+        1440,
+        900
+      ],
+      "sha256": "447145ce70fc181bb6c46bfcc240440dcb69feb007d1086285d115a7c351ecdd",
+      "varianceRGB": [
+        1285.4687528011398,
+        878.4071738765141,
+        629.8872194560133
+      ],
+      "lumaEntropyBits": 6.407169785165907
+    },
+    {
+      "file": "shots/v19-integration/final/single/1440x900-after-end-turn.png",
+      "group": "final-single",
+      "bytes": 1298425,
+      "size": [
+        1440,
+        900
+      ],
+      "sha256": "31d8e283e136270926d58479e78d78b8597864f2cfc044adc898bbb7d6820321",
+      "varianceRGB": [
+        1251.186277175733,
+        887.0020542809191,
+        653.7903393168699
+      ],
+      "lumaEntropyBits": 6.449275285311236
+    },
+    {
+      "file": "shots/v19-integration/final/single/1440x900-after-reload-continue.png",
+      "group": "final-single",
+      "bytes": 1293310,
+      "size": [
+        1440,
+        900
+      ],
+      "sha256": "7e54c0fc51651544e30ca1ddb6c3ccbe08033cf7a19dbcff4613076d88985db8",
+      "varianceRGB": [
+        1288.721146548325,
+        901.7324982831788,
+        646.4512830606993
+      ],
+      "lumaEntropyBits": 6.45226361572812
+    },
+    {
+      "file": "shots/v19-integration/before/combat-667x375.png",
+      "group": "baseline-before",
+      "bytes": 302425,
+      "size": [
+        667,
+        375
+      ],
+      "sha256": "eae688c1e3877bff97a0bd59dc0f22abff3616ef8c4f088e48a14163a614228e",
+      "varianceRGB": [
+        2046.0993347929173,
+        1368.4875885271117,
+        920.4670011730527
+      ],
+      "lumaEntropyBits": 6.645262814752398
+    },
+    {
+      "file": "shots/v19-integration/before/combat-844x390.png",
+      "group": "baseline-before",
+      "bytes": 377446,
+      "size": [
+        844,
+        390
+      ],
+      "sha256": "68370cbafa15fd76ad92e371d39a53a0ecfe2f86a6eb94e20e2c16be7de01b53",
+      "varianceRGB": [
+        1817.910715356371,
+        1219.28717196504,
+        830.9120579628141
+      ],
+      "lumaEntropyBits": 6.536485183219234
+    },
+    {
+      "file": "shots/v19-integration/before/combat-1440x900.png",
+      "group": "baseline-before",
+      "bytes": 1181649,
+      "size": [
+        1440,
+        900
+      ],
+      "sha256": "13e12da66cb87c6b2fa972e4a7b6b99e2f03b4ebd6387d29dc87933ff34e5cd1",
+      "varianceRGB": [
+        1049.8105427698688,
+        754.500228417852,
+        585.924577983748
+      ],
+      "lumaEntropyBits": 6.24599388885069
+    },
+    {
+      "file": "shots/v19-integration/after/combat-667x375.png",
+      "group": "baseline-after",
+      "bytes": 334494,
+      "size": [
+        667,
+        375
+      ],
+      "sha256": "8f09e4a74e61e331f5cc6d25e8148a677fd9dab67f0daf900f0c33b18fe7b5f4",
+      "varianceRGB": [
+        2334.80854574786,
+        1527.8783408415732,
+        995.2018870541702
+      ],
+      "lumaEntropyBits": 6.8632654095611665
+    },
+    {
+      "file": "shots/v19-integration/after/combat-844x390.png",
+      "group": "baseline-after",
+      "bytes": 411609,
+      "size": [
+        844,
+        390
+      ],
+      "sha256": "c3ec98f8ab0f8a37be7d8b466ed74dfa80f9f32fc6c4934c3e1884a4ce6623ce",
+      "varianceRGB": [
+        2055.8116924998226,
+        1352.6325757843283,
+        894.0813798744887
+      ],
+      "lumaEntropyBits": 6.711116189933016
+    },
+    {
+      "file": "shots/v19-integration/after/combat-1440x900.png",
+      "group": "baseline-after",
+      "bytes": 1286984,
+      "size": [
+        1440,
+        900
+      ],
+      "sha256": "8468397b88593dc23c80a18c9ecceb3beeec3e1af9bf8491288e337e64d8980f",
+      "varianceRGB": [
+        1281.3315460926688,
+        863.340240487633,
+        620.5467695323479
+      ],
+      "lumaEntropyBits": 6.449084135603415
+    },
+    {
+      "file": "shots/v19-integration/orientation/folder-portrait-block.png",
+      "group": "orientation-portrait",
+      "bytes": 387065,
+      "size": [
+        390,
+        844
+      ],
+      "sha256": "4d3bae928c2bf4aaf0da175f243642643b0bd8e95fcdfb3b84da8ae72b74c36c",
+      "varianceRGB": [
+        512.6290440509123,
+        262.87861384870337,
+        177.9982305667466
+      ],
+      "lumaEntropyBits": 5.221518010827288
+    },
+    {
+      "file": "shots/v19-integration/orientation/folder-actual-rotation.png",
+      "group": "orientation-actualRotation",
+      "bytes": 412503,
+      "size": [
+        844,
+        390
+      ],
+      "sha256": "41bef7db81bf16b80c9aec9e27666d05f369fbdc0e01f285011eefa00977b86b",
+      "varianceRGB": [
+        1670.290566923585,
+        1189.8400959336818,
+        844.995437041796
+      ],
+      "lumaEntropyBits": 6.634065661996999
+    },
+    {
+      "file": "shots/v19-integration/orientation/folder-landscape-resume.png",
+      "group": "orientation-landscapeResume",
+      "bytes": 408347,
+      "size": [
+        844,
+        390
+      ],
+      "sha256": "1c9c3af28708a1b973984b977535ae9689a78963d08666ac56e116b76b24768c",
+      "varianceRGB": [
+        1891.7701605319064,
+        1357.7294641344838,
+        962.7226797896836
+      ],
+      "lumaEntropyBits": 6.684676495309058
+    },
+    {
+      "file": "shots/v19-integration/orientation/single-portrait-block.png",
+      "group": "orientation-portrait",
+      "bytes": 387065,
+      "size": [
+        390,
+        844
+      ],
+      "sha256": "4d3bae928c2bf4aaf0da175f243642643b0bd8e95fcdfb3b84da8ae72b74c36c",
+      "varianceRGB": [
+        512.6290440509123,
+        262.87861384870337,
+        177.9982305667466
+      ],
+      "lumaEntropyBits": 5.221518010827288
+    },
+    {
+      "file": "shots/v19-integration/orientation/single-actual-rotation.png",
+      "group": "orientation-actualRotation",
+      "bytes": 413315,
+      "size": [
+        844,
+        390
+      ],
+      "sha256": "1f54c2d80126e4ac38707416ad2cea7828ea4f879ab503dd42d9f75f69fdc57d",
+      "varianceRGB": [
+        1710.7786719412702,
+        1194.6182110028121,
+        854.7164355222742
+      ],
+      "lumaEntropyBits": 6.652868546684555
+    },
+    {
+      "file": "shots/v19-integration/orientation/single-landscape-resume.png",
+      "group": "orientation-landscapeResume",
+      "bytes": 450412,
+      "size": [
+        844,
+        390
+      ],
+      "sha256": "1c905f5851a1b3327c4e918e91abdf057c53fa3c42906fd6f46a2a188c5a7280",
+      "varianceRGB": [
+        1685.6742686593643,
+        1201.6242612364993,
+        856.5648448501508
+      ],
+      "lumaEntropyBits": 6.580135245141162
+    }
+  ],
+  "problems": [],
+  "pass": true,
+  "coverage": [
+    {
+      "edition": "folder",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "states": [
+        "before-action",
+        "after-card-play",
+        "after-end-turn",
+        "after-reload-continue"
+      ],
+      "interactionPass": true
+    },
+    {
+      "edition": "folder",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "states": [
+        "before-action",
+        "after-card-play",
+        "after-end-turn",
+        "after-reload-continue"
+      ],
+      "interactionPass": true
+    },
+    {
+      "edition": "folder",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "states": [
+        "before-action",
+        "after-card-play",
+        "after-end-turn",
+        "after-reload-continue"
+      ],
+      "interactionPass": true
+    },
+    {
+      "edition": "single",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "states": [
+        "before-action",
+        "after-card-play",
+        "after-end-turn",
+        "after-reload-continue"
+      ],
+      "interactionPass": true
+    },
+    {
+      "edition": "single",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "states": [
+        "before-action",
+        "after-card-play",
+        "after-end-turn",
+        "after-reload-continue"
+      ],
+      "interactionPass": true
+    },
+    {
+      "edition": "single",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "states": [
+        "before-action",
+        "after-card-play",
+        "after-end-turn",
+        "after-reload-continue"
+      ],
+      "interactionPass": true
+    }
+  ],
+  "orientationPass": true,
+  "isolation": {
+    "errors": [],
+    "external": [],
+    "failed": []
+  }
+}

@@ -1,0 +1,216 @@
+{
+  "derivedFrom": "tools/v17-audio-offline.cjs; v19 priority spacing; trusted-input and one-time unlock checks",
+  "test": "v19-audio-offline-settings-legacy",
+  "created": "2026-12-22T11:44:03.966Z",
+  "sourceSha256": {
+    "index.html": "1307b069cd2069a5f7edb194819a63e749b788fcb8e7109f680cb42596664541",
+    "js/audio.js": "e8c3d377d5a0bfa27919d1fcd43ed7455c791a3857b75db48850ae5d96557c33"
+  },
+  "external": [],
+  "failed": [],
+  "errors": [],
+  "cases": [
+    {
+      "label": "folder",
+      "file": "index.html",
+      "sha256": "1307b069cd2069a5f7edb194819a63e749b788fcb8e7109f680cb42596664541",
+      "before": {
+        "audio": true,
+        "scene": "menu",
+        "started": false,
+        "run": false
+      },
+      "unlock": {
+        "started": true,
+        "backend": "native",
+        "external": []
+      },
+      "unlockEvents": {
+        "ready": 1,
+        "unlocked": 1,
+        "callback": 1
+      },
+      "safeGuards": {
+        "unknown": false,
+        "zeroGain": false
+      },
+      "sceneBeforeCodex": "menu",
+      "codexScene": {
+        "during": "codex",
+        "base": "menu"
+      },
+      "uiCalls": [
+        {
+          "kind": "uiHover",
+          "accepted": true
+        },
+        {
+          "kind": "uiSelect",
+          "accepted": true
+        },
+        {
+          "kind": "uiClick",
+          "accepted": false
+        },
+        {
+          "kind": "uiCancel",
+          "accepted": false
+        },
+        {
+          "kind": "uiClick",
+          "accepted": false
+        },
+        {
+          "kind": "uiCancel",
+          "accepted": true
+        },
+        {
+          "kind": "uiError",
+          "accepted": true
+        }
+      ],
+      "persisted": {
+        "muted": true,
+        "volume": 0.36,
+        "reducedDynamics": true
+      },
+      "muteGuard": {
+        "muted": true,
+        "sfxAccepted": false
+      },
+      "afterReload": {
+        "volume": 0.36,
+        "muted": true,
+        "reducedDynamics": true
+      },
+      "legacy": [
+        {
+          "sourceVersion": 1,
+          "loaded": {
+            "saveVersion": 3,
+            "seed": 930001,
+            "phase": "map",
+            "valid": true
+          },
+          "sourceBytes": 3023
+        },
+        {
+          "sourceVersion": 2,
+          "loaded": {
+            "saveVersion": 3,
+            "seed": 930002,
+            "phase": "map",
+            "valid": true
+          },
+          "sourceBytes": 3113
+        }
+      ],
+      "externalRequests": 0
+    },
+    {
+      "label": "single",
+      "file": "shots/v19-audio/build/ember-spire-v19.html",
+      "sha256": "bcee9d6c639adb768884361faf5580db9dca30aa96142a97fec2d2e3322f6082",
+      "before": {
+        "audio": true,
+        "scene": "menu",
+        "started": false,
+        "run": false
+      },
+      "unlock": {
+        "started": true,
+        "backend": "native",
+        "external": []
+      },
+      "unlockEvents": {
+        "ready": 1,
+        "unlocked": 1,
+        "callback": 1
+      },
+      "safeGuards": {
+        "unknown": false,
+        "zeroGain": false
+      },
+      "sceneBeforeCodex": "menu",
+      "codexScene": {
+        "during": "codex",
+        "base": "menu"
+      },
+      "uiCalls": [
+        {
+          "kind": "uiHover",
+          "accepted": true
+        },
+        {
+          "kind": "uiSelect",
+          "accepted": true
+        },
+        {
+          "kind": "uiClick",
+          "accepted": false
+        },
+        {
+          "kind": "uiCancel",
+          "accepted": true
+        },
+        {
+          "kind": "uiClick",
+          "accepted": false
+        },
+        {
+          "kind": "uiCancel",
+          "accepted": true
+        },
+        {
+          "kind": "uiError",
+          "accepted": true
+        }
+      ],
+      "persisted": {
+        "muted": true,
+        "volume": 0.36,
+        "reducedDynamics": true
+      },
+      "muteGuard": {
+        "muted": true,
+        "sfxAccepted": false
+      },
+      "afterReload": {
+        "volume": 0.36,
+        "muted": true,
+        "reducedDynamics": true
+      },
+      "legacy": [
+        {
+          "sourceVersion": 1,
+          "loaded": {
+            "saveVersion": 3,
+            "seed": 930001,
+            "phase": "map",
+            "valid": true
+          },
+          "sourceBytes": 3023
+        },
+        {
+          "sourceVersion": 2,
+          "loaded": {
+            "saveVersion": 3,
+            "seed": 930002,
+            "phase": "map",
+            "valid": true
+          },
+          "sourceBytes": 3113
+        }
+      ],
+      "externalRequests": 0
+    }
+  ],
+  "pass": true,
+  "build": {
+    "file": "shots/v19-audio/build/ember-spire-v19.html",
+    "bytes": 5117951,
+    "sha256": "bcee9d6c639adb768884361faf5580db9dca30aa96142a97fec2d2e3322f6082",
+    "suppliedArtifact": true
+  },
+  "browser": "160.0.8195.19"
+}

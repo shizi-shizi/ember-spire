@@ -1,0 +1,153 @@
+{
+  "created": "2026-12-22T10:54:57.538160+00:00",
+  "mode": "after",
+  "method": "Pillow decode, dimensions, byte count, SHA-256, RGB variance, luma entropy; DOM geometry and label/critical-info overlap from capture. No image opened in a viewer or attached.",
+  "images": [
+    {
+      "file": "shots/v19-fx/after/667x375-feedback.png",
+      "bytes": 318960,
+      "size": [
+        667,
+        375
+      ],
+      "sha256": "3489aa0cf345fc5019331a57b6858cf76a1f037a15c513975d6ece6b6e0e2c48",
+      "varianceRGB": [
+        2330.7889909144938,
+        1594.062085038704,
+        1040.422966944338
+      ],
+      "lumaEntropyBits": 6.749451061142548,
+      "overlaps": 0,
+      "queue": 0
+    },
+    {
+      "file": "shots/v19-fx/after/844x390-feedback.png",
+      "bytes": 394512,
+      "size": [
+        844,
+        390
+      ],
+      "sha256": "f23745d880e8556d503fa913bab0977aef4db23e86bb5de5701bc4f96cfbf231",
+      "varianceRGB": [
+        2016.5890163069023,
+        1379.2690236726999,
+        922.5027280213883
+      ],
+      "lumaEntropyBits": 6.621540674801155,
+      "overlaps": 0,
+      "queue": 0
+    },
+    {
+      "file": "shots/v19-fx/after/1440x900-feedback.png",
+      "bytes": 1164435,
+      "size": [
+        1440,
+        900
+      ],
+      "sha256": "aa8febb64ad439df4fc862f7bea3274418dc29427a6c9b21277d42bc307e6e90",
+      "varianceRGB": [
+        1116.9436807294949,
+        821.3961045175945,
+        639.6466277603927
+      ],
+      "lumaEntropyBits": 6.285378747240322,
+      "overlaps": 0,
+      "queue": 0
+    },
+    {
+      "file": "shots/v19-fx/after/390x844-portrait.png",
+      "bytes": 389040,
+      "size": [
+        390,
+        844
+      ],
+      "sha256": "0217e882e0a3b10a123633751523943d6a8e61578e749ea462b1955b00592797",
+      "varianceRGB": [
+        498.07302213275466,
+        254.08693990518495,
+        175.14110459244864
+      ],
+      "lumaEntropyBits": 5.235227324863127,
+      "overlaps": 0,
+      "queue": 0
+    },
+    {
+      "file": "shots/v19-fx/after/844x390-rotation-recovered.png",
+      "bytes": 388048,
+      "size": [
+        844,
+        390
+      ],
+      "sha256": "2edc8cfaf231b87b0c027996d2faf2fd6d69ed6796dbf2b86b26fafa28351f0a",
+      "varianceRGB": [
+        1916.1798169978304,
+        1327.6757045427125,
+        921.2722965900462
+      ],
+      "lumaEntropyBits": 6.618941568598659,
+      "overlaps": 0,
+      "queue": 0
+    },
+    {
+      "file": "shots/v19-fx/after/844x390-boss-stage.png",
+      "bytes": 405757,
+      "size": [
+        844,
+        390
+      ],
+      "sha256": "2a09875c79cc0dd8b1ca5588da711ef5d0479ce4071629cd6de4d3fe235ab91e",
+      "varianceRGB": [
+        2132.5925955426023,
+        1422.5314227936167,
+        946.3899441580869
+      ],
+      "lumaEntropyBits": 6.710793555066949,
+      "overlaps": 0,
+      "queue": 0
+    },
+    {
+      "file": "shots/v19-fx/after/667x375-reduced-motion.png",
+      "bytes": 327043,
+      "size": [
+        667,
+        375
+      ],
+      "sha256": "60ee252c4c322c81ec565a051622b3c689e1e76737a2e872cf6e10f08a92b295",
+      "varianceRGB": [
+        2568.3503210373665,
+        1779.5060546859845,
+        1162.44487373575
+      ],
+      "lumaEntropyBits": 6.779190693695017,
+      "overlaps": 0,
+      "queue": 0
+    }
+  ],
+  "problems": [],
+  "pass": true,
+  "viewportCoverage": [
+    [
+      390,
+      844
+    ],
+    [
+      667,
+      375
+    ],
+    [
+      844,
+      390
+    ],
+    [
+      1440,
+      900
+    ]
+  ],
+  "rotationRecovered": true,
+  "multiHitTrace": true,
+  "isolation": {
+    "errors": [],
+    "external": [],
+    "failed": []
+  }
+}

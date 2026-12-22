@@ -1,0 +1,3450 @@
+{
+  "test": "v19 final offline interaction and screenshot capture",
+  "created": "2026-12-22T13:16:29.439Z",
+  "method": "Fixed offline Chromium contexts, DPR1 touch; deterministic combat fixture followed by real card, target, burn, end-turn, settings, reload and continue input. No game styling or timing overrides.",
+  "inputs": {
+    "index.html": "1307b069cd2069a5f7edb194819a63e749b788fcb8e7109f680cb42596664541",
+    "dist/ember-spire-single.html": "5cf484bf47dba7d5d18872b35bdae28cbb6ea993ccafe5755070ce899b6d676e",
+    "css/style.css": "bc4c14e5e6a75e6eb26463b04dafda925f51aaaafe608f06b5f2b5eae1ff400f",
+    "js/core.js": "0c3a2abcd1f364e9172516087d3536b7e960620359d845fcb70b761b13aa726e",
+    "js/ui.js": "d4d01abd0ea9cbb96082ef588c5bdf263b9f7326f8dc4ec4fef4df0dac3f6709",
+    "js/combat.js": "f4dbf9fb67d851d28df74e23f46e8f37e9e465e2387b0a9ea86b86d4bc123558",
+    "js/storage.js": "153010dfa345b8f15cc971be7bf85c465d78a9c7b3966b2535f6cd5c81071df6",
+    "js/fx.js": "35e4cca80d5ee31edcde8e5b0ace80368570ae64d5802064ca1a876dc45d8550",
+    "js/audio.js": "e8c3d377d5a0bfa27919d1fcd43ed7455c791a3857b75db48850ae5d96557c33"
+  },
+  "beforeReport": "reports/v19-integration-visual.json",
+  "beforePaths": [
+    "shots/v19-integration/before/combat-667x375.png",
+    "shots/v19-integration/before/combat-844x390.png",
+    "shots/v19-integration/before/combat-1440x900.png"
+  ],
+  "cases": [
+    {
+      "edition": "folder",
+      "target": "index.html",
+      "targetSha256": "1307b069cd2069a5f7edb194819a63e749b788fcb8e7109f680cb42596664541",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "setup": {
+        "version": "19.0.0",
+        "schema": 3,
+        "seed": 1902567,
+        "phase": "battle",
+        "turn": 1,
+        "hand": [
+          {
+            "uid": "c11",
+            "id": "cut"
+          },
+          {
+            "uid": "c12",
+            "id": "guard"
+          },
+          {
+            "uid": "c13",
+            "id": "spark"
+          },
+          {
+            "uid": "c14",
+            "id": "kindle"
+          },
+          {
+            "uid": "c15",
+            "id": "cleave"
+          }
+        ],
+        "enemyHp": 28,
+        "energy": 3
+      },
+      "shots": [
+        {
+          "state": "before-action",
+          "file": "shots/v19-integration/final/folder/667x375-before-action.png",
+          "bytes": 334993,
+          "sha256": "2502638785cb11a99d166776e5a7118a8b469dbdd5f675fc926b4bcdec6e26b7",
+          "layout": {
+            "viewport": {
+              "width": 667,
+              "height": 375
+            },
+            "document": {
+              "width": 667,
+              "height": 375
+            },
+            "overlayHidden": true,
+            "appInert": false,
+            "boxes": [
+              {
+                "selector": ".topbar",
+                "box": {
+                  "x": 0,
+                  "y": 0,
+                  "right": 667,
+                  "bottom": 40,
+                  "width": 667,
+                  "height": 40
+                }
+              },
+              {
+                "selector": ".battlefield",
+                "box": {
+                  "x": 0,
+                  "y": 60,
+                  "right": 667,
+                  "bottom": 225,
+                  "width": 667,
+                  "height": 165
+                }
+              },
+              {
+                "selector": ".hand",
+                "box": {
+                  "x": 51,
+                  "y": 246,
+                  "right": 557,
+                  "bottom": 373,
+                  "width": 506,
+                  "height": 127
+                }
+              },
+              {
+                "selector": ".combat-actions",
+                "box": {
+                  "x": 561,
+                  "y": 246,
+                  "right": 661,
+                  "bottom": 373,
+                  "width": 100,
+                  "height": 127
+                }
+              },
+              {
+                "selector": ".hero .portrait",
+                "box": {
+                  "x": 47.78125,
+                  "y": 43,
+                  "right": 195.78125,
+                  "bottom": 181,
+                  "width": 148,
+                  "height": 138
+                }
+              },
+              {
+                "selector": ".enemy .portrait",
+                "box": {
+                  "x": 236.078125,
+                  "y": 33,
+                  "right": 406.078125,
+                  "bottom": 181,
+                  "width": 170,
+                  "height": 148
+                }
+              },
+              {
+                "selector": ".enemy .portrait",
+                "box": {
+                  "x": 427.078125,
+                  "y": 33,
+                  "right": 597.078125,
+                  "bottom": 181,
+                  "width": 170,
+                  "height": 148
+                }
+              },
+              {
+                "selector": ".intent",
+                "box": {
+                  "x": 289.9609375,
+                  "y": 76,
+                  "right": 403.1953125,
+                  "bottom": 104,
+                  "width": 113.234375,
+                  "height": 28
+                }
+              },
+              {
+                "selector": ".intent",
+                "box": {
+                  "x": 491.5234375,
+                  "y": 76,
+                  "right": 583.6328125,
+                  "bottom": 104,
+                  "width": 92.109375,
+                  "height": 28
+                }
+              }
+            ],
+            "outside": [],
+            "missed": [],
+            "clipped": [],
+            "textClipped": [],
+            "handOverflow": 1
+          }
+        },
+        {
+          "state": "after-card-play",
+          "file": "shots/v19-integration/final/folder/667x375-after-card-play.png",
+          "bytes": 312025,
+          "sha256": "ec596213321ab54e31903db7c7351257725b69990f4c0105a5692b77d4b0e00a",
+          "layout": {
+            "viewport": {
+              "width": 667,
+              "height": 375
+            },
+            "document": {
+              "width": 667,
+              "height": 375
+            },
+            "overlayHidden": true,
+            "appInert": false,
+            "boxes": [
+              {
+                "selector": ".topbar",
+                "box": {
+                  "x": 0,
+                  "y": 0,
+                  "right": 667,
+                  "bottom": 40,
+                  "width": 667,
+                  "height": 40
+                }
+              },
+              {
+                "selector": ".battlefield",
+                "box": {
+                  "x": 0,
+                  "y": 60,
+                  "right": 667,
+                  "bottom": 225,
+                  "width": 667,
+                  "height": 165
+                }
+              },
+              {
+                "selector": ".hand",
+                "box": {
+                  "x": 51,
+                  "y": 246,
+                  "right": 557,
+                  "bottom": 373,
+                  "width": 506,
+                  "height": 127
+                }
+              },
+              {
+                "selector": ".combat-actions",
+                "box": {
+                  "x": 561,
+                  "y": 246,
+                  "right": 661,
+                  "bottom": 373,
+                  "width": 100,
+                  "height": 127
+                }
+              },
+              {
+                "selector": ".hero .portrait",
+                "box": {
+                  "x": 47.78125,
+                  "y": 43,
+                  "right": 195.78125,
+                  "bottom": 181,
+                  "width": 148,
+                  "height": 138
+                }
+              },
+              {
+                "selector": ".enemy .portrait",
+                "box": {
+                  "x": 236.078125,
+                  "y": 33,
+                  "right": 406.078125,
+                  "bottom": 181,
+                  "width": 170,
+                  "height": 148
+                }
+              },
+              {
+                "selector": ".enemy .portrait",
+                "box": {
+                  "x": 427.078125,
+                  "y": 33,
+                  "right": 597.078125,
+                  "bottom": 181,
+                  "width": 170,
+                  "height": 148
+                }
+              },
+              {
+                "selector": ".intent",
+                "box": {
+                  "x": 289.9609375,
+                  "y": 76,
+                  "right": 403.1953125,
+                  "bottom": 104,
+                  "width": 113.234375,
+                  "height": 28
+                }
+              },
+              {
+                "selector": ".intent",
+                "box": {
+                  "x": 491.5234375,
+                  "y": 76,
+                  "right": 583.6328125,
+                  "bottom": 104,
+                  "width": 92.109375,
+                  "height": 28
+                }
+              }
+            ],
+            "outside": [],
+            "missed": [],
+            "clipped": [],
+            "textClipped": [],
+            "handOverflow": 0
+          }
+        },
+        {
+          "state": "after-end-turn",
+          "file": "shots/v19-integration/final/folder/667x375-after-end-turn.png",
+          "bytes": 341641,
+          "sha256": "cb459e347765eac9d0a8676abcd25260d000e9f7f727c9ea86e8de75c3869ea0",
+          "layout": {
+            "viewport": {
+              "width": 667,
+              "height": 375
+            },
+            "document": {
+              "width": 667,
+              "height": 375
+            },
+            "overlayHidden": true,
+            "appInert": false,
+            "boxes": [
+              {
+                "selector": ".topbar",
+                "box": {
+                  "x": 0,
+                  "y": 0,
+                  "right": 667,
+                  "bottom": 40,
+                  "width": 667,
+                  "height": 40
+                }
+              },
+              {
+                "selector": ".battlefield",
+                "box": {
+                  "x": 0,
+                  "y": 60,
+                  "right": 667,
+                  "bottom": 225,
+                  "width": 667,
+                  "height": 165
+                }
+              },
+              {
+                "selector": ".hand",
+                "box": {
+                  "x": 51,
+                  "y": 246,
+                  "right": 557,
+                  "bottom": 373,
+                  "width": 506,
+                  "height": 127
+                }
+              },
+              {
+                "selector": ".combat-actions",
+                "box": {
+                  "x": 561,
+                  "y": 246,
+                  "right": 661,
+                  "bottom": 373,
+                  "width": 100,
+                  "height": 127
+                }
+              },
+              {
+                "selector": ".hero .portrait",
+                "box": {
+                  "x": 47.78125,
+                  "y": 43,
+                  "right": 195.78125,
+                  "bottom": 181,
+                  "width": 148,
+                  "height": 138
+                }
+              },
+              {
+                "selector": ".enemy .portrait",
+                "box": {
+                  "x": 236.078125,
+                  "y": 33,
+                  "right": 406.078125,
+                  "bottom": 181,
+                  "width": 170,
+                  "height": 148
+                }
+              },
+              {
+                "selector": ".enemy .portrait",
+                "box": {
+                  "x": 427.078125,
+                  "y": 33,
+                  "right": 597.078125,
+                  "bottom": 181,
+                  "width": 170,
+                  "height": 148
+                }
+              },
+              {
+                "selector": ".intent",
+                "box": {
+                  "x": 287.640625,
+                  "y": 76,
+                  "right": 405.515625,
+                  "bottom": 104,
+                  "width": 117.875,
+                  "height": 28
+                }
+              },
+              {
+                "selector": ".intent",
+                "box": {
+                  "x": 488.3125,
+                  "y": 76,
+                  "right": 586.84375,
+                  "bottom": 104,
+                  "width": 98.53125,
+                  "height": 28
+                }
+              }
+            ],
+            "outside": [],
+            "missed": [],
+            "clipped": [],
+            "textClipped": [],
+            "handOverflow": 1
+          }
+        },
+        {
+          "state": "after-reload-continue",
+          "file": "shots/v19-integration/final/folder/667x375-after-reload-continue.png",
+          "bytes": 338878,
+          "sha256": "faa1169440895d75462e0252d8f4e1c46f41d8ced353b81d475d807783fdcdca",
+          "layout": {
+            "viewport": {
+              "width": 667,
+              "height": 375
+            },
+            "document": {
+              "width": 667,
+              "height": 375
+            },
+            "overlayHidden": true,
+            "appInert": false,
+            "boxes": [
+              {
+                "selector": ".topbar",
+                "box": {
+                  "x": 0,
+                  "y": 0,
+                  "right": 667,
+                  "bottom": 40,
+                  "width": 667,
+                  "height": 40
+                }
+              },
+              {
+                "selector": ".battlefield",
+                "box": {
+                  "x": 0,
+                  "y": 60,
+                  "right": 667,
+                  "bottom": 225,
+                  "width": 667,
+                  "height": 165
+                }
+              },
+              {
+                "selector": ".hand",
+                "box": {
+                  "x": 51,
+                  "y": 246,
+                  "right": 557,
+                  "bottom": 373,
+                  "width": 506,
+                  "height": 127
+                }
+              },
+              {
+                "selector": ".combat-actions",
+                "box": {
+                  "x": 561,
+                  "y": 246,
+                  "right": 661,
+                  "bottom": 373,
+                  "width": 100,
+                  "height": 127
+                }
+              },
+              {
+                "selector": ".hero .portrait",
+                "box": {
+                  "x": 47.78125,
+                  "y": 43,
+                  "right": 195.78125,
+                  "bottom": 181,
+                  "width": 148,
+                  "height": 138
+                }
+              },
+              {
+                "selector": ".enemy .portrait",
+                "box": {
+                  "x": 236.078125,
+                  "y": 33,
+                  "right": 406.078125,
+                  "bottom": 181,
+                  "width": 170,
+                  "height": 148
+                }
+              },
+              {
+                "selector": ".enemy .portrait",
+                "box": {
+                  "x": 427.078125,
+                  "y": 33,
+                  "right": 597.078125,
+                  "bottom": 181,
+                  "width": 170,
+                  "height": 148
+                }
+              },
+              {
+                "selector": ".intent",
+                "box": {
+                  "x": 287.640625,
+                  "y": 76,
+                  "right": 405.515625,
+                  "bottom": 104,
+                  "width": 117.875,
+                  "height": 28
+                }
+              },
+              {
+                "selector": ".intent",
+                "box": {
+                  "x": 488.3125,
+                  "y": 76,
+                  "right": 586.84375,
+                  "bottom": 104,
+                  "width": 98.53125,
+                  "height": 28
+                }
+              }
+            ],
+            "outside": [],
+            "missed": [],
+            "clipped": [],
+            "textClipped": [],
+            "handOverflow": 1
+          }
+        }
+      ],
+      "pass": true,
+      "played": {
+        "turn": 1,
+        "energy": 2,
+        "enemyHp": 22,
+        "discard": [
+          "cut"
+        ]
+      },
+      "burned": {
+        "ember": 2,
+        "exhausted": true,
+        "inHand": false
+      },
+      "ended": {
+        "turn": 2,
+        "phase": "battle",
+        "seed": 1902567,
+        "rng": 3390152740
+      },
+      "saved": {
+        "seed": 1902567,
+        "phase": "battle",
+        "turn": 2,
+        "rng": 3390152740
+      },
+      "resumed": {
+        "turn": 2,
+        "phase": "battle",
+        "seed": 1902567,
+        "rng": 3390152740
+      }
+    },
+    {
+      "edition": "folder",
+      "target": "index.html",
+      "targetSha256": "1307b069cd2069a5f7edb194819a63e749b788fcb8e7109f680cb42596664541",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "setup": {
+        "version": "19.0.0",
+        "schema": 3,
+        "seed": 1902744,
+        "phase": "battle",
+        "turn": 1,
+        "hand": [
+          {
+            "uid": "c11",
+            "id": "cut"
+          },
+          {
+            "uid": "c12",
+            "id": "guard"
+          },
+          {
+            "uid": "c13",
+            "id": "spark"
+          },
+          {
+            "uid": "c14",
+            "id": "kindle"
+          },
+          {
+            "uid": "c15",
+            "id": "cleave"
+          }
+        ],
+        "enemyHp": 28,
+        "energy": 3
+      },
+      "shots": [
+        {
+          "state": "before-action",
+          "file": "shots/v19-integration/final/folder/844x390-before-action.png",
+          "bytes": 411657,
+          "sha256": "3f8acba2dd621143c25c64f193cd82003ed41d87b479a91d596b524be9268227",
+          "layout": {
+            "viewport": {
+              "width": 844,
+              "height": 390
+            },
+            "document": {
+              "width": 844,
+              "height": 390
+            },
+            "overlayHidden": true,
+            "appInert": false,
+            "boxes": [
+              {
+                "selector": ".topbar",
+                "box": {
+                  "x": 0,
+                  "y": 0,
+                  "right": 844,
+                  "bottom": 40,
+                  "width": 844,
+                  "height": 40
+                }
+              },
+              {
+                "selector": ".battlefield",
+                "box": {
+                  "x": 0,
+                  "y": 60,
+                  "right": 844,
+                  "bottom": 240,
+                  "width": 844,
+                  "height": 180
+                }
+              },
+              {
+                "selector": ".hand",
+                "box": {
+                  "x": 66,
+                  "y": 261,
+                  "right": 708,
+                  "bottom": 388,
+                  "width": 642,
+                  "height": 127
+                }
+              },
+              {
+                "selector": ".combat-actions",
+                "box": {
+                  "x": 715,
+                  "y": 261,
+                  "right": 834,
+                  "bottom": 388,
+                  "width": 119,
+                  "height": 127
+                }
+              },
+              {
+                "selector": ".hero .portrait",
+                "box": {
+                  "x": 108.4375,
+                  "y": 59.5,
+                  "right": 253.4375,
+                  "bottom": 196,
+                  "width": 145,
+                  "height": 136.5
+                }
+              },
+              {
+                "selector": ".enemy .portrait",
+                "box": {
+                  "x": 413.453125,
+                  "y": 46,
+                  "right": 578.453125,
+                  "bottom": 196,
+                  "width": 165,
+                  "height": 150
+                }
+              },
+              {
+                "selector": ".enemy .portrait",
+                "box": {
+                  "x": 610.453125,
+                  "y": 46,
+                  "right": 775.453125,
+                  "bottom": 196,
+                  "width": 165,
+                  "height": 150
+                }
+              },
+              {
+                "selector": ".intent",
+                "box": {
+                  "x": 493.7734375,
+                  "y": 74,
+                  "right": 607.0078125,
+                  "bottom": 102,
+                  "width": 113.234375,
+                  "height": 28
+                }
+              },
+              {
+                "selector": ".intent",
+                "box": {
+                  "x": 701.3359375,
+                  "y": 74,
+                  "right": 793.4453125,
+                  "bottom": 102,
+                  "width": 92.109375,
+                  "height": 28
+                }
+              }
+            ],
+            "outside": [],
+            "missed": [],
+            "clipped": [],
+            "textClipped": [],
+            "handOverflow": 0
+          }
+        },
+        {
+          "state": "after-card-play",
+          "file": "shots/v19-integration/final/folder/844x390-after-card-play.png",
+          "bytes": 381688,
+          "sha256": "075bba01187f968dd6c22117a95c59335341858993c1480bf0cb231a77e2014d",
+          "layout": {
+            "viewport": {
+              "width": 844,
+              "height": 390
+            },
+            "document": {
+              "width": 844,
+              "height": 390
+            },
+            "overlayHidden": true,
+            "appInert": false,
+            "boxes": [
+              {
+                "selector": ".topbar",
+                "box": {
+                  "x": 0,
+                  "y": 0,
+                  "right": 844,
+                  "bottom": 40,
+                  "width": 844,
+                  "height": 40
+                }
+              },
+              {
+                "selector": ".battlefield",
+                "box": {
+                  "x": 0,
+                  "y": 60,
+                  "right": 844,
+                  "bottom": 240,
+                  "width": 844,
+                  "height": 180
+                }
+              },
+              {
+                "selector": ".hand",
+                "box": {
+                  "x": 66,
+                  "y": 261,
+                  "right": 708,
+                  "bottom": 388,
+                  "width": 642,
+                  "height": 127
+                }
+              },
+              {
+                "selector": ".combat-actions",
+                "box": {
+                  "x": 715,
+                  "y": 261,
+                  "right": 834,
+                  "bottom": 388,
+                  "width": 119,
+                  "height": 127
+                }
+              },
+              {
+                "selector": ".hero .portrait",
+                "box": {
+                  "x": 108.4375,
+                  "y": 59.5,
+                  "right": 253.4375,
+                  "bottom": 196,
+                  "width": 145,
+                  "height": 136.5
+                }
+              },
+              {
+                "selector": ".enemy .portrait",
+                "box": {
+                  "x": 413.453125,
+                  "y": 46,
+                  "right": 578.453125,
+                  "bottom": 196,
+                  "width": 165,
+                  "height": 150
+                }
+              },
+              {
+                "selector": ".enemy .portrait",
+                "box": {
+                  "x": 610.453125,
+                  "y": 46,
+                  "right": 775.453125,
+                  "bottom": 196,
+                  "width": 165,
+                  "height": 150
+                }
+              },
+              {
+                "selector": ".intent",
+                "box": {
+                  "x": 493.7734375,
+                  "y": 74,
+                  "right": 607.0078125,
+                  "bottom": 102,
+                  "width": 113.234375,
+                  "height": 28
+                }
+              },
+              {
+                "selector": ".intent",
+                "box": {
+                  "x": 701.3359375,
+                  "y": 74,
+                  "right": 793.4453125,
+                  "bottom": 102,
+                  "width": 92.109375,
+                  "height": 28
+                }
+              }
+            ],
+            "outside": [],
+            "missed": [],
+            "clipped": [],
+            "textClipped": [],
+            "handOverflow": 0
+          }
+        },
+        {
+          "state": "after-end-turn",
+          "file": "shots/v19-integration/final/folder/844x390-after-end-turn.png",
+          "bytes": 411365,
+          "sha256": "41d9e430adecae38a4a5aebe782dd54a2f2fc376dcc0a003a0f912850216de2f",
+          "layout": {
+            "viewport": {
+              "width": 844,
+              "height": 390
+            },
+            "document": {
+              "width": 844,
+              "height": 390
+            },
+            "overlayHidden": true,
+            "appInert": false,
+            "boxes": [
+              {
+                "selector": ".topbar",
+                "box": {
+                  "x": 0,
+                  "y": 0,
+                  "right": 844,
+                  "bottom": 40,
+                  "width": 844,
+                  "height": 40
+                }
+              },
+              {
+                "selector": ".battlefield",
+                "box": {
+                  "x": 0,
+                  "y": 60,
+                  "right": 844,
+                  "bottom": 240,
+                  "width": 844,
+                  "height": 180
+                }
+              },
+              {
+                "selector": ".hand",
+                "box": {
+                  "x": 66,
+                  "y": 261,
+                  "right": 708,
+                  "bottom": 388,
+                  "width": 642,
+                  "height": 127
+                }
+              },
+              {
+                "selector": ".combat-actions",
+                "box": {
+                  "x": 715,
+                  "y": 261,
+                  "right": 834,
+                  "bottom": 388,
+                  "width": 119,
+                  "height": 127
+                }
+              },
+              {
+                "selector": ".hero .portrait",
+                "box": {
+                  "x": 108.4375,
+                  "y": 59.5,
+                  "right": 253.4375,
+                  "bottom": 196,
+                  "width": 145,
+                  "height": 136.5
+                }
+              },
+              {
+                "selector": ".enemy .portrait",
+                "box": {
+                  "x": 413.453125,
+                  "y": 46,
+                  "right": 578.453125,
+                  "bottom": 196,
+                  "width": 165,
+                  "height": 150
+                }
+              },
+              {
+                "selector": ".enemy .portrait",
+                "box": {
+                  "x": 610.453125,
+                  "y": 46,
+                  "right": 775.453125,
+                  "bottom": 196,
+                  "width": 165,
+                  "height": 150
+                }
+              },
+              {
+                "selector": ".intent",
+                "box": {
+                  "x": 491.453125,
+                  "y": 74,
+                  "right": 609.328125,
+                  "bottom": 102,
+                  "width": 117.875,
+                  "height": 28
+                }
+              },
+              {
+                "selector": ".intent",
+                "box": {
+                  "x": 698.125,
+                  "y": 74,
+                  "right": 796.65625,
+                  "bottom": 102,
+                  "width": 98.53125,
+                  "height": 28
+                }
+              }
+            ],
+            "outside": [],
+            "missed": [],
+            "clipped": [],
+            "textClipped": [],
+            "handOverflow": 0
+          }
+        },
+        {
+          "state": "after-reload-continue",
+          "file": "shots/v19-integration/final/folder/844x390-after-reload-continue.png",
+          "bytes": 405517,
+          "sha256": "03d93c2b75b1062b3a7b043ac6e57a66408334961dde5553220452f8ef1ea0be",
+          "layout": {
+            "viewport": {
+              "width": 844,
+              "height": 390
+            },
+            "document": {
+              "width": 844,
+              "height": 390
+            },
+            "overlayHidden": true,
+            "appInert": false,
+            "boxes": [
+              {
+                "selector": ".topbar",
+                "box": {
+                  "x": 0,
+                  "y": 0,
+                  "right": 844,
+                  "bottom": 40,
+                  "width": 844,
+                  "height": 40
+                }
+              },
+              {
+                "selector": ".battlefield",
+                "box": {
+                  "x": 0,
+                  "y": 60,
+                  "right": 844,
+                  "bottom": 240,
+                  "width": 844,
+                  "height": 180
+                }
+              },
+              {
+                "selector": ".hand",
+                "box": {
+                  "x": 66,
+                  "y": 261,
+                  "right": 708,
+                  "bottom": 388,
+                  "width": 642,
+                  "height": 127
+                }
+              },
+              {
+                "selector": ".combat-actions",
+                "box": {
+                  "x": 715,
+                  "y": 261,
+                  "right": 834,
+                  "bottom": 388,
+                  "width": 119,
+                  "height": 127
+                }
+              },
+              {
+                "selector": ".hero .portrait",
+                "box": {
+                  "x": 108.4375,
+                  "y": 59.5,
+                  "right": 253.4375,
+                  "bottom": 196,
+                  "width": 145,
+                  "height": 136.5
+                }
+              },
+              {
+                "selector": ".enemy .portrait",
+                "box": {
+                  "x": 413.453125,
+                  "y": 46,
+                  "right": 578.453125,
+                  "bottom": 196,
+                  "width": 165,
+                  "height": 150
+                }
+              },
+              {
+                "selector": ".enemy .portrait",
+                "box": {
+                  "x": 610.453125,
+                  "y": 46,
+                  "right": 775.453125,
+                  "bottom": 196,
+                  "width": 165,
+                  "height": 150
+                }
+              },
+              {
+                "selector": ".intent",
+                "box": {
+                  "x": 491.453125,
+                  "y": 74,
+                  "right": 609.328125,
+                  "bottom": 102,
+                  "width": 117.875,
+                  "height": 28
+                }
+              },
+              {
+                "selector": ".intent",
+                "box": {
+                  "x": 698.125,
+                  "y": 74,
+                  "right": 796.65625,
+                  "bottom": 102,
+                  "width": 98.53125,
+                  "height": 28
+                }
+              }
+            ],
+            "outside": [],
+            "missed": [],
+            "clipped": [],
+            "textClipped": [],
+            "handOverflow": 0
+          }
+        }
+      ],
+      "pass": true,
+      "played": {
+        "turn": 1,
+        "energy": 2,
+        "enemyHp": 22,
+        "discard": [
+          "cut"
+        ]
+      },
+      "burned": {
+        "ember": 2,
+        "exhausted": true,
+        "inHand": false
+      },
+      "ended": {
+        "turn": 2,
+        "phase": "battle",
+        "seed": 1902744,
+        "rng": 3589758025
+      },
+      "saved": {
+        "seed": 1902744,
+        "phase": "battle",
+        "turn": 2,
+        "rng": 3589758025
+      },
+      "resumed": {
+        "turn": 2,
+        "phase": "battle",
+        "seed": 1902744,
+        "rng": 3589758025
+      }
+    },
+    {
+      "edition": "folder",
+      "target": "index.html",
+      "targetSha256": "1307b069cd2069a5f7edb194819a63e749b788fcb8e7109f680cb42596664541",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "setup": {
+        "version": "19.0.0",
+        "schema": 3,
+        "seed": 1903340,
+        "phase": "battle",
+        "turn": 1,
+        "hand": [
+          {
+            "uid": "c11",
+            "id": "cut"
+          },
+          {
+            "uid": "c12",
+            "id": "guard"
+          },
+          {
+            "uid": "c13",
+            "id": "spark"
+          },
+          {
+            "uid": "c14",
+            "id": "kindle"
+          },
+          {
+            "uid": "c15",
+            "id": "cleave"
+          }
+        ],
+        "enemyHp": 28,
+        "energy": 3
+      },
+      "shots": [
+        {
+          "state": "before-action",
+          "file": "shots/v19-integration/final/folder/1440x900-before-action.png",
+          "bytes": 1287634,
+          "sha256": "d0930357d5a2f46adbc6d58e419e448becaf57d03ba49616dec4632af613d468",
+          "layout": {
+            "viewport": {
+              "width": 1440,
+              "height": 900
+            },
+            "document": {
+              "width": 1440,
+              "height": 900
+            },
+            "overlayHidden": true,
+            "appInert": false,
+            "boxes": [
+              {
+                "selector": ".topbar",
+                "box": {
+                  "x": 0,
+                  "y": 0,
+                  "right": 1440,
+                  "bottom": 58,
+                  "width": 1440,
+                  "height": 58
+                }
+              },
+              {
+                "selector": ".battlefield",
+                "box": {
+                  "x": 0,
+                  "y": 99,
+                  "right": 1440,
+                  "bottom": 603,
+                  "width": 1440,
+                  "height": 504
+                }
+              },
+              {
+                "selector": ".hand",
+                "box": {
+                  "x": 127,
+                  "y": 647,
+                  "right": 1235,
+                  "bottom": 891,
+                  "width": 1108,
+                  "height": 244
+                }
+              },
+              {
+                "selector": ".combat-actions",
+                "box": {
+                  "x": 1253,
+                  "y": 647,
+                  "right": 1418,
+                  "bottom": 891,
+                  "width": 165,
+                  "height": 244
+                }
+              },
+              {
+                "selector": ".hero .portrait",
+                "box": {
+                  "x": 192.671875,
+                  "y": 311,
+                  "right": 412.671875,
+                  "bottom": 531,
+                  "width": 220,
+                  "height": 220
+                }
+              },
+              {
+                "selector": ".enemy .portrait",
+                "box": {
+                  "x": 772.953125,
+                  "y": 291,
+                  "right": 1017.953125,
+                  "bottom": 531,
+                  "width": 245,
+                  "height": 240
+                }
+              },
+              {
+                "selector": ".enemy .portrait",
+                "box": {
+                  "x": 1065.953125,
+                  "y": 291,
+                  "right": 1310.953125,
+                  "bottom": 531,
+                  "width": 245,
+                  "height": 240
+                }
+              },
+              {
+                "selector": ".intent",
+                "box": {
+                  "x": 851.0859375,
+                  "y": 224.125,
+                  "right": 964.3203125,
+                  "bottom": 253.125,
+                  "width": 113.234375,
+                  "height": 29
+                }
+              },
+              {
+                "selector": ".intent",
+                "box": {
+                  "x": 1154.6484375,
+                  "y": 224.125,
+                  "right": 1246.7578125,
+                  "bottom": 253.125,
+                  "width": 92.109375,
+                  "height": 29
+                }
+              }
+            ],
+            "outside": [],
+            "missed": [],
+            "clipped": [],
+            "textClipped": [],
+            "handOverflow": 0
+          }
+        },
+        {
+          "state": "after-card-play",
+          "file": "shots/v19-integration/final/folder/1440x900-after-card-play.png",
+          "bytes": 1245043,
+          "sha256": "447145ce70fc181bb6c46bfcc240440dcb69feb007d1086285d115a7c351ecdd",
+          "layout": {
+            "viewport": {
+              "width": 1440,
+              "height": 900
+            },
+            "document": {
+              "width": 1440,
+              "height": 900
+            },
+            "overlayHidden": true,
+            "appInert": false,
+            "boxes": [
+              {
+                "selector": ".topbar",
+                "box": {
+                  "x": 0,
+                  "y": 0,
+                  "right": 1440,
+                  "bottom": 58,
+                  "width": 1440,
+                  "height": 58
+                }
+              },
+              {
+                "selector": ".battlefield",
+                "box": {
+                  "x": 0,
+                  "y": 99,
+                  "right": 1440,
+                  "bottom": 603,
+                  "width": 1440,
+                  "height": 504
+                }
+              },
+              {
+                "selector": ".hand",
+                "box": {
+                  "x": 127,
+                  "y": 647,
+                  "right": 1235,
+                  "bottom": 891,
+                  "width": 1108,
+                  "height": 244
+                }
+              },
+              {
+                "selector": ".combat-actions",
+                "box": {
+                  "x": 1253,
+                  "y": 647,
+                  "right": 1418,
+                  "bottom": 891,
+                  "width": 165,
+                  "height": 244
+                }
+              },
+              {
+                "selector": ".hero .portrait",
+                "box": {
+                  "x": 192.671875,
+                  "y": 311,
+                  "right": 412.671875,
+                  "bottom": 531,
+                  "width": 220,
+                  "height": 220
+                }
+              },
+              {
+                "selector": ".enemy .portrait",
+                "box": {
+                  "x": 772.953125,
+                  "y": 291,
+                  "right": 1017.953125,
+                  "bottom": 531,
+                  "width": 245,
+                  "height": 240
+                }
+              },
+              {
+                "selector": ".enemy .portrait",
+                "box": {
+                  "x": 1065.953125,
+                  "y": 291,
+                  "right": 1310.953125,
+                  "bottom": 531,
+                  "width": 245,
+                  "height": 240
+                }
+              },
+              {
+                "selector": ".intent",
+                "box": {
+                  "x": 851.0859375,
+                  "y": 195.125,
+                  "right": 964.3203125,
+                  "bottom": 224.125,
+                  "width": 113.234375,
+                  "height": 29
+                }
+              },
+              {
+                "selector": ".intent",
+                "box": {
+                  "x": 1154.6484375,
+                  "y": 195.125,
+                  "right": 1246.7578125,
+                  "bottom": 224.125,
+                  "width": 92.109375,
+                  "height": 29
+                }
+              }
+            ],
+            "outside": [],
+            "missed": [],
+            "clipped": [],
+            "textClipped": [],
+            "handOverflow": 0
+          }
+        },
+        {
+          "state": "after-end-turn",
+          "file": "shots/v19-integration/final/folder/1440x900-after-end-turn.png",
+          "bytes": 1298441,
+          "sha256": "180f6639ad1bbe0e0edc9fb98cb52cf05dbd7388d874489541f443de02b4a977",
+          "layout": {
+            "viewport": {
+              "width": 1440,
+              "height": 900
+            },
+            "document": {
+              "width": 1440,
+              "height": 900
+            },
+            "overlayHidden": true,
+            "appInert": false,
+            "boxes": [
+              {
+                "selector": ".topbar",
+                "box": {
+                  "x": 0,
+                  "y": 0,
+                  "right": 1440,
+                  "bottom": 58,
+                  "width": 1440,
+                  "height": 58
+                }
+              },
+              {
+                "selector": ".battlefield",
+                "box": {
+                  "x": 0,
+                  "y": 99,
+                  "right": 1440,
+                  "bottom": 603,
+                  "width": 1440,
+                  "height": 504
+                }
+              },
+              {
+                "selector": ".hand",
+                "box": {
+                  "x": 127,
+                  "y": 647,
+                  "right": 1235,
+                  "bottom": 891,
+                  "width": 1108,
+                  "height": 244
+                }
+              },
+              {
+                "selector": ".combat-actions",
+                "box": {
+                  "x": 1253,
+                  "y": 647,
+                  "right": 1418,
+                  "bottom": 891,
+                  "width": 165,
+                  "height": 244
+                }
+              },
+              {
+                "selector": ".hero .portrait",
+                "box": {
+                  "x": 192.671875,
+                  "y": 311,
+                  "right": 412.671875,
+                  "bottom": 531,
+                  "width": 220,
+                  "height": 220
+                }
+              },
+              {
+                "selector": ".enemy .portrait",
+                "box": {
+                  "x": 772.953125,
+                  "y": 291,
+                  "right": 1017.953125,
+                  "bottom": 531,
+                  "width": 245,
+                  "height": 240
+                }
+              },
+              {
+                "selector": ".enemy .portrait",
+                "box": {
+                  "x": 1065.953125,
+                  "y": 291,
+                  "right": 1310.953125,
+                  "bottom": 531,
+                  "width": 245,
+                  "height": 240
+                }
+              },
+              {
+                "selector": ".intent",
+                "box": {
+                  "x": 848.765625,
+                  "y": 224.125,
+                  "right": 966.640625,
+                  "bottom": 253.125,
+                  "width": 117.875,
+                  "height": 29
+                }
+              },
+              {
+                "selector": ".intent",
+                "box": {
+                  "x": 1151.4375,
+                  "y": 224.125,
+                  "right": 1249.96875,
+                  "bottom": 253.125,
+                  "width": 98.53125,
+                  "height": 29
+                }
+              }
+            ],
+            "outside": [],
+            "missed": [],
+            "clipped": [],
+            "textClipped": [],
+            "handOverflow": 0
+          }
+        },
+        {
+          "state": "after-reload-continue",
+          "file": "shots/v19-integration/final/folder/1440x900-after-reload-continue.png",
+          "bytes": 1293310,
+          "sha256": "7e54c0fc51651544e30ca1ddb6c3ccbe08033cf7a19dbcff4613076d88985db8",
+          "layout": {
+            "viewport": {
+              "width": 1440,
+              "height": 900
+            },
+            "document": {
+              "width": 1440,
+              "height": 900
+            },
+            "overlayHidden": true,
+            "appInert": false,
+            "boxes": [
+              {
+                "selector": ".topbar",
+                "box": {
+                  "x": 0,
+                  "y": 0,
+                  "right": 1440,
+                  "bottom": 58,
+                  "width": 1440,
+                  "height": 58
+                }
+              },
+              {
+                "selector": ".battlefield",
+                "box": {
+                  "x": 0,
+                  "y": 99,
+                  "right": 1440,
+                  "bottom": 603,
+                  "width": 1440,
+                  "height": 504
+                }
+              },
+              {
+                "selector": ".hand",
+                "box": {
+                  "x": 127,
+                  "y": 647,
+                  "right": 1235,
+                  "bottom": 891,
+                  "width": 1108,
+                  "height": 244
+                }
+              },
+              {
+                "selector": ".combat-actions",
+                "box": {
+                  "x": 1253,
+                  "y": 647,
+                  "right": 1418,
+                  "bottom": 891,
+                  "width": 165,
+                  "height": 244
+                }
+              },
+              {
+                "selector": ".hero .portrait",
+                "box": {
+                  "x": 192.671875,
+                  "y": 311,
+                  "right": 412.671875,
+                  "bottom": 531,
+                  "width": 220,
+                  "height": 220
+                }
+              },
+              {
+                "selector": ".enemy .portrait",
+                "box": {
+                  "x": 772.953125,
+                  "y": 291,
+                  "right": 1017.953125,
+                  "bottom": 531,
+                  "width": 245,
+                  "height": 240
+                }
+              },
+              {
+                "selector": ".enemy .portrait",
+                "box": {
+                  "x": 1065.953125,
+                  "y": 291,
+                  "right": 1310.953125,
+                  "bottom": 531,
+                  "width": 245,
+                  "height": 240
+                }
+              },
+              {
+                "selector": ".intent",
+                "box": {
+                  "x": 848.765625,
+                  "y": 224.125,
+                  "right": 966.640625,
+                  "bottom": 253.125,
+                  "width": 117.875,
+                  "height": 29
+                }
+              },
+              {
+                "selector": ".intent",
+                "box": {
+                  "x": 1151.4375,
+                  "y": 224.125,
+                  "right": 1249.96875,
+                  "bottom": 253.125,
+                  "width": 98.53125,
+                  "height": 29
+                }
+              }
+            ],
+            "outside": [],
+            "missed": [],
+            "clipped": [],
+            "textClipped": [],
+            "handOverflow": 0
+          }
+        }
+      ],
+      "pass": true,
+      "played": {
+        "turn": 1,
+        "energy": 2,
+        "enemyHp": 22,
+        "discard": [
+          "cut"
+        ]
+      },
+      "burned": {
+        "ember": 2,
+        "exhausted": true,
+        "inHand": false
+      },
+      "ended": {
+        "turn": 2,
+        "phase": "battle",
+        "seed": 1903340,
+        "rng": 1495625133
+      },
+      "saved": {
+        "seed": 1903340,
+        "phase": "battle",
+        "turn": 2,
+        "rng": 1495625133
+      },
+      "resumed": {
+        "turn": 2,
+        "phase": "battle",
+        "seed": 1903340,
+        "rng": 1495625133
+      }
+    },
+    {
+      "edition": "single",
+      "target": "dist/ember-spire-single.html",
+      "targetSha256": "5cf484bf47dba7d5d18872b35bdae28cbb6ea993ccafe5755070ce899b6d676e",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "setup": {
+        "version": "19.0.0",
+        "schema": 3,
+        "seed": 1902567,
+        "phase": "battle",
+        "turn": 1,
+        "hand": [
+          {
+            "uid": "c11",
+            "id": "cut"
+          },
+          {
+            "uid": "c12",
+            "id": "guard"
+          },
+          {
+            "uid": "c13",
+            "id": "spark"
+          },
+          {
+            "uid": "c14",
+            "id": "kindle"
+          },
+          {
+            "uid": "c15",
+            "id": "cleave"
+          }
+        ],
+        "enemyHp": 28,
+        "energy": 3
+      },
+      "shots": [
+        {
+          "state": "before-action",
+          "file": "shots/v19-integration/final/single/667x375-before-action.png",
+          "bytes": 334997,
+          "sha256": "b7081ad6c8b4f99bbf9ad918a66c336e04925fa683f8aad56ae0ec28828a314b",
+          "layout": {
+            "viewport": {
+              "width": 667,
+              "height": 375
+            },
+            "document": {
+              "width": 667,
+              "height": 375
+            },
+            "overlayHidden": true,
+            "appInert": false,
+            "boxes": [
+              {
+                "selector": ".topbar",
+                "box": {
+                  "x": 0,
+                  "y": 0,
+                  "right": 667,
+                  "bottom": 40,
+                  "width": 667,
+                  "height": 40
+                }
+              },
+              {
+                "selector": ".battlefield",
+                "box": {
+                  "x": 0,
+                  "y": 60,
+                  "right": 667,
+                  "bottom": 225,
+                  "width": 667,
+                  "height": 165
+                }
+              },
+              {
+                "selector": ".hand",
+                "box": {
+                  "x": 51,
+                  "y": 246,
+                  "right": 557,
+                  "bottom": 373,
+                  "width": 506,
+                  "height": 127
+                }
+              },
+              {
+                "selector": ".combat-actions",
+                "box": {
+                  "x": 561,
+                  "y": 246,
+                  "right": 661,
+                  "bottom": 373,
+                  "width": 100,
+                  "height": 127
+                }
+              },
+              {
+                "selector": ".hero .portrait",
+                "box": {
+                  "x": 47.78125,
+                  "y": 43,
+                  "right": 195.78125,
+                  "bottom": 181,
+                  "width": 148,
+                  "height": 138
+                }
+              },
+              {
+                "selector": ".enemy .portrait",
+                "box": {
+                  "x": 236.078125,
+                  "y": 33,
+                  "right": 406.078125,
+                  "bottom": 181,
+                  "width": 170,
+                  "height": 148
+                }
+              },
+              {
+                "selector": ".enemy .portrait",
+                "box": {
+                  "x": 427.078125,
+                  "y": 33,
+                  "right": 597.078125,
+                  "bottom": 181,
+                  "width": 170,
+                  "height": 148
+                }
+              },
+              {
+                "selector": ".intent",
+                "box": {
+                  "x": 289.9609375,
+                  "y": 76,
+                  "right": 403.1953125,
+                  "bottom": 104,
+                  "width": 113.234375,
+                  "height": 28
+                }
+              },
+              {
+                "selector": ".intent",
+                "box": {
+                  "x": 491.5234375,
+                  "y": 76,
+                  "right": 583.6328125,
+                  "bottom": 104,
+                  "width": 92.109375,
+                  "height": 28
+                }
+              }
+            ],
+            "outside": [],
+            "missed": [],
+            "clipped": [],
+            "textClipped": [],
+            "handOverflow": 1
+          }
+        },
+        {
+          "state": "after-card-play",
+          "file": "shots/v19-integration/final/single/667x375-after-card-play.png",
+          "bytes": 312010,
+          "sha256": "13b31ac502eccbaf84a89b426451134030b5cdeb7437e7e939fd8c9c66b75379",
+          "layout": {
+            "viewport": {
+              "width": 667,
+              "height": 375
+            },
+            "document": {
+              "width": 667,
+              "height": 375
+            },
+            "overlayHidden": true,
+            "appInert": false,
+            "boxes": [
+              {
+                "selector": ".topbar",
+                "box": {
+                  "x": 0,
+                  "y": 0,
+                  "right": 667,
+                  "bottom": 40,
+                  "width": 667,
+                  "height": 40
+                }
+              },
+              {
+                "selector": ".battlefield",
+                "box": {
+                  "x": 0,
+                  "y": 60,
+                  "right": 667,
+                  "bottom": 225,
+                  "width": 667,
+                  "height": 165
+                }
+              },
+              {
+                "selector": ".hand",
+                "box": {
+                  "x": 51,
+                  "y": 246,
+                  "right": 557,
+                  "bottom": 373,
+                  "width": 506,
+                  "height": 127
+                }
+              },
+              {
+                "selector": ".combat-actions",
+                "box": {
+                  "x": 561,
+                  "y": 246,
+                  "right": 661,
+                  "bottom": 373,
+                  "width": 100,
+                  "height": 127
+                }
+              },
+              {
+                "selector": ".hero .portrait",
+                "box": {
+                  "x": 47.78125,
+                  "y": 43,
+                  "right": 195.78125,
+                  "bottom": 181,
+                  "width": 148,
+                  "height": 138
+                }
+              },
+              {
+                "selector": ".enemy .portrait",
+                "box": {
+                  "x": 236.078125,
+                  "y": 33,
+                  "right": 406.078125,
+                  "bottom": 181,
+                  "width": 170,
+                  "height": 148
+                }
+              },
+              {
+                "selector": ".enemy .portrait",
+                "box": {
+                  "x": 427.078125,
+                  "y": 33,
+                  "right": 597.078125,
+                  "bottom": 181,
+                  "width": 170,
+                  "height": 148
+                }
+              },
+              {
+                "selector": ".intent",
+                "box": {
+                  "x": 289.9609375,
+                  "y": 76,
+                  "right": 403.1953125,
+                  "bottom": 104,
+                  "width": 113.234375,
+                  "height": 28
+                }
+              },
+              {
+                "selector": ".intent",
+                "box": {
+                  "x": 491.5234375,
+                  "y": 76,
+                  "right": 583.6328125,
+                  "bottom": 104,
+                  "width": 92.109375,
+                  "height": 28
+                }
+              }
+            ],
+            "outside": [],
+            "missed": [],
+            "clipped": [],
+            "textClipped": [],
+            "handOverflow": 0
+          }
+        },
+        {
+          "state": "after-end-turn",
+          "file": "shots/v19-integration/final/single/667x375-after-end-turn.png",
+          "bytes": 342036,
+          "sha256": "3e33b13ac78c3c577fbfa91b1141bf7f291459e46896f8420491c965dfa2decf",
+          "layout": {
+            "viewport": {
+              "width": 667,
+              "height": 375
+            },
+            "document": {
+              "width": 667,
+              "height": 375
+            },
+            "overlayHidden": true,
+            "appInert": false,
+            "boxes": [
+              {
+                "selector": ".topbar",
+                "box": {
+                  "x": 0,
+                  "y": 0,
+                  "right": 667,
+                  "bottom": 40,
+                  "width": 667,
+                  "height": 40
+                }
+              },
+              {
+                "selector": ".battlefield",
+                "box": {
+                  "x": 0,
+                  "y": 60,
+                  "right": 667,
+                  "bottom": 225,
+                  "width": 667,
+                  "height": 165
+                }
+              },
+              {
+                "selector": ".hand",
+                "box": {
+                  "x": 51,
+                  "y": 246,
+                  "right": 557,
+                  "bottom": 373,
+                  "width": 506,
+                  "height": 127
+                }
+              },
+              {
+                "selector": ".combat-actions",
+                "box": {
+                  "x": 561,
+                  "y": 246,
+                  "right": 661,
+                  "bottom": 373,
+                  "width": 100,
+                  "height": 127
+                }
+              },
+              {
+                "selector": ".hero .portrait",
+                "box": {
+                  "x": 47.78125,
+                  "y": 43,
+                  "right": 195.78125,
+                  "bottom": 181,
+                  "width": 148,
+                  "height": 138
+                }
+              },
+              {
+                "selector": ".enemy .portrait",
+                "box": {
+                  "x": 236.078125,
+                  "y": 33,
+                  "right": 406.078125,
+                  "bottom": 181,
+                  "width": 170,
+                  "height": 148
+                }
+              },
+              {
+                "selector": ".enemy .portrait",
+                "box": {
+                  "x": 427.078125,
+                  "y": 33,
+                  "right": 597.078125,
+                  "bottom": 181,
+                  "width": 170,
+                  "height": 148
+                }
+              },
+              {
+                "selector": ".intent",
+                "box": {
+                  "x": 287.640625,
+                  "y": 76,
+                  "right": 405.515625,
+                  "bottom": 104,
+                  "width": 117.875,
+                  "height": 28
+                }
+              },
+              {
+                "selector": ".intent",
+                "box": {
+                  "x": 488.3125,
+                  "y": 76,
+                  "right": 586.84375,
+                  "bottom": 104,
+                  "width": 98.53125,
+                  "height": 28
+                }
+              }
+            ],
+            "outside": [],
+            "missed": [],
+            "clipped": [],
+            "textClipped": [],
+            "handOverflow": 1
+          }
+        },
+        {
+          "state": "after-reload-continue",
+          "file": "shots/v19-integration/final/single/667x375-after-reload-continue.png",
+          "bytes": 338872,
+          "sha256": "3daa7186f2f1016bdf5393f79ab6679f84e45f3a205b214c316273dc44a7b35c",
+          "layout": {
+            "viewport": {
+              "width": 667,
+              "height": 375
+            },
+            "document": {
+              "width": 667,
+              "height": 375
+            },
+            "overlayHidden": true,
+            "appInert": false,
+            "boxes": [
+              {
+                "selector": ".topbar",
+                "box": {
+                  "x": 0,
+                  "y": 0,
+                  "right": 667,
+                  "bottom": 40,
+                  "width": 667,
+                  "height": 40
+                }
+              },
+              {
+                "selector": ".battlefield",
+                "box": {
+                  "x": 0,
+                  "y": 60,
+                  "right": 667,
+                  "bottom": 225,
+                  "width": 667,
+                  "height": 165
+                }
+              },
+              {
+                "selector": ".hand",
+                "box": {
+                  "x": 51,
+                  "y": 246,
+                  "right": 557,
+                  "bottom": 373,
+                  "width": 506,
+                  "height": 127
+                }
+              },
+              {
+                "selector": ".combat-actions",
+                "box": {
+                  "x": 561,
+                  "y": 246,
+                  "right": 661,
+                  "bottom": 373,
+                  "width": 100,
+                  "height": 127
+                }
+              },
+              {
+                "selector": ".hero .portrait",
+                "box": {
+                  "x": 47.78125,
+                  "y": 43,
+                  "right": 195.78125,
+                  "bottom": 181,
+                  "width": 148,
+                  "height": 138
+                }
+              },
+              {
+                "selector": ".enemy .portrait",
+                "box": {
+                  "x": 236.078125,
+                  "y": 33,
+                  "right": 406.078125,
+                  "bottom": 181,
+                  "width": 170,
+                  "height": 148
+                }
+              },
+              {
+                "selector": ".enemy .portrait",
+                "box": {
+                  "x": 427.078125,
+                  "y": 33,
+                  "right": 597.078125,
+                  "bottom": 181,
+                  "width": 170,
+                  "height": 148
+                }
+              },
+              {
+                "selector": ".intent",
+                "box": {
+                  "x": 287.640625,
+                  "y": 76,
+                  "right": 405.515625,
+                  "bottom": 104,
+                  "width": 117.875,
+                  "height": 28
+                }
+              },
+              {
+                "selector": ".intent",
+                "box": {
+                  "x": 488.3125,
+                  "y": 76,
+                  "right": 586.84375,
+                  "bottom": 104,
+                  "width": 98.53125,
+                  "height": 28
+                }
+              }
+            ],
+            "outside": [],
+            "missed": [],
+            "clipped": [],
+            "textClipped": [],
+            "handOverflow": 1
+          }
+        }
+      ],
+      "pass": true,
+      "played": {
+        "turn": 1,
+        "energy": 2,
+        "enemyHp": 22,
+        "discard": [
+          "cut"
+        ]
+      },
+      "burned": {
+        "ember": 2,
+        "exhausted": true,
+        "inHand": false
+      },
+      "ended": {
+        "turn": 2,
+        "phase": "battle",
+        "seed": 1902567,
+        "rng": 3390152740
+      },
+      "saved": {
+        "seed": 1902567,
+        "phase": "battle",
+        "turn": 2,
+        "rng": 3390152740
+      },
+      "resumed": {
+        "turn": 2,
+        "phase": "battle",
+        "seed": 1902567,
+        "rng": 3390152740
+      }
+    },
+    {
+      "edition": "single",
+      "target": "dist/ember-spire-single.html",
+      "targetSha256": "5cf484bf47dba7d5d18872b35bdae28cbb6ea993ccafe5755070ce899b6d676e",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "setup": {
+        "version": "19.0.0",
+        "schema": 3,
+        "seed": 1902744,
+        "phase": "battle",
+        "turn": 1,
+        "hand": [
+          {
+            "uid": "c11",
+            "id": "cut"
+          },
+          {
+            "uid": "c12",
+            "id": "guard"
+          },
+          {
+            "uid": "c13",
+            "id": "spark"
+          },
+          {
+            "uid": "c14",
+            "id": "kindle"
+          },
+          {
+            "uid": "c15",
+            "id": "cleave"
+          }
+        ],
+        "enemyHp": 28,
+        "energy": 3
+      },
+      "shots": [
+        {
+          "state": "before-action",
+          "file": "shots/v19-integration/final/single/844x390-before-action.png",
+          "bytes": 411657,
+          "sha256": "b182555bc77791174d9797606e1618828366f60126de9fd90e314601e69a5d9e",
+          "layout": {
+            "viewport": {
+              "width": 844,
+              "height": 390
+            },
+            "document": {
+              "width": 844,
+              "height": 390
+            },
+            "overlayHidden": true,
+            "appInert": false,
+            "boxes": [
+              {
+                "selector": ".topbar",
+                "box": {
+                  "x": 0,
+                  "y": 0,
+                  "right": 844,
+                  "bottom": 40,
+                  "width": 844,
+                  "height": 40
+                }
+              },
+              {
+                "selector": ".battlefield",
+                "box": {
+                  "x": 0,
+                  "y": 60,
+                  "right": 844,
+                  "bottom": 240,
+                  "width": 844,
+                  "height": 180
+                }
+              },
+              {
+                "selector": ".hand",
+                "box": {
+                  "x": 66,
+                  "y": 261,
+                  "right": 708,
+                  "bottom": 388,
+                  "width": 642,
+                  "height": 127
+                }
+              },
+              {
+                "selector": ".combat-actions",
+                "box": {
+                  "x": 715,
+                  "y": 261,
+                  "right": 834,
+                  "bottom": 388,
+                  "width": 119,
+                  "height": 127
+                }
+              },
+              {
+                "selector": ".hero .portrait",
+                "box": {
+                  "x": 108.4375,
+                  "y": 59.5,
+                  "right": 253.4375,
+                  "bottom": 196,
+                  "width": 145,
+                  "height": 136.5
+                }
+              },
+              {
+                "selector": ".enemy .portrait",
+                "box": {
+                  "x": 413.453125,
+                  "y": 46,
+                  "right": 578.453125,
+                  "bottom": 196,
+                  "width": 165,
+                  "height": 150
+                }
+              },
+              {
+                "selector": ".enemy .portrait",
+                "box": {
+                  "x": 610.453125,
+                  "y": 46,
+                  "right": 775.453125,
+                  "bottom": 196,
+                  "width": 165,
+                  "height": 150
+                }
+              },
+              {
+                "selector": ".intent",
+                "box": {
+                  "x": 493.7734375,
+                  "y": 74,
+                  "right": 607.0078125,
+                  "bottom": 102,
+                  "width": 113.234375,
+                  "height": 28
+                }
+              },
+              {
+                "selector": ".intent",
+                "box": {
+                  "x": 701.3359375,
+                  "y": 74,
+                  "right": 793.4453125,
+                  "bottom": 102,
+                  "width": 92.109375,
+                  "height": 28
+                }
+              }
+            ],
+            "outside": [],
+            "missed": [],
+            "clipped": [],
+            "textClipped": [],
+            "handOverflow": 0
+          }
+        },
+        {
+          "state": "after-card-play",
+          "file": "shots/v19-integration/final/single/844x390-after-card-play.png",
+          "bytes": 381691,
+          "sha256": "f59ccd494d2fefa5b1659d1c70ba0a9662f0f0208056973531cc7b358bf16c0e",
+          "layout": {
+            "viewport": {
+              "width": 844,
+              "height": 390
+            },
+            "document": {
+              "width": 844,
+              "height": 390
+            },
+            "overlayHidden": true,
+            "appInert": false,
+            "boxes": [
+              {
+                "selector": ".topbar",
+                "box": {
+                  "x": 0,
+                  "y": 0,
+                  "right": 844,
+                  "bottom": 40,
+                  "width": 844,
+                  "height": 40
+                }
+              },
+              {
+                "selector": ".battlefield",
+                "box": {
+                  "x": 0,
+                  "y": 60,
+                  "right": 844,
+                  "bottom": 240,
+                  "width": 844,
+                  "height": 180
+                }
+              },
+              {
+                "selector": ".hand",
+                "box": {
+                  "x": 66,
+                  "y": 261,
+                  "right": 708,
+                  "bottom": 388,
+                  "width": 642,
+                  "height": 127
+                }
+              },
+              {
+                "selector": ".combat-actions",
+                "box": {
+                  "x": 715,
+                  "y": 261,
+                  "right": 834,
+                  "bottom": 388,
+                  "width": 119,
+                  "height": 127
+                }
+              },
+              {
+                "selector": ".hero .portrait",
+                "box": {
+                  "x": 108.4375,
+                  "y": 59.5,
+                  "right": 253.4375,
+                  "bottom": 196,
+                  "width": 145,
+                  "height": 136.5
+                }
+              },
+              {
+                "selector": ".enemy .portrait",
+                "box": {
+                  "x": 413.453125,
+                  "y": 46,
+                  "right": 578.453125,
+                  "bottom": 196,
+                  "width": 165,
+                  "height": 150
+                }
+              },
+              {
+                "selector": ".enemy .portrait",
+                "box": {
+                  "x": 610.453125,
+                  "y": 46,
+                  "right": 775.453125,
+                  "bottom": 196,
+                  "width": 165,
+                  "height": 150
+                }
+              },
+              {
+                "selector": ".intent",
+                "box": {
+                  "x": 493.7734375,
+                  "y": 74,
+                  "right": 607.0078125,
+                  "bottom": 102,
+                  "width": 113.234375,
+                  "height": 28
+                }
+              },
+              {
+                "selector": ".intent",
+                "box": {
+                  "x": 701.3359375,
+                  "y": 74,
+                  "right": 793.4453125,
+                  "bottom": 102,
+                  "width": 92.109375,
+                  "height": 28
+                }
+              }
+            ],
+            "outside": [],
+            "missed": [],
+            "clipped": [],
+            "textClipped": [],
+            "handOverflow": 0
+          }
+        },
+        {
+          "state": "after-end-turn",
+          "file": "shots/v19-integration/final/single/844x390-after-end-turn.png",
+          "bytes": 405908,
+          "sha256": "0d84b42b4fe77f4a4d082261d9900c0588fd8d20e331b9922017c68bd809ea8c",
+          "layout": {
+            "viewport": {
+              "width": 844,
+              "height": 390
+            },
+            "document": {
+              "width": 844,
+              "height": 390
+            },
+            "overlayHidden": true,
+            "appInert": false,
+            "boxes": [
+              {
+                "selector": ".topbar",
+                "box": {
+                  "x": 0,
+                  "y": 0,
+                  "right": 844,
+                  "bottom": 40,
+                  "width": 844,
+                  "height": 40
+                }
+              },
+              {
+                "selector": ".battlefield",
+                "box": {
+                  "x": 0,
+                  "y": 60,
+                  "right": 844,
+                  "bottom": 240,
+                  "width": 844,
+                  "height": 180
+                }
+              },
+              {
+                "selector": ".hand",
+                "box": {
+                  "x": 66,
+                  "y": 261,
+                  "right": 708,
+                  "bottom": 388,
+                  "width": 642,
+                  "height": 127
+                }
+              },
+              {
+                "selector": ".combat-actions",
+                "box": {
+                  "x": 715,
+                  "y": 261,
+                  "right": 834,
+                  "bottom": 388,
+                  "width": 119,
+                  "height": 127
+                }
+              },
+              {
+                "selector": ".hero .portrait",
+                "box": {
+                  "x": 108.4375,
+                  "y": 59.5,
+                  "right": 253.4375,
+                  "bottom": 196,
+                  "width": 145,
+                  "height": 136.5
+                }
+              },
+              {
+                "selector": ".enemy .portrait",
+                "box": {
+                  "x": 413.453125,
+                  "y": 46,
+                  "right": 578.453125,
+                  "bottom": 196,
+                  "width": 165,
+                  "height": 150
+                }
+              },
+              {
+                "selector": ".enemy .portrait",
+                "box": {
+                  "x": 610.453125,
+                  "y": 46,
+                  "right": 775.453125,
+                  "bottom": 196,
+                  "width": 165,
+                  "height": 150
+                }
+              },
+              {
+                "selector": ".intent",
+                "box": {
+                  "x": 491.453125,
+                  "y": 74,
+                  "right": 609.328125,
+                  "bottom": 102,
+                  "width": 117.875,
+                  "height": 28
+                }
+              },
+              {
+                "selector": ".intent",
+                "box": {
+                  "x": 698.125,
+                  "y": 74,
+                  "right": 796.65625,
+                  "bottom": 102,
+                  "width": 98.53125,
+                  "height": 28
+                }
+              }
+            ],
+            "outside": [],
+            "missed": [],
+            "clipped": [],
+            "textClipped": [],
+            "handOverflow": 0
+          }
+        },
+        {
+          "state": "after-reload-continue",
+          "file": "shots/v19-integration/final/single/844x390-after-reload-continue.png",
+          "bytes": 405524,
+          "sha256": "a14ba32d087050ea998411a1b29f2a619c11324370c1f8d9232d660149f6b5d7",
+          "layout": {
+            "viewport": {
+              "width": 844,
+              "height": 390
+            },
+            "document": {
+              "width": 844,
+              "height": 390
+            },
+            "overlayHidden": true,
+            "appInert": false,
+            "boxes": [
+              {
+                "selector": ".topbar",
+                "box": {
+                  "x": 0,
+                  "y": 0,
+                  "right": 844,
+                  "bottom": 40,
+                  "width": 844,
+                  "height": 40
+                }
+              },
+              {
+                "selector": ".battlefield",
+                "box": {
+                  "x": 0,
+                  "y": 60,
+                  "right": 844,
+                  "bottom": 240,
+                  "width": 844,
+                  "height": 180
+                }
+              },
+              {
+                "selector": ".hand",
+                "box": {
+                  "x": 66,
+                  "y": 261,
+                  "right": 708,
+                  "bottom": 388,
+                  "width": 642,
+                  "height": 127
+                }
+              },
+              {
+                "selector": ".combat-actions",
+                "box": {
+                  "x": 715,
+                  "y": 261,
+                  "right": 834,
+                  "bottom": 388,
+                  "width": 119,
+                  "height": 127
+                }
+              },
+              {
+                "selector": ".hero .portrait",
+                "box": {
+                  "x": 108.4375,
+                  "y": 59.5,
+                  "right": 253.4375,
+                  "bottom": 196,
+                  "width": 145,
+                  "height": 136.5
+                }
+              },
+              {
+                "selector": ".enemy .portrait",
+                "box": {
+                  "x": 413.453125,
+                  "y": 46,
+                  "right": 578.453125,
+                  "bottom": 196,
+                  "width": 165,
+                  "height": 150
+                }
+              },
+              {
+                "selector": ".enemy .portrait",
+                "box": {
+                  "x": 610.453125,
+                  "y": 46,
+                  "right": 775.453125,
+                  "bottom": 196,
+                  "width": 165,
+                  "height": 150
+                }
+              },
+              {
+                "selector": ".intent",
+                "box": {
+                  "x": 491.453125,
+                  "y": 74,
+                  "right": 609.328125,
+                  "bottom": 102,
+                  "width": 117.875,
+                  "height": 28
+                }
+              },
+              {
+                "selector": ".intent",
+                "box": {
+                  "x": 698.125,
+                  "y": 74,
+                  "right": 796.65625,
+                  "bottom": 102,
+                  "width": 98.53125,
+                  "height": 28
+                }
+              }
+            ],
+            "outside": [],
+            "missed": [],
+            "clipped": [],
+            "textClipped": [],
+            "handOverflow": 0
+          }
+        }
+      ],
+      "pass": true,
+      "played": {
+        "turn": 1,
+        "energy": 2,
+        "enemyHp": 22,
+        "discard": [
+          "cut"
+        ]
+      },
+      "burned": {
+        "ember": 2,
+        "exhausted": true,
+        "inHand": false
+      },
+      "ended": {
+        "turn": 2,
+        "phase": "battle",
+        "seed": 1902744,
+        "rng": 3589758025
+      },
+      "saved": {
+        "seed": 1902744,
+        "phase": "battle",
+        "turn": 2,
+        "rng": 3589758025
+      },
+      "resumed": {
+        "turn": 2,
+        "phase": "battle",
+        "seed": 1902744,
+        "rng": 3589758025
+      }
+    },
+    {
+      "edition": "single",
+      "target": "dist/ember-spire-single.html",
+      "targetSha256": "5cf484bf47dba7d5d18872b35bdae28cbb6ea993ccafe5755070ce899b6d676e",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "setup": {
+        "version": "19.0.0",
+        "schema": 3,
+        "seed": 1903340,
+        "phase": "battle",
+        "turn": 1,
+        "hand": [
+          {
+            "uid": "c11",
+            "id": "cut"
+          },
+          {
+            "uid": "c12",
+            "id": "guard"
+          },
+          {
+            "uid": "c13",
+            "id": "spark"
+          },
+          {
+            "uid": "c14",
+            "id": "kindle"
+          },
+          {
+            "uid": "c15",
+            "id": "cleave"
+          }
+        ],
+        "enemyHp": 28,
+        "energy": 3
+      },
+      "shots": [
+        {
+          "state": "before-action",
+          "file": "shots/v19-integration/final/single/1440x900-before-action.png",
+          "bytes": 1287634,
+          "sha256": "d0930357d5a2f46adbc6d58e419e448becaf57d03ba49616dec4632af613d468",
+          "layout": {
+            "viewport": {
+              "width": 1440,
+              "height": 900
+            },
+            "document": {
+              "width": 1440,
+              "height": 900
+            },
+            "overlayHidden": true,
+            "appInert": false,
+            "boxes": [
+              {
+                "selector": ".topbar",
+                "box": {
+                  "x": 0,
+                  "y": 0,
+                  "right": 1440,
+                  "bottom": 58,
+                  "width": 1440,
+                  "height": 58
+                }
+              },
+              {
+                "selector": ".battlefield",
+                "box": {
+                  "x": 0,
+                  "y": 99,
+                  "right": 1440,
+                  "bottom": 603,
+                  "width": 1440,
+                  "height": 504
+                }
+              },
+              {
+                "selector": ".hand",
+                "box": {
+                  "x": 127,
+                  "y": 647,
+                  "right": 1235,
+                  "bottom": 891,
+                  "width": 1108,
+                  "height": 244
+                }
+              },
+              {
+                "selector": ".combat-actions",
+                "box": {
+                  "x": 1253,
+                  "y": 647,
+                  "right": 1418,
+                  "bottom": 891,
+                  "width": 165,
+                  "height": 244
+                }
+              },
+              {
+                "selector": ".hero .portrait",
+                "box": {
+                  "x": 192.671875,
+                  "y": 311,
+                  "right": 412.671875,
+                  "bottom": 531,
+                  "width": 220,
+                  "height": 220
+                }
+              },
+              {
+                "selector": ".enemy .portrait",
+                "box": {
+                  "x": 772.953125,
+                  "y": 291,
+                  "right": 1017.953125,
+                  "bottom": 531,
+                  "width": 245,
+                  "height": 240
+                }
+              },
+              {
+                "selector": ".enemy .portrait",
+                "box": {
+                  "x": 1065.953125,
+                  "y": 291,
+                  "right": 1310.953125,
+                  "bottom": 531,
+                  "width": 245,
+                  "height": 240
+                }
+              },
+              {
+                "selector": ".intent",
+                "box": {
+                  "x": 851.0859375,
+                  "y": 224.125,
+                  "right": 964.3203125,
+                  "bottom": 253.125,
+                  "width": 113.234375,
+                  "height": 29
+                }
+              },
+              {
+                "selector": ".intent",
+                "box": {
+                  "x": 1154.6484375,
+                  "y": 224.125,
+                  "right": 1246.7578125,
+                  "bottom": 253.125,
+                  "width": 92.109375,
+                  "height": 29
+                }
+              }
+            ],
+            "outside": [],
+            "missed": [],
+            "clipped": [],
+            "textClipped": [],
+            "handOverflow": 0
+          }
+        },
+        {
+          "state": "after-card-play",
+          "file": "shots/v19-integration/final/single/1440x900-after-card-play.png",
+          "bytes": 1245043,
+          "sha256": "447145ce70fc181bb6c46bfcc240440dcb69feb007d1086285d115a7c351ecdd",
+          "layout": {
+            "viewport": {
+              "width": 1440,
+              "height": 900
+            },
+            "document": {
+              "width": 1440,
+              "height": 900
+            },
+            "overlayHidden": true,
+            "appInert": false,
+            "boxes": [
+              {
+                "selector": ".topbar",
+                "box": {
+                  "x": 0,
+                  "y": 0,
+                  "right": 1440,
+                  "bottom": 58,
+                  "width": 1440,
+                  "height": 58
+                }
+              },
+              {
+                "selector": ".battlefield",
+                "box": {
+                  "x": 0,
+                  "y": 99,
+                  "right": 1440,
+                  "bottom": 603,
+                  "width": 1440,
+                  "height": 504
+                }
+              },
+              {
+                "selector": ".hand",
+                "box": {
+                  "x": 127,
+                  "y": 647,
+                  "right": 1235,
+                  "bottom": 891,
+                  "width": 1108,
+                  "height": 244
+                }
+              },
+              {
+                "selector": ".combat-actions",
+                "box": {
+                  "x": 1253,
+                  "y": 647,
+                  "right": 1418,
+                  "bottom": 891,
+                  "width": 165,
+                  "height": 244
+                }
+              },
+              {
+                "selector": ".hero .portrait",
+                "box": {
+                  "x": 192.671875,
+                  "y": 311,
+                  "right": 412.671875,
+                  "bottom": 531,
+                  "width": 220,
+                  "height": 220
+                }
+              },
+              {
+                "selector": ".enemy .portrait",
+                "box": {
+                  "x": 772.953125,
+                  "y": 291,
+                  "right": 1017.953125,
+                  "bottom": 531,
+                  "width": 245,
+                  "height": 240
+                }
+              },
+              {
+                "selector": ".enemy .portrait",
+                "box": {
+                  "x": 1065.953125,
+                  "y": 291,
+                  "right": 1310.953125,
+                  "bottom": 531,
+                  "width": 245,
+                  "height": 240
+                }
+              },
+              {
+                "selector": ".intent",
+                "box": {
+                  "x": 851.0859375,
+                  "y": 195.125,
+                  "right": 964.3203125,
+                  "bottom": 224.125,
+                  "width": 113.234375,
+                  "height": 29
+                }
+              },
+              {
+                "selector": ".intent",
+                "box": {
+                  "x": 1154.6484375,
+                  "y": 195.125,
+                  "right": 1246.7578125,
+                  "bottom": 224.125,
+                  "width": 92.109375,
+                  "height": 29
+                }
+              }
+            ],
+            "outside": [],
+            "missed": [],
+            "clipped": [],
+            "textClipped": [],
+            "handOverflow": 0
+          }
+        },
+        {
+          "state": "after-end-turn",
+          "file": "shots/v19-integration/final/single/1440x900-after-end-turn.png",
+          "bytes": 1298425,
+          "sha256": "31d8e283e136270926d58479e78d78b8597864f2cfc044adc898bbb7d6820321",
+          "layout": {
+            "viewport": {
+              "width": 1440,
+              "height": 900
+            },
+            "document": {
+              "width": 1440,
+              "height": 900
+            },
+            "overlayHidden": true,
+            "appInert": false,
+            "boxes": [
+              {
+                "selector": ".topbar",
+                "box": {
+                  "x": 0,
+                  "y": 0,
+                  "right": 1440,
+                  "bottom": 58,
+                  "width": 1440,
+                  "height": 58
+                }
+              },
+              {
+                "selector": ".battlefield",
+                "box": {
+                  "x": 0,
+                  "y": 99,
+                  "right": 1440,
+                  "bottom": 603,
+                  "width": 1440,
+                  "height": 504
+                }
+              },
+              {
+                "selector": ".hand",
+                "box": {
+                  "x": 127,
+                  "y": 647,
+                  "right": 1235,
+                  "bottom": 891,
+                  "width": 1108,
+                  "height": 244
+                }
+              },
+              {
+                "selector": ".combat-actions",
+                "box": {
+                  "x": 1253,
+                  "y": 647,
+                  "right": 1418,
+                  "bottom": 891,
+                  "width": 165,
+                  "height": 244
+                }
+              },
+              {
+                "selector": ".hero .portrait",
+                "box": {
+                  "x": 192.671875,
+                  "y": 311,
+                  "right": 412.671875,
+                  "bottom": 531,
+                  "width": 220,
+                  "height": 220
+                }
+              },
+              {
+                "selector": ".enemy .portrait",
+                "box": {
+                  "x": 772.953125,
+                  "y": 291,
+                  "right": 1017.953125,
+                  "bottom": 531,
+                  "width": 245,
+                  "height": 240
+                }
+              },
+              {
+                "selector": ".enemy .portrait",
+                "box": {
+                  "x": 1065.953125,
+                  "y": 291,
+                  "right": 1310.953125,
+                  "bottom": 531,
+                  "width": 245,
+                  "height": 240
+                }
+              },
+              {
+                "selector": ".intent",
+                "box": {
+                  "x": 848.765625,
+                  "y": 224.125,
+                  "right": 966.640625,
+                  "bottom": 253.125,
+                  "width": 117.875,
+                  "height": 29
+                }
+              },
+              {
+                "selector": ".intent",
+                "box": {
+                  "x": 1151.4375,
+                  "y": 224.125,
+                  "right": 1249.96875,
+                  "bottom": 253.125,
+                  "width": 98.53125,
+                  "height": 29
+                }
+              }
+            ],
+            "outside": [],
+            "missed": [],
+            "clipped": [],
+            "textClipped": [],
+            "handOverflow": 0
+          }
+        },
+        {
+          "state": "after-reload-continue",
+          "file": "shots/v19-integration/final/single/1440x900-after-reload-continue.png",
+          "bytes": 1293310,
+          "sha256": "7e54c0fc51651544e30ca1ddb6c3ccbe08033cf7a19dbcff4613076d88985db8",
+          "layout": {
+            "viewport": {
+              "width": 1440,
+              "height": 900
+            },
+            "document": {
+              "width": 1440,
+              "height": 900
+            },
+            "overlayHidden": true,
+            "appInert": false,
+            "boxes": [
+              {
+                "selector": ".topbar",
+                "box": {
+                  "x": 0,
+                  "y": 0,
+                  "right": 1440,
+                  "bottom": 58,
+                  "width": 1440,
+                  "height": 58
+                }
+              },
+              {
+                "selector": ".battlefield",
+                "box": {
+                  "x": 0,
+                  "y": 99,
+                  "right": 1440,
+                  "bottom": 603,
+                  "width": 1440,
+                  "height": 504
+                }
+              },
+              {
+                "selector": ".hand",
+                "box": {
+                  "x": 127,
+                  "y": 647,
+                  "right": 1235,
+                  "bottom": 891,
+                  "width": 1108,
+                  "height": 244
+                }
+              },
+              {
+                "selector": ".combat-actions",
+                "box": {
+                  "x": 1253,
+                  "y": 647,
+                  "right": 1418,
+                  "bottom": 891,
+                  "width": 165,
+                  "height": 244
+                }
+              },
+              {
+                "selector": ".hero .portrait",
+                "box": {
+                  "x": 192.671875,
+                  "y": 311,
+                  "right": 412.671875,
+                  "bottom": 531,
+                  "width": 220,
+                  "height": 220
+                }
+              },
+              {
+                "selector": ".enemy .portrait",
+                "box": {
+                  "x": 772.953125,
+                  "y": 291,
+                  "right": 1017.953125,
+                  "bottom": 531,
+                  "width": 245,
+                  "height": 240
+                }
+              },
+              {
+                "selector": ".enemy .portrait",
+                "box": {
+                  "x": 1065.953125,
+                  "y": 291,
+                  "right": 1310.953125,
+                  "bottom": 531,
+                  "width": 245,
+                  "height": 240
+                }
+              },
+              {
+                "selector": ".intent",
+                "box": {
+                  "x": 848.765625,
+                  "y": 224.125,
+                  "right": 966.640625,
+                  "bottom": 253.125,
+                  "width": 117.875,
+                  "height": 29
+                }
+              },
+              {
+                "selector": ".intent",
+                "box": {
+                  "x": 1151.4375,
+                  "y": 224.125,
+                  "right": 1249.96875,
+                  "bottom": 253.125,
+                  "width": 98.53125,
+                  "height": 29
+                }
+              }
+            ],
+            "outside": [],
+            "missed": [],
+            "clipped": [],
+            "textClipped": [],
+            "handOverflow": 0
+          }
+        }
+      ],
+      "pass": true,
+      "played": {
+        "turn": 1,
+        "energy": 2,
+        "enemyHp": 22,
+        "discard": [
+          "cut"
+        ]
+      },
+      "burned": {
+        "ember": 2,
+        "exhausted": true,
+        "inHand": false
+      },
+      "ended": {
+        "turn": 2,
+        "phase": "battle",
+        "seed": 1903340,
+        "rng": 1495625133
+      },
+      "saved": {
+        "seed": 1903340,
+        "phase": "battle",
+        "turn": 2,
+        "rng": 1495625133
+      },
+      "resumed": {
+        "turn": 2,
+        "phase": "battle",
+        "seed": 1903340,
+        "rng": 1495625133
+      }
+    }
+  ],
+  "errors": [],
+  "external": [],
+  "failed": [],
+  "pass": true,
+  "browser": "160.0.8195.19",
+  "completed": "2026-12-22T13:17:03.642Z"
+}

@@ -1,0 +1,29 @@
+{
+  "created": "2026-12-22T10:23:04.999061+00:00",
+  "runs": [
+    {
+      "file": "index.html",
+      "harness": "tools/v17-audio-measure.cjs",
+      "status": "stopped before result",
+      "reason": "replace inherited v17 thresholds with v19 checks and restart as detached task"
+    },
+    {
+      "file": "dist/ember-spire-single.html",
+      "harness": "tools/v17-audio-measure.cjs",
+      "status": "stopped before result",
+      "reason": "v18 single retained as baseline; final single will be built under owned shots/v19-audio/"
+    },
+    {
+      "file": "index.html",
+      "harness": "tools/v19-audio-measure.cjs",
+      "status": "stopped before result",
+      "reason": "single-process Chromium renderer remained alive without completing the large render matrix; retry with explicit renderer GC checkpoints"
+    },
+    {
+      "file": "index.html",
+      "harness": "tools/v19-audio-measure.cjs",
+      "status": "stopped after 5m10s without report",
+      "reason": "the exact full-sized v19 measurement ran a single headless renderer continuously at roughly 78% CPU while the Node driver waited on page.evaluate; the same pending full-sized analysis reproduced the renderer stall. No metric was substituted and no assertion or threshold was relaxed."
+    }
+  ]
+}

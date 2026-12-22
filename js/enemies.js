@@ -26,6 +26,17 @@
     if(b.fuelledRecoveryTurn===b.turn){e.block+=5;b.fx.push({type:'block',target:e.uid,n:5});E.log(r,e.name+' · 先回收的牌挡住窃火，但它获得5格挡。');}
     else{const stolen=Math.min(1,b.ember);b.ember-=stolen;e.block+=3;b.fx.push({type:'block',target:e.uid,n:3});if(stolen)b.fx.push({type:'ember',target:'hero',n:'−'+stolen+' 被窃'});E.log(r,e.name+' · 脉冲后窃取'+stolen+'余烬并获得3格挡。');}
    }
+   if((e.id==='returnhusk'||e.id==='pulsechancellor')&&e.v19PulseTurn!==b.turn){
+    e.v19PulseTurn=b.turn;e.v19PulseWard=0;e.v19PulseDebt=0;
+    if(b.recoveryTurn===b.turn){
+     if(e.id==='returnhusk'){const n=Math.min(4,e.block);e.block-=n;b.fx.push({type:'status',target:e.uid,n:'返灰拆盾 −'+n});E.log(r,e.name+' · 先回后脉拆去'+n+'格挡。');}
+     else{e.block+=2;b.fx.push({type:'block',target:e.uid,n:2});E.log(r,e.name+' · 先回后脉仅加固2格挡。');}
+    }else{
+     const ward=e.id==='returnhusk'?4:5;e.block+=ward;e.v19PulseWard=ward;
+     if(e.id==='pulsechancellor'){e.v19PulseDebt=3;e.status.chargedDamage=(e.status.chargedDamage||0)+3;}
+     b.fx.push({type:'status',target:e.uid,n:e.id==='returnhusk'?'返灰架盾 +4':'监印记脉 +3 / 格挡 +5'});E.log(r,e.name+' · 脉冲后回收可'+(e.id==='returnhusk'?'拆盾并使其虚弱。':'卸去本次3蓄力并使其虚弱。'));
+    }
+   }
    if(e.id==='embermarshal'&&e.pulseWardTurn!==b.turn){
     e.pulseWardTurn=b.turn;e.pulseWard=Math.min(6,Math.max(1,Number(context?.spentEmber)||1));e.block+=e.pulseWard;
     b.fx.push({type:'block',target:e.uid,n:e.pulseWard});E.log(r,e.name+' · 脉冲加固'+e.pulseWard+'格挡；本回合脉回可拆除。');
@@ -44,6 +55,18 @@
    if(e.hp<=0||e.id!=='embermarshal'||e.pulseWardTurn!==b.turn||b.fuelledPulseTurn!==b.turn||!(e.pulseWard>0))continue;
    const n=Math.min(e.pulseWard,e.block);e.block-=n;e.pulseWard=0;
    b.fx.push({type:'status',target:e.uid,n:'脉回拆盾 −'+n});E.log(r,e.name+' · 完整脉回拆去本次加固'+n+'格挡。');
+  }
+ };
+ const v19PriorRecover=E.onDepthRecover;
+ E.onDepthRecover=r=>{
+  v19PriorRecover(r);const b=r.battle;
+  if(b.fuelledPulseTurn!==b.turn)return;
+  for(const e of b.enemies){
+   if(e.hp<=0||!['returnhusk','pulsechancellor'].includes(e.id)||e.v19PulseTurn!==b.turn||e.v19ReturnTurn===b.turn)continue;
+   e.v19ReturnTurn=b.turn;
+   const shield=e.id==='returnhusk'?Math.min(e.v19PulseWard||0,e.block):0,debt=e.id==='pulsechancellor'?Math.min(e.v19PulseDebt||0,e.status.chargedDamage||0):0;
+   e.block-=shield;e.status.chargedDamage=Math.max(0,(e.status.chargedDamage||0)-debt);e.v19PulseWard=0;e.v19PulseDebt=0;
+   E.applyStatus(r,e,'weak',1);b.fx.push({type:'status',target:e.uid,n:(e.id==='returnhusk'?'返灰脉回':'监印卸脉')+' −'+(shield+debt)});E.log(r,e.name+' · 完整脉回卸去'+shield+'格挡、'+debt+'蓄力，并获得1虚弱。');
   }
  };
  E.intentText=(e,r)=>{const x=e.intent;if(!x)return '';const charge=e.status.chargedDamage||0,n=x.kind==='attack'?E.damageNumber(E.enemyAttack(r,e,x.n+charge),e.status,r.battle.status):x.n,text=({attack:'⚔ '+n+(x.hits>1?' × '+x.hits:'')+' · 攻击',guard:'⬡ '+n+' · 格挡',charge:'⌛ +'+n+' · 下次攻击蓄力',buff:'✦ +'+n+' · 获得力量',debuff:'◒ '+n+' · 施加'+(E.statusNames[x.status]||x.status),junk:'▧ '+n+' · 塞入残忆',summon:'✧ '+n+' · 召唤'+(E.enemies[x.id||'wisp']?.name||'灯灵')})[x.kind]||'';return (e.id==='captain'&&e.phase===2&&x.kind==='attack'?text+' · 暴怒':text)+(E.eliteModifiers[e.variant]?' · '+E.eliteModifiers[e.variant].name:'');};

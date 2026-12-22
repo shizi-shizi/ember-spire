@@ -1,0 +1,68 @@
+{
+  "pass": true,
+  "captureReport": "reports/v19-depth-before-complete-capture.json",
+  "screenshots": [
+    {
+      "path": "shots/v19-depth/before-complete/landscape-667x375.png",
+      "width": 667,
+      "height": 375,
+      "bytes": 380656,
+      "meanLuma": 43.979,
+      "lumaVariance": 1759.023,
+      "nonzeroSamples": 31500,
+      "sampleCount": 31500
+    },
+    {
+      "path": "shots/v19-depth/before-complete/landscape-844x390.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 486135,
+      "meanLuma": 41.987,
+      "lumaVariance": 1525.696,
+      "nonzeroSamples": 41340,
+      "sampleCount": 41340
+    },
+    {
+      "path": "shots/v19-depth/before-complete/landscape-1440x900.png",
+      "width": 1440,
+      "height": 900,
+      "bytes": 1715083,
+      "meanLuma": 39.309,
+      "lumaVariance": 1184.434,
+      "nonzeroSamples": 162000,
+      "sampleCount": 162000
+    },
+    {
+      "path": "shots/v19-depth/before-complete/portrait-block-390x844.png",
+      "width": 390,
+      "height": 844,
+      "bytes": 387065,
+      "meanLuma": 31.787,
+      "lumaVariance": 339.597,
+      "nonzeroSamples": 41356,
+      "sampleCount": 41356
+    },
+    {
+      "path": "shots/v19-depth/before-complete/rotation-recovered-844x390.png",
+      "width": 844,
+      "height": 390,
+      "bytes": 486135,
+      "meanLuma": 41.987,
+      "lumaVariance": 1525.696,
+      "nonzeroSamples": 41340,
+      "sampleCount": 41340
+    }
+  ],
+  "rotationRecovery": {
+    "from": [
+      390,
+      844
+    ],
+    "to": [
+      844,
+      390
+    ],
+    "samePage": true,
+    "restored": true
+  }
+}

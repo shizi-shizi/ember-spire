@@ -1,0 +1,127 @@
+{
+  "test": "v19 FX archived-save compatibility and rotation recovery",
+  "stage": "fx",
+  "created": "2026-12-22T11:04:25.231Z",
+  "method": "Reuses existing v18 compatibility fixtures/harness against this lane folder and built single-file bundle; offline file URLs, fixed portrait and landscape viewports, DOM geometry/state checks.",
+  "inputs": {
+    "index.html": "1307b069cd2069a5f7edb194819a63e749b788fcb8e7109f680cb42596664541",
+    "shots/v19-fx/after/ember-spire-single.html": "41ad53da18cfbbc40605eb8d47e780cf7bdac9745f2979b96dc4f9c3e4ed1e77"
+  },
+  "sources": [
+    {
+      "source": "versions/v1.html",
+      "archive": "1",
+      "product": "1.0",
+      "sha256": "d1283182de0ce1ad8d46e1e2825b8daa1e54b5228d62146355488978d896dbda",
+      "phases": [
+        "map",
+        "battle"
+      ]
+    },
+    {
+      "source": "versions/v2.1.html",
+      "archive": "2.1",
+      "product": "2.1.0",
+      "sha256": "d620160905296bec7acd3f2d625c1b1414a510fe212085cbc5047f2a8a2fcbad",
+      "phases": [
+        "map",
+        "battle"
+      ]
+    },
+    {
+      "source": "versions/v17.html",
+      "archive": "17",
+      "product": "17.0.0",
+      "sha256": "31854d52b6ccbe201a70cf19faa2da80b8b4d774a294dfd427c661dbe9a7949c",
+      "phases": [
+        "map",
+        "battle"
+      ]
+    },
+    {
+      "source": "versions/v18.html",
+      "archive": "18",
+      "product": "18.0.0",
+      "sha256": "ece249a49eff6132b0a9e41cbfbbc30dd3b1bab71244c9f84505bd826c923a3b",
+      "phases": [
+        "map",
+        "battle"
+      ]
+    }
+  ],
+  "targets": [
+    {
+      "target": "index.html",
+      "migrated": [
+        {
+          "source": "versions/v1.html",
+          "archive": "1",
+          "product": "1.0",
+          "phase": "map",
+          "seed": 1800000,
+          "sourceSchema": 1,
+          "loadedSchema": 3,
+          "rngPreserved": true,
+          "continued": true,
+          "turns": [
+            1,
+            2
+          ]
+        },
+        {
+          "source": "versions/v1.html",
+          "archive": "1",
+          "product": "1.0",
+          "phase": "battle",
+          "seed": 1800000,
+          "sourceSchema": 1,
+          "loadedSchema": 3,
+          "rngPreserved": true,
+          "continued": true,
+          "turns": [
+            1,
+            2
+          ]
+        },
+        {
+          "source": "versions/v2.1.html",
+          "archive": "2.1",
+          "product": "2.1.0",
+          "phase": "map",
+          "seed": 1800001,
+          "sourceSchema": 2,
+          "loadedSchema": 3,
+          "rngPreserved": true,
+          "continued": true,
+          "turns": [
+            1,
+            2
+          ]
+        },
+        {
+          "source": "versions/v2.1.html",
+          "archive": "2.1",
+          "product": "2.1.0",
+          "phase": "battle",
+          "seed": 1800001,
+          "sourceSchema": 2,
+          "loadedSchema": 3,
+          "rngPreserved": true,
+          "continued": true,
+          "turns": [
+            1,
+            2
+          ]
+        }
+      ],
+      "pass": false
+    }
+  ],
+  "orientations": [],
+  "errors": [],
+  "external": [],
+  "failed": [],
+  "pass": false,
+  "browser": "160.0.8195.19",
+  "failure": "locator.click: Target page, context or browser has been closed\nCall log:\n\u001b[2m  - waiting for locator('[data-action=\"continue\"]')\u001b[22m\n\u001b[2m    - locator resolved to <button class=\"primary\" data-action=\"continue\">…</button>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    - waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m    - element is not stable\u001b[22m\n\u001b[2m  - retrying click action\u001b[22m\n\u001b[2m    - waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m    - element is visible, enabled and stable\u001b[22m\n\u001b[2m    - scrolling into view if needed\u001b[22m\n\u001b[2m    - done scrolling\u001b[22m\n\u001b[2m    - performing click action\u001b[22m\n\n    at /home/hatch/workspace/goals/goal/hidden_files/work/lanes/v19-fx/tools/v19-fx-compat.cjs:69:53"
+}

@@ -1,5 +1,14 @@
 # 《烬塔》整合接口契约
 
+## v19 整合补充（2026-12-22）
+
+- 产品 E.VERSION=19.0.0；SAVE_VERSION=3，存储键沿用 emberspire.*。内容为173牌、71遗物、48事件（45项图鉴事件、3项条件立约）、46敌人、3角色。v1–v18（含v2.1）地图/战斗档迁移后保留种子与RNG并可继续操作。
+- 新增角色牌 stokedguard / returncleaver / venomsuture / greenundertow / wickferrule / lanternrefrain；遗物 ashcompass / wickratchet；事件 v19sequencekiln / v19wickbench；敌人 returnhusk / pulsechancellor。新卡只进入对应角色奖励池。
+- E.codexProgress() 新增 v19:{found,total}，并保留 cards/relics/events/enemies 分类的发现计数与早期版本数据。E.depthProgress(meta).nextGoal 持续提示V19发现目标；六张V19牌触发 sixV19Cards 里程碑，十二项V19内容全收录触发 allV19Content。旧档缺少新进度时按零值迁移到 schema 3。
+- 灰序罗针仅在同回合先成功回收燃牌、再实际转化触发脉冲时生效；续芯棘轮要求完成燃牌→脉冲→回收，之后再燃牌每回合最多一次。返灰甲与脉序监印按相同顺序调节新加格挡/蓄力。战斗存档字段 v19RatchetTurn 在新回合清零。
+- FX 沿用 E.fx.afterRender(run)、现有队列字段和顺序，不新增FX类型或选择器。音频继续沿用 E.audio.scene/sfx/hooks；新增内容映射到既有 emberPulse、relicTrigger、relicLoop、contentReveal、eliteAccent 与 bossAccent。
+- Art 仅更新 css/style.css，保留已有表现层DOM钩子并移除战斗截面昂贵的 screen blend 滤镜；没有新增资产或外部请求。版本检查点 versions/v19.html 与 dist/ember-spire-single.html 必须逐字节一致。当前 SHA-256、逐条合并钩子和整合验收证据见 STATUS.md 与 reports/v19-integration-*.json。
+
 ## v18 整合补充（2026-12-22）
 
 - 产品 `E.VERSION=18.0.0`；`SAVE_VERSION=3`，存储键沿用 `emberspire.*`。内容167牌、69遗物、46事件（43项图鉴事件、3项条件立约）、44敌人、3角色。v1–v17（含v2.1）真实地图/战斗档在folder与single中完成72例迁移和继续操作。

@@ -1,0 +1,18 @@
+{
+  "test": "levels",
+  "file": "index.html",
+  "browser": "160.0.8195.19",
+  "created": "2026-12-22T10:41:39.678Z",
+  "sha256": {
+    "index.html": "1307b069cd2069a5f7edb194819a63e749b788fcb8e7109f680cb42596664541",
+    "js/audio.js": "e8c3d377d5a0bfa27919d1fcd43ed7455c791a3857b75db48850ae5d96557c33",
+    "js/fx.js": "0764a274832e263d93224a4660a90c3c936ef07127adc736a53ad34f5ea32cc6",
+    "tools/v19-audio-lab.cjs": "46f2e40be1c35ea52d0faa7d42f349653fc02a80668e5e4111d4f371c3b8e44c",
+    "tools/v19-audio-measure.cjs": "427213b15f820bd6723f11979028ea8f1466f78ae66582442256b9bf1ca62be6"
+  },
+  "external": [],
+  "failed": [],
+  "errors": [],
+  "pass": false,
+  "failure": "page.evaluate: Target page, context or browser has been closed\n    at /home/hatch/workspace/goals/goal/hidden_files/work/lanes/v19-audio/tools/v19-audio-measure.cjs:7:23\n    at async lab (/home/hatch/workspace/goals/goal/hidden_files/work/lanes/v19-audio/tools/v19-audio-lab.cjs:25:3)"
+}

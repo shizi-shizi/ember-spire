@@ -1,0 +1,413 @@
+{
+  "mode": "after",
+  "created": "2026-12-22T11:45:16.469Z",
+  "browser": "160.0.8195.19",
+  "shots": [
+    {
+      "edition": "folder",
+      "label": "landscape-667x375",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "file": "shots/v19-audio/after/folder/landscape-667x375.png",
+      "bytes": 380813,
+      "sha256": "7ac71744882d9d044352eff724986f0b94090d819f16c254b101105c9b4c15e5",
+      "geometry": {
+        "inner": [
+          667,
+          375
+        ],
+        "document": [
+          667,
+          375
+        ],
+        "body": [
+          667,
+          375
+        ],
+        "app": {
+          "rect": [
+            0,
+            0,
+            667,
+            375
+          ],
+          "inert": false
+        },
+        "rotateVisible": false,
+        "textLength": 180,
+        "scene": "menu",
+        "phase": null
+      }
+    },
+    {
+      "edition": "folder",
+      "label": "landscape-844x390",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "file": "shots/v19-audio/after/folder/landscape-844x390.png",
+      "bytes": 486200,
+      "sha256": "e56341442caeaa7ae85d3158fd1f4120cd11f77d992175492dfcae9d9c398630",
+      "geometry": {
+        "inner": [
+          844,
+          390
+        ],
+        "document": [
+          844,
+          390
+        ],
+        "body": [
+          844,
+          390
+        ],
+        "app": {
+          "rect": [
+            0,
+            0,
+            844,
+            390
+          ],
+          "inert": false
+        },
+        "rotateVisible": false,
+        "textLength": 193,
+        "scene": "menu",
+        "phase": null
+      }
+    },
+    {
+      "edition": "folder",
+      "label": "desktop-1440x900",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "file": "shots/v19-audio/after/folder/desktop-1440x900.png",
+      "bytes": 1192138,
+      "sha256": "058ffd81adeb1752f86473f42b6e2a3e852ce3337dd44c2df3f27c97a5b3aed1",
+      "geometry": {
+        "inner": [
+          1440,
+          900
+        ],
+        "document": [
+          1440,
+          900
+        ],
+        "body": [
+          1440,
+          900
+        ],
+        "app": {
+          "rect": [
+            0,
+            0,
+            1440,
+            900
+          ],
+          "inert": false
+        },
+        "rotateVisible": false,
+        "textLength": 193,
+        "scene": "menu",
+        "phase": null
+      }
+    },
+    {
+      "edition": "folder",
+      "label": "portrait-390x844",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "file": "shots/v19-audio/after/folder/portrait-390x844.png",
+      "bytes": 387065,
+      "sha256": "4d3bae928c2bf4aaf0da175f243642643b0bd8e95fcdfb3b84da8ae72b74c36c",
+      "geometry": {
+        "inner": [
+          390,
+          844
+        ],
+        "document": [
+          390,
+          844
+        ],
+        "body": [
+          390,
+          844
+        ],
+        "app": {
+          "rect": [
+            0,
+            0,
+            390,
+            844
+          ],
+          "inert": true
+        },
+        "rotateVisible": true,
+        "textLength": 196,
+        "scene": "menu",
+        "phase": null
+      }
+    },
+    {
+      "edition": "folder",
+      "label": "same-page-rotation-844x390",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "file": "shots/v19-audio/after/folder/same-page-rotation-844x390.png",
+      "bytes": 486220,
+      "sha256": "30d640c79934045acb99bbfb0e6ba47d8b763e2164ce7dcf25508548dbbb4412",
+      "geometry": {
+        "inner": [
+          844,
+          390
+        ],
+        "document": [
+          844,
+          390
+        ],
+        "body": [
+          844,
+          390
+        ],
+        "app": {
+          "rect": [
+            0,
+            0,
+            844,
+            390
+          ],
+          "inert": false
+        },
+        "rotateVisible": false,
+        "textLength": 193,
+        "scene": "menu",
+        "phase": null
+      },
+      "rotationProof": {
+        "marker": {
+          "samePage": true,
+          "scene": "menu",
+          "phase": null,
+          "marker": "v19-audio-rotation"
+        },
+        "scene": "menu",
+        "phase": null,
+        "rotateVisible": false
+      }
+    },
+    {
+      "edition": "single",
+      "label": "landscape-667x375",
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "file": "shots/v19-audio/after/single/landscape-667x375.png",
+      "bytes": 380817,
+      "sha256": "d94f8053270ee1e66bb1b932be66d72529e757528328b328bb3139ba6830a85c",
+      "geometry": {
+        "inner": [
+          667,
+          375
+        ],
+        "document": [
+          667,
+          375
+        ],
+        "body": [
+          667,
+          375
+        ],
+        "app": {
+          "rect": [
+            0,
+            0,
+            667,
+            375
+          ],
+          "inert": false
+        },
+        "rotateVisible": false,
+        "textLength": 180,
+        "scene": "menu",
+        "phase": null
+      }
+    },
+    {
+      "edition": "single",
+      "label": "landscape-844x390",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "file": "shots/v19-audio/after/single/landscape-844x390.png",
+      "bytes": 486207,
+      "sha256": "5b533976fd5fc7fed46aac45a79281d960d8067d50d69ef214f3813e3a5d34c2",
+      "geometry": {
+        "inner": [
+          844,
+          390
+        ],
+        "document": [
+          844,
+          390
+        ],
+        "body": [
+          844,
+          390
+        ],
+        "app": {
+          "rect": [
+            0,
+            0,
+            844,
+            390
+          ],
+          "inert": false
+        },
+        "rotateVisible": false,
+        "textLength": 193,
+        "scene": "menu",
+        "phase": null
+      }
+    },
+    {
+      "edition": "single",
+      "label": "desktop-1440x900",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "file": "shots/v19-audio/after/single/desktop-1440x900.png",
+      "bytes": 1192138,
+      "sha256": "058ffd81adeb1752f86473f42b6e2a3e852ce3337dd44c2df3f27c97a5b3aed1",
+      "geometry": {
+        "inner": [
+          1440,
+          900
+        ],
+        "document": [
+          1440,
+          900
+        ],
+        "body": [
+          1440,
+          900
+        ],
+        "app": {
+          "rect": [
+            0,
+            0,
+            1440,
+            900
+          ],
+          "inert": false
+        },
+        "rotateVisible": false,
+        "textLength": 193,
+        "scene": "menu",
+        "phase": null
+      }
+    },
+    {
+      "edition": "single",
+      "label": "portrait-390x844",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "file": "shots/v19-audio/after/single/portrait-390x844.png",
+      "bytes": 387065,
+      "sha256": "4d3bae928c2bf4aaf0da175f243642643b0bd8e95fcdfb3b84da8ae72b74c36c",
+      "geometry": {
+        "inner": [
+          390,
+          844
+        ],
+        "document": [
+          390,
+          844
+        ],
+        "body": [
+          390,
+          844
+        ],
+        "app": {
+          "rect": [
+            0,
+            0,
+            390,
+            844
+          ],
+          "inert": true
+        },
+        "rotateVisible": true,
+        "textLength": 196,
+        "scene": "menu",
+        "phase": null
+      }
+    },
+    {
+      "edition": "single",
+      "label": "same-page-rotation-844x390",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "file": "shots/v19-audio/after/single/same-page-rotation-844x390.png",
+      "bytes": 486150,
+      "sha256": "b540674889fed042291557871093db6a15d9c30625d96a879e88c8d3ca396416",
+      "geometry": {
+        "inner": [
+          844,
+          390
+        ],
+        "document": [
+          844,
+          390
+        ],
+        "body": [
+          844,
+          390
+        ],
+        "app": {
+          "rect": [
+            0,
+            0,
+            844,
+            390
+          ],
+          "inert": false
+        },
+        "rotateVisible": false,
+        "textLength": 193,
+        "scene": "menu",
+        "phase": null
+      },
+      "rotationProof": {
+        "marker": {
+          "samePage": true,
+          "scene": "menu",
+          "phase": null,
+          "marker": "v19-audio-rotation"
+        },
+        "scene": "menu",
+        "phase": null,
+        "rotateVisible": false
+      }
+    }
+  ],
+  "errors": [],
+  "external": [],
+  "failed": [],
+  "pass": true
+}

@@ -1,0 +1,12 @@
+{
+  "created": "2026-12-22T11:47:58.671Z",
+  "scope": [
+    "js/**/*.js",
+    "tools/**/*.{js,cjs}",
+    "tests/**/*.{js,cjs}"
+  ],
+  "checked": 247,
+  "failed": 0,
+  "failures": [],
+  "pass": true
+}

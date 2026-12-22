@@ -1,0 +1,341 @@
+{
+  "at": "2026-12-22T12:20:56.238Z",
+  "pass": true,
+  "checks": [
+    {
+      "file": "js/ai.js",
+      "pass": true,
+      "code": 0,
+      "sha256": "c45bb95441ed385a60ed45d92687c1cb6df9bd368938a787dc75e1e808e75fa4"
+    },
+    {
+      "file": "js/audio.js",
+      "pass": true,
+      "code": 0,
+      "sha256": "e8c3d377d5a0bfa27919d1fcd43ed7455c791a3857b75db48850ae5d96557c33"
+    },
+    {
+      "file": "js/autotest.js",
+      "pass": true,
+      "code": 0,
+      "sha256": "bdcb86f01b847ef6449d9c9d8e21ca87f3d090316abcb1eb5caf82284c8a6ad2"
+    },
+    {
+      "file": "js/cards.js",
+      "pass": true,
+      "code": 0,
+      "sha256": "80b5f26afad123bc18a6fdfe6ca884c45e89f2170cf1800a7ae1a2d9e4b3af65"
+    },
+    {
+      "file": "js/combat.js",
+      "pass": true,
+      "code": 0,
+      "sha256": "f4dbf9fb67d851d28df74e23f46e8f37e9e465e2387b0a9ea86b86d4bc123558"
+    },
+    {
+      "file": "js/core.js",
+      "pass": true,
+      "code": 0,
+      "sha256": "0c3a2abcd1f364e9172516087d3536b7e960620359d845fcb70b761b13aa726e"
+    },
+    {
+      "file": "js/data/cards.js",
+      "pass": true,
+      "code": 0,
+      "sha256": "1d2029ea95ba532033b0718e65a4dbf598bf5b0e3334f67262f04bc8da09dacc"
+    },
+    {
+      "file": "js/data/characters.js",
+      "pass": true,
+      "code": 0,
+      "sha256": "a971b507e1fa76aac9ced22f4f75cb85adb2d589b36bf4815921ab3d2168f5b5"
+    },
+    {
+      "file": "js/data/enemies.js",
+      "pass": true,
+      "code": 0,
+      "sha256": "24e612ea74990119db0c9ff1ebfc17bf7744c0634e121cccdeaca8abcff810bf"
+    },
+    {
+      "file": "js/data/events.js",
+      "pass": true,
+      "code": 0,
+      "sha256": "d0538496ff282ea3103776943c0dd9469b8711a0144d8ba0d0b6302ccb093d3c"
+    },
+    {
+      "file": "js/data/relics.js",
+      "pass": true,
+      "code": 0,
+      "sha256": "9ae1e0915bb8dc406e954cc573705a4e544644c5037f875ae7b53fd4d67d7bdc"
+    },
+    {
+      "file": "js/enemies.js",
+      "pass": true,
+      "code": 0,
+      "sha256": "fe635f47e4beae7ea1b25400a5a85e31b4f21c4bc351dcb03fbff93c3d818f9a"
+    },
+    {
+      "file": "js/events.js",
+      "pass": true,
+      "code": 0,
+      "sha256": "3c0d9e1d6e88c261c4d70522926578fe331ebff2e3d36dc05195f5e18f88403d"
+    },
+    {
+      "file": "js/fx.js",
+      "pass": true,
+      "code": 0,
+      "sha256": "35e4cca80d5ee31edcde8e5b0ace80368570ae64d5802064ca1a876dc45d8550"
+    },
+    {
+      "file": "js/map.js",
+      "pass": true,
+      "code": 0,
+      "sha256": "b526bc6d8ee1cffc0ec9698e3db45a6b988307820c8570c27fc38d7906a68a68"
+    },
+    {
+      "file": "js/relics.js",
+      "pass": true,
+      "code": 0,
+      "sha256": "93a543ab14cd7e2938882ff7cfc9e723420a384077739da3574f6b07cf3dd846"
+    },
+    {
+      "file": "js/storage.js",
+      "pass": true,
+      "code": 0,
+      "sha256": "153010dfa345b8f15cc971be7bf85c465d78a9c7b3966b2535f6cd5c81071df6"
+    },
+    {
+      "file": "js/ui.js",
+      "pass": true,
+      "code": 0,
+      "sha256": "d4d01abd0ea9cbb96082ef588c5bdf263b9f7326f8dc4ec4fef4df0dac3f6709"
+    },
+    {
+      "file": "tests/assets.test.cjs",
+      "pass": true,
+      "code": 0,
+      "sha256": "5cfeb744710f80f57ead36d722673e3bfd1b96aaef892b2e34942ceb14cae421"
+    },
+    {
+      "file": "tests/audio-measure.cjs",
+      "pass": true,
+      "code": 0,
+      "sha256": "656b7041e48e70dc6ec9a10d2e381ee7119b3961ca6546f7ea6a9157c27e9822"
+    },
+    {
+      "file": "tests/browser.cjs",
+      "pass": true,
+      "code": 0,
+      "sha256": "752b7028f433f20ab5d3bb3e836b6cefa5e85cc39d22ef4c4a2792f5a7dc3b58"
+    },
+    {
+      "file": "tests/engine.test.cjs",
+      "pass": true,
+      "code": 0,
+      "sha256": "5cba9af5123a04f65ca103e882d1a48c593d211186805495865a0701214c2cfb"
+    },
+    {
+      "file": "tests/harness.cjs",
+      "pass": true,
+      "code": 0,
+      "sha256": "e85469b4f49becae302b4ec35a43449f33bbc99a19d873eedbbdbbebd71c513a"
+    },
+    {
+      "file": "tests/rapid-touch.cjs",
+      "pass": true,
+      "code": 0,
+      "sha256": "36c89c794025de1a13d8c83d626618c77e4d16b7ed750eabbaa411310488b13e"
+    },
+    {
+      "file": "tests/robustness.cjs",
+      "pass": true,
+      "code": 0,
+      "sha256": "45fda7c80b7896496f3a88329a23296a5f29c8cf325cff92d4b78d03fa77c543"
+    },
+    {
+      "file": "tests/round3-screenshots.cjs",
+      "pass": true,
+      "code": 0,
+      "sha256": "6df7f301a49f477d51a507ad40bbe9d6c1dc7f07944ba495c1e7d90b4af49bef"
+    },
+    {
+      "file": "tests/simulate-v5.cjs",
+      "pass": true,
+      "code": 0,
+      "sha256": "d6df7a2224d68dee873cccc1edf69140a8a7b8540e49b139fbf0d315ec14110d"
+    },
+    {
+      "file": "tests/simulate.cjs",
+      "pass": true,
+      "code": 0,
+      "sha256": "7ef94ae93608af999eff211c47fedfeb1366d09da73c46ee144a5064b3218906"
+    },
+    {
+      "file": "tests/v18-compatibility.cjs",
+      "pass": true,
+      "code": 0,
+      "sha256": "fe5ad7fba510b06b60c9588a0e6892b7c436d4e026f7d25188e5bf859760365d"
+    },
+    {
+      "file": "tests/v4-acceptance.cjs",
+      "pass": true,
+      "code": 0,
+      "sha256": "432861282f176b55ee23d9004851d638b6aee34685c34f23a49b9d0791c49fe4"
+    },
+    {
+      "file": "tests/v5-acceptance.cjs",
+      "pass": true,
+      "code": 0,
+      "sha256": "d3ff3052249ec71715bdf3bcf4a0a089d5feef5a802b2e99d5e7cec21b0f8660"
+    },
+    {
+      "file": "tests/v5-integration.cjs",
+      "pass": true,
+      "code": 0,
+      "sha256": "cb97fbd5d1596a63e251c2134a17c6b392da5beebf064bd56ba22ed0fdac3ac2"
+    },
+    {
+      "file": "tests/v5-performance.cjs",
+      "pass": true,
+      "code": 0,
+      "sha256": "d1bf2c9a466302c444e113a7dab915c070853d59987fe250829b1ff65c7ef817"
+    },
+    {
+      "file": "tests/v6-acceptance.cjs",
+      "pass": true,
+      "code": 0,
+      "sha256": "bf98a2e03930d225c175e49aed8eeee715691c104bd422dac5fcbb7742e22e54"
+    },
+    {
+      "file": "tests/v6-performance.cjs",
+      "pass": true,
+      "code": 0,
+      "sha256": "c9bf20e96613fc23e4ef58a3ba95c3766af09c49b644e6a21530cf7f3115c166"
+    },
+    {
+      "file": "tests/v7-acceptance.cjs",
+      "pass": true,
+      "code": 0,
+      "sha256": "c058e816e802e4bfdb34b8425737a60c04e539c1ec22524706aba6e47e29a1a4"
+    },
+    {
+      "file": "tests/v7-depth-ai.cjs",
+      "pass": true,
+      "code": 0,
+      "sha256": "371aaf85d25b47cb018fdb3357fcab538402ef6ae7f22e8441554b54b6e284a0"
+    },
+    {
+      "file": "tests/v7-depth-browser.cjs",
+      "pass": true,
+      "code": 0,
+      "sha256": "391a5bcd6422f390974479759735e39729dfdc30e4398ea3c9c1a42d97ca408a"
+    },
+    {
+      "file": "tests/v7-depth-cards.cjs",
+      "pass": true,
+      "code": 0,
+      "sha256": "e66bfcf0ec996b46dc49428732ff750f9f5f1b6e3a0828a97756644483ead1f2"
+    },
+    {
+      "file": "tests/v7-depth-fullscreen.cjs",
+      "pass": true,
+      "code": 0,
+      "sha256": "2d8411d5718002aa7f93008aec57b75a5a6da9ce8f12faa27a339e007bdb86b6"
+    },
+    {
+      "file": "tests/v7-depth-integration.cjs",
+      "pass": true,
+      "code": 0,
+      "sha256": "5060a4b70896476ed4a667811d9189e75ee9c4545bbf7a9c4d05799396ec1cf7"
+    },
+    {
+      "file": "tests/v7-depth-legacy.cjs",
+      "pass": true,
+      "code": 0,
+      "sha256": "890bb1dcb66f29280828098c2e7d276f3fe4024347e40941154f4e33830f033e"
+    },
+    {
+      "file": "tests/v7-depth-simulate.cjs",
+      "pass": true,
+      "code": 0,
+      "sha256": "06cb278001c84c4bacd174459ce354c850b56cf65262f669bb09473b3d1938a1"
+    },
+    {
+      "file": "tests/v7-depth-world.cjs",
+      "pass": true,
+      "code": 0,
+      "sha256": "bbc47120eb1af6b16a47149394f7be46394cfd56e5ffd49c287f7b652a77dd83"
+    },
+    {
+      "file": "tests/v7-merge-hooks.cjs",
+      "pass": true,
+      "code": 0,
+      "sha256": "3ead4bf47b8c53f89f0da5d049e4f06d5c75af91fae47f1de189f8522573a17a"
+    },
+    {
+      "file": "tests/v7-perf-fx.cjs",
+      "pass": true,
+      "code": 0,
+      "sha256": "b976e243249601d5fc90a13845033f7a59dcfe8242061815399f3bfdeb87184a"
+    },
+    {
+      "file": "tests/v7-perf-smoke.cjs",
+      "pass": true,
+      "code": 0,
+      "sha256": "79b50c4bea5b43e49c9e5bf90226608ca777e875f8d9929c84f08f42d236a9db"
+    },
+    {
+      "file": "tests/v7-perf.cjs",
+      "pass": true,
+      "code": 0,
+      "sha256": "3c13bdf2498deeb0af97aea4f42dea67f36894881bc7cb638ae1d25df5710fa1"
+    },
+    {
+      "file": "tools/v19-depth-capture.cjs",
+      "pass": true,
+      "code": 0,
+      "sha256": "1916c2e8cd8a992e51685de752371c5c4dea9553955af5f2faf8e5f5bf1a340b"
+    },
+    {
+      "file": "tools/v19-depth-checks.cjs",
+      "pass": true,
+      "code": 0,
+      "sha256": "c8c3858fda6541a9ab505c18ce6415e0a9268fdb9a01c9be83bacf7dfe198ab4"
+    },
+    {
+      "file": "tools/v19-depth-compatibility.cjs",
+      "pass": true,
+      "code": 0,
+      "sha256": "43abab16f2059702f2e5904d193f880d30f4740cb0282ed0014b9a1d9d1bae61"
+    },
+    {
+      "file": "tools/v19-depth-offline.cjs",
+      "pass": true,
+      "code": 0,
+      "sha256": "df5725b2fc51a74bd1148b3a33ba1cfa5182c0bdc6d98d3ca093a7e4facbc880"
+    },
+    {
+      "file": "tools/v19-depth-regression.cjs",
+      "pass": true,
+      "code": 0,
+      "sha256": "a9116806a1f3fb186dcfd9642c056c366ca59814f54233e29c7fa00a9e649608"
+    },
+    {
+      "file": "tools/v19-depth-resume-audit.cjs",
+      "pass": true,
+      "code": 0,
+      "sha256": "b5c2d22ff6c04097b23d1ef3c3b3fec5e27ac4cfd4bd49bddae2395af0aa68f0"
+    },
+    {
+      "file": "tools/v19-depth-simulate.cjs",
+      "pass": true,
+      "code": 0,
+      "sha256": "3f9a22eb54796ca8b4a8160debf891d94828292f5633961d0b08f4bef34bfb98"
+    }
+  ],
+  "python": {
+    "pass": true,
+    "files": "2",
+    "error": ""
+  }
+}

@@ -26,13 +26,16 @@
   ['pulseward','燃脉护符','⬡','本回合先燃牌并实际转化触发余烬脉冲时，获得3格挡；每回合限一次。','稀有'],
   ['returnquill','回页羽签','⌑','本回合完成脉回收束时，抽1张牌；每回合限一次。','稀有'],
   ['fuelgasket','燃脉扣','⬡','本回合先燃牌并实际转化触发余烬脉冲时，获得2格挡；每回合限一次。','普通'],
-  ['ashpendulum','回火摆','◌','本回合先燃牌、实际转化触发脉冲并成功回收燃牌后，获得1余烬；每回合限一次。','稀有']
+  ['ashpendulum','回火摆','◌','本回合先燃牌、实际转化触发脉冲并成功回收燃牌后，获得1余烬；每回合限一次。','稀有'],
+  ['ashcompass','灰序罗针','⌖','本回合先燃牌、成功回收，再实际转化触发脉冲时，获得2格挡，并使已中毒敌人各再中毒1层；每回合限一次。','普通'],
+  ['wickratchet','续芯棘轮','⚙','本回合完成脉回收束后，下一次燃牌额外获得1余烬和3格挡；每回合限一次。','稀有']
  );
  E.relics=Object.fromEntries(data.map(([id,name,icon,desc,rarity,shopDiscount,removeDiscount])=>[id,{id,name,icon,desc,rarity,shopDiscount:shopDiscount||0,removeDiscount:removeDiscount||0}]));
 
+ for(const id of ['ashcompass','wickratchet'])E.relics[id].v19Relic=true;
  E.relicFamilies={
-  ember:{name:'炉火',members:['emberpin','cinderseal','twinbell','mothwing','emberloom','ashscribe','coalclip','coalreader','phoenixquill','embersieve','retortseal','embercasket','pulsebell','loopcinder','ashdial','cinderstamp','wickrelay','ashledger','ashpendulum']},
-  poison:{name:'青蛊',members:['jadejar','venombead','sporecharm','mouldwick','greenledger','venompress','pulsefuse']},
+  ember:{name:'炉火',members:['emberpin','cinderseal','twinbell','mothwing','emberloom','ashscribe','coalclip','coalreader','phoenixquill','embersieve','retortseal','embercasket','pulsebell','loopcinder','ashdial','cinderstamp','wickrelay','ashledger','ashpendulum','wickratchet']},
+  poison:{name:'青蛊',members:['jadejar','venombead','sporecharm','mouldwick','greenledger','venompress','pulsefuse','ashcompass']},
   guard:{name:'铸铁',members:['thornring','wardknot','mirrorplate','threadring','cindertray','moonpearl','returnclasp','ironloom','salvagescale','returncounter','pulseanchor','fuelgasket']}
  };
  E.relicSynergies=[
@@ -117,8 +120,10 @@
   pulseward:[{event:'play',when:'fuelledPulse',effects:[{kind:'block',n:3}]}],
   returnquill:[{event:'recover',when:'pulseReturn',effects:[{kind:'draw',n:1}]}],
   fuelgasket:[{event:'play',when:'fuelledPulse',effects:[{kind:'block',n:2}]}],
-  ashpendulum:[{event:'recover',when:'pulseReturn',effects:[{kind:'ember',n:1}]}]
+  ashpendulum:[{event:'recover',when:'pulseReturn',effects:[{kind:'ember',n:1}]}],
+  ashcompass:[{event:'play',when:'recoveredFuelPulse',effects:[{kind:'block',n:2},{kind:'poisonExisting',n:1}]}],
+  wickratchet:[{event:'burn',when:'afterPulseReturn',effects:[{kind:'ember',n:1},{kind:'block',n:3}]}]
  };
- const mechanics={glassmask:'fullHealthAttack',jadejar:'firstPoison',lastpage:'fatalRescue',nightseed:'restHeal',wardknot:'retainBlock',teacup:'eventHeal',mirrorplate:'firstHitReduction',hollowflute:'emptyHandBlock',obsidian:'firstBurnWeak',silverhook:'shopDiscount',tallyhook:'shopDiscount',pulsebell:'pulseReturn',loopcinder:'afterPulseFuel',ashdial:'recoveredPulse',cinderstamp:'recoveredFuelPulse',pulsefuse:'pulsePoison',returncounter:'recoveredFuelPulse',wickrelay:'afterFuelConversion',pulseanchor:'pulseReturn',ashledger:'firstEmberSpend',pulseward:'fuelledPulse',returnquill:'pulseReturn',fuelgasket:'fuelledPulse',ashpendulum:'pulseReturn'};
+ const mechanics={glassmask:'fullHealthAttack',jadejar:'firstPoison',lastpage:'fatalRescue',nightseed:'restHeal',wardknot:'retainBlock',teacup:'eventHeal',mirrorplate:'firstHitReduction',hollowflute:'emptyHandBlock',obsidian:'firstBurnWeak',silverhook:'shopDiscount',tallyhook:'shopDiscount',pulsebell:'pulseReturn',loopcinder:'afterPulseFuel',ashdial:'recoveredPulse',cinderstamp:'recoveredFuelPulse',pulsefuse:'pulsePoison',returncounter:'recoveredFuelPulse',wickrelay:'afterFuelConversion',pulseanchor:'pulseReturn',ashledger:'firstEmberSpend',pulseward:'fuelledPulse',returnquill:'pulseReturn',fuelgasket:'fuelledPulse',ashpendulum:'pulseReturn',ashcompass:'recoveredFuelPulse',wickratchet:'afterPulseReturn'};
  for(const [id,r] of Object.entries(E.relics)){r.hooks=hooks[id]||[];r.mechanic=mechanics[id]||null;}
 })(window.ES);

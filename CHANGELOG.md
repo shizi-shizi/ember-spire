@@ -1,5 +1,13 @@
 # Changelog
 
+## 19.0.0 · v19 — 2026-12-22
+
+- Added six character cards, two relics, two events, and two enemies. Totals are 173 cards, 71 relics, 48 events (45 codex entries and three conditional vows), 46 enemies, and three characters; save schema remains 3. Saves from v1–v18 migrate and continue.
+- Added the V19 codex counter, the 脉回余响 milestone, and a persistent next discovery target. 灰序罗针 rewards recovery before a pulse; 续芯棘轮 rewards a complete pulse-return and grants one extra burn that turn. 返灰甲 and 脉序监印 react to the sequence.
+- Refined card illustration scale, character and enemy separation, codex navigation, event choice sizing, and combat lighting. Reduced-motion behavior and offline synthesized audio remain in place.
+- Fixed-seed balance simulation cleared 523 of 1,200 runs (43.58%) with zero timeouts. Save schema remains 3.
+- Integration evidence, source and single-file hashes, before/after screenshots, migration coverage, audio measurements, serial frame samples, and the model record are indexed in STATUS.md.
+
 ## 18.0.0 · v18 — 2026-12-22
 
 - Added six character cards, two relics, two events, and two enemies. Totals are 167 cards, 69 relics, 46 events (43 codex entries and three conditional vows), 44 enemies, and three characters; save schema remains 3. Saves from v1–v17, including v2.1, migrate and continue in both editions.

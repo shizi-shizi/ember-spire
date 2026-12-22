@@ -2,9 +2,9 @@
 
 An original offline Chinese deckbuilding roguelike about a tower powered by burned memories. Choose a route through two acts, build around three card traditions, and decide which memories to keep, burn, or recover.
 
-**v18 · 18.0.0** adds six character cards, two relics, two events, and two enemies. The release contains 167 cards, 69 relics, 46 events, 44 enemies, and three characters while retaining save schema 3. 燃脉扣 and 回火摆 reward burn → pulse → recovery sequences; 噬脉蛾 and 烬脉巡官 react to their order. The release also refines compact combat layout, layered feedback, and local synthesized audio. Saves from v1–v17 remain playable.
+**v19 · 19.0.0** adds six character cards, two relics, two events, and two enemies. The release contains 173 cards, 71 relics, 48 events, 46 enemies, and three characters while retaining save schema 3. 灰序罗针 and 续芯棘轮 reward different burn → pulse → recovery orders; 返灰甲 and 脉序监印 respond to them. V19 discovery progress and the 脉回余响 milestone preserve earlier codex progress. Saves from v1–v18 remain playable.
 
-[Play in your browser](https://shizi-shizi.github.io/ember-spire/) · [Open the v18 single file](https://shizi-shizi.github.io/ember-spire/versions/v18.html)
+[Play in your browser](https://shizi-shizi.github.io/ember-spire/) · [Open the v19 single file](https://shizi-shizi.github.io/ember-spire/versions/v19.html)
 
 ![Combat in the first act, with enemy intents and five playable cards](docs/screenshots/v9-battle-844x390.webp)
 
@@ -12,9 +12,9 @@ An original offline Chinese deckbuilding roguelike about a tower powered by burn
 
 ## Play
 
-For offline play, open `index.html` with the project folders beside it, or save and open just [versions/v18.html](versions/v18.html). The single file is byte-identical to `dist/ember-spire-single.html`. Saves and preferences stay in your browser. For an existing save, use the same browser profile and site or local file location. Browser storage for `file://` URLs varies by browser.
+For offline play, open index.html with the project folders beside it, or save and open just [versions/v19.html](versions/v19.html). The single file is byte-identical to dist/ember-spire-single.html. Saves and preferences stay in your browser. For an existing save, use the same browser profile and site or local file location. Browser storage for file URLs varies by browser.
 
-Each act has 12 floors. The game includes **167 cards, three characters, 44 enemies, 69 relics, and 46 events**. Ascension I–V unlocks progressively. The latest 20 runs retain seeds and build recaps.
+Each act has 12 floors. The game includes **173 cards, three characters, 46 enemies, 71 relics, and 48 events**. Ascension I–V unlocks progressively. The latest 20 runs retain seeds and build recaps.
 
 ## Controls and weekly play
 
@@ -26,6 +26,7 @@ Each act has 12 floors. The game includes **167 cards, three characters, 44 enem
 - **回脉账笺** supports burn → pulse → recovery; **灰序回函** and **燃痕签** reward recovery before the pulse. Against **回账灯吏**, a successful recovery after the pulse removes its newly gained charge.
 - **燃脉护符** grants block after a turn's first burn-fed pulse; **回页羽签** draws after a completed pulse-return. The **灰线游灯** changes its guard response based on whether recovery came before or after the pulse. The elite **回页征收官** can be discharged by a successful recovery after its burn-fed pulse, then raises a guard.
 - **燃脉扣** grants two block for the turn's first burn-fed pulse; **回火摆** returns one ember after the turn's first complete pulse-return. Recover before a pulse to stop **噬脉蛾** stealing ember; complete a pulse-return to remove **烬脉巡官**'s pulse shield. Discover all six V18 character cards to earn **回潮六拍**.
+- **灰序罗针** rewards recovering a burned card before the pulse; **续芯棘轮** rewards completing a pulse-return, then grants one extra burn that turn. **返灰甲** and **脉序监印** adjust their guard or charge when that sequence completes. Discover all six V19 character cards to earn **脉回余响**.
 - Check the map for elite and boss modifiers. Tap a relic or an active combination in battle to see its effect. Rest to heal, upgrade, or temper.
 - After collecting a boss reward, choose one of three vows. **继续旅程** on a vow screen takes the third option, **铁誓**. The final vow restores 20 HP before the guardian fight. Review vows and relic combinations in the run recap.
 - **本周燃痕挑战** uses a fixed seed that changes each Monday at 00:00 UTC. Choose any unlocked character at ordinary difficulty and retry the week. Attempts, wins, best progress, fuelled turns, pulse loops, and pulse returns stay on this device for the latest 12 weeks. A saved challenge keeps its original week through reload or a week rollover.
@@ -37,26 +38,21 @@ Run from the project root with Python 3 and Node.js. The build uses lossless DEF
 
     node tests/engine.test.cjs
     node tests/assets.test.cjs
-    python3 build.py --output dist/ember-spire-single.html --report reports/v18-integration-build.json
-    cp dist/ember-spire-single.html versions/v18.html
-    cmp dist/ember-spire-single.html versions/v18.html
+    python3 build.py --output dist/ember-spire-single.html --report reports/v19-integration-build.json
+    cp dist/ember-spire-single.html versions/v19.html
+    cmp dist/ember-spire-single.html versions/v19.html
 
 The browser checks use Playwright with Chromium installed under the local test environment. Set it up once with `npm install --prefix .tools playwright` and `.tools/node_modules/.bin/playwright install chromium`.
 
-    node tests/browser.cjs index.html v18-integration-browser-folder-final
-    node tests/browser.cjs dist/ember-spire-single.html v18-integration-browser-single-final
-    V18_COMPAT_STAGE=migration node tests/v18-compatibility.cjs
-    V18_COMPAT_STAGE=orientation node tests/v18-compatibility.cjs
-    V18_SHOT_TAG=after node tools/v18-integration-presentation.cjs
-    python3 tools/v18-integration-screenshot-audit.py
-    V17_AUDIO_REPORT=reports/v18-integration-audio-folder.json node tools/v17-audio-measure.cjs
-    V17_AUDIO_REPORT=reports/v18-integration-audio-single.json node tools/v17-audio-measure.cjs dist/ember-spire-single.html
-    ART_PERF_REPORT=reports/v18-integration-frame-budget-attempt1.json ART_PERF_GATE_SECONDS=90 node tools/v18-integration-perf.cjs after dist/ember-spire-single.html
+    node tools/v19-depth-simulate.cjs 1200
+    V19_DEPTH_COMPAT_STAGE=integration node tools/v19-depth-compatibility.cjs index.html versions/v19.html
+    node tools/v19-depth-offline.cjs versions/v19.html
+    V19_AUDIO_REPORT=reports/v19-integration-audio-folder.json node tools/v19-audio-measure.cjs index.html
+    V19_AUDIO_REPORT=reports/v19-integration-audio-single.json node tools/v19-audio-measure.cjs versions/v19.html
 
-Release evidence is indexed in [STATUS.md](STATUS.md): engine and asset checks, legacy migration and continued play in both editions, offline request checks, programmatically audited screenshots, portrait pause and recovery, audio measurements, and serial frame measurements with host load and CPU pressure recorded.
-Screenshot reports retain local before/after paths under `shots/`; these images are not committed. The screenshot audit requires the retained v17 before captures.
+Release evidence is indexed in [STATUS.md](STATUS.md): engine and asset checks, legacy migration and continued play in both editions, offline request checks, reviewed before/after screenshots, portrait pause and recovery, audio measurements, and serial frame measurements with host load and CPU pressure recorded. The v19 before/after combat captures and lane evidence are archived under shots/.
 
-The [fixed-seed simulation](reports/v18-depth-balance.json) records **463 of 1,200 runs (38.58%)** with zero timeouts. The 25–45% target applies to this scripted policy. Final single-file frame measurements and folder/single synthesized-audio measurements are recorded in [STATUS.md](STATUS.md) and the v18 integration reports; no subjective listening test was performed.
+The [fixed-seed simulation](reports/v19-depth-balance.json) records **523 of 1,200 runs (43.58%)** with zero timeouts. The 25–45% target applies to this scripted policy. Final single-file frame measurements and folder/single synthesized-audio measurements are recorded in [STATUS.md](STATUS.md) and the v19 integration reports; audio was measured programmatically.
 
 ## Credits and licenses
 
@@ -68,4 +64,4 @@ No project-wide reuse license has been assigned. Rules, writing, original SVG ar
 | tsParticles | 4.6.0 | MIT | Local particle library with compositor fallback |
 | Tone.js | 15.1.22 | MIT | Legacy library for compatibility with native Web Audio playback |
 
-Runtime files and notices are bundled locally. See [`vendor/LICENSES.md`](vendor/LICENSES.md). No runtime library was added for v18.
+Runtime files and notices are bundled locally. See [vendor/LICENSES.md](vendor/LICENSES.md). V19 adds no runtime library or external asset dependency.

@@ -1,6 +1,6 @@
 (function () {
   'use strict';
-  const E = window.ES = { VERSION: '18.0.0', SAVE_VERSION: 3, ACT_ROWS: 12 };
+  const E = window.ES = { VERSION: '19.0.0', SAVE_VERSION: 3, ACT_ROWS: 12 };
   E.ASCENSION_MODIFIERS = [
     '普通难度。精英与塔主各有一个词缀，路线提前揭示。击败塔主后须立约。',
     '敌人生命提高10%。',
@@ -9,7 +9,7 @@
     '敌人生命与攻击伤害提高10%，每幕少一个歇脚点并增加一个精英节点，荆衣、催漏、纸税和隔火强化。',
     '敌人生命与攻击伤害提高10%，每幕少一个歇脚点并增加一个精英节点。塔主二相攻击额外+2、灼烧意图+1，全部词缀强化，起始牌组加入「残忆」。'
   ];
-  E.balance={hp:[1.04,1.56],attack:[1,1.3],bossHp:1.5,bossAttack:1.28};
+  E.balance={hp:[1.04,1.56],attack:[1,1.3],bossHp:1.5,bossAttack:1.30};
   E.clamp = (v, a, b) => Math.max(a, Math.min(b, v));
   E.rand = r => { r.rng = (Math.imul(r.rng, 1664525) + 1013904223) >>> 0; return r.rng / 4294967296; };
   E.weekKey = (date=new Date()) => { const d=new Date(date);d.setUTCHours(0,0,0,0);d.setUTCDate(d.getUTCDate()-((d.getUTCDay()+6)%7));return d.toISOString().slice(0,10); };

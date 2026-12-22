@@ -1,0 +1,41 @@
+{
+  "created": "2026-12-22T11:30:16.344378+00:00",
+  "method": "Recovered r1 observations; no folder rerun. Raw successful folder JSON was overwritten by a later interrupted run. Recovered metrics are transcript evidence, not a reconstructed raw measurement.",
+  "sourceLog": "../../codex-v19-audio-r1.log",
+  "sourceLogSha256": "5e745f6589d0785f00cff004ae3d8c94be5667300700f90b66476faa3cffedad",
+  "observedCreated": "2026-12-22T10:51:41.211Z",
+  "observedPass": true,
+  "sceneCount": 11,
+  "transitionCount": 110,
+  "cueCount": 42,
+  "stateSpreadDb": 0.3913,
+  "maxTransitionStepDb": 1.7602,
+  "external": [],
+  "failed": [],
+  "errors": [],
+  "rawSuccessfulReportAvailable": false,
+  "interruptedReport": "reports/v19-audio-measure-folder.json",
+  "excerpts": [
+    {
+      "lines": [
+        5627,
+        5627
+      ],
+      "text": "2026-12-22T10:51:41.211Z True 0.3913 1.7602"
+    },
+    {
+      "lines": [
+        5648,
+        5654
+      ],
+      "text": " succeeded in 6ms:\ncreated= 2026-12-22T10:51:41.211Z pass= True counts= 11 110 42\nspread= 0.3913 step= 1.7602\narrays= {'external': 0, 'failed': 0, 'errors': 0, 'sceneThemeContour': 4, 'cueHookProbe': 13, 'hookCoverage': 19, 'states': 11, 'sceneMaxVolume': 11, 'sounds': 42, 'roleMotifs': 3, 'specialLayers': 6, 'distinctCues': 24, 'hitTiers': 4, 'loopContinuity': 11, 'transitions': 110, 'stress': 3, 'silentPeaks': 3}\npriority= {'click': True, 'select': True, 'lowAfterSelect': False, 'cancelAfterSelect': False, 'error': True, 'duplicateError': False, 'lowAfterError': False}\nerrors= 0 external= 0 failed= 0\n    PID    PPID STAT     ELAPSED %CPU   RSS COMMAND"
+    },
+    {
+      "lines": [
+        5663,
+        5663
+      ],
+      "text": "folder 完整矩阵通过：11 场景、110 转场、42 个 cue，RMS跨度 0.3913 dB，最大转场步进 1.7602 dB；均优于 v18 的 1.448/2.1179 dB。42 cue 的峰值/频谱、11 个循环、分层、变化度和静音断言通过，外网/失败请求/页面错误均为 0。现在串行开始 single。"
+    }
+  ]
+}

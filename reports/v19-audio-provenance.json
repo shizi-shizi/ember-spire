@@ -1,0 +1,48 @@
+{
+  "created": "2026-12-22T11:41:57.464828+00:00",
+  "method": "Reuse completed r1 build and tests; decode the package and compare every bundled JS source. Compare all non-audio JS, CSS and assets to v18. Python AST check creates no cache files.",
+  "single": "shots/v19-audio/build/ember-spire-v19.html",
+  "bytes": 5117951,
+  "sha256": "bcee9d6c639adb768884361faf5580db9dca30aa96142a97fec2d2e3322f6082",
+  "buildReportMatches": true,
+  "sourceScripts": [
+    "vendor/gsap.min.js",
+    "vendor/tsparticles.bundle.min.js",
+    "vendor/Tone.js",
+    "js/core.js",
+    "js/data/cards.js",
+    "js/data/characters.js",
+    "js/data/enemies.js",
+    "js/data/relics.js",
+    "js/data/events.js",
+    "js/cards.js",
+    "js/enemies.js",
+    "js/map.js",
+    "js/relics.js",
+    "js/events.js",
+    "js/combat.js",
+    "js/storage.js",
+    "js/audio.js",
+    "js/fx.js",
+    "js/ui.js",
+    "js/autotest.js"
+  ],
+  "sourceJsByteEquality": true,
+  "sourceAudioSha256": "e8c3d377d5a0bfa27919d1fcd43ed7455c791a3857b75db48850ae5d96557c33",
+  "v18AudioSha256": "945e9b74bb58fbf44da63835c604af1ebb2f553d1846ad51ef21ee5e7490ed49",
+  "onlyAudioJsChangedFromV18": true,
+  "allOtherJsEqualV18": true,
+  "cssEqualV18": true,
+  "assetsAliasesAndBackgroundsEqualV18": true,
+  "reusedNodeTests": {
+    "report": "reports/v19-audio-existing-tests.json",
+    "pass": true,
+    "logHashesValid": true
+  },
+  "pythonSyntax": {
+    "checked": 49,
+    "failures": [],
+    "pass": true
+  },
+  "pass": true
+}

@@ -16,10 +16,9 @@
   const c=raw&&raw.codex&&typeof raw.codex==='object'?raw.codex:{};
   return {milestones:new Set(Array.isArray(c.milestones)?c.milestones:[]),cards:new Set(Array.isArray(c.cards)?c.cards:[]),relics:new Set(Array.isArray(c.relics)?c.relics:[]),events:new Set(Array.isArray(c.events)?c.events:[]),enemies:new Set(Array.isArray(c.enemies)?c.enemies:[])};
  })();
- // One 120 BPM transport. Shared voices keep their phase across all seven mixes.
- // v17 keeps the two-bar transport while extending the crossfade window. The
- // longer overlap preserves the shared motif when a coarse UI scene changes.
- const BAR=2,FADE=1.24,MUSIC_GAIN=1.4,SFX_GAIN=2.7;
+ // One 120 BPM transport keeps the eleven mixes in phase. The scene decorations
+ // share the same contour; their rhythm, timbre and register carry the setting.
+ const BAR=2,FADE=1.36,MUSIC_GAIN=1.4,SFX_GAIN=2.7;
  const stems=['hearth','flute','lute','drums','strings','horn','pulse','chimes','motif','eliteLayer','bossLayer','ambient','roleLayer'];
  const scenes={
   menu:   [1,   1,   .12, 0,   0,   0,   0,  .12, .48, 0,   0,   .48, .1],
@@ -48,21 +47,25 @@
  };
  const characterNames=new Set(Object.keys(characterMotifs));
  const ambientKinds={menu:'hearth-bell',map:'wind-bell',shop:'coin-hearth',event:'whisper-wind',battle:'hearth-wind',elite:'wind-metal',boss:'deep-wind',lowHP:'wind-pulse',victory:'hearth-bell',settlement:'dawn-bell',codex:'paper-bell'};
+ const sceneThemeContour=Object.freeze([12,19,24,19]);
  const sceneMotifs={
-  menu:{steps:[0,2,5,7],notes:[19,24,22,31],wave:'sine',gain:.023},
-  map:{steps:[0,1.5,4.5,6.5],notes:[12,16,19,24],wave:'triangle',gain:.026},
-  shop:{steps:[0,.75,3.5,6],notes:[19,24,28,31],wave:'sine',gain:.031},
-  event:{steps:[0,3,4,7],notes:[7,12,10,5],wave:'triangle',gain:.026},
-  victory:{steps:[0,2,4,7],notes:[19,24,31,36],wave:'sine',gain:.03},
-  settlement:{steps:[0,1.5,4,6,7],notes:[12,19,24,31,36],wave:'sine',gain:.031},
-  codex:{steps:[0,2.5,3.5,7],notes:[12,14,19,24],wave:'sine',gain:.029}
+  menu:{steps:[0,2,5,7],notes:sceneThemeContour,wave:'sine',gain:.023},
+  map:{steps:[0,1.5,4.5,6.5],notes:sceneThemeContour,wave:'triangle',gain:.026},
+  shop:{steps:[0,.75,3.5,6],notes:sceneThemeContour,wave:'sine',gain:.031},
+  event:{steps:[0,3,4,7],notes:sceneThemeContour,wave:'triangle',gain:.026},
+  victory:{steps:[0,2,4,7],notes:sceneThemeContour,wave:'sine',gain:.03},
+  settlement:{steps:[0,1.5,4,6,7],notes:[...sceneThemeContour,12],wave:'sine',gain:.031},
+  codex:{steps:[0,2.5,3.5,7],notes:sceneThemeContour,wave:'sine',gain:.029}
  };
  const sharedMotif={steps:[0,2,4,6],notes:[0,7,12,7],wave:'triangle',gain:.0085};
- const combatIntensity={battle:1,lowHP:1.07,elite:1.14,boss:1.22};
+ const combatIntensity={battle:1,lowHP:1.07,elite:1.16,boss:1.26};
+ const sceneTrimDb={menu:-.2,map:.1,shop:-.55,event:.2,battle:.5,elite:.4,boss:-.1,lowHP:.05,victory:-.1,settlement:-.4,codex:.45};
  const combatStemIndices=[3,4,5,6,9,10];
  function sceneMix(name){
   const mix=scenes[name].slice(),intensity=combatIntensity[name]||1;
   if(intensity!==1)for(const index of combatStemIndices)mix[index]*=intensity;
+  const trim=Math.pow(10,sceneTrimDb[name]/20);
+  for(let i=0;i<mix.length;i++)mix[i]*=trim;
   return mix;
  }
  const normalizeScene=name=>name==='low-HP'||name==='low-hp'?'lowHP':
@@ -191,14 +194,15 @@
   if(sceneTune)sceneTune.notes.forEach((interval,j)=>note('chimes',sceneTune.steps[j],interval,.24,sceneTune.gain,{type:sceneTune.wave,attack:.012,decay:.14,sustain:.11,release:.2,filter:true,cutoff:2300,cutoffEnd:1280}));
   if(track.name==='elite'){
    const intensity=combatIntensity.elite;
-   [0,3,6].forEach((step,j)=>note('eliteLayer',step,[0,7,10][j],.38,.024*intensity,{type:'sawtooth',attack:.025,decay:.16,sustain:.3,release:.2,filter:true,cutoff:980,cutoffEnd:420,detune:-11}));
+   [0,3,6].forEach((step,j)=>note('eliteLayer',step,[0,7,12][j],.38,.024*intensity,{type:'sawtooth',attack:.025,decay:.16,sustain:.3,release:.2,filter:true,cutoff:980,cutoffEnd:420,detune:-11}));
    breath('eliteLayer',1.5,.18,.025*intensity,980);breath('eliteLayer',5.5,.18,.025*intensity,1260);
    [1.5,5].forEach((step,j)=>note('eliteLayer',step,[12,17][j],.2,.018*intensity,{type:'triangle',attack:.012,decay:.08,sustain:.18,release:.14,filter:true,cutoff:2100,cutoffEnd:760,detune:11}));
    [1.5,5.5].forEach((step,j)=>note('eliteLayer',step,[26,29][j],.24,.013*intensity,{type:'sine',attack:.003,decay:.12,sustain:.035,release:.12,filter:true,cutoff:4200,cutoffEnd:2450,detune:j?9:-9}));
   }
   if(track.name==='boss'){
    const intensity=combatIntensity.boss;
-   [0,2,4,6].forEach((step,j)=>note('bossLayer',step,[0,7,12,5][j],.46,.03*intensity,{type:'sawtooth',freq:semitone(root-12+[0,7,12,5][j]),endFreq:semitone(root-14+[0,7,12,5][j]),attack:.035,decay:.18,sustain:.46,release:.22,filter:true,cutoff:720,cutoffEnd:290,detune:-8}));
+   [0,2,4,6].forEach((step,j)=>note('bossLayer',step,[0,7,12,7][j],.46,.03*intensity,{type:'sawtooth',freq:semitone(root-12+[0,7,12,7][j]),endFreq:semitone(root-14+[0,7,12,7][j]),attack:.035,decay:.18,sustain:.46,release:.22,filter:true,cutoff:720,cutoffEnd:290,detune:-8}));
+   if(i%2===1)[1,5].forEach((step,j)=>note('bossLayer',step,[24,19][j],.28,.006*intensity,{type:'sine',attack:.014,decay:.12,sustain:.08,release:.22,filter:true,cutoff:1850,cutoffEnd:920}));
    breath('bossLayer',1.25,.32,.034*intensity,330);breath('bossLayer',5.25,.32,.034*intensity,280);
    [1,3,5,7].forEach((step,j)=>note('bossLayer',step,[12,5,7,0][j],.24,.019*intensity,{type:'triangle',freq:semitone(root-24+[12,5,7,0][j]),endFreq:semitone(root-26+[12,5,7,0][j]),attack:.022,decay:.12,sustain:.28,release:.18,filter:true,cutoff:540,cutoffEnd:240,detune:5}));
    [.75,4.75].forEach((step,j)=>note('bossLayer',step,[17,19][j],.3,.016*intensity,{type:'triangle',freq:semitone(root-12+[17,19][j]),endFreq:semitone(root-14+[15,17][j]),attack:.02,decay:.11,sustain:.15,release:.14,filter:true,cutoff:960,cutoffEnd:430,detune:j?3:-4}));
@@ -325,11 +329,11 @@
 
  const sfxAlias={card:'cardPlay',draw:'cardDraw',click:'uiClick',ui:'uiClick',hover:'uiHover',select:'uiSelect',cancel:'uiCancel',error:'uiError','shield-break':'shieldBreak',blockBreak:'shieldBreak','block-crack':'blockCrack',transform:'transmute',conversion:'transmute',phase:'phaseShift','phase-transition':'phaseShift',rekindle:'rekindle','ember-loop':'rekindle','ember-pulse':'emberPulse','pulse-milestone':'pulseMilestone','rekindle-milestone':'rekindleMilestone','new-content':'contentReveal','content-reveal':'contentReveal','pulse-bell':'pulseBell','loop-cinder':'loopCinder','ash-dial':'ashDial',relic:'relicTrigger','relic-trigger':'relicTrigger','relic-loop':'relicLoop','weekly-challenge':'weeklyChallenge','ambient-hearth':'ambientHearth','ambient-wind':'ambientWind','ambient-bell':'ambientBell'};
  const uiCueSemantics=Object.freeze({
-  uiHover:{family:'ui-hover',gap:.075,priority:0},
-  uiClick:{family:'ui-action',gap:.052,priority:0},
-  uiSelect:{family:'ui-action',gap:.052,priority:2},
-  uiCancel:{family:'ui-action',gap:.052,priority:2},
-  uiError:{family:'ui-error',gap:.09,priority:3}
+  uiHover:{family:'ui-hover',gap:.075,priorityWindow:.09,priority:0},
+  uiClick:{family:'ui-action',gap:.052,priorityWindow:.09,priority:0},
+  uiSelect:{family:'ui-action',gap:.052,priorityWindow:.09,priority:3},
+  uiCancel:{family:'ui-action',gap:.052,priorityWindow:.09,priority:2},
+  uiError:{family:'ui-error',gap:.09,priorityWindow:.09,priority:4}
  });
  const varied=new Set(['hit','block','slash','shieldBreak','blockCrack','death','burn','fire','poison','cardPlay','cardDraw','uiClick','uiHover','uiSelect','uiCancel','uiError','heal','ultimate','victory','defeat','transmute','rekindle','relicTrigger','relicLoop','emberPulse','weeklyChallenge','ambientHearth','ambientWind','ambientBell','eliteAccent','bossAccent','combo','phaseShift','pulseMilestone','rekindleMilestone','contentReveal','pulseBell','loopCinder','ashDial']);
  const variations=new WeakMap(),lastCue=new Map(),customSfx=new Map();
@@ -618,6 +622,7 @@
   get character(){return requestedCharacter;},
   get intensityProfile(){return combatIntensity[requestedScene]||1;},
   get themeMotif(){return sharedMotif;},
+  get sceneThemeContour(){return sceneThemeContour.slice();},
   get layers(){return activeTrack?Object.fromEntries(stems.map(k=>[k,activeTrack.nodes[k].gain.value])):{};},
   get started(){return started;},
   get muted(){return muted;},set muted(v){setMuted(v);},
@@ -661,15 +666,19 @@
     // Merge same-frame area hits and the UI + FX ultimate pair. Keep real volleys.
     const semantic=uiCueSemantics[key],uiAction=!!semantic,family=semantic?.family||key;
     const gap=semantic?.gap||(key==='ultimate'?.18:.032);
-    const previous=lastCue.get(family),priority=semantic?.priority||0;
+    const previous=lastCue.get(family),previousUi=uiAction?lastCue.get('ui-priority'):null,priority=semantic?.priority||0;
     const withinGap=!!previous&&now-previous.at<gap;
+    const withinPriorityWindow=!!previousUi&&now-previousUi.at<(semantic?.priorityWindow||.09);
     if(withinGap&&priority<=previous.priority)return false;
+    if(withinPriorityWindow&&priority<previousUi.priority)return false;
     const targets=uiAction?[]:null;activeCueCapture=targets;
     let scheduled=false;
     try{scheduled=scheduleSfx(ctx,sfxBus,key,now+.005,null,undefined,options);}
     finally{activeCueCapture=null;}
     if(!scheduled)return false;
-    if(withinGap&&priority>previous.priority)for(const target of previous.targets||[]){
+    const superseded=withinPriorityWindow&&priority>previousUi.priority?previousUi:
+     withinGap&&priority>previous.priority?previous:null;
+    if(superseded)for(const target of superseded.targets||[]){
      try{
       const param=target.gain;param.cancelScheduledValues(now);
       param.setValueAtTime(Math.max(.0001,param.value),now);
@@ -677,7 +686,7 @@
      }catch(e){}
     }
     const record={at:now,priority,targets:targets||[]};
-    lastCue.set(key,record);lastCue.set(family,record);return true;
+    lastCue.set(key,record);lastCue.set(family,record);if(uiAction)lastCue.set('ui-priority',record);return true;
    }catch(e){return false;}
   },
   duck(level,duration){try{return duckMusic(level,duration);}catch(e){return false;}},

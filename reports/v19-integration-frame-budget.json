@@ -1,0 +1,202 @@
+{
+  "created": "2026-12-22T13:21:54.755Z",
+  "test": "v19 final integrated serial frame budget",
+  "status": "contested",
+  "pass": false,
+  "contested": true,
+  "target": "dist/ember-spire-single.html",
+  "targetSha256": "5cf484bf47dba7d5d18872b35bdae28cbb6ea993ccafe5755070ce899b6d676e",
+  "targetP95Ms": 17,
+  "method": "Serial headless Chromium, DPR1 touch, live audio; no injected styles or reduced-motion override. Actual visible portrait rotation overlay is sampled at 390x844. Each mode measures consecutive rAF timestamps for 5.2s after 4s scene settling; separate performance.now gaps retained. Idle, FX, chain and full-render modes all require rAF p95 <=17 ms; portrait samples the visible rotation overlay. Raw timestamps retained. Quiet gate requires 3 consecutive 3s host samples with busy cores <0.6, pressure avg10 <=2, normalized load <=0.35; Other projects and processes are left untouched; load/pressure are retained before and after each serial case.",
+  "quietGate": true,
+  "sampleCount": 13,
+  "results": [
+    {
+      "viewport": [
+        667,
+        375
+      ],
+      "mode": "idle",
+      "rafP95Ms": 16.8,
+      "wallP95Ms": 16.8,
+      "pressure10Start": 2,
+      "pressure10End": 1.24,
+      "actions": 0
+    },
+    {
+      "viewport": [
+        667,
+        375
+      ],
+      "mode": "fx",
+      "rafP95Ms": 16.7,
+      "wallP95Ms": 18.4,
+      "pressure10Start": 1.24,
+      "pressure10End": 1.31,
+      "actions": 9
+    },
+    {
+      "viewport": [
+        667,
+        375
+      ],
+      "mode": "chain",
+      "rafP95Ms": 16.8,
+      "wallP95Ms": 21.2,
+      "pressure10Start": 1.31,
+      "pressure10End": 5,
+      "actions": 9
+    },
+    {
+      "viewport": [
+        667,
+        375
+      ],
+      "mode": "render",
+      "rafP95Ms": 33.3,
+      "wallP95Ms": 46.9,
+      "pressure10Start": 5,
+      "pressure10End": 15.06,
+      "actions": 9
+    },
+    {
+      "viewport": [
+        844,
+        390
+      ],
+      "mode": "idle",
+      "rafP95Ms": 16.7,
+      "wallP95Ms": 18.9,
+      "pressure10Start": 14.27,
+      "pressure10End": 13.81,
+      "actions": 0
+    },
+    {
+      "viewport": [
+        844,
+        390
+      ],
+      "mode": "fx",
+      "rafP95Ms": 50,
+      "wallP95Ms": 52.9,
+      "pressure10Start": 11.85,
+      "pressure10End": 17.16,
+      "actions": 9
+    },
+    {
+      "viewport": [
+        844,
+        390
+      ],
+      "mode": "chain",
+      "rafP95Ms": 16.8,
+      "wallP95Ms": 18.6,
+      "pressure10Start": 15.5,
+      "pressure10End": 13.26,
+      "actions": 9
+    },
+    {
+      "viewport": [
+        844,
+        390
+      ],
+      "mode": "render",
+      "rafP95Ms": 16.8,
+      "wallP95Ms": 23.9,
+      "pressure10Start": 13.26,
+      "pressure10End": 14.05,
+      "actions": 9
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "mode": "idle",
+      "rafP95Ms": 16.7,
+      "wallP95Ms": 18.4,
+      "pressure10Start": 20.79,
+      "pressure10End": 15.65,
+      "actions": 0
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "mode": "idle",
+      "rafP95Ms": 16.7,
+      "wallP95Ms": 16.8,
+      "pressure10Start": 14.7,
+      "pressure10End": 8.63,
+      "actions": 0
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "mode": "fx",
+      "rafP95Ms": 16.8,
+      "wallP95Ms": 18.8,
+      "pressure10Start": 8.63,
+      "pressure10End": 4.74,
+      "actions": 9
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "mode": "chain",
+      "rafP95Ms": 16.8,
+      "wallP95Ms": 18.7,
+      "pressure10Start": 4.74,
+      "pressure10End": 3.64,
+      "actions": 9
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "mode": "render",
+      "rafP95Ms": 16.7,
+      "wallP95Ms": 17.6,
+      "pressure10Start": 3.64,
+      "pressure10End": 1.99,
+      "actions": 9
+    }
+  ],
+  "hostBefore": {
+    "utc": "2026-12-22T13:20:07.104Z",
+    "logicalCpus": 4,
+    "load": [
+      0.34,
+      0.54,
+      0.44
+    ],
+    "pressure": "some avg10=0.87 avg60=1.84 avg300=2.62 total=31443748\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0",
+    "pressure10": 0.87,
+    "busyTicks": 36869
+  },
+  "hostAfter": {
+    "utc": "2026-12-22T13:21:54.755Z",
+    "logicalCpus": 4,
+    "load": [
+      1.09,
+      0.76,
+      0.53
+    ],
+    "pressure": "some avg10=1.99 avg60=7.39 avg300=4.65 total=41901628\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0",
+    "pressure10": 1.99,
+    "busyTicks": 48969
+  },
+  "contentionEvidence": "Quiet gate passed, then CPU PSI some avg10 exceeded 10 during sampling (11.85\u201320.79); several frame p95 samples were 33.3\u201350 ms. Treat results as contested diagnostics, not an uncontested regression verdict or a pass.",
+  "sourceReport": "reports/v19-integration-frame-budget-attempt1.json",
+  "sourceReportSha256": "f63123a650850a885d41072738a42972ef2dcea11f3f04b12d6afcb3f473eaa8",
+  "errors": [],
+  "external": [],
+  "failed": [],
+  "followUp": "No repeat attempted; user instruction requires contested conditions be reported honestly."
+}

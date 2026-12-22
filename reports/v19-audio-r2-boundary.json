@@ -1,0 +1,10 @@
+{
+  "created": "2026-12-22T11:48:00.056358+00:00",
+  "snapshot": "reports/v19-audio-r2-inputs.json",
+  "scope": "pre-existing non-owned project source/build/test/archive files; report and screenshot mutations were confined to v19-audio-prefixed paths.",
+  "initialNonOwnedFiles": 602,
+  "changed": [],
+  "missing": [],
+  "unexpectedSourceFiles": [],
+  "pass": true
+}

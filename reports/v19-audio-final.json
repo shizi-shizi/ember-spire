@@ -1,0 +1,145 @@
+{
+  "title": "EMBER SPIRE v19 audio lane validation",
+  "created": "2026-12-22T11:54:52.424381+00:00",
+  "status": "FINAL: ready",
+  "scope": {
+    "baseline": "v18 18.0.0",
+    "ownedChanges": [
+      "js/audio.js",
+      "tools/v19-audio-*",
+      "STATUS-V19-AUDIO.md",
+      "shots/v19-audio/**",
+      "reports/v19-audio*.json"
+    ],
+    "nonOwnedProjectChanges": 0,
+    "gitOperations": 0,
+    "gameplayBalanceSaveSchemaCssFxChanged": false
+  },
+  "audio": {
+    "folder": {
+      "pass": true,
+      "scenes": 11,
+      "directedTransitions": 110,
+      "cues": 42,
+      "stateSpreadDb": 0.3913,
+      "maxTransitionStepDb": 1.7602,
+      "external": [],
+      "failed": [],
+      "errors": [],
+      "evidence": "reports/v19-audio-folder-recovered.json",
+      "rawSuccessfulReportRetained": false,
+      "recoverySource": "r1 log lines 5627, 5648-5655; a later interrupted old process overwrote the successful JSON"
+    },
+    "single": {
+      "pass": true,
+      "scenes": 11,
+      "directedTransitions": 110,
+      "cues": 42,
+      "stateSpreadDb": 0.3913,
+      "maxTransitionStepDb": 1.7602,
+      "external": [],
+      "failed": [],
+      "errors": [],
+      "evidence": "reports/v19-audio-measure-single-r2.json"
+    },
+    "v18LimitsDb": {
+      "stateSpread": 1.448,
+      "maxTransitionStep": 2.1179
+    },
+    "subjectiveListening": false
+  },
+  "build": {
+    "file": "shots/v19-audio/build/ember-spire-v19.html",
+    "bytes": 5117951,
+    "sha256": "bcee9d6c639adb768884361faf5580db9dca30aa96142a97fec2d2e3322f6082",
+    "assets": 253,
+    "aliases": 21,
+    "sourceIntegrityEvidence": "reports/v19-audio-provenance.json",
+    "pass": true
+  },
+  "validation": {
+    "syntax": {
+      "pass": true,
+      "files": 247,
+      "evidence": "reports/v19-audio-syntax.json"
+    },
+    "existingNodeTests": {
+      "pass": true,
+      "tests": [
+        {
+          "test": "tests/engine.test.cjs",
+          "log": "reports/v19-audio-existing-engine.log",
+          "exitCode": 0,
+          "signal": null,
+          "durationMs": 773,
+          "outputBytes": 10883,
+          "outputSha256": "652296dc107495dc27ccebf7d8a1f83100b3267fb8c87a822c747178594196dd",
+          "pass": true
+        },
+        {
+          "test": "tests/assets.test.cjs",
+          "log": "reports/v19-audio-existing-assets.log",
+          "exitCode": 0,
+          "signal": null,
+          "durationMs": 1241,
+          "outputBytes": 112,
+          "outputSha256": "407f0b59c5cc8bd238348c73a091d922e4ecc22e783b8f7a270b53bd6c88cbea",
+          "pass": true
+        }
+      ],
+      "evidence": "reports/v19-audio-existing-tests.json"
+    },
+    "offlineBrowser": {
+      "pass": true,
+      "editions": 2,
+      "external": [],
+      "failed": [],
+      "errors": [],
+      "legacySamplesPerEdition": 2,
+      "evidence": "reports/v19-audio-offline.json"
+    },
+    "legacySaveMigration": {
+      "pass": true,
+      "archives": 19,
+      "mapAndBattleCases": 76,
+      "orientations": 2,
+      "external": [],
+      "failed": [],
+      "errors": [],
+      "evidence": "reports/v19-audio-compatibility-all.json"
+    },
+    "screenshots": {
+      "pass": true,
+      "beforePass": true,
+      "v19Images": 10,
+      "programmaticOnly": true,
+      "evidenceIndex": "reports/v19-audio-evidence-index.json",
+      "capture": "reports/v19-audio-capture-after.json",
+      "audit": "reports/v19-audio-screenshots-after.json"
+    },
+    "frameBudget": {
+      "pass": true,
+      "quietWindow": true,
+      "targetP95Ms": 17,
+      "cases": 13,
+      "maxRafP95Ms": 16.8,
+      "evidence": "reports/v19-audio-frame-budget.json"
+    },
+    "ownershipBoundary": {
+      "pass": true,
+      "preExistingNonOwnedFilesChecked": 602,
+      "changed": [],
+      "missing": [],
+      "unexpectedSourceFiles": [],
+      "evidence": "reports/v19-audio-r2-boundary.json"
+    }
+  },
+  "mergeHooks": {
+    "audioApi": "Keep E.audio.scene(name), E.audio.sfx(kind, options), E.audio.hooks and existing persisted settings keys; unlock only from the first trusted gesture and keep safe fallback behavior.",
+    "fxOrder": "Keep the current E.fx.afterRender(run) call before run.battle.fx.splice(0); audio consumes pending progress/relic signals idempotently on the existing call.",
+    "otherLanes": "No interface change or edits required in guide/art/depth/FX lanes.",
+    "evidence": "reports/v19-audio-provenance.json and reports/v19-audio-offline.json"
+  },
+  "knownEvidenceLimit": "Folder full-pass raw JSON was overwritten by a later interrupted r1 process. The pass/counts/metrics are recovered from the r1 run log and retained verbatim with line references; folder was not rerun per instruction.",
+  "pass": true
+}
