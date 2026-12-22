@@ -1,6 +1,6 @@
 # 《烬塔 EMBER SPIRE》v18 整合验收
 
-状态：FINAL: ready · 18.0.0 · v17基线 1d99e6b / 17.0.0
+状态：FINAL: ready · 18.0.0 · release commit 61556c0ddf01c5a9a0ba293b13b2ba4fc37afa6d · Pages HTTP 200
 
 [网页版](https://shizi-shizi.github.io/ember-spire/) · [单文件](versions/v18.html) · [更新说明](CHANGELOG.md) · [接口约定](INTERFACES.md)
 
@@ -27,3 +27,8 @@
 ## 模型记录
 
 整合实际模型：`jarvis gpt-6.1-sol max`；12zx token 401过期、jarvis Astra日配额耗尽，按用户接力规则完成本轮整合与发布。
+
+## 发布记录
+
+- Release commit：`61556c0ddf01c5a9a0ba293b13b2ba4fc37afa6d`（`Release EMBER SPIRE 18.0.0`），已推送至`origin/main`；部署核验记录随后作为独立文档提交。
+- GitHub Pages于2026-12-22 10:04:05 UTC核验：首页与`js/core.js`均HTTP 200；线上`js/core.js` SHA-256与提交内v18源码一致。发布传播第4次检查完成。证据：[Pages发布核验](reports/v18-integration-pages-verification.json)。
