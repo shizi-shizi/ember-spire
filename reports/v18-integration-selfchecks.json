@@ -1,0 +1,38 @@
+{
+  "created": "2026-12-22T06:55:29.519Z",
+  "pass": true,
+  "counts": {
+    "cards": 167,
+    "relics": 69,
+    "events": 46,
+    "enemies": 44,
+    "characters": 3,
+    "version": "18.0.0",
+    "schema": 3
+  },
+  "balance": {
+    "version": "18.0.0",
+    "schema": 3,
+    "runs": 1200,
+    "wins": 463,
+    "timeouts": 0,
+    "rate": 38.58
+  },
+  "checks": {
+    "engine": {
+      "passed": 102,
+      "total": 102,
+      "failed": []
+    },
+    "cards": {
+      "passed": 20,
+      "total": 20,
+      "failed": []
+    },
+    "depth": {
+      "passed": 51,
+      "total": 51,
+      "failed": []
+    }
+  }
+}

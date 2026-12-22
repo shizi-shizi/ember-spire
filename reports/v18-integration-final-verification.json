@@ -1,0 +1,111 @@
+{
+  "created": "2026-12-22T09:57:32.719116+00:00",
+  "functionalPass": true,
+  "frameBudget": "passed",
+  "releaseReady": true,
+  "bytes": 5117676,
+  "sha256": "ece249a49eff6132b0a9e41cbfbbc30dd3b1bab71244c9f84505bd826c923a3b",
+  "checks": [
+    {
+      "name": "rebuild",
+      "pass": true,
+      "exit": 0,
+      "log": "reports/v18-integration-rebuild.log",
+      "report": "reports/v18-integration-build.json"
+    },
+    {
+      "name": "browser-folder-final",
+      "pass": true,
+      "exit": 0,
+      "log": "reports/v18-integration-browser-folder-final.log",
+      "report": "reports/v18-integration-browser-folder-final-browser.json",
+      "victory": {
+        "phase": "won",
+        "act": 2,
+        "floor": 11,
+        "steps": 226,
+        "replay": {
+          "phase": "won",
+          "act": 2,
+          "floor": 11,
+          "steps": 226
+        }
+      }
+    },
+    {
+      "name": "browser-single-final",
+      "pass": true,
+      "exit": 0,
+      "log": "reports/v18-integration-browser-single-final.log",
+      "report": "reports/v18-integration-browser-single-final-browser.json",
+      "victory": {
+        "phase": "won",
+        "act": 2,
+        "floor": 11,
+        "steps": 226,
+        "replay": {
+          "phase": "won",
+          "act": 2,
+          "floor": 11,
+          "steps": 226
+        }
+      }
+    },
+    {
+      "name": "migration-release",
+      "pass": true,
+      "exit": 0,
+      "log": "reports/v18-integration-migration-release.log",
+      "report": "reports/v18-integration-compatibility-migration.json",
+      "migrationCases": 72,
+      "orientationCases": 0
+    },
+    {
+      "name": "orientation-release",
+      "pass": true,
+      "exit": 0,
+      "log": "reports/v18-integration-orientation-release.log",
+      "report": "reports/v18-integration-compatibility-orientation.json",
+      "migrationCases": 0,
+      "orientationCases": 2
+    },
+    {
+      "name": "presentation-after",
+      "pass": true,
+      "exit": 0,
+      "log": "reports/v18-integration-presentation-after.log",
+      "report": "reports/v18-integration-presentation-after.json",
+      "shots": 96
+    },
+    {
+      "name": "screenshot-audit",
+      "pass": true,
+      "exit": 0,
+      "log": "reports/v18-integration-screenshot-audit.log",
+      "report": "reports/v18-integration-screenshot-audit.json",
+      "images": 102
+    },
+    {
+      "name": "audio-single-release",
+      "pass": true,
+      "exit": 0,
+      "log": "reports/v18-integration-audio-single-release.log",
+      "report": "reports/v18-integration-audio-single.json",
+      "sceneCount": 11,
+      "cueCount": 42,
+      "transitionCount": 110,
+      "stateSpreadDb": 1.448,
+      "maxTransitionStepDb": 2.1179
+    },
+    {
+      "name": "frame-budget-attempt1",
+      "pass": true,
+      "exit": 0,
+      "log": "reports/v18-integration-frame-budget-attempt1.log",
+      "report": "reports/v18-integration-frame-budget-attempt1.json",
+      "quietWindow": true,
+      "sampledCases": 13,
+      "rafP95MaxMs": 16.8
+    }
+  ]
+}

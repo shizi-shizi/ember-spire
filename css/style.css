@@ -2767,3 +2767,113 @@ html[data-ember-quality] .combat.scene .combatant .portrait:before{filter:none}
 @media(max-width:700px) and (orientation:landscape){
  .battle-caption{width:39%;min-width:0;flex:0 0 39%;}
 }
+
+/* v18.1: stronger combat planes and fuller authored silhouettes. */
+.combat.scene .scene-layer.far{opacity:.13}
+.combat.scene .scene-layer.middle{opacity:.23}
+.combat.scene .scene-layer.near{opacity:.31}
+.combat.scene .scene-layer.far img{object-position:50% 44%}
+.combat.scene .scene-layer.middle img{object-position:50% 53%}
+.combat.scene .scene-layer.near img{object-position:50% 61%}
+.combat.scene .battlefield{align-items:flex-end;min-height:clamp(150px,40vh,390px)}
+.combat.scene .battlefield:before{left:9%;right:8%;bottom:1%;height:25%;filter:none;background:radial-gradient(ellipse 60% 75% at 50% 72%,#dba2602b 0%,#8c77522b 37%,#28414619 61%,transparent 79%),linear-gradient(0deg,#0b1619a8,transparent 68%)}
+.combat.scene .combatant .portrait{background:radial-gradient(ellipse 42% 52% at 50% 55%,#e0a05c24 0%,#9bb4a91a 52%,transparent 78%),var(--ground),linear-gradient(112deg,#d6945626 0 25%,transparent 47% 70%,#80aaa72c 100%)}
+.combat.scene .combatant .portrait:before{left:6%;right:6%;bottom:-1px;height:14px;background:radial-gradient(ellipse at 50% 48%,#02080de8 0 28%,#10191ac7 49%,#a9724333 68%,transparent 86%);filter:none}
+.combat.scene .combatant .portrait>img{transform:scale(1.07);transform-origin:50% 100%;filter:none}
+.combat.scene .hero .portrait{height:clamp(132px,35vh,220px)}
+.combat.scene:not(.boss-battle) .enemy .portrait{height:clamp(150px,37vh,240px)}
+.combat.scene.boss-battle .enemy .portrait{height:clamp(170px,42vh,292px)}
+.combat.scene .enemy-line:has(.enemy:nth-child(3)) .enemy{width:clamp(96px,14vw,138px)}
+.combat.scene .enemy-line:has(.enemy:nth-child(3)) .portrait{height:clamp(130px,34vh,200px)}
+
+/* v18.2: keep intent glyphs and labels legible at compact battle widths. */
+.combat.scene .intent{display:flex;align-items:center;min-height:28px;padding:5px 9px 5px 25px;border-radius:4px;font-size:clamp(11px,1.02vw,13px);line-height:1.2;letter-spacing:.01em;text-shadow:0 1px 1px #050c0f;background:linear-gradient(145deg,#1c3134f5,#101c20f5);border-color:#96a48d;box-shadow:inset 0 1px #e7d7b327,0 2px 4px #030b0ca8}
+.combat.scene .intent:before{left:6px;width:14px;height:14px;opacity:1}
+.combat.scene .intent.hostile{color:#ffe1b7;border-color:#e08a63;background:linear-gradient(105deg,#713c2c,#302525)}
+.combat.scene .intent:not(.hostile){color:#d8e8d8;border-color:#87b7a4;background:linear-gradient(105deg,#23443f,#172a2c)}
+.combat.scene .intent:focus-visible{outline:2px solid #f1c57b;outline-offset:2px}
+
+/* v18.3: raise the HUD floor while preserving the compact landscape row. */
+.topbar{height:clamp(40px,7.5vh,58px);min-height:40px;padding-inline:clamp(10px,1.5vw,23px);gap:clamp(8px,1.2vw,16px);background:linear-gradient(180deg,#20373c,#122329 72%,#101b20);border-bottom-color:#b79a6680;box-shadow:inset 0 1px #f2d9a126,0 5px 13px #020b10a8}
+.topbar .brand-mini{font-size:clamp(19px,1.7vw,24px)}
+.topbar .run-stats{gap:clamp(12px,2vw,30px);align-items:center}
+.topbar .stat{gap:2px;min-width:34px}
+.topbar .stat small{font-size:10px;line-height:1.1;letter-spacing:.08em;color:#bdc4ac}
+.topbar .stat b{font-size:clamp(16px,1.3vw,19px);line-height:1.05}
+.topbar nav{gap:3px;align-items:center}
+.topbar nav button{min-width:42px;min-height:32px;padding:5px 7px;font-size:clamp(10px,.82vw,12px);line-height:1.1;color:#d0d8c5;border:1px solid #7d826b55;border-radius:3px;background:linear-gradient(180deg,#35494a88,#17272a66)}
+.topbar nav button:hover{color:#fff0ce;border-color:#e2b36a;background:linear-gradient(180deg,#6b543780,#2b3530)}
+.combat.scene .resources,.combat.scene .hand-zone,.combat.scene .combat-actions{border-color:#8b8066;box-shadow:inset 0 1px #e8c68124,0 -4px 10px #020b1070}
+
+/* v18.4: frame the route and story panels around their illustrated center. */
+.map-screen.scene,.node-screen.scene,.reward-screen.scene,.result.scene{box-shadow:inset 0 0 0 1px #b39b705e,inset 0 0 30px #04101840}
+.map-screen.scene:after,.node-screen.scene:after,.reward-screen.scene:after{background-image:radial-gradient(ellipse 78% 70% at 50% 44%,transparent 40%,#030b1254 100%),linear-gradient(118deg,#7faaa10b,transparent 42%,#dc98590d),url('../assets/textures/v17-ember-grain.svg');background-size:auto,auto,128px 128px;opacity:.14}
+.map-screen.scene .map-scroll{background:linear-gradient(90deg,#08161a28,transparent 18% 82%,#d0934d0b);box-shadow:inset 1px 0 #b99a6444,inset -1px 0 #b99a6444}
+.map-screen.scene .map-node.reachable:not(.path-lit){border-color:#e2bc79;background:radial-gradient(circle at 38% 30%,#6d7055,#263e40 65%,#101e23);box-shadow:inset 0 0 0 2px #07171a,0 0 8px #dda75a4a}
+.map-screen.scene .map-note{border-inline-start:1px solid #b49a6b70;padding-inline-start:clamp(8px,1vw,15px)}
+.node-screen.scene>section{border-inline-start:1px solid #b5986870;padding-inline-start:clamp(14px,2vw,30px);background:linear-gradient(112deg,#12252ad9,#102126e8 48%,#0e1d22f0);box-shadow:inset 1px 0 #e6c2771c,inset 0 1px #d1b77a15}
+.node-screen.scene .node-illustration>img{transform:scale(1.045);transform-origin:50% 50%;filter:none}
+.node-screen.scene:has([data-action^="event:"]) .node-options>.choice{border-inline-start:2px solid #b9905f;background:linear-gradient(100deg,#263a39dd,#15262ae8 72%)}
+.node-screen.scene:has([data-action^="event:"]) .node-options>.choice:is(:hover,:focus-visible){border-inline-start-color:#f0c77d;background:linear-gradient(100deg,#694b31dd,#1b3031 78%)}
+.shop-screen.node-screen .shop-items>article{border:1px solid #8d795762;background:linear-gradient(145deg,#1c3032bd,#101e22d9);box-shadow:inset 0 1px #e0c17c18}
+.shop-screen.node-screen .shop-relics button{border-color:#98805d;background:linear-gradient(115deg,#263a38,#152529)}
+.result.scene .journey-hero{outline:1px solid #d5ad70;outline-offset:3px;box-shadow:0 0 0 5px #0a1a21;filter:none}
+.result.scene .result-stats{border-top:1px solid #b399695e;padding-top:8px}
+.modal>header{border-bottom:1px solid #bea26a75;padding-bottom:8px}
+
+/* v18.5: give each boss a heavier chamber light without blur or blend modes. */
+.combat.scene.boss-battle .enemy:before{inset:-20% -28% 18px;background:radial-gradient(ellipse 48% 54% at 50% 48%,#edb66a3c 0%,#a85b3d26 42%,transparent 78%),linear-gradient(145deg,#d6a45a10,transparent 55%,#80a99b16);border-bottom:1px solid #d3a45b63;filter:none;opacity:1}
+.combat.scene.boss-battle .enemy .portrait{background:radial-gradient(ellipse 56% 64% at 51% 56%,#e5aa613d 0%,#bd77512b 40%,#88a99b12 65%,transparent 82%),var(--ground),linear-gradient(112deg,#d6945626 0 25%,transparent 47% 70%,#80aaa72c 100%)}
+.combat.scene.boss-battle:after{background:radial-gradient(ellipse 35% 70% at 67% 44%,#e7a7544a 0%,#b9653a22 38%,transparent 78%),linear-gradient(112deg,transparent 23%,#d8a25a20 47%,transparent 69%),linear-gradient(90deg,#020c1474,transparent 24% 72%,#020c1487),linear-gradient(#020a1458,transparent 67%);mix-blend-mode:normal;filter:none;opacity:1}
+.combat.scene.boss-battle.act2:after{background:radial-gradient(ellipse 36% 72% at 67% 44%,#83bcae4c 0%,#568e8423 39%,transparent 78%),linear-gradient(112deg,transparent 23%,#a1c2a921 47%,transparent 69%),linear-gradient(90deg,#020c1478,transparent 24% 72%,#020c148a),linear-gradient(#020a1465,transparent 67%);mix-blend-mode:normal;filter:none;opacity:1}
+
+/* v18.6: retain full-bleed card art and put rarity metal on the same key light. */
+.card:is(.common,.rare,.legendary) .card-art{position:relative;overflow:hidden;border:1px solid var(--alloy);box-shadow:inset 0 1px #f1d08c35,inset 0 -3px #07171db0,inset 0 0 0 1px #07151a}
+.card-art img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:none;mix-blend-mode:normal}
+.card-art .card-grade{position:absolute;inset:0;z-index:2;pointer-events:none;background:linear-gradient(132deg,color-mix(in srgb,var(--rarity-metal) 13%,transparent),transparent 34%,#83aaa715 68%,#e9a35d12);box-shadow:inset 0 1px #f3d6942b,inset 0 -18px 24px #07161e30}
+.card:is(.common,.rare,.legendary) .card-art small{z-index:4}
+.card.rare .card-art:after{z-index:3;mix-blend-mode:normal;opacity:.72;background:linear-gradient(105deg,transparent 13%,color-mix(in srgb,var(--rarity-metal) 24%,transparent) 43%,color-mix(in srgb,var(--rarity-metal) 58%,white) 51%,color-mix(in srgb,var(--rarity-metal) 20%,transparent) 61%,transparent 86%);animation-duration:6.2s}
+.card.legendary .card-art:after{z-index:3;mix-blend-mode:normal;opacity:.82;background:linear-gradient(105deg,transparent 10%,color-mix(in srgb,var(--rarity-metal) 32%,transparent) 40%,color-mix(in srgb,var(--rarity-metal) 72%,white) 51%,color-mix(in srgb,var(--rarity-metal) 25%,transparent) 64%,transparent 88%);animation-duration:4.4s}
+
+/* v18.7: replace large-area blur, filters and additive blending with source-over gradients. */
+.menu-landscape>img{filter:none}
+.character-art:before{filter:none}
+.combat.scene .combat-ambient:before{filter:none;transform:none;background:linear-gradient(0deg,#101714e0 0%,#111a18a6 33%,#1217144d 76%,#1217148a 100%),linear-gradient(118deg,#0b20263b,transparent 48%,#d8975517),url('../assets/scenes/act1-art5.webp') center 49%/cover no-repeat}
+.combat.scene.act2 .combat-ambient:before{filter:none;transform:none;background:linear-gradient(0deg,#101714db 0%,#111a1882 48%,#12171440 100%),linear-gradient(118deg,#0a202631,transparent 48%,#8db5a61b),url('../assets/scenes/act2-art5.webp') center 55%/cover no-repeat}
+.combat.scene .battlefield:after{filter:none;opacity:.7;background:linear-gradient(0deg,#8c9f9140,transparent 82%),radial-gradient(ellipse 58% 72% at 50% 82%,#c69b6128,transparent 75%)}
+.combat.elite-battle.scene:after{filter:none;mix-blend-mode:normal;opacity:.16}
+.fx-fire-column,.fx-ember-flare,.fx-nova,.v5-white-flash,.v5-projectile,.empower-flare{filter:none;mix-blend-mode:normal}
+.fx-fire-column{background:linear-gradient(180deg,transparent,#f4d78678 34%,#ed7a3bb8 65%,#edb2489c 88%,transparent)}
+.fx-ember-flare{background:radial-gradient(ellipse at center,#fff0c8 0,#f3b451b0 22%,#dc683c65 48%,transparent 72%)}
+.fx-nova{background:radial-gradient(ellipse,#fff4d9 0,#f5c164b8 13%,#e97b3a78 31%,#b94d3540 53%,transparent 72%)}
+.v5-white-flash{background:radial-gradient(ellipse,#fff 0,#fff8e8d9 32%,#f7dfb65c 67%,transparent 80%)}
+.v5-projectile{box-shadow:0 1px 4px #d88742aa}
+.empower-flare{background:radial-gradient(ellipse at 50% 100%,#e5ab4d7a,transparent 55%),linear-gradient(0deg,#c85a3436,transparent 48%)}
+.modal-backdrop:has(.glossary-list,.deck-grid,.card-inspection,.modal>.glossary-entry,.modal>[data-glossary^="relic:"]){backdrop-filter:none;background:radial-gradient(ellipse at 50% 44%,#05131adf,#030a10f5 78%)}
+.map-screen .map-node>span{filter:none;text-shadow:0 1px 1px #0a0d0c}
+
+/* v18.8: fit compact landscape combat controls inside the visible canvas. */
+@media(max-height:450px) and (orientation:landscape){
+ .combat.scene{height:calc(100dvh - 40px);min-height:0}
+}
+@media(max-height:450px) and (max-width:700px) and (orientation:landscape){
+ .combat.scene .battle-caption{height:20px;flex:0 0 20px}
+}
+
+/* v18.9: Keep all intent plates below the caption and relic rail on short landscape screens. */
+@media(max-height:450px) and (min-width:701px) and (orientation:landscape){
+ .combat.scene:not(.boss-battle) .enemy .intent{top:28px!important}
+ .combat.scene:not(.boss-battle) .enemy-line:has(.enemy:nth-child(3)) .intent{top:32px!important}
+ .combat.scene.boss-battle .enemy .intent{top:50px!important}
+}
+@media(max-height:450px) and (max-width:700px) and (orientation:landscape){
+ .combat.scene:not(.boss-battle) .enemy .intent{top:71px!important}
+ .combat.scene:not(.boss-battle) .enemy-line:has(.enemy:nth-child(3)) .intent{top:63px!important}
+ .combat.scene.boss-battle .enemy .intent{top:93px!important}
+}
+
+/* Compact trio status glyphs keep their icon inset and both labels visible. */
+@media(max-width:700px) and (max-height:450px) and (orientation:landscape){
+ .combat.scene .enemy-line:has(.enemy:nth-child(3)) .status-row{gap:1px}
+ .combat.scene .enemy-line:has(.enemy:nth-child(3)) .status-icon{padding-right:1px}
+}

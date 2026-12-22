@@ -21,6 +21,15 @@
     if(b.burnsThisTurn>0){e.pulseDebt=4;e.pulseDebtTurn=b.turn;e.status.chargedDamage=(e.status.chargedDamage||0)+4;b.fx.push({type:'status',target:e.uid,status:'chargedDamage',n:'征收 +4'});E.log(r,e.name+' · 脉冲记下4点蓄力；随后回收可卸压。');}
     else{e.block+=5;b.fx.push({type:'block',target:e.uid,n:5});E.log(r,e.name+' · 未燃牌的脉冲加固5格挡。');}
    }
+   if(e.id==='emberleecher'&&e.pulseTurn!==b.turn){
+    e.pulseTurn=b.turn;
+    if(b.fuelledRecoveryTurn===b.turn){e.block+=5;b.fx.push({type:'block',target:e.uid,n:5});E.log(r,e.name+' · 先回收的牌挡住窃火，但它获得5格挡。');}
+    else{const stolen=Math.min(1,b.ember);b.ember-=stolen;e.block+=3;b.fx.push({type:'block',target:e.uid,n:3});if(stolen)b.fx.push({type:'ember',target:'hero',n:'−'+stolen+' 被窃'});E.log(r,e.name+' · 脉冲后窃取'+stolen+'余烬并获得3格挡。');}
+   }
+   if(e.id==='embermarshal'&&e.pulseWardTurn!==b.turn){
+    e.pulseWardTurn=b.turn;e.pulseWard=Math.min(6,Math.max(1,Number(context?.spentEmber)||1));e.block+=e.pulseWard;
+    b.fx.push({type:'block',target:e.uid,n:e.pulseWard});E.log(r,e.name+' · 脉冲加固'+e.pulseWard+'格挡；本回合脉回可拆除。');
+   }
   }
  };
  E.onDepthRecover=r=>{
@@ -30,6 +39,11 @@
    if(e.hp<=0||e.id!=='returnwarden'||e.pulseDebtTurn!==b.turn||b.fuelledPulseTurn!==b.turn||!(e.pulseDebt>0))continue;
    const n=Math.min(e.pulseDebt,e.status.chargedDamage||0);e.status.chargedDamage=Math.max(0,(e.status.chargedDamage||0)-n);e.pulseDebt=0;e.block+=4;
    b.fx.push({type:'status',target:e.uid,status:'chargedDamage',n:'卸税 −'+n+' / 格挡 +4'});E.log(r,e.name+' · 回收卸去'+n+'蓄力，但它获得4格挡。');
+  }
+  for(const e of b.enemies){
+   if(e.hp<=0||e.id!=='embermarshal'||e.pulseWardTurn!==b.turn||b.fuelledPulseTurn!==b.turn||!(e.pulseWard>0))continue;
+   const n=Math.min(e.pulseWard,e.block);e.block-=n;e.pulseWard=0;
+   b.fx.push({type:'status',target:e.uid,n:'脉回拆盾 −'+n});E.log(r,e.name+' · 完整脉回拆去本次加固'+n+'格挡。');
   }
  };
  E.intentText=(e,r)=>{const x=e.intent;if(!x)return '';const charge=e.status.chargedDamage||0,n=x.kind==='attack'?E.damageNumber(E.enemyAttack(r,e,x.n+charge),e.status,r.battle.status):x.n,text=({attack:'⚔ '+n+(x.hits>1?' × '+x.hits:'')+' · 攻击',guard:'⬡ '+n+' · 格挡',charge:'⌛ +'+n+' · 下次攻击蓄力',buff:'✦ +'+n+' · 获得力量',debuff:'◒ '+n+' · 施加'+(E.statusNames[x.status]||x.status),junk:'▧ '+n+' · 塞入残忆',summon:'✧ '+n+' · 召唤'+(E.enemies[x.id||'wisp']?.name||'灯灵')})[x.kind]||'';return (e.id==='captain'&&e.phase===2&&x.kind==='attack'?text+' · 暴怒':text)+(E.eliteModifiers[e.variant]?' · '+E.eliteModifiers[e.variant].name:'');};

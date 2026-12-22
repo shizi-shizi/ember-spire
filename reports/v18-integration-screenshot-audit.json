@@ -1,0 +1,1727 @@
+{
+  "created": "2026-12-22T09:51:50.187102+00:00",
+  "method": "Pillow decode/dimensions/hash/variance/entropy plus captured DOM clipping and pointer hit tests; no image viewed or attached. Portrait checks cover its visible rotation barrier; gameplay beneath the barrier is deliberately inert.",
+  "beforePaths": [
+    "shots/v17-integration/integration/menu-667.png",
+    "shots/v17-integration/integration/combat-667.png",
+    "shots/v17-integration/integration/hand-667.png",
+    "shots/v17-integration/integration/menu-844.png",
+    "shots/v17-integration/integration/combat-844.png",
+    "shots/v17-integration/integration/hand-844.png",
+    "shots/v17-integration/integration/menu-1440.png",
+    "shots/v17-integration/integration/combat-1440.png",
+    "shots/v17-integration/integration/hand-1440.png"
+  ],
+  "beforeRepairReport": "reports/v18-integration-presentation-initial.json",
+  "afterPaths": [
+    "shots/v18-integration/after/folder/menu-667.png",
+    "shots/v18-integration/after/folder/combat-667.png",
+    "shots/v18-integration/after/folder/hand-667.png",
+    "shots/v18-integration/after/folder/hand2-667.png",
+    "shots/v18-integration/after/folder/v18-hand-667.png",
+    "shots/v18-integration/after/folder/elite-667.png",
+    "shots/v18-integration/after/folder/boss-667.png",
+    "shots/v18-integration/after/folder/boss2-667.png",
+    "shots/v18-integration/after/folder/trio-667.png",
+    "shots/v18-integration/after/folder/map-667.png",
+    "shots/v18-integration/after/folder/map2-667.png",
+    "shots/v18-integration/after/folder/event-667.png",
+    "shots/v18-integration/after/folder/shop-667.png",
+    "shots/v18-integration/after/folder/reward-667.png",
+    "shots/v18-integration/after/folder/victory-667.png",
+    "shots/v18-integration/after/folder/defeat-667.png",
+    "shots/v18-integration/after/folder/menu-844.png",
+    "shots/v18-integration/after/folder/combat-844.png",
+    "shots/v18-integration/after/folder/hand-844.png",
+    "shots/v18-integration/after/folder/hand2-844.png",
+    "shots/v18-integration/after/folder/v18-hand-844.png",
+    "shots/v18-integration/after/folder/elite-844.png",
+    "shots/v18-integration/after/folder/boss-844.png",
+    "shots/v18-integration/after/folder/boss2-844.png",
+    "shots/v18-integration/after/folder/trio-844.png",
+    "shots/v18-integration/after/folder/map-844.png",
+    "shots/v18-integration/after/folder/map2-844.png",
+    "shots/v18-integration/after/folder/event-844.png",
+    "shots/v18-integration/after/folder/shop-844.png",
+    "shots/v18-integration/after/folder/reward-844.png",
+    "shots/v18-integration/after/folder/victory-844.png",
+    "shots/v18-integration/after/folder/defeat-844.png",
+    "shots/v18-integration/after/folder/menu-1440.png",
+    "shots/v18-integration/after/folder/combat-1440.png",
+    "shots/v18-integration/after/folder/hand-1440.png",
+    "shots/v18-integration/after/folder/hand2-1440.png",
+    "shots/v18-integration/after/folder/v18-hand-1440.png",
+    "shots/v18-integration/after/folder/elite-1440.png",
+    "shots/v18-integration/after/folder/boss-1440.png",
+    "shots/v18-integration/after/folder/boss2-1440.png",
+    "shots/v18-integration/after/folder/trio-1440.png",
+    "shots/v18-integration/after/folder/map-1440.png",
+    "shots/v18-integration/after/folder/map2-1440.png",
+    "shots/v18-integration/after/folder/event-1440.png",
+    "shots/v18-integration/after/folder/shop-1440.png",
+    "shots/v18-integration/after/folder/reward-1440.png",
+    "shots/v18-integration/after/folder/victory-1440.png",
+    "shots/v18-integration/after/folder/defeat-1440.png",
+    "shots/v18-integration/after/single/menu-667.png",
+    "shots/v18-integration/after/single/combat-667.png",
+    "shots/v18-integration/after/single/hand-667.png",
+    "shots/v18-integration/after/single/hand2-667.png",
+    "shots/v18-integration/after/single/v18-hand-667.png",
+    "shots/v18-integration/after/single/elite-667.png",
+    "shots/v18-integration/after/single/boss-667.png",
+    "shots/v18-integration/after/single/boss2-667.png",
+    "shots/v18-integration/after/single/trio-667.png",
+    "shots/v18-integration/after/single/map-667.png",
+    "shots/v18-integration/after/single/map2-667.png",
+    "shots/v18-integration/after/single/event-667.png",
+    "shots/v18-integration/after/single/shop-667.png",
+    "shots/v18-integration/after/single/reward-667.png",
+    "shots/v18-integration/after/single/victory-667.png",
+    "shots/v18-integration/after/single/defeat-667.png",
+    "shots/v18-integration/after/single/menu-844.png",
+    "shots/v18-integration/after/single/combat-844.png",
+    "shots/v18-integration/after/single/hand-844.png",
+    "shots/v18-integration/after/single/hand2-844.png",
+    "shots/v18-integration/after/single/v18-hand-844.png",
+    "shots/v18-integration/after/single/elite-844.png",
+    "shots/v18-integration/after/single/boss-844.png",
+    "shots/v18-integration/after/single/boss2-844.png",
+    "shots/v18-integration/after/single/trio-844.png",
+    "shots/v18-integration/after/single/map-844.png",
+    "shots/v18-integration/after/single/map2-844.png",
+    "shots/v18-integration/after/single/event-844.png",
+    "shots/v18-integration/after/single/shop-844.png",
+    "shots/v18-integration/after/single/reward-844.png",
+    "shots/v18-integration/after/single/victory-844.png",
+    "shots/v18-integration/after/single/defeat-844.png",
+    "shots/v18-integration/after/single/menu-1440.png",
+    "shots/v18-integration/after/single/combat-1440.png",
+    "shots/v18-integration/after/single/hand-1440.png",
+    "shots/v18-integration/after/single/hand2-1440.png",
+    "shots/v18-integration/after/single/v18-hand-1440.png",
+    "shots/v18-integration/after/single/elite-1440.png",
+    "shots/v18-integration/after/single/boss-1440.png",
+    "shots/v18-integration/after/single/boss2-1440.png",
+    "shots/v18-integration/after/single/trio-1440.png",
+    "shots/v18-integration/after/single/map-1440.png",
+    "shots/v18-integration/after/single/map2-1440.png",
+    "shots/v18-integration/after/single/event-1440.png",
+    "shots/v18-integration/after/single/shop-1440.png",
+    "shots/v18-integration/after/single/reward-1440.png",
+    "shots/v18-integration/after/single/victory-1440.png",
+    "shots/v18-integration/after/single/defeat-1440.png",
+    "shots/v18-integration-folder-portrait-block.png",
+    "shots/v18-integration-folder-actual-rotation.png",
+    "shots/v18-integration-folder-landscape-resume.png",
+    "shots/v18-integration-single-portrait-block.png",
+    "shots/v18-integration-single-actual-rotation.png",
+    "shots/v18-integration-single-landscape-resume.png"
+  ],
+  "images": [
+    {
+      "file": "shots/v18-integration/after/folder/menu-667.png",
+      "bytes": 380833,
+      "size": [
+        667,
+        375
+      ],
+      "sha256": "4d57cb198e540142b1562ba9a60ed1feb9ab4f0c0db3b72c11385db8984e5bff",
+      "varianceRGB": [
+        2659.9425376984914,
+        1682.4410517733877,
+        943.7149719726283
+      ],
+      "lumaEntropyBits": 5.968147775861642
+    },
+    {
+      "file": "shots/v18-integration/after/folder/combat-667.png",
+      "bytes": 309435,
+      "size": [
+        667,
+        375
+      ],
+      "sha256": "707c16e79ce1dbd2cee7ca27b8715716fef5b4fd9745e9b269d239da291da6b9",
+      "varianceRGB": [
+        2102.110069953665,
+        1447.5341338572653,
+        987.4770427925228
+      ],
+      "lumaEntropyBits": 6.711325851096461
+    },
+    {
+      "file": "shots/v18-integration/after/folder/hand-667.png",
+      "bytes": 321592,
+      "size": [
+        667,
+        375
+      ],
+      "sha256": "5a19dcbe9d295045932e0c83c52ff7bf395355dd20f443c2c2ce59c576aeed1c",
+      "varianceRGB": [
+        2355.299650809973,
+        1625.1763349643281,
+        1070.7043204868571
+      ],
+      "lumaEntropyBits": 6.781224628336417
+    },
+    {
+      "file": "shots/v18-integration/after/folder/hand2-667.png",
+      "bytes": 320549,
+      "size": [
+        667,
+        375
+      ],
+      "sha256": "40e6123e73c9807a1b598112c4fc25edfb80d32c7212f1a45faa2e904912f44c",
+      "varianceRGB": [
+        2520.278134147423,
+        1727.1995915831428,
+        1141.4288514536695
+      ],
+      "lumaEntropyBits": 6.786230295253201
+    },
+    {
+      "file": "shots/v18-integration/after/folder/v18-hand-667.png",
+      "bytes": 323566,
+      "size": [
+        667,
+        375
+      ],
+      "sha256": "93479d73dcec992712b57574e25a83df6447a58802c9fb0d8c0e91bb21e1a4e0",
+      "varianceRGB": [
+        2310.840135999311,
+        1640.0056939554051,
+        1107.9907960662986
+      ],
+      "lumaEntropyBits": 6.7900739524933345
+    },
+    {
+      "file": "shots/v18-integration/after/folder/elite-667.png",
+      "bytes": 307268,
+      "size": [
+        667,
+        375
+      ],
+      "sha256": "849ba34ff9c6f0dfe67fb1a7d91b29f1c3c662c1d91e272b98b57154acba1e46",
+      "varianceRGB": [
+        2095.5103396249665,
+        1477.9844985317438,
+        999.357825564803
+      ],
+      "lumaEntropyBits": 6.634618348791642
+    },
+    {
+      "file": "shots/v18-integration/after/folder/boss-667.png",
+      "bytes": 328889,
+      "size": [
+        667,
+        375
+      ],
+      "sha256": "ed62a1546077b2adc98f491c4c25daaf05060816f0f11607d51bb83ed2a93e52",
+      "varianceRGB": [
+        2425.633263655964,
+        1604.2567689948128,
+        993.604246805509
+      ],
+      "lumaEntropyBits": 6.706093881123325
+    },
+    {
+      "file": "shots/v18-integration/after/folder/boss2-667.png",
+      "bytes": 332001,
+      "size": [
+        667,
+        375
+      ],
+      "sha256": "2f6a7cd9e9248ebc283643c44ad7c3449271bd956aba1f7f4e056b16a6e6848a",
+      "varianceRGB": [
+        2500.8513423367317,
+        1756.7692943187014,
+        1123.8371306920092
+      ],
+      "lumaEntropyBits": 6.789810947608216
+    },
+    {
+      "file": "shots/v18-integration/after/folder/trio-667.png",
+      "bytes": 324267,
+      "size": [
+        667,
+        375
+      ],
+      "sha256": "71c8d1bde8635647f8f94a2835e30599433f211a22408dce3d090a1bc4c077a8",
+      "varianceRGB": [
+        2389.620364149735,
+        1655.2797026912392,
+        1095.3901537907345
+      ],
+      "lumaEntropyBits": 6.768188388020004
+    },
+    {
+      "file": "shots/v18-integration/after/folder/map-667.png",
+      "bytes": 373375,
+      "size": [
+        667,
+        375
+      ],
+      "sha256": "21e2c16269bb492b6205d220508d6abe01b46b0a875d8f5dbc0d04bd457f2664",
+      "varianceRGB": [
+        1722.3103808092114,
+        1123.6117238156535,
+        642.1635338901223
+      ],
+      "lumaEntropyBits": 6.370425507114836
+    },
+    {
+      "file": "shots/v18-integration/after/folder/map2-667.png",
+      "bytes": 370828,
+      "size": [
+        667,
+        375
+      ],
+      "sha256": "66dd314d2abf349dfc2c9f59f34f336647a803c8f5fe051d4a39707ebe7d4a39",
+      "varianceRGB": [
+        1752.2257351324338,
+        1114.1081541612002,
+        621.5639002552338
+      ],
+      "lumaEntropyBits": 6.403157725035179
+    },
+    {
+      "file": "shots/v18-integration/after/folder/event-667.png",
+      "bytes": 308312,
+      "size": [
+        667,
+        375
+      ],
+      "sha256": "9293dae51c890da981da60e284e4b51a58535deab8e139cea523d013b299fded",
+      "varianceRGB": [
+        2785.2561625298295,
+        1592.7312476535346,
+        770.7350600904487
+      ],
+      "lumaEntropyBits": 6.4541445899775125
+    },
+    {
+      "file": "shots/v18-integration/after/folder/shop-667.png",
+      "bytes": 249490,
+      "size": [
+        667,
+        375
+      ],
+      "sha256": "c3fff7e5cf63f6a56db801415f59185082902269adff3a81cd4ac6e9b93e4d4d",
+      "varianceRGB": [
+        4158.797637211795,
+        2265.860957999161,
+        1267.1694771365105
+      ],
+      "lumaEntropyBits": 6.646580531021091
+    },
+    {
+      "file": "shots/v18-integration/after/folder/reward-667.png",
+      "bytes": 236285,
+      "size": [
+        667,
+        375
+      ],
+      "sha256": "93aa1e0b2a652051cc4e600a82729ff0dd319ca2260fc4ab1200509b64669ede",
+      "varianceRGB": [
+        3684.3857186999744,
+        2834.9018480750387,
+        1759.2315097843543
+      ],
+      "lumaEntropyBits": 6.0661759828565245
+    },
+    {
+      "file": "shots/v18-integration/after/folder/victory-667.png",
+      "bytes": 369445,
+      "size": [
+        667,
+        375
+      ],
+      "sha256": "d2884944c4c151e9a679ba659530eb3ced2246570ae859ea64c1566e8d1ca3ac",
+      "varianceRGB": [
+        2085.224320491828,
+        1160.8267020972112,
+        635.3772400212686
+      ],
+      "lumaEntropyBits": 6.403996464269094
+    },
+    {
+      "file": "shots/v18-integration/after/folder/defeat-667.png",
+      "bytes": 364746,
+      "size": [
+        667,
+        375
+      ],
+      "sha256": "0d1afc6bf7ed6028005cc59e18790d426bf0c0337113ac6adfb7240475a97cdc",
+      "varianceRGB": [
+        1735.7550131790117,
+        1022.2685565139469,
+        583.9941266512011
+      ],
+      "lumaEntropyBits": 6.224449116502438
+    },
+    {
+      "file": "shots/v18-integration/after/folder/menu-844.png",
+      "bytes": 486277,
+      "size": [
+        844,
+        390
+      ],
+      "sha256": "24e9d13a496c1a29f9ff935bbd964211fb12d2dad18ceb1b49c2b188cd4bef24",
+      "varianceRGB": [
+        2250.9111805087337,
+        1475.3895134458928,
+        857.570493944733
+      ],
+      "lumaEntropyBits": 5.84686194354544
+    },
+    {
+      "file": "shots/v18-integration/after/folder/combat-844.png",
+      "bytes": 384425,
+      "size": [
+        844,
+        390
+      ],
+      "sha256": "c5e4601fc9351f6e0c61734ef6514ac06fff44038dfa93ae3978476723de2543",
+      "varianceRGB": [
+        1860.5808032792213,
+        1276.68017394978,
+        878.5997288184325
+      ],
+      "lumaEntropyBits": 6.588570118089268
+    },
+    {
+      "file": "shots/v18-integration/after/folder/hand-844.png",
+      "bytes": 398470,
+      "size": [
+        844,
+        390
+      ],
+      "sha256": "cfc96088b8180b5fc50b241fc645933a153d480799a04f4b4d3f4caeff8e3903",
+      "varianceRGB": [
+        2102.134894751594,
+        1461.1697118119366,
+        975.2292065144121
+      ],
+      "lumaEntropyBits": 6.660326093261064
+    },
+    {
+      "file": "shots/v18-integration/after/folder/hand2-844.png",
+      "bytes": 391430,
+      "size": [
+        844,
+        390
+      ],
+      "sha256": "d007be0ea160242f3a8c2692650b6c42b94b144b7a10d3cf14418003aa0923e2",
+      "varianceRGB": [
+        2276.746594368272,
+        1572.7844821716192,
+        1046.8406952081161
+      ],
+      "lumaEntropyBits": 6.684628583882948
+    },
+    {
+      "file": "shots/v18-integration/after/folder/v18-hand-844.png",
+      "bytes": 406106,
+      "size": [
+        844,
+        390
+      ],
+      "sha256": "cac76b32ca0ccc5a80a11149ad5340edf370a7ea72df86d8834e61daf54d1784",
+      "varianceRGB": [
+        2096.4749414219436,
+        1500.4405599628956,
+        1028.2110952305422
+      ],
+      "lumaEntropyBits": 6.691841164920577
+    },
+    {
+      "file": "shots/v18-integration/after/folder/elite-844.png",
+      "bytes": 377941,
+      "size": [
+        844,
+        390
+      ],
+      "sha256": "da3cc8c42457c4c2db0dc7b3f17613b4fb119d841781d2dbc22cecf6df61bd82",
+      "varianceRGB": [
+        1935.7373289921943,
+        1360.4515323907735,
+        914.1120781973763
+      ],
+      "lumaEntropyBits": 6.544614740161249
+    },
+    {
+      "file": "shots/v18-integration/after/folder/boss-844.png",
+      "bytes": 406933,
+      "size": [
+        844,
+        390
+      ],
+      "sha256": "fd357ef7c848abc78c4b65bb8cb67e7fa6daa3aa8febe0ae938d6847e9e9edb6",
+      "varianceRGB": [
+        2178.3561022838976,
+        1444.7809192365764,
+        895.9872729894355
+      ],
+      "lumaEntropyBits": 6.647513289565943
+    },
+    {
+      "file": "shots/v18-integration/after/folder/boss2-844.png",
+      "bytes": 402540,
+      "size": [
+        844,
+        390
+      ],
+      "sha256": "b4ad279b95f1a1eed492aa71cd8671a9323e157c30386343ceeca4f8d711a2c3",
+      "varianceRGB": [
+        2240.9649087516186,
+        1595.756350887667,
+        1021.5353609677667
+      ],
+      "lumaEntropyBits": 6.707313206450335
+    },
+    {
+      "file": "shots/v18-integration/after/folder/trio-844.png",
+      "bytes": 401621,
+      "size": [
+        844,
+        390
+      ],
+      "sha256": "e9edc8ebc0c03bf7a1878aa14d1ef197aaf60d4289db6a93088b9c354ce53c6a",
+      "varianceRGB": [
+        2157.60200318294,
+        1487.8478673826048,
+        995.36502704837
+      ],
+      "lumaEntropyBits": 6.664007646530745
+    },
+    {
+      "file": "shots/v18-integration/after/folder/map-844.png",
+      "bytes": 468877,
+      "size": [
+        844,
+        390
+      ],
+      "sha256": "7c91fc26c2af950c8c5bb07976a4301b0764a766575070f4f564135eec9cb94e",
+      "varianceRGB": [
+        1444.2876650353548,
+        950.1032320480986,
+        553.9580174966301
+      ],
+      "lumaEntropyBits": 6.278738564070062
+    },
+    {
+      "file": "shots/v18-integration/after/folder/map2-844.png",
+      "bytes": 471108,
+      "size": [
+        844,
+        390
+      ],
+      "sha256": "85d59e490990499a2215154ea90260c4bb68180beb57f7d076dce527d46c542f",
+      "varianceRGB": [
+        1465.1649017918705,
+        940.1891173222524,
+        532.3445879021831
+      ],
+      "lumaEntropyBits": 6.327457250669512
+    },
+    {
+      "file": "shots/v18-integration/after/folder/event-844.png",
+      "bytes": 407411,
+      "size": [
+        844,
+        390
+      ],
+      "sha256": "eb6a0c84755464b979d92b23ca1cea64087b3590ad61b1f36b033e3c879b4133",
+      "varianceRGB": [
+        2530.4690519869096,
+        1429.0750709574354,
+        677.2279845514547
+      ],
+      "lumaEntropyBits": 6.364712090976497
+    },
+    {
+      "file": "shots/v18-integration/after/folder/shop-844.png",
+      "bytes": 361710,
+      "size": [
+        844,
+        390
+      ],
+      "sha256": "7755bb552d0e274bb36af6dac24f5279bb680323ea787b89ed146050a075c455",
+      "varianceRGB": [
+        3683.717438663972,
+        1945.4754367606233,
+        1061.6169812286707
+      ],
+      "lumaEntropyBits": 6.487257371598379
+    },
+    {
+      "file": "shots/v18-integration/after/folder/reward-844.png",
+      "bytes": 340887,
+      "size": [
+        844,
+        390
+      ],
+      "sha256": "10886faf396374d375a798ba773ffe36219a67d17d38977e0a11ed6f308dd086",
+      "varianceRGB": [
+        3246.533501651061,
+        2475.9293745935997,
+        1512.7978320438367
+      ],
+      "lumaEntropyBits": 6.076675172864176
+    },
+    {
+      "file": "shots/v18-integration/after/folder/victory-844.png",
+      "bytes": 484780,
+      "size": [
+        844,
+        390
+      ],
+      "sha256": "8e060efa698684763118ce41c089660ff3a6c1fd27b4768f4e4ccb2bf068e1d0",
+      "varianceRGB": [
+        2121.889322704179,
+        1111.5090634968174,
+        571.6099069706629
+      ],
+      "lumaEntropyBits": 6.4007369052577365
+    },
+    {
+      "file": "shots/v18-integration/after/folder/defeat-844.png",
+      "bytes": 465295,
+      "size": [
+        844,
+        390
+      ],
+      "sha256": "49cebe910f0ab941e94a24eed295539b0099b871db853490c842edc7c99b3bb6",
+      "varianceRGB": [
+        1563.818698613301,
+        900.4799803801615,
+        475.2185664740929
+      ],
+      "lumaEntropyBits": 5.9698845047328835
+    },
+    {
+      "file": "shots/v18-integration/after/folder/menu-1440.png",
+      "bytes": 1192238,
+      "size": [
+        1440,
+        900
+      ],
+      "sha256": "5d14d5d9a049aa10a6b825b1f64bca91872c2d564ce22c8999be9ea42eb807a1",
+      "varianceRGB": [
+        1694.3809239835177,
+        1205.4309781919435,
+        772.0053591138541
+      ],
+      "lumaEntropyBits": 5.669267728465931
+    },
+    {
+      "file": "shots/v18-integration/after/folder/combat-1440.png",
+      "bytes": 1193902,
+      "size": [
+        1440,
+        900
+      ],
+      "sha256": "b3eb2e5303e5ae1205fefa292237ec2ea63ed151b0d88eedf662888014787fd4",
+      "varianceRGB": [
+        1075.092243544924,
+        789.5067878998033,
+        618.7324793571006
+      ],
+      "lumaEntropyBits": 6.278589090573917
+    },
+    {
+      "file": "shots/v18-integration/after/folder/hand-1440.png",
+      "bytes": 1215746,
+      "size": [
+        1440,
+        900
+      ],
+      "sha256": "65253b4308a50908e723d037d8736472dd0df96d9943df9c568d3c4887af26f9",
+      "varianceRGB": [
+        1266.2441748333883,
+        919.51328651406,
+        686.2921884680692
+      ],
+      "lumaEntropyBits": 6.329571961359122
+    },
+    {
+      "file": "shots/v18-integration/after/folder/hand2-1440.png",
+      "bytes": 1182528,
+      "size": [
+        1440,
+        900
+      ],
+      "sha256": "b64c4d92aebd9875e94632844485b50f493a060ccac1394303d54aed70e45c60",
+      "varianceRGB": [
+        1502.930865664828,
+        1026.3200047024025,
+        756.5614857051872
+      ],
+      "lumaEntropyBits": 6.438792654458093
+    },
+    {
+      "file": "shots/v18-integration/after/folder/v18-hand-1440.png",
+      "bytes": 1260765,
+      "size": [
+        1440,
+        900
+      ],
+      "sha256": "1e97e73180b4917d37bccb6272196d15ebe4d211ab65246f699f4a51943b05ea",
+      "varianceRGB": [
+        1350.6847488007968,
+        1001.3356060954862,
+        755.3835739650108
+      ],
+      "lumaEntropyBits": 6.386592588972943
+    },
+    {
+      "file": "shots/v18-integration/after/folder/elite-1440.png",
+      "bytes": 1132206,
+      "size": [
+        1440,
+        900
+      ],
+      "sha256": "5cdb3a5be10339ca2c03f358b3bce75af006c32c3273156b387c5884ebfb6750",
+      "varianceRGB": [
+        1197.5804519237824,
+        859.5684157075808,
+        660.8154564633767
+      ],
+      "lumaEntropyBits": 6.338065135507806
+    },
+    {
+      "file": "shots/v18-integration/after/folder/boss-1440.png",
+      "bytes": 1258706,
+      "size": [
+        1440,
+        900
+      ],
+      "sha256": "3a343a4daa2a2dbadaf30ac013637422422824c1c8767c7bad677773193a08d5",
+      "varianceRGB": [
+        1265.0291937821764,
+        848.0878197437268,
+        605.9761064636052
+      ],
+      "lumaEntropyBits": 6.31528499513702
+    },
+    {
+      "file": "shots/v18-integration/after/folder/boss2-1440.png",
+      "bytes": 1243544,
+      "size": [
+        1440,
+        900
+      ],
+      "sha256": "c5a5219a26e9d2a8640436772e151ffa02649ddfb882338e1703cd35ee118799",
+      "varianceRGB": [
+        1407.774310482867,
+        990.218455783777,
+        731.4559662627652
+      ],
+      "lumaEntropyBits": 6.423612591754513
+    },
+    {
+      "file": "shots/v18-integration/after/folder/trio-1440.png",
+      "bytes": 1188331,
+      "size": [
+        1440,
+        900
+      ],
+      "sha256": "fa55aee3fe929184b3645bd838ceb5cc17f77db45e8c6f12bdb317555f04b121",
+      "varianceRGB": [
+        1188.7014134004148,
+        862.5382624114792,
+        642.3707021391738
+      ],
+      "lumaEntropyBits": 6.274484859227703
+    },
+    {
+      "file": "shots/v18-integration/after/folder/map-1440.png",
+      "bytes": 1542275,
+      "size": [
+        1440,
+        900
+      ],
+      "sha256": "39f96ccf82789c091015ed1bf0c2e21a4f1cfb4a9ee14142c106cc7a7152839c",
+      "varianceRGB": [
+        872.8134557037032,
+        637.5381546524627,
+        410.9939445185187
+      ],
+      "lumaEntropyBits": 5.94758333564391
+    },
+    {
+      "file": "shots/v18-integration/after/folder/map2-1440.png",
+      "bytes": 1552869,
+      "size": [
+        1440,
+        900
+      ],
+      "sha256": "6741374f013075d48ad68165a427d465e22221ba5fdf342ac0a4b7367de59ede",
+      "varianceRGB": [
+        900.9927376854687,
+        650.5161232702332,
+        425.26772748284355
+      ],
+      "lumaEntropyBits": 6.070056118003131
+    },
+    {
+      "file": "shots/v18-integration/after/folder/event-1440.png",
+      "bytes": 1385392,
+      "size": [
+        1440,
+        900
+      ],
+      "sha256": "436359dfa12d18eba124cdc74df85cfcb7b10b2cce21c7fef425d9ae1bea7341",
+      "varianceRGB": [
+        1815.0674440729163,
+        1066.7876269173526,
+        516.4951097654322
+      ],
+      "lumaEntropyBits": 6.232717062868108
+    },
+    {
+      "file": "shots/v18-integration/after/folder/shop-1440.png",
+      "bytes": 892076,
+      "size": [
+        1440,
+        900
+      ],
+      "sha256": "ae95967156d5fb98d3a043f9a8915509b891c03bb269c982eb3f32403b7aaad8",
+      "varianceRGB": [
+        3594.0976022416544,
+        1618.5169778863144,
+        721.539683671934
+      ],
+      "lumaEntropyBits": 6.127928861473315
+    },
+    {
+      "file": "shots/v18-integration/after/folder/reward-1440.png",
+      "bytes": 1092638,
+      "size": [
+        1440,
+        900
+      ],
+      "sha256": "03b2c1d5363f79f552dcc76811323b2eac3927367858369f9f7e949669b94989",
+      "varianceRGB": [
+        1543.0642401227685,
+        1134.6420773226998,
+        688.4089649805574
+      ],
+      "lumaEntropyBits": 5.4754416131447545
+    },
+    {
+      "file": "shots/v18-integration/after/folder/victory-1440.png",
+      "bytes": 1652746,
+      "size": [
+        1440,
+        900
+      ],
+      "sha256": "e045250e4e4f15a8ff0830c0a49e4969372f0e2e99d64feee7e642a6e3251135",
+      "varianceRGB": [
+        1590.4351118624234,
+        895.8263741352305,
+        520.644502545246
+      ],
+      "lumaEntropyBits": 6.11637677381578
+    },
+    {
+      "file": "shots/v18-integration/after/folder/defeat-1440.png",
+      "bytes": 1622637,
+      "size": [
+        1440,
+        900
+      ],
+      "sha256": "001ee015d3424c80d5d3bf5e20a1aafd0e85777754d51787e7e811b6dca2493d",
+      "varianceRGB": [
+        1135.8047086280287,
+        698.5177440502537,
+        452.72569447376
+      ],
+      "lumaEntropyBits": 5.892507202297835
+    },
+    {
+      "file": "shots/v18-integration/after/single/menu-667.png",
+      "bytes": 380895,
+      "size": [
+        667,
+        375
+      ],
+      "sha256": "19e82d04bc919f949a8bfebed94bde1bce5dc5ea3621259d59e95115d967e44c",
+      "varianceRGB": [
+        2660.0786527973632,
+        1682.4601196214446,
+        943.6798111159073
+      ],
+      "lumaEntropyBits": 5.968157100138303
+    },
+    {
+      "file": "shots/v18-integration/after/single/combat-667.png",
+      "bytes": 309436,
+      "size": [
+        667,
+        375
+      ],
+      "sha256": "7c7c0c44a7da10cdc84fef7867043a5dda75697c4433a9a472b66e2aac91b3a5",
+      "varianceRGB": [
+        2102.046733928724,
+        1447.4537705951464,
+        987.4118733121194
+      ],
+      "lumaEntropyBits": 6.71131170986846
+    },
+    {
+      "file": "shots/v18-integration/after/single/hand-667.png",
+      "bytes": 321409,
+      "size": [
+        667,
+        375
+      ],
+      "sha256": "f49b29c901747eeb3fba5535842c935d3b93b95d7ecabc854449bbab35cdd342",
+      "varianceRGB": [
+        2355.624502253317,
+        1625.3128777460345,
+        1070.713747916782
+      ],
+      "lumaEntropyBits": 6.781145087154742
+    },
+    {
+      "file": "shots/v18-integration/after/single/hand2-667.png",
+      "bytes": 320544,
+      "size": [
+        667,
+        375
+      ],
+      "sha256": "6ed4bf9d7a46f775be74f92e36f13ba73182e55bb934b013a9cff5f5a130f8e9",
+      "varianceRGB": [
+        2520.487987452151,
+        1727.2813626059494,
+        1141.4329235082448
+      ],
+      "lumaEntropyBits": 6.786226647257154
+    },
+    {
+      "file": "shots/v18-integration/after/single/v18-hand-667.png",
+      "bytes": 323557,
+      "size": [
+        667,
+        375
+      ],
+      "sha256": "50bfa927bd2c10c50d1e32fac6190292652934964476b1045d2d0d96535de10f",
+      "varianceRGB": [
+        2310.899193559978,
+        1640.0169292013506,
+        1107.947950069343
+      ],
+      "lumaEntropyBits": 6.7899991582035994
+    },
+    {
+      "file": "shots/v18-integration/after/single/elite-667.png",
+      "bytes": 307340,
+      "size": [
+        667,
+        375
+      ],
+      "sha256": "5c5554814fa31d6ddff0d8ee36377911a924884c31391aba59f3c9c94ccec8ae",
+      "varianceRGB": [
+        2095.463754644281,
+        1477.8680746218154,
+        999.2263430932649
+      ],
+      "lumaEntropyBits": 6.634667102112982
+    },
+    {
+      "file": "shots/v18-integration/after/single/boss-667.png",
+      "bytes": 328942,
+      "size": [
+        667,
+        375
+      ],
+      "sha256": "897e13f359c021374587ce0bce2fc4dc48e182d9e47ca991403016fba62cc29d",
+      "varianceRGB": [
+        2426.17351348154,
+        1604.5894267155916,
+        993.7743406835071
+      ],
+      "lumaEntropyBits": 6.70634979210628
+    },
+    {
+      "file": "shots/v18-integration/after/single/boss2-667.png",
+      "bytes": 331979,
+      "size": [
+        667,
+        375
+      ],
+      "sha256": "6d41a68323fa4715a430df116343af6bec1e861aef8b7404190042b1ca357be2",
+      "varianceRGB": [
+        2501.1841847957344,
+        1756.933294708384,
+        1123.8797058422474
+      ],
+      "lumaEntropyBits": 6.789908560731932
+    },
+    {
+      "file": "shots/v18-integration/after/single/trio-667.png",
+      "bytes": 324292,
+      "size": [
+        667,
+        375
+      ],
+      "sha256": "aec6d38d3bebbc7db62d0cbcbaa83522bf104cf3cd34a8e7ecc283f6754539c9",
+      "varianceRGB": [
+        2389.859447082871,
+        1655.3692248382315,
+        1095.3791347285837
+      ],
+      "lumaEntropyBits": 6.768209163555618
+    },
+    {
+      "file": "shots/v18-integration/after/single/map-667.png",
+      "bytes": 372125,
+      "size": [
+        667,
+        375
+      ],
+      "sha256": "7d5eaeca7f82fe4680119594f3f81eac6f2013a0c8973d883dc009db19e7a0e4",
+      "varianceRGB": [
+        1715.3531600553506,
+        1120.2105374735079,
+        641.470652559777
+      ],
+      "lumaEntropyBits": 6.3647217040822355
+    },
+    {
+      "file": "shots/v18-integration/after/single/map2-667.png",
+      "bytes": 378530,
+      "size": [
+        667,
+        375
+      ],
+      "sha256": "18f8d50f4ff919f78cdc5f14d86431acc4fdda93fef7a4bce952e9d546486292",
+      "varianceRGB": [
+        1730.9857019189196,
+        1101.1427718640432,
+        612.9931769442975
+      ],
+      "lumaEntropyBits": 6.4106099050838825
+    },
+    {
+      "file": "shots/v18-integration/after/single/event-667.png",
+      "bytes": 320246,
+      "size": [
+        667,
+        375
+      ],
+      "sha256": "1cdc2c193bfd9ed637aee007b535ce2f9f8034d3fdf58a6d83b7f412c9fc3fa3",
+      "varianceRGB": [
+        2710.894369239712,
+        1557.501802219706,
+        762.2506343207166
+      ],
+      "lumaEntropyBits": 6.454946253101898
+    },
+    {
+      "file": "shots/v18-integration/after/single/shop-667.png",
+      "bytes": 281850,
+      "size": [
+        667,
+        375
+      ],
+      "sha256": "acfe6a6288309a024e34f47304cb22d0b2c15af1f918b3aa822ad84a2859908d",
+      "varianceRGB": [
+        4046.719490179548,
+        2218.5237194268593,
+        1248.0589090593492
+      ],
+      "lumaEntropyBits": 6.663795173711501
+    },
+    {
+      "file": "shots/v18-integration/after/single/reward-667.png",
+      "bytes": 273619,
+      "size": [
+        667,
+        375
+      ],
+      "sha256": "e19265259ee0a5b7935ed3611302354e7adf3455f079819aa4aebeff90560753",
+      "varianceRGB": [
+        3582.2420889720415,
+        2750.5223446427867,
+        1711.4058095512205
+      ],
+      "lumaEntropyBits": 6.202878288787181
+    },
+    {
+      "file": "shots/v18-integration/after/single/victory-667.png",
+      "bytes": 375308,
+      "size": [
+        667,
+        375
+      ],
+      "sha256": "55cc602bcdc71f74a6f5f762b7f4b8c522458b8732c0148d098d2a235d90dfe2",
+      "varianceRGB": [
+        2168.395477897089,
+        1191.509582825379,
+        641.7096833881672
+      ],
+      "lumaEntropyBits": 6.412300187864075
+    },
+    {
+      "file": "shots/v18-integration/after/single/defeat-667.png",
+      "bytes": 360986,
+      "size": [
+        667,
+        375
+      ],
+      "sha256": "f7615e2f8998cfdf179340ea072046c542c96fdb022d9b50f0f2ccbf5e0f8954",
+      "varianceRGB": [
+        1676.4397861263271,
+        982.5622604094257,
+        526.0771473542227
+      ],
+      "lumaEntropyBits": 6.005977742963483
+    },
+    {
+      "file": "shots/v18-integration/after/single/menu-844.png",
+      "bytes": 486273,
+      "size": [
+        844,
+        390
+      ],
+      "sha256": "be22c6813839119c415c114de4ea3463bca097b836fda1dbe310272fba424a82",
+      "varianceRGB": [
+        2250.4652734362453,
+        1475.3633335055222,
+        857.7053059296101
+      ],
+      "lumaEntropyBits": 5.846855131411262
+    },
+    {
+      "file": "shots/v18-integration/after/single/combat-844.png",
+      "bytes": 384423,
+      "size": [
+        844,
+        390
+      ],
+      "sha256": "2ed8d0721db4dfc8790ec3a4de398f61a996257f9d821239a778ea0bade3ef79",
+      "varianceRGB": [
+        1860.1237933524517,
+        1276.6347182959234,
+        878.7093680137076
+      ],
+      "lumaEntropyBits": 6.588550961396558
+    },
+    {
+      "file": "shots/v18-integration/after/single/hand-844.png",
+      "bytes": 398468,
+      "size": [
+        844,
+        390
+      ],
+      "sha256": "856010e087ae0f7d0417fac1117b3c021394daef1b12cb9cdf723ed035de1ac2",
+      "varianceRGB": [
+        2101.6847786685953,
+        1461.1253860724532,
+        975.3359217922334
+      ],
+      "lumaEntropyBits": 6.66031306908996
+    },
+    {
+      "file": "shots/v18-integration/after/single/hand2-844.png",
+      "bytes": 391426,
+      "size": [
+        844,
+        390
+      ],
+      "sha256": "98ee16a233ebe9d35e22224a7de697f295ec039adb3e0d7bd613b50e9715f61b",
+      "varianceRGB": [
+        2276.293374602004,
+        1572.7405033882021,
+        1046.9436932533122
+      ],
+      "lumaEntropyBits": 6.684612263403083
+    },
+    {
+      "file": "shots/v18-integration/after/single/v18-hand-844.png",
+      "bytes": 406072,
+      "size": [
+        844,
+        390
+      ],
+      "sha256": "7dd79cf0faadb6ae7fd0403805b3ead883c0949b93e8c6e23896319626603c26",
+      "varianceRGB": [
+        2096.0341311754337,
+        1500.3959244990076,
+        1028.3137734079878
+      ],
+      "lumaEntropyBits": 6.691786582313101
+    },
+    {
+      "file": "shots/v18-integration/after/single/elite-844.png",
+      "bytes": 377941,
+      "size": [
+        844,
+        390
+      ],
+      "sha256": "c67491675fe90e64103096a846f149482719e59a2f27ad0d18cf40f030392e78",
+      "varianceRGB": [
+        1935.2928169867935,
+        1360.398808786324,
+        914.2012956913961
+      ],
+      "lumaEntropyBits": 6.544574244234683
+    },
+    {
+      "file": "shots/v18-integration/after/single/boss-844.png",
+      "bytes": 406790,
+      "size": [
+        844,
+        390
+      ],
+      "sha256": "41f3380944630b3d566363fd56eee597b1bc025d33528a07f30952c4d563022c",
+      "varianceRGB": [
+        2177.8399592699266,
+        1444.7163198096528,
+        896.142505351387
+      ],
+      "lumaEntropyBits": 6.647211413885778
+    },
+    {
+      "file": "shots/v18-integration/after/single/boss2-844.png",
+      "bytes": 402464,
+      "size": [
+        844,
+        390
+      ],
+      "sha256": "c4543a7de90574e2914fadb81f8fda377996488068ca170948c5c5aa312dc918",
+      "varianceRGB": [
+        2240.2279713710886,
+        1595.4301732224455,
+        1021.3981269703766
+      ],
+      "lumaEntropyBits": 6.707018206495586
+    },
+    {
+      "file": "shots/v18-integration/after/single/trio-844.png",
+      "bytes": 401420,
+      "size": [
+        844,
+        390
+      ],
+      "sha256": "b2344e9e523441835250abbfb7c3c568e7a6eefb769bc8c4e402bda48b38c4ed",
+      "varianceRGB": [
+        2157.2858786184215,
+        1487.9570585354506,
+        995.6588009648848
+      ],
+      "lumaEntropyBits": 6.663820850274094
+    },
+    {
+      "file": "shots/v18-integration/after/single/map-844.png",
+      "bytes": 468854,
+      "size": [
+        844,
+        390
+      ],
+      "sha256": "9bb54ade9989733094957d56fc5c0836839b5476914e04ed4055c2b84b272e4c",
+      "varianceRGB": [
+        1443.7980907389149,
+        950.05127123131,
+        554.0659375641047
+      ],
+      "lumaEntropyBits": 6.278731284026118
+    },
+    {
+      "file": "shots/v18-integration/after/single/map2-844.png",
+      "bytes": 471083,
+      "size": [
+        844,
+        390
+      ],
+      "sha256": "884b08a6c1dc86985085228fac1e6fd96fb8f590ac5edbde93cca5b30768623b",
+      "varianceRGB": [
+        1464.6724670134392,
+        940.1380570576277,
+        532.4479864531625
+      ],
+      "lumaEntropyBits": 6.327443794099288
+    },
+    {
+      "file": "shots/v18-integration/after/single/event-844.png",
+      "bytes": 407382,
+      "size": [
+        844,
+        390
+      ],
+      "sha256": "4d8ec5291d6d18eecdc4c9649044a86d0052e3419c15c86f50cea77ee73e3402",
+      "varianceRGB": [
+        2529.985936256418,
+        1429.0225512773832,
+        677.3408011308417
+      ],
+      "lumaEntropyBits": 6.364705761627753
+    },
+    {
+      "file": "shots/v18-integration/after/single/shop-844.png",
+      "bytes": 361682,
+      "size": [
+        844,
+        390
+      ],
+      "sha256": "81803274b57b1b2a273e5261e133f556de496ff13a85dbe41de50398a1911376",
+      "varianceRGB": [
+        3683.290118390894,
+        1945.4245499960546,
+        1061.7318990302517
+      ],
+      "lumaEntropyBits": 6.487259555465883
+    },
+    {
+      "file": "shots/v18-integration/after/single/reward-844.png",
+      "bytes": 340877,
+      "size": [
+        844,
+        390
+      ],
+      "sha256": "1f0c193cd693622efa0271bfccf9fc520c3c55cf96572868cb50dfa599a20843",
+      "varianceRGB": [
+        3246.0521976685745,
+        2475.8768622408757,
+        1512.9126458094572
+      ],
+      "lumaEntropyBits": 6.0766840295489235
+    },
+    {
+      "file": "shots/v18-integration/after/single/victory-844.png",
+      "bytes": 484746,
+      "size": [
+        844,
+        390
+      ],
+      "sha256": "a08a60324d53fdbe89c7d5d318227d948608e996ea8b8798afb62fc41d171b28",
+      "varianceRGB": [
+        2121.0562899962415,
+        1110.9486239710882,
+        571.2570127227208
+      ],
+      "lumaEntropyBits": 6.400320929457217
+    },
+    {
+      "file": "shots/v18-integration/after/single/defeat-844.png",
+      "bytes": 465330,
+      "size": [
+        844,
+        390
+      ],
+      "sha256": "66b3adf8e4d34761218ccd0c9c336675dd2de40087d1b9c99168911f1b9981ce",
+      "varianceRGB": [
+        1563.4113592361473,
+        900.3824684058632,
+        475.2730093326875
+      ],
+      "lumaEntropyBits": 5.9698661046047
+    },
+    {
+      "file": "shots/v18-integration/after/single/menu-1440.png",
+      "bytes": 1192238,
+      "size": [
+        1440,
+        900
+      ],
+      "sha256": "5d14d5d9a049aa10a6b825b1f64bca91872c2d564ce22c8999be9ea42eb807a1",
+      "varianceRGB": [
+        1694.3809239835177,
+        1205.4309781919435,
+        772.0053591138541
+      ],
+      "lumaEntropyBits": 5.669267728465931
+    },
+    {
+      "file": "shots/v18-integration/after/single/combat-1440.png",
+      "bytes": 1193902,
+      "size": [
+        1440,
+        900
+      ],
+      "sha256": "b3eb2e5303e5ae1205fefa292237ec2ea63ed151b0d88eedf662888014787fd4",
+      "varianceRGB": [
+        1075.092243544924,
+        789.5067878998033,
+        618.7324793571006
+      ],
+      "lumaEntropyBits": 6.278589090573917
+    },
+    {
+      "file": "shots/v18-integration/after/single/hand-1440.png",
+      "bytes": 1215746,
+      "size": [
+        1440,
+        900
+      ],
+      "sha256": "65253b4308a50908e723d037d8736472dd0df96d9943df9c568d3c4887af26f9",
+      "varianceRGB": [
+        1266.2441748333883,
+        919.51328651406,
+        686.2921884680692
+      ],
+      "lumaEntropyBits": 6.329571961359122
+    },
+    {
+      "file": "shots/v18-integration/after/single/hand2-1440.png",
+      "bytes": 1182528,
+      "size": [
+        1440,
+        900
+      ],
+      "sha256": "b64c4d92aebd9875e94632844485b50f493a060ccac1394303d54aed70e45c60",
+      "varianceRGB": [
+        1502.930865664828,
+        1026.3200047024025,
+        756.5614857051872
+      ],
+      "lumaEntropyBits": 6.438792654458093
+    },
+    {
+      "file": "shots/v18-integration/after/single/v18-hand-1440.png",
+      "bytes": 1260765,
+      "size": [
+        1440,
+        900
+      ],
+      "sha256": "1e97e73180b4917d37bccb6272196d15ebe4d211ab65246f699f4a51943b05ea",
+      "varianceRGB": [
+        1350.6847488007968,
+        1001.3356060954862,
+        755.3835739650108
+      ],
+      "lumaEntropyBits": 6.386592588972943
+    },
+    {
+      "file": "shots/v18-integration/after/single/elite-1440.png",
+      "bytes": 1132206,
+      "size": [
+        1440,
+        900
+      ],
+      "sha256": "5cdb3a5be10339ca2c03f358b3bce75af006c32c3273156b387c5884ebfb6750",
+      "varianceRGB": [
+        1197.5804519237824,
+        859.5684157075808,
+        660.8154564633767
+      ],
+      "lumaEntropyBits": 6.338065135507806
+    },
+    {
+      "file": "shots/v18-integration/after/single/boss-1440.png",
+      "bytes": 1258706,
+      "size": [
+        1440,
+        900
+      ],
+      "sha256": "3a343a4daa2a2dbadaf30ac013637422422824c1c8767c7bad677773193a08d5",
+      "varianceRGB": [
+        1265.0291937821764,
+        848.0878197437268,
+        605.9761064636052
+      ],
+      "lumaEntropyBits": 6.31528499513702
+    },
+    {
+      "file": "shots/v18-integration/after/single/boss2-1440.png",
+      "bytes": 1243544,
+      "size": [
+        1440,
+        900
+      ],
+      "sha256": "c5a5219a26e9d2a8640436772e151ffa02649ddfb882338e1703cd35ee118799",
+      "varianceRGB": [
+        1407.774310482867,
+        990.218455783777,
+        731.4559662627652
+      ],
+      "lumaEntropyBits": 6.423612591754513
+    },
+    {
+      "file": "shots/v18-integration/after/single/trio-1440.png",
+      "bytes": 1188331,
+      "size": [
+        1440,
+        900
+      ],
+      "sha256": "fa55aee3fe929184b3645bd838ceb5cc17f77db45e8c6f12bdb317555f04b121",
+      "varianceRGB": [
+        1188.7014134004148,
+        862.5382624114792,
+        642.3707021391738
+      ],
+      "lumaEntropyBits": 6.274484859227703
+    },
+    {
+      "file": "shots/v18-integration/after/single/map-1440.png",
+      "bytes": 1542219,
+      "size": [
+        1440,
+        900
+      ],
+      "sha256": "f3095a1fd345aaa4b26e8d4ea288fb8eb5462ba6b371ee8aa73be2977adb801c",
+      "varianceRGB": [
+        872.8035851591787,
+        637.5321174083787,
+        410.9920881827268
+      ],
+      "lumaEntropyBits": 5.947581361350474
+    },
+    {
+      "file": "shots/v18-integration/after/single/map2-1440.png",
+      "bytes": 1552869,
+      "size": [
+        1440,
+        900
+      ],
+      "sha256": "6741374f013075d48ad68165a427d465e22221ba5fdf342ac0a4b7367de59ede",
+      "varianceRGB": [
+        900.9927376854687,
+        650.5161232702332,
+        425.26772748284355
+      ],
+      "lumaEntropyBits": 6.070056118003131
+    },
+    {
+      "file": "shots/v18-integration/after/single/event-1440.png",
+      "bytes": 1385392,
+      "size": [
+        1440,
+        900
+      ],
+      "sha256": "436359dfa12d18eba124cdc74df85cfcb7b10b2cce21c7fef425d9ae1bea7341",
+      "varianceRGB": [
+        1815.0674440729163,
+        1066.7876269173526,
+        516.4951097654322
+      ],
+      "lumaEntropyBits": 6.232717062868108
+    },
+    {
+      "file": "shots/v18-integration/after/single/shop-1440.png",
+      "bytes": 892076,
+      "size": [
+        1440,
+        900
+      ],
+      "sha256": "ae95967156d5fb98d3a043f9a8915509b891c03bb269c982eb3f32403b7aaad8",
+      "varianceRGB": [
+        3594.0976022416544,
+        1618.5169778863144,
+        721.539683671934
+      ],
+      "lumaEntropyBits": 6.127928861473315
+    },
+    {
+      "file": "shots/v18-integration/after/single/reward-1440.png",
+      "bytes": 1092638,
+      "size": [
+        1440,
+        900
+      ],
+      "sha256": "03b2c1d5363f79f552dcc76811323b2eac3927367858369f9f7e949669b94989",
+      "varianceRGB": [
+        1543.0642401227685,
+        1134.6420773226998,
+        688.4089649805574
+      ],
+      "lumaEntropyBits": 5.4754416131447545
+    },
+    {
+      "file": "shots/v18-integration/after/single/victory-1440.png",
+      "bytes": 1652893,
+      "size": [
+        1440,
+        900
+      ],
+      "sha256": "8c87097e49745e34164a591e27f8feab72309cd1e821be3206ba9ff2d2da53d4",
+      "varianceRGB": [
+        1590.4183751248565,
+        896.0318921977826,
+        520.7766297201264
+      ],
+      "lumaEntropyBits": 6.116735303221697
+    },
+    {
+      "file": "shots/v18-integration/after/single/defeat-1440.png",
+      "bytes": 1622184,
+      "size": [
+        1440,
+        900
+      ],
+      "sha256": "9ed061047be9665f23529723a23013dbed2af55fb4050b463e8825e10e1de979",
+      "varianceRGB": [
+        1135.8509320041958,
+        698.6070848998336,
+        452.80074838227256
+      ],
+      "lumaEntropyBits": 5.892665767120329
+    },
+    {
+      "file": "shots/v18-integration-folder-portrait-block.png",
+      "bytes": 387065,
+      "size": [
+        390,
+        844
+      ],
+      "sha256": "4d3bae928c2bf4aaf0da175f243642643b0bd8e95fcdfb3b84da8ae72b74c36c",
+      "varianceRGB": [
+        512.6290440509123,
+        262.87861384870337,
+        177.9982305667466
+      ],
+      "lumaEntropyBits": 5.221518010827288
+    },
+    {
+      "file": "shots/v18-integration-folder-actual-rotation.png",
+      "bytes": 383670,
+      "size": [
+        844,
+        390
+      ],
+      "sha256": "2cf862f243502099c00d29728e5aa3fee10b9b8757b75b17ad771bff900d51ce",
+      "varianceRGB": [
+        1532.661790385403,
+        1102.2439322824125,
+        802.9549819492044
+      ],
+      "lumaEntropyBits": 6.545111463182144
+    },
+    {
+      "file": "shots/v18-integration-folder-landscape-resume.png",
+      "bytes": 376092,
+      "size": [
+        844,
+        390
+      ],
+      "sha256": "e99f06af6079f7a4bea6f7216d7d8422681b1cac307183429eb38c722575e4ab",
+      "varianceRGB": [
+        1665.1086872484834,
+        1222.6620700702138,
+        893.9565938175926
+      ],
+      "lumaEntropyBits": 6.541999855435625
+    },
+    {
+      "file": "shots/v18-integration-single-portrait-block.png",
+      "bytes": 387065,
+      "size": [
+        390,
+        844
+      ],
+      "sha256": "4d3bae928c2bf4aaf0da175f243642643b0bd8e95fcdfb3b84da8ae72b74c36c",
+      "varianceRGB": [
+        512.6290440509123,
+        262.87861384870337,
+        177.9982305667466
+      ],
+      "lumaEntropyBits": 5.221518010827288
+    },
+    {
+      "file": "shots/v18-integration-single-actual-rotation.png",
+      "bytes": 380635,
+      "size": [
+        844,
+        390
+      ],
+      "sha256": "c469501c5a0ca069eda41fc726342eaaf1727cd973a3724d58d3c2c684afb5a7",
+      "varianceRGB": [
+        1552.386653392924,
+        1097.945976768035,
+        809.0711686408531
+      ],
+      "lumaEntropyBits": 6.552068456248202
+    },
+    {
+      "file": "shots/v18-integration-single-landscape-resume.png",
+      "bytes": 372296,
+      "size": [
+        844,
+        390
+      ],
+      "sha256": "d6bf80463f1a6ad1c28af2cc11d2be334739e9442585deafa2740197e5f94344",
+      "varianceRGB": [
+        1654.00030016562,
+        1168.5671334874196,
+        864.9760608962007
+      ],
+      "lumaEntropyBits": 6.514288883349086
+    }
+  ],
+  "problems": [],
+  "pass": true,
+  "beforeFilesExist": true,
+  "viewportStateCoverage": [
+    {
+      "width": 667,
+      "states": [
+        "boss",
+        "boss2",
+        "combat",
+        "defeat",
+        "elite",
+        "event",
+        "hand",
+        "hand2",
+        "map",
+        "map2",
+        "menu",
+        "reward",
+        "shop",
+        "trio",
+        "v18-hand",
+        "victory"
+      ]
+    },
+    {
+      "width": 844,
+      "states": [
+        "boss",
+        "boss2",
+        "combat",
+        "defeat",
+        "elite",
+        "event",
+        "hand",
+        "hand2",
+        "map",
+        "map2",
+        "menu",
+        "reward",
+        "shop",
+        "trio",
+        "v18-hand",
+        "victory"
+      ]
+    },
+    {
+      "width": 1440,
+      "states": [
+        "boss",
+        "boss2",
+        "combat",
+        "defeat",
+        "elite",
+        "event",
+        "hand",
+        "hand2",
+        "map",
+        "map2",
+        "menu",
+        "reward",
+        "shop",
+        "trio",
+        "v18-hand",
+        "victory"
+      ]
+    }
+  ],
+  "orientationPass": true,
+  "geometryPass": true,
+  "isolation": {
+    "errors": [],
+    "external": [],
+    "failed": []
+  }
+}

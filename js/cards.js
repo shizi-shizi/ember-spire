@@ -23,7 +23,7 @@
  E.effectText=e=>{const n=e.n,p=e.all?'所有敌人':'目标';return ({
   recoverBurn:'回收最近燃掉的'+n+'张牌至弃牌堆（不受烈燃加倍）',recoverAfterPulse:'本牌结算脉冲后，再回收最近燃掉的'+n+'张牌至弃牌堆（不受烈燃加倍）',damagePerBurn:'对'+p+'造成本回合燃牌数×'+n+'的攻击伤害',chainEmber:'连燃：本回合燃牌至少2张时，获得'+n+'余烬（不受烈燃加倍）',empowerDraw:'烬读：以烈燃或回燃打出时，抽'+n+'张牌（不受烈燃加倍）',emberPulse:'余烬脉冲：本牌实际转化至少1余烬时，获得1能量并抽'+n+'张牌；烈燃支付与回燃不触发',pulseEcho:'脉冲回环：本回合先燃牌并触发余烬脉冲后，下一次燃牌额外获得1余烬并抽1张牌；每回合一次',damage:'对'+p+'造成'+n+'伤害'+(e.hits?'，连续'+e.hits+'次':''),block:'获得'+n+'格挡',poison:'使'+p+'获得'+n+'中毒（行动前按层数伤害并减1层，无视格挡）',burn:'使'+p+'获得'+n+'灼烧（行动后每层造成2点，先削格挡再清空）',draw:'抽'+n+'张牌',energy:'获得'+n+'能量',ember:'获得'+n+'余烬',strength:'获得'+n+'力量',thorns:'获得'+n+'反伤',weak:'使'+p+'获得'+n+'虚弱',vulnerable:'使'+p+'获得'+n+'易伤',regen:'获得'+n+'再生',heal:'回复'+n+'生命',venom:'每回合开始时，使所有敌人获得'+n+'中毒',dex:'获得'+n+'敏捷（每次获得格挡时额外增加对应数值）',selfhurt:'失去'+n+'生命（无视格挡）',damageEmber:'造成'+n+'＋当前余烬×'+e.factor+'的攻击伤害',emberStrike:'对'+p+'造成'+n+'点基础攻击伤害；消耗至多'+e.cap+'余烬，每点再造成'+e.factor+'点攻击伤害。烈燃加倍总伤害，消耗上限不变',emberBlock:'获得'+n+'点基础格挡；消耗至多'+e.cap+'余烬，每点再获得'+e.factor+'点格挡。烈燃加倍总格挡，消耗上限不变',damagePoison:'造成'+n+'＋目标中毒层数的攻击伤害',damageBlock:'造成当前格挡×'+n+'的攻击伤害',poisonDouble:'使目标现有中毒层数变为'+n+'倍（不受烬化加倍）',blockPerBurn:'获得本场燃牌数×'+n+'格挡',blockPerPoison:'获得所有存活敌人中毒总层数×'+n+'格挡（向下取整）',cleanse:'依次清除最多'+n+'种负面状态（虚弱、易伤、中毒、灼烧）',emberturn:'每回合开始时获得'+n+'余烬',burnstrike:'每次燃牌，对随机存活敌人造成'+n+'伤害（不加力量）',afterglow:'每回合第一次燃牌，抽'+n+'张牌',ritual:'每回合开始时获得'+n+'力量',toxicstrike:'每次攻击命中时，施加'+n+'中毒',comboshield:'每打出3张攻击牌，获得'+n+'格挡',retaliate:'回合结束时若有格挡，对所有敌人造成'+n+'伤害（不加力量）',retain:'下回合开始时最多保留'+n+'格挡',drawturn:'每回合开始时额外抽'+n+'张牌'
  })[e.kind]||('未知效果 '+e.kind);};
- E.cardText=c=>{const d=E.getCard(c);let text=d.effects.map(E.effectText).join('；')+'。';if(d.temperName)text+='已淬炼：'+d.temperName+'。';if(d.type==='能力')text+='打出后本场移除。';if(d.innate)text+='先天：战斗开始时保证进入起手手牌。';if(d.retainCard)text+='留手：回合结束时若仍在手牌，保留到下回合。';if(d.burnHand)text+='焚尽：打出时燃掉其余手牌，并逐张触发燃牌收益。';if(d.kilnEcho)text+='窑火回炼：本回合燃过牌后，首次余烬转化消耗至少1点时，额外获得3格挡并抽1张牌。';if(d.character)text+='角色专属：'+(E.characters?.[d.character]?.name||d.character)+'奖励池。';if(d.neutral)text+='无色牌：可进入任一构筑。';if((d.v5Card||d.v7Card||d.v8Card||d.v10Card||d.v11Card||d.v12Card||d.v13Card||d.v14Card||d.v15Card||d.v16Card||d.v17Card)&&d.tags&&d.tags.length)text+='协同标签：'+d.tags.join('、')+'。';return text;};
+ E.cardText=c=>{const d=E.getCard(c);let text=d.effects.map(E.effectText).join('；')+'。';if(d.temperName)text+='已淬炼：'+d.temperName+'。';if(d.type==='能力')text+='打出后本场移除。';if(d.innate)text+='先天：战斗开始时保证进入起手手牌。';if(d.retainCard)text+='留手：回合结束时若仍在手牌，保留到下回合。';if(d.burnHand)text+='焚尽：打出时燃掉其余手牌，并逐张触发燃牌收益。';if(d.kilnEcho)text+='窑火回炼：本回合燃过牌后，首次余烬转化消耗至少1点时，额外获得3格挡并抽1张牌。';if(d.character)text+='角色专属：'+(E.characters?.[d.character]?.name||d.character)+'奖励池。';if(d.neutral)text+='无色牌：可进入任一构筑。';if((d.v5Card||d.v7Card||d.v8Card||d.v10Card||d.v11Card||d.v12Card||d.v13Card||d.v14Card||d.v15Card||d.v16Card||d.v17Card||d.v18Card)&&d.tags&&d.tags.length)text+='协同标签：'+d.tags.join('、')+'。';return text;};
  E.needsTarget=c=>E.getCard(c).effects.some(e=>['damage','damageEmber','damagePoison','damageBlock','damagePerBurn','emberStrike','poison','poisonDouble','burn','weak','vulnerable'].includes(e.kind)&&!e.all);
 
  // Card-only hooks let this lane add draw/burn behavior without changing combat.js.
@@ -372,7 +372,25 @@
   });
   test('v17图鉴进度和下一目标兼容旧字段',()=>{
    const codex={cards:[],relics:[],events:[],enemies:[],milestones:[]},p=E.codexProgress(codex),goal=E.depthProgress({codex,weeklyRecords:[]});
-   return E.SAVE_VERSION===3&&p.v17.found===0&&p.v17.total===6&&goal.nextGoal.includes('V17');
+   return E.SAVE_VERSION===3&&p.v17.found===0&&p.v17.total===6&&p.v18.found===0&&p.v18.total===6&&goal.nextGoal.includes('V18');
+  });
+  test('v18六张角色牌登记并隔离奖励池',()=>{
+   const w=E.newRun('warden',9444,[]),h=E.newRun('herbalist',9445,[]),l=E.newRun('lamplighter',9446,[]);
+   return E.VERSION==='18.0.0'&&E.cardPool(w).includes('kilnreturn')&&E.cardPool(w).includes('pulsecoda')&&!E.cardPool(w).includes('venomlatch')&&E.cardPool(h).includes('venomlatch')&&E.cardPool(h).includes('greenrefrain')&&E.cardPool(l).includes('wickcircuit')&&E.cardPool(l).includes('cinderbeat')&&E.cardText({id:'greenrefrain'}).includes('脉回')&&E.cardKeywords.v18Route;
+  });
+  test('v18两遗物奖励完整燃脉回收序',()=>{
+   const r=E.newRun('herbalist',9447,[]);r.current={type:'fight'};r.relics=['fuelgasket','ashpendulum'];E.startBattle(r,['sentry']);const b=r.battle,e=enemy(r);e.hp=e.maxHp=500;b.hand=[E.card(r,'guard')];E.burnCard(r,b.hand[0].uid);b.ember=2;b.hand=[E.card(r,'pulsecoda')];b.draw=[E.card(r,'guard')];E.playCard(r,b.hand[0].uid,e.uid);
+   return r.stats.pulseReturns===1&&b.block>=2&&b.ember===1;
+  });
+  test('v18噬脉蛾与烬脉巡官读取燃牌脉冲回收顺序',()=>{
+   const a=E.newRun('herbalist',9448,[]);a.current={type:'fight'};a.relics=[];E.startBattle(a,['emberleecher']);const ae=enemy(a),ab=a.battle;ae.hp=ae.maxHp=500;ab.hand=[E.card(a,'guard')];E.burnCard(a,ab.hand[0].uid);E.recoverBurn(a,1);ab.ember=2;ab.hand=[E.card(a,'kilnreturn')];E.playCard(a,ab.hand[0].uid,ae.uid);
+   const b=E.newRun('herbalist',9449,[]);b.current={type:'elite'};b.relics=[];E.startBattle(b,['embermarshal']);const be=enemy(b),bb=b.battle;be.hp=be.maxHp=500;bb.hand=[E.card(b,'guard')];E.burnCard(b,bb.hand[0].uid);bb.ember=2;bb.hand=[E.card(b,'pulsecoda')];E.playCard(b,bb.hand[0].uid,be.uid);
+   return ae.block===5&&ab.ember===1&&be.block===0&&be.pulseWard===0&&b.stats.pulseReturns===1;
+  });
+  test('v18事件、图鉴发现与里程碑延续',()=>{
+   const ids=Object.values(E.cards).filter(c=>c.v18Card).map(c=>c.id),codex={cards:[],relics:[],events:[],enemies:[],fuelledRuns:0,fuelledTurns:0,conversions:0,pulseTriggers:0,pulseLoops:0,pulseReturns:0,milestones:[]};
+   const r=E.newRun('warden',9450,[]);r.deck=ids.map(id=>E.card(r,id));const meta={codex,weeklyRecords:[]};E.recordCodex(r,meta);const p=E.codexProgress(meta.codex),progress=E.depthProgress(meta);
+   return E.events.length===46&&p.events.total===43&&E.events.some(e=>e.id==='v18pulsearchive')&&E.events.some(e=>e.id==='v18returnloom')&&p.cards.total===167&&p.relics.total===69&&p.enemies.total===44&&p.v18.found===6&&meta.codex.milestones.includes('sixV18Cards')&&progress.milestones.some(x=>x.id==='sixV18Cards'&&x.done);
   });
   return {pass:checks.every(c=>c.pass),checks};
  };

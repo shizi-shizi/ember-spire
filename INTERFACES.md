@@ -1,5 +1,14 @@
 # 《烬塔》整合接口契约
 
+## v18 整合补充（2026-12-22）
+
+- 产品 `E.VERSION=18.0.0`；`SAVE_VERSION=3`，存储键沿用 `emberspire.*`。内容167牌、69遗物、46事件（43项图鉴事件、3项条件立约）、44敌人、3角色。v1–v17（含v2.1）真实地图/战斗档在folder与single中完成72例迁移和继续操作。
+- 六张角色牌 `kilnreturn` / `pulsecoda` / `venomlatch` / `greenrefrain` / `wickcircuit` / `cinderbeat` 使用 `v18Card` 标记，仍按角色隔离奖励池；关键词 `v18Route` 解释回潮六拍。新增遗物 `fuelgasket` / `ashpendulum`，事件 `v18pulsearchive` / `v18returnloom`，敌人 `emberleecher` / `embermarshal`，沿用既有触发器与内容接口。
+- `E.codexProgress()` 新增 `v18:{found,total}` 并保留早期发现计数；`E.depthProgress(meta).nextGoal` 优先提示V18牌。发现六张V18角色牌后记录里程碑 `sixV18Cards`。旧档缺失计数字段以 `Number(value)||0`、向下取整并限制为非负数，已有周挑战与幂等结算约定继续适用。
+- FX 保留既有队列与 `E.fx.afterRender(run)` 消费顺序；浮字携带序列/来源/累计元数据并保持 pointer-inert。音频沿用 `E.audio`、`_renderOffline`、场景/cue和设置键；高优先级提示音接管时将被替代 cue 的 gain 淡出12 ms并在18 ms后停止。
+- 短横屏保持40 px HUD与20 px caption预留；v18.9将意图牌锚点下移，修复裁切和HUD遮挡。竖屏阻断和同页旋转恢复保持原行为。
+- manifest共274项；`dist/ember-spire-single.html` 与 `versions/v18.html` 逐字节一致。最终大小、SHA-256与验收证据见 [STATUS.md](STATUS.md) 及 `reports/v18-integration-*.json`。以下版本章节保留历史接口，当前数字与行为以本节为准。
+
 ## v17 整合补充（2026-12-21）
 
 - 产品 E.VERSION=17.0.0；SAVE_VERSION=3，存储键继续使用 emberspire.*。内容为161牌、67遗物、44事件（41项图鉴事件、3项条件立约）、42敌人、3角色。v1–v16存档保留种子、RNG、地图与挑战，并迁入schema 3后继续游玩。

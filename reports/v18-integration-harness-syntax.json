@@ -1,0 +1,12 @@
+{
+  "created": "2026-12-22T09:55:39.146784+00:00",
+  "pass": true,
+  "method": "node --check for new/changed integration JS harnesses; Python AST parse; git diff --check",
+  "files": {
+    "tests/browser.cjs": "752b7028f433f20ab5d3bb3e836b6cefa5e85cc39d22ef4c4a2792f5a7dc3b58",
+    "tests/v18-compatibility.cjs": "fe5ad7fba510b06b60c9588a0e6892b7c436d4e026f7d25188e5bf859760365d",
+    "tools/v18-integration-presentation.cjs": "f41f3c4123251f6112e452a871f6599c3a2863756259ea915076ec39afb8ddfa",
+    "tools/v18-integration-perf.cjs": "e9803e8e990d7af750cdbb2b462135efc286ae1133bd083689d953ad2a854bb3",
+    "tools/v18-integration-screenshot-audit.py": "140a73e6bd5717e6a041c549a0107ad4fb4d01f83ea1879a16e3ff02a77a2b7a"
+  }
+}

@@ -1,5 +1,12 @@
 # Changelog
 
+## 18.0.0 · v18 — 2026-12-22
+
+- Added six character cards, two relics, two events, and two enemies. Totals are 167 cards, 69 relics, 46 events (43 codex entries and three conditional vows), 44 enemies, and three characters; save schema remains 3. Saves from v1–v17, including v2.1, migrate and continue in both editions.
+- Added 回潮六拍 discovery progress and more burn → pulse → recovery combinations. 燃脉扣 grants block for a burn-fed pulse; 回火摆 rewards a completed pulse-return. 噬脉蛾 and 烬脉巡官 react to recovery order.
+- Refined scene materials, rarity cues, combat feedback, and local synthesized music and cues. Fixed compact-landscape intent plates crossing the HUD and tightened three-enemy status spacing.
+- Integration evidence, final single-file size and SHA-256, serial frame-budget results, and the actual model record (`jarvis gpt-6.1-sol max`) are indexed in [STATUS.md](STATUS.md).
+
 ## 17.0.0 · v17 — 2026-12-21
 
 - Added six character cards, two relics, two events, and two enemies. The release contains 161 cards, 67 relics, 44 events (41 codex entries and three conditional vows), 42 enemies, and three characters; save schema remains 3.

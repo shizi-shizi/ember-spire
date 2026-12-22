@@ -19,7 +19,7 @@
  // One 120 BPM transport. Shared voices keep their phase across all seven mixes.
  // v17 keeps the two-bar transport while extending the crossfade window. The
  // longer overlap preserves the shared motif when a coarse UI scene changes.
- const BAR=2,FADE=.96,MUSIC_GAIN=1.4,SFX_GAIN=2.7;
+ const BAR=2,FADE=1.24,MUSIC_GAIN=1.4,SFX_GAIN=2.7;
  const stems=['hearth','flute','lute','drums','strings','horn','pulse','chimes','motif','eliteLayer','bossLayer','ambient','roleLayer'];
  const scenes={
   menu:   [1,   1,   .12, 0,   0,   0,   0,  .12, .48, 0,   0,   .48, .1],
@@ -57,8 +57,14 @@
   settlement:{steps:[0,1.5,4,6,7],notes:[12,19,24,31,36],wave:'sine',gain:.031},
   codex:{steps:[0,2.5,3.5,7],notes:[12,14,19,24],wave:'sine',gain:.029}
  };
- const sharedMotif={steps:[0,2,4,6],notes:[0,7,12,7],wave:'triangle',gain:.006};
- const combatIntensity={battle:1,lowHP:1.03,elite:1.06,boss:1.1};
+ const sharedMotif={steps:[0,2,4,6],notes:[0,7,12,7],wave:'triangle',gain:.0085};
+ const combatIntensity={battle:1,lowHP:1.07,elite:1.14,boss:1.22};
+ const combatStemIndices=[3,4,5,6,9,10];
+ function sceneMix(name){
+  const mix=scenes[name].slice(),intensity=combatIntensity[name]||1;
+  if(intensity!==1)for(const index of combatStemIndices)mix[index]*=intensity;
+  return mix;
+ }
  const normalizeScene=name=>name==='low-HP'||name==='low-hp'?'lowHP':
   name==='archive'||name==='collection'||name==='glossary'?'codex':
   name==='combat'?'battle':name==='store'?'shop':name==='settle'||name==='result'?'settlement':
@@ -96,6 +102,7 @@
   const attack=Math.max(.003,opts.attack||.012),release=Math.max(.025,opts.release||.12),decay=Math.max(.01,opts.decay||.09);
   const peak=Math.max(.0001,opts.gain||.1),sustain=clamp(opts.sustain===undefined?.38:opts.sustain,.03,1);
   const osc=c.createOscillator(),env=c.createGain(),filter=opts.filter?c.createBiquadFilter():null;
+  if(activeCueCapture)activeCueCapture.push({gain:env.gain,source:osc});
   osc.type=opts.type||'triangle';osc.frequency.setValueAtTime(Math.max(20,opts.freq||440),at);
   if(opts.endFreq)osc.frequency.exponentialRampToValueAtTime(Math.max(20,opts.endFreq),at+Math.max(.01,duration));
   if(opts.detune)osc.detune.setValueAtTime(opts.detune,at);
@@ -118,6 +125,7 @@
  function noise(c,out,at,duration,peak,filterType,cutoff,track,end){
   if(!safeTime(c,at,end))return;
   const src=c.createBufferSource(),filter=c.createBiquadFilter(),env=c.createGain();
+  if(activeCueCapture)activeCueCapture.push({gain:env.gain,source:src});
   src.buffer=noiseBuffer(c);filter.type=filterType||'highpass';filter.frequency.setValueAtTime(cutoff||1600,at);filter.Q.value=.65;
   env.gain.setValueAtTime(.0001,at);env.gain.linearRampToValueAtTime(Math.max(.0001,peak),at+.006);
   env.gain.exponentialRampToValueAtTime(.0001,at+duration);
@@ -236,24 +244,25 @@
   }
  }
  function score(c,out,name,fade=0,character=requestedCharacter){
-  const nodes={},now=c.currentTime;
+  const nodes={},mix=sceneMix(name),now=c.currentTime;
   stems.forEach((stem,i)=>{
    const node=nodes[stem]=c.createGain();node.connect(out);
-   node.gain.setValueAtTime(fade?0:scenes[name][i],now);
-   if(fade)node.gain.linearRampToValueAtTime(scenes[name][i],now+fade);
+   node.gain.setValueAtTime(fade?0:mix[i],now);
+   if(fade)node.gain.linearRampToValueAtTime(mix[i],now+fade);
   });
-  return {nodes,name,character:characterNames.has(character)?character:'warden',from:fade?stems.map(()=>0):scenes[name],start:now,until:now+fade,sources:new Set()};
+  return {nodes,name,character:characterNames.has(character)?character:'warden',from:fade?stems.map(()=>0):mix,start:now,until:now+fade,sources:new Set()};
  }
  function crossfade(track,name,at){
   if(track.name===name)return;
   const ratio=track.until<=at?1:clamp((at-track.start)/(track.until-track.start),0,1);
+  const current=sceneMix(track.name),target=sceneMix(name);
   // Reconstruct the interrupted ramp, including in OfflineAudioContext where
   // AudioParam.value is still at t=0 when future transitions are scheduled.
   const from=stems.map((stem,i)=>{
-   const gain=track.nodes[stem].gain,val=track.from[i]+ratio*(scenes[track.name][i]-track.from[i]);
+   const gain=track.nodes[stem].gain,val=track.from[i]+ratio*(current[i]-track.from[i]);
    gain.cancelScheduledValues(at);
    if(ratio<1)gain.linearRampToValueAtTime(val,at);else gain.setValueAtTime(val,at);
-   gain.linearRampToValueAtTime(scenes[name][i],at+FADE);
+   gain.linearRampToValueAtTime(target[i],at+FADE);
    return val;
   });
   Object.assign(track,{name,from,start:at,until:at+FADE});
@@ -324,6 +333,7 @@
  });
  const varied=new Set(['hit','block','slash','shieldBreak','blockCrack','death','burn','fire','poison','cardPlay','cardDraw','uiClick','uiHover','uiSelect','uiCancel','uiError','heal','ultimate','victory','defeat','transmute','rekindle','relicTrigger','relicLoop','emberPulse','weeklyChallenge','ambientHearth','ambientWind','ambientBell','eliteAccent','bossAccent','combo','phaseShift','pulseMilestone','rekindleMilestone','contentReveal','pulseBell','loopCinder','ashDial']);
  const variations=new WeakMap(),lastCue=new Map(),customSfx=new Map();
+ let activeCueCapture=null;
  const reservedSfx=new Set(['cardPlay','cardDraw','uiClick','uiHover','uiSelect','uiCancel','uiError','slash','hit','block','shieldBreak','blockCrack','death','burn','poison','fire','heal','reward','victory','defeat','ultimate','turn','upgrade','transmute','rekindle','relicTrigger','relicLoop','emberPulse','weeklyChallenge','ambientHearth','ambientWind','ambientBell','eliteAccent','bossAccent','combo','phaseShift','pulseMilestone','rekindleMilestone','contentReveal','pulseBell','loopCinder','ashDial']);
  function cleanRecipe(recipe){
   if(!recipe||typeof recipe!=='object')return null;
@@ -651,9 +661,23 @@
     // Merge same-frame area hits and the UI + FX ultimate pair. Keep real volleys.
     const semantic=uiCueSemantics[key],uiAction=!!semantic,family=semantic?.family||key;
     const gap=semantic?.gap||(key==='ultimate'?.18:.032);
-    if(now-(lastCue.get(family)??-1)<gap)return false;
-    if(!scheduleSfx(ctx,sfxBus,key,now+.005,null,undefined,options))return false;
-    lastCue.set(key,now);if(uiAction)lastCue.set(family,now);return true;
+    const previous=lastCue.get(family),priority=semantic?.priority||0;
+    const withinGap=!!previous&&now-previous.at<gap;
+    if(withinGap&&priority<=previous.priority)return false;
+    const targets=uiAction?[]:null;activeCueCapture=targets;
+    let scheduled=false;
+    try{scheduled=scheduleSfx(ctx,sfxBus,key,now+.005,null,undefined,options);}
+    finally{activeCueCapture=null;}
+    if(!scheduled)return false;
+    if(withinGap&&priority>previous.priority)for(const target of previous.targets||[]){
+     try{
+      const param=target.gain;param.cancelScheduledValues(now);
+      param.setValueAtTime(Math.max(.0001,param.value),now);
+      param.linearRampToValueAtTime(.0001,now+.012);target.source.stop(now+.018);
+     }catch(e){}
+    }
+    const record={at:now,priority,targets:targets||[]};
+    lastCue.set(key,record);lastCue.set(family,record);return true;
    }catch(e){return false;}
   },
   duck(level,duration){try{return duckMusic(level,duration);}catch(e){return false;}},

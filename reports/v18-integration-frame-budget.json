@@ -1,0 +1,58 @@
+{
+  "created": "2026-12-22T09:57:32.708260+00:00",
+  "classification": "passed",
+  "pass": true,
+  "targetP95Ms": 17,
+  "singleSha256": "ece249a49eff6132b0a9e41cbfbbc30dd3b1bab71244c9f84505bd826c923a3b",
+  "attempts": [
+    {
+      "report": "reports/v18-integration-frame-budget-attempt1.json",
+      "pass": true,
+      "quietWindow": true,
+      "sampledCases": 13,
+      "rafP95MaxMs": 16.8,
+      "pressure10Range": [
+        1.65,
+        5.71
+      ]
+    }
+  ],
+  "representativeReport": "reports/v18-integration-frame-budget-attempt1.json",
+  "sampledCases": 13,
+  "rafP95MaxMs": 16.8,
+  "frameBudget": {
+    "targetP95Ms": 17,
+    "idle": {
+      "cases": 4,
+      "allWithinP95": true,
+      "p95ByViewport": {
+        "667x375": 16.8,
+        "844x390": 16.7,
+        "390x844": 16.7,
+        "1440x900": 16.8
+      }
+    },
+    "stress": {
+      "cases": 9,
+      "allWithinP95": true,
+      "p95ByViewport": {
+        "667": {
+          "fx": 16.7,
+          "chain": 16.7,
+          "render": 16.8
+        },
+        "844": {
+          "fx": 16.8,
+          "chain": 16.7,
+          "render": 16.8
+        },
+        "1440": {
+          "fx": 16.8,
+          "chain": 16.8,
+          "render": 16.8
+        }
+      }
+    }
+  },
+  "reason": "Every case uses real rAF timestamps; host load/CPU pressure are retained. A contested result is not a frame-budget pass."
+}

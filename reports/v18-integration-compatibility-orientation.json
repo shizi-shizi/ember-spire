@@ -1,0 +1,185 @@
+{
+  "test": "v18 archived-save migration and orientation",
+  "stage": "orientation",
+  "created": "2026-12-22T09:49:56.376Z",
+  "method": "Offline file URLs; separate fixed-size contexts; in-page rotation uses CDP device metrics, never Browser.setWindowBounds or page.setViewportSize.",
+  "inputs": {
+    "index.html": "1307b069cd2069a5f7edb194819a63e749b788fcb8e7109f680cb42596664541",
+    "dist/ember-spire-single.html": "ece249a49eff6132b0a9e41cbfbbc30dd3b1bab71244c9f84505bd826c923a3b"
+  },
+  "sources": [],
+  "targets": [],
+  "orientations": [
+    {
+      "target": "index.html",
+      "portrait": {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "doc": {
+          "width": 390,
+          "height": 844
+        },
+        "overlayVisible": true,
+        "overlayRect": {
+          "x": 0,
+          "y": 0,
+          "right": 390,
+          "bottom": 844
+        },
+        "appInert": true,
+        "modalInert": true,
+        "paused": true,
+        "seed": 1890000,
+        "phase": "battle",
+        "turn": 1,
+        "attemptedInput": {
+          "before": 1,
+          "after": 1
+        },
+        "screenshot": "shots/v18-integration-folder-portrait-block.png"
+      },
+      "actualRotation": {
+        "viewport": {
+          "width": 844,
+          "height": 390
+        },
+        "doc": {
+          "width": 844,
+          "height": 390
+        },
+        "overlayVisible": false,
+        "overlayRect": {
+          "x": 0,
+          "y": 0,
+          "right": 0,
+          "bottom": 0
+        },
+        "appInert": false,
+        "modalInert": false,
+        "paused": false,
+        "seed": 1890000,
+        "phase": "battle",
+        "turn": 1,
+        "method": "same page, CDP device metrics; no reload",
+        "turnAfterInput": 2,
+        "screenshot": "shots/v18-integration-folder-actual-rotation.png"
+      },
+      "landscapeResume": {
+        "viewport": {
+          "width": 844,
+          "height": 390
+        },
+        "doc": {
+          "width": 844,
+          "height": 390
+        },
+        "overlayVisible": false,
+        "overlayRect": {
+          "x": 0,
+          "y": 0,
+          "right": 0,
+          "bottom": 0
+        },
+        "appInert": false,
+        "modalInert": false,
+        "paused": false,
+        "seed": 1890000,
+        "phase": "battle",
+        "turn": 1,
+        "turnAfterInput": 2,
+        "screenshot": "shots/v18-integration-folder-landscape-resume.png"
+      },
+      "pass": true
+    },
+    {
+      "target": "dist/ember-spire-single.html",
+      "portrait": {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "doc": {
+          "width": 390,
+          "height": 844
+        },
+        "overlayVisible": true,
+        "overlayRect": {
+          "x": 0,
+          "y": 0,
+          "right": 390,
+          "bottom": 844
+        },
+        "appInert": true,
+        "modalInert": true,
+        "paused": true,
+        "seed": 1890001,
+        "phase": "battle",
+        "turn": 1,
+        "attemptedInput": {
+          "before": 1,
+          "after": 1
+        },
+        "screenshot": "shots/v18-integration-single-portrait-block.png"
+      },
+      "actualRotation": {
+        "viewport": {
+          "width": 844,
+          "height": 390
+        },
+        "doc": {
+          "width": 844,
+          "height": 390
+        },
+        "overlayVisible": false,
+        "overlayRect": {
+          "x": 0,
+          "y": 0,
+          "right": 0,
+          "bottom": 0
+        },
+        "appInert": false,
+        "modalInert": false,
+        "paused": false,
+        "seed": 1890001,
+        "phase": "battle",
+        "turn": 1,
+        "method": "same page, CDP device metrics; no reload",
+        "turnAfterInput": 2,
+        "screenshot": "shots/v18-integration-single-actual-rotation.png"
+      },
+      "landscapeResume": {
+        "viewport": {
+          "width": 844,
+          "height": 390
+        },
+        "doc": {
+          "width": 844,
+          "height": 390
+        },
+        "overlayVisible": false,
+        "overlayRect": {
+          "x": 0,
+          "y": 0,
+          "right": 0,
+          "bottom": 0
+        },
+        "appInert": false,
+        "modalInert": false,
+        "paused": false,
+        "seed": 1890001,
+        "phase": "battle",
+        "turn": 1,
+        "turnAfterInput": 2,
+        "screenshot": "shots/v18-integration-single-landscape-resume.png"
+      },
+      "pass": true
+    }
+  ],
+  "errors": [],
+  "external": [],
+  "failed": [],
+  "pass": true,
+  "browser": "160.0.8195.19"
+}

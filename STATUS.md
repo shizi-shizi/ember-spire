@@ -1,27 +1,29 @@
-# 《烬塔 EMBER SPIRE》v17 整合验收
+# 《烬塔 EMBER SPIRE》v18 整合验收
 
-状态：FINAL: ready · 17.0.0 · v16基线 af62eed / 16.0.0
+状态：FINAL: ready · 18.0.0 · v17基线 1d99e6b / 17.0.0
 
-[网页版](https://shizi-shizi.github.io/ember-spire/) · [单文件](versions/v17.html) · [更新说明](CHANGELOG.md) · [接口约定](INTERFACES.md)
+[网页版](https://shizi-shizi.github.io/ember-spire/) · [单文件](versions/v18.html) · [更新说明](CHANGELOG.md) · [接口约定](INTERFACES.md)
 
 ## 发布内容
 
-- 共161张牌、67件遗物、44个事件（含条件立约）、42种敌人与3位角色；存档 schema 保持3，兼容 v1–v16 旧档。资产 manifest 为274项，externalAssets=false。
-- v17 新增内容、脉冲/回环战斗字段、场景材质、粒子反馈、音频场景与 cue 已整合；README、CHANGELOG、INTERFACES 已更新为 v17.0.0。
-- `dist/ember-spire-single.html` 与 `versions/v17.html` 逐字节一致：5,110,031 bytes，SHA-256 `31854d52b6ccbe201a70cf19faa2da80b8b4d774a294dfd427c661dbe9a7949c`；构建含253个唯一资源与21个兼容别名，见[构建报告](reports/v17-integration-build.json)。
+- `E.VERSION=18.0.0`，save schema 保持3；167张牌、69件遗物、46个事件（43项图鉴事件、3项条件立约）、44种敌人、3位角色。新增六张角色牌、两件遗物、两个事件与两种敌人；V18发现进度加入「回潮六拍」里程碑。
+- manifest 274项（239 SVG、35 WebP），`externalAssets=false`；单文件封装253个唯一资源与21个兼容别名。
+- `dist/ember-spire-single.html` 与 `versions/v18.html` 逐字节一致：5,117,676 bytes，SHA-256 `ece249a49eff6132b0a9e41cbfbbc30dd3b1bab71244c9f84505bd826c923a3b`；见[构建报告](reports/v18-integration-build.json)与[bundle校验](reports/v18-integration-bundle.json)。
 
 ## 验证
 
-- 236个 JS 文件语法检查、Python工具语法、现有测试、自检 98/98、卡牌 20/20、深度 47/47、manifest 274项全部通过，见[静态报告](reports/v17-integration-static.json)与[frozen regression](reports/v17-integration-depth-regression.json)。
-- 固定种子平衡模拟 1,200 局：482 胜，40.17%，超时0；沿用已完成的[平衡报告](reports/v17-depth-balance.json)。
-- folder 与 single 均通过离线浏览器/旧档迁移验收：v1、v2、v2.1、v3–v16共68项，无页面错误、外网请求或失败请求，见[浏览器/旧档报告](reports/v17-integration-browser-legacy.json)。
-- folder 与 single 音频均为48 kHz双声道，11个场景、110组有向转场、42个 cue；场景 RMS 跨度1.5805 dB，最大1秒转场步进2.1816 dB，见[folder](reports/v17-integration-audio-folder.json)与[single](reports/v17-integration-audio-single.json)。
-- 最终单文件截图共11张，覆盖667×375、844×390、1440×900及390×844竖屏，写入 `shots/v17-integration/integration/`。程序化 PNG 尺寸/字节/哈希/方差/熵及几何 outside、遮挡命中、横向溢出均通过；竖屏输入阻断与旋转恢复通过，未打开或附加截图，见[截图报告](reports/v17-integration-screenshot-audit.json)。
+- 完整源文件语法检查通过（236个JS族文件、46个Python文件）；既有Node测试2/2通过；engine自检102/102、cards 20/20、depth 51/51通过，见[语法](reports/v18-integration-syntax.json)、[整合harness语法](reports/v18-integration-harness-syntax.json)、[测试](reports/v18-integration-tests.json)、[自检](reports/v18-integration-selfchecks.json)与[资产](reports/v18-integration-assets.json)。
+- 固定种子模拟1,200局：463胜（38.58%），超时0；保留与整合数值源文件一致的内容线[完整平衡报告](reports/v18-depth-balance.json)，未重复模拟。
+- folder与single均通过667×375、844×390、1440×900固定视口离线交互、结算、保存与续玩；无页面错误、外网请求或失败请求。seed 6474249在两版本各回放两轮，均第二幕获胜、226步，phase/act/floor/steps一致，见[folder](reports/v18-integration-browser-folder-final-browser.json)与[single](reports/v18-integration-browser-single-final-browser.json)。
+- v1、v2、v2.1、v3–v17共18个历史版本的真实地图/战斗档，在folder与single完成72例迁移及继续操作；390×844竖屏阻断、同页旋转恢复与刷新后续玩均通过，见[迁移](reports/v18-integration-compatibility-migration.json)与[旋转恢复](reports/v18-integration-compatibility-orientation.json)。
+- folder与single音频均离线测得48 kHz双声道、11个场景、42个cue、110组有向转场；RMS跨度1.448 dB，最大转场步进2.1179 dB；无页面错误、外网或失败请求，见[folder](reports/v18-integration-audio-folder.json)与[single](reports/v18-integration-audio-single.json)。single测量对应最终bundle SHA-256。
+- 程序化截图审计通过102张：folder/single在三种横屏视口的96张状态捕获，加6张竖屏/旋转截图；PNG尺寸、字节、哈希、方差/熵及裁切、文字裁切、遮挡命中、溢出检查均通过。未打开或附加截图。before路径：`shots/v17-integration/integration/`；修复前路径：`shots/v18-integration/initial/`；after路径：`shots/v18-integration/after/folder/`、`shots/v18-integration/after/single/`及`shots/v18-integration-{folder,single}-{portrait-block,actual-rotation,landscape-resume}.png`。逐图路径见[截图审计](reports/v18-integration-screenshot-audit.json)与[捕获索引](reports/v18-integration-presentation-after.json)。
+- 最终验证驱动退出码0，全部功能验收通过，见[最终验证摘要](reports/v18-integration-final-verification.json)。
 
 ## 帧预算
 
-最终单文件按 idle、effects、chain、full-render 串行采样；稳定样本的 rAF p95 为16.7–16.8 ms。完整13用例尝试中出现与 CPU PSI/load 竞争同步的66.6 ms与33.4 ms尖峰，测量期间 pressure10 达17.94/31.25及11.17；667×375复测四模式为16.7–16.8 ms但 pressure10仍4.12–5.23。因此按规则标记为 contested，不把竞争数据当作超标或通过结论，也未做无依据的效果削减优化。原始结果见[帧预算报告](reports/v17-integration-frame-budget.json)、[contested门控](reports/v17-integration-frame-budget-contested.json)、[复测](reports/v17-integration-frame-667-recheck.json)。
+最终单文件经连续三段空闲门控后串行采样，覆盖三种横屏的idle、FX、chain、full-render及390×844竖屏引导层idle，共13例。全部真实rAF p95为16.7–16.8 ms，最高16.8 ms，满足≤17 ms。样本期间CPU PSI pressure10为1.65–5.71，load由开始的1.40/2.86/2.82至结束的2.10/2.60/2.72；门控、各样本前后压力和原始时间戳均保留。此结论限于本次门控后串行实测，未削减效果。见[帧预算摘要](reports/v18-integration-frame-budget.json)与[原始采样](reports/v18-integration-frame-budget-attempt1.json)。
 
 ## 模型记录
 
-整合 r1、r2、r3 实际均使用 `jarvis gpt-6.1-sol max`；12zx token 401 已过期，jarvis Astra 日配额已耗尽，按用户接力规则完成本次整合与发布。
+整合实际模型：`jarvis gpt-6.1-sol max`；12zx token 401过期、jarvis Astra日配额耗尽，按用户接力规则完成本轮整合与发布。

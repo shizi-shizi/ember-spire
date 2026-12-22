@@ -213,6 +213,15 @@
  v17('wickwitness','添芯听脉',1,'能力','ember','稀有',[f('emberturn',1,1),f('burnstrike',1,1),f('pulseEcho',1,1)],{character:'lamplighter',tags:['燃牌','余烬','脉冲','回环','持续'],art:'ember-seal'});
  v17('cinderreprise','灰烬复奏',1,'攻击','ember','普通',[f('burn',2,1),f('emberStrike',2,1,{cap:1,factor:3}),f('emberPulse',1,1),f('recoverAfterPulse',1,0)],{character:'lamplighter',tags:['灼烧','回收','燃牌','余烬','转化','脉冲','脉回'],art:'ember-lantern'});
  E.cardKeywords.v17Route={name:'七拍续脉',one:'三位角色分别补上脉冲起手、回收前后排序与持续添芯。',detail:'沈烬用“灰潮壁”把燃牌数换成格挡并主动转化，“脉回断锋”则在既有脉冲后把余烬压成攻击并回收；苏蘅用“青毒回纺”把施毒、格挡、脉冲与脉回放在同一拍，“先脉毒页”先回收再转化，供燃痕签接续；阿烛用“添芯听脉”把回合添烬、燃牌伤害和脉冲回环接成长线，“灰烬复奏”可在燃牌、转化脉冲后立即回收。六张牌只进入对应角色奖励池。'};
+ const v18=(id,name,cost,type,arch,rarity,effects,meta)=>add(id,name,cost,type,arch,rarity,effects,Object.assign({v18Card:true,rewardWeight:.72},meta||{}));
+ v18('kilnreturn','回炉拾页',1,'技能','guard','普通',[f('recoverBurn',1,0),f('emberBlock',3,1,{cap:1,factor:2}),f('emberPulse',1,1)],{character:'warden',tags:['回收','余烬','转化','脉冲','格挡'],art:'guard-knot'});
+ v18('pulsecoda','脉回尾斩',1,'攻击','ember','稀有',[f('damagePerBurn',2,1),f('emberStrike',3,1,{cap:2,factor:2}),f('emberPulse',1,1),f('recoverAfterPulse',1,0)],{character:'warden',tags:['燃牌','余烬','转化','脉冲','脉回','攻击'],art:'ember-lantern'});
+ v18('venomlatch','青毒扣脉',1,'技能','poison','普通',[f('poison',3,2),f('recoverBurn',1,0),f('emberBlock',2,1,{cap:1,factor:2}),f('emberPulse',1,0)],{character:'herbalist',tags:['中毒','回收','余烬','转化','脉冲','格挡'],art:'poison-lotus'});
+ v18('greenrefrain','青叶回针',1,'攻击','poison','稀有',[f('damagePoison',4,2),f('emberStrike',2,1,{cap:1,factor:3}),f('recoverAfterPulse',1,0)],{character:'herbalist',tags:['中毒','余烬','转化','脉回','攻击'],art:'poison-moth'});
+ v18('wickcircuit','续芯回路',1,'能力','ember','稀有',[f('burnstrike',1,1),f('pulseEcho',1,1),f('afterglow',1,1)],{character:'lamplighter',tags:['燃牌','脉冲','回环','抽牌','攻击'],art:'ember-seal'});
+ v18('cinderbeat','灰火合拍',1,'攻击','ember','普通',[f('damagePerBurn',2,1),f('burn',1,1),f('emberStrike',2,1,{cap:1,factor:2}),f('emberPulse',1,1)],{character:'lamplighter',tags:['灼烧','燃牌','余烬','转化','脉冲','攻击'],art:'ember-lantern'});
+ E.cardKeywords.v18Route={name:'回潮六拍',one:'三位角色把脉冲回路拆成回收前转化、复合尾拍与中毒/添芯分支。',detail:'沈烬可先回收再转化，或用“脉回尾斩”把本次转化脉冲收在燃牌之后；苏蘅以“青毒扣脉”先回页再护身，或用青叶回针等待队友/牌组中的脉冲来完成脉回；阿烛用续芯回路把燃牌、脉冲回声与持续添薪接在一起，灰火合拍则提供可主动启动的燃牌脉冲。六张牌只进入对应角色奖励池。'};
+ E.cardKeywords.pulseReturn.detail+=' V18继续补上回收前转化与跨牌接续：不必每次都由同一张牌完成燃牌、脉冲和脉回。';
  E.cardKeywords.pulseReturn.detail+=' V15角色牌会把同一顺序拆成三种路线：沈烬偏向格挡与回收，苏蘅偏向施毒后转化，阿烛偏向连续燃牌与灼烧；每条路线都要为下一次脉冲保留余烬。V17进一步补上脉冲起手、先回后转与先转后回的角色牌，让脉回既能作为结尾，也能为下一次转化铺路。';
  const effectTags={ember:'余烬',damageEmber:'余烬',emberturn:'余烬',emberPulse:'回环',pulseEcho:'回环',burn:'灼烧',burnstrike:'燃牌',afterglow:'燃牌',blockPerBurn:'燃牌',poison:'中毒',poisonDouble:'中毒',venom:'中毒',toxicstrike:'中毒',damagePoison:'中毒',blockPerPoison:'中毒',block:'格挡',retain:'保留格挡',retaliate:'反伤',thorns:'反伤',dex:'敏捷',draw:'抽牌',drawturn:'抽牌',vulnerable:'易伤'};
  Object.values(E.cards).forEach(c=>{

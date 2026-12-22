@@ -1,0 +1,1292 @@
+{
+  "test": "v18 archived-save migration and orientation",
+  "stage": "migration",
+  "created": "2026-12-22T09:47:37.926Z",
+  "method": "Offline file URLs; separate fixed-size contexts; in-page rotation uses CDP device metrics, never Browser.setWindowBounds or page.setViewportSize.",
+  "inputs": {
+    "index.html": "1307b069cd2069a5f7edb194819a63e749b788fcb8e7109f680cb42596664541",
+    "dist/ember-spire-single.html": "ece249a49eff6132b0a9e41cbfbbc30dd3b1bab71244c9f84505bd826c923a3b"
+  },
+  "sources": [
+    {
+      "source": "versions/v1.html",
+      "archive": "1",
+      "product": "1.0",
+      "sha256": "d1283182de0ce1ad8d46e1e2825b8daa1e54b5228d62146355488978d896dbda",
+      "phases": [
+        "map",
+        "battle"
+      ]
+    },
+    {
+      "source": "versions/v2.html",
+      "archive": "2",
+      "product": "2.0.0",
+      "sha256": "c3af6cfef971d8564b5c29be259f48e17b18fc3acb4f6db44ba6369e9e338ef1",
+      "phases": [
+        "map",
+        "battle"
+      ]
+    },
+    {
+      "source": "versions/v2.1.html",
+      "archive": "2.1",
+      "product": "2.1.0",
+      "sha256": "d620160905296bec7acd3f2d625c1b1414a510fe212085cbc5047f2a8a2fcbad",
+      "phases": [
+        "map",
+        "battle"
+      ]
+    },
+    {
+      "source": "versions/v3.html",
+      "archive": "3",
+      "product": "2.2.0",
+      "sha256": "744a03c786b176621f125ffa79af22dbcd182b03e030597534c89024b23dc851",
+      "phases": [
+        "map",
+        "battle"
+      ]
+    },
+    {
+      "source": "versions/v4.html",
+      "archive": "4",
+      "product": "4.0.0",
+      "sha256": "cacc0f8e02dc74e2672892eca1f99378c12e14eb65e37d90412a28f94e917277",
+      "phases": [
+        "map",
+        "battle"
+      ]
+    },
+    {
+      "source": "versions/v5.html",
+      "archive": "5",
+      "product": "5.0.0",
+      "sha256": "19abaf06e68b52b36faffa30c1ab96798b51c1f73019583769ec2dfdb3b0bfb6",
+      "phases": [
+        "map",
+        "battle"
+      ]
+    },
+    {
+      "source": "versions/v6.html",
+      "archive": "6",
+      "product": "6.0.0",
+      "sha256": "c32e833619ac40cd5aa9ae7f97cadaedd4fb1f9d999564e8b3013bcbac4a97e6",
+      "phases": [
+        "map",
+        "battle"
+      ]
+    },
+    {
+      "source": "versions/v7.html",
+      "archive": "7",
+      "product": "7.0.0",
+      "sha256": "61938fb6213fe7d40e7415a151d25f6289655b976564787c93e4b840f59a89b5",
+      "phases": [
+        "map",
+        "battle"
+      ]
+    },
+    {
+      "source": "versions/v8.html",
+      "archive": "8",
+      "product": "8.0.0",
+      "sha256": "7d2e9198d456d0e6cdccc53ed8b5ad18c3126ca6b195ac39ce10d23d82f88cdd",
+      "phases": [
+        "map",
+        "battle"
+      ]
+    },
+    {
+      "source": "versions/v9.html",
+      "archive": "9",
+      "product": "9.0.0",
+      "sha256": "4aba06cb036a498e9e68f1a0c7cb1cc9c319cb93410f7b1e40d6f6f7beb53139",
+      "phases": [
+        "map",
+        "battle"
+      ]
+    },
+    {
+      "source": "versions/v10.html",
+      "archive": "10",
+      "product": "10.0.0",
+      "sha256": "39730bedae3855c46b3324841c0f62f506c27a36224986fe7d4716503b5093b3",
+      "phases": [
+        "map",
+        "battle"
+      ]
+    },
+    {
+      "source": "versions/v11.html",
+      "archive": "11",
+      "product": "11.0.0",
+      "sha256": "f6a560fafa589f7fcfbe8788713a0854a296075e9d83870c1a883492c23afe74",
+      "phases": [
+        "map",
+        "battle"
+      ]
+    },
+    {
+      "source": "versions/v12.html",
+      "archive": "12",
+      "product": "12.0.0",
+      "sha256": "6c7be52c066274dddfb62408426c8f5d3a0117a04c55e8a9ae4c8bb1903fb9ed",
+      "phases": [
+        "map",
+        "battle"
+      ]
+    },
+    {
+      "source": "versions/v13.html",
+      "archive": "13",
+      "product": "13.0.0",
+      "sha256": "f8d26906b369db217c858b3111a14826cab966eae9b0d35d6b9f6d2dc183f213",
+      "phases": [
+        "map",
+        "battle"
+      ]
+    },
+    {
+      "source": "versions/v14.html",
+      "archive": "14",
+      "product": "14.0.0",
+      "sha256": "9d24ab7b0eece0a41d8502dd6c87aae96e968196b42f225dadf99a3dadc4678b",
+      "phases": [
+        "map",
+        "battle"
+      ]
+    },
+    {
+      "source": "versions/v15.html",
+      "archive": "15",
+      "product": "15.0.0",
+      "sha256": "f90f5544f2c42a5b620cfa1d5145017d9e2f139141fbd848e5fea53159cc7ec6",
+      "phases": [
+        "map",
+        "battle"
+      ]
+    },
+    {
+      "source": "versions/v16.html",
+      "archive": "16",
+      "product": "16.0.0",
+      "sha256": "225a5688340b17532f89b9f0b287856b2f912c7af74670d3bcbbe49df4e4cd91",
+      "phases": [
+        "map",
+        "battle"
+      ]
+    },
+    {
+      "source": "versions/v17.html",
+      "archive": "17",
+      "product": "17.0.0",
+      "sha256": "31854d52b6ccbe201a70cf19faa2da80b8b4d774a294dfd427c661dbe9a7949c",
+      "phases": [
+        "map",
+        "battle"
+      ]
+    }
+  ],
+  "targets": [
+    {
+      "target": "index.html",
+      "migrated": [
+        {
+          "source": "versions/v1.html",
+          "archive": "1",
+          "product": "1.0",
+          "phase": "map",
+          "seed": 1800000,
+          "sourceSchema": 1,
+          "loadedSchema": 3,
+          "rngPreserved": true,
+          "continued": true,
+          "turns": [
+            1,
+            2
+          ]
+        },
+        {
+          "source": "versions/v1.html",
+          "archive": "1",
+          "product": "1.0",
+          "phase": "battle",
+          "seed": 1800000,
+          "sourceSchema": 1,
+          "loadedSchema": 3,
+          "rngPreserved": true,
+          "continued": true,
+          "turns": [
+            1,
+            2
+          ]
+        },
+        {
+          "source": "versions/v2.html",
+          "archive": "2",
+          "product": "2.0.0",
+          "phase": "map",
+          "seed": 1800001,
+          "sourceSchema": 2,
+          "loadedSchema": 3,
+          "rngPreserved": true,
+          "continued": true,
+          "turns": [
+            1,
+            2
+          ]
+        },
+        {
+          "source": "versions/v2.html",
+          "archive": "2",
+          "product": "2.0.0",
+          "phase": "battle",
+          "seed": 1800001,
+          "sourceSchema": 2,
+          "loadedSchema": 3,
+          "rngPreserved": true,
+          "continued": true,
+          "turns": [
+            1,
+            2
+          ]
+        },
+        {
+          "source": "versions/v2.1.html",
+          "archive": "2.1",
+          "product": "2.1.0",
+          "phase": "map",
+          "seed": 1800002,
+          "sourceSchema": 2,
+          "loadedSchema": 3,
+          "rngPreserved": true,
+          "continued": true,
+          "turns": [
+            1,
+            2
+          ]
+        },
+        {
+          "source": "versions/v2.1.html",
+          "archive": "2.1",
+          "product": "2.1.0",
+          "phase": "battle",
+          "seed": 1800002,
+          "sourceSchema": 2,
+          "loadedSchema": 3,
+          "rngPreserved": true,
+          "continued": true,
+          "turns": [
+            1,
+            2
+          ]
+        },
+        {
+          "source": "versions/v3.html",
+          "archive": "3",
+          "product": "2.2.0",
+          "phase": "map",
+          "seed": 1800003,
+          "sourceSchema": 2,
+          "loadedSchema": 3,
+          "rngPreserved": true,
+          "continued": true,
+          "turns": [
+            1,
+            2
+          ]
+        },
+        {
+          "source": "versions/v3.html",
+          "archive": "3",
+          "product": "2.2.0",
+          "phase": "battle",
+          "seed": 1800003,
+          "sourceSchema": 2,
+          "loadedSchema": 3,
+          "rngPreserved": true,
+          "continued": true,
+          "turns": [
+            1,
+            2
+          ]
+        },
+        {
+          "source": "versions/v4.html",
+          "archive": "4",
+          "product": "4.0.0",
+          "phase": "map",
+          "seed": 1800004,
+          "sourceSchema": 2,
+          "loadedSchema": 3,
+          "rngPreserved": true,
+          "continued": true,
+          "turns": [
+            1,
+            2
+          ]
+        },
+        {
+          "source": "versions/v4.html",
+          "archive": "4",
+          "product": "4.0.0",
+          "phase": "battle",
+          "seed": 1800004,
+          "sourceSchema": 2,
+          "loadedSchema": 3,
+          "rngPreserved": true,
+          "continued": true,
+          "turns": [
+            1,
+            2
+          ]
+        },
+        {
+          "source": "versions/v5.html",
+          "archive": "5",
+          "product": "5.0.0",
+          "phase": "map",
+          "seed": 1800005,
+          "sourceSchema": 2,
+          "loadedSchema": 3,
+          "rngPreserved": true,
+          "continued": true,
+          "turns": [
+            1,
+            2
+          ]
+        },
+        {
+          "source": "versions/v5.html",
+          "archive": "5",
+          "product": "5.0.0",
+          "phase": "battle",
+          "seed": 1800005,
+          "sourceSchema": 2,
+          "loadedSchema": 3,
+          "rngPreserved": true,
+          "continued": true,
+          "turns": [
+            1,
+            2
+          ]
+        },
+        {
+          "source": "versions/v6.html",
+          "archive": "6",
+          "product": "6.0.0",
+          "phase": "map",
+          "seed": 1800006,
+          "sourceSchema": 2,
+          "loadedSchema": 3,
+          "rngPreserved": true,
+          "continued": true,
+          "turns": [
+            1,
+            2
+          ]
+        },
+        {
+          "source": "versions/v6.html",
+          "archive": "6",
+          "product": "6.0.0",
+          "phase": "battle",
+          "seed": 1800006,
+          "sourceSchema": 2,
+          "loadedSchema": 3,
+          "rngPreserved": true,
+          "continued": true,
+          "turns": [
+            1,
+            2
+          ]
+        },
+        {
+          "source": "versions/v7.html",
+          "archive": "7",
+          "product": "7.0.0",
+          "phase": "map",
+          "seed": 1800007,
+          "sourceSchema": 2,
+          "loadedSchema": 3,
+          "rngPreserved": true,
+          "continued": true,
+          "turns": [
+            1,
+            2
+          ]
+        },
+        {
+          "source": "versions/v7.html",
+          "archive": "7",
+          "product": "7.0.0",
+          "phase": "battle",
+          "seed": 1800007,
+          "sourceSchema": 2,
+          "loadedSchema": 3,
+          "rngPreserved": true,
+          "continued": true,
+          "turns": [
+            1,
+            2
+          ]
+        },
+        {
+          "source": "versions/v8.html",
+          "archive": "8",
+          "product": "8.0.0",
+          "phase": "map",
+          "seed": 1800008,
+          "sourceSchema": 3,
+          "loadedSchema": 3,
+          "rngPreserved": true,
+          "continued": true,
+          "turns": [
+            1,
+            2
+          ]
+        },
+        {
+          "source": "versions/v8.html",
+          "archive": "8",
+          "product": "8.0.0",
+          "phase": "battle",
+          "seed": 1800008,
+          "sourceSchema": 3,
+          "loadedSchema": 3,
+          "rngPreserved": true,
+          "continued": true,
+          "turns": [
+            1,
+            2
+          ]
+        },
+        {
+          "source": "versions/v9.html",
+          "archive": "9",
+          "product": "9.0.0",
+          "phase": "map",
+          "seed": 1800009,
+          "sourceSchema": 3,
+          "loadedSchema": 3,
+          "rngPreserved": true,
+          "continued": true,
+          "turns": [
+            1,
+            2
+          ]
+        },
+        {
+          "source": "versions/v9.html",
+          "archive": "9",
+          "product": "9.0.0",
+          "phase": "battle",
+          "seed": 1800009,
+          "sourceSchema": 3,
+          "loadedSchema": 3,
+          "rngPreserved": true,
+          "continued": true,
+          "turns": [
+            1,
+            2
+          ]
+        },
+        {
+          "source": "versions/v10.html",
+          "archive": "10",
+          "product": "10.0.0",
+          "phase": "map",
+          "seed": 1800010,
+          "sourceSchema": 3,
+          "loadedSchema": 3,
+          "rngPreserved": true,
+          "continued": true,
+          "turns": [
+            1,
+            2
+          ]
+        },
+        {
+          "source": "versions/v10.html",
+          "archive": "10",
+          "product": "10.0.0",
+          "phase": "battle",
+          "seed": 1800010,
+          "sourceSchema": 3,
+          "loadedSchema": 3,
+          "rngPreserved": true,
+          "continued": true,
+          "turns": [
+            1,
+            2
+          ]
+        },
+        {
+          "source": "versions/v11.html",
+          "archive": "11",
+          "product": "11.0.0",
+          "phase": "map",
+          "seed": 1800011,
+          "sourceSchema": 3,
+          "loadedSchema": 3,
+          "rngPreserved": true,
+          "continued": true,
+          "turns": [
+            1,
+            2
+          ]
+        },
+        {
+          "source": "versions/v11.html",
+          "archive": "11",
+          "product": "11.0.0",
+          "phase": "battle",
+          "seed": 1800011,
+          "sourceSchema": 3,
+          "loadedSchema": 3,
+          "rngPreserved": true,
+          "continued": true,
+          "turns": [
+            1,
+            2
+          ]
+        },
+        {
+          "source": "versions/v12.html",
+          "archive": "12",
+          "product": "12.0.0",
+          "phase": "map",
+          "seed": 1800012,
+          "sourceSchema": 3,
+          "loadedSchema": 3,
+          "rngPreserved": true,
+          "continued": true,
+          "turns": [
+            1,
+            2
+          ]
+        },
+        {
+          "source": "versions/v12.html",
+          "archive": "12",
+          "product": "12.0.0",
+          "phase": "battle",
+          "seed": 1800012,
+          "sourceSchema": 3,
+          "loadedSchema": 3,
+          "rngPreserved": true,
+          "continued": true,
+          "turns": [
+            1,
+            2
+          ]
+        },
+        {
+          "source": "versions/v13.html",
+          "archive": "13",
+          "product": "13.0.0",
+          "phase": "map",
+          "seed": 1800013,
+          "sourceSchema": 3,
+          "loadedSchema": 3,
+          "rngPreserved": true,
+          "continued": true,
+          "turns": [
+            1,
+            2
+          ]
+        },
+        {
+          "source": "versions/v13.html",
+          "archive": "13",
+          "product": "13.0.0",
+          "phase": "battle",
+          "seed": 1800013,
+          "sourceSchema": 3,
+          "loadedSchema": 3,
+          "rngPreserved": true,
+          "continued": true,
+          "turns": [
+            1,
+            2
+          ]
+        },
+        {
+          "source": "versions/v14.html",
+          "archive": "14",
+          "product": "14.0.0",
+          "phase": "map",
+          "seed": 1800014,
+          "sourceSchema": 3,
+          "loadedSchema": 3,
+          "rngPreserved": true,
+          "continued": true,
+          "turns": [
+            1,
+            2
+          ]
+        },
+        {
+          "source": "versions/v14.html",
+          "archive": "14",
+          "product": "14.0.0",
+          "phase": "battle",
+          "seed": 1800014,
+          "sourceSchema": 3,
+          "loadedSchema": 3,
+          "rngPreserved": true,
+          "continued": true,
+          "turns": [
+            1,
+            2
+          ]
+        },
+        {
+          "source": "versions/v15.html",
+          "archive": "15",
+          "product": "15.0.0",
+          "phase": "map",
+          "seed": 1800015,
+          "sourceSchema": 3,
+          "loadedSchema": 3,
+          "rngPreserved": true,
+          "continued": true,
+          "turns": [
+            1,
+            2
+          ]
+        },
+        {
+          "source": "versions/v15.html",
+          "archive": "15",
+          "product": "15.0.0",
+          "phase": "battle",
+          "seed": 1800015,
+          "sourceSchema": 3,
+          "loadedSchema": 3,
+          "rngPreserved": true,
+          "continued": true,
+          "turns": [
+            1,
+            2
+          ]
+        },
+        {
+          "source": "versions/v16.html",
+          "archive": "16",
+          "product": "16.0.0",
+          "phase": "map",
+          "seed": 1800016,
+          "sourceSchema": 3,
+          "loadedSchema": 3,
+          "rngPreserved": true,
+          "continued": true,
+          "turns": [
+            1,
+            2
+          ]
+        },
+        {
+          "source": "versions/v16.html",
+          "archive": "16",
+          "product": "16.0.0",
+          "phase": "battle",
+          "seed": 1800016,
+          "sourceSchema": 3,
+          "loadedSchema": 3,
+          "rngPreserved": true,
+          "continued": true,
+          "turns": [
+            1,
+            2
+          ]
+        },
+        {
+          "source": "versions/v17.html",
+          "archive": "17",
+          "product": "17.0.0",
+          "phase": "map",
+          "seed": 1800017,
+          "sourceSchema": 3,
+          "loadedSchema": 3,
+          "rngPreserved": true,
+          "continued": true,
+          "turns": [
+            1,
+            2
+          ]
+        },
+        {
+          "source": "versions/v17.html",
+          "archive": "17",
+          "product": "17.0.0",
+          "phase": "battle",
+          "seed": 1800017,
+          "sourceSchema": 3,
+          "loadedSchema": 3,
+          "rngPreserved": true,
+          "continued": true,
+          "turns": [
+            1,
+            2
+          ]
+        }
+      ],
+      "pass": true
+    },
+    {
+      "target": "dist/ember-spire-single.html",
+      "migrated": [
+        {
+          "source": "versions/v1.html",
+          "archive": "1",
+          "product": "1.0",
+          "phase": "map",
+          "seed": 1800000,
+          "sourceSchema": 1,
+          "loadedSchema": 3,
+          "rngPreserved": true,
+          "continued": true,
+          "turns": [
+            1,
+            2
+          ]
+        },
+        {
+          "source": "versions/v1.html",
+          "archive": "1",
+          "product": "1.0",
+          "phase": "battle",
+          "seed": 1800000,
+          "sourceSchema": 1,
+          "loadedSchema": 3,
+          "rngPreserved": true,
+          "continued": true,
+          "turns": [
+            1,
+            2
+          ]
+        },
+        {
+          "source": "versions/v2.html",
+          "archive": "2",
+          "product": "2.0.0",
+          "phase": "map",
+          "seed": 1800001,
+          "sourceSchema": 2,
+          "loadedSchema": 3,
+          "rngPreserved": true,
+          "continued": true,
+          "turns": [
+            1,
+            2
+          ]
+        },
+        {
+          "source": "versions/v2.html",
+          "archive": "2",
+          "product": "2.0.0",
+          "phase": "battle",
+          "seed": 1800001,
+          "sourceSchema": 2,
+          "loadedSchema": 3,
+          "rngPreserved": true,
+          "continued": true,
+          "turns": [
+            1,
+            2
+          ]
+        },
+        {
+          "source": "versions/v2.1.html",
+          "archive": "2.1",
+          "product": "2.1.0",
+          "phase": "map",
+          "seed": 1800002,
+          "sourceSchema": 2,
+          "loadedSchema": 3,
+          "rngPreserved": true,
+          "continued": true,
+          "turns": [
+            1,
+            2
+          ]
+        },
+        {
+          "source": "versions/v2.1.html",
+          "archive": "2.1",
+          "product": "2.1.0",
+          "phase": "battle",
+          "seed": 1800002,
+          "sourceSchema": 2,
+          "loadedSchema": 3,
+          "rngPreserved": true,
+          "continued": true,
+          "turns": [
+            1,
+            2
+          ]
+        },
+        {
+          "source": "versions/v3.html",
+          "archive": "3",
+          "product": "2.2.0",
+          "phase": "map",
+          "seed": 1800003,
+          "sourceSchema": 2,
+          "loadedSchema": 3,
+          "rngPreserved": true,
+          "continued": true,
+          "turns": [
+            1,
+            2
+          ]
+        },
+        {
+          "source": "versions/v3.html",
+          "archive": "3",
+          "product": "2.2.0",
+          "phase": "battle",
+          "seed": 1800003,
+          "sourceSchema": 2,
+          "loadedSchema": 3,
+          "rngPreserved": true,
+          "continued": true,
+          "turns": [
+            1,
+            2
+          ]
+        },
+        {
+          "source": "versions/v4.html",
+          "archive": "4",
+          "product": "4.0.0",
+          "phase": "map",
+          "seed": 1800004,
+          "sourceSchema": 2,
+          "loadedSchema": 3,
+          "rngPreserved": true,
+          "continued": true,
+          "turns": [
+            1,
+            2
+          ]
+        },
+        {
+          "source": "versions/v4.html",
+          "archive": "4",
+          "product": "4.0.0",
+          "phase": "battle",
+          "seed": 1800004,
+          "sourceSchema": 2,
+          "loadedSchema": 3,
+          "rngPreserved": true,
+          "continued": true,
+          "turns": [
+            1,
+            2
+          ]
+        },
+        {
+          "source": "versions/v5.html",
+          "archive": "5",
+          "product": "5.0.0",
+          "phase": "map",
+          "seed": 1800005,
+          "sourceSchema": 2,
+          "loadedSchema": 3,
+          "rngPreserved": true,
+          "continued": true,
+          "turns": [
+            1,
+            2
+          ]
+        },
+        {
+          "source": "versions/v5.html",
+          "archive": "5",
+          "product": "5.0.0",
+          "phase": "battle",
+          "seed": 1800005,
+          "sourceSchema": 2,
+          "loadedSchema": 3,
+          "rngPreserved": true,
+          "continued": true,
+          "turns": [
+            1,
+            2
+          ]
+        },
+        {
+          "source": "versions/v6.html",
+          "archive": "6",
+          "product": "6.0.0",
+          "phase": "map",
+          "seed": 1800006,
+          "sourceSchema": 2,
+          "loadedSchema": 3,
+          "rngPreserved": true,
+          "continued": true,
+          "turns": [
+            1,
+            2
+          ]
+        },
+        {
+          "source": "versions/v6.html",
+          "archive": "6",
+          "product": "6.0.0",
+          "phase": "battle",
+          "seed": 1800006,
+          "sourceSchema": 2,
+          "loadedSchema": 3,
+          "rngPreserved": true,
+          "continued": true,
+          "turns": [
+            1,
+            2
+          ]
+        },
+        {
+          "source": "versions/v7.html",
+          "archive": "7",
+          "product": "7.0.0",
+          "phase": "map",
+          "seed": 1800007,
+          "sourceSchema": 2,
+          "loadedSchema": 3,
+          "rngPreserved": true,
+          "continued": true,
+          "turns": [
+            1,
+            2
+          ]
+        },
+        {
+          "source": "versions/v7.html",
+          "archive": "7",
+          "product": "7.0.0",
+          "phase": "battle",
+          "seed": 1800007,
+          "sourceSchema": 2,
+          "loadedSchema": 3,
+          "rngPreserved": true,
+          "continued": true,
+          "turns": [
+            1,
+            2
+          ]
+        },
+        {
+          "source": "versions/v8.html",
+          "archive": "8",
+          "product": "8.0.0",
+          "phase": "map",
+          "seed": 1800008,
+          "sourceSchema": 3,
+          "loadedSchema": 3,
+          "rngPreserved": true,
+          "continued": true,
+          "turns": [
+            1,
+            2
+          ]
+        },
+        {
+          "source": "versions/v8.html",
+          "archive": "8",
+          "product": "8.0.0",
+          "phase": "battle",
+          "seed": 1800008,
+          "sourceSchema": 3,
+          "loadedSchema": 3,
+          "rngPreserved": true,
+          "continued": true,
+          "turns": [
+            1,
+            2
+          ]
+        },
+        {
+          "source": "versions/v9.html",
+          "archive": "9",
+          "product": "9.0.0",
+          "phase": "map",
+          "seed": 1800009,
+          "sourceSchema": 3,
+          "loadedSchema": 3,
+          "rngPreserved": true,
+          "continued": true,
+          "turns": [
+            1,
+            2
+          ]
+        },
+        {
+          "source": "versions/v9.html",
+          "archive": "9",
+          "product": "9.0.0",
+          "phase": "battle",
+          "seed": 1800009,
+          "sourceSchema": 3,
+          "loadedSchema": 3,
+          "rngPreserved": true,
+          "continued": true,
+          "turns": [
+            1,
+            2
+          ]
+        },
+        {
+          "source": "versions/v10.html",
+          "archive": "10",
+          "product": "10.0.0",
+          "phase": "map",
+          "seed": 1800010,
+          "sourceSchema": 3,
+          "loadedSchema": 3,
+          "rngPreserved": true,
+          "continued": true,
+          "turns": [
+            1,
+            2
+          ]
+        },
+        {
+          "source": "versions/v10.html",
+          "archive": "10",
+          "product": "10.0.0",
+          "phase": "battle",
+          "seed": 1800010,
+          "sourceSchema": 3,
+          "loadedSchema": 3,
+          "rngPreserved": true,
+          "continued": true,
+          "turns": [
+            1,
+            2
+          ]
+        },
+        {
+          "source": "versions/v11.html",
+          "archive": "11",
+          "product": "11.0.0",
+          "phase": "map",
+          "seed": 1800011,
+          "sourceSchema": 3,
+          "loadedSchema": 3,
+          "rngPreserved": true,
+          "continued": true,
+          "turns": [
+            1,
+            2
+          ]
+        },
+        {
+          "source": "versions/v11.html",
+          "archive": "11",
+          "product": "11.0.0",
+          "phase": "battle",
+          "seed": 1800011,
+          "sourceSchema": 3,
+          "loadedSchema": 3,
+          "rngPreserved": true,
+          "continued": true,
+          "turns": [
+            1,
+            2
+          ]
+        },
+        {
+          "source": "versions/v12.html",
+          "archive": "12",
+          "product": "12.0.0",
+          "phase": "map",
+          "seed": 1800012,
+          "sourceSchema": 3,
+          "loadedSchema": 3,
+          "rngPreserved": true,
+          "continued": true,
+          "turns": [
+            1,
+            2
+          ]
+        },
+        {
+          "source": "versions/v12.html",
+          "archive": "12",
+          "product": "12.0.0",
+          "phase": "battle",
+          "seed": 1800012,
+          "sourceSchema": 3,
+          "loadedSchema": 3,
+          "rngPreserved": true,
+          "continued": true,
+          "turns": [
+            1,
+            2
+          ]
+        },
+        {
+          "source": "versions/v13.html",
+          "archive": "13",
+          "product": "13.0.0",
+          "phase": "map",
+          "seed": 1800013,
+          "sourceSchema": 3,
+          "loadedSchema": 3,
+          "rngPreserved": true,
+          "continued": true,
+          "turns": [
+            1,
+            2
+          ]
+        },
+        {
+          "source": "versions/v13.html",
+          "archive": "13",
+          "product": "13.0.0",
+          "phase": "battle",
+          "seed": 1800013,
+          "sourceSchema": 3,
+          "loadedSchema": 3,
+          "rngPreserved": true,
+          "continued": true,
+          "turns": [
+            1,
+            2
+          ]
+        },
+        {
+          "source": "versions/v14.html",
+          "archive": "14",
+          "product": "14.0.0",
+          "phase": "map",
+          "seed": 1800014,
+          "sourceSchema": 3,
+          "loadedSchema": 3,
+          "rngPreserved": true,
+          "continued": true,
+          "turns": [
+            1,
+            2
+          ]
+        },
+        {
+          "source": "versions/v14.html",
+          "archive": "14",
+          "product": "14.0.0",
+          "phase": "battle",
+          "seed": 1800014,
+          "sourceSchema": 3,
+          "loadedSchema": 3,
+          "rngPreserved": true,
+          "continued": true,
+          "turns": [
+            1,
+            2
+          ]
+        },
+        {
+          "source": "versions/v15.html",
+          "archive": "15",
+          "product": "15.0.0",
+          "phase": "map",
+          "seed": 1800015,
+          "sourceSchema": 3,
+          "loadedSchema": 3,
+          "rngPreserved": true,
+          "continued": true,
+          "turns": [
+            1,
+            2
+          ]
+        },
+        {
+          "source": "versions/v15.html",
+          "archive": "15",
+          "product": "15.0.0",
+          "phase": "battle",
+          "seed": 1800015,
+          "sourceSchema": 3,
+          "loadedSchema": 3,
+          "rngPreserved": true,
+          "continued": true,
+          "turns": [
+            1,
+            2
+          ]
+        },
+        {
+          "source": "versions/v16.html",
+          "archive": "16",
+          "product": "16.0.0",
+          "phase": "map",
+          "seed": 1800016,
+          "sourceSchema": 3,
+          "loadedSchema": 3,
+          "rngPreserved": true,
+          "continued": true,
+          "turns": [
+            1,
+            2
+          ]
+        },
+        {
+          "source": "versions/v16.html",
+          "archive": "16",
+          "product": "16.0.0",
+          "phase": "battle",
+          "seed": 1800016,
+          "sourceSchema": 3,
+          "loadedSchema": 3,
+          "rngPreserved": true,
+          "continued": true,
+          "turns": [
+            1,
+            2
+          ]
+        },
+        {
+          "source": "versions/v17.html",
+          "archive": "17",
+          "product": "17.0.0",
+          "phase": "map",
+          "seed": 1800017,
+          "sourceSchema": 3,
+          "loadedSchema": 3,
+          "rngPreserved": true,
+          "continued": true,
+          "turns": [
+            1,
+            2
+          ]
+        },
+        {
+          "source": "versions/v17.html",
+          "archive": "17",
+          "product": "17.0.0",
+          "phase": "battle",
+          "seed": 1800017,
+          "sourceSchema": 3,
+          "loadedSchema": 3,
+          "rngPreserved": true,
+          "continued": true,
+          "turns": [
+            1,
+            2
+          ]
+        }
+      ],
+      "pass": true
+    }
+  ],
+  "orientations": [],
+  "errors": [],
+  "external": [],
+  "failed": [],
+  "pass": true,
+  "browser": "160.0.8195.19"
+}

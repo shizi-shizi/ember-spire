@@ -36,6 +36,8 @@
  E.events.push(
   {id:'v17ashweave',v17Event:true,name:'灰潮织脉',text:'旧炉房的墙缝里藏着一束灰线。先把火送进线轴，再把空出来的手留给下一次回收。',choices:[{name:'压成护脉',desc:'失去4生命，获得「灰潮壁」',effects:[{kind:'loseHp',n:4},{kind:'addCard',id:'ashmantle'}]},{name:'留下燃脉护符',desc:'支付30金铢，获得遗物「燃脉护符」',cost:30,effects:[{kind:'relic',id:'pulseward'}]},{name:'收起松灰',desc:'回复10生命',effects:[{kind:'heal',n:10}]}]},
   {id:'v17returnloom',v17Event:true,name:'回页织机',text:'织机只认两种顺序：先把燃过的页取回，再让余烬响起；或者等脉声落下，才把旧页接回手中。',choices:[{name:'先回后转',desc:'失去5生命，获得并升级「先脉毒页」',effects:[{kind:'loseHp',n:5},{kind:'addCard',id:'pulsevenom',up:true}]},{name:'收下回页羽签',desc:'支付28金铢，获得遗物「回页羽签」',cost:28,effects:[{kind:'relic',id:'returnquill'}]},{name:'拆下织轴',desc:'回复12生命',effects:[{kind:'heal',n:12}]}]},
+  {id:'v18pulsearchive',v18Event:true,name:'脉火刻本',text:'刻本把每次燃牌、转化与回收拆成相邻的三行。只有按顺序读过，余火才会留在下一页。',choices:[{name:'把页序刻进护腕',desc:'失去4生命，获得「回炉拾页」',effects:[{kind:'loseHp',n:4},{kind:'addCard',id:'kilnreturn'}]},{name:'取下燃脉扣',desc:'支付28金铢，获得遗物「燃脉扣」',cost:28,effects:[{kind:'relic',id:'fuelgasket'}]},{name:'封存刻本',desc:'回复10生命',effects:[{kind:'heal',n:10}]}]},
+  {id:'v18returnloom',v18Event:true,name:'青灰回潮',text:'青叶把旧页送回炉边，脉声响过之后，纸灰里还剩一粒没有熄灭的余烬。',choices:[{name:'让青叶接上脉声',desc:'获得「青毒扣脉」并升级',effects:[{kind:'addCard',id:'venomlatch',up:true}]},{name:'带走回火摆',desc:'支付30金铢，获得遗物「回火摆」',cost:30,effects:[{kind:'relic',id:'ashpendulum'}]},{name:'收拢青灰',desc:'回复11生命',effects:[{kind:'heal',n:11}]}]},
   {id:'v16cinderarchive',v16Event:true,name:'灰脉档案',text:'档案员把燃过的牌按脉声排成一列。「脉冲响起之后，空出来的手才知道该接住什么。」',choices:[
    {name:'照着次序练一遍',desc:'失去4生命，获得「灰脉扣环」',effects:[{kind:'loseHp',n:4},{kind:'addCard',id:'cinderbrace'}]},
    {name:'买下脉回锚',desc:'支付30金铢，获得遗物「脉回锚」',cost:30,effects:[{kind:'relic',id:'pulseanchor'}]},
