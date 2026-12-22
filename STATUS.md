@@ -36,5 +36,5 @@
 
 ## 发布记录
 
-- 发布 commit 与 `origin/main` 推送结果将在本轮提交后填入。
-- GitHub Pages 首页及 `js/core.js` 的 HTTP 200、内容哈希与提交一致性将在推送后核验并记录。
+- 发布 commit：`7d6e18645ababa287ccc64575721b547247feb04`，已推送至 `origin/main`。
+- GitHub Pages 于2026-12-22 13:34:12 UTC核验：首页与 `js/core.js` 均HTTP 200；首页SHA与本地index一致，线上core SHA与发布提交源码一致。前两次core响应仍为v18哈希，第3次传播完成；见[Pages核验](reports/v19-integration-pages-verification.json)。
